@@ -1,0 +1,268 @@
+{
+ "slug": "karyopharm-therapeutics",
+ "name": "Karyopharm Therapeutics",
+ "date": "2026-12-16",
+ "docket": {
+  "id": 75055943,
+  "name": "Karyopharm Therapeutics Inc.",
+  "number": "26-90827",
+  "court": "txsb",
+  "filed": "2026-11-02",
+  "url": "https://www.courtlistener.com/docket/75055943/karyopharm-therapeutics-inc/",
+  "n_docs": 3
+ },
+ "one_look": [
+  "**Company side:** the debtors, backed by DIP lenders, Ad Hoc Group (RSA support: 100% of Claims in the Voting Classes; 100% of 1L Term Loan Claims).",
+  "**Pushing back:** no formal objections found in the free records yet. In a pre-pack with a big RSA that is normal; the fight, if any, is with the classes left out of the deal.",
+  "**Money:** $55m DIP, with a roll-up.",
+  "**Docket:** [Karyopharm Therapeutics Inc. (26-90827, txsb)](https://www.courtlistener.com/docket/75055943/karyopharm-therapeutics-inc/), free on CourtListener."
+ ],
+ "questions": [
+  "Walk me through this DIP: how much is new money vs roll-up, and why does a roll-up upset unsecured creditors?",
+  "The RSA has 100% of Claims in the Voting Classes. Who is NOT in the deal, and what leverage do they have?"
+ ],
+ "health": {
+  "court": 50,
+  "rss": 0,
+  "sec": 25,
+  "letters": 0,
+  "news": 4
+ },
+ "why": {},
+ "parties": [
+  {
+   "name": "DIP lenders",
+   "side": "with the company",
+   "mentions": 3,
+   "fight": 0,
+   "support": 3,
+   "sources": [
+    "court",
+    "sec"
+   ]
+  },
+  {
+   "name": "Ad Hoc Group",
+   "side": "with the company",
+   "mentions": 3,
+   "fight": 0,
+   "support": 1,
+   "sources": [
+    "docket",
+    "sec"
+   ]
+  },
+  {
+   "name": "Ad Hoc Group of Secured Lenders",
+   "side": "watching",
+   "mentions": 4,
+   "fight": 0,
+   "support": 0,
+   "sources": [
+    "docket"
+   ]
+  },
+  {
+   "name": "U.S. Trustee",
+   "side": "watching",
+   "mentions": 2,
+   "fight": 0,
+   "support": 0,
+   "sources": [
+    "docket"
+   ]
+  }
+ ],
+ "fights": [],
+ "milestones": [
+  {
+   "date": "2026-11-02",
+   "kind": "Sale process",
+   "text": "Declaration re: Ryan Kielty in Support of Debtors Emergency Motion for Entry of an Order (I)(A) Approving Bidding Procedures and Authorizing Sale Transaction; (B) Authorizing Designation of Stalking Horse Bidder and App\u2026",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.txsb.502537/gov.uscourts.txsb.502537.16.0.pdf",
+   "free_pdf": true
+  },
+  {
+   "date": "2026-11-02",
+   "kind": "Plan / disclosure statement",
+   "text": "Chapter 11 Plan of Reorganization Filed by Karyopharm Therapeutics Inc.. (Quejada, Maegan) (Entered: 11/02/2026)",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.txsb.502537/gov.uscourts.txsb.502537.17.0.pdf",
+   "free_pdf": true
+  },
+  {
+   "date": "2026-11-03",
+   "kind": "First-day declaration",
+   "text": "Certificate of Service re: Debtors Emergency Motion for Entry of an Order (I) Directing Joint Administration of the Debtors Chapter 11 Cases; and (II) Granting Related Relief (Docket No. 2), Notice of Designation as Com\u2026",
+   "url": "https://www.courtlistener.com/docket/75055943/60/karyopharm-therapeutics-inc/",
+   "free_pdf": false
+  },
+  {
+   "date": "2026-11-09",
+   "kind": "DIP financing",
+   "text": "Certificate of Service re: Interim Order (I) Authorizing the Debtors to Obtain Postpetition Financing, (II) Authorizing the Debtors to Use Cash Collateral, (III) Granting Liens and Providing Superpriority Administrative\u2026",
+   "url": "https://www.courtlistener.com/docket/75055943/98/karyopharm-therapeutics-inc/",
+   "free_pdf": false
+  },
+  {
+   "date": "2026-11-11",
+   "kind": "Sale process",
+   "text": "Certificate of Service re: Letter to Stakeholders (attached hereto as Exhibit A), Official Form 309F1 (for Corporations or Partnerships) Notice of Chapter 11 Bankruptcy Case (attached hereto as Exhibit B), Notice of Pro\u2026",
+   "url": "https://www.courtlistener.com/docket/75055943/103/karyopharm-therapeutics-inc/",
+   "free_pdf": false
+  }
+ ],
+ "dip": {
+  "Size": {
+   "value": "$55m",
+   "quote": "By the DIP Motion, the Debtors seek authority to obtain $55,000,000 in postpetition financing pursuant to a superpriority senior secured term loan credit facility, in the form of new money DIP Loans drawn upon or after entry of the Interim Order and Final Order (the \u201cNew Money DIP Term Loans\u201d).",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.txsb.502537/gov.uscourts.txsb.502537.25.0.pdf",
+   "source": "DIP financing"
+  },
+  "New money": {
+   "value": "",
+   "quote": "By the DIP Motion, the Debtors seek authority to obtain $55,000,000 in postpetition financing pursuant to a superpriority senior secured term loan credit facility, in the form of new money DIP Loans drawn upon or after entry of the Interim Order and Final Order (the \u201cNew Money DIP Term Loans\u201d).",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.txsb.502537/gov.uscourts.txsb.502537.25.0.pdf",
+   "source": "DIP financing"
+  },
+  "Roll-up": {
+   "value": "",
+   "quote": "Additionally, based on my participation in the negotiations, the Roll-Up was a necessary inducement for the DIP Lenders to provide the DIP Facility.",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.txsb.502537/gov.uscourts.txsb.502537.25.0.pdf",
+   "source": "DIP financing"
+  },
+  "Lenders": {
+   "value": "",
+   "quote": "Based on my work with the Debtors and their advisors, I believe that the DIP Facility will provide funding to finance their business in the ordinary course, allow for uninterrupted operations, and preserve the value of the Debtors\u2019 estates for the benefit of all stakeholders.",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.txsb.502537/gov.uscourts.txsb.502537.25.0.pdf",
+   "source": "DIP financing"
+  }
+ },
+ "support": [
+  {
+   "pct": 100.0,
+   "of": "Claims in the Voting Classes",
+   "quote": "The Consenting Stakeholders, which hold 100% of the Claims in the Voting Classes, have agreed under the Restructuring Support Agreement to vote to accept the Prepackaged Plan, and the Debtors expect to receive their Ballots promptly following the commencement of the Solicitation.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526444164/d141618dex991.htm"
+  },
+  {
+   "pct": 100.0,
+   "of": "1L Term Loan Claims",
+   "quote": "The Prepackaged Plan is supported by the Debtors and certain Consenting Stakeholders that have executed the Restructuring Support Agreement, which includes Holders of 100% of the 1L Term Loan Claims, 100% of the 1.5L 2028 Notes Claims, 100% of the 2L 2029 Notes Claims, and 100% of the RIFA Claims; the Consenting Preferred Shareholders, which hold 100% of the Existing Preferred Interests; and Ayrmid.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526444164/d141618dex991.htm"
+  },
+  {
+   "pct": 100.0,
+   "of": "Existing Preferred Interests",
+   "quote": "The Prepackaged Plan is supported by the Debtors and certain Consenting Stakeholders that have executed the Restructuring Support Agreement, which includes Holders of 100% of the 1L Term Loan Claims, 100% of the 1.5L 2028 Notes Claims, 100% of the 2L 2029 Notes Claims, and 100% of the RIFA Claims; the Consenting Preferred Shareholders, which hold 100% of the Existing Preferred Interests; and Ayrmid.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526444164/d141618dex991.htm"
+  }
+ ],
+ "votes": [],
+ "vote_lines": [],
+ "quotes": [
+  {
+   "quote": "Following negotiations among the Company, Ayrmid, the Ad Hoc Group, and the Royalty Investors, the Debtors entered into a restructuring support agreement, dated as of November 2, 2026 (as may be amended, supplemented, or otherwise modified from time to time, the \u201c Restructuring Support Agreement \u201d), a copy of which is attached hereto as Exhibit B , with Ayrmid and the Consenting Stakeholders.",
+   "date": "2026-11-03",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526444164/d141618dex991.htm",
+   "tags": [
+    "support",
+    "group"
+   ]
+  },
+  {
+   "quote": "The Company anticipates completing the Transaction through a Chapter 11 plan, and the Company will seek Court approval of bidding procedures, which will allow other parties to submit competing proposals and bids for the Company\u2019s assets.",
+   "date": "2026-11-03",
+   "source": "SEC EX-99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526444164/d141618dex992.htm",
+   "tags": [
+    "fight",
+    "sale",
+    "distress",
+    "plan"
+   ]
+  },
+  {
+   "quote": "Parties have consented to priming liens and the use of Cash Collateral under the DIP Facility provided by the holders of First Lien Term Loans. 13.",
+   "date": "2026-11-02",
+   "source": "DIP financing",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.txsb.502537/gov.uscourts.txsb.502537.25.0.pdf",
+   "tags": [
+    "dip",
+    "fight"
+   ]
+  },
+  {
+   "quote": "With a prepackaged chapter 11 plan and key stakeholder support in place pursuant to the Restructuring Support Agreement, the Debtors expect to either (a) emerge as part of a single, better-capitalized enterprise with committed financing sufficient to fund its business plan or (b) implement a value-maximizing Sale Transaction.",
+   "date": "2026-11-03",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526444164/d141618dex991.htm",
+   "tags": [
+    "support",
+    "distress",
+    "plan"
+   ]
+  },
+  {
+   "quote": "The Restructuring Support Agreement will allow the Debtors to proceed expeditiously through chapter 11 to a successful emergence or, if a Successful Bid is received, a value-maximizing Sale Transaction.",
+   "date": "2026-11-03",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526444164/d141618dex991.htm",
+   "tags": [
+    "support",
+    "distress",
+    "plan"
+   ]
+  },
+  {
+   "quote": "Ultimately, no party contacted made a proposal to (a) provide financing on a junior or unsecured basis with actionable terms, or (b) engage in a priming fight with the Debtors\u2019 Prepetition Secured Parties. 14.",
+   "date": "2026-11-02",
+   "source": "DIP financing",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.txsb.502537/gov.uscourts.txsb.502537.25.0.pdf",
+   "tags": [
+    "fight"
+   ]
+  },
+  {
+   "quote": "Specifically, as noted in the DIP Motion, the Debtors have agreed to pay: (a) interest on each of the New Money DIP Term Loans at a rate equal to SOFR (as defined in the DIP Motion) plus 900 bps, payable in kind quarterly on the last day of each quarter after the Closing Date (the \u201cInterest Payment Date\u201d);",
+   "date": "2026-11-02",
+   "source": "DIP financing",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.txsb.502537/gov.uscourts.txsb.502537.25.0.pdf",
+   "tags": [
+    "dip",
+    "support"
+   ]
+  },
+  {
+   "quote": "The Company\u2019s existing senior lenders have agreed to multi-faceted financing transactions with the following key components: \u2022 $67.5 million in financial flexibility and new capital consisting of $27.5 million in new term loan borrowings and new convertible notes, $25 million of near-term deferrals of interest and royalty payments, and a $15 million temporary reduction in the Company\u2019s minimum liquidity covenant.",
+   "date": "2025-10-08",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1503802/000119312525233983/d940170dex991.htm",
+   "tags": [
+    "support",
+    "distress"
+   ]
+  },
+  {
+   "quote": "(Nasdaq: KPTI) (\u201cKaryopharm\u201d or the \u201cCompany\u201d), a commercial-stage pharmaceutical company pioneering novel cancer therapies, announced today it has entered into a Restructuring Support Agreement with its existing lenders and noteholders and other key stakeholders, which provides for a merger between Ayrmid Ltd.",
+   "date": "2026-11-03",
+   "source": "SEC EX-99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526444164/d141618dex992.htm",
+   "tags": [
+    "support"
+   ]
+  },
+  {
+   "quote": "An ad hoc group of term lenders and noteholders is advised in this matter by Latham & Watkins LLP and Haynes and Boone LLP as legal counsel and Houlihan Lokey Capital, Inc. as investment banker and financial advisor.",
+   "date": "2026-11-03",
+   "source": "SEC EX-99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526444164/d141618dex992.htm",
+   "tags": [
+    "group"
+   ]
+  }
+ ],
+ "cause": [],
+ "fight_lines": [],
+ "cleansing": []
+}

@@ -1,0 +1,23 @@
+# =============================================================================
+# events_calendar.yaml: settings for the weekly MARKET-WIDE event calendar (events_calendar.py).
+# =============================================================================
+# You don't HAVE to edit this. Watchlist companies get a star in the report automatically.
+# Same format rules as watchlist.yaml: 2 spaces of indentation, never Tab; "#" = note.
+
+near_days: 30               # the "Next N days" table at the top
+horizon_days: 365           # ignore events further out than this
+lockup_window_days: 75      # list lock-ups expiring in the next N days
+min_ipo_musd: 50            # ignore tiny IPOs (raised less than $N million) for lock-ups
+read_lockup_prospectus: 15  # read the prospectus of the N biggest deals to get the real lock-up length
+
+# How many filings to read per section (each read is one free SEC request)
+max_docs:
+  pdufa: 70
+  investor_day: 80
+  spinoff: 30
+
+# Leave a section out: any of ipos, spinoffs, pdufa, adcomm, investor_days
+skip: []
+
+# Extra tickers to star (on top of watchlist.yaml)
+extra_tickers: []

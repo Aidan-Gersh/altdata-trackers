@@ -1,0 +1,85 @@
+{
+ "date": "2026-03-24",
+ "items": [
+  "1.01",
+  "3.02",
+  "7.01",
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1503802/000119312526120770/d125009d8k.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526120770/d125009dex991.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "The five most common all-grade treatment emergent adverse events (TEAEs) in the selinexor plus ruxolitinib arm were thrombocytopenia (selinexor plus ruxolitinib arm: 59%; placebo plus ruxolitinib arm: 43%), anemia (57%; 58%), nausea (57%; 17%), constipation (32%; 36%) and neutropenia (27%; 9%) (n=234; n=116).",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The rate of confirmed leukemic transformations was the same across both arms of the trial at 1.7%.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Karyopharm\u2019s ability to enroll patients in its clinical trials; unplanned cash requirements and expenditures; substantial doubt exists regarding Karyopharm\u2019s ability to continue as a going concern; development or regulatory approval of drug candidates by Karyopharm\u2019s competitors for products or product candidates in which Karyopharm is currently commercializing or developing;",
+     "tags": [
+      "cause"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "EX-99.2",
+   "desc": "EX-99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526120770/d125009dex992.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "Karyopharm's ability to enroll patients in its clinical trials; unplanned cash requirements and expenditures; substantial doubt exists regarding Karyopharm\u2019s ability to continue as a going concern; development or regulatory approval of drug candidates by Karyopharm\u2019s competitors for products or product candidates in which Karyopharm is currently commercializing or developing; and Karyopharm\u2019s ability to obtain, maintain and enforce patent and other intellectual property protection for any of its products or product candidates.",
+     "tags": [
+      "cause"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "EX-99.3",
+   "desc": "EX-99.3",
+   "url": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526120770/d125009dex993.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "The Company expects that the net proceeds of the private placement, together with its existing liquidity, including cash, cash equivalents and investments, as well as cash flow from net product revenue and license and other revenue, will enable it to fund its current operating plans into late Q3 2026.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "This press release does not constitute an offer to sell or the solicitation of an offer to buy shares of common stock, pre-funded warrants, warrants, or any other securities, nor shall there be any offer, solicitation or sale of shares of common stock, pre-funded warrants, warrants, or any other securities (including the shares of common stock issuable upon exercise of the pre-funded warrants and warrants) in any state or other jurisdiction in which such offer, solicitation or sale would be unlawful.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Karyopharm\u2019s ability to enroll patients in its clinical trials; unplanned cash requirements and expenditures; substantial doubt exists regarding Karyopharm\u2019s ability to continue as a going concern; development or regulatory approval of drug candidates by Karyopharm\u2019s competitors for products or product candidates in which Karyopharm is currently commercializing or developing; and Karyopharm\u2019s ability to obtain, maintain and enforce patent and other intellectual property protection for any of its products or product candidates.",
+     "tags": [
+      "cause"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "date": "2026-02-18",
+ "items": [
+  "2.02",
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/849395/000162828026009032/crh-20260218.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/849395/000162828026009032/fullyearresultsannouncemen.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "Full year 2025 Total revenues of $37.4 billion (2024: $35.6 billion) were 5% ahead of the prior year driven by favorable end-market demand, disciplined commercial execution and contributions from acquisitions.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Adjusted EBITDA* of $7.7 billion (2024: $6.9 billion) increased by 11% as a result of continued pricing momentum, contributions from acquisitions and disciplined cost control.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Exhibit 99.1 Three months ended December 31, 2025 Americas Materials Solutions' Total revenues were 9% ahead of Q4 2024, driven by good underlying activity levels, positive pricing momentum and contributions from acquisitions.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Adjusted EBITDA was 2% ahead of the prior year, primarily driven by good cost management and contributions from acquisitions.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Year ended December 31, 2025 Americas Materials Solutions' Total revenues were 5% ahead of the prior year, driven by contributions from acquisitions, pricing progress and improved volumes in the second half of the year.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Americas Building Solutions' Total revenues were 1% ahead of the prior year, driven by good contributions from acquisitions and increased demand in the energy sector.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "International Solutions' Total revenues were 8% ahead of the prior year, driven by favorable pricing and contributions from acquisitions.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Other Financial Items Depreciation, depletion, amortization and impairment charges for the year ended December 31, 2025, of $2.2 billion were $0.2 billion higher than the prior year (2024: $2.0 billion), primarily due to acquisitions and higher growth capital expenditure.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Interest expense for the year ended December 31, 2025, of $810 million was higher than the prior year (2024: $612 million), primarily due to an increase in gross debt balances.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Diluted EPS pre-impairment* 2 of $5.57 was 3% higher than the prior year (2024: $5.43), impacted by the non-recurrence of gains on divestitures. 2 CRH Q4 and Full Year 2025 Results 2 Exhibit 99.1 Balance Sheet and Liquidity 2025 marked another year of strong cash generation for CRH, with net cash provided by operating activities of $5.6 billion, $0.6 billion ahead of the prior year (2024: $5.0 billion) and Adjusted Free Cash Flow* of $5.0 billion, $0.8 billion ahead of the prior year (2024: $4.2 billion), driven by higher income from operations and improved working capital management.",
+     "tags": [
+      "cause",
+      "distress"
+     ]
+    },
+    {
+     "s": "Fourth quarter 2025 Adjusted EBITDA for Americas Materials Solutions was 9% ahead of the prior year, driven by good underlying demand, disciplined cost management and contributions from acquisitions.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "In Building & Infrastructure Solutions, Total revenues were 1% ahead of Q4 2024, driven by a solid performance in the communication and energy businesses with an increase in data center activity.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Adjusted EBITDA for Americas Building Solutions was 2% ahead of the fourth quarter of 2024, driven by acquisitions and cost savings initiatives.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Aggregates volumes were 4% ahead of the same period in 2024, driven by contributions from acquisitions, while cement volumes increased by 1%.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Readymixed concrete volumes increased by 3% compared to the prior year, driven by acquisitions, while pricing increased by 2%.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Adjusted EBITDA for Americas Materials Solutions was 7% ahead of 2024, driven by disciplined cost management, operational efficiencies and strong performance from acquisitions.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "In Building & Infrastructure Solutions, Total revenues were 2% ahead of 2024, driven by a strong performance in the energy sector with increased activity in the data center end-market, good underlying activity in our water businesses and contributions from acquisitions.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "International Solutions Analysis of Change in $ millions 2024 Currency Acquisitions Divestitures Organic 2025 % change Total revenues 12,340 +441 +1,057 (452) (90) 13,296 +8% Adjusted EBITDA 1,796 +81 +140 +10 +178 2,205 +23% Adjusted EBITDA margin 14.6% 16.6% International Solutions\u2019 Total revenues were 8% ahead of the prior year, driven by contributions from acquisitions and favorable pricing.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "CRH Q4 and Full Year 2025 Results 13 Exhibit 99.1 Adjusted Free Cash Flow: Adjusted Free Cash Flow is a liquidity measure and is defined as Net cash provided by operating activities adjusted for Proceeds from disposal of long-lived assets less Maintenance capital expenditure.",
+     "tags": [
+      "distress"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "EX-99.2",
+   "desc": "EX-99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/849395/000162828026009032/quarterlydividendannouncem.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "(GMT), Mar. 10, 2026 * The default payment currency is U.S.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Dollar for shareholders who hold their Ordinary Shares through a Depository Trust Company (DTC) participant or in registered form, unless a currency election has been registered with Computershare Trust Company N.A., by the Deadline above. ** The default payment currency is Euro for shareholders holding their Ordinary Shares in the form of depository interests, unless an election to receive in U.S.",
+     "tags": [
+      "distress"
+     ]
+    }
+   ]
+  }
+ ]
+}

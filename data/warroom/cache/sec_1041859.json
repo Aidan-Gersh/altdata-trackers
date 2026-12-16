@@ -1,0 +1,360 @@
+{
+ "events": [
+  {
+   "date": "2026-12-14",
+   "what": "Late quarterly report (NT 10-Q)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1041859/000110465926136968/tm2631822d1_nt10q.htm"
+  },
+  {
+   "date": "2026-11-23",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1041859/000110465926130861/tm2629801d2_8k.htm"
+  },
+  {
+   "date": "2026-11-16",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1041859/000110465926127669/tm2629801d1_8k.htm"
+  },
+  {
+   "date": "2026-11-16",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1041859/000110465926127669/tm2629801d1_8k.htm"
+  },
+  {
+   "date": "2026-11-09",
+   "what": "Bankruptcy filed (8-K item 1.03)",
+   "weight": 5,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1041859/000110465926124175/tm2629319d1_8k.htm"
+  },
+  {
+   "date": "2026-11-09",
+   "what": "Debt default / acceleration triggered (8-K item 2.04)",
+   "weight": 4,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1041859/000110465926124175/tm2629319d1_8k.htm"
+  },
+  {
+   "date": "2026-11-09",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1041859/000110465926124175/tm2629319d1_8k.htm"
+  },
+  {
+   "date": "2026-11-09",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1041859/000110465926124175/tm2629319d1_8k.htm"
+  },
+  {
+   "date": "2026-11-04",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1041859/000110465926122379/tm2628920d1_8k.htm"
+  },
+  {
+   "date": "2026-10-23",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1041859/000110465926118494/tm2628177d1_8k.htm"
+  },
+  {
+   "date": "2026-10-08",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1041859/000110465926114716/tm2627267d1_8k.htm"
+  },
+  {
+   "date": "2026-09-30",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1041859/000110465926112357/tm2626671d1_8k.htm"
+  },
+  {
+   "date": "2026-08-14",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1041859/000110465926097257/tm2623304d1_8k.htm"
+  },
+  {
+   "date": "2026-07-29",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1041859/000110465926088167/tm2621572d1_8ka.htm"
+  },
+  {
+   "date": "2026-07-17",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1041859/000110465926084657/tm2620755d1_8k.htm"
+  },
+  {
+   "date": "2026-07-10",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1041859/000110465926082677/tm2620250d1_8k.htm"
+  },
+  {
+   "date": "2026-07-07",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1041859/000110465926081293/tm2619819d1_8k.htm"
+  },
+  {
+   "date": "2026-05-06",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1041859/000110465926056300/tm2613746d1_8k.htm"
+  },
+  {
+   "date": "2026-02-27",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1041859/000110465926021623/tm267584d1_8k.htm"
+  },
+  {
+   "date": "2026-02-12",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1041859/000110465926014321/tm266206d1_8k.htm"
+  },
+  {
+   "date": "2025-11-25",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1041859/000110465925115978/tm2532166d1_8k.htm"
+  },
+  {
+   "date": "2025-08-25",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1041859/000110465925082549/tm2524274d1_8k.htm"
+  },
+  {
+   "date": "2025-07-03",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1041859/000110465925065797/tm2519810d1_8k.htm"
+  },
+  {
+   "date": "2025-03-17",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1041859/000110465925024228/tm259154d1_8k.htm"
+  },
+  {
+   "date": "2025-02-18",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1041859/000110465925014794/tm256918d1_8k.htm"
+  }
+ ],
+ "profile": {
+  "name": "Childrens Place, Inc.",
+  "sic": "Retail-Family Clothing Stores",
+  "tickers": [
+   "PLCEQ"
+  ],
+  "exchanges": [
+   "OTC"
+  ],
+  "state": "",
+  "fiscal_year_end": "0131"
+ },
+ "periodic": {
+  "form": "10-Q",
+  "filed": "2026-09-14",
+  "accession": "0001628280-26-061861",
+  "doc": "plce-20260801.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1041859/000162828026061861/plce-20260801.htm",
+  "period": "2026-08-01"
+ },
+ "totals": {
+  "revenue": 1152624000,
+  "revenue_end": "2026-08-01",
+  "op_income": -74355000,
+  "op_income_end": "2026-08-01",
+  "da": 31757000,
+  "da_end": "2026-08-01",
+  "interest": 30087000,
+  "interest_end": "2024-02-03",
+  "cfo": 49255000,
+  "cfo_end": "2026-08-01",
+  "capex": 26236000,
+  "capex_end": "2026-08-01",
+  "net_income": -113849000,
+  "net_income_end": "2026-08-01",
+  "impair_all": 2004000,
+  "impair_all_end": "2026-01-31",
+  "impair_int": 29000000,
+  "impair_int_end": "2025-11-01",
+  "cash": 7176000,
+  "cash_end": "2026-08-01",
+  "debt": 107377000,
+  "debt_end": "2025-11-01",
+  "debt_nc": 48892000,
+  "debt_nc_end": "2021-10-30",
+  "debt_c": 0,
+  "debt_c_end": "2022-10-29",
+  "liabilities": 881279000,
+  "liabilities_end": "2026-08-01",
+  "assets": 742307000,
+  "assets_end": "2026-08-01",
+  "equity": -138972000,
+  "equity_end": "2026-08-01",
+  "shares": 22237067,
+  "impairments": 29000000,
+  "ebitda": -13598000,
+  "fcf": 23019000
+ },
+ "tranches": [
+  {
+   "tranche": "First Mithaq Term Loan",
+   "member": "plce:TermLoanMember / plce:FirstMithaqTermLoanMember",
+   "amount": 18400000.0,
+   "amount_concept": "LineOfCredit",
+   "maturity": "",
+   "fair_value": 12100000.0,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Canadian Credit Facility",
+   "member": "us-gaap:LineOfCreditMember / plce:ABLCreditFacilityMember / plce:CanadianCreditFacilityMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "capacity": 25000000.0,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "SLR Term Loan",
+   "member": "plce:SLRTermLoanMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "rate": 10.1,
+   "capacity": 100000000.0,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Second Mithaq Term Loan",
+   "member": "plce:SecondMithaqTermLoanMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "rate": 7.6,
+   "capacity": 90000000.0,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Second Mithaq Term Loan",
+   "member": "plce:TermLoanMember / plce:SecondMithaqTermLoanMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "fair_value": 87400000.0,
+   "capacity": 92700000.0,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Mithaq Credit Facility",
+   "member": "plce:MithaqCreditFacilityMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "rate": 12.6,
+   "capacity": 40000000.0,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Mithaq Credit Facility",
+   "member": "plce:TermLoanMember / plce:MithaqCreditFacilityMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "face_issued": 15000000.0,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Standby And Documentary Letters Of Credit",
+   "member": "us-gaap:LineOfCreditMember / plce:StandbyAndDocumentaryLettersOfCreditMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "capacity": 30000000.0,
+   "seniority": "Other debt",
+   "rank": 4
+  }
+ ],
+ "bs_date": "2026-08-01",
+ "diag": {
+  "LongTermDebt | RelatedPartyTransactionsByRelatedPartyAxis": 6,
+  "LineOfCreditFacilityMaximumBorrowingCapacity | DebtInstrumentAxis": 4,
+  "DebtInstrumentBasisSpreadOnVariableRate1 | DebtInstrumentAxis + VariableRateAxis": 4,
+  "DebtInstrumentBasisSpreadOnVariableRate1 | DebtInstrumentAxis + RangeAxis + VariableRateAxis": 4,
+  "ShortTermBorrowings | (no axis)": 3,
+  "DebtInstrumentBasisSpreadOnVariableRate1 | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis + RangeAxis + VariableRateAxis": 3,
+  "DebtInstrumentInterestRateStatedPercentage | DebtInstrumentAxis": 3,
+  "LineOfCredit | DebtInstrumentAxis + LongtermDebtTypeAxis": 3,
+  "GainsLossesOnExtinguishmentOfDebt | (no axis)": 2,
+  "ProceedsFromRelatedPartyDebt | (no axis)": 2,
+  "RepaymentsOfLongtermLoansFromVendors | RelatedPartyTransactionsByRelatedPartyAxis": 2,
+  "PaymentsOfDebtIssuanceCosts | (no axis)": 2,
+  "ProceedsFromShortTermDebt | (no axis)": 2,
+  "RepaymentsOfShortTermDebt | (no axis)": 2,
+  "DebtInstrumentBasisSpreadOnVariableRate1 | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis + VariableRateAxis": 2,
+  "DebtInstrumentBasisSpreadOnVariableRate1 | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis + RangeAxis": 2,
+  "LineOfCreditFacilityUnusedCapacityCommitmentFeePercentage | CreditFacilityAxis + DebtInstrumentAxis + RangeAxis": 2,
+  "LineOfCreditFacilityUnusedCapacityCommitmentFeePercentage | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis + RangeAxis": 2,
+  "LineOfCreditFacilityMaximumBorrowingCapacity | DebtInstrumentAxis + LongtermDebtTypeAxis": 2,
+  "DebtInstrumentFairValue | DebtInstrumentAxis + LongtermDebtTypeAxis": 2,
+  "LineOfCreditFacilityMaximumNetOfTheExcessAvailabilityThreshold | CreditFacilityAxis + DebtInstrumentAxis": 1,
+  "LineOfCreditFacilityMaximumBorrowingCapacity | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "LineOfCreditFacilityMaximumBorrowingCapacity | CreditFacilityAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentBasisSpreadOnVariableRate1 | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtCovenantMinimumAvailability | DebtInstrumentAxis": 1,
+  "RepaymentsOfLongTermDebt | DebtInstrumentAxis": 1,
+  "DebtInstrumentBasisSpreadOnVariableRate1 | DebtInstrumentAxis + LongtermDebtTypeAxis + VariableRateAxis": 1,
+  "LineOfCreditFacilityIncreaseDecreaseForPeriodNet | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "RepaymentsOfLongTermDebt | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentFaceAmount | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "LineOfCreditFacilityRemainingBorrowingCapacity | CreditFacilityAxis + DebtInstrumentAxis": 1,
+  "DebtInstrumentInterestRateEffectivePercentage | AccountsNotesLoansAndFinancingReceivableByReceivableTypeAxis": 1
+ },
+ "captable_source": "XBRL tags",
+ "parser": 5
+}

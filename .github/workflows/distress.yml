@@ -1,0 +1,74 @@
+# Weekly distressed-company watch (restructuring practice cases).
+# Every Monday, GitHub runs distress.py on a free computer and saves the digest to
+# data/distress/LATEST.md. Uses no Claude credits. You never need to edit this file;
+# to change WHAT it looks for, edit distress_signals.yaml.
+name: Weekly distressed company watch
+
+on:
+  schedule:
+    - cron: "30 11 * * 1"    # every Monday 11:30 UTC = 6:30 AM Michigan time (30 min after the alt-data run)
+  workflow_dispatch:          # "Run workflow" button on the Actions tab
+    inputs:
+      days:
+        description: "How many days back to search (blank = 8). Try 30 for a first run."
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: distress-watch
+  cancel-in-progress: false
+
+jobs:
+  distress:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Search SEC filings for distress signals
+        env:
+          ALTDATA_CONTACT: ${{ secrets.ALTDATA_CONTACT }}
+          DAYS: ${{ github.event.inputs.days }}
+        run: |
+          if [ -n "$DAYS" ]; then
+            python distress.py --days "$DAYS"
+          else
+            python distress.py
+          fi
+
+      - name: Show the report in the log
+        if: always()
+        run: |
+          cat data/distress/LATEST.md || true
+          
+
+      - name: Keep a copy of the report on the run page
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: distress-report
+          path: data/distress/
+
+      - name: Save the new data into the repo
+        if: always()
+        run: |
+          git config user.name "altdata-watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/distress
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "Weekly distress watch $(date -u +%Y-%m-%d)"
+            git pull --rebase    # in case the alt-data run pushed in the meantime
+            git push
+          fi

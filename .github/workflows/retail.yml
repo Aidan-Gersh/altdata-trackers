@@ -1,0 +1,66 @@
+# DAILY retail price + stock-out tracker (retail_watch.py). Brand store prices, markdowns and
+# sold-outs, plus Kroger and Best Buy once their free keys are added.
+# Free on GitHub's computers, no Claude credits, feeds the Monday digest email.
+# You never need to edit this file; to change WHAT it tracks, edit retail.yaml.
+name: Retail prices and stock-outs
+
+on:
+  schedule:
+    - cron: "40 11 * * *"    # every day 11:40 UTC = 6:40 AM Michigan time (before the Monday 14:00 digest)
+  workflow_dispatch:          # "Run workflow" button on the Actions tab
+  push:                       # test run when Claude changes this tool on a claude/ branch
+    branches: ["claude/**"]
+    paths:
+      - "retail_watch.py"
+      - "retail.yaml"
+      - ".github/workflows/retail.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: retail-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  track:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Run the tracker
+        env:
+          ALTDATA_CONTACT: ${{ secrets.ALTDATA_CONTACT }}
+          KROGER_CLIENT_ID: ${{ secrets.KROGER_CLIENT_ID }}
+          KROGER_CLIENT_SECRET: ${{ secrets.KROGER_CLIENT_SECRET }}
+          BESTBUY_API_KEY: ${{ secrets.BESTBUY_API_KEY }}
+        run: python retail_watch.py
+
+      - name: Keep a copy of the report on the run page
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: retail-report
+          path: data/retail_prices/
+
+      - name: Save the new data into the repo
+        if: always()
+        run: |
+          git config user.name "altdata-watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/retail_prices || true
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "Retail prices $(date -u +%Y-%m-%d)"
+            git pull --rebase
+            git push
+          fi

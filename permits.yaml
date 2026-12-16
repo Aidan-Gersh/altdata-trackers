@@ -1,0 +1,122 @@
+# =============================================================================
+# permits.yaml: what the PERMIT AND CONSTRUCTION RADAR (permits_watch.py) follows.
+# =============================================================================
+# Plain English: before a company opens a store, builds a plant or guts a building, it has to
+# file paperwork with the government. This tracker reads three free public sources every week:
+#
+#   1. TEXAS TABS registry (Texas Dept. of Licensing and Regulation). EVERY commercial building
+#      project in Texas costing $50,000+ must be registered, with project name, cost, type of
+#      work (new build vs remodel) and the planned start date, usually 3-9 months before
+#      construction starts. Texas is the #1 state for new stores, so for chains this is a
+#      statewide opening pipeline. Searched by project / facility name (and owner, if you ask).
+#   2. CITY AND COUNTY BUILDING PERMITS (Socrata open data): Chicago, New York, Los Angeles,
+#      San Francisco, Seattle, Austin, Dallas, Collin County TX, Montgomery County MD, New
+#      Orleans. A permit names the tenant in its
+#      description ("tenant build-out for Starbucks", "remove signage, vacant store").
+#   3. EPA facility registry (ECHO). Every site with an air, water or hazardous-waste permit
+#      (state permits flow into it). A NEW site under a company's name = a new plant or lab.
+#      EPA throttles shared GitHub computers, so this part is best-effort.
+#
+# Same format rules as watchlist.yaml: 2 spaces, never Tab. Delete any line you don't need.
+#
+# For each company:
+#   names:     words that appear in the project name / permit description, e.g. "Dutch Bros".
+#              Spaces and punctuation are ignored when matching, so "Boot Barn" also finds
+#              "BOOTBARN". Avoid short or common words (they match random projects).
+#   owner_names: (optional) also search Texas projects by OWNER name. Use for companies that
+#              own their sites (plants, yards). Each hit is checked on its detail page.
+#   addresses: (optional) street names of a known site, e.g. a plant you want to watch.
+#   epa_names: (optional) names to look up in the EPA facility registry.
+#   note:      (optional) why it's here; shows in the report.
+# =============================================================================
+
+lookback_years: 3          # how far back to pull history (for the year-ago comparison)
+big_project_usd: 10000000  # a single project at least this big gets called out as a headline
+pipeline_change_pct: 30    # +/- change in 13-week registrations vs a year ago that counts as a signal
+min_projects_for_signal: 6 # ignore % changes on tiny counts
+
+companies:
+
+  # ---- your watchlist (mostly asset-light, so few hits; kept so nothing is missed)
+  - ticker: 207940.KS
+    names: ["Samsung Biologics"]
+    addresses: ["BELWARD CAMPUS"]       # the Rockville, MD plant it bought from GSK (closed Mar 31 2026)
+    epa_names: ["SAMSUNG BIOLOGICS"]
+    note: "US plant in Rockville MD (ex-GSK Human Genome Sciences, 60,000 L). Build-out permits = how fast US capacity comes online."
+  - ticker: PODD
+    names: ["Insulet", "Omnipod"]
+    owner_names: ["INSULET"]
+    epa_names: ["INSULET"]
+    note: "Plants in Acton MA and Malaysia; a new US site would show here first."
+  - ticker: COCO
+    names: ["Vita Coco"]
+    epa_names: ["VITA COCO"]
+    note: "Asset-light (co-packers), so expect few permits; any warehouse or plant filing would be news."
+
+  # ---- store-growth stories (openings pipeline) from winning pitches and your own
+  - ticker: BROS
+    names: ["Dutch Bros"]
+    note: "WITG 2026 long. Texas is its fastest-growing state: registrations are the shop pipeline."
+  - ticker: BOOT
+    names: ["Boot Barn"]
+    note: "Your long. New store count is the thesis variable."
+  - ticker: CAVA
+    names: ["CAVA"]
+  - ticker: CMG
+    names: ["Chipotle"]
+  - ticker: WING
+    names: ["Wingstop"]
+  - ticker: SBUX
+    names: ["Starbucks"]
+    note: "Closing and remodeling stores in 2025-26 ('Back to Starbucks'): watch closures vs new builds."
+  - ticker: SIG
+    names: ["Kay Jewelers", "Zales", "Jared Jewelry", "Jared the Galleria", "Signet Jewelers"]
+    note: "WITG 2026 short. Store closures/remodels are the test of the turnaround."
+  - ticker: DRVN
+    names: ["Take 5 Oil", "Take 5 Car Wash"]
+    note: "UPenn long (DRVN). Take 5 unit growth drives the story."
+  - ticker: CPRT
+    names: ["Copart"]
+    owner_names: ["COPART"]
+    epa_names: ["COPART"]
+    note: "WITG 2026 short. Yard land and expansions are its biggest capex."
+  - ticker: ONON
+    names: ["On Running"]
+    note: "Your long. Own-retail stores are a margin lever."
+  - ticker: TSLA
+    names: ["Tesla"]
+    note: "City permits are mostly home solar + Powerwall installs: a free read on Tesla Energy residential demand. Texas projects = service centers, Superchargers, plant work."
+    owner_names: ["TESLA"]
+    epa_names: ["TESLA"]
+
+# Industry themes: capex waves you can read across many companies (searched in Texas and city data).
+themes:
+  data_center:
+    label: Data centers
+    names: ["data center", "datacenter"]
+    note: "AI capex: read-through for power, cooling, chips, REITs, utilities."
+  distribution:
+    label: Warehouses and distribution centers
+    names: ["distribution center", "fulfillment center"]
+    note: "E-commerce and retail supply-chain capex; a slowdown leads industrial REIT vacancy."
+  battery_solar:
+    label: Battery storage and solar
+    names: ["battery energy storage", "BESS", "solar farm"]
+    note: "Grid buildout; read-through for Tesla Energy, Fluence, inverters, utilities."
+
+# City and county permit feeds (all on Socrata, free, no key). To add one: find the city's
+# "building permits" dataset on its open-data site; the id is the xxxx-xxxx code in the URL.
+# date = the column with the issue date; desc = description column; cost = dollar value column;
+# match_fields = extra columns (owner / applicant names) searched for the company name.
+cities:
+  - {key: chicago, label: Chicago, domain: data.cityofchicago.org, id: ydr8-5enu, date: issue_date, desc: work_description, type: permit_type, cost: reported_cost, num: permit_, addr: [street_number, street_direction, street_name], match_fields: [contact_1_name, contact_2_name, contact_3_name]}
+  - {key: nyc, label: New York City, domain: data.cityofnewyork.us, id: rbx6-tga4, date: issued_date, desc: job_description, type: work_type, cost: estimated_job_costs, num: work_permit, addr: [house_no, street_name, borough], match_fields: [owner_business_name]}
+  - {key: la, label: Los Angeles, domain: data.lacity.org, id: pi9x-tg5x, date: issue_date, desc: work_desc, type: permit_type, cost: valuation, num: permit_nbr, addr: [primary_address]}
+  - {key: sf, label: San Francisco, domain: data.sfgov.org, id: i98e-djp9, date: filed_date, desc: description, type: permit_type_definition, cost: estimated_cost, num: permit_number, addr: [street_number, street_name, street_suffix]}
+  - {key: seattle, label: Seattle, domain: data.seattle.gov, id: 76t5-zqzr, date: applieddate, desc: description, type: permittypedesc, cost: estprojectcost, num: permitnum, addr: [originaladdress1]}
+  - {key: austin, label: Austin TX, domain: data.austintexas.gov, id: 3syk-w9eu, date: issue_date, desc: description, type: work_class, cost: total_job_valuation, num: permit_number, addr: [original_address1]}
+  - {key: dallas, label: Dallas TX, domain: www.dallasopendata.com, id: e7gq-4sah, date: issued_date, date_is_text: true, desc: work_description, type: permit_type, cost: value, num: permit_number, addr: [street_address]}
+  - {key: collin, label: "Collin County TX (Plano, Frisco, McKinney)", domain: data.texas.gov, id: 82ee-gbj5, date: permitissueddate, desc: permitcomments, type: permittypedescr, cost: permitvalue, num: permitnum, addr: [situsconcatshort], match_fields: [propownername, permitissuedto, permitbuildername]}
+  - {key: montgomery_md, label: Montgomery County MD, domain: data.montgomerycountymd.gov, id: i26v-w6bd, date: addeddate, desc: description, type: worktype, cost: declaredvaluation, num: permitno, addr: [stno, stname, suffix, city]}
+  - {key: montgomery_md_occupancy, label: Montgomery County MD (occupancy certificates), domain: data.montgomerycountymd.gov, id: 2fhm-xt6p, date: added_date, desc: description, type: work_type, num: permit_no, addr: [st_no, st_name, suffix, city]}
+  - {key: nola, label: New Orleans, domain: data.nola.gov, id: rcm3-fn58, date: filingdate, desc: description, type: type, cost: constrval, num: numstring, addr: [address], match_fields: [owner, projectname, applicant]}

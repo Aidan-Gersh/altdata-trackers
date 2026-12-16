@@ -1,0 +1,20 @@
+run_date,source,worked,failed,results,note
+2026-12-14,Bing,24,0,238,
+2026-12-14,DuckDuckGo,0,3,0,bot check page (blocked this week)
+2026-12-14,Mojeek,0,3,0,HTTP 403 on www.mojeek.com
+2026-12-14,Google News US,17,0,195,
+2026-12-14,Google News UK,17,0,201,
+2026-12-14,Google News Canada,17,0,208,
+2026-12-14,RSS feeds,1,0,20,
+2026-12-14,Linktrees,0,5,0,HTTP 406 on linktr.ee
+2026-12-14,Known competition pages,25,7,0,HTTP 406 on linktr.ee
+2026-12-15,Bing,24,0,240,
+2026-12-15,DuckDuckGo,17,4,170,bot check page (blocked this week)
+2026-12-15,Mojeek,0,3,0,HTTP 403 on www.mojeek.com
+2026-12-15,Google News US,17,0,133,
+2026-12-15,Google News UK,17,0,124,
+2026-12-15,Google News Canada,17,0,123,
+2026-12-15,RSS feeds,1,0,20,
+2026-12-15,Linktrees,14,0,196,
+2026-12-15,Opening new finds,24,4,0,HTTP 403 on valuationmasterclass.com
+2026-12-15,Known competition pages,27,5,0,HTTP 404 on www.harvardfac.org

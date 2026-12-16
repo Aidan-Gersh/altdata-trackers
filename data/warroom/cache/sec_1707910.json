@@ -1,0 +1,309 @@
+{
+ "events": [
+  {
+   "date": "2026-12-02",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1707910/000121390026126063/ea0314307-8k_reborn.htm"
+  },
+  {
+   "date": "2026-11-16",
+   "what": "Late quarterly report (NT 10-Q)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1707910/000121390026120286/ea0312389-nt10q_reborn.htm"
+  },
+  {
+   "date": "2026-10-22",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1707910/000121390026111434/ea0308554-8k_reborn.htm"
+  },
+  {
+   "date": "2026-09-22",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1707910/000121390026102200/ea0306128-8k_reborn.htm"
+  },
+  {
+   "date": "2026-09-10",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1707910/000121390026098812/ea0304925-8k_reborn.htm"
+  },
+  {
+   "date": "2026-09-02",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1707910/000121390026096775/ea0304356-8k_reborn.htm"
+  },
+  {
+   "date": "2026-08-14",
+   "what": "Late quarterly report (NT 10-Q)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1707910/000121390026089821/ea030220501-nt10q_reborn.htm"
+  },
+  {
+   "date": "2026-06-16",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1707910/000121390026069278/ea0294714-8ka1_reborn.htm"
+  },
+  {
+   "date": "2026-06-10",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1707910/000121390026066926/ea0294061-8k_reborn.htm"
+  },
+  {
+   "date": "2026-05-14",
+   "what": "Late quarterly report (NT 10-Q)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1707910/000121390026056523/ea0290922-nt10q_reborn.htm"
+  },
+  {
+   "date": "2026-04-01",
+   "what": "Late annual report (NT 10-K)",
+   "weight": 4,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1707910/000121390026038007/ea0283675-nt10k_reborn.htm"
+  },
+  {
+   "date": "2026-03-06",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1707910/000121390026024326/ea0280325-8k_reborn.htm"
+  },
+  {
+   "date": "2026-02-23",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1707910/000121390026019361/ea0277971-8k_reborn.htm"
+  },
+  {
+   "date": "2026-02-23",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1707910/000121390026019361/ea0277971-8k_reborn.htm"
+  },
+  {
+   "date": "2026-02-17",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1707910/000121390026017327/ea0276598-8k_reborn.htm"
+  },
+  {
+   "date": "2025-12-05",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1707910/000121390025118789/ea0268413-8k_reborn.htm"
+  },
+  {
+   "date": "2025-11-14",
+   "what": "Late quarterly report (NT 10-Q)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1707910/000121390025110918/ea0265811-nt10q_reborn.htm"
+  },
+  {
+   "date": "2025-10-31",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1707910/000121390025104707/ea0263326-8k_reborn.htm"
+  },
+  {
+   "date": "2025-10-07",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1707910/000121390025097074/ea0260502-8k_reborn.htm"
+  },
+  {
+   "date": "2025-07-21",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1707910/000121390025066121/ea0249664-8k_reborn.htm"
+  },
+  {
+   "date": "2025-06-04",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1707910/000121390025050972/ea0244503-8k_reborn.htm"
+  },
+  {
+   "date": "2025-05-16",
+   "what": "Late quarterly report (NT 10-Q)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1707910/000121390025044699/ea0242443-nt10q_reborn.htm"
+  },
+  {
+   "date": "2025-03-17",
+   "what": "Material contract terminated (8-K item 1.02)",
+   "weight": 2,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1707910/000121390025024562/ea0234486-8k_reborn.htm"
+  },
+  {
+   "date": "2025-02-11",
+   "what": "Material contract terminated (8-K item 1.02)",
+   "weight": 2,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1707910/000121390025012265/ea0230699-8k_reborn.htm"
+  }
+ ],
+ "profile": {
+  "name": "Reborn Coffee, Inc.",
+  "sic": "Retail-Eating  Places",
+  "tickers": [
+   "REBN"
+  ],
+  "exchanges": [
+   "Nasdaq"
+  ],
+  "state": "DE",
+  "fiscal_year_end": "1231"
+ },
+ "periodic": {
+  "form": "10-Q",
+  "filed": "2026-12-11",
+  "accession": "0001213900-26-128751",
+  "doc": "ea0311942-10q_reborn.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1707910/000121390026128751/ea0311942-10q_reborn.htm",
+  "period": "2026-09-30"
+ },
+ "totals": {
+  "revenue": 10417930,
+  "revenue_end": "2026-09-30",
+  "op_income": -5374192,
+  "op_income_end": "2026-09-30",
+  "da": 546555,
+  "da_end": "2026-09-30",
+  "interest": 129480,
+  "interest_end": "2023-12-31",
+  "cfo": -4785672,
+  "cfo_end": "2026-09-30",
+  "capex": 104501,
+  "capex_end": "2026-09-30",
+  "net_income": -9690911,
+  "net_income_end": "2026-09-30",
+  "impair_all": 1292754,
+  "impair_all_end": "2026-09-30",
+  "cash": 266382,
+  "cash_end": "2026-03-31",
+  "debt": 492392,
+  "debt_end": "2026-09-30",
+  "debt_c": 30060,
+  "debt_c_end": "2023-09-30",
+  "liabilities": 12193749,
+  "liabilities_end": "2026-09-30",
+  "assets": 9106702,
+  "assets_end": "2026-09-30",
+  "equity": -3421895,
+  "equity_end": "2025-09-30",
+  "shares": 8620122,
+  "impairments": 1292754,
+  "ebitda": -3534883,
+  "fcf": -4890173
+ },
+ "tranches": [
+  {
+   "tranche": "Other Loan Payable Member",
+   "member": "rebn:OtherLoanPayableMember",
+   "amount": 500000.0,
+   "amount_concept": "OtherLongTermDebt",
+   "maturity": "",
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "Emergency Injury Disaster Loan Member",
+   "member": "rebn:EmergencyInjuryDisasterLoanMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "face_issued": 500000.0,
+   "rate": 3.75,
+   "seniority": "Other debt",
+   "rank": 4
+  }
+ ],
+ "bs_date": "2026-09-30",
+ "diag": {
+  "OtherLoansPayable | AwardDateAxis + DebtInstrumentAxis": 6,
+  "AmortizationOfDebtDiscountPremium | (no axis)": 4,
+  "GainsLossesOnExtinguishmentOfDebt | (no axis)": 4,
+  "DebtInstrumentFaceAmount | AwardDateAxis + DebtInstrumentAxis": 4,
+  "LoanPayableToShareholdersNonCurrent | (no axis)": 3,
+  "InterestExpenseDebt | (no axis)": 3,
+  "LoanpayablepayrollprotectionprogramPPPNonCurrent | (no axis)": 2,
+  "RepaymentsOfOtherShortTermDebt | (no axis)": 2,
+  "RedemptionPremiumOnConvertibleDebt | (no axis)": 2,
+  "GainOrLossOnDebtExtinguishment | (no axis)": 2,
+  "LoanReceivablesFromRelatedParty | (no axis)": 2,
+  "ProceedsFromRepaymentsOfRelatedPartyDebt | (no axis)": 2,
+  "ProceedsFromConvertibleDebt | (no axis)": 2,
+  "SettlementOfDebt | (no axis)": 2,
+  "RepaymentOfLoanPayableEIDL | (no axis)": 2,
+  "RepaymentsOfConvertibleDebt | (no axis)": 2,
+  "RepaymentsOfRelatedPartyDebt | (no axis)": 2,
+  "OtherLoansPayable | AwardDateAxis": 2,
+  "LongTermLoansFromBank | (no axis)": 2,
+  "OtherLoansPayableLongTerm | DebtInstrumentAxis": 2,
+  "LoansPayableToBankCurrent | (no axis)": 2,
+  "OtherLoansPayableCurrent | (no axis)": 2,
+  "LoanPayableToRelatedParty | (no axis)": 2,
+  "DebtInstrumentUnamortizedDiscountCurrent | (no axis)": 2,
+  "ConvertibleDebtCurrent | (no axis)": 2,
+  "LoanPayableEmergencyInjuryDisasterLoanCurrent | (no axis)": 2,
+  "LoanPayablePayrollProtectionProgramCurrent | (no axis)": 2,
+  "LoanPayableEmergencyInjuryDisasterLoanNonCurrent | (no axis)": 2,
+  "InterestExpenseAmortizationOfDebtDiscount | (no axis)": 2,
+  "ProceedsFromLoanPayableToOthers | (no axis)": 2,
+  "ProceedsFromRepaymentsOfOtherDebt | (no axis)": 2,
+  "OtherLoansPayable | DebtInstrumentAxis": 2,
+  "OtherLoansPayableCurrent | DebtInstrumentAxis": 2,
+  "OtherLongTermDebt | DebtInstrumentAxis": 2,
+  "LoanPayableEmergencyInjuryDisasterLoanEIDLCurrent | DebtInstrumentAxis": 2,
+  "LoanPayableEmergencyInjuryDisasterLoanEIDLNonCurrent | DebtInstrumentAxis": 2,
+  "DebtInstrumentFairValue | AwardDateAxis + DebtInstrumentAxis": 2,
+  "DebtInstrumentFaceAmount | DebtInstrumentAxis": 2,
+  "DebtInstrumentInterestRateStatedPercentage | DebtInstrumentAxis": 2,
+  "DebtInstrumentPeriodicPayment | DebtInstrumentAxis": 2,
+  "LongTermLoansPayable | (no axis)": 1,
+  "DebtInstrumentUnamortizedDiscount | (no axis)": 1,
+  "ProceedsFromRelatedPartyDebt | (no axis)": 1,
+  "RepaymentOfDebtDiscount | (no axis)": 1,
+  "DebtInstrumentInterestRateDuringPeriod | AwardDateAxis": 1,
+  "DebtInstrumentAnnualPrincipalPayment | AwardDateAxis": 1,
+  "RepaymentsOfOtherLongTermDebt | AwardDateAxis": 1,
+  "DebtInstrumentCollateralAmount | AwardDateAxis": 1,
+  "DebtInstrumentAnnualPrincipalPayment | AwardDateAxis + DebtInstrumentAxis": 1,
+  "DebtInstrumentInterestRateStatedPercentage | AwardDateAxis + DebtInstrumentAxis": 1,
+  "DebtInstrumentInterestRateEffectivePercentage | DebtInstrumentAxis": 1,
+  "DebtInstrumentFaceAmount | (no axis)": 1,
+  "RepaymentsOfDebt | DebtInstrumentAxis": 1,
+  "DebtInstrumentPeriodicPaymentPrincipal | DebtInstrumentAxis": 1,
+  "GainsLossesOnExtinguishmentOfDebt | DebtInstrumentAxis": 1,
+  "InterestExpenseSubordinatedNotesAndDebentures | (no axis)": 1
+ },
+ "captable_source": "XBRL tags",
+ "parser": 5
+}

@@ -1,0 +1,329 @@
+{
+ "events": [
+  {
+   "date": "2026-11-16",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1632127/000095015726001261/form8-k.htm"
+  },
+  {
+   "date": "2026-10-30",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1632127/000095015726001140/form8-k.htm"
+  },
+  {
+   "date": "2026-10-02",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1632127/000095015726001058/form8-k.htm"
+  },
+  {
+   "date": "2026-08-14",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1632127/000095015726000891/form8-k.htm"
+  },
+  {
+   "date": "2026-04-23",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1632127/000163212726000018/cabo-20260420.htm"
+  },
+  {
+   "date": "2026-04-02",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1632127/000095015726000463/form8-k.htm"
+  },
+  {
+   "date": "2025-12-31",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1632127/000095015725001040/form8-k.htm"
+  },
+  {
+   "date": "2025-06-03",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1632127/000095015725000455/form8-k.htm"
+  },
+  {
+   "date": "2025-01-21",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1632127/000163212725000026/cabo-20250116.htm"
+  },
+  {
+   "date": "2025-01-03",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1632127/000163212725000004/cabo-20241015.htm"
+  }
+ ],
+ "profile": {
+  "name": "Cable One, Inc.",
+  "sic": "Cable & Other Pay Television Services",
+  "tickers": [
+   "CABO"
+  ],
+  "exchanges": [
+   "NYSE"
+  ],
+  "state": "DE",
+  "fiscal_year_end": "1231"
+ },
+ "periodic": {
+  "form": "10-Q",
+  "filed": "2026-11-05",
+  "accession": "0001632127-26-000038",
+  "doc": "cabo-20260930.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1632127/000163212726000038/cabo-20260930.htm",
+  "period": "2026-09-30"
+ },
+ "totals": {
+  "revenue": 1457564000,
+  "revenue_end": "2026-09-30",
+  "op_income": -645023000,
+  "op_income_end": "2026-09-30",
+  "da": 328905000,
+  "da_end": "2026-09-30",
+  "interest": 168709000,
+  "interest_end": "2024-03-31",
+  "cfo": 477247000,
+  "cfo_end": "2026-09-30",
+  "capex": 294320000,
+  "capex_end": "2026-09-30",
+  "net_income": -874830000,
+  "net_income_end": "2026-09-30",
+  "impair_all": 998071000,
+  "impair_all_end": "2026-09-30",
+  "impair_gw": 88783000,
+  "impair_gw_end": "2025-12-31",
+  "cash": 674751000,
+  "cash_end": "2026-09-30",
+  "debt": 3551085000,
+  "debt_end": "2026-09-30",
+  "debt_nc": 546538000,
+  "debt_nc_end": "2016-09-30",
+  "debt_c": 24892000,
+  "debt_c_end": "2019-03-31",
+  "liabilities": 4794432000,
+  "liabilities_end": "2026-09-30",
+  "assets": 4708110000,
+  "assets_end": "2026-09-30",
+  "equity": -86322000,
+  "equity_end": "2026-09-30",
+  "shares": 5680440,
+  "impairments": 998071000,
+  "ebitda": 681953000,
+  "fcf": 182927000
+ },
+ "tranches": [
+  {
+   "tranche": "Line of Credit / Revolving Credit Facility",
+   "member": "us-gaap:LineOfCreditMember / us-gaap:RevolvingCreditFacilityMember",
+   "amount": 1050000000.0,
+   "amount_concept": "LineOfCredit",
+   "maturity": "",
+   "rate": 6.7,
+   "capacity": 1250000000.0,
+   "available": 200000000.0,
+   "seniority": "Revolver / ABL",
+   "rank": 1
+  },
+  {
+   "tranche": "Secured Debt",
+   "member": "us-gaap:SecuredDebtMember",
+   "amount": 1653439000.0,
+   "amount_concept": "DebtInstrumentCarryingAmount",
+   "maturity": "",
+   "face_issued": 1825000000.0,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Term Loan B-3",
+   "member": "us-gaap:SecuredDebtMember / cabo:TermLoanB3Member",
+   "amount": 727927000.0,
+   "amount_concept": "DebtInstrumentCarryingAmount",
+   "maturity": "",
+   "face_issued": 775000000.0,
+   "eff_rate": 0.0625,
+   "spread": 2.25,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Term Loan B-4",
+   "member": "us-gaap:SecuredDebtMember / cabo:TermLoanB4Member",
+   "amount": 694262000.0,
+   "amount_concept": "DebtInstrumentCarryingAmount",
+   "maturity": "",
+   "face_issued": 800000000.0,
+   "rate": 2.0,
+   "eff_rate": 0.0602,
+   "spread": 2.0,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Term Loan B-2",
+   "member": "us-gaap:SecuredDebtMember / cabo:TermLoanB2Member",
+   "amount": 231250000.0,
+   "amount_concept": "DebtInstrumentCarryingAmount",
+   "maturity": "",
+   "face_issued": 250000000.0,
+   "eff_rate": 0.0625,
+   "spread": 2.25,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Term Loan B-2 and the Term Loan B-3",
+   "member": "us-gaap:SecuredDebtMember / cabo:TermLoanB2AndTheTermLoanB3Member",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "face_issued": 150000000.0,
+   "rate": 2.25,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Term Loan B-3, 1",
+   "member": "us-gaap:SecuredDebtMember / cabo:TermLoanB31Member",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "face_issued": 325000000.0,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Term Loan B-3, 2",
+   "member": "us-gaap:SecuredDebtMember / cabo:TermLoanB32Member",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "face_issued": 300000000.0,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Term Loan B-3, 3",
+   "member": "us-gaap:SecuredDebtMember / cabo:TermLoanB33Member",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "face_issued": 150000000.0,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Letter of Credit / MUFG Bank",
+   "member": "us-gaap:LetterOfCreditMember / cabo:MufgBankMember",
+   "amount": 8400000.0,
+   "amount_concept": "LineOfCredit",
+   "maturity": "",
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "Senior Notes",
+   "member": "us-gaap:SeniorNotesMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "face_issued": 650000000.0,
+   "rate": 4.0,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "Convertible Debt",
+   "member": "us-gaap:ConvertibleDebtMember / cabo:The2026NotesMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "face_issued": 575000000.0,
+   "rate": 0.0,
+   "seniority": "Convertible",
+   "rank": 5
+  },
+  {
+   "tranche": "Convertible Debt",
+   "member": "us-gaap:ConvertibleDebtMember / cabo:The2028NotesMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "face_issued": 345000000.0,
+   "rate": 1.125,
+   "seniority": "Convertible",
+   "rank": 5
+  }
+ ],
+ "bs_date": "2026-09-30",
+ "diag": {
+  "DebtInstrumentFaceAmount | DebtInstrumentAxis + LongtermDebtTypeAxis": 11,
+  "DebtInstrumentBasisSpreadOnVariableRate1 | DebtInstrumentAxis + LongtermDebtTypeAxis + VariableRateAxis": 6,
+  "DebtInstrumentInterestRateStatedPercentage | DebtInstrumentAxis + LongtermDebtTypeAxis": 5,
+  "DebtInstrumentBasisSpreadOnVariableRate1 | CreditFacilityAxis + LongtermDebtTypeAxis + RangeAxis + VariableRateAxis": 4,
+  "DebtInstrumentRedemptionPricePercentage | DebtInstrumentRedemptionPeriodAxis + LongtermDebtTypeAxis": 4,
+  "InterestExpenseDebt | (no axis)": 4,
+  "LongTermDebtAmortizationRate | DebtInstrumentAxis + LongtermDebtTypeAxis": 3,
+  "DebtInstrumentCarryingAmount | DebtInstrumentAxis + LongtermDebtTypeAxis": 3,
+  "LongTermDebt | DebtInstrumentAxis + LongtermDebtTypeAxis": 3,
+  "DebtInstrumentBasisSpreadOnVariableRate1 | DebtInstrumentAxis + LongtermDebtTypeAxis": 3,
+  "DebtInstrumentInterestRateEffectivePercentage | DebtInstrumentAxis + LongtermDebtTypeAxis": 3,
+  "LongTermDebtAndCapitalLeaseObligationsCurrent | (no axis)": 2,
+  "LongTermDebtAndCapitalLeaseObligations | (no axis)": 2,
+  "GainsLossesOnExtinguishmentOfDebt | (no axis)": 2,
+  "ProceedsFromIssuanceOfLongTermDebt | (no axis)": 2,
+  "PaymentsOfDebtIssuanceCosts | (no axis)": 2,
+  "RepaymentsOfLongTermDebt | (no axis)": 2,
+  "LongTermDebt | BusinessAcquisitionAxis + CreditFacilityAxis + DebtInstrumentAxis": 2,
+  "LineOfCreditFacilityUnusedCapacityCommitmentFeePercentage | CreditFacilityAxis + LongtermDebtTypeAxis + RangeAxis": 2,
+  "DebtInstrumentBasisSpreadOnVariableRate1 | DebtInstrumentAxis + LongtermDebtTypeAxis + RangeAxis + VariableRateAxis": 2,
+  "PaymentsOfDebtExtinguishmentCosts | DebtInstrumentAxis + LongtermDebtTypeAxis": 2,
+  "DebtInstrumentFaceAmount | LongtermDebtTypeAxis": 2,
+  "DebtInstrumentInterestRateStatedPercentage | LongtermDebtTypeAxis": 2,
+  "ExtinguishmentOfDebtAmount | LongtermDebtTypeAxis": 2,
+  "ProceedsFromIssuanceOfDebt | LegalEntityAxis": 1,
+  "LineOfCreditFacilityMaximumBorrowingCapacity | CreditFacilityAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentBasisSpreadOnVariableRate1 | CreditFacilityAxis + LongtermDebtTypeAxis + VariableRateAxis": 1,
+  "ExtinguishmentOfDebtAmount | DebtInstrumentAxis": 1,
+  "GainsLossesOnExtinguishmentOfDebt | DebtInstrumentAxis": 1,
+  "LineOfCredit | CreditFacilityAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentInterestRateStatedPercentage | CreditFacilityAxis + LongtermDebtTypeAxis": 1,
+  "LineOfCreditFacilityRemainingBorrowingCapacity | CreditFacilityAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentCarryingAmount | LongtermDebtTypeAxis": 1,
+  "LongTermDebt | LongtermDebtTypeAxis": 1,
+  "DebtInstrumentRedemptionPricePercentageOfPrincipalAmountRedeemed | DebtInstrumentRedemptionPeriodAxis + LongtermDebtTypeAxis": 1,
+  "PaymentsOfDebtExtinguishmentCosts | LongtermDebtTypeAxis": 1,
+  "GainsLossesOnExtinguishmentOfDebt | LongtermDebtTypeAxis": 1,
+  "DebtInstrumentConvertibleConversionRatio1 | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentConvertibleConversionPrice1 | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentRedemptionPricePercentage | DebtInstrumentAxis + DebtInstrumentRedemptionPeriodAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentConvertibleThresholdPercentageOfStockPriceTrigger | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentConvertibleThresholdTradingDays | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentConvertibleThresholdConsecutiveTradingDays1 | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentRedemptionPricePercentage | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentCovenantComplianceFaceAmountGuarantee | (no axis)": 1,
+  "LetterOfCreditMaximumBorrowingCapacity | LineOfCreditFacilityAxis": 1,
+  "LineOfCredit | CreditFacilityAxis + LineOfCreditFacilityAxis": 1,
+  "LineOfCreditFacilityInterestRateAtPeriodEnd | CreditFacilityAxis + LineOfCreditFacilityAxis": 1
+ },
+ "captable_source": "XBRL tags",
+ "parser": 5
+}

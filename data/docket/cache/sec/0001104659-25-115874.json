@@ -1,0 +1,17 @@
+{
+ "date": "2025-11-25",
+ "items": [
+  "1.01",
+  "2.03",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "FORM 8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1702780/000110465925115874/tm2532088d1_8k.htm",
+   "cleansing": false,
+   "sentences": []
+  }
+ ]
+}

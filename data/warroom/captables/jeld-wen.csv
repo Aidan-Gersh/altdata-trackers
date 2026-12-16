@@ -1,0 +1,6 @@
+tranche,amount,amount_concept,maturity,seniority,rank,price,cum_debt,turns,capacity,bonds_matched
+ABL Facility,115000000.0,debt table (HTML),,Revolver / ABL,1,,115000000.0,2.4,,
+ABL Facility,,,,Revolver / ABL,1,,115000000.0,2.4,500000000.0,
+Term Loan Facility due July 2028,372844000.0,debt table (HTML),2028,1st lien / secured,2,,487844000.0,10.0,,
+Senior Notes due December 2027,400000000.0,debt table (HTML),2027,Senior unsecured,4,96.25,887844000.0,18.3,,1.0
+Senior Notes due September 2032,350000000.0,debt table (HTML),2032,Senior unsecured,4,53.985,1237844000.0,25.5,,2.0

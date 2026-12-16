@@ -1,0 +1,205 @@
+# redflags.yaml: what the short-idea red-flag scanner (redflags.py) looks for.
+#
+# Every Monday, redflags.py checks three kinds of warning signs across every listed US company:
+#   1. EVENTS: things a company had to tell the SEC this week (auditor quit, CFO left, numbers
+#      restated, filing late, regulators asking questions). Found with SEC full-text search.
+#   2. ACCOUNTING: numbers that don't add up, from every company's latest 10-Q (receivables or
+#      inventory growing much faster than sales, profits that don't turn into cash).
+#   3. INSIDERS: executives selling a lot of their own stock (from OpenInsider, which reads
+#      the SEC's Form 4 filings).
+# A company that shows signs in two or three of these groups at once rises to the top.
+#
+# You can edit this file on github.com (pencil icon, then "Commit changes").
+#   query   : words to search for. "Text in double quotes" must appear exactly. Several quoted
+#             phrases in one query must ALL appear in the same document. A list of queries
+#             means "any of these".
+#   forms   : which SEC forms to search (8-K = news event, 10-Q = quarterly report, 10-K =
+#             annual report, NT 10-K / NT 10-Q = "we'll be late filing our report").
+#   items   : (optional, 8-Ks only) keep a hit only if the 8-K lists one of these item numbers.
+#             4.01 = auditor change, 4.02 = past numbers can't be trusted, 5.02 = an officer
+#             or director left or joined, 3.01 = the stock exchange sent a warning letter.
+#   confirm : (optional) after the search, the scanner READS each filing and looks for one
+#             sentence matching every pattern in this list (regular expressions, any case).
+#             That sentence is quoted in the report so you can judge it without clicking.
+#   exclude : (optional, with confirm) the sentence must NOT match any of these patterns.
+#   required: (with confirm) true = drop the filing if no such sentence is found (cuts false
+#             alarms, e.g. an 8-K where the CFO is named but someone else resigned).
+#             false = keep it anyway, just without a quote. Default true.
+#   weight  : how serious the sign is (bigger = more serious). A company's score is the sum of
+#             the weights of its different signs.
+#   meaning : the plain-English explanation printed in the report.
+
+settings:
+  days_back: 8               # events from the last 8 days (a little overlap is fine)
+  max_hits_per_signal: 400   # safety cap so one common phrase can't take forever
+  min_public_float: 200000000   # skip companies with < $200M public float (too small to
+                                # short in practice, and judges want liquid names). 0 = keep all.
+  top_n: 25                  # rows to show in each table of the report
+  max_reads_per_signal: 150  # most filings the scanner will open and read per sign each week
+
+# --- 1. Events from SEC filings -------------------------------------------------------------
+events:
+  - id: non_reliance
+    label: Restatement (past numbers can't be trusted)
+    query: ['"non-reliance"', '"should no longer be relied upon"']
+    forms: 8-K
+    items: ["4.02"]
+    confirm: ['(non-reliance|no longer be relied)']
+    required: false
+    weight: 10
+    meaning: The company told investors its past financial statements are wrong (8-K Item 4.02).
+      The single strongest accounting red flag. Read which periods and which line items
+      (revenue recognition and inventory are the classic ones) and whether the auditor or
+      management found it.
+
+  - id: auditor_resigned
+    label: Auditor resigned or wouldn't stay
+    query: ['"certifying accountant" resigned', '"certifying accountant" "declined to stand"', '"certifying accountant" resignation']
+    forms: 8-K
+    items: ["4.01"]
+    confirm: ['(resign|declin\w* to stand)', '(LLP|accountant|accounting firm|auditor)']
+    weight: 8
+    replaces: auditor_change   # don't also count the milder "changed auditor" sign
+    meaning: The audit firm quit (rather than being replaced by the company). Auditors rarely
+      walk away from paying clients unless they are worried. Read the letter from the old
+      auditor attached as Exhibit 16 and any "reportable events".
+
+  - id: auditor_change
+    label: Changed auditor
+    query: '"certifying accountant"'
+    forms: 8-K
+    items: ["4.01"]
+    confirm: ['(dismiss|engag|approv|appoint|resign|declin)', '(LLP|accountant|accounting firm|auditor)']
+    required: false
+    weight: 3
+    meaning: New audit firm (8-K Item 4.01). Often harmless (cost, merger), but a switch from a
+      Big 4 firm to a small one, or a change right before year-end, is worth a look.
+
+  - id: auditor_weakness
+    label: Auditor change mentions a material weakness
+    query: '"certifying accountant" "material weakness"'
+    forms: 8-K
+    items: ["4.01"]
+    confirm: ['material weakness']
+    required: false
+    weight: 4
+    meaning: The auditor-change filing mentions a material weakness (controls that could let
+      errors through) as a "reportable event".
+
+  - id: cfo_departure
+    label: CFO or chief accountant left
+    query: ['"Chief Financial Officer" resigned', '"Chief Financial Officer" resignation',
+            '"Chief Financial Officer" "step down"', '"Chief Financial Officer" terminated',
+            '"Chief Accounting Officer" resigned', '"Chief Accounting Officer" resignation']
+    forms: 8-K
+    items: ["5.02"]
+    confirm: ['(chief financial officer|chief accounting officer|principal financial officer|principal accounting officer|\bCFO\b)',
+              '(resign|step(ped|s|ping)? down|depart|terminat|separat|retire|will leave|cease)']
+    exclude: ['\b(19\d\d|200\d|201\d)\b',               # a new director's old career ("retired as CFO of GM in 2019")
+              '(Merger Agreement|Effective Time|merger)',   # everyone leaving because the company was bought
+              '(Award|severance|termination of employment|in the event)']   # contract terms, not news
+    weight: 5
+    meaning: The finance chief is leaving (8-K Item 5.02). Watch for "effective immediately",
+      no successor, no thank-you quote, or a departure right before earnings or an audit. A
+      few hits are other officers leaving with the CFO named as interim, so open the filing.
+
+  - id: late_filing
+    label: Filed late (NT 10-K / NT 10-Q)
+    forms: "NT 10-K,NT 10-Q"
+    confirm: ['(unable|could not|cannot|additional time|requires additional)']
+    exclude: ['(Rule 12b-25\(b\)|should be completed|Part III|Part IV|State below|reasonable detail)']   # the form's own instructions
+    required: false
+    weight: 4
+    meaning: The company couldn't file its quarterly or annual report on time. Read the
+      reason paragraph; "additional time to complete the review" of a specific item is far
+      worse than generic resource constraints.
+
+  - id: exchange_late_notice
+    label: Exchange warned about late filing
+    query: ['"5250(c)(1)"', '"802.01E"']
+    forms: 8-K
+    items: ["3.01"]
+    weight: 4
+    meaning: Nasdaq (rule 5250(c)(1)) or NYSE (802.01E) warned the company that it is late
+      with its report. Means the delay is real, not a one-day slip.
+
+  - id: internal_investigation
+    label: Internal or independent investigation
+    query: ['"Audit Committee" "internal investigation"', '"Audit Committee" "independent investigation"']
+    forms: "8-K,NT 10-K,NT 10-Q"   # not 10-Q/10-K: their risk factors mention investigations as boilerplate
+    confirm: ['investigation']
+    required: false
+    weight: 6
+    meaning: The board's audit committee is investigating something (often accounting or a
+      whistleblower claim). Outcomes range from nothing to restatements.
+
+  - id: wells_notice
+    label: SEC Wells notice
+    query: '"Wells notice"'
+    forms: "8-K,10-Q,10-K"
+    confirm: ['Wells notice']
+    required: false
+    weight: 6
+    meaning: SEC staff told the company (or an executive) they plan to recommend charges. Some
+      hits are old notices repeated in a 10-Q, so check the date in the text.
+
+  - id: subpoena
+    label: Subpoena from the SEC or DOJ
+    query: ['subpoena "Securities and Exchange Commission"', 'subpoena "Department of Justice"']
+    forms: 8-K          # 10-Qs repeat old subpoenas every quarter, so only new 8-K news counts
+    confirm: ['subpoena']
+    required: false
+    weight: 3
+    meaning: A regulator or prosecutor asked for documents. Many big companies always have
+      some; it matters most when new, or about accounting, sales practices or billing.
+
+  - id: short_report
+    label: Responded to a short-seller report
+    query: ['"short seller"', '"short report"']
+    forms: 8-K
+    confirm: ['short (seller|report)']
+    weight: 4
+    meaning: The company put out a statement about a short-seller report. Read the short
+      report itself (usually on the firm's website) and check which claims the company did
+      NOT deny.
+
+  - id: material_weakness
+    label: Material weakness in controls
+    query: '"material weakness"'
+    forms: "8-K,10-Q,10-K"
+    max_hits: 1000     # very common phrase, so allow more results
+    confirm: ['material weakness', '(were|was|are|is|remain) not effective']   # an actual weakness, not the
+                       # "if we ever find a material weakness..." risk-factor boilerplate
+    weight: 2
+    meaning: Management or the auditor says the company's internal controls could miss a
+      material error. Common at small companies; much more meaningful at a large one, or
+      together with other signs here.
+
+# --- 2. Accounting red flags from XBRL (every company's latest 10-Q) -------------------------
+accounting:
+  min_quarter_revenue: 25000000   # ignore companies with < $25M quarterly revenue
+  receivables:
+    weight: 3
+    min_gap_pct: 25      # receivables growth minus revenue growth, in percentage points
+    min_growth_pct: 20   # and receivables themselves grew at least this much year over year
+    min_days_increase_pct: 25   # and "days of sales" sitting in receivables rose 25%+ (stops
+                                # fast growers like NVIDIA tripping it on growth alone)
+  inventory:
+    weight: 3
+    min_gap_pct: 25
+    min_growth_pct: 20
+    min_days_increase_pct: 25
+  cash_conversion:
+    weight: 3
+    max_cfo_to_net_income: 0.25  # flag when operating cash flow < 25% of net income
+                                 # (banks and insurers are skipped: the test doesn't fit them)
+                                 # (negative operating cash flow with positive profit = worst)
+
+# --- 3. Insider selling (OpenInsider) --------------------------------------------------------
+insiders:
+  lookback_days: 14       # sales filed in the last 2 weeks
+  min_trade_usd: 100000   # ignore individual sales under $100K
+  min_total_usd: 1000000  # a company needs at least $1M of insider sales in total
+  min_insiders: 3         # "cluster" = at least 3 different insiders selling...
+  big_stake_cut_pct: 20   # ...OR a CEO/CFO selling at least 20% of what they own
+  weight: 2

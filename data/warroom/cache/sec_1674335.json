@@ -1,0 +1,215 @@
+{
+ "events": [
+  {
+   "date": "2026-12-01",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1674335/000167433526000146/jeld-20261201.htm"
+  },
+  {
+   "date": "2026-11-23",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1674335/000119312526472333/d168719d8k.htm"
+  },
+  {
+   "date": "2026-10-19",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1674335/000167433526000129/jeld-20261013.htm"
+  },
+  {
+   "date": "2026-09-29",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1674335/000167433526000126/jeld-20260929.htm"
+  },
+  {
+   "date": "2026-04-24",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1674335/000167433526000060/jeld-20260422.htm"
+  },
+  {
+   "date": "2026-01-05",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1674335/000167433526000003/jeld-20260105.htm"
+  },
+  {
+   "date": "2025-09-29",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1674335/000167433525000155/jeld-20250924.htm"
+  },
+  {
+   "date": "2025-04-25",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1674335/000167433525000085/jeld-20250424.htm"
+  },
+  {
+   "date": "2025-02-11",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1674335/000167433525000024/jeld-20250205.htm"
+  },
+  {
+   "date": "2025-01-10",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1674335/000167433525000003/jeld-20250103.htm"
+  }
+ ],
+ "profile": {
+  "name": "JELD-WEN Holding, Inc.",
+  "sic": "Millwood, Veneer, Plywood, & Structural Wood Members",
+  "tickers": [
+   "JELD"
+  ],
+  "exchanges": [
+   "NYSE"
+  ],
+  "state": "DE",
+  "fiscal_year_end": "1231"
+ },
+ "periodic": {
+  "form": "10-Q",
+  "filed": "2026-11-04",
+  "accession": "0001674335-26-000141",
+  "doc": "jeld-20260926.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1674335/000167433526000141/jeld-20260926.htm",
+  "period": "2026-09-26"
+ },
+ "totals": {
+  "revenue": 3200206000,
+  "revenue_end": "2026-09-26",
+  "op_income": -204744000,
+  "op_income_end": "2026-09-26",
+  "da": 115658000,
+  "da_end": "2026-09-26",
+  "interest": 66458000,
+  "interest_end": "2024-03-30",
+  "cfo": -39935000,
+  "cfo_end": "2026-09-26",
+  "capex": 81889000,
+  "capex_end": "2026-09-26",
+  "net_income": -270819000,
+  "net_income_end": "2026-09-26",
+  "impair_all": 4976000,
+  "impair_all_end": "2026-09-26",
+  "impair_gw": 137721000,
+  "impair_gw_end": "2026-09-26",
+  "impair_int": 0,
+  "impair_int_end": "2023-12-31",
+  "cash": 97026000,
+  "cash_end": "2026-09-26",
+  "debt": 0,
+  "debt_end": "2024-12-31",
+  "debt_nc": 1698868000,
+  "debt_nc_end": "2020-09-26",
+  "debt_c": 68485000,
+  "debt_c_end": "2020-09-26",
+  "liabilities": 2109993000,
+  "liabilities_end": "2026-09-26",
+  "assets": 2069801000,
+  "assets_end": "2026-09-26",
+  "equity": -40192000,
+  "equity_end": "2026-09-26",
+  "shares": 86774941,
+  "impairments": 137721000,
+  "ebitda": 48635000,
+  "fcf": -121824000
+ },
+ "tranches": [
+  {
+   "tranche": "ABL Facility",
+   "member": "",
+   "amount": 115000000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Revolver / ABL",
+   "rank": 1
+  },
+  {
+   "tranche": "Term Loan Facility due July 2028",
+   "member": "",
+   "amount": 372844000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2028",
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Senior Notes due December 2027",
+   "member": "",
+   "amount": 400000000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2027",
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "Senior Notes due September 2032",
+   "member": "",
+   "amount": 350000000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2032",
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "ABL Facility",
+   "member": "us-gaap:RevolvingCreditFacilityMember / jeld:ABLFacilityMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "capacity": 500000000.0,
+   "seniority": "Revolver / ABL",
+   "rank": 1
+  }
+ ],
+ "bs_date": "2026-09-26",
+ "diag": {
+  "GainsLossesOnExtinguishmentOfDebt | (no axis)": 6,
+  "DebtInstrumentFaceAmount | DebtInstrumentAxis + LongtermDebtTypeAxis": 4,
+  "DebtInstrumentBasisSpreadOnVariableRate1 | DebtInstrumentAxis + RangeAxis + VariableRateAxis": 4,
+  "LongTermDebtAndCapitalLeaseObligationsCurrent | (no axis)": 3,
+  "DebtInstrumentInterestRateStatedPercentage | DebtInstrumentAxis + LongtermDebtTypeAxis": 3,
+  "InterestAndDebtExpense | (no axis)": 3,
+  "LongTermDebtAndCapitalLeaseObligations | (no axis)": 2,
+  "GainLossOnExtinguishmentOfDebtNoncashPortion | (no axis)": 2,
+  "PaymentsForProceedsFromNotesReceivable | (no axis)": 2,
+  "ProceedsPaymentsLongTermDebt | (no axis)": 2,
+  "LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities | (no axis)": 1,
+  "DebtInstrumentDiscountRatePercent | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentInterestRateStatedPercentage | LongtermDebtTypeAxis": 1,
+  "LongTermDebt | LongtermDebtTypeAxis": 1,
+  "DebtInstrumentRedemptionAmountPreTaxLoss | LongtermDebtTypeAxis": 1,
+  "GainsLossesOnExtinguishmentOfDebt | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "UnamortizedDebtIssuanceExpense | DebtInstrumentAxis": 1,
+  "RepaymentsOfDebt | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "LongTermDebt | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "LineOfCreditFacilityCommitmentFeePercentage | CreditFacilityAxis + DebtInstrumentAxis": 1,
+  "LineOfCreditFacilityMaximumBorrowingCapacity | CreditFacilityAxis + DebtInstrumentAxis": 1,
+  "LongTermDebt | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "LineOfCreditFacilityRemainingBorrowingCapacity | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "CommitmentLetterPercentageOfDebtHeldByLender | DebtInstrumentAxis + LongtermDebtTypeAxis + SubsequentEventTypeAxis": 1,
+  "CommitmentLetterPercentageOfDebtHeldByLender | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis + SubsequentEventTypeAxis": 1,
+  "DebtInstrumentAnnualInterestRatePayableInCash | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis + SubsequentEventTypeAxis": 1,
+  "DebtInstrumentInterestRateStatedPercentage | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis + SubsequentEventTypeAxis": 1,
+  "DebtInstrumentAnnualInterestRatePayableThroughIncreaseInPrincipal | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis + SubsequentEventTypeAxis": 1
+ },
+ "captable_source": "debt table in the filing (HTML)",
+ "parser": 5
+}

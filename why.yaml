@@ -1,0 +1,2577 @@
+# =============================================================================
+# why.yaml: the "WHY IT MATTERS" explanations that why.py adds to the top of every report.
+# =============================================================================
+# For each tracker (the folder name under data/, plus "watchlist" = data/LATEST.md and
+# "language" = data/LANGUAGE_LATEST.md):
+#   about:     why this kind of data predicts anything at all (the mechanism)
+#   backtest:  (optional) the paper fund's signal name, to show whether it worked in the
+#              repo's own 2023-2026 test.  side: long / short (which way the signal points)
+#   signals:   a list. Each signal shows up in the box only when it appears in this week's report.
+#     title:   short name of the signal
+#     match:   how to spot it in the report:
+#                column: <table column> + contains: <text>  (or above: / below: a number)
+#                line: <pattern> (for bullet lines; (?P<n>...) captures a number to test
+#                      with above:/below:, (?P<who>...) captures a name). section: limits it
+#                      to one "##" part of the report. always: true = show every week.
+#     why:     the usual reasons it happens, most common first
+#     means:   what it implies for you (long / short / restructuring / interviews)
+#     check:   the one check that tells the reasons apart
+#     yours:   extra note when the signal is about one of your names (see theses below)
+#     priority: lower shows first (default 5). Each box shows at most max_items signals.
+# Text in {curly brackets} is filled in from the (?P<name>...) parts of a line pattern.
+# =============================================================================
+
+max_items: 6
+
+# Your live theses, so a signal on one of your names says what it does to YOUR argument.
+theses: {}   # your live theses are kept in the private repo
+trackers:
+
+  # ---------------------------------------------------------------- your watchlist alt data
+  watchlist:
+    about: >-
+      Alt data works when it measures the thing the next earnings report will measure, but
+      weeks earlier: app ratings and Reddit complaints lead churn, search interest leads new
+      starts, FDA complaints lead recalls and warning letters. A single week is noise; what
+      matters is a move that persists 3-4 weeks AND lines up with your thesis's key variable.
+    signals:
+      - title: Lots of one-star app reviews
+        match: {line: 'App reviews last 7 days: (?P<cnt>\d+), avg [\d.]+ stars, (?P<n>\d+)% one-star', above: 40}
+        priority: 1
+        what: "{cnt} new reviews this week, {n}% one-star."
+        why: >-
+          (1) people mostly review when angry, so one-star share runs high for every medical app;
+          (2) an app or firmware update broke something (check whether the reviews name the same bug);
+          (3) a real product problem (pod failures, adhesion, connectivity) that also shows up in
+          FDA complaints; (4) a small sample: under ~20 reviews a week, one bad day swings it.
+        means: >-
+          Only matters if it persists and names the same problem: that is early churn. One noisy
+          week with a handful of reviews means nothing.
+        check: >-
+          Read the newest reviews in data/PODD/ (what do they blame?), compare with last month's
+          one-star share, and look for the same complaint in the FDA device report counts.
+      - title: Reddit talk about switching
+        match: {line: "Reddit r/(?P<who>\\w+): (?P<posts>\\d+) posts.*'switch' (?P<n>\\d+)", above: 5}
+        priority: 2
+        what: "r/{who}: {n} posts mention switching out of {posts}."
+        why: >-
+          (1) a rival launch or insurance change pushes people to compare pumps; (2) a bad product
+          batch or update; (3) normal churn chatter (new users asking "should I switch?").
+        means: >-
+          Switching talk is the closest free read on share shifts, but direction matters: switching
+          TO Omnipod is bullish, switching AWAY is bearish. A count alone doesn't say which.
+        check: Open the posts and code each one "to" or "away from", the same way you coded exits for the pitch.
+      - title: Wikipedia interest jumped
+        match: {line: "Wikipedia '(?P<who>[^']+)': (?P<views>\\d{3,}[\\d,]*) views last 7 days \\((?P<n>[+-]?[\\d.]+)% vs prior week\\)", above: 40}
+        why: >-
+          (1) news (earnings, a recall, a lawsuit, an M&A rumor); (2) a viral post or TV mention;
+          (3) tiny base: a jump from 7 to 13 views is +86% and means nothing.
+        means: Attention spikes usually come AFTER news, so they confirm rather than predict. Ignore under ~200 weekly views.
+        check: Search the news for that week; if there was none, the spike is worth a look.
+      - title: FDA complaint counts moved a lot
+        match: {line: 'FDA device (?P<who>[A-Z0-9 ]+): (?P<cnt>[\d,]+) adverse-event reports in (?P<mon>[\d-]+) \((?P<n>[+-]?[\d.]+)% YoY\)', above: 25}
+        what: "{who}: {cnt} reports in {mon}, {n}% vs a year ago."
+        why: >-
+          (1) more devices in use (complaints grow with sales, so compare with revenue growth);
+          (2) a real quality problem; (3) the company batch-filed a backlog of reports in one month,
+          which looks like a spike but isn't; (4) a rule change in what must be reported.
+        means: Rising faster than sales for 2-3 months in a row is the forensic tell; one month is not.
+        check: data/device_complaints/LATEST.md compares complaint growth with sales growth and with rivals.
+      - title: FDA complaints fell sharply
+        match: {line: 'FDA device (?P<who>[A-Z0-9 ]+): (?P<cnt>[\d,]+) adverse-event reports in (?P<mon>[\d-]+) \((?P<n>[+-]?[\d.]+)% YoY\)', below: -40}
+        what: "{who}: {n}% vs a year ago."
+        why: >-
+          Usually the product is being phased out (users moving to the newer version), not getting
+          safer; also possible: reports for the month are still being filed (the latest month fills in late).
+        means: A falling count on an OLD product plus a rising count on the NEW one is simply a migration.
+        check: Check whether the newer product's count rose by a similar amount.
+      - title: Other companies' filings mention a phrase
+        match: {line: 'SEC mentions of "(?P<who>[^"]+)" by other filers: (?P<n>\d+) filings in last 30 days, (?P<new>\d+) not seen before', above: 5}
+        what: '"{who}": {n} filings in 30 days.'
+        why: >-
+          Other companies name a supplier, customer, partner or law when it affects them; a burst
+          usually means a new law (BIOSECURE), a new partnership, or a customer switching suppliers.
+        means: These are other companies telling you, in legally reviewed language, how something affects them.
+        check: Open the "not seen before" filings first; the context sentence says whether it's a win or a loss.
+      - title: Watchlist check failed
+        match: {line: ': FAILED this run'}
+        priority: 9
+        why: Usually the website blocked GitHub's shared computers (Workday, Google Trends) or a free API hit its limit; it's not a signal about the company.
+        means: That piece of the picture is missing this week; the rest still ran.
+        check: The run status line says which; jobs for PODD can be run from your Mac with python hiring_pricing.py.
+
+  device_complaints:
+    about: >-
+      The FDA's MAUDE database collects device problem reports from makers, hospitals and patients.
+      Makers must report within 30 days, so a quality problem shows up here months before a recall,
+      a warning letter or a churn number in a 10-Q. The tell is complaints growing FASTER than sales
+      and faster than rivals'.
+    signals:
+      - title: Complaints rising faster than rivals
+        match: {line: "(?P<who>[A-Z0-9.]+)'s complaints rose (?P<n>\\d+) points more than the typical rival"}
+        priority: 1
+        why: >-
+          (1) faster user growth (check revenue growth in the same table); (2) a product or batch
+          problem; (3) the company changed how it files (batching, new reporting rules).
+        means: 'If sales growth doesn''t explain it, this is an early quality warning: bad for a long, a lead for a short.'
+        check: Compare complaint growth with revenue growth in the table, then read the newest reports' text for one repeated failure.
+      - title: Complaints running well above normal
+        match: {line: "Latest full month \\((?P<mon>[A-Za-z]+ \\d{4})\\): (?P<cnt>[\\d,]+) reports vs a 12-month average of (?P<avg>[\\d,]+)"}
+        what: "{mon}: {cnt} reports vs a {avg} average."
+        why: Growth in users, a quality problem, or a batch of late reports landing in one month.
+        means: Watch for a second month; batch filing reverses, real problems don't.
+        check: The monthly.csv file has the full history.
+      - title: FDA data didn't load
+        match: {line: "openFDA's free keyless allowance"}
+        priority: 9
+        why: GitHub's shared computers use up openFDA's keyless allowance; nothing to do with the companies.
+        means: No complaint read this week.
+        check: Add the free OPENFDA_API_KEY secret (steps in DEVICE_COMPLAINTS.md).
+
+  korea_exports:
+    ticker: 207940.KS
+    about: >-
+      Samsung Biologics makes drugs for other companies in Korea and ships the bulk drug abroad, so
+      Korean customs data on bulk biologic exports is a monthly, near-real-time read on its revenue,
+      weeks before the company reports. Destination shifts show WHICH client is ramping or fading.
+    signals:
+      - title: Bulk (CDMO) exports growing much faster than finished doses
+        match: {line: 'Gap: (?P<n>[+-]?\d+) points, bulk', above: 30}
+        priority: 1
+        what: 'Over the last 3 months bulk beat finished doses by {n} points.'
+        why: >-
+          (1) a big client's product ramping at Samsung's plants (new contract batches shipped);
+          (2) lumpy timing: one huge shipment in a month; (3) biosimilar makers (Celltrion, Bioepis)
+          slowing, which shrinks finished doses rather than growing bulk.
+        means: Strong bulk growth means plants are busy now; it says nothing yet about Plant 5's NEW orders.
+        check: Look at the destination table; one country jumping from ~0% share is a single client ramp.
+      - title: One destination's share jumped
+        match: {column: share, grew_vs: share then, by: 8, who: destination}
+        priority: 3
+        why: Destination = where the client finishes or sells the drug. Switzerland usually means a Swiss big-pharma client; a new country usually means a new product launch.
+        means: A share shift is the most specific client clue you can get without the contract list.
+        check: Match the country to Samsung's disclosed contract wins (DART contract-win filings in data/LATEST.md).
+      - title: Data is old
+        match: {line: 'Latest month with data: (?P<mon>[A-Za-z]+ \d{4})'}
+        priority: 8
+        what: "Latest month: {mon}."
+        why: UN Comtrade publishes with a lag of months; Korea Customs is about 6 weeks fresher.
+        means: Use it to confirm a trend, not to time a quarter.
+        check: Add the free KOREA_CUSTOMS_API_KEY secret for fresher numbers.
+
+  freight:
+    about: >-
+      Trucking is the purest commodity cycle in the market: ~95% of carriers run 10 trucks or fewer,
+      so when rates fall below their cost (diesel, insurance, truck payments) they run out of cash,
+      their insurance lapses, and FMCSA pulls their authority within weeks. That makes the federal
+      registration file a near-real-time count of capacity leaving. When exits outrun new entrants
+      for a few quarters, spot rates turn up, then contract rates, then truckload carriers' earnings
+      (KNX, WERN, SNDR), usually 2-3 quarters after the exits start. Brokers (CHRW, RXO) get squeezed
+      early in an upturn because what they pay carriers rises before what shippers pay them. The
+      stocks usually move 6-9 months ahead of earnings, so the edge is when the data and the stocks disagree.
+    signals:
+      - title: Freight cycle score
+        match: {line: 'Cycle score: (?P<k>\d+) of (?P<n2>\d+) signals point to tightening\. Read: (?P<read>[A-Z]+)'}
+        priority: 1
+        what: '{k} of {n2} signals point to tightening capacity: {read}.'
+        why: >-
+          (1) carrier exits (insurance lapses, failed audits, English-proficiency and non-domiciled CDL
+          enforcement) removing trucks; (2) freight demand recovering (inventory restocking, tariff
+          pull-forward); (3) costs (diesel, insurance) pushing rates up even without more demand: this
+          one is NOT a healthy upturn, because carriers' margins don't widen.
+        means: >-
+          TIGHTENING favors asset-based truckload (KNX, WERN, SNDR) and hurts brokers' gross margin for a
+          quarter or two; LOOSE favors shippers (retailers, food and beverage, e.g. COCO's domestic
+          freight) and brokers. For restructuring: LOOSE + rising exits = small-fleet defaults and
+          equipment-lender stress (think Yellow 2023, the 2019 Celadon/New England Motor Freight wave).
+        check: >-
+          Split the rate gain into cost vs demand: if Cass implied rates rise but Cass shipments and ATA
+          tonnage are flat, it's cost push (diesel), not a demand recovery.
+      - title: Stocks disagree with the freight data
+        match: {line: 'Stocks vs data mismatch: (?P<what>.+)'}
+        priority: 1
+        what: '{what}'
+        why: >-
+          (1) the market is looking 6-9 months ahead (normal at turning points); (2) the stocks are
+          trading on something else (an acquisition, a buyback, AI/automation hype, rate cuts);
+          (3) the data is temporarily distorted (FMCSA's May 2026 system switch, enforcement blitzes).
+        means: >-
+          This is where a pitch lives. Data tightening while TL stocks lag = a long setup on the best
+          balance sheet in truckload. Stocks up while the data stays loose = a short setup on the most
+          expensive name, especially one whose guidance assumes a 2H rate recovery.
+        check: Read the latest truckload earnings calls (data/calls/) for what management says about spot vs contract rates and capacity.
+      - title: Trucking fleet shrinking
+        match: {line: 'Net change in for-hire carriers, last 13 weeks: (?P<n>[+-][\d,]+)', below: -1000}
+        priority: 2
+        what: 'Net {n} for-hire carrier authorities in 13 weeks (new minus ended).'
+        why: >-
+          (1) small carriers losing money at today's rates and letting insurance lapse; (2) FMCSA
+          enforcement (failed new-entrant audits, English proficiency, non-domiciled CDLs) removing
+          carriers that would otherwise keep running; (3) record-keeping: the May 2026 Motus switch
+          and clean-ups of dormant authorities can inflate "ended" counts.
+        means: Capacity leaving is the first domino of a freight upturn; good for truckload carriers' pricing 2-3 quarters out.
+        check: Look at whether exits are concentrated in insurance cancellations (economic distress) or shut-down orders (enforcement); the week-by-week table shows both.
+      - title: FMCSA shut-downs jumping
+        match: {line: 'FMCSA shut-down orders \(all reasons\): .*last 13 weeks: (?P<n>[+-]\d+)%', above: 20}
+        what: 'FMCSA shut-down orders {n}% (last 13 weeks vs a year ago).'
+        why: >-
+          (1) a policy push (2025-26: English proficiency, non-domiciled CDLs, chameleon-carrier and
+          broker-fraud crackdowns); (2) a wave of new entrants from the 2021-22 boom failing audits;
+          (3) more carriers too broke to pay fines.
+        means: Enforcement-driven capacity removal tightens the market without a demand recovery, so rates can rise while volumes stay flat. Helps large compliant fleets (they win the freight), hurts small-carrier-dependent brokers.
+        check: The "of which" lines split audits, unfit orders and unpaid fines.
+      - title: Carrier's trucks inspected much more or less
+        match: {line: 'Carrier activity: (?P<who>[A-Z]+) trucks inspected (?P<n>[+-]\d+)%'}
+        what: '{who}: trucks inspected {n}% vs a year ago (13 weeks).'
+        why: >-
+          (1) the fleet grew or shrank (acquisition, truck sales, idled tractors); (2) trucks are
+          running more or fewer miles per week (freight demand, network changes); (3) mix moved toward
+          lanes or states that inspect more (Texas, California, border zones) or toward dedicated
+          short-haul routes that pass fewer scales.
+        means: A carrier inspected much less while guiding to flat miles is a question for the next call; inspected much more with no fleet growth = higher utilization (bullish for that quarter's revenue per truck).
+        check: Compare with the carrier's reported tractor count and miles per tractor in its last 10-Q, and the registered trucks column.
+      - title: Maintenance slipping at a carrier
+        match: {line: 'Maintenance warning: (?P<who>[A-Z]+) vehicle out-of-service rate (?P<n>[\d.]+)'}
+        what: '{who}: {n} vehicle out-of-service orders per 100 inspections, up from a year ago.'
+        why: >-
+          (1) deferred maintenance to save cash (a classic distress tell for a cash-strapped fleet);
+          (2) an older fleet because capex was cut and trucks are kept longer;
+          (3) an acquired fleet in worse shape; (4) small samples: under ~500 inspections a quarter,
+          a few bad weeks move the rate.
+        means: Rising out-of-service rates plus falling capex is a short or credit-stress lead; also a safety-score (CSA) risk that can cost customers and raise insurance premiums.
+        check: Compare capex and average tractor age in the 10-K with the prior year; check the carrier's CSA scores on FMCSA SMS.
+      - title: A public carrier changed its registered fleet
+        match: {line: 'Fleet filing change: (?P<who>.+?) now reports'}
+        what: '{who} updated its FMCSA fleet filing.'
+        why: (1) real fleet growth or shrinkage; (2) moving trucks between subsidiaries' DOT numbers after a merger; (3) a long-overdue biennial update catching up.
+        means: Fleet counts filed with the government are independent of the company's investor slides; a gap between the two is worth a question.
+        check: Compare with the tractor count in the latest 10-Q.
+      - title: Diesel up sharply
+        match: {line: 'Diesel: (?P<n>[+-][\d.]+)% vs a year ago', above: 15}
+        what: 'Diesel {n}% vs a year ago.'
+        why: (1) crude prices (Middle East supply, OPEC); (2) refinery outages and low distillate inventories; (3) seasonal heating-oil demand in winter.
+        means: Carriers recover most diesel through fuel surcharges with a lag of weeks, so the hit is temporary for them; shippers (and their gross margins) pay it. Watch freight-heavy consumer names.
+        check: Compare Cass implied rates ex-fuel with the truckload PPI; if rates only rose with diesel, it's surcharge, not pricing power.
+  customs:
+    ticker: COCO
+    about: >-
+      Coconut water is all imported, so US customs data is the whole category's supply and cost
+      bill, monthly, weeks before Vita Coco reports. Per-liter value = what packers charge (coconut
+      prices, El Nino), per-liter import charges = ocean freight, per-liter duty = tariffs. Those
+      three are most of the swing in Vita Coco's gross margin.
+    signals:
+      - title: Ocean freight per liter up sharply
+        match: {line: 'Freight \+ insurance per \w+: (?P<n>[+-]?\d+)%', above: 40}
+        priority: 1
+        what: 'Freight + insurance per liter is {n}% vs a year ago (last 3 months).'
+        why: >-
+          (1) spot container rates up (Hormuz/Red Sea disruption, Lunar New Year squeeze);
+          (2) importers forced onto spot when contract space runs out (Vita Coco said it used
+          spot containers in Q3 2026); (3) a mix shift to farther origins (Brazil, Thailand).
+        means: Freight lands in gross margin within about a quarter. Rising freight per liter means margin pressure unless price increases stick.
+        check: Compare with Xeneta/Drewry Far East to US spot; if customs freight lags spot, contracts are still cushioning importers.
+      - title: Product cost per liter rising (coconut inflation)
+        match: {line: 'Product cost per \w+ \(value paid to sellers\): (?P<n>[+-]?\d+)%', above: 10}
+        priority: 2
+        what: 'Price paid to foreign packers per liter is {n}% vs a year ago.'
+        why: >-
+          (1) coconut shortages after drought (El Nino cuts yields with a 6-12+ month lag);
+          (2) packers passing on packaging, energy or labor costs; (3) mix shift to pricier organic
+          or premium (e.g. Thai Nam Hom) product; (4) currency (strong baht or peso).
+        means: Vita Coco buys from these packers, so this is its cost of goods before freight.
+        check: Look at the country table. A rise only in one country is that country's crop or currency; a rise everywhere is the category.
+      - title: Category import volume falling
+        match: {line: 'Volume, last 3 months vs same 3 a year ago: (?P<n>[+-]?\d+)%', below: 0}
+        priority: 3
+        what: 'US coconut water imports are {n}% vs a year ago (liters, last 3 months).'
+        why: (1) supply constraints at packers or shipping; (2) inventory destocking by importers; (3) real demand slowdown.
+        means: Volume down while scan data is strong = supply problem (lost sales, share risk); volume down with weak scan data = demand.
+        check: Compare with Vita Coco's case-equivalent volume and management's scan-data comments.
+      - title: A supplier country losing share
+        match: {column: share then, grew_vs: share, by: 8, who: Country}
+        priority: 4
+        why: A crop failure, a packer's capacity problem, tariffs on that origin, or importers moving sourcing.
+        means: Vita Coco sources from 16 factories in six countries; a big origin losing share can mean shortages or switching costs.
+        check: Match against news on that country's coconut harvest and Vita Coco's supplier concentration (Supplier A = 19% of purchases).
+      - title: Data is old
+        match: {line: 'Latest month with data: (?P<mon>[A-Za-z]+ \d{4})'}
+        priority: 8
+        what: "Latest month: {mon}."
+        why: Census publishes about 5-6 weeks after a month ends.
+        means: Good for trends and the quarter that just ended, not for this week.
+        check: If this stops moving forward, check the CENSUS_API_KEY secret.
+
+  gov_health:
+    about: >-
+      Medicare and Medicaid are the biggest single payers for most US drugs and diabetes devices,
+      and the government publishes what it paid, drug by drug, months before a 10-K breaks it out.
+      Claims = prescriptions (volume); spend per claim = gross price; Open Payments = how hard the
+      company is selling to doctors. Numbers are gross (before rebates), so they read volume and
+      list price, not reported revenue.
+    signals:
+      - title: Launch ramp in Medicare
+        match: {line: 'Launch ramp: (?P<drug>.+?) \((?P<who>[A-Z0-9.]+)\) Medicare Part \w spend (?P<n>[+-]?\d+)%'}
+        priority: 1
+        what: "{drug} ({who}): Medicare spend {n}% vs a year ago."
+        why: >-
+          (1) a new launch or new indication being picked up (claims grow with spend);
+          (2) a list-price increase (spend grows, claims flat); (3) a competitor's shortage or
+          recall pushing patients over; (4) a small base, so % looks huge.
+        means: >-
+          Claims growth is the real read on demand. Medicare is often 30-60% of a drug's US volume,
+          so a ramp here usually shows up in the next 1-2 quarters of US sales; check whether the
+          Street's model already has it.
+        check: Compare claims growth with spend growth in the movers table; then compare with the company's last reported US sales for the drug.
+      - title: Drug falling off in Medicare
+        match: {line: 'Falling off: (?P<drug>.+?) \((?P<who>[A-Z0-9.]+)\) Medicare Part \w spend (?P<n>[+-]?\d+)%'}
+        priority: 2
+        what: "{drug} ({who}): Medicare spend {n}% vs a year ago."
+        why: >-
+          (1) generic or biosimilar entry (claims move to the copy); (2) a negotiated (IRA) price
+          starting, which cuts spend while claims hold; (3) losing share to a newer drug; (4) a
+          formulary exclusion at a big Part D plan.
+        means: >-
+          If claims are flat but spend fell, it is price (IRA or rebates), and the hit to the
+          company's revenue is already locked in for that drug. If claims fell, it is share loss:
+          check who is gaining.
+        check: Look at the claims change next to it, and whether the drug is in the IRA table.
+      - title: Price squeeze (spend per claim falling)
+        match: {line: 'Price squeeze: (?P<drug>.+?) \((?P<who>[A-Z0-9.]+)\) Medicare spend per claim (?P<n>[+-]?\d+)%'}
+        priority: 2
+        what: "{drug} ({who}): spend per prescription {n}%."
+        why: >-
+          (1) negotiated Medicare price kicked in (2026 drugs: Eliquis, Jardiance, Xarelto,
+          Januvia, Farxiga, Entresto, Enbrel, Imbruvica, Stelara, NovoLog); (2) list-price cut
+          (some companies cut list to escape the Medicaid rebate cap); (3) mix shift to smaller
+          packs or doses.
+        means: A per-claim drop with steady volume is a margin and revenue hit the company cannot sell its way out of. Good evidence for a short or for a lower estimate.
+        check: Read the company's latest 10-Q for the drug's US price/volume split and any comment on Medicare price.
+      - title: Big IRA price-negotiation exposure
+        match: {line: 'IRA exposure: (?P<who>[A-Z0-9.]+) has (?P<n>\d+)% of its'}
+        priority: 3
+        what: "{who}: {n}% of its Medicare drug spend is in drugs picked for negotiation."
+        why: CMS picks the drugs with the most Medicare spend that have been on the market 7+ years (11 for biologics) without a generic.
+        means: >-
+          Medicare often pays for 30-50% of these drugs' US sales; negotiated prices are 20-60% lower.
+          Exposure above ~20% is a known, dated revenue cliff: is it in consensus estimates for the
+          year the price starts?
+        check: Compare the price-start year in the table with sell-side estimates for that year (sell-side-note-decoder skill).
+      - title: Medicaid volume shift
+        match: {line: 'Medicaid volume: (?P<drug>.+?) \((?P<who>[A-Z0-9.]+)\) units (?P<n>[+-]?\d+)%'}
+        priority: 3
+        what: "{drug} ({who}): Medicaid units {n}% vs a year ago."
+        why: >-
+          (1) real demand change in low-income patients; (2) state formulary or prior-authorization
+          change; (3) Medicaid redeterminations moving people off the rolls (2023-25); (4) data
+          catch-up: states file late and CMS revises.
+        means: Medicaid is about 2 quarters behind but covers ~80m people; a move here that matches Medicare is a real demand change.
+        check: Re-check next quarter (states revise), and see whether the same drug moved in Medicare.
+      - title: Doctor payments jumped or dropped
+        match: {line: 'Doctor payments: (?P<who>[A-Z0-9.]+) paid doctors (?P<n>[+-]?\d+)%'}
+        priority: 4
+        what: "{who}: payments to doctors {n}% vs the year before."
+        why: >-
+          (1) a launch: speaker programs and consulting spike in the first 1-2 years; (2) a
+          pullback after a drug lost exclusivity or a cost-cutting program; (3) M&A: payments move
+          to the buyer's name; (4) compliance trouble (settlements make companies cut speaker
+          programs).
+        means: Sales effort leads prescriptions. A big jump without a launch can mean a struggling product being pushed.
+        check: Look at the company's Open Payments page for which drugs the payments name.
+      - title: Biosimilar gaining share
+        match: {line: 'Biosimilar share: (?P<drug>.+?) \((?P<who>[A-Z0-9.]+)\) is (?P<n>\d+)%'}
+        priority: 4
+        what: "{drug} ({who}) is {n}% of Medicare spend on its molecule."
+        why: Big pharmacy benefit managers moving their formularies to private-label or partner biosimilars, plus Medicare plans favoring cheaper versions.
+        means: For Samsung Biologics this is the Bioepis side (biosimilars sold by Organon/Sandoz), not the CDMO plants.
+      - title: Freshness
+        match: {line: 'Freshest Medicare data: (?P<p>.+)'}
+        priority: 8
+        what: "Medicare data runs through {p}."
+        why: CMS publishes quarterly Medicare data about 6 months late, annual data about 17 months late, and Medicaid about 2 quarters late.
+        means: Use it to check a thesis about the last two quarters, not to trade this week's earnings.
+        check: The report updates itself when CMS posts a new release.
+  permits:
+    about: >-
+      Stores, plants and data centers need paperwork before a shovel moves: Texas registers every
+      commercial project over $50K (cost, new build vs remodel, planned start) usually 3-9 months
+      before construction, and city permits name the tenant months before the doors open. So the
+      count of filings is a read on unit growth two to three quarters ahead of the reported store
+      count, and a cluster of demolition or "vacant" permits is an early read on closures. One state
+      and a dozen cities are a sample, not the whole company: use the trend, not the level.
+    signals:
+      - title: Texas opening pipeline accelerating
+        match: {line: 'Pipeline up: (?P<who>\S+) registered (?P<now>\d+) Texas projects in the last 13 weeks vs (?P<then>\d+) a year earlier \((?P<n>[+-]\d+)%\)'}
+        priority: 1
+        what: "{who}: {now} Texas registrations in 13 weeks vs {then} a year earlier ({n}%)."
+        why: >-
+          (1) a real step-up in new units (more openings in 2-3 quarters); (2) the company is entering
+          or concentrating in Texas, so Texas grows faster than the whole system; (3) remodels or
+          relocations of old units counted as projects (check the new-build column); (4) a change in
+          who files (franchisee names vs brand name).
+        means: >-
+          Long: if new builds are up and Texas is a big share of openings, the Street's unit-growth
+          estimate is probably too low for next year. Short: a surge into one state can mean
+          cannibalization or chasing growth with weaker sites; pair with sales per unit.
+        check: >-
+          Compare the new-build count with management's opening guidance and the share of openings in
+          Texas (10-K store list); open 3-4 projects to confirm they are new units, not remodels.
+      - title: Texas opening pipeline slowing
+        match: {line: 'Pipeline down: (?P<who>\S+) registered (?P<now>\d+) Texas projects in the last 13 weeks vs (?P<then>\d+) a year earlier \((?P<n>[+-]\d+)%\)'}
+        priority: 1
+        what: "{who}: {now} Texas registrations in 13 weeks vs {then} a year earlier ({n}%)."
+        why: >-
+          (1) the company is slowing openings (capex cut, weaker new-unit returns, financing); (2) it
+          is shifting growth to other states; (3) a timing gap: registrations come in batches, so one
+          quarter can be lumpy; (4) franchisees or developers filing under their own names.
+        means: >-
+          Short: fewer openings 2-3 quarters out puts next year's unit-growth estimate at risk, often
+          before management cuts guidance. Long: a deliberate slowdown can raise free cash flow.
+        check: Look at the quarterly table for a trend over 3+ quarters, and check for new states in the latest 10-Q or call.
+      - title: Big new project
+        match: {line: 'Big project: (?P<who>.+?) (?P<usd>\$[\d.]+[MB]) "(?P<what>[^"]*)" in (?P<where>[^(]+)'}
+        priority: 2
+        what: '{who}: {usd} "{what}" in {where}.'
+        why: >-
+          (1) a new plant, distribution center, data center or flagship the company has not talked
+          about yet; (2) a landlord or developer project the company is only a tenant in; (3) a
+          capacity bet ahead of demand (that was the Samsung Biologics Plant 5 story).
+        means: >-
+          A big capex commitment is the company's own forecast of demand. Unannounced = possible
+          upside to capacity or guidance (long); built ahead of orders = utilization and margin
+          risk (short). For themes like data centers it's a read-through for suppliers and power.
+        check: Open the filing for owner, tenant and scope; search the company's last call and 10-Q for the city.
+      - title: A cluster of closure or demolition permits
+        match: {line: 'Closures or demolitions: (?P<who>\S+) has (?P<n>\d+) permits'}
+        priority: 2
+        what: "{who}: {n} permits in 90 days read like closures or demolitions."
+        why: >-
+          (1) store closures or a footprint cut (often announced later, with a charge); (2) remodels
+          that start with interior demolition (not closures at all); (3) relocations: close one,
+          open nearby; (4) landlords re-tenanting a former store.
+        means: >-
+          Short: a closure program not yet in guidance means restructuring charges and lost sales.
+          Long: closing weak units can lift margins. Either way it's evidence of a footprint change.
+        check: Open each permit; "vacant" or "remove signage" means closed, "interior demo for remodel" means a refresh.
+      - title: Capex theme moving
+        match: {line: 'Theme: (?P<who>[^:]+): (?P<now>\d+) Texas projects registered in the last 13 weeks vs (?P<then>\d+) a year earlier \((?P<n>[+-]\d+)%\)'}
+        priority: 3
+        what: "{who}: {now} Texas projects in 13 weeks vs {then} a year earlier ({n}%)."
+        why: >-
+          (1) a real change in that capex cycle (AI data centers, warehouses, grid storage); (2) one
+          or two giant projects swinging the dollar total; (3) projects moving to other states.
+        means: Read-through for suppliers (power, cooling, steel, electrical contractors), landlords and utilities.
+        check: Look at the biggest project in the theme table; dollars swing on one or two giant projects, so trust the count more than the dollar total.
+      - title: New EPA-registered site
+        match: {line: 'New EPA-registered site: (?P<who>\S+) "(?P<what>[^"]*)" in (?P<where>[^(]+)'}
+        priority: 2
+        what: '{who}: "{what}" in {where}.'
+        why: >-
+          (1) a new plant, lab or warehouse that needs an air, water or hazardous-waste permit;
+          (2) an acquired site re-registered under the company's name; (3) a duplicate record.
+        means: New industrial capacity or a footprint change, often before the company describes it.
+        check: Look the address up on a map and in the company's 10-K properties list.
+      - title: Activity at a watched site
+        match: {line: 'Watched site: (?P<who>\S+) has (?P<n>\d+) permits at (?P<what>.+?) in the last 90 days'}
+        priority: 2
+        what: "{who}: {n} permits at {what} in 90 days."
+        why: (1) build-out or expansion of the plant; (2) routine maintenance (roofing, HVAC); (3) tenant changes on a shared campus.
+        means: Spending at a known plant shows whether capacity is being added and how fast.
+        check: Read the permit descriptions and declared values; big dollars + process words (clean room, suite, bioreactor) = expansion.
+  satship:
+    about: >-
+      Ships and satellites measure physical activity directly, before any company reports it.
+      Fewer ships through a chokepoint means longer routes and higher freight bills about 1-3 months
+      later; fewer tonnes leaving an origin port means less product shipped; new roofs or cleared land
+      at a plant means capacity is being built; browner crop land means a smaller harvest 6-12 months
+      out. One week is noise: trust a move that persists 3-4 weeks and lines up with another tracker
+      (US customs, Korea exports, company guidance).
+    signals:
+      - title: A shipping chokepoint is disrupted
+        ticker: COCO
+        match: {line: 'Chokepoint alert: (?P<who>.+?) transits (?P<n>[+-]?\d+)% vs a year ago', below: 0}
+        priority: 1
+        what: '{who} transits are {n}% vs a year ago.'
+        why: >-
+          (1) security (Houthi attacks on Bab el-Mandeb / Red Sea, Iran tension at Hormuz) sending ships
+          around Africa; (2) low water at the Panama Canal limiting slots (drought, El Nino);
+          (3) weaker trade on that lane (tariffs, demand); (4) a one-off: storm, accident, canal works.
+        means: >-
+          Rerouting adds 10-14 days Asia to US East Coast and pushes up spot container rates; importers
+          with contracts feel it a quarter later. Long: shippers/forwarders with spot exposure. Short/
+          margin risk: low-margin importers of bulky goods.
+        check: Look at the Cape of Good Hope row; if it is UP while Suez/Bab el-Mandeb is down, it is rerouting, not lost trade.
+      - title: A chokepoint is back to normal or busier
+        ticker: COCO
+        match: {line: 'Chokepoint alert: (?P<who>.+?) transits (?P<n>[+-]?\d+)% vs a year ago', above: 0}
+        priority: 3
+        what: '{who} transits are {n}% vs a year ago.'
+        why: (1) ships returning after a security scare eases; (2) rerouting traffic piling onto this lane (e.g. Cape of Good Hope); (3) stronger trade.
+        means: Returning traffic usually means freight rates fall 1-3 months later, helping importers' margins.
+        check: Compare with last month's report; a rise at the Cape plus a fall at Suez is rerouting, not recovery.
+      - title: An origin port is shipping much less
+        ticker: COCO
+        match: {line: 'Port alert: (?P<who>.+?) (?:tonnes exported|ship calls) (?P<n>[+-]?\d+)% vs a year ago \(COCO\)', below: 0}
+        priority: 2
+        what: '{who} is {n}% vs a year ago.'
+        why: >-
+          (1) weaker exports of that country's main goods (not necessarily your product); (2) typhoons,
+          strikes or port congestion; (3) carriers skipping the port (blank sailings) after a lane cut;
+          (4) AIS coverage gaps (rare, but check the data date).
+        means: For a coconut origin, lasting declines can mean supply tightness or higher freight from that country.
+        check: Match against US customs imports from that country (data/customs/) and Philippines/Vietnam/Thailand news.
+      - title: A port is much busier
+        match: {line: 'Port alert: (?P<who>.+?) (?:tonnes exported|ship calls|tonnes imported) (?P<n>[+-]?\d+)% vs a year ago', above: 0}
+        priority: 4
+        what: '{who} is {n}% vs a year ago.'
+        why: (1) front-loading ahead of tariffs or Lunar New Year; (2) restocking; (3) rerouted ships calling more often; (4) genuine demand.
+        means: Front-loading pulls demand forward, so the following months often look weak. Read with the date.
+        check: Is a tariff deadline or holiday close? If so, expect a reversal.
+      - title: Samsung Biologics' Songdo campus changed a lot
+        ticker: 207940.KS
+        match: {line: 'Site change: (?P<who>.+?) \(207940\.KS\), (?P<n>\d+)% of the site changed vs a year ago'}
+        priority: 1
+        what: '{n}% of the Songdo site looks different from the same time last year.'
+        why: >-
+          (1) construction on Bio Campus II: foundations, new buildings, new roofs (the useful case);
+          (2) land cleared or paved; (3) season and light (leaves, low winter sun, shadows of the
+          apartment towers next door); (4) haze or a thin cloud the cloud mask missed.
+        means: Real construction is capacity coming. Capacity built ahead of contracts is the bear case for a CDMO; capacity for an obvious ramp is the bull case.
+        check: Open the side-by-side picture (data/satship/img/) and look at the lower-right (Campus II) zone. White new roofs or bare foundations = building.
+      - title: Insulet's Acton site changed a lot
+        ticker: PODD
+        match: {line: 'Site change: (?P<who>.+?) \(PODD\), (?P<n>\d+)% of the site changed vs a year ago'}
+        priority: 2
+        what: '{n}% of the Acton site looks different from the same time last year.'
+        why: (1) snow, leaves or low sun (Massachusetts winters are the usual false alarm); (2) new building or parking expansion; (3) a lot much fuller or emptier than last year.
+        means: A bigger footprint fits more manufacturing/R&D (Omnipod 6) investment; emptier lots fit cost cuts.
+        check: Open the side-by-side picture; ignore it if the change is snow or trees.
+      - title: A coconut area is getting browner
+        ticker: COCO
+        match: {line: 'Crop alert: (?P<who>.+?) greenness (?P<n>[+-]?[\d.]+) NDVI vs a year ago'}
+        priority: 2
+        what: 'Greenness is {n} vs a year ago (NDVI).'
+        why: >-
+          (1) drought (El Nino years dry out the Philippines and Indonesia); (2) typhoon damage;
+          (3) harvest or replanting in part of the box; (4) a hazy picture lowering the reading.
+        means: Coconut trees cut nut output 6-12+ months after drought, so brown palms now = tighter coconut supply and higher packer prices later.
+        check: Look at the cloud-free share (low = less reliable) and check PAGASA/El Nino news for that region.
+    quiet: No ship or satellite alerts this week. Chokepoints, ports, plant sites and coconut areas look like a year ago.
+
+  # ---------------------------------------------------------------- weather + crop exposure
+  weather:
+    max_items: 8
+    about: >-
+      Weather is the cause; crop prices and company margins are the effect, months later. A drought
+      during a crop's critical months cuts the harvest, the futures price rises (if one trades), and the
+      companies that buy the crop see it in gross margin 1-4 quarters later, after their hedges and forward
+      contracts roll off. The edge is the lag: soil moisture and frost are public today, but most investors
+      only react when the futures price or a company's guidance moves. Trust stress that persists 3+ weeks,
+      shows in 2+ regions of the same crop, and lines up with El Nino.
+    signals:
+      - title: A coconut region is in drought
+        ticker: COCO
+        match: {line: 'Weather alert: (?P<who>.+?) \(Coconut\) stress (?P<n>\d+)/100'}
+        priority: 1
+        what: '{who}: weather stress {n}/100.'
+        why: >-
+          (1) El Nino: the 2026-27 event is strong to very strong, and El Nino reliably dries the Philippines
+          and Indonesia from about January to May; (2) a normal dry season that came early or ran long;
+          (3) one weather cell missing local rain (check the neighbouring regions).
+        means: >-
+          Coconut trees cut nut output about 6-18 months after a drought (Philippine output fell ~20% in early
+          2025 after the 2023-24 El Nino). Tighter supply raises packer prices for coconut water buyers later.
+        check: >-
+          Is it 2+ coconut regions? Then look at the coconut check lines (satellite greenness) and at US customs
+          cost per liter in data/customs/ over the next quarters.
+      - title: Weather and satellite agree on coconut stress
+        ticker: COCO
+        match: {line: 'Coconut check: (?P<who>.+?) weather score .*both say stress'}
+        priority: 1
+        what: '{who}: dry weather AND browner trees on satellite.'
+        why: (1) a real drought that has started to show in the canopy; (2) less likely, both are noise at once.
+        means: The strongest free evidence of a coconut supply squeeze; it usually reaches prices 2-3 quarters later.
+        check: Look for the same in a second region and for Philippine Coconut Authority / news on nut prices.
+      - title: Crop under broad weather stress
+        match: {line: 'Crop alert: (?P<who>.+?) weather stress (?P<n>\d+)/100'}
+        priority: 2
+        what: '{who}: weighted stress {n}/100 across its regions.'
+        why: >-
+          (1) a large-scale pattern, usually El Nino or La Nina, drying or heating several regions at once;
+          (2) one big region in trouble (look at the worst-region column); (3) heat waves.
+        means: >-
+          Costs rise for the "costs rise for" names 1-4 quarters out (check the lag column); helped names benefit.
+          Short candidates are buyers with thin margins and little pricing power; longs are producers/sellers.
+        check: Is the futures price already up (priced in) and has the exposed stock already fallen? See the stocks table.
+      - title: Weather stress the futures price has not caught
+        match: {line: 'Not priced yet\? (?P<who>.+?) stress (?P<n>\d+)/100 but'}
+        priority: 1
+        what: '{who}: stress {n}/100 but futures are not up yet.'
+        why: >-
+          (1) the market is waiting for the harvest estimate (USDA, CONAB, ICCO) to confirm damage; (2) stocks of
+          the crop are large enough to absorb one bad region; (3) it is out of season, so damage is uncertain.
+        means: >-
+          This is the variant-view setup: a physical signal the price has not reflected. If the stress persists
+          into the critical months, buyers' margins are at risk before the Street models it.
+        check: Find the next official crop estimate date and see whether private estimates are already cutting.
+      - title: Price rally without a weather reason
+        match: {line: 'Rally without weather: (?P<who>.+?) futures (?P<n>[+-]?\d+)%'}
+        priority: 3
+        what: '{who} futures {n}% over 3 months while growing regions look normal.'
+        why: >-
+          (1) the damage happened earlier (last season's crop) and stocks are still tight; (2) demand, currency
+          or speculators; (3) disease or policy (export bans), not weather.
+        means: If weather stays calm, the next harvest can refill supply and the price can fall, which is good for buyers' margins later.
+        check: "Read the crop's latest supply estimate: is the problem last season's harvest or the next one?"
+      - title: Crop costs easing
+        match: {line: 'Easing costs: (?P<who>.+?) futures (?P<n>[+-]?\d+)%'}
+        priority: 3
+        what: '{who} futures {n}% over 3 months with calm weather.'
+        why: (1) good harvest expected; (2) demand slowing; (3) a stronger dollar.
+        means: Buyers' gross margins improve 1-3 quarters later, a long setup for the "costs rise for" names.
+        check: When do the companies' hedges roll? Most hedge 6-12 months ahead.
+      - title: Frost risk in the next 16 days
+        match: {line: 'Frost watch: (?P<who>.+?) forecast low (?P<n>[+-]?[\d.]+)C'}
+        priority: 1
+        what: '{who}: forecast low {n}C.'
+        why: (1) a polar air outbreak (Brazil coffee Jun-Aug, Florida citrus Dec-Feb); (2) model noise beyond ~7 days.
+        means: >-
+          A real frost hits next year's coffee crop or this year's oranges at once, and futures jump within
+          days (July 2021 Brazil frost: arabica +30% in a week). Buyers (SBUX, BROS, SJM) feel it 2-3 quarters later.
+        check: Re-check the forecast in 2-3 days; frosts are only reliable inside ~5 days.
+      - title: A storm or disaster near growing regions
+        match: {line: 'Storm alert: (?P<who>\w+) \((?P<lvl>\w+)\) (?P<n>\d+) km from'}
+        priority: 2
+        what: '{who} alert ({lvl}) {n} km from a growing region.'
+        why: (1) a typhoon/hurricane on track; (2) a slow flood; (3) a long drought declared by GDACS.
+        means: Typhoons strip coconut palms (output falls for 1-3 years after a direct hit) and flatten cane and citrus.
+        check: Open GDACS for the track; a direct hit matters, 400 km away usually does not.
+      - title: A region has been stressed for weeks
+        match: {line: 'Persistent stress: (?P<who>.+?) \((?P<crop>[^)]+)\) stressed (?P<n>\d+) Mondays'}
+        priority: 2
+        what: '{who} ({crop}) stressed {n} Mondays in a row.'
+        why: Persistent stress is real drought, not one dry week.
+        means: The longer it lasts in season, the bigger the harvest hit; this is when the lag clock starts.
+        check: Compare with last year's same weeks in data/weather/history.csv.
+      - title: El Nino or La Nina is active
+        match: {line: 'ENSO: .*= (?P<who>(?:very strong |strong )?El Nino|(?:strong )?La Nina)'}
+        priority: 4
+        what: 'The Pacific is in {who}.'
+        why: Warm (El Nino) or cool (La Nina) Pacific water shifts rain belts worldwide for 6-12 months.
+        means: >-
+          El Nino: drier Southeast Asia (coconut, robusta, palm oil), India (sugar, cotton), West Africa (cocoa),
+          Australia (wheat); wetter southern US. The tilt shows up in crop supply 3-18 months later.
+        check: Which of your crops sit in the dry-tilt regions? Read the El Nino list at the top of the report.
+  hiring_pricing:
+    about: >-
+      Companies hire for what they expect to sell in 6-12 months and cut postings before they cut
+      guidance. Prices and discounts on their own store show pricing power (or its absence) before
+      the gross margin line does.
+    signals:
+      - title: Open job count
+        match: {line: '(?P<who>[A-Z0-9.]+): (?P<n>\d+) open jobs .*'}
+        why: >-
+          More postings: expansion or replacing people who quit. Fewer: a hiring freeze (cost
+          pressure, weak demand) or roles filled. Department mix matters more than the total.
+        means: A freeze in sales and R&D while quality/regulatory hiring rises usually means a problem being fixed, not growth.
+        check: Compare with last week's titles; a sudden jump in quality/compliance roles often follows an FDA issue.
+      - title: Lots of products sold out
+        match: {line: '(?P<who>[A-Z0-9.]+) \(.*?(?P<n>\d+)% sold out', above: 30}
+        what: "{n}% of variants sold out."
+        why: (1) supply problems; (2) demand beating plans; (3) the company is quietly dropping products (DTC store matters less than retail).
+        means: For a brand that sells mostly through retailers, its own store is a weak signal; track it over weeks, not once.
+        check: Check the same products on Walmart / Target / Amazon.
+      - title: A pricing page changed
+        match: {line: ': CHANGED'}
+        priority: 1
+        why: Price increases, new coverage terms, or new plans.
+        means: A price change on a pricing or coverage page is the most direct read on pricing power you get.
+        check: Open the saved copy and diff it with last week's.
+
+  retail_prices:
+    about: >-
+      A brand's own store is where it sets the price it WANTS to charge. List price increases show
+      pricing power (or cost inflation being passed on); a growing share of items marked down, or
+      deeper markdowns, shows inventory piling up or demand softening, weeks before gross margin and
+      inventory days show it in a 10-Q. Sold-outs that last weeks mean supply problems (lost sales).
+      Private brands in the same group are the control: if everyone is discounting it's the season
+      or the category; if only your company is, it's the company. Kroger shelf data (once the free
+      key is in) adds what shoppers actually see in stores, including promo frequency and the price
+      gap to Kroger's own store brands.
+    signals:
+      - title: List prices raised
+        match: {line: '\((?P<who>[A-Z]{1,5})\): list prices raised on (?P<n>\d+) core items'}
+        priority: 1
+        what: "List price up on {n} items this week."
+        why: >-
+          (1) passing on cost inflation (ingredients, freight, tariffs), the most common reason;
+          (2) real pricing power from strong demand; (3) a pack-size or recipe change recorded as a
+          new price; (4) a planned annual price increase timed with a retailer reset.
+        means: >-
+          Supports gross margin IF volume holds. Check whether markdowns rise in the following weeks:
+          a list increase followed by more promotion means the price didn't stick (bad for a long).
+        check: Watch markdown share and sold-outs for 2-4 weeks after, and look for the same increase at Kroger.
+      - title: List prices cut
+        match: {line: '\((?P<who>[A-Z]{1,5})\): list prices CUT on (?P<n>\d+) core items'}
+        priority: 1
+        why: (1) weak demand or too much inventory; (2) matching a competitor; (3) a cheaper input (pass-through of lower costs); (4) clearing a product being replaced.
+        means: Usually bearish for gross margin unless input costs fell by more. A lead for a short or a reason to question a long's margin assumption.
+        check: Are peers in the same group cutting too (category) or only this brand (company)?
+      - title: Markdowns jumped
+        match: {line: '\((?P<who>[A-Z]{1,5})\): markdowns jumped to (?P<n>\d+)% of core items'}
+        priority: 2
+        what: "{n}% of items now marked down."
+        why: >-
+          (1) a planned seasonal sale (Black Friday, end of season): check if private peers jumped too;
+          (2) too much inventory (look for rising inventory days in the 10-Q);
+          (3) demand slowing; (4) clearing products being discontinued.
+        means: >-
+          Off-season or company-only markdowns are a margin warning: bad for a long, a lead for a short.
+          Markdowns everyone runs at the same time mean little.
+        check: Compare with the private peers in the scoreboard and with the same week last year (Wayback history).
+      - title: Discounting more than peers
+        match: {line: '\((?P<who>[A-Z]{1,5})\): discounting more than peers'}
+        priority: 2
+        why: (1) excess inventory at this brand; (2) losing share and buying volume; (3) a different promo strategy (some brands always run sales).
+        means: Persistent over weeks = a company-specific demand or inventory problem; check against the balance sheet.
+        check: Has the gap persisted for 3+ weeks? Is the brand's inventory growing faster than sales (redflags tracker)?
+      - title: Inflated "was" prices
+        match: {line: '\((?P<who>[A-Z]{1,5})\): (?P<n>\d+) new markdowns show a "was" price ABOVE'}
+        priority: 3
+        why: (1) the "was" price is a theoretical MSRP rather than what it really sold for; (2) a list increase and a sale started on the same day.
+        means: The discount is partly cosmetic. Use the "price paid" column, not the advertised discount, as the real price change.
+        check: Look at the item's price history in changes.csv.
+      - title: Sold-outs jumped
+        match: {line: '\((?P<who>[A-Z]{1,5})\): sold-outs jumped to (?P<n>\d+)% of core items'}
+        priority: 2
+        why: (1) supply problems (a packer, a factory, freight delays); (2) demand ahead of plan (a viral product); (3) the brand winding down products (check for removals).
+        means: Short-lived sold-outs on a hot product are bullish; weeks-long sold-outs across the range are lost sales and a supply issue (bad for the next quarter's revenue).
+        check: Do the same products show out of stock at Kroger? Did the company mention supply in its last call?
+      - title: Long stock-outs
+        match: {line: '\((?P<who>[A-Z]{1,5})\): (?P<n>\d+) core items sold out for \d+\+ days'}
+        priority: 2
+        why: (1) a real supply gap; (2) the brand quietly discontinued the item but left the page up; (3) it sells mainly through retailers and lets its own store run dry.
+        means: For brands that sell mostly through retailers, check the retailer before concluding anything.
+        check: Search the item at Kroger (once the key is in) or the retailer's site by hand.
+      - title: Items removed
+        match: {line: '\((?P<who>[A-Z]{1,5})\): (?P<n>\d+) core items removed from the store'}
+        priority: 3
+        why: (1) SKU rationalization (cutting weak products, often to protect margin); (2) seasonal range change; (3) moving products to retailers only.
+        means: Range cuts often come before management talks about "simplifying the portfolio" on a call. Can be good for margin, bad for revenue.
+        check: Were the removed items the cheapest or the slow sellers (sold out/marked down earlier)?
+      - title: Kroger promo or stock-out jump
+        match: {line: 'Kroger (?:promo|out-of-stock) jump \((?P<who>[A-Z]{1,5})\)'}
+        priority: 1
+        why: (1) a retailer-funded or brand-funded promotion (brand-funded hits the brand's margin); (2) a supply gap at the distributor; (3) a planogram reset.
+        means: Shelf promos are the most direct read on trade spend, which is booked as a revenue reduction. More promos = lower net price.
+        check: Is it across all 10 stores or one region? National = brand decision; one region = a retailer or distributor issue.
+      - title: Store-brand price gap
+        match: {line: 'Store-brand price gap \((?P<who>[A-Z]{1,5})\)'}
+        priority: 4
+        why: The price premium a brand holds over the retailer's own label is its brand power. A narrowing gap means the brand is cutting price or the store brand is moving up.
+        means: A shrinking premium is a warning for a branded long.
+        check: Track the gap week to week in kroger_daily.csv.
+      - title: Retailer keys not added yet
+        match: {line: 'Waiting on a free (?:Kroger|Best Buy) developer key'}
+        priority: 9
+        why: Kroger and Best Buy share their data only through free official developer keys, which you need to request yourself.
+        means: The brand-store part works without them; the in-store shelf part waits on the keys.
+        check: RETAIL_PRICES.md, "One-time setup".
+
+  supply_chain:
+    about: >-
+      Companies must disclose customers over 10% of revenue and key suppliers. Changes in those
+      shares, and in who they name as competitors, show bargaining power shifting years before it
+      shows up in margins.
+    signals:
+      - title: A big customer's share of receivables jumped
+        match: {line: '(?P<who>Customer [A-Z]) % of receivables: (?P<old>\d+)% -> (?P<new>\d+)% \((?P<n>[+-]\d+) pts', above: 8}
+        priority: 1
+        what: "{who}: {old}% to {new}% of receivables."
+        why: >-
+          (1) that customer is paying more slowly (stretching payment terms, a sign of their power);
+          (2) a big order shipped right before quarter end (pull-forward); (3) normal timing.
+        means: >-
+          Receivables share rising much faster than revenue share = the customer is taking longer to
+          pay. That is margin pressure in disguise, or a channel-stuffing tell.
+        check: Compare the same customer's % of revenue (if it barely moved, it's slower payment) and the company's DSO.
+      - title: A big customer's share of revenue fell
+        match: {line: '(?P<who>(Customer|Distributor) [A-Z]) % of revenue: (?P<old>\d+)% -> (?P<new>\d+)% \((?P<n>-\d+) pts', below: -3}
+        what: "{who}: {old}% to {new}% of revenue."
+        why: (1) other customers grew faster (good diversification); (2) that customer cut orders or destocked; (3) the company shifted to direct or pharmacy channels.
+        means: Destocking at a distributor shows up as a sales miss before end demand falls.
+        check: Look at total revenue growth; if it's strong, this is diversification, not a loss.
+      - title: Named a new competitor
+        match: {line: 'New competitor in the .*: (?P<who>.+)$'}
+        why: Management adds a rival to the 10-K when it becomes material, usually after a launch or a lost deal.
+        means: The company is telling you who it now worries about; compare with what the Street says the threat is.
+        check: Search the latest call transcript for that name.
+  contracts_patents:
+    about: >-
+      Government contract awards and patents are public before they hit the income statement.
+      Contract dollars lead revenue for gov-exposed firms; patent grant counts show where R&D is going.
+    signals:
+      - title: New contracts or patents
+        match: {section: "What's new", line: '^(?!Nothing new)(?P<who>[A-Z0-9][A-Z0-9.]{0,9})\b.*([Aa]ward|[Cc]ontract|[Pp]atent)'}
+        why: A new award, modification or grant.
+        means: Size relative to the company's quarterly revenue is what matters.
+        check: Open the company's file for the award detail.
+    quiet: "Nothing new this week. For your three names this tracker is a low-signal check: none of them depend on government contracts."
+
+  gov_awards:
+    about: >-
+      Federal contracts are public the day they are signed, but they reach the income statement over
+      the following quarters, and the Pentagon's own data only reaches USAspending 90 days late. The
+      Pentagon's daily 5 PM list of every $7.5M+ award is the earliest free record. Three things decide
+      whether an award matters for a stock: its size versus the winner's revenue (a $300M order is noise
+      for Lockheed, a year of growth for a $1bn company), how much money is actually obligated now (an
+      IDIQ "maximum" is a ceiling many companies share, not an order), and whether the market already
+      knows (an 8-K, a press release, a stock move). Contract wins are mostly expected by the Street for
+      big primes (backlog is guided); the edge is in small and mid caps and in quiet changes in trend.
+    signals:
+      - title: Big win vs the company's size
+        match: {column: Signs, contains: "Material:"}
+        priority: 1
+        why: >-
+          (1) a new program or production lot the company has talked about, now confirmed in dollars (most
+          common: check the last call for the program name); (2) a recompete the company kept, which protects
+          revenue but adds no growth; (3) a genuine new win, often a small or mid cap entering a bigger
+          program (drones, counter-drone, munitions, space); (4) a modification that adds work to an
+          existing contract, so part of it may already be in backlog.
+        means: >-
+          Long if (3) and it is not yet in guidance: size it as % of next year's revenue and compare with
+          consensus growth. Little or nothing if (1) or (2): the Street had it. For a short, a big win at a
+          name you are short is a risk to the thesis, not a reason to cover by itself.
+        check: >-
+          Read the award paragraph (new contract or modification? how much obligated now?), then the last
+          10-Q backlog and the last call: was this program in guidance? If not, it is new information.
+      - title: No 8-K and the stock hasn't moved
+        match: {column: Signs, contains: "Stock flat since award"}
+        priority: 1
+        why: >-
+          (1) the market hasn't noticed: small caps rarely file 8-Ks for contracts and the Pentagon post
+          comes out after the close; (2) the company already announced it earlier (a press release when the
+          program was chosen, so this is the paperwork); (3) the money is small now (low obligation) and
+          investors know the headline is a ceiling.
+        means: >-
+          The best setup for a long idea: a material award, no filing, no price move. Confirm (2) is not
+          the case before acting. This is also a good slide: "the Pentagon told us before the company did."
+        check: Search the company's newsroom and 8-Ks for the program name, and check the obligated amount.
+      - title: Headline is a ceiling, little money now
+        match: {column: Signs, contains: "Ceiling only"}
+        priority: 3
+        why: >-
+          (1) an IDIQ or requirements contract: the government sets a maximum and pays per order later;
+          (2) a multiple-award vehicle shared by many firms, where each winner may get a fraction;
+          (3) a long multi-year deal funded one year at a time.
+        means: Do not count the headline as revenue. Use the obligated amount and the company's past order rate on similar vehicles.
+        check: Compare the obligated amount with the headline; look for later task orders under the same contract number.
+      - title: Sole source or one bidder
+        match: {column: Signs, contains: "Sole source"}
+        priority: 4
+        why: >-
+          (1) the company owns the design or data rights (spare parts, upgrades on its own platform);
+          (2) urgency (wartime replenishment, counter-drone); (3) the market is thin, only one qualified maker.
+        means: >-
+          Sole-source work usually carries higher margins and is stickier: a moat argument for a long. Watch
+          for political pushback on sole-source pricing (TransDigm-style scrutiny) as a short angle.
+        check: Count the company's sole-source share over time in dod_awards.csv; rising share = growing pricing power.
+      - title: Undefinitized contract (work starts before the price is agreed)
+        match: {column: Signs, contains: "Undefinitized"}
+        priority: 4
+        why: (1) urgency, the government needs work started now; (2) complex new work where cost is unknown.
+        means: Revenue starts now but margin is set later; companies often book low margins until definitization, then a catch-up.
+        check: Watch for the later "definitization" modification under the same contract number.
+      - title: Foreign buyers (Foreign Military Sales)
+        match: {column: Signs, contains: "Foreign sale"}
+        priority: 4
+        why: (1) allies rearming (Europe, Indo-Pacific, Middle East); (2) a US program exported for the first time.
+        means: Foreign demand is a growth driver the US budget does not cap; export wins often carry better margins.
+        check: Note which countries and whether this is a first export of that system.
+      - title: Winning a lot more federal money
+        match: {column: Signs, contains: "Surging"}
+        priority: 2
+        why: >-
+          (1) a program moving from development into production (dollars jump); (2) an acquisition
+          (the parent now includes a bought contractor: check for M&A); (3) a one-off big obligation
+          (a multi-year buy funded at once), which will not repeat; (4) share gain on recompetes.
+        means: "If (1) or (4), revenue growth should follow over the next 2-4 quarters: compare with consensus. If (2) or (3), no signal."
+        check: Look at which agencies and contracts drive the increase on USAspending (recipient page).
+      - title: Losing federal money
+        match: {column: Signs, contains: "Shrinking"}
+        priority: 2
+        why: >-
+          (1) a program ending or moving to production at another company; (2) lost recompetes (common in
+          gov IT services); (3) policy cuts (the 2025-26 DOGE-era civilian cuts hit consultants and IT
+          services); (4) timing: a big prior-year obligation that won't repeat.
+        means: For gov-dependent names this is the earliest read on a revenue miss; a short idea if the Street still models growth.
+        check: Split by agency on USAspending and compare with the company's book-to-bill on the last call.
+      - title: Very gov-dependent company
+        match: {column: Signs, contains: "Gov-dependent"}
+        priority: 5
+        why: Federal contracts are 30%+ of revenue (contract obligations are a rough proxy, not exact revenue).
+        means: Budget fights, shutdowns and continuing resolutions hit these names first; recompete calendars matter.
+        check: Read the 10-K's customer concentration note for the official US government share.
+      - title: Award to one of your names
+        match: {column: Signs, contains: "Your name"}
+        priority: 1
+        why: A federal award to a company you follow.
+        means: Size it against revenue and guidance; see the rows above.
+        check: Read the award paragraph and the company's last call.
+
+  # ---------------------------------------------------------------- pitch ideas
+  screener:
+    about: >-
+      A screen finds stocks where something unusual happened (insiders buying, a big drop, a 13D,
+      revenue growing while the price collapses). The edge comes from names hitting TWO unrelated
+      screens: each one is noisy, but two independent reasons rarely line up by accident.
+    signals:
+      - title: Hit two or more screens
+        match: {column: Screens, contains: "+"}
+        priority: 1
+        why: Two unrelated groups (insiders, activists, the market) are reacting to the same thing.
+        means: These are your best leads. The pitch is the gap between what the insiders/activist see and what the price says.
+        check: Read the latest 10-Q and the earnings call for why the stock fell, then ask what the insider knows that isn't in it.
+      - title: Beaten-down grower
+        match: {column: Screens, contains: "Beaten-down grower"}
+        why: (1) the market fears growth is about to stop (competition, AI, a lost customer); (2) margins or cash flow are collapsing even as revenue grows; (3) sector-wide sell-off.
+        means: A long only works if you can show the feared slowdown isn't in the data; otherwise it's a value trap.
+        check: Look for the variable the bears point to (churn, pricing, backlog) and whether alt data shows it breaking.
+      - title: Big drop after earnings
+        match: {column: Screens, contains: "Earnings drop"}
+        why: A guidance cut or a key metric miss, rarely the EPS headline itself.
+        means: Overreactions recover; first cracks keep falling. The difference is whether the miss was one-time.
+        check: Read the call Q&A; the language diff and call lie detector show whether management got evasive.
+    backtest: insider_cluster
+    side: long
+    backtest_note: "(That is the insider screen on its own; your real edge is in names hitting two screens.)"
+
+  redflags:
+    about: >-
+      Accounting tricks show up as line items moving in ways the business can't explain: receivables
+      or inventory growing faster than sales, profit not turning into cash, finance chiefs leaving.
+      None proves fraud; together they say the reported numbers are being stretched.
+    backtest: accounting_redflag
+    side: short
+    signals:
+      - title: Receivables growing faster than sales
+        match: {column: Signs, contains: "Receivables growing faster than sales"}
+        priority: 1
+        why: >-
+          (1) customers paying more slowly (weaker customers or looser terms to win sales);
+          (2) revenue booked early or pulled forward into the quarter (channel stuffing);
+          (3) a big sale right before quarter end, or an acquisition adding receivables.
+        means: If it's (2), revenue will fall short next quarter. If it's (1), bad-debt write-offs follow.
+        check: Compute DSO for the last 4-6 quarters and check if allowance for doubtful accounts kept pace; read the 10-Q for a new big customer or payment-term change.
+      - title: Inventory growing faster than sales
+        match: {column: Signs, contains: "Inventory growing faster than sales"}
+        priority: 2
+        why: (1) demand slowing faster than production; (2) deliberate stockpiling ahead of tariffs or a launch; (3) obsolete stock not yet written down.
+        means: Unsold inventory becomes discounts or write-downs, so gross margin falls next.
+        check: Split raw materials vs finished goods in the 10-Q notes; finished goods piling up is the bad kind. Compare with what management said on the call.
+      - title: Profit not turning into cash
+        match: {column: Signs, contains: "Profit not turning into cash"}
+        why: Earnings flattered by accruals, capitalized costs, or working capital being stretched.
+        means: Cash is harder to fake than earnings; a persistent gap is the classic short-seller tell.
+        check: Compare net income with operating cash flow over 4 quarters, then find which balance-sheet line absorbs the gap.
+      - title: Finance chief left
+        match: {column: Signs, contains: ["CFO or chief accountant left", "Auditor"]}
+        priority: 1
+        why: (1) ordinary career move; (2) a disagreement about the numbers; (3) leaving before bad news.
+        means: Leaving with no successor, mid-year, or right before a filing deadline is the worrying version.
+        check: Read the 8-K wording ("to pursue other opportunities" vs effective immediately) and check for a late filing soon after.
+      - title: Material weakness in controls
+        match: {column: Signs, contains: "Material weakness"}
+        why: The auditor found the company's checks on its own numbers don't work; common after fast growth or an acquisition.
+        means: Raises the odds of a restatement, but many weaknesses get fixed without one.
+        check: Read what the weakness covers; revenue or inventory weaknesses matter far more than IT access controls.
+      - title: Insiders selling together
+        match: {column: Signs, contains: "Insider selling cluster"}
+        why: Usually taxes, diversification or pre-planned (10b5-1) sales; only occasionally information.
+        means: Weak on its own; strong only next to an accounting sign above.
+        check: Check whether the sales were under 10b5-1 plans (footnotes on the Form 4).
+
+  exits:
+    about: >-
+      The people who sign the numbers (CFO, chief accountant, auditor) see problems first, and the
+      rules force a filing when they leave or when a report can't be finished on time. One exit is
+      usually a career move; what matters is HOW it was worded, WHEN it happened (after a quarter ended
+      but before its report was filed is the worst time) and whether more signs FOLLOW at the same company.
+      Earlier test on the red-flag scanner's history (2023-26, 3 months vs small caps, short side):
+      CFO exits +2.9% (t 5.1), auditor changes +5.6% (t 3.7), exchange late-filing warnings +7.9% (t 3.1),
+      but auditor RESIGNATIONS showed no edge (n=232) and restatements were not significant (+3.8%, t 1.2):
+      the obvious headline signs are priced fast, the quieter ones are not. This tracker's own test
+      agrees: late 10-Qs +13.0% (t 8.6), exit chains +8.9%, CFO gone "effective immediately" +5.4%, but a
+      planned retirement only +1.7% and restatements / auditor quits nothing.
+    backtest: exit_chain
+    side: short
+    signals:
+      - title: Exit chain (several signs in a row)
+        match: {column: Why it ranks, contains: "finance exit came FIRST"}
+        priority: 1
+        why: >-
+          (1) the CFO saw a problem and left, then the company couldn't close its books on time (late
+          filing) or its auditor walked; (2) a new CFO found errors left by the old one (restatement);
+          (3) coincidence at a company going through a big acquisition or system change.
+        means: >-
+          The strongest short lead this tracker produces. Reason (3) is the innocent version, so the
+          late-filing reason and the auditor's Exhibit 16 letter decide it.
+        check: Read the NT filing's reason paragraph and the 8-K 4.01 Exhibit 16 letter; look for the same area (revenue, inventory) in both.
+      - title: Finance chief left with no notice
+        match: {column: Grading notes, contains: "effective immediately"}
+        priority: 2
+        why: >-
+          (1) fired or forced out (often a disagreement about accounting or guidance); (2) took a
+          job elsewhere and left fast; (3) health or personal reasons.
+        means: >-
+          Planned exits come with a transition period and a named successor; "effective immediately"
+          plus an interim is the version that precedes bad news. Hold it against the backtest line above.
+        check: Is there a "not the result of any disagreement" sentence, and did it happen before the quarter's 10-Q was filed?
+      - title: Left before the books were filed
+        match: {column: Grading notes, contains: "BEFORE that"}
+        priority: 1
+        why: >-
+          (1) didn't want to sign the certification (SOX 302) on numbers they doubted; (2) a planned
+          exit that happened to land then; (3) pushed out after a bad quarter they saw early.
+        means: The next 10-Q / 10-K is the test. A late filing or a guidance cut within weeks confirms (1) or (3).
+        check: Watch for an NT 10-Q/10-K and compare the next report's revenue and reserves with the trend.
+      - title: Big 4 auditor replaced by a small firm
+        match: {column: Grading notes, contains: "Big 4 replaced"}
+        priority: 2
+        why: >-
+          (1) cost cutting at a shrinking company; (2) the Big 4 firm wanted more work or a higher fee
+          after finding issues; (3) opinion shopping (looking for a friendlier auditor).
+        means: Mostly a quality-of-earnings warning; strongest with a reportable event or a CFO exit nearby.
+        check: Read the old auditor's Exhibit 16 letter (does it agree with the company's account?) and the fee change in the next proxy.
+      - title: Auditor quit or disagreed
+        match: {column: Grading notes, contains: ["auditor quit", "disagreement with the auditor", "reportable event"]}
+        priority: 2
+        why: (1) the auditor worried about management's numbers or honesty; (2) fee dispute or the client got too risky to insure; (3) the firm is exiting a sector or region.
+        means: Disclosed disagreements and reportable events are the serious version; a bare resignation was NOT predictive on its own in the earlier test.
+        check: The Exhibit 16 letter, then whether the new auditor's first audit leads to a restatement.
+      - title: Late filing for a serious reason
+        match: {column: Grading notes, contains: ["restatement or investigation", "auditor problem", "money trouble", "weak controls"]}
+        priority: 1
+        why: >-
+          The company had to say WHY it was late: an investigation or restatement, an auditor that
+          isn't done, lender trouble, or controls that failed. These are the late filings that matter;
+          "needs more time" boilerplate mostly doesn't.
+        means: Investigation/restatement reasons often end in a 4.02 restatement; money-trouble reasons belong in the distress and war room trackers too.
+        check: Did the exchange send a late notice (red flags tracker), and did the 10-Q arrive within the 5-day grace period?
+      - title: Restatement
+        match: {column: Who / what, contains: "Financial statements"}
+        priority: 1
+        why: (1) honest error found by a new CFO or auditor; (2) aggressive revenue or cost accounting unwound; (3) technical issue (warrants, leases, cash-flow classification).
+        means: Revenue and the auditor telling the company are the bad versions; technical ones are mostly ignored by the market.
+        check: Which line items and periods, and who found it (company vs auditor, 4.02(a) vs 4.02(b)).
+  mismatch:
+    about: >-
+      Line items that are economically linked (plants and the contracts that fill them, prepaid
+      revenue and recognized revenue, interest and debt) can only drift apart for a few reasons,
+      and most of them are news the company hasn't told yet: demand fell behind a build-out,
+      bookings slowed, a reserve was released to hit a number, or debt got expensive. This is your
+      Samsung Biologics PP&E-vs-contract-assets check run on every listed company. One gap is a
+      lead, not a thesis; two gaps telling the same story is where a pitch starts.
+    max_items: 9
+    quiet: No pair came apart past its threshold this week; the watchlist table still shows where your names sit.
+    signals:
+      - title: Plants growing, contracted work not (Samsung Bio pattern)
+        match: {column: Mismatch, contains: "Plants growing, contracted work not"}
+        priority: 1
+        why: >-
+          (1) capacity built ahead of demand that hasn't been contracted (the Samsung Biologics
+          Plant 5 story); (2) contract assets falling because work was billed faster (good, check
+          receivables rose instead); (3) an acquisition added plants but not contracts; (4) a
+          contract was cancelled or delayed and its unbilled balance reversed.
+        means: >-
+          Short lead if (1) or (4): utilization and margins drop when the new capacity opens empty.
+          If it's (2) it is harmless. For a long, it only works if management has signed demand
+          you can verify (customer announcements, backlog note).
+        check: >-
+          Read the contract asset and backlog / remaining performance obligation notes for the last
+          4-6 quarters; if backlog is also flat or down while PP&E climbs, it is the real pattern.
+      - title: Capacity growing much faster than sales
+        match: {column: Mismatch, contains: "Capacity growing much faster than sales"}
+        priority: 2
+        why: >-
+          (1) a deliberate demand bet (new plant, data center, fleet) not producing revenue yet;
+          (2) sales slowed after the build-out was already committed; (3) leases capitalized onto
+          the balance sheet or an acquisition, which inflates PP&E without a real change.
+        means: Asset turnover falling means returns on capital fall unless revenue catches up; shorts work when (2) and the market still models the old growth.
+        check: Compare capex guidance with revenue guidance and find when the new capacity is supposed to be full; check for an acquisition in the same quarter.
+      - title: Unbilled revenue piling up
+        match: {column: Mismatch, contains: "Unbilled revenue piling up"}
+        priority: 1
+        why: >-
+          (1) aggressive percentage-of-completion estimates (revenue booked ahead of billing rights);
+          (2) longer project milestones or a big new contract early in its life; (3) a customer
+          dispute delaying billing.
+        means: If (1) or (3), expect write-downs or a revenue miss; contract assets turning into receivables then cash is the test.
+        check: Track contract assets / revenue over 8 quarters and read the change-in-estimate disclosure (cumulative catch-up adjustments).
+      - title: Prepaid revenue shrinking while sales grow
+        match: {column: Mismatch, contains: "Prepaid revenue shrinking"}
+        priority: 1
+        why: >-
+          (1) new bookings or renewals slowing (deferred revenue is tomorrow's revenue); (2) a shift
+          from annual to monthly billing (less cash up front, same demand); (3) a big multi-year
+          prepayment running off.
+        means: "Short lead if (1): revenue growth slows next quarters while the Street extrapolates. If (2) it is a cash-flow, not demand, story."
+        check: Compute billings (revenue + change in deferred revenue) for 6 quarters and read the earnings call for billing-term changes.
+      - title: Prepaid revenue growing faster than sales
+        match: {column: Mismatch, contains: "Prepaid revenue growing faster"}
+        priority: 2
+        why: (1) bookings accelerating; (2) a shift to annual up-front billing; (3) a large multi-year prepaid deal.
+        means: "Long lead if (1): future revenue is already contracted and reported revenue understates momentum."
+        check: Compute billings and remaining performance obligations; see if the Street's revenue estimates already assume the acceleration.
+      - title: Paying suppliers much later
+        match: {column: Mismatch, contains: "Paying suppliers much later"}
+        why: (1) cash squeeze (can't pay on time); (2) deliberate working-capital program or supply-chain financing; (3) timing of a big purchase at quarter end.
+        means: Operating cash flow is flattered and will reverse; with (1) it is an early distress sign, so check liquidity.
+        check: Look for supplier finance program disclosures (required since 2023) and compare DPO with peers.
+      - title: Bad-debt reserve shrinking vs receivables
+        match: {column: Mismatch, contains: "Bad-debt reserve shrinking"}
+        priority: 2
+        why: (1) reserve release to beat earnings; (2) old bad debts written off (reserve used, not released); (3) genuinely better customer credit.
+        means: If (1), the earnings beat is low quality and the next weak quarter is exposed. Combine with receivables growing faster than sales in red flags for a strong short.
+        check: Read the allowance roll-forward (provisions vs write-offs) in the 10-Q/10-K note.
+      - title: Warranty reserve shrinking vs sales
+        match: {column: Mismatch, contains: "Warranty reserve shrinking"}
+        why: (1) under-reserving to protect gross margin; (2) a real quality improvement; (3) product mix moving to items with shorter warranties.
+        means: Under-reserving catches up as charges later (the classic hardware/auto short tell).
+        check: Compare warranty claims paid vs new accruals in the warranty roll-forward note.
+      - title: Rate paid on debt jumped
+        match: {column: Mismatch, contains: "Rate paid on debt jumped"}
+        priority: 1
+        why: (1) cheap debt refinanced at today's rates; (2) a lender priced in more risk (amendment fee, PIK toggle, new secured debt); (3) floating-rate debt after rate rises; (4) debt paid down at quarter end so the ratio overstates the rate.
+        means: "Restructuring lead: rising cost of debt plus falling coverage is the path to an LME. For equity, interest eats the earnings the Street models."
+        check: Read the debt note for maturities, new issues and rates; check data/bonds and data/lme for the same name.
+      - title: Debt growing while operating income doesn't
+        match: {column: Mismatch, contains: "Debt growing while operating income"}
+        priority: 2
+        why: (1) borrowing to fund losses or buybacks/dividends; (2) debt-funded acquisition whose profit isn't in yet; (3) operating income hit by a one-off charge.
+        means: Leverage rising from both sides; if (1), a restructuring candidate. Run the restructuring-analysis skill.
+        check: Build net debt / EBITDA and interest coverage for 8 quarters and find the next maturity.
+      - title: Spending less than its assets wear out
+        match: {column: Mismatch, contains: "Spending less than its assets wear out"}
+        why: (1) harvesting cash ahead of a sale or to protect dividends; (2) cash-strapped; (3) the big build-out just finished.
+        means: Free cash flow looks better than it will be; long-run capacity shrinks. Short or RX lead if (2).
+        check: Compare with prior years' capex/depreciation and management's maintenance-capex estimate.
+      - title: Capex far above depreciation
+        match: {column: Mismatch, contains: "Capex far above depreciation"}
+        priority: 6
+        why: (1) contracted growth build-out; (2) speculative demand bet; (3) catch-up after years of under-investment.
+        means: Long if contracted, short if speculative. Pair with the contract-asset rows to tell which.
+        check: Find what share of the new capacity is under signed contracts (backlog, take-or-pay, customer prepayments).
+      - title: R&D cut while sales grow
+        match: {column: Mismatch, contains: "R&D cut while sales grow"}
+        why: (1) cutting to hit an earnings target; (2) a program finished or moved to capitalized development; (3) restructuring after a failed product.
+        means: Earnings flattered now, growth hurt later; strong short tell next to a guidance beat.
+        check: Check whether development costs started being capitalized (intangibles up) and what management said about pipeline.
+      - title: Overhead growing much faster than sales
+        match: {column: Mismatch, contains: "Overhead growing much faster"}
+        priority: 6
+        why: (1) buying growth with marketing; (2) costs built for demand that didn't come; (3) acquisition integration or one-off legal costs.
+        means: Margins fall next unless sales catch up; a long only if it's investment with visible payback.
+        check: Split S&M vs G&A in the 10-Q and look for one-off items.
+
+  calls:
+    about: >-
+      When results get worse, executives rarely lie outright; they hedge, dodge questions and drop
+      talking points. Comparing a company with its OWN past calls removes personal style, so a jump
+      in evasiveness is information. Analysts' tone is the other half: sour questions mean the
+      people who know the company best are worried.
+    backtest: analyst_sour
+    side: short
+    signals:
+      - title: More non-answers than usual
+        match: {column: What changed, contains: "non-answers up", first_word: true}
+        priority: 1
+        why: (1) a specific number management doesn't want to give (margins, a customer, guidance); (2) a deal or legal matter they can't discuss; (3) a new CEO/CFO still finding their feet.
+        means: Find the exact question they dodged; that topic is usually the next negative surprise.
+        check: Open the company's file and read the dodged questions in full.
+      - title: Analysts re-asking the same question
+        match: {column: What changed, contains: "analysts re-asking up", first_word: true}
+        why: The first answer didn't answer it. Analysts only re-ask when the topic is central to their model.
+        means: That topic is the market's main debate; your variant view should take a side on it.
+        check: Note which metric they keep asking about and what consensus assumes for it.
+      - title: Script much rosier than the Q&A
+        match: {column: What changed, contains: "script much rosier than Q&A", first_word: true}
+        why: The prepared remarks are written by IR; the Q&A is live. A big gap means the story and the reality diverge.
+        means: The Q&A version is usually the truer one.
+        check: List claims from the script that the Q&A walked back.
+      - title: Analysts sour
+        match: {column: What changed, contains: ["analyst skepticism up", "analyst tone down"], first_word: true}
+        why: Analysts know the company's numbers best; they get sour when guidance looks unreachable or the story changes.
+        means: Supports a short or a pass on a long. The stock often keeps drifting because the market under-reacts.
+        check: Look at estimate revisions in the following weeks.
+
+  language:
+    about: >-
+      Companies reuse 80-90% of the wording in each filing. When a section suddenly gets rewritten,
+      or a phrase disappears (like "price increase" or "impact of tariffs"), something in the business
+      changed and lawyers rewrote the disclosure to match. Researchers found big rewrites predict
+      weaker returns ("Lazy Prices").
+    signals:
+      - title: Big rewrite vs last time
+        match: {column: similarity, below: 55}
+        priority: 1
+        why: (1) a real change in the business (new risk, lost customer, new product); (2) a new CFO/GC rewriting style; (3) a new accounting standard forcing new text.
+        means: Case (1) is the signal. Read what's new, not what's the same.
+        check: Open the ticker's language report and read the "new" and "gone" phrases in context.
+      - title: A phrase disappeared
+        match: {column: loudest change, contains: ["gone:", "dropped"]}
+        why: Management stops saying things that are no longer true or no longer flattering (e.g. a price increase that's done, or a headwind that's gone).
+        means: A dropped tailwind (like "price increase") often means growth from it has ended.
+        check: Find the last filing that used the phrase and what number it was attached to.
+  footnotes:
+    about: >-
+      The footnotes are the part of a 10-Q/10-K almost nobody reads, and companies reuse them nearly
+      word for word every quarter. So when a revenue-recognition policy gains a sentence about
+      "extended payment terms", a segment note now says the CEO reviews things differently, or a
+      reserve note adds "management's judgment", a lawyer changed it because something in the business
+      changed. These edits often show up a quarter or two BEFORE the numbers move (receivables, margins,
+      write-downs), and the market prices the headline numbers, not the note. One caveat: when a new
+      accounting rule (ASU) hits, every company rewrites the same note at once; those are marked down.
+    signals:
+      - title: Revenue recognition wording changed
+        match: {column: Area, contains: "revenue"}
+        priority: 1
+        why: >-
+          (1) new deal terms with customers or distributors (longer payment terms, rebates, rights of
+          return, bill-and-hold) that pull revenue forward or make it depend on estimates; (2) a new
+          product or business model (subscriptions, bundles, gross vs. net as an agent); (3) a new
+          accounting rule or an SEC comment letter forcing more detail.
+        means: >-
+          Case (1) is a classic short setup: revenue booked today that cash may not back later. Watch
+          receivables (DSO) and deferred revenue next quarter. Case (2) can be a long catalyst if it's a
+          better model the Street hasn't modeled.
+        check: >-
+          Open the company file and read the new sentences; then check whether receivables grew faster
+          than sales (red flags tracker) and whether the SEC sent a comment letter on revenue.
+      - title: Segment structure changed
+        match: {column: Area, contains: "segments"}
+        priority: 2
+        why: >-
+          (1) a reorganization (new CEO, new reporting lines); (2) merging a weak segment into a strong one
+          so the weak one's trend disappears from view; (3) the new segment-expense rule (ASU 2023-07) forcing
+          more detail (marked down in the score).
+        means: >-
+          (2) is the one to catch: a segment that gets folded away was usually shrinking or losing money. A
+          NEW segment broken out is often a business management wants valued separately (spin, sale, or a re-rate).
+        check: Rebuild the old segment split from last year's 10-K and see which line the folded segment was hiding in.
+      - title: Related-party footnote changed
+        match: {column: Area, contains: "related party"}
+        priority: 1
+        why: (1) a new deal with an insider, founder or big holder (leases, loans, services); (2) an existing one grew; (3) a cleanup after an audit.
+        means: Related-party deals are where value leaks to insiders; a new one is a governance flag judges love in a short pitch.
+        check: Read the size and terms; compare with the proxy statement (DEF 14A) section on related transactions.
+      - title: Reserve or estimate footnote changed
+        match: {column: Area, contains: "reserves"}
+        priority: 2
+        why: >-
+          (1) the company changed an assumption (bad-debt rate, warranty rate, inventory obsolescence) which
+          can release or build profit quietly; (2) a real problem growing (more returns, a recall, slower
+          payers); (3) a lawsuit or contingency moving from "remote" to "reasonably possible".
+        means: >-
+          A reserve released to hit earnings flatters this quarter and hurts later (short tell). A reserve
+          built ahead of bad news is management being careful; the bad news is often in the next quarter.
+        check: Compare the reserve balance as a % of sales or receivables over 4 quarters; a falling ratio with "change in estimate" wording is the tell.
+      - title: A reserve was released or built
+        match: {column: What changed, contains: ["reserve released or built", "an estimate proved wrong"]}
+        priority: 1
+        what: "Management changed a reserve estimate (warranty, bad debt, returns, inventory or litigation)."
+        why: >-
+          (1) the problem really was smaller (or bigger) than feared, e.g. fewer product replacements after a
+          recall; (2) management needed to hit a number and the reserve was the easiest dial (releases flow
+          straight to profit, with no cash); (3) a routine true-up at year end.
+        means: >-
+          A release flatters THIS quarter's margin with no cash behind it, so strip it out before comparing to
+          the Street. But a release can also be genuine good news about the underlying problem. Both matter:
+          for a short, it's low-quality earnings; for a long, check whether the beat survives without it.
+        check: Size the release vs. the quarter's gross profit or EPS beat, and read whether the cause is stated (fewer claims) or vague.
+      - title: Customer concentration footnote changed
+        match: {column: Area, contains: "concentration"}
+        priority: 2
+        why: (1) a big customer grew or shrank past the 10% disclosure line; (2) a customer was lost; (3) a distributor consolidated.
+        means: A customer appearing above 10% raises dependence risk; one dropping below can be a lost account the company never announced.
+        check: Cross-check the supply chain tracker (data/supply_chain/) for the customer's name and share.
+      - title: An accounting policy changed
+        match: {column: Area, contains: "accounting policy"}
+        priority: 3
+        why: (1) a new accounting rule everyone adopted (usually); (2) a voluntary change in method (depreciation lives, capitalizing costs) that lifts profit; (3) an error being corrected quietly ("out-of-period", "immaterial revision").
+        means: (2) and (3) are the ones that matter. Voluntary changes that raise profit and quiet error fixes are classic short-seller evidence.
+        check: Look for "change in estimate", "useful life" or "revision" in the new sentences and size the profit effect.
+      - title: A brand-new footnote appeared
+        match: {column: What changed, contains: "NEW footnote"}
+        priority: 1
+        why: (1) a new kind of transaction (supplier finance, factoring, a VIE, a sale-leaseback, a restructuring plan); (2) a new accounting rule requiring a new note; (3) an acquisition bringing new disclosures.
+        means: New transaction types are often financing in disguise (supplier finance and factoring flatter operating cash flow). Find out which one it is.
+        check: Read the new footnote in full and see whether operating cash flow benefited.
+      - title: The company stopped saying something
+        match: {column: What changed, contains: ["footnote REMOVED", "stopped mentioning"]}
+        priority: 3
+        why: (1) the item ended (a loan repaid, a lawsuit settled); (2) it got smaller than the disclosure threshold; (3) it was moved to another note.
+        means: Usually benign. It matters when what disappeared was a reassuring statement ("no customer exceeded 10%", "in compliance with all covenants").
+        check: Search the new filing for the removed wording to see if it just moved.
+
+  insiders:
+    about: >-
+      Insiders sell for many reasons (taxes, houses, diversification) but buy for one: they think
+      the stock is cheap. Clusters (several insiders at once) and buys after a big fall are the
+      strongest versions in the academic research.
+    backtest: insider_cluster
+    side: long
+    backtest_note: "Your own data says clusters alone are not enough: use them as a lead plus a second reason."
+    signals:
+      - title: CEO or CFO in the cluster
+        match: {column: Insiders, contains: "CEO/CFO"}
+        priority: 1
+        why: The people who see the numbers first are buying; often after a sell-off they think is overdone.
+        means: Strongest version of the signal, but still a lead.
+        check: Ask what the market is worried about (read the last call) and whether insiders could know it's wrong.
+      - title: Buying after a big fall
+        match: {column: Off 52w high, below: -40}
+        why: Either insiders know the fall is overdone, or they're signalling confidence before bad news.
+        means: The best long ideas here come with a specific reason the market is wrong.
+        check: Compare the buy size with each insider's existing stake and salary.
+
+  activists:
+    about: >-
+      A 13D means an investor owns 5%+ and intends to influence the company. Known activists have
+      playbooks (sale, buyback, board seats, cost cuts), so a new 13D is a ready-made catalyst.
+      13F fund holdings are up to 45 days old: use them for 'who owns this', not timing.
+    backtest: activist_13d
+    side: long
+    signals:
+      - title: Saba buying closed-end funds
+        match: {column: Investor, contains: "Saba"}
+        why: Saba buys closed-end funds trading below net asset value and pushes them to tender or liquidate to close the discount.
+        means: An arbitrage, not a business thesis; not pitch material, but a good interview example of activism.
+        check: The fund's discount to NAV is the whole trade.
+      - title: Icahn stepping up a campaign
+        match: {column: Investor, contains: "ICAHN"}
+        why: An amendment (13D/A) means the stake or demands changed.
+        means: Read what changed in Item 4; new demands or a bigger stake raise the odds of a catalyst.
+        check: Item 4 of the 13D/A.
+
+  short_interest:
+    about: >-
+      Short interest shows how many shares are bet against a company. High short interest means
+      informed sellers disagree with the price (often right on average); high days-to-cover means
+      shorts could get squeezed if good news lands.
+    signals:
+      - title: Short interest jumped
+        match: {column: Change vs last report, above: 25}
+        priority: 1
+        why: (1) a new short report or thesis circulating; (2) hedging around a convertible bond or merger arbitrage; (3) a new short position by a fund.
+        means: A sudden jump with no convert or merger is a bet against the company; find their thesis.
+        check: Search for a short report, and check for convertible bond issuance (convert arbitrage shorts look like bearish bets but aren't).
+      - title: Crowded short (high days to cover)
+        match: {column: Days to cover, above: 10}
+        why: Many shares short relative to normal trading volume.
+        means: For a short pitch, crowding raises squeeze risk; for a long, it can add fuel if the catalyst hits.
+        check: Look at borrow cost (not free) and upcoming catalysts.
+  lawsuits:
+    about: >-
+      A shareholder lawsuit is a LAGGING signal: it follows a stock drop that already happened. Its value
+      is in what it reveals: what is alleged (accounting is far worse than a missed forecast), who is
+      suing (institutional firms take stronger cases than volume advertisers), and whether it confirms
+      a thesis you already have (a short report, a red flag, an SEC comment letter). Commercial suits
+      between rivals are moat fights the Street rarely models.
+    quiet: "No new suits matched a signal this week. Quiet is the normal state."
+    signals:
+      - title: A suit names your company or a rival
+        match: {line: "Your names and their rivals: (?P<n>\\d+)", above: 1}
+        priority: 1
+        what: "{n} suit(s) involve your names or their rivals."
+        why: >-
+          (1) a stock drop the plaintiffs blame on misleading statements (securities suit); (2) a fight over
+          a market (patent, antitrust, trade secrets between rivals); (3) an industry-wide practice under attack.
+        means: >-
+          Read the allegations against your thesis. A rival sued over a weak product or sales practice can be
+          share gain for your name; an industry-wide claim is a risk to yours too.
+        check: "Open the complaint on CourtListener (link in the table) and find the paragraph on what was false."
+      - title: Accounting or restatement allegations
+        match: {line: "Accounting / restatement allegations: (?P<n>\\d+)", above: 1}
+        priority: 2
+        what: "{n} suit(s) or investigation(s) allege accounting problems."
+        why: >-
+          (1) a restatement or non-reliance 8-K already happened; (2) the auditor flagged a material weakness;
+          (3) a short report alleged it. Accounting cases settle for more and are dismissed less often.
+        means: "Short ideas: the stock often keeps falling as CFO/auditor changes and late filings follow. Check the red-flag and comment-letter trackers for the same name."
+        check: "Search the company's 8-Ks for Item 4.02 (non-reliance) and its 10-K for 'material weakness'."
+      - title: Law firm pile-on
+        match: {line: "Pile-ons \\(\\d+\\+ law firms on one case\\): (?P<n>\\d+)", above: 1}
+        priority: 3
+        what: "{n} case(s) with many law firms advertising."
+        why: "Firms pile on when they expect big damages: a large drop in a widely held stock. It is about the size of the drop, not proof of fraud."
+        means: "The drop is priced. For a LONG: if the business is fine, a pile-on after a one-off miss can be a buying moment (D&O insurance usually pays). For a SHORT: only useful if the allegations match your own evidence."
+        check: "Is an institutional firm (Robbins Geller, Bernstein Litowitz, Labaton, Kessler Topaz) among them? That raises the odds the case survives dismissal."
+      - title: Suit follows a short-seller report
+        match: {line: "Suits after a short-seller report: (?P<n>\\d+)", above: 1}
+        priority: 3
+        what: "{n} suit(s) cite a short-seller report."
+        why: "Plaintiff firms copy the short's allegations because the report did the investigation for them."
+        means: "Partial validation of the short thesis; read the original report, it is often a free forensic template for your own pitch."
+        check: "Has the company rebutted point by point, or only called it 'misleading'?"
+      - title: Big commercial suits
+        match: {line: "Big commercial suits \\(antitrust, patent, fraud, trade secrets\\): (?P<n>\\d+)", above: 1}
+        priority: 4
+        what: "{n} new federal commercial suit(s) involving $1bn+ listed companies."
+        why: "(1) rivals fighting over a market (patent, trade secrets); (2) customers or rivals attacking pricing power (antitrust); (3) patent-licensing firms (noise)."
+        means: "Rival-vs-rival suits are moat signals; antitrust suits attack the business model; NPE patent suits rarely matter."
+        check: "Who is the plaintiff? A listed rival or a government-probe follow-on is real; an unknown LLC is usually not."
+
+  comment_letters:
+    about: >-
+      SEC staff review filings and send letters when the accounting looks off. The letters go public
+      only after the review ends, and almost nobody reads them. Repeated rounds on revenue,
+      impairment or non-GAAP numbers mean the SEC isn't satisfied with the answer.
+    backtest: comment_letter
+    side: short
+    signals:
+      - title: SEC asking about revenue or impairments
+        match: {column: Topics, contains: ["Revenue recognition", "Impairment"]}
+        why: Those are the two judgment-heavy areas where companies most often stretch.
+        means: The SEC's question tells you exactly where an expert thinks the numbers are soft.
+        check: Read the company's reply; "respectfully" means pushback, "will revise" means they gave in.
+      - title: Company pushed back
+        match: {column: Status, contains: "pushed back"}
+        why: Management defended its accounting instead of changing it.
+        means: A second SEC letter after a pushback means the defence didn't work.
+        check: Read the rounds in order.
+
+  warn:
+    about: >-
+      The federal WARN Act makes employers with 100+ workers give 60 days' written notice before a
+      plant closing or a mass layoff (50+ at one site), and states post the notices (NY and NJ make it
+      90 days and cover smaller firms). So a notice names the site and headcount up to two months
+      before the layoff, and often before the company says anything on a call or in an 8-K. Fed
+      researchers (Cleveland Fed, Krolikowski and Lunsford) found WARN counts lead jobless claims,
+      which is the macro use. The stock use is narrower: a notice is a fact about one site, so it
+      matters when it is big relative to the company, a closure, or not yet disclosed to investors.
+    signals:
+      - title: Big layoff the company hasn't told investors about
+        match: {column: Signs, contains: "Not in SEC filings yet", also: {column: Signs, contains: "Big:"}}
+        priority: 1
+        why: >-
+          (1) demand is weaker than management has said, so they are cutting capacity quietly
+          (most common for manufacturers and distributors); (2) a planned restructuring that will be
+          announced with the next earnings, so it is a cost-cut (margin up) story, not a demand story;
+          (3) a site consolidation or move to a cheaper state/country, headcount moves rather than
+          disappears; (4) a contract loss at a services firm (call centers, staffing, logistics), which
+          usually means a named customer left.
+        means: >-
+          Short or avoid if it is (1) or (4): revenue is the problem and the Street hasn't cut numbers.
+          Can be a long if it is (2) and the stock is cheap on depressed margins. Restructuring angle:
+          closures at a levered company often come right before a covenant reset or an LME.
+        check: >-
+          Read the notice (site, job types, closure vs layoff), then the last call transcript: did
+          management mention this site or "footprint optimization"? A closure of a plant that makes one
+          product line tells you which segment is weak.
+      - title: Site closure at a listed company
+        match: {column: Signs, contains: "Site closure"}
+        priority: 2
+        why: >-
+          (1) consolidating into fewer, bigger sites (margin story); (2) losing the business that site
+          served (a customer, contract or product line); (3) cost of labor or regulation in that state;
+          (4) a pre-bankruptcy or post-acquisition footprint cut.
+        means: Closures are permanent, so they show up as restructuring charges next quarter and lower capacity after.
+        check: Match the site to a segment in the 10-K's properties list (Item 2) and see if that segment's sales are already falling.
+      - title: First WARN notice in 12 months
+        match: {column: Signs, contains: "First WARN in 12 months"}
+        priority: 3
+        why: >-
+          (1) a change in direction: a company that was hiring is now cutting (the most informative
+          case); (2) one-off: a single site or acquired business being cleaned up.
+        means: A first notice from a growth company is often the earliest public sign that growth has slowed.
+        check: Compare with the hiring tracker (job postings falling too?) and with the last guidance.
+      - title: Layoffs surging vs last year's pace
+        match: {column: Signs, contains: "Surge vs last year's pace"}
+        priority: 3
+        why: (1) demand falling faster than expected; (2) a restructuring program in its execution phase (several sites in a row); (3) seasonal or contract-driven (staffing, logistics, retail after holidays).
+        means: Several notices across sites and states in a few weeks usually means a company-wide program, not a local problem.
+        check: Look for an 8-K item 2.05 or a restructuring line in the last 10-Q; if absent, the market may not have it.
+      - title: Notice at one of your names or peers
+        match: {column: Signs, contains: "Your name"}
+        priority: 1
+        why: A notice at your company or a peer is direct evidence on capacity, demand or cost.
+        means: At a peer, ask whether it is industry-wide (bad for your long too) or share moving to your company (good).
+        check: Read the notice and the peer's last call for the reason given.
+      - title: Labor market read
+        match: {line: 'Workers in WARN notices, last 4 weeks: [\d,]+ vs [\d,]+ a year ago \((?P<n>[+-]?\d+)%\)', above: 25}
+        priority: 4
+        what: 'WARN headcount is {n}% vs a year ago (last 4 weeks).'
+        why: (1) a broad slowdown in hiring demand; (2) one or two giant notices (a big closure) skewing a small total; (3) policy-driven cuts (federal contractors, tariffs hitting manufacturers).
+        means: A sustained rise leads jobless claims by weeks; for markets it is a soft-landing-vs-recession input, and for restructuring it means more cases next year.
+        check: Strip out the single biggest notice and see if the rise holds; compare with weekly initial claims on the macro page.
+
+  recalls:
+    about: >-
+      A recall is a cost (repairs, refunds, destroyed product), a demand hit (people avoid the brand for a
+      while) and sometimes a legal tail (lawsuits, consent decrees). Markets usually price the headline the
+      day it hits, but they price it badly: they react to the scary word and miss the units, the cost per
+      unit and the fix. The edge is in the details the government files hold weeks earlier: how many units,
+      whether a fix exists yet, whether it is a REPEAT of an earlier recall, and whether NHTSA has an
+      escalated probe open (most Engineering Analyses end in a recall). Academic work (Jarrell and
+      Peltzman 1985; Rupp 2004 on auto recalls) finds the losses cluster in severe and repeat recalls,
+      and that rivals often lose too when consumers blame the whole category.
+    signals:
+      - title: Material recall the stock hasn't priced
+        match: {column: Signs, contains: "Stock hasn't reacted"}
+        priority: 1
+        why: >-
+          (1) the market saw the headline but not the size: units x cost per unit is only in the filing;
+          (2) the recall is spread over several notices, so no single one looked big; (3) the company has
+          a warranty reserve that already covers it (then it is not news; check the 10-Q warranty note);
+          (4) our cost guess is too high (cheap fix, low response rate). Inference: our cost is a rough guess.
+        means: >-
+          If (1) or (2) and the reserve looks thin, this is a short lead or a reason to trim a long before
+          the next quarter's warranty charge. If (3), ignore it.
+        check: >-
+          Read the 10-Q/10-K warranty reserve roll-forward (accruals vs payments) and compare the quarter's
+          accrual with our cost guess; then read the recall's remedy (replace a part, software, refund).
+      - title: Recall with no fix available yet
+        match: {column: Signs, contains: "No fix available yet"}
+        priority: 1
+        why: >-
+          (1) the root cause isn't understood yet, so the cost is open-ended; (2) parts shortage at a
+          supplier; (3) the fix needs a redesign or a regulator to approve it. Owners are told to wait,
+          which hurts the brand and resale values more than a quick fix.
+        means: >-
+          Open-ended costs are the ones analysts under-model. Bearish for the maker until the fix ships;
+          for a supplier named in the notice, a possible charge-back. A catalyst date exists: when the fix ships.
+        check: Look for the expected remedy date in the notice and any NHTSA probe on the same component.
+      - title: Repeat recall (the first fix failed)
+        match: {column: Signs, contains: "Repeat recall"}
+        priority: 1
+        why: >-
+          (1) the first remedy didn't solve the defect (the company pays twice); (2) the recall population
+          is being widened after more failures; (3) replacement parts from an earlier recall are themselves
+          defective (e.g. Takata inflators used as replacements).
+        means: >-
+          Repeat recalls are the expensive, credibility-hurting kind: they invite NHTSA recall queries,
+          civil penalties and class actions. Bearish; also a quality-culture tell for a short pitch.
+        check: Compare units and remedy with the earlier recall number named in the notice.
+      - title: Escalated NHTSA probe open
+        match: {column: Signs, contains: "Escalated NHTSA probe open"}
+        priority: 2
+        why: >-
+          NHTSA escalates a Preliminary Evaluation to an Engineering Analysis when it thinks a defect is
+          likely real. Most EAs end in a recall or a forced remedy; a Recall Query asks whether an earlier
+          recall's fix was enough.
+        means: The recall hasn't happened yet, so it is not priced; size it with the probe's vehicle count.
+        check: Read the probe summary (vehicle count, complaints, injuries) and the maker's last 10-Q legal note.
+      - title: Serious recall (Class I, deaths, do-not-drive)
+        match: {column: Signs, contains: "Serious:"}
+        priority: 2
+        why: >-
+          (1) a real safety failure (contamination, fire, crash risk) that regulators rate the most severe;
+          (2) for food, a plant problem (Listeria in a plant often means a shutdown and lost shelf space);
+          (3) for devices, a design or software flaw that can repeat across product lines.
+        means: >-
+          Severity drives the stock reaction and the lawsuits. For food and devices, a Class I at a plant or
+          a flagship product can cost a quarter of share; check whether competitors gain the shelf.
+        check: Is it one lot or a whole product line? Is the plant shut? Is there an outbreak or a death?
+      - title: Recall surge vs last year
+        match: {column: Signs, contains: "Recall surge"}
+        priority: 3
+        why: >-
+          (1) a quality problem spreading across products or plants (new supplier, cost cuts, rushed
+          launches); (2) a new regulator focus on the category; (3) one defect split into many notices.
+        means: A surge is an operations story; it often shows up later as warranty expense and lower margins.
+        check: Group the recalls by component and plant; one root cause or many?
+      - title: Recall at one of your names or peers
+        match: {column: Signs, contains: "Your name"}
+        priority: 1
+        why: A recall at your company or a peer is direct evidence on quality, cost and share.
+        means: At a peer, ask whether customers will switch to your company (good for a long) or blame the category (bad).
+        check: Read the notice's units and fix, then the company's warranty or returns line.
+      - title: An over-the-air fix (cheap)
+        match: {column: Signs, contains: "Over-the-air fix"}
+        priority: 4
+        why: The fix is a software download, so a big headline unit count costs almost nothing.
+        means: If the stock fell on the headline, it may be an overreaction (long angle).
+        check: Confirm all affected vehicles can take OTA updates (older ones may need a dealer visit).
+
+  # ---------------------------------------------------------------- credit and restructuring
+  distress:
+    about: >-
+      Companies in trouble must disclose it: going-concern doubt, forbearance, missed coupons,
+      delisting warnings, hired restructuring advisors. These come in a typical order, so the stage
+      of a company tells you how close a restructuring is and which security is the fulcrum.
+    backtest: distress
+    side: short
+    backtest_note: "Caveat: delisted names often drop out of the price data, so the real number is likely better."
+    signals:
+      - title: Forbearance agreement
+        match: {column: Signs, contains: "Forbearance"}
+        priority: 1
+        why: The company already broke a loan term (missed a payment or covenant) and lenders agreed not to act for now.
+        means: Lenders hold the cards; a deal (amend-and-extend, LME or Chapter 11) usually follows within months.
+        check: Read the forbearance 8-K for the end date and the milestones lenders demanded.
+      - title: Skipped an interest payment
+        match: {column: Signs, contains: ["Skipped an interest payment", "Chose not to pay interest"]}
+        priority: 1
+        why: Using the 30-day grace period to negotiate; companies skip coupons on purpose to force creditors to the table.
+        means: Restructuring is near; the bonds' price says how much the market expects to recover.
+        check: Look up the bond prices in data/bonds/LATEST.md and the grace period end date.
+      - title: Going-concern warning
+        match: {column: Signs, contains: "Going-concern"}
+        why: The auditor or management doubts the company can pay its bills for the next 12 months.
+        means: Common in tiny companies that raise equity constantly; serious in companies with real debt.
+        check: Compare cash with the next 12 months of burn and debt maturities.
+      - title: Hired restructuring advisors
+        match: {column: Signs, contains: "restructuring advisors"}
+        why: Management is preparing options before a deadline.
+        means: 'The best stage for a restructuring case: the outcome is open and the work is to predict it.'
+        check: Find the maturity or covenant that is forcing the timeline.
+      - title: Filed for bankruptcy
+        match: {column: Signs, contains: "Filed for bankruptcy"}
+        why: Talks failed or a pre-packaged deal needed a court to bind holdouts.
+        means: Read the first-day declaration; it is the company's own story of what went wrong.
+        check: The docket tracker shows who is fighting whom.
+
+  bankruptcy:
+    about: >-
+      The first days of a Chapter 11 tell you who is in control: whoever lends the DIP (new money,
+      paid first) usually steers the case, and the first-day declaration lays out the capital
+      structure and the story of what went wrong.
+    signals:
+      - title: Public company filed
+        match: {column: Case, regex: 'PUBLIC \((?P<who>[A-Z]+)\)'}
+        priority: 1
+        why: A listed company's equity is now usually worthless unless the plan leaves value for it.
+        means: 'Great case material: public filings, bond prices and a real waterfall.'
+        check: Open the docket, read the first-day declaration, and find the DIP lender.
+      - title: New DIP loan
+        match: {column: What, contains: "DIP"}
+        why: The company needs cash to run during the case; existing lenders often provide it to keep control.
+        means: DIP terms (who lends, roll-up, milestones) predict who ends up owning the company.
+        check: Look for a "roll-up" (old debt converted into super-priority DIP debt) in the motion.
+
+  bonds:
+    about: >-
+      Bond prices are the market's estimate of recovery. 90+ means full repayment expected; 20-70 is
+      the fulcrum zone, the class likely to get the equity in a restructuring; under 20 is little or
+      nothing. Different prices across one company's bonds show which class the market thinks is
+      senior in practice.
+    signals:
+      - title: Bonds in the fulcrum zone
+        match: {column: Median px, above: 20, below: 80}
+        priority: 1
+        why: The market expects a haircut but not a wipeout.
+        means: 'The interesting question in any restructuring case: which class converts to equity and at what value.'
+        check: 'Build the waterfall: enterprise value vs each class in order of seniority.'
+      - title: Same company, very different bond prices
+        match: {column: Bond ladder, regex: "\\*\\*(9\\d)\\*\\*.*\\*\\*([1-4]\\d)\\*\\*"}
+        why: Different seniority or collateral (secured vs unsecured), or one bond moved into a better position in an LME.
+        means: The gap is the market pricing structural priority; that's what LME fights are about.
+        check: Read the bond indentures or the latest exchange 8-K to see which class got primed.
+
+  ratings:
+    about: >-
+      Rating agencies move slowly, so a downgrade usually confirms what bond prices already showed.
+      The exception is a downgrade that crosses a line (BBB- to BB+ = 'fallen angel', or into CCC)
+      because some funds are forced to sell.
+    signals:
+      - title: Fallen angel or cut into CCC
+        match: {column: New, regex: '^(BB[+-]?|Ba\d|B[+-]?|B\d|CCC.*|Caa\d|Ca|CC|C)$', also: {column: Direction, contains: Downgrade}}
+        priority: 1
+        why: Leverage rose or earnings fell enough that the agency thinks repayment is less certain.
+        means: Forced selling by investment-grade or CLO funds can push bonds below fair value, a classic distressed opportunity.
+        check: Compare the bond price before and after; a big drop on a downgrade the market already expected is the forced-selling kind.
+
+  deals:
+    about: >-
+      Restructuring deals show which tools are in fashion (LMEs vs Chapter 11, DIP sizes, who the
+      advisors are). M&A shows where buyers think value is. Both are your best interview talking
+      points because they're current and specific.
+    signals:
+      - title: Debt exchange / LME
+        match: {column: What happened, contains: "Debt exchange / LME"}
+        priority: 1
+        why: >-
+          The company is buying time out of court: swapping debt for new debt with later maturities,
+          often giving some lenders priority. In 2026, LMEs became less common: J.Crew/Serta blockers
+          are in most new loan documents, courts made aggressive uptiers riskier (Serta reversed at the
+          Fifth Circuit, Dec 2024), and about half of companies that did one re-defaulted within a year.
+        means: Ask whether this one fixes the balance sheet or just extends the runway; most only extend it.
+        check: Compare the new maturities with projected cash flow; read who was left out.
+      - title: Support agreement signed
+        match: {column: What happened, contains: "support agreement"}
+        why: Enough creditors agreed to a deal to bind the rest, usually through a quick Chapter 11.
+        means: The outcome is mostly decided; the open question is the treatment of classes outside the RSA.
+        check: Find which classes signed and what each recovers.
+      - title: Take-private
+        match: {column: Type, contains: "Going-private"}
+        why: A buyer (often private equity) thinks the public market undervalues the business.
+        means: Look at the multiple paid; it sets a marker for comparable public companies.
+        check: Compare the price with the 52-week high and the premium.
+
+  lme:
+    about: >-
+      Liability management exercises (LMEs) are out-of-court debt deals that buy time, usually by
+      letting some lenders jump ahead of others. They are the main way stressed companies avoid
+      Chapter 11 today, so each one tells you who has leverage in a capital structure. They fell in
+      2026 (about 19 companies in the 12 months to Aug 2026 vs 33 a year earlier, per PitchBook/LSTA
+      data) because blockers are in most new loans, Serta made uptiers legally risky, and cheap
+      syndicated refinancing gave companies an easier exit.
+    signals:
+      - title: Uptier (priming exchange)
+        match: {section: Scoreboard, column: LME type, contains: Uptier, who: Examples}
+        priority: 1
+        why: >-
+          A majority of lenders agree to swap into new debt ranked ahead of everyone else, often
+          with new money; it works only if the loan documents let a majority change priority.
+        means: The left-out lenders lose recovery; expect litigation, especially after the Fifth Circuit's Serta reversal (Dec 2024).
+        check: Find whether the credit agreement had a Serta blocker and who was left out.
+      - title: Drop-down (asset transfer)
+        match: {section: Scoreboard, column: LME type, contains: Drop-down, who: Examples}
+        why: The company moves valuable assets (IP, a business unit) to a subsidiary outside the lenders' collateral and borrows against them.
+        means: Existing lenders' collateral shrinks; recovery for them falls unless they're part of the deal.
+        check: Look for a J.Crew blocker in the docs and which lenders funded the new debt.
+      - title: Lenders adding LME protection (blockers)
+        match: {section: Scoreboard, column: LME type, contains: blocker, who: Examples}
+        why: Lenders learned from J.Crew, Serta and Chewy and now write the loopholes shut (83% of loans had J.Crew blockers in Q1 2026, per Covenant Review).
+        means: Fewer aggressive LMEs are possible, so more stressed companies will end up negotiating consensually or in Chapter 11.
+        check: Read which blocker (J.Crew, Serta, Chewy, omni) the new document added.
+      - title: LME first, Chapter 11 later
+        match: {section: "LME first", column: Chapter 11, regex: '\d{4}'}
+        priority: 1
+        why: >-
+          The LME bought time but didn't cut enough debt. Harvard's Roe and Rotaru found fewer than
+          half of companies avoided bankruptcy or another default within a year of a coercive LME,
+          and only 22% within two years.
+        means: Classic interview point (the "Chapter 22"). For a case, ask whether the runway the LME bought reaches past the real problem.
+        check: Compare the LME's new maturities with the year the business was supposed to recover.
+
+  docket:
+    about: >-
+      A restructuring is a negotiation; court objections show who thinks they're being treated
+      unfairly. No objections in a pre-pack is normal; a fight from left-out creditors is where cases
+      get interesting.
+    signals:
+      - title: Objections or lawsuits on file
+        match: {line: '^(?P<n>[1-9]\d*) objection'}
+        priority: 1
+        why: A creditor class thinks the plan or DIP takes value from it.
+        means: The objector's argument is the best summary of the case's weak spot.
+        check: Read the objection's first pages.
+      - title: Lenders being primed
+        match: {line: 'prim(ing|ed)'}
+        why: New money is being put ahead of existing lenders.
+        means: 'Classic LME/DIP fight: who gets primed loses recovery.'
+        check: Read the DIP motion's priority section.
+
+
+  claims:
+    about: >-
+      Anyone who buys a bankruptcy claim must file a public transfer notice (Rule 3001(e)), so the
+      docket shows who is buying the debt of a company in Chapter 11. Buyers underwrite the
+      recovery before paying, so their buying tells you what smart money thinks a class will
+      recover. Specialist trade-claim shops buy in nearly every case (routine); a distressed fund
+      buying, or one buyer piling into one case, is the signal. Amounts are face value; the prices
+      paid are private.
+    signals:
+      - title: Distressed fund buying claims
+        match: {section: Signals, line: '^Distressed fund buying: (?P<who>[^(]+)'}
+        priority: 1
+        why: >-
+          (1) the fund thinks the claim will recover more than the price it paid; (2) it wants
+          votes in a class to shape the plan; (3) it is building a position in the class likely
+          to get the new equity (the fulcrum).
+        means: >-
+          A vote of confidence in that class's recovery. Compare the plan's recovery estimate with
+          what the bonds or loans trade at: a gap is a pitchable view, and the fund is a party to
+          name in an interview.
+        check: Find which class the claims sit in (claims register or disclosure statement) and the plan's recovery for it.
+      - title: One buyer piling into one case
+        match: {section: Signals, line: '^One buyer piling in: (?P<who>[^(]+)'}
+        priority: 1
+        why: >-
+          (1) a blocking stake: a class accepts a plan only with 2/3 of the dollars and more than
+          half of the holders voting, so just over 1/3 of the dollars is a veto; (2) a cheap route
+          into the reorganized equity; (3) a trade-claim shop running a volume program (low conviction).
+        means: Expect that buyer at the negotiating table; a holdout fight or better treatment for its class.
+        check: Compare the buyer's total with the class size in the disclosure statement.
+      - title: Claims trading speeding up
+        match: {section: Signals, line: '^Trading speeding up: (?P<who>[^(]+)'}
+        why: >-
+          (1) a plan or disclosure statement just put a number on recoveries; (2) the claims bar
+          date passed, so filed claims can trade; (3) vendors cashing out because the case is dragging.
+        means: Buyers are paying for the recovery the plan implies; if you think the plan is too rosy (or too low), that is the trade.
+        check: Look for a disclosure statement or bar-date order in the weeks before the surge.
+      - title: Bank desks buying claims
+        match: {section: Signals, line: '^Bank desks in the flow: (?P<who>[^(]+)'}
+        why: The bank is usually a middleman buying for a fund client.
+        means: The real buyer shows up in a later notice moving the claim from the bank to a fund.
+        check: Watch the next transfers out of the bank's name.
+
+  warroom:
+    about: >-
+      The war room keeps the live restructurings worth knowing cold for interviews: the stage, size,
+      DIP and bond prices tell you what the market expects each class to recover.
+    signals:
+      - title: Chapter 11 cases
+        match: {column: Stage, contains: "Chapter 11"}
+        why: The deal failed out of court or needed a court to bind holdouts.
+        means: 'Know the DIP, who gets the equity, and one reason it filed: that''s a complete interview answer.'
+        check: Open the case file's interview brief.
+      - title: Stressed or LME cases
+        match: {column: Stage, contains: ["Stressed", "LME"]}
+        why: Warning signs or an out-of-court deal, but no filing yet.
+        means: Best for "predict what happens" case practice.
+        check: Find the next maturity and how much cash covers it.
+
+  # ---------------------------------------------------------------- markets and calendar
+  contagion:
+    about: >-
+      Distress spreads along contracts. Companies must disclose customers over 10% of sales, big
+      tenants and every loan a BDC holds, so a filing names who is exposed before the hit shows up
+      in their results. The market usually prices the distressed company in days but the
+      counterparties a quarter later, when the bad-debt charge, lost rent or loan mark is reported.
+    signals:
+      - title: Big customer is in Chapter 11
+        match: {section: "Biggest second-order", column: Channel, contains: Customer, also: {column: Distress stage, contains: ["Chapter 11", "RSA"]}}
+        priority: 1
+        what: "A supplier to a bankrupt company."
+        why: >-
+          (1) the debtor stops paying pre-filing bills, which become unsecured claims; (2) it closes
+          stores/plants, so volume falls; (3) it squeezes suppliers for better terms as a condition of
+          'critical vendor' status. Offset: goods shipped in the last 20 days get 503(b)(9) priority.
+        means: >-
+          Short lead: if the customer is 10%+ of sales, guidance usually comes down the next quarter.
+          Size the receivable against the filer's quarterly EBITDA; under ~10% is a shrug, over ~30% is
+          a story. Long lead the other way only if the filer has credit insurance and the Street overreacts.
+        check: The filer's latest 10-Q receivables note and whether it is on the debtor's critical-vendor or top-30 unsecured creditor list (first-day filings).
+      - title: Big customer is stressed (not filed yet)
+        match: {section: "Biggest second-order", column: Channel, contains: Customer, also: {column: Distress stage, contains: ["LME", "Bonds", "SEC distress", "Stressed", "downgrade"]}}
+        priority: 2
+        what: "A supplier to a company in trouble."
+        why: (1) the customer stretches payment terms to save cash; (2) it cuts orders; (3) it asks for price cuts. A filing would freeze its bills.
+        means: 'Early warning: watch the supplier''s DSO and receivables share; this is when the risk is cheapest to short or hedge.'
+        check: Is the customer's share of the supplier's receivables rising faster than its share of sales (slow payment)?
+      - title: Landlord exposed to a distressed tenant
+        match: {section: "Biggest second-order", column: Channel, contains: Tenant}
+        priority: 2
+        what: "A REIT/landlord with a troubled tenant."
+        why: (1) the tenant rejects or renegotiates leases in Chapter 11 (s.365); (2) it closes locations out of court; (3) it simply pays late.
+        means: The landlord's lost-rent claim is capped (s.502(b)(6)) so most of the hit is re-leasing time and downtime. Matters if the tenant is 3%+ of rent or the space is hard to re-let.
+        check: 'The REIT''s supplemental package: tenant rent share, lease expiries and how many locations are on the debtor''s closing list.'
+      - title: Lender holds the distressed company's loan
+        match: {section: "Biggest second-order", column: Channel, contains: Lender}
+        priority: 2
+        what: "A BDC or lender with a loan to a troubled borrower."
+        why: (1) the loan gets marked down; (2) it goes on non-accrual, cutting income; (3) in Chapter 11 the lender may provide the DIP or take the equity.
+        means: For BDCs, non-accruals over ~2-3% of the book often lead to dividend cuts. For RX, the lender list tells you who sits on the ad hoc group.
+        check: The BDC's schedule of investments (fair value vs cost) and its non-accrual list next quarter.
+      - title: Distressed company is a key supplier
+        match: {section: "Biggest second-order", column: Channel, contains: Supplier}
+        why: A supplier in trouble can stop shipping, demand prepayment or need its customer to fund it.
+        means: Look for inventory builds, second-source announcements or the customer funding the DIP (customers sometimes buy the supplier out of Chapter 11).
+        check: Does the filer call it sole-source? Search its 10-K risk factors for the name.
+      - title: Rival could gain share
+        match: {section: "Possible winners", column: Channel, contains: Competitor}
+        priority: 3
+        why: The distressed rival cuts marketing, closes locations and loses customers who fear it will fail.
+        means: Long lead. But liquidation sales can crush prices short-term, and a rival that comes out of Chapter 11 with less debt can price more aggressively.
+        check: The debtor's store/plant closing list vs the rival's footprint, and the rival's next-quarter commentary on share.
+    quiet: "No exposed companies found this week: either the distressed names are private (few public counterparties) or nobody names them as a big customer/tenant."
+
+  macro:
+    about: >-
+      Rates set the discount rate in every DCF, credit spreads set what it costs levered companies to
+      refinance, and the dollar and commodities move whole sectors. A move matters most when it's
+      large versus the last 5 years (the percentile) and when markets disagree with each other.
+    signals:
+      - title: Junk bond spreads widened
+        match: {line: 'High-yield spread \(OAS\) rose (?P<n>\d+) bp to (?P<lvl>\d+) bp \((?P<pct>\d+)'}
+        what: 'Up {n} bp to {lvl} bp, higher than {pct}% of the last 5 years.'
+        priority: 1
+        why: >-
+          (1) stocks falling, so investors demand more to hold risky debt; (2) expected defaults
+          rising (weaker earnings, more distress filings); (3) funds selling high yield to meet
+          withdrawals; (4) higher Treasury yields making junk relatively less attractive.
+        means: Refinancing gets harder for weak companies; more LMEs and Chapter 11s follow with a lag of months. Bullish for your restructuring pipeline, bearish for levered equities.
+        check: Compare with the bankruptcy 8-K count and the CCC spread; if only BB spreads moved, it's rates, not defaults.
+      - title: 10-year Treasury moved
+        match: {line: '10-year Treasury (?P<dir>rose|fell) (?P<n>\d+) bp'}
+        what: 'It {dir} {n} bp this week.'
+        why: (1) inflation data or expectations; (2) the Fed's outlook; (3) growth worries (yields fall when investors seek safety); (4) supply of new Treasuries.
+        means: A lower 10-year raises DCF values (helps long-duration growth stocks like PODD); a higher one hurts them.
+        check: Split it into real yield and inflation breakeven; real-yield moves hit valuations hardest.
+      - title: Fed funds rate moved
+        match: {line: 'Fed funds \(effective\) (?P<dir>rose|fell) (?P<n>\d+) bp'}
+        what: 'It {dir} {n} bp.'
+        why: The Fed changed policy because inflation was too high (hike) or growth too weak (cut).
+        means: Floating-rate borrowers (leveraged loans, most LBOs) feel it immediately in interest cost; this is the "higher for longer" maturity-wall argument.
+        check: Read the Fed statement for signalled future moves.
+      - title: Dollar moved
+        match: {line: 'US dollar index \(DXY\) (?P<dir>rose|fell) (?P<n>[\d.]+)%'}
+        what: 'The dollar {dir} {n}%.'
+        why: Rate differences between the US and others, and safe-haven buying in sell-offs.
+        means: A stronger dollar cuts US multinationals' reported sales and hurts emerging markets.
+        check: Look at which of your names report in other currencies.
+      - title: Won moved
+        match: {line: 'USD / Korean won (?P<dir>rose|fell) (?P<n>[\d.]+)%'}
+        ticker: 207940.KS
+        what: 'USD/KRW {dir} {n}% (up = weaker won).'
+        why: Korea-US rate gap, chip exports and risk appetite.
+        means: A weaker won (USD/KRW up) boosts Korean exporters' reported earnings; a stronger won hurts them.
+        check: Samsung Biologics bills mostly in dollars and reports in won.
+      - title: Small caps fell more than large caps
+        match: {line: 'Russell 2000 \(small caps\) fell'}
+        why: Small caps carry more floating-rate debt and depend more on credit, so they fall harder when rates or spreads rise.
+        means: Watch credit-sensitive names in your shortlists.
+        check: Compare with the high-yield spread move.
+
+  power:
+    about: >-
+      Nothing big plugs into the US grid without first joining a public interconnection queue, and
+      utilities must tell the EIA every month what they are building and when it switches on. So the
+      queues are an order book for gas turbines, batteries and solar 1-3 years ahead, and slips,
+      withdrawals and postponed coal retirements show where the grid is short of power. Data centers
+      are now the biggest new load, so these files are the public scoreboard for the AI power trade.
+      Caveat: most queue requests are speculative (historically most solar/wind requests withdraw),
+      so trends and big named projects matter more than raw totals.
+    signals:
+      - title: Gas is a rising share of what developers want to build
+        match: {line: 'Gas share of new queue requests: (?P<n>\d+)% \(last 12 months, by MW\) vs (?P<m>\d+)%', above: 15}
+        priority: 2
+        what: 'Gas = {n}% of new requests by MW over the last 12 months (vs {m}% the year before).'
+        why: >-
+          (1) data centers want 24/7 power that solar and batteries can't yet provide alone, so
+          utilities and IPPs file new gas plants (often next to the data center); (2) grid operators
+          (PJM, ERCOT) fast-tracking "dispatchable" capacity after reliability warnings; (3) loss of
+          solar/wind tax credits under the 2025 tax law making renewables pencil worse; (4) one or two
+          giant filings in a cycle-based queue (PJM, MISO open windows) skewing a single year.
+        means: >-
+          Rising gas share = more turbine orders: supports GE Vernova, Siemens Energy and Mitsubishi
+          Heavy backlogs (big-turbine delivery slots are booked years ahead) and gas pipelines/producers. A falling
+          share is an early crack in the "gas turbine supercycle" long.
+        check: >-
+          Compare with GE Vernova's gas power orders/slot reservations on its next call and the SEC "turbine reservation" hits below.
+      - title: Big new gas projects joined the queues
+        match: {line: 'New since last run: (?P<cnt>\d+) projects, [\d,]+ MW \(gas (?P<n>[\d,]+) MW\)', above: 1000}
+        priority: 1
+        what: '{cnt} new projects since last run, including {n} MW of gas.'
+        why: >-
+          (1) a utility or IPP building for a named data center customer; (2) a queue "cluster window" opening, so many filings land at once; (3) speculative filings to hold a place in line.
+        means: >-
+          Each 1 GW of new gas is roughly 2-4 large turbines; if it gets built, that's ~$1-2B of equipment and EPC work (GEV, Siemens Energy, MHI; builders like PWR, KBR).
+        check: >-
+          Look at the owner column; a listed utility/IPP name or a known data center site makes it far more likely to be built than an anonymous LLC.
+      - title: Lots of projects quit the queues
+        match: {line: 'Withdrawn since last run: (?P<cnt>\d+) projects, (?P<n>[\d,]+) MW', above: 3000}
+        priority: 3
+        what: '{cnt} projects ({n} MW) withdrew since last run.'
+        why: >-
+          (1) a study result came back with huge grid upgrade costs, so developers drop out; (2) a grid operator cleaning out stale requests under new reform rules (FERC Order 2023 "first-ready, first-served"); (3) tax credit loss making solar/wind uneconomic; (4) the developer is in financial trouble.
+        means: >-
+          Mass solar/wind withdrawals hurt FSLR/NXT/ARRY pipelines; withdrawals by a single developer can be an early distress sign (check the war room and distress tracker).
+        check: >-
+          Group the withdrawals by owner; one name pulling many projects is a company story, many names in one region is a grid-cost story.
+      - title: Finish dates slipped
+        match: {line: 'Completion dates pushed later since last run: (?P<cnt>\d+) projects, (?P<n>[\d,]+) MW', above: 2000}
+        priority: 3
+        what: '{cnt} projects ({n} MW) pushed their finish date back 2+ months.'
+        why: >-
+          (1) equipment shortages (transformers, gas turbines, switchgear lead times 2-4 years); (2) slow grid upgrade studies; (3) permitting; (4) the buyer (e.g. a data center) delaying.
+        means: >-
+          Slips mean power arrives later than data center plans assume: bullish for owners of existing plants (VST, CEG, TLN, NRG get higher prices for longer), bearish for anyone promising fast new capacity.
+        check: >-
+          See if the same equipment type keeps slipping (gas = turbine shortage; batteries = tariffs on Chinese cells).
+      - title: New data-center-linked projects
+        match: {line: 'New data-center-linked projects since last run: (?P<n>\d+)', above: 1}
+        priority: 1
+        what: '{n} new projects that name a data center, hyperscaler or compute company (or are a large LOAD request).'
+        why: >-
+          (1) a hyperscaler or neocloud lining up power for a new campus; (2) an IPP pairing a plant with a data center ("co-location"); (3) bitcoin miners re-filing sites as AI data centers.
+        means: >-
+          Names you can check against capex guidance (MSFT, GOOGL, META, AMZN, ORCL) and suppliers (VRT, ETN, GEV). A site that shows up here before the company announces it is exactly the unpriced alt data you want.
+        check: >-
+          Search the project name, county and owner in local news and county commission agendas (tax abatements, zoning) to confirm who the customer is.
+      - title: A listed company filed new queue projects
+        match: {column: new since last run, above: 1, who: ticker, section: Listed companies in the queues}
+        priority: 2
+        why: >-
+          The company is lining up grid access for new plants or a data center campus, usually months before it announces the project.
+        means: >-
+          Compare against its guidance and investor-day capacity targets; filings ahead of guidance can signal upside.
+        check: >-
+          Open the queue entries (biggest new projects table) for size, fuel, county and planned finish date.
+      - title: Planned plants delayed (EIA)
+        match: {line: 'Planned units delayed 3\+ months: (?P<cnt>\d+) \((?P<n>[\d,]+) MW\)', above: 2000}
+        priority: 3
+        what: '{cnt} planned units ({n} MW) pushed back 3+ months in the latest EIA survey.'
+        why: >-
+          (1) equipment lead times; (2) interconnection study delays; (3) financing or tariff issues (battery cells, solar modules); (4) a customer pushing back its own timeline.
+        means: >-
+          Less new supply on time = tighter power markets; good for existing generators, bad for developers' near-term earnings guidance.
+        check: >-
+          The delays table shows owner and technology; a listed owner (ticker column) with delays may miss its capacity guidance.
+      - title: Old power plants kept open (retirements postponed)
+        match: {line: 'Retirements postponed or cancelled this month: (?P<cnt>\d+) units \((?P<n>[\d,]+) MW\), of which coal/gas/oil (?P<f>[\d,]+) MW', above: 300}
+        priority: 2
+        what: '{cnt} units ({n} MW) had retirement pushed back or scrapped; {f} MW of it coal/gas/oil.'
+        why: >-
+          (1) load growth from data centers and factories means the utility can't afford to lose the capacity; (2) grid operator reliability orders (DOE 202(c) emergency orders kept coal plants open in 2025-26); (3) replacement plants delayed.
+        means: >-
+          A strong, hard-to-fake sign of real power scarcity. Supports coal producers (thermal coal demand), owners of old plants, and higher capacity prices (PJM auctions).
+        check: >-
+          Read the owner's IRP or press release for the reason; "reliability" or "load growth" language confirms the data center link.
+      - title: Companies disclosed data center power deals (SEC)
+        match: {line: 'SEC power-deal filings this week: (?P<n>\d+) companies', above: 1}
+        priority: 2
+        what: '{n} companies filed 8-Ks mentioning a power deal and a data center.'
+        why: >-
+          (1) a PPA or electric service agreement with a hyperscaler (e.g. CEG-Meta, TLN-Amazon style); (2) turbine slot reservations for new plants; (3) a miner or neocloud signing a lease that depends on power.
+        means: >-
+          These are the price-setting deals: contract price and length tell you what hyperscalers will pay for firm power, which re-rates every IPP.
+        check: >-
+          Open the 8-K exhibit for price ($/MWh), term and MW; compare with the IPP's current forward curve.
+      - title: Data center fights at the federal regulator (FERC)
+        match: {line: 'FERC filings mentioning data centers or large loads this week: (?P<n>\d+)', above: 1}
+        priority: 4
+        what: '{n} FERC filings mention data centers or large loads.'
+        why: >-
+          Utilities, grid operators and IPPs arguing over who pays for grid upgrades and whether data centers can sit behind a power plant's meter (co-location).
+        means: >-
+          FERC rulings decide whether IPPs (TLN, CEG, VST) can sell power straight to data centers; adverse rulings hit those stocks (Talen and Constellation both fell when FERC rejected Talen's expanded Amazon co-location deal in Nov 2024).
+        check: >-
+          Note the docket number and watch it; comments from PJM's market monitor are usually the toughest read.
+
+  events:
+    about: >-
+      Some dates move stocks in predictable ways: lock-up expiries add supply (pre-IPO holders can
+      sell), spinoffs get dumped by holders who didn't choose them, FDA decisions are binary.
+      Knowing the date before the market focuses on it is the edge.
+    backtest: lockup_expiry
+    side: short
+    signals:
+      - title: Lock-up ending below the IPO price
+        match: {column: Event, contains: "BELOW IPO PRICE"}
+        priority: 1
+        why: Early investors are underwater on paper but may still sell to return cash to their funds.
+        means: Selling pressure around the date; the risk is that it's already priced in.
+        check: Compare the share count being unlocked with average daily volume.
+      - title: Spinoff
+        match: {column: Event, contains: "Spinoff"}
+        why: The parent separates a business the market undervalues inside the group.
+        means: The spun-off company is often sold by index funds and parent holders who didn't choose it, which can push it below fair value for a few months.
+        check: Read the Form 10 for the spinco's debt and management incentives.
+      - title: FDA decision date
+        match: {column: Event, contains: "FDA decision"}
+        why: The FDA's deadline to approve or reject a drug.
+        means: Binary for small biotechs; options usually price the move.
+        check: Look at the advisory committee vote (if any) and the drug's trial data.
+
+  catalysts:
+    about: >-
+      A pitch needs a "when": the date the market learns what you already know. This calendar keeps
+      those dates for your names so the thesis has a deadline.
+    signals:
+      - title: Trial completion coming
+        match: {column: Event, contains: "primary completion"}
+        why: The study finishes collecting its main data; results usually follow in 6-12 months.
+        means: Positive data is a launch catalyst; delays are a warning.
+        check: ClinicalTrials.gov history for date slips.
+      - title: Earnings date
+        match: {column: Event, contains: "earnings"}
+        why: The scheduled moment consensus gets tested.
+        means: Write down, before the date, what number proves you right.
+        check: Look at the earnings tracker for the usual move size.
+  earnings:
+    about: >-
+      A stock moves on earnings when results differ from what was priced in (consensus plus whisper),
+      and on guidance more than the quarter. The stock's reaction vs its usual move tells you whether
+      the market was surprised.
+    signals:
+      - title: Big EPS miss
+        match: {column: EPS, regex: "miss -\\d{2}"}
+        priority: 1
+        why: (1) costs rose (labor, input costs, new plant depreciation); (2) a one-off charge; (3) revenue fell short.
+        means: A miss the stock shrugged off means the market already expected it or sees it as one-off.
+        check: Split the miss into revenue vs margin, and compare the stock move with its usual move.
+      - title: Stock fell on the report
+        match: {column: "Stock, 1 day", regex: '^-'}
+        why: Guidance, a key metric or the call disappointed even though the headline beat.
+        means: The market cares about the next year, not the last quarter.
+        check: Read the guidance and the call; the language diff shows what changed.
+  fund:
+    about: >-
+      The paper fund turns the trackers' signals into trades with rules, so you can see which signals
+      actually make money instead of trusting what sounds smart. Each trade below already lists its
+      own why, track record and what would make it wrong.
+    quiet: "Every trade below carries its own why; the backtest section shows which signals have earned their place."
+
+  best_lead:
+    about: >-
+      One company a day, picked because several INDEPENDENT trackers flag it at once (two trackers
+      citing the same filing count as one). Agreement between unrelated data sets is much rarer than
+      any single flag, and the score leans on the signals that worked in your own backtest
+      (distress, SEC letters, red flags) over ones that didn't (insider buying). The page below
+      already gives the what, the ranked reasons and the so-what for that one name.
+    quiet: "The lead below carries its own why and so-what; the runners-up are next in line."
+
+  alerts:
+    about: >-
+      Alerts fire only on rare, big events from the trackers, so each one deserves a quick look the
+      same day. Each email carries its own "what it means" and your backtest's verdict on the signal.
+    quiet: "See the email for each alert's explanation."
+
+  newsletters:
+    about: >-
+      Newsletters tell you what happened in a case or market and, more usefully, why: the mechanism
+      (documents, rates, who lends) is what you can reuse in an interview or a pitch. The "why" lines
+      under this week's table are the sentences where the authors explain causes, pulled automatically;
+      the study cards explain each trend's causes in full.
+    quiet: "Pieces this week are listed below with the authors' own reasons."
+
+  comp_radar:
+    about: >-
+      Competitions open and close fast; the deadlines here are the ones worth acting on this month.
+    quiet: "Nothing to explain: these are dates. Pick the ones that fit a pitch you already have."
+
+  # ---------------------------------------------------------------- web traffic and app ranks
+  traffic:
+    max_items: 7
+    about: >-
+      Most people who download an app never rate it, but a steady 1-3% do, so the DAILY increase
+      in an app's total rating count moves with downloads; Google Play's hidden exact install count
+      is downloads directly. Apple's grossing chart ranks apps by in-app spending, and Tranco ranks
+      websites by blended traffic. None is revenue, but each moves weeks before the quarter is
+      reported, and the market mostly sees them only through paid tools (Sensor Tower, Similarweb).
+      Trust a move that lasts 3+ weeks and shows up in two sources (ratings AND rank, or app AND web).
+    signals:
+      - title: Downloads speeding up
+        match: {line: '^(?P<who>\S+) .*(?:new ratings|installs) last 7 days \((?P<n>[+-]\d+)% vs prior 4-week average\)', above: 30}
+        priority: 1
+        what: "New ratings or installs ran {n}% above the prior 4-week average."
+        why: >-
+          (1) real demand: a launch, a promotion, seasonality (travel apps in January, dating apps
+          on New Year's); (2) the company asked users to rate the app (a new in-app prompt causes a
+          one-off jump in ratings with no change in downloads); (3) a big app update that
+          re-prompts users; (4) paid marketing that buys downloads at a loss.
+        means: >-
+          If it lasts and the chart rank climbs too, it is demand and points to an upside quarter
+          (long support, short headwind). A one-week jump with a flat rank is usually a rating
+          prompt, not customers.
+        check: Does the Apple chart rank (or Google Play installs) move the same way? If only ratings jumped, it's a prompt.
+      - title: Downloads slowing
+        match: {line: '^(?P<who>\S+) .*(?:new ratings|installs) last 7 days \((?P<n>[+-]\d+)% vs prior 4-week average\)', below: -25}
+        priority: 1
+        what: "New ratings or installs ran {n}% below the prior 4-week average."
+        why: >-
+          (1) seasonality or a holiday week; (2) the end of a promotion or a cut in ad spend (often
+          to protect margins before a quarter ends); (3) real demand fading or users moving to a
+          rival (check the peer's line); (4) Apple turned off a rating prompt (ratings fall, downloads don't).
+        means: >-
+          Fading downloads with a falling chart rank, while the peer holds up, is share loss: short
+          support, long warning. If the peer fell too, it is the category or the season, not the company.
+        check: Compare the peer company's line (peer_of in traffic.yaml) for the same weeks.
+      - title: Your app climbed the charts
+        match: {line: '^(?P<who>\S+) .*climbed (?P<n>\d+) places', section: 'your names: apple top-chart', above: 10}
+        priority: 2
+        what: "Climbed {n} places on a 7-day average basis."
+        why: >-
+          (1) more downloads (free chart) or more spending (grossing chart); (2) a promotion,
+          feature by Apple, or ad burst; (3) a rival dropped out of the chart (relative, not absolute).
+        means: Grossing climbs are the closest free read on in-app revenue; free-chart climbs on downloads.
+        check: Is the climb on the overall chart or only in a small category, and does it hold a second week?
+      - title: Your app fell on the charts
+        match: {line: '^(?P<who>\S+) .*fell (?P<n>\d+) places', section: 'your names: apple top-chart', above: 10}
+        priority: 2
+        what: "Fell {n} places on a 7-day average basis."
+        why: >-
+          (1) fewer downloads or less spending; (2) a promotion ended; (3) a new rival launched in
+          the category; (4) an app problem (check one-star reviews below).
+        means: A fall that lasts and lines up with slower new ratings is an early warning for the quarter.
+        check: Read this week's one-star reviews for the same app, and compare the peer's rank.
+      - title: Public-company app surging on Top Grossing
+        match: {line: '^(?P<who>\S+) .*climbed (?P<n>\d+) places on Top Grossing', section: 'market screen', above: 15}
+        priority: 3
+        what: "Climbed {n} places on the grossing chart (7-day average)."
+        why: >-
+          (1) a new paid feature, subscription tier or price rise working; (2) a hit launch or live
+          event (games, sports streaming); (3) seasonal spending; (4) heavy discounts that lift
+          gross bookings but not margin.
+        means: >-
+          An idea lead, not a thesis: grossing momentum before earnings is what Sensor Tower clients
+          pay for. Worth a look if the app is a big part of the company's revenue.
+        check: How much of the company's revenue comes from this app (10-K segment note)? If small, ignore.
+      - title: Public-company app sliding on the charts
+        match: {line: '^(?P<who>\S+) .*fell (?P<n>\d+) places on Top', section: 'market screen', above: 25}
+        priority: 4
+        what: "Down {n} places."
+        why: >-
+          (1) demand fading or a rival taking share; (2) a promotion or launch spike rolling off
+          (compare with a year ago); (3) an app or pricing change users dislike.
+        means: A short lead only when it persists for 3+ weeks and the app matters to revenue.
+        check: Pull the app's one-star reviews and the company's last guidance for the product.
+      - title: Website traffic rising
+        match: {line: '^(?P<who>\S+) .*web rank #[\d,]+, improved (?P<n>\d+)% vs a month ago', above: 15}
+        priority: 3
+        what: "Web rank improved {n}% vs a month ago."
+        why: >-
+          (1) more visitors: demand, a sale, a viral moment, news; (2) seasonality (travel in
+          January, jewelry before Valentine's/holidays); (3) Tranco list noise: small sites
+          (rank above ~50,000) move a lot on little traffic.
+        means: Supports demand if it lines up with the app data. On its own, weak; Tranco is a rank, not a visit count.
+        check: Compare the peer's site and the same month last year (the year-ago rank shows after a year).
+      - title: Website traffic falling
+        match: {line: '^(?P<who>\S+) .*web rank #[\d,]+, worsened (?P<n>\d+)% vs a month ago', above: 15}
+        priority: 3
+        what: "Web rank worsened {n}% vs a month ago."
+        why: >-
+          (1) fewer visitors: demand fading, users moving to the app, or less ad spend;
+          (2) seasonality; (3) Tranco list noise for small sites.
+        means: Weak on its own. Strong only when the app data and the peer point the same way.
+        check: Does the company's app show rising downloads at the same time? Then traffic moved to the app.
+      - title: Downloads growing faster than revenue
+        match: {line: '^(?P<who>\S+): new ratings .*gap (?P<n>[+-]\d+) pts', above: 15}
+        priority: 2
+        what: "New ratings grew {n} points faster than revenue over 12 months."
+        why: >-
+          (1) users are growing but paying less (cheaper tiers, discounting, free users), so revenue
+          per user is falling; (2) revenue lags users (a subscription or usage ramp); (3) the
+          company added a rating prompt, so ratings overstate downloads.
+        means: >-
+          Bullish if revenue catches up (users first, money later); bearish if it means monetization
+          is falling. The forensic angle: compare with the company's reported users or bookings per user.
+        check: Is the company's reported revenue per user (or per booking) falling? Then it's monetization, not timing.
+      - title: Revenue growing faster than downloads
+        match: {line: '^(?P<who>\S+): new ratings .*gap (?P<n>[+-]\d+) pts', below: -15}
+        priority: 2
+        what: "Revenue grew {n} points faster than new ratings over 12 months (negative gap)."
+        why: >-
+          (1) price increases on a shrinking or flat new-user base (works until it doesn't);
+          (2) growth coming from existing users, or from outside the app (web, retail);
+          (3) the app is a small part of the business; (4) a ratings reset or a prompt turned off.
+        means: >-
+          The classic short setup when the app IS the business: revenue growing on price while new
+          users stall (fewer new users today = fewer payers next year). Neutral if the app is a sideshow.
+        check: Does the 10-K or the call talk about price increases or "payers" vs "users"? Price-led growth with flat users is the tell.
+      - title: Lots of one-star app reviews
+        match: {line: '^(?P<who>\S+) .*App reviews last 7 days: (?P<cnt>\d+), avg [\d.]+ stars, (?P<n>\d+)% one-star', above: 45}
+        priority: 4
+        what: "{cnt} new reviews this week, {n}% one-star."
+        why: >-
+          (1) unhappy people review more, so one-star share is always high for some apps (compare
+          with the prior 4 weeks shown on the line); (2) an app update broke something; (3) a price
+          or policy change; (4) a small sample.
+        means: Only matters if it jumps vs the app's own prior weeks and the complaints name the same thing.
+        check: Read the newest reviews in data/traffic/reviews.csv and see what they blame.
+  jets:
+    about: >-
+      CEOs do deal talks in person, and company jets are public: every plane broadcasts its position
+      (ADS-B) and its registered owner is in the FAA registry. A jet landing again and again at a small
+      airport next to another company's HQ, away from its usual routes, has preceded deals before:
+      Occidental's jet was seen in Omaha the day before Berkshire's $10B investment (Apr 2019, flagged
+      in a Gordon Haskett note), then in Paris just before its $8.8B asset sale to Total; hedge funds
+      reportedly read J&J's Actelion deal (2017) the same way. But analysts call Occidental "the
+      exception rather than the rule": most trips are customers, board seats, conferences or
+      vacations, and careful CEOs fly NetJets or meet somewhere neutral. So the edge is in repeats,
+      first-ever destinations and small airports with one or two HQs nearby, never a single landing.
+    signals:
+      - title: Repeat visits to another company's HQ
+        match: {line: 'Repeat visits: (?P<buyer>.+?) jet landed near (?P<tname>.+?) \((?P<who>[^)]+)\) HQ on (?P<n>\d+) different days', above: 2}
+        priority: 1
+        what: "{buyer}'s jet landed near {tname} ({who}) HQ on {n} different days this month."
+        why: >-
+          (1) an ongoing business relationship (big customer, supplier, joint venture), the most common
+          reason; (2) a board member who sits on both boards flying to meetings; (3) deal talks (M&A,
+          a stake, a partnership), most likely when the visits are new, clustered in a few weeks, and
+          the plane is a big-cabin jet carrying the CEO's team; (4) a nearby non-business pull (a
+          vacation home, a university, a hospital), which looks identical in this data.
+        means: >-
+          Long the TARGET is the classic trade if it's deal talk (targets jump ~25-40% on announcement;
+          buyers often fall). Before acting, rule out (1) and (2) in five minutes: check the 10-K for
+          the target as a customer/supplier and the proxy for shared directors.
+        check: >-
+          Search both 10-Ks for each other's names (customer or supplier?), compare board lists (shared
+          director?), and look in data/jets/flights/ for whether this route ever happened before this month.
+      - title: First-ever visit near another company's HQ
+        match: {line: 'First visit: (?P<buyer>.+?) jet landed near (?P<tname>.+?) \((?P<who>[^)]+)\) HQ on (?P<day>[\d-]+)'}
+        priority: 2
+        what: "{buyer}'s jet landed near {tname} ({who}) HQ for the first time on {day}."
+        why: >-
+          (1) a one-off customer or supplier meeting; (2) an investor or industry conference in that
+          city (check the event calendar); (3) a first deal meeting: if a second visit follows within
+          weeks, it becomes the repeat-visit signal above; (4) a personal trip.
+        means: A single first visit is a watch item, not a trade. Put the pair on your list and see if it repeats.
+        check: Check data/events/ and the news for a conference or investor day in that city that week.
+      - title: Company flying far more than usual
+        match: {line: 'Activity jump: (?P<who>.+?) flew (?P<n>\d+) flights last 7 days vs about (?P<base>[\d.]+) a week before'}
+        priority: 3
+        what: "{who}: {n} flights in 7 days vs about {base} a week normally."
+        why: >-
+          (1) a roadshow (debt or equity raise, or an IPO of a unit: lots of short hops to NYC,
+          Boston, SF); (2) a busy sales or plant-visit stretch; (3) deal diligence (many trips to one
+          place); (4) a new plane added to the fleet, which doubles flights without any news.
+        means: >-
+          A roadshow pattern hints at a capital raise (dilution / new debt, bearish for the stock near
+          term); repeated trips to one place points back to the deal-trip table.
+        check: Look at where the extra flights went in data/jets/flights/ (many cities = roadshow; one city = deal or plant).
+  trademarks_domains:
+    about: >-
+      Companies leave a paper trail before they announce anything: a trademark for the product name
+      (often "intent to use", months before launch), an HTTPS certificate for a new web address (every
+      certificate is logged publicly), and new domain names. None of this is in a press release or the
+      consensus model, so it can tell you about a launch, a new market or a new category early. Most
+      weeks are quiet; one filing in a NEW goods class or a company-registered product domain is the signal.
+    signals:
+      - title: Your company filed a new trademark
+        match: {column: Event, contains: "new filing", section: "Your companies' trademark activity"}
+        priority: 1
+        why: >-
+          (1) a new product or line extension being named ahead of launch (intent-to-use filings mean
+          it is not on sale yet); (2) brand protection: refiling an existing name in new classes or for a
+          logo; (3) a marketing campaign or slogan. Most filings are (2) or (3): read the goods text.
+        means: >-
+          A product name in a class the company has never filed in is the strongest read: a new category
+          or market the Street hasn't modeled. A slogan or logo refile means nothing.
+        check: "Open the TSDR link, read the goods description, and search the name with the company name in news and job posts."
+      - title: A trademark was abandoned
+        match: {line: "Abandoned trademarks \\(name dropped\\): (?P<n>\\d+)", above: 0}
+        priority: 2
+        what: "{n} of your companies' trademark(s) went abandoned."
+        why: >-
+          (1) a planned product was shelved or renamed; (2) the company let a defensive filing lapse;
+          (3) an examiner refusal it chose not to fight. Shelved launches are rare but the most informative.
+        means: "An abandoned intent-to-use name for a product management talked up is a quiet delay or cancellation; ask about it."
+        check: "Was the name ever mentioned on a call or in a deck? Search the transcripts (calls tracker) and the website."
+      - title: A rival filed a new trademark
+        match: {line: "Rivals' new trademark filings: (?P<n>\\d+)", above: 0}
+        priority: 3
+        why: "(1) a competing launch being prepared; (2) brand housekeeping. Same test: read the goods text and the class."
+        means: "A rival's intent-to-use filing in your company's core class is a competitive launch the bull case may not price."
+        check: Match the rival's filing to its pipeline or product roadmap; is a launch date public?
+      - title: Someone else filed your brand word
+        match: {line: "Others filing your brand words: (?P<n>\\d+)", above: 0}
+        priority: 4
+        why: "(1) squatters and copycats (most common); (2) a licensee or partner filing a co-brand; (3) a rival naming against you."
+        means: "Usually noise. A co-brand filed by a big partner can reveal a distribution or licensing deal early."
+        check: "Look up the filer; a known retailer or pharma partner is interesting, an unknown LLC is not."
+      - title: New subdomains appeared in certificate logs
+        match: {line: "New subdomains in certificate logs: (?P<n>\\d+)", above: 0}
+        priority: 2
+        what: "{n} new web address(es) under your companies' domains got their first HTTPS certificate."
+        why: >-
+          (1) a new product, app or campaign site being built (test/beta/staging names come first);
+          (2) a new country site (international expansion); (3) IT housekeeping (new vendor tools, email,
+          VPN, single sign-on), which is the most common and means nothing.
+        means: >-
+          A subdomain named after an unannounced product, a new country, or a store/checkout site is a
+          launch or channel shift you can see before the company says it.
+        check: 'Read the "What it may mean" column; visit the address (it may still be password-locked); check Wayback for when it went live.'
+      - title: New brand domains registered
+        match: {line: "New domains containing your brand words: (?P<n>\\d+), of which (?P<co>\\d+) look company-registered", above: 0}
+        priority: 3
+        what: "{n} new domain(s) with your brand words; {co} look registered by the company itself."
+        why: >-
+          (1) the company reserving a product or campaign name before launch (same registrar or name
+          servers as its main site); (2) squatters reacting to news; (3) phishing/scam sites, common after
+          a product goes viral or during a recall.
+        means: "Company-registered domains are launch tells. A wave of squatter domains usually follows attention (news, a viral product), not leads it."
+        check: "Look at the name itself; if it names a product the company hasn't announced, check trademarks and job posts for the same word."
+
+  # ---------------------------------------------------------------- social product buzz
+  buzz:
+    about: >-
+      For consumer products, what people say on Reddit moves before what they buy shows up in a
+      10-Q: people post when they try, love, switch or quit a product. Raw mention counts mostly track
+      news and subreddit growth, so the tracker compares each brand with its rivals in the SAME
+      subreddits (share of voice). Marketing research has long found that a brand whose share of voice
+      runs above its market share tends to gain share (the "excess share of voice" rule); this is the
+      free social-media version of that idea. It works best for products people talk about (sneakers,
+      drinks, apps) and poorly for ones bought quietly. A single week is noise; a share move that holds 3-4 weeks is a signal.
+    signals:
+      - title: Brand gaining share of voice
+        match: {line: 'SHARE GAIN: (?P<brand>.+?) \((?P<who>.+?)\) share of voice (?P<now>\d+)% vs (?P<was>\d+)% .*\(\+(?P<n>\d+) pts\) in (?P<grp>.+)', above: 2}
+        priority: 1
+        what: "{brand} took {n} more points of the conversation in {grp} ({was}% to {now}%)."
+        why: >-
+          (1) a launch, drop or viral moment (check the most-discussed posts: is it one thread or many?);
+          (2) a rival losing attention, so the gain is relative, not absolute (compare the raw mention
+          column); (3) news (earnings, a recall, a price change) that people discuss without buying;
+          (4) a single viral thread inflating one week.
+        means: >-
+          If it holds 3-4 weeks and the tone is positive, it is an early read on market share gains,
+          bullish for the brand and bearish for whoever is losing share in the same table. If it is one
+          news-driven week, ignore it.
+        check: Open the 2 most-discussed posts. Many separate people saying "I switched to / bought" = real; one viral thread or a news story = noise.
+      - title: Brand losing share of voice
+        match: {line: 'SHARE LOSS: (?P<brand>.+?) \((?P<who>.+?)\) share of voice (?P<now>\d+)% vs (?P<was>\d+)% .*\((?P<n>-(?P<d>\d+)) pts\) in (?P<grp>.+)', below: -2}
+        priority: 1
+        what: "{brand} lost {d} points of the conversation in {grp} ({was}% to {now}%)."
+        why: >-
+          (1) a rival's launch or promo pulled attention (look at who gained in the same table);
+          (2) the brand is fading (fewer people mention it at all; check raw mentions);
+          (3) last month had a one-off spike (a recall, a viral post) that is now rolling off.
+        means: >-
+          A share loss that lasts 3-4 weeks is an early warning for sell-through and pricing power,
+          the kind of thing a short pitch uses before it shows up in reported numbers.
+        check: Was last month inflated by a spike? If the 4-week average had one huge week, this is just normalization.
+      - title: Mention spike
+        match: {line: 'SPIKE: (?P<brand>.+?) \((?P<who>.+?)\) (?P<m>\d+) mentions, (?P<n>[\d.]+)x the 4-week average', above: 1.9}
+        priority: 2
+        what: "{brand}: {m} mentions, {n}x its usual week."
+        why: >-
+          (1) news: a recall, lawsuit, earnings, a price hike, an outage (most common); (2) a launch or
+          viral product moment; (3) a single huge thread.
+        means: Spikes usually FOLLOW news, so they confirm rather than predict. What matters is the tone (next line) and whether the level stays higher once the news fades.
+        check: Read the top posts. Is it a problem (recall, broken product, price hike) or excitement (launch, restock)?
+      - title: Mentions are mostly negative
+        match: {line: 'TONE SOUR: (?P<brand>.+?) \((?P<who>.+?)\) net tone (?P<n>[-+]\d+) \(negative words in (?P<neg>\d+)% of (?P<posts>\d+) posts\)', below: -19}
+        priority: 2
+        what: "{brand}: net tone {n}, with negative words in {neg}% of {posts} posts."
+        why: >-
+          (1) a real product or service problem (defects, shortages, price increases) that customers
+          name repeatedly; (2) Reddit's normal complaint bias (people post more when angry, so compare
+          with the brand's own history and its rivals, not with zero); (3) one angry thread.
+        means: Persistent sour tone that rivals don't share is early churn or a reputation hit; strongest when it names one specific problem.
+        check: Do the negative posts name the SAME problem? One recurring complaint is a signal; scattered gripes are background noise.
+      - title: Tone turned negative
+        match: {line: 'TONE TURNED: (?P<brand>.+?) \((?P<who>.+?)\) net tone (?P<n>[-+]\d+) vs (?P<was>[-+]\d+)'}
+        priority: 3
+        what: "{brand}: net tone fell to {n} from {was}."
+        why: (1) a price increase, reformulation or shrinkflation; (2) a quality or supply problem; (3) a viral complaint.
+        means: A turn in tone often comes before a turn in reviews and sales; watch whether it holds next week.
+        check: Compare with the app-review and retail-price trackers for the same brand this week.
+      - title: Video buzz surge
+        match: {line: 'VIDEO SURGE: (?P<brand>.+?) \((?P<who>.+?)\)'}
+        priority: 3
+        what: "{brand}: new-video views jumped well above the 4-week average."
+        why: (1) an influencer or viral video (most common); (2) a launch campaign; (3) news coverage.
+        means: Viral video drives trial for cheap consumer products (drinks, snacks, beauty); for expensive products it is weaker. It matters if Reddit mentions follow in the next 2 weeks.
+        check: Is the most-viewed video paid (sponsored) or organic? Organic virality is the stronger signal.
+
+  # ---------------------------------------------------------------- employee mood
+  mood:
+    max_items: 7
+    about: >-
+      Workers see problems first: understaffing, hours cuts, quality shortcuts and layoff rumors
+      show up in what employees write weeks before they show up as slower service, missed
+      deliveries, weaker same-store sales or a guidance cut. In the research, firms whose
+      Glassdoor ratings improve beat firms whose ratings fall, and the gap is mostly earned around
+      the next earnings reports (Green, Huang, Wen and Zhou, Journal of Financial Economics 2019).
+      Caveats: subreddits are self-selected complainers, so only a CHANGE versus the same
+      subreddit's own normal counts, and one viral thread can move a month. Trust a move that lasts
+      3+ weeks and shows up in two sources (posts AND ratings, or posts AND the worker app).
+    signals:
+      - title: Worker mood souring
+        match: {column: Ticker, regex: '\w', section: souring}
+        priority: 1
+        why: >-
+          (1) cost cutting that lands on the floor: hours cut, hiring freeze, fewer staff per shift,
+          often to protect margins before a quarter ends; (2) a new policy (productivity targets,
+          scheduling system, attendance rules, return to office); (3) layoffs or a reorg announced or
+          rumored; (4) seasonal crunch (holiday peak in retail and logistics every November-December),
+          which is NOT a signal unless it's worse than last year's peak; (5) one viral thread.
+        means: >-
+          For a short: staffing stress at a store-based business tends to show up next as worse
+          service and weaker comps, and management guiding to "labor investments" (margin hit).
+          For a long: a warning to check before relying on a margin expansion story built on labor
+          savings. Read the example post first: a single angry thread is not a trend.
+        check: >-
+          Open the example post and the topic spike lines. Is the same topic up in the worker app
+          reviews or the WARN layoff tracker? Compare with the peer (peer_of in mood.yaml) to rule out
+          an industry-wide or seasonal move.
+      - title: Worker mood improving
+        match: {column: Ticker, regex: '\w', section: improving}
+        priority: 3
+        why: >-
+          (1) pay raises or better scheduling; (2) the busy season ended; (3) a hated manager,
+          policy or system was dropped; (4) layoffs finished, and the survivors calmed down.
+        means: >-
+          Supports an operational turnaround story (fewer stockouts, better service, lower turnover
+          cost). It helps a long most when it follows a bad stretch the market already punished.
+        check: Did the company announce a wage or staffing investment? Is the Glassdoor rating also rising?
+      - title: Layoff talk spiking
+        match: {line: '^(?P<who>\S+) .*: layoffs talk (?P<n>\d+)% of posts', above: 0}
+        priority: 1
+        what: "Layoff talk is {n}% of worker posts in the last 4 weeks."
+        why: >-
+          (1) real cuts announced or under way (check WARN notices and 8-Ks); (2) rumors before a
+          reorg, often right before or after a new CEO/CFO; (3) closures of specific sites or stores;
+          (4) workers reacting to news about layoffs elsewhere in the industry.
+        means: >-
+          Cuts help margins short term (cost savings the Street may not have modeled) but signal
+          demand weakness or a strategy change. For RX: cuts plus store/plant closings can precede
+          a restructuring.
+        check: Look up this company in the WARN layoff tracker and the exit-signs tracker for the same weeks.
+      - title: Hours cuts and understaffing talk spiking
+        match: {line: '^(?P<who>\S+) .*: (?:hours_cut|understaffed) talk (?P<n>\d+)% of posts', above: 0}
+        priority: 1
+        why: >-
+          (1) the company is cutting labor hours to hit a margin target (common late in a quarter);
+          (2) traffic or volume fell, so scheduling software trimmed hours automatically; (3) hiring
+          can't keep up with quits; (4) a holiday peak.
+        means: >-
+          Hours cuts with no traffic drop = margin management that often hurts service next quarter
+          (short support). Hours cuts BECAUSE traffic fell = a demand problem visible before the
+          comp number (short support, earlier). Understaffing at a growing chain can just be fast growth.
+        check: Compare with the retail price/stock-out tracker and web traffic tracker for the same company.
+      - title: Quitting, union or pay talk spiking
+        match: {line: '^(?P<who>\S+) .*: (?:quitting|union|pay) talk (?P<n>\d+)% of posts', above: 0}
+        priority: 2
+        why: >-
+          (1) a wage freeze or benefit cut; (2) a union campaign or contract talks (Starbucks, Amazon,
+          UPS have all had them); (3) a rival paying more nearby; (4) a policy change people hate.
+        means: >-
+          Rising turnover and union pressure usually end in higher wages: a margin headwind the Street
+          tends to model late. A strike is a near-term revenue risk.
+        check: Search the news and NLRB filings for the company; check whether peers' subreddits show the same.
+      - title: Quality or recall talk from workers
+        match: {line: '^(?P<who>\S+) .*: quality talk (?P<n>\d+)% of posts', above: 0}
+        priority: 1
+        why: "(1) a real product or process problem staff see first; (2) an audit or inspection; (3) stockouts or backorders."
+        means: "Worker posts about quality shortcuts can lead recalls, FDA letters or write-downs by months: short support."
+        check: Look for the company in the FDA device complaints, recall feeds, and the footnote diff (warranty or inventory reserves).
+      - title: Worker posting volume jumped
+        match: {line: '^(?P<who>\S+) .*: Posts per week \d+ vs \d+ before \((?P<n>[+-]\d+)%\)', above: 0}
+        priority: 3
+        why: "(1) news (layoffs, a policy change, a strike vote) drives a burst of posts; (2) peak season; (3) the subreddit grew (a slow rise, not a jump)."
+        means: "A burst says something happened; the topic spike lines say what. Volume alone is not good or bad."
+        check: Read the newest posts in the subreddit for that week.
+      - title: Glassdoor or Indeed rating fell
+        match: {line: '^(?P<who>\S+) .*: Rating fell (?P<old>[\d.]+) to (?P<new>[\d.]+) in a year'}
+        priority: 1
+        what: "Employer rating fell from {old} to {new} in a year."
+        why: >-
+          (1) layoffs, a reorg or a new leadership team; (2) pay or benefits cut; (3) return-to-office
+          or tougher targets; (4) a burst of reviews from one site or a closure.
+        means: >-
+          This is the signal the academic study tested: falling ratings went with weaker returns,
+          mostly around the next earnings reports. Short support; a warning for a long built on
+          execution.
+        check: Open the saved copy and see which ratings fell (CEO approval, recommend to a friend) and when.
+      - title: Glassdoor or Indeed rating rose
+        match: {line: '^(?P<who>\S+) .*: Rating rose (?P<old>[\d.]+) to (?P<new>[\d.]+) in a year'}
+        priority: 3
+        what: "Employer rating rose from {old} to {new} in a year."
+        why: "(1) a new CEO or strategy staff believe in; (2) pay or benefit improvements; (3) a bad era ending (layoffs done)."
+        means: "Long support, especially for a turnaround: the study found improving-rating firms beat falling-rating firms."
+        check: Is CEO approval rising too? That is the cleanest turnaround tell.
+      - title: Worker app reviews turned sour
+        match: {line: '^(?P<who>\S+) .*: Worker app reviews 4 wk: \d+, [\d.]+ stars, (?P<n>\d+)% one-star', above: 50}
+        priority: 2
+        what: "{n}% of the latest worker app reviews are one-star."
+        why: >-
+          (1) pay or scheduling changes delivered through the app (drivers and shift workers review the
+          app when pay drops); (2) an app bug; (3) worker apps always run negative, so compare with before.
+        means: >-
+          For gig platforms (Uber, Lyft, DoorDash, Instacart) angry drivers mean the company is
+          squeezing driver pay to lift its take rate: good for margins short term, a supply risk if
+          drivers leave. For employers, a scheduling system people hate often goes with hours cuts.
+        check: Compare with the "before" one-star share on the same line and read the topics.
+      - title: Mood data on your watchlist names
+        match: {line: '^(?P<who>PODD|TNDM|COCO|207940\.KS|LONN\.SW): ', section: watchlist}
+        priority: 4
+        why: >-
+          These companies are too small for their own worker subreddits, so the data is thin: a few
+          career-subreddit posts and Glassdoor/Indeed ratings from saved copies. Use it as a lead
+          for expert calls, not as proof.
+        means: A falling rating or a run of stress posts is a question to ask former employees, not a thesis by itself.
+        check: Use expert-call-prep to plan a former-employee call on what changed.

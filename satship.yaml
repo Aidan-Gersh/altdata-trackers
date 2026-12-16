@@ -1,0 +1,67 @@
+# satship.yaml: what the satellite + shipping tracker (satship_watch.py) follows.
+# Plain English: three free, keyless sources, checked every Monday on GitHub's computers.
+#   1. SHIPS: the IMF's PortWatch counts every cargo ship calling at a port or passing a
+#      chokepoint (Suez, Panama...) from ship radio beacons (AIS), and estimates the tonnes
+#      loaded and unloaded. Daily, about 1 week behind.
+#   2. SITES: Sentinel-2 satellite pictures (European Space Agency, 10 m per pixel, a new
+#      picture every ~5 days, clouds permitting) of a factory, campus or farm area. The tracker
+#      compares the clearest recent picture with the same time last year: how much of the site
+#      changed (construction, new roofs, cleared land) and how green it is.
+#   3. CROPS: same pictures, but for big farm areas (here: coconut belts). Greenness (NDVI)
+#      vs a year ago is an early read on drought stress, which hits coconut supply 6-12+
+#      months later.
+# To add a port: find its name in PortWatch (portwatch.imf.org > Ports) and add a line.
+# To add a site: draw a box: [west lon, south lat, east lon, north lat] (Google Maps: right-click
+# a point to copy its "lat, lon"; note the order flips here). Keep boxes under ~5 km wide.
+
+lookback_days: 28            # compare the last 28 days with the same 28 days a year ago
+
+# Flag lines (the "why it matters" box reads these)
+alerts:
+  chokepoint_pct: 25         # transits down/up more than this vs a year ago
+  port_pct: 25               # port calls or tonnes moved vs a year ago
+  site_change_pct: 10        # share of a site's pixels that clearly changed vs a year ago
+  crop_ndvi_drop: 0.05       # greenness fell by more than this vs a year ago
+
+chokepoints: [Suez Canal, Panama Canal, Bab el-Mandeb Strait, Strait of Hormuz, Malacca Strait, Cape of Good Hope, Taiwan Strait, Korea Strait]
+
+ports:
+  # name must match PortWatch's portname exactly (portid is filled in automatically)
+  - {name: Manila, why: "Philippines: biggest coconut water origin (COCO)", ticker: COCO}
+  - {name: Davao, why: "Mindanao coconut belt's export port (COCO)", ticker: COCO}
+  - {name: Cebu, why: "Visayas coconut + packer exports (COCO)", ticker: COCO}
+  - {name: Saigon, why: "Vietnam (Ben Tre coconuts) exports (COCO)", ticker: COCO}
+  - {name: Laem Chabang, why: "Thailand container exports, Nam Hom coconut (COCO)", ticker: COCO}
+  - {name: Colombo, why: "Sri Lanka coconut exports (COCO)", ticker: COCO}
+  - {name: Los Angeles-Long Beach, why: "US West Coast imports (COCO landed cost)", ticker: COCO}
+  - {name: New York-New Jersey, why: "US East Coast imports (COCO landed cost)", ticker: COCO}
+  - {name: Incheon, why: "Songdo's port; Samsung Biologics ships by AIR, so this is context only", ticker: 207940.KS}
+  - {name: Johor, why: "Near Insulet's Malaysia pod plant (Iskandar Puteri); pods move by air too, context only", ticker: PODD}
+
+countries:
+  # Whole-country seaborne trade (PortWatch), 30-day average vs a year ago
+  - {iso3: PHL, name: Philippines, ticker: COCO}
+  - {iso3: VNM, name: Vietnam, ticker: COCO}
+  - {iso3: THA, name: Thailand, ticker: COCO}
+  - {iso3: KOR, name: South Korea, ticker: 207940.KS}
+
+sites:
+  - name: Samsung Biologics Bio Campus I + II (Songdo)
+    ticker: 207940.KS
+    bbox: [126.645, 37.355, 126.675, 37.376]
+    note: "Plants 1-5 plus the Campus II construction zone (Plant 6 decision due around year-end 2026)"
+  - name: Insulet HQ + Acton plant (Massachusetts)
+    ticker: PODD
+    bbox: [-71.434, 42.519, -71.416, 42.530]
+    note: "Nagog Park campus: parking lots and any new building show hiring/production build-out (10 m pixels: cars are not countable, only lot-level change)"
+
+crops:
+  - name: Quezon coconut belt (Philippines)
+    ticker: COCO
+    bbox: [121.50, 13.88, 121.58, 13.96]
+  - name: Ben Tre coconut belt (Vietnam)
+    ticker: COCO
+    bbox: [106.40, 10.18, 106.48, 10.26]
+  - name: Ratchaburi Nam Hom coconut area (Thailand)
+    ticker: COCO
+    bbox: [99.92, 13.50, 100.00, 13.58]

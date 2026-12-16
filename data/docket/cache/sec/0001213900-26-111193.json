@@ -1,0 +1,2026 @@
+{
+ "date": "2026-10-21",
+ "items": [
+  "1.03",
+  "2.04",
+  "7.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "CURRENT REPORT",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1898496/000121390026111193/ea0309225-8k_getty.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "DISCLOSURE STATEMENT FOR THE JOINT PREPACKAGED CHAPTER 11 PLAN OF REORGANIZATION",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026111193/ea030922501ex99-1.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "EX-99.1 2 ea030922501ex99-1.htm DISCLOSURE STATEMENT FOR THE JOINT PREPACKAGED CHAPTER 11 PLAN OF REORGANIZATION OF GETTY IMAGES HOLDINGS, INC.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Acu\u00f1a 425 Lexington Avenue New York, New York 10017 Telephone: (212) 455-3702 Facsimile: (212) 455-2502 Email: brian.schartz@stblaw.com egraff@stblaw.com rachael.foust@stblaw.com dov.gottlieb@stblaw.com olivia.acuna@stblaw.com Proposed Co-Counsel to the Debtors and Debtors in Possession Proposed Co-Counsel to the Debtors and Debtors in Possession 1 The anticipated Debtors in these Chapter 11 Cases, along with the last four digits of each anticipated Debtor's federal tax identification number, are: Getty Images Holdings, Inc.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The location of the anticipated Debtors' service address for purposes of these chapter 11 cases is: 605 5th Ave.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "IN THE UNITED STATES BANKRUPTCY COURT FOR THE DISTRICT OF DELAWARE In re: GETTY IMAGES HOLDINGS, INC., et al.,1 Debtors. ) ) ) ) ) ) ) Chapter 11 IMPORTANT: No chapter 11 case has been commenced as of distribution of this Disclosure Statement and Plan.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "DISCLOSURE STATEMENT FOR THE JOINT PREPACKAGED CHAPTER 11 PLAN OF REORGANIZATION OF GETTY IMAGES HOLDINGS, INC.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "AND ITS DEBTOR SUBSIDIARIES ii THIS IS A SOLICITATION OF VOTES TO ACCEPT OR REJECT THE PLAN IN ACCORDANCE WITH SECTION 1125 OF THE BANKRUPTCY CODE AND WITHIN THE MEANING OF SECTION 1126 OF THE BANKRUPTCY CODE.",
+     "tags": [
+      "fight",
+      "vote",
+      "distress"
+     ]
+    },
+    {
+     "s": "THIS DISCLOSURE STATEMENT HAS NOT YET BEEN APPROVED BY THE BANKRUPTCY COURT.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "THE DEBTORS INTEND TO SUBMIT THIS DISCLOSURE STATEMENT TO THE BANKRUPTCY COURT FOR APPROVAL FOLLOWING SOLICITATION AND THE DEBTORS' FILING FOR RELIEF UNDER CHAPTER 11 OF THE BANKRUPTCY CODE.",
+     "tags": [
+      "vote",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "THE INFORMATION IN THIS DISCLOSURE STATEMENT IS SUBJECT TO CHANGE.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "THIS DISCLOSURE STATEMENT IS NOT AN OFFER TO SELL ANY SECURITIES AND IS NOT SOLICITING AN OFFER TO BUY ANY SECURITIES.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "IMPORTANT INFORMATION ABOUT THIS DISCLOSURE STATEMENT SOLICITATION OF VOTES ON THE JOINT PREPACKAGED CHAPTER 11 PLAN OF REORGANIZATION OF GETTY IMAGES HOLDINGS, INC.",
+     "tags": [
+      "vote",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "AND ITS DEBTOR SUBSIDIARIES FROM THE HOLDERS OF OUTSTANDING: VOTING CLASS NAME OF CLASS UNDER THE PLAN CLASS 3 Revolving Loan Claims CLASS 4 Secured Funded Debt Claims CLASS 5 Unsecured Notes Claims IF YOU ARE IN CLASS 3, CLASS 4, OR CLASS 5, YOU ARE RECEIVING THIS DOCUMENT AND THE ACCOMPANYING MATERIALS BECAUSE YOU ARE ENTITLED TO VOTE ON THE PLAN. iii DELIVERY OF BALLOTS I.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "FOR BROKERS/NOMINEES SUBMITTING CLASS 4 OR CLASS 5 MASTER BALLOTS ON ACCOUNT OF THEIR UNDERLYING BENEFICIAL HOLDERS, MASTER BALLOTS MAY BE RETURNED BY THE FOLLOWING METHODS: BY REGULAR MAIL, OVERNIGHT MAIL, OR HAND DELIVERY AT: GETTY IMAGES HOLDINGS, INC., ET AL.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "BALLOT PROCESSING C/O KROLL RESTRUCTURING ADMINISTRATION LLC 850 3RD AVENUE, SUITE 412 BROOKLYN, NY 11232 TO ARRANGE HAND DELIVERY, PLEASE EMAIL GETTYIMAGESBALLOTS@RA.KROLL.COM (WITH \"GETTY IMAGES HOLDINGS MASTER BALLOT SUBMISSION\" IN THE SUBJECT LINE) AT LEAST 24 HOURS PRIOR TO ARRIVAL AT THE ADDRESS ABOVE AND PROVIDE THE ANTICIPATED DATE AND TIME OF DELIVERY.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "BY EMAIL: PLEASE SEND YOUR COMPLETED AND SIGNED MASTER BALLOT TO GETTYIMAGESBALLOTS@RA.KROLL.COM (WITH \"GETTY IMAGES HOLDINGS MASTER BALLOT\" IN THE SUBJECT LINE).",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "PLEASE CHOOSE ONLY ONE METHOD TO RETURN YOUR BALLOT TO KROLL RESTRUCTURING ADMINISTRATION LLC (THE \"CLAIMS AND NOTICING AGENT\").",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "IF YOU RECEIVED A RETURN ENVELOPE ADDRESSED TO YOUR NOMINEE, PLEASE COMPLETE, SIGN, AND DATE THE BENEFICIAL HOLDER BALLOT AND RETURN IT PROMPTLY IN ACCORDANCE WITH THE INSTRUCTIONS PROVIDED BY YOUR NOMINEE.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "TO VOTE ON THE PLAN, MASTER BALLOTS MUST BE ACTUALLY RECEIVED BY THE CLAIMS AND NOTICING AGENT BY THE APPLICABLE VOTING DEADLINE, WHICH IS: NOVEMBER 30, 2026, AT 5:00 P.M.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "FOR HOLDERS OF CLAIMS IN CLASS 3 AND CLASS 4 WHOSE LOAN POSITIONS ARE HELD DIRECTLY ON THE APPLICABLE ADMINISTRATIVE AGENT'S BOOKS AND RECORDS BALLOTS MAY BE RETURNED BY THE FOLLOWING METHODS: iv BY REGULAR MAIL, OVERNIGHT MAIL, OR HAND DELIVERY AT: GETTY IMAGES HOLDINGS, INC., ET AL.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "BALLOT PROCESSING C/O KROLL RESTRUCTURING ADMINISTRATION LLC 850 3RD AVENUE, SUITE 412 BROOKLYN, NY 11232 TO ARRANGE HAND DELIVERY, PLEASE EMAIL GETTYIMAGESBALLOTS@RA.KROLL.COM (WITH \"GETTY IMAGES HOLDINGS BALLOT SUBMISSION\" IN THE SUBJECT LINE) AT LEAST 24 HOURS PRIOR TO ARRIVAL AT THE ADDRESS ABOVE AND PROVIDE THE ANTICIPATED DATE AND TIME OF DELIVERY.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "BY ELECTRONIC ONLINE SUBMISSION VIA: KROLL RESTRUCTURING ADMINISTRATION LLC'S ONLINE E-BALLOT PORTAL TO RETURN YOUR BALLOT VIA THE ONLINE E-BALLOT PORTAL, PLEASE VISIT HTTPS://RESTRUCTURING.RA.KROLL.COM/GETTYIMAGES, CLICK ON THE \"SUBMIT E-BALLOT\" SECTION OF THE WEBSITE, AND FOLLOW THE DIRECTIONS TO SUBMIT YOUR BALLOT.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "BALLOTS SUBMITTED BY FACSIMILE, EMAIL, OR OTHER MEANS OF ELECTRONIC TRANSMISSION WILL NOT BE COUNTED.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "IF VOTING ELECTRONICALLY, TO HAVE YOUR VOTE COUNTED, YOU MUST COMPLETE, SIGN, AND SUBMIT THE ELECTRONIC BALLOT BY UTILIZING THE ONLINE PORTAL.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "IMPORTANT NOTE: YOU WILL NEED THE UNIQUE E-BALLOT ID# PROVIDED WITHIN YOUR CLASS 3 OR CLASS 4 BALLOT TO SUBMIT VIA THE ONLINE PORTAL.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "BALLOTS SUBMITTED BY FACSIMILE, EMAIL, OR OTHER MEANS OF ELECTRONIC TRANSMISSION WILL NOT BE COUNTED.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "PLEASE CHOOSE ONLY ONE METHOD TO RETURN YOUR BALLOT TO THE CLAIMS AND NOTICING AGENT.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "TO VOTE ON THE PLAN, BALLOTS MUST BE ACTUALLY RECEIVED BY THE CLAIMS AND NOTICING AGENT AS DIRECTED ON YOUR BALLOT BY THE APPLICABLE VOTING DEADLINE, WHICH IS: NOVEMBER 30, 2026, AT 5:00 P.M.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "YOU CAN ALSO CONTACT THE CLAIMS AND NOTICING AGENT BY PHONE TOLL-FREE AT (844) 408-3675 OR +1 (646) 825-2402 (INTERNATIONAL). vi IMPORTANT INFORMATION ABOUT THIS DISCLOSURE STATEMENT THE DEBTORS ARE PROVIDING THIS DISCLOSURE STATEMENT TO HOLDERS OF CLAIMS FOR PURPOSES OF SOLICITING VOTES TO ACCEPT OR REJECT THE JOINT PREPACKAGED CHAPTER 11 PLAN OF REORGANIZATION OF GETTY IMAGES HOLDINGS, INC.",
+     "tags": [
+      "fight",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "THIS DISCLOSURE STATEMENT HAS NOT YET BEEN APPROVED BY THE BANKRUPTCY COURT.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "FUTURE APPROVAL OF THIS DISCLOSURE STATEMENT DOES NOT CONSTITUTE A GUARANTEE BY THE BANKRUPTCY COURT OF THE ACCURACY OR COMPLETENESS OF THE INFORMATION CONTAINED HEREIN OR AN ENDORSEMENT BY THE BANKRUPTCY COURT OF THE MERITS OF THE PLAN.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "THE INFORMATION CONTAINED IN THIS DISCLOSURE STATEMENT IS INCLUDED FOR PURPOSES OF SOLICITING VOTES FOR AND CONFIRMATION OF THE PLAN AND MAY NOT BE RELIED UPON OR USED BY ANY ENTITY FOR ANY OTHER PURPOSE.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "BEFORE DECIDING WHETHER TO VOTE TO ACCEPT OR REJECT THE PLAN, EACH HOLDER OF A CLAIM ENTITLED TO VOTE ON THE PLAN SHOULD CAREFULLY CONSIDER ALL OF THE INFORMATION IN THIS DISCLOSURE STATEMENT, INCLUDING THE RISK FACTORS DESCRIBED IN ARTICLE XIV HEREIN.",
+     "tags": [
+      "fight",
+      "plan"
+     ]
+    },
+    {
+     "s": "THE DEBTORS AND CERTAIN HOLDERS OF CLAIMS SUPPORT THE PLAN, INCLUDING THE CONSENTING STAKEHOLDERS.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "THE DEBTORS BELIEVE THAT THE COMPROMISES CONTEMPLATED UNDER THE PLAN ARE FAIR AND EQUITABLE, MAXIMIZE THE VALUE OF THE DEBTORS' ESTATES, AND PROVIDE THE BEST POSSIBLE RECOVERY TO STAKEHOLDERS.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "AT THIS TIME, THE DEBTORS BELIEVE THE PLAN REPRESENTS THE BEST AVAILABLE OPTION FOR COMPLETING THE CHAPTER 11 CASES AND CONSUMMATING A VALUE MAXIMIZING RESTRUCTURING FOR THE BENEFIT OF THE DEBTORS' STAKEHOLDERS.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "HOLDERS OF CLAIMS SHOULD NOT CONSTRUE THE CONTENTS OF THIS DISCLOSURE STATEMENT AS PROVIDING ANY LEGAL, BUSINESS, FINANCIAL, OR TAX ADVICE.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "THE DEBTORS URGE EACH HOLDER OF A CLAIM ENTITLED TO VOTE TO CONSULT WITH ITS OWN ADVISORS WITH RESPECT TO ANY LEGAL, FINANCIAL, SECURITIES, TAX, OR BUSINESS ADVICE IN REVIEWING THIS DISCLOSURE STATEMENT, THE PLAN, AND THE RESTRUCTURING TRANSACTIONS CONTEMPLATED THEREBY.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "FURTHERMORE, THE BANKRUPTCY COURT'S APPROVAL OF THE ADEQUACY OF THE INFORMATION CONTAINED IN THIS DISCLOSURE STATEMENT (WHEN AND IF APPROVED) DOES NOT CONSTITUTE THE BANKRUPTCY COURT'S APPROVAL OF THE PLAN. vii THIS DISCLOSURE STATEMENT CONTAINS, AMONG OTHER THINGS, SUMMARIES OF THE PLAN, CERTAIN STATUTORY PROVISIONS, AND CERTAIN ANTICIPATED EVENTS REGARDING THE DEBTORS' FORTHCOMING CHAPTER 11 CASES.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "THE SUMMARIES OF THE FINANCIAL INFORMATION AND THE DOCUMENTS ANNEXED TO THIS DISCLOSURE STATEMENT OR OTHERWISE INCORPORATED HEREIN BY REFERENCE ARE QUALIFIED IN THEIR ENTIRETY BY REFERENCE TO THOSE DOCUMENTS.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "IN THE EVENT OF ANY INCONSISTENCY OR DISCREPANCY BETWEEN A DESCRIPTION IN THIS DISCLOSURE STATEMENT AND THE TERMS AND PROVISIONS OF THE PLAN, THE RESTRUCTURING SUPPORT AGREEMENT, OR ANY OTHER DOCUMENTS INCORPORATED HEREIN BY REFERENCE, THE PLAN, THE RESTRUCTURING SUPPORT AGREEMENT, OR SUCH OTHER DOCUMENTS WILL GOVERN FOR ALL PURPOSES.",
+     "tags": [
+      "support",
+      "plan"
+     ]
+    },
+    {
+     "s": "FACTUAL INFORMATION CONTAINED IN THIS DISCLOSURE STATEMENT HAS BEEN PROVIDED BY THE DEBTORS' MANAGEMENT EXCEPT WHERE OTHERWISE SPECIFICALLY NOTED.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "EXCEPT AS OTHERWISE PROVIDED IN THE PLAN OR IN ACCORDANCE WITH APPLICABLE LAW, THE DEBTORS ARE UNDER NO DUTY TO UPDATE OR SUPPLEMENT THIS DISCLOSURE STATEMENT.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "IN PREPARING THIS DISCLOSURE STATEMENT, THE DEBTORS RELIED ON FINANCIAL DATA DERIVED FROM THE DEBTORS' BOOKS AND RECORDS AND ON VARIOUS ASSUMPTIONS REGARDING THE DEBTORS' BUSINESSES AS OF THE DATE HEREOF OR SPECIFIED THEREIN.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "THIS DISCLOSURE STATEMENT DOES NOT CONSTITUTE, AND MAY NOT BE CONSTRUED AS, AN ADMISSION OF FACT, LIABILITY, STIPULATION, OR WAIVER.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "THE DEBTORS OR ANY OTHER AUTHORIZED PARTY MAY SEEK TO INVESTIGATE, FILE, AND PROSECUTE CLAIMS AND MAY OBJECT TO CLAIMS AFTER THE CONFIRMATION OR EFFECTIVE DATE OF THE PLAN IRRESPECTIVE OF WHETHER THIS DISCLOSURE STATEMENT IDENTIFIES ANY SUCH CLAIMS OR OBJECTIONS TO CLAIMS.",
+     "tags": [
+      "fight",
+      "plan"
+     ]
+    },
+    {
+     "s": "NEITHER THIS DISCLOSURE STATEMENT, THE PLAN, THE CONFIRMATION ORDER, NOR THE PLAN viii SUPPLEMENT WAIVE ANY RIGHTS OF THE DEBTORS WITH RESPECT TO THE HOLDERS OF CLAIMS OR INTERESTS BEFORE THE EFFECTIVE DATE UNDER THE PLAN.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "RATHER, THIS DISCLOSURE STATEMENT SHALL CONSTITUTE A STATEMENT MADE IN SETTLEMENT NEGOTIATIONS RELATED TO POTENTIAL CONTESTED MATTERS, POTENTIAL ADVERSARY PROCEEDINGS, AND OTHER PENDING OR THREATENED LITIGATION OR ACTIONS.",
+     "tags": [
+      "fight",
+      "plan"
+     ]
+    },
+    {
+     "s": "THE DEBTORS ARE MAKING THE STATEMENTS AND PROVIDING THE FINANCIAL INFORMATION CONTAINED IN THIS DISCLOSURE STATEMENT AS OF THE DATE HEREOF, UNLESS OTHERWISE SPECIFICALLY NOTED.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "ALTHOUGH THE DEBTORS MAY SUBSEQUENTLY UPDATE THE INFORMATION IN THIS DISCLOSURE STATEMENT, THE DEBTORS HAVE NO AFFIRMATIVE DUTY TO DO SO, AND EXPRESSLY DISCLAIM ANY DUTY TO PUBLICLY UPDATE ANY FORWARD- LOOKING STATEMENTS, WHETHER AS A RESULT OF NEW INFORMATION, FUTURE EVENTS, OR OTHERWISE.",
+     "tags": [
+      "cause",
+      "plan"
+     ]
+    },
+    {
+     "s": "HOLDERS OF CLAIMS REVIEWING THIS DISCLOSURE STATEMENT SHOULD NOT INFER THAT, AT THE TIME OF THEIR REVIEW, THE FACTS SET FORTH HEREIN HAVE NOT CHANGED SINCE THIS DISCLOSURE STATEMENT WAS FILED.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "THE DEBTORS RESERVE THE RIGHT TO FILE OR DISTRIBUTE AN AMENDED OR MODIFIED PLAN AND RELATED DISCLOSURE STATEMENT, OR TO FILE OR DISTRIBUTE AN AMENDED OR MODIFIED RESTRUCTURING SUPPORT AGREEMENT, AS WELL AS ANY APPLICABLE PROCEDURES WITH RESPECT TO THE TRANSACTIONS THAT MAY BE RELATED THERETO, IN EACH CASE, FROM TIME TO TIME, SUBJECT TO THE TERMS OF THE PLAN AND THE RESTRUCTURING SUPPORT AGREEMENT.",
+     "tags": [
+      "support",
+      "plan"
+     ]
+    },
+    {
+     "s": "THE DEBTORS HAVE NOT AUTHORIZED ANY ENTITY TO GIVE ANY INFORMATION ABOUT OR CONCERNING THE PLAN OR THE RESTRUCTURING SUPPORT AGREEMENT OTHER THAN THAT WHICH IS CONTAINED IN THIS DISCLOSURE STATEMENT.",
+     "tags": [
+      "support",
+      "plan"
+     ]
+    },
+    {
+     "s": "THE DEBTORS HAVE NOT AUTHORIZED ANY DISCLOSURE OR REPRESENTATIONS CONCERNING THE DEBTORS OR THE VALUE OF THEIR PROPERTY OTHER THAN AS SET FORTH IN THIS DISCLOSURE STATEMENT.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "IF THE PLAN IS CONFIRMED BY THE BANKRUPTCY COURT AND THE EFFECTIVE DATE OCCURS, ALL HOLDERS OF CLAIMS AND/OR INTERESTS (INCLUDING THOSE HOLDERS OF CLAIMS AND/OR INTERESTS WHO DO NOT SUBMIT BALLOTS TO ACCEPT OR REJECT THE PLAN, WHO VOTE TO REJECT THE PLAN, OR WHO ARE NOT ENTITLED TO VOTE ON THE PLAN) WILL BE BOUND BY THE TERMS OF THE PLAN AND THE RESTRUCTURING TRANSACTIONS CONTEMPLATED THEREBY.",
+     "tags": [
+      "fight",
+      "vote",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "THE CONFIRMATION AND EFFECTIVENESS OF THE PLAN ARE SUBJECT TO CERTAIN MATERIAL CONDITIONS PRECEDENT DESCRIBED HEREIN AND ix SET FORTH IN ARTICLE IX OF THE PLAN.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "THERE IS NO ASSURANCE THAT THE PLAN WILL BE CONFIRMED, OR IF CONFIRMED, THAT THE CONDITIONS REQUIRED TO BE SATISFIED FOR THE PLAN TO GO EFFECTIVE WILL BE SATISFIED (OR WAIVED).",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "YOU ARE ENCOURAGED TO READ THE PLAN, THE RESTRUCTURING SUPPORT AGREEMENT, AND THIS DISCLOSURE STATEMENT IN THEIR ENTIRETY, INCLUDING ARTICLE XIV HEREIN, ENTITLED \"RISK FACTORS\" BEFORE SUBMITTING YOUR BALLOT TO VOTE ON THE PLAN.",
+     "tags": [
+      "support",
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "THE BANKRUPTCY COURT'S APPROVAL OF THIS DISCLOSURE STATEMENT (IF OBTAINED) DOES NOT CONSTITUTE A GUARANTEE BY THE BANKRUPTCY COURT OF THE ACCURACY OR COMPLETENESS OF THE INFORMATION CONTAINED HEREIN OR AN ENDORSEMENT BY THE BANKRUPTCY COURT OF THE MERITS OF THE PLAN.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "THE INFORMATION CONTAINED IN THIS DISCLOSURE STATEMENT IS INCLUDED FOR PURPOSES OF SOLICITING VOTES FOR AND CONFIRMATION OF THE PLAN AND MAY NOT BE RELIED ON FOR ANY OTHER PURPOSE.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "THIS DISCLOSURE STATEMENT HAS BEEN PREPARED IN ACCORDANCE WITH SECTION 1125 OF THE BANKRUPTCY CODE AND BANKRUPTCY RULE 3016(B) AND IS NOT NECESSARILY PREPARED IN ACCORDANCE WITH FEDERAL OR STATE SECURITIES LAWS OR OTHER SIMILAR LAWS.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "THIS DISCLOSURE STATEMENT HAS NOT BEEN APPROVED OR DISAPPROVED BY THE UNITED STATES SECURITIES AND EXCHANGE COMMISSION (THE \"SEC\") OR ANY SIMILAR FEDERAL, STATE, LOCAL, OR FOREIGN REGULATORY AGENCY, NOR HAS THE SEC OR ANY OTHER AGENCY PASSED UPON THE ACCURACY OR ADEQUACY OF THE STATEMENTS CONTAINED IN THIS DISCLOSURE STATEMENT.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "ALL HOLDERS OF CLAIMS AND/OR INTERESTS SHOULD REVIEW THE SECURITIES LAW RESTRICTIONS AND NOTICES SET FORTH IN THIS DISCLOSURE STATEMENT AND THE PLAN (INCLUDING, WITHOUT LIMITATION, UNDER ARTICLE XVI OF THIS DISCLOSURE STATEMENT AND ARTICLE IV OF THE PLAN) IN FULL.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "THE DEBTORS HAVE SOUGHT TO ENSURE THE ACCURACY OF THE FINANCIAL INFORMATION PROVIDED IN THIS DISCLOSURE STATEMENT;",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "HOWEVER, THE FINANCIAL INFORMATION CONTAINED IN THIS DISCLOSURE STATEMENT OR INCORPORATED HEREIN BY REFERENCE HAS NOT BEEN, AND WILL NOT BE, AUDITED OR REVIEWED BY THE DEBTORS' INDEPENDENT AUDITORS UNLESS EXPLICITLY PROVIDED OTHERWISE HEREIN.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "UPON CONFIRMATION OF THE PLAN, CERTAIN OF THE SECURITIES DESCRIBED OR OTHERWISE CONTEMPLATED IN THIS DISCLOSURE STATEMENT WILL BE ISSUED WITHOUT REGISTRATION UNDER THE SECURITIES ACT AS AMENDED, OR SIMILAR FEDERAL, STATE, LOCAL, OR FOREIGN LAWS IN RELIANCE ON THE EXEMPTION SET FORTH IN SECTION 1145 OF THE BANKRUPTCY CODE UNDER APPLICABLE LAW, SECTION 4(A)(2) OF THE SECURITIES ACT, REGULATION D PROMULGATED THEREUNDER, REGULATION S UNDER THE SECURITIES ACT, AND/OR OTHER AVAILABLE EXEMPTIONS FROM REGISTRATION.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "IF EXEMPTIONS FROM REGISTRATION UNDER SECTION 1145 OF THE BANKRUPTCY CODE, SECTION 4(A)(2) OF THE SECURITIES ACT, REGULATION D PROMULGATED THEREUNDER, REGULATION S UNDER THE SECURITIES ACT, OR APPLICABLE FEDERAL SECURITIES LAW DO NOT APPLY, THE SECURITIES DESCRIBED OR OTHERWISE CONTEMPLATED IN THIS DISCLOSURE STATEMENT MAY NOT BE OFFERED OR SOLD EXCEPT PURSUANT TO (I) AN EFFECTIVE REGISTRATION STATEMENT OR (II) AN EXEMPTION FROM, OR IN A TRANSACTION NOT SUBJECT TO, THE REGISTRATION REQUIREMENTS OF THE SECURITIES ACT.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "THE AVAILABILITY OF THE EXEMPTION UNDER SECTION 1145 OF THE BANKRUPTCY CODE, xi SECTION 4(A)(2) OF THE SECURITIES ACT, REGULATION D, REGULATION S, OR ANY OTHER APPLICABLE SECURITIES LAWS SHALL NOT BE A CONDITION TO THE OCCURRENCE OF THE EFFECTIVE DATE.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "STATEMENTS CONCERNING THESE AND OTHER MATTERS ARE NOT GUARANTEES OF THE REORGANIZED DEBTORS' FUTURE PERFORMANCE.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "THERE ARE RISKS, UNCERTAINTIES, AND OTHER IMPORTANT FACTORS THAT COULD CAUSE THE REORGANIZED DEBTORS' ACTUAL PERFORMANCE OR ACHIEVEMENTS TO BE DIFFERENT FROM THOSE THEY MAY PROJECT, AND THE DEBTORS UNDERTAKE NO OBLIGATION TO UPDATE THE PROJECTIONS MADE HEREIN.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "THE POTENTIAL THAT THE DEBTORS MAY NEED TO PURSUE AN ALTERNATIVE TRANSACTION IF THE PLAN IS NOT CONFIRMED;",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "THE POTENTIAL ADVERSE IMPACT OF THE CHAPTER 11 CASES ON THE DEBTORS' OPERATIONS, MANAGEMENT, AND EMPLOYEES;",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "THE RISKS ASSOCIATED WITH OPERATING THE DEBTORS' BUSINESSES DURING THE CHAPTER 11 CASES;",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "THE DEBTORS' INABILITY TO MAINTAIN RELATIONSHIPS WITH SUPPLIERS, EMPLOYEES, AND OTHER THIRD PARTIES AS A RESULT OF THE CHAPTER 11 FILING OR THOSE PARTIES' FAILURE TO COMPLY WITH THEIR CONTRACTUAL OBLIGATIONS;",
+     "tags": [
+      "cause",
+      "distress"
+     ]
+    },
+    {
+     "s": "CUSTOMER RESPONSES TO THE CHAPTER 11 CASES;",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "THE DEBTORS' INABILITY TO DISCHARGE OR SETTLE CLAIMS DURING THE CHAPTER 11 CASES;",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "ANY ANALYSES, ESTIMATES, OR RECOVERY PROJECTIONS MAY OR MAY NOT TURN OUT TO BE ACCURATE.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "RECOMMENDATION BY THE DEBTORS EACH DEBTOR BELIEVES THAT THE COMPROMISES CONTEMPLATED BY THE RESTRUCTURING TRANSACTIONS ARE FAIR AND EQUITABLE, MAXIMIZE THE VALUE OF EACH DEBTOR'S ASSETS, AND PROVIDE THE BEST RECOVERY TO THE DEBTORS' STAKEHOLDERS.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "EACH OF THE DEBTORS THEREFORE STRONGLY RECOMMENDS THAT ALL HOLDERS OF CLAIMS WHOSE VOTES ON THE PLAN ARE BEING SOLICITED ACCEPT THE PLAN BY RETURNING THEIR BALLOT (ACCEPTING THE PLAN) SO AS TO BE ACTUALLY RECEIVED BY THE CLAIMS AND NOTICING AGENT NO LATER THAN THE VOTING DEADLINE (NOVEMBER 30, 2026, AT 5:00 P.M.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "(PREVAILING EASTERN TIME)) PURSUANT TO THE INSTRUCTIONS SET FORTH HEREIN AND IN THE SOLICITATION MATERIALS, INCLUDING IN YOUR BALLOT.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Plan has not been approved or disapproved by the SEC or any state regulatory authority and neither the SEC nor any state regulatory authority has passed upon the accuracy or adequacy of the information contained in this Disclosure Statement or the Plan.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Before the Petition Date, the solicitation of votes on the Plan (the \"Solicitation\") and the offer of the New Interests, the New Preferred Interests, and the New Notes, with respect to Holders of Class 3 Claims and Class 4 Claims are being made in reliance on section 4(a)(2) of the Securities Act, Regulation D promulgated thereunder, and/or Regulation S under the Securities Act, and only to Holders of such Claims who are institutional \"accredited investors,\" \"qualified institutional buyers,\" or non-\"U.S. persons,\" as described herein.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Neither the Solicitation nor this Disclosure Statement constitutes an offer to sell or the solicitation of an offer to buy securities in any state or jurisdiction in which such offer or solicitation is not authorized.",
+     "tags": [
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "QUESTIONS AND ANSWERS REGARDING THIS DISCLOSURE STATEMENT AND THE PLAN. ............................................................................................................... 5 A.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "What Is Chapter 11?................................................................................................ 5 B.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Why Are the Debtors Sending Me this Disclosure Statement? .............................. 5 C.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Why Are Votes Being Solicited Prior to the Bankruptcy Court Approval of the Disclosure Statement? ............................................................................................. 6 D.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Why is the Bankruptcy Court holding a Confirmation Hearing? ........................... 7 H.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "What is the Purpose of the Confirmation Hearing? ................................................ 8 I.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Who Do I Contact If I Have Additional Questions with Respect to this Disclosure Statement or the Plan? ............................................................................................ 8 J.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "What will I receive from the Debtors if I hold an Allowed Administrative Claim, DIP Claim, Professional Fee Claim, or a Priority Tax Claim? ............................. 12 L.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "What Happens to My Recovery If the Plan Is Not Confirmed or Does Not Go Effective? .............................................................................................................. 17 N.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "If the Plan Provides That I Get a Distribution, Do I Get it upon Confirmation or When the Plan Goes Effective, and What Is Meant by \"Confirmation,\" \"Effective Date,\" and \"Consummation?\" ............................................................................... 17 O.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Is There Potential Litigation Related to the Plan? ................................................ 18 Q.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Will There Be Releases, Injunction, and Exculpation Granted to Parties in Interest as Part of the Plan? ................................................................................................ 19 S.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Does the Bankruptcy Code protect against discriminatory treatment? ................. 27 T.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Will the Company retain documents after the Effective Date? ............................ 27 U.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "How Do I Opt in to the Third-Party Release Provided for in the Plan? ............... 27 W.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "How will the Debtors' License Agreements Be Addressed in the Chapter 11 Cases? ................................................................................................................... 28 Y.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Will Any Party Have Significant Influence Over the Corporate Governance and Operations of the Reorganized Debtors? .............................................................. 29 Z.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Does the Restructuring Support Agreement Allow the Debtors to Consider Alternative Proposals? .......................................................................................... 29 AA.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "EVENTS LEADING TO THE CHAPTER 11 FILINGS. ................................................ 37 A.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Challenges Facing the Debtors' Business. ............................................................ 37 B.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "The Proposed DIP Facility. ................................................................................... 49 VI.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "THE PREPACKAGED PLAN AND THESE CHAPTER 11 CASES. ........................... 49 A.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Proposed Confirmation Schedule. ........................................................................ 50 A.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Reorganized Debtors. .................................................................................... 52 D.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Vesting of Assets in the Reorganized Debtors. .................................................... 55 I.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Directors and Officers of the Reorganized Debtors. ............................................. 56 L.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Distributions on Account of Claims Allowed as of the Effective Date. ............... 67 B.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "PROCEDURES FOR RESOLVING CONTINGENT, UNLIQUIDATED, AND DISPUTED CLAIMS. ...................................................................................................... 73 A.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Disputed Claims Process....................................................................................... 73 B.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Adjustment to Claims or Interests Without Objection. ......................................... 75 F.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "CONDITIONS PRECEDENT TO CONFIRMATION AND CONSUMMATION OF THE PLAN. ...................................................................................................................... 76 A.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Conditions Precedent to the Effective Date. ......................................................... 76 B.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Effect of Confirmation on Modifications. ............................................................ 79 C.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Warrant Claims and Warrant Litigation. .............................................................. 80 XIV.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Bankruptcy Law Considerations. .......................................................................... 81 B.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Risks Related to Recoveries Under the Plan......................................................... 90 C.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Risks Related to the Debtors' and the Reorganized Debtors' Businesses. ........... 92 D.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "CONFIRMATION OF THE PLAN.................................................................................. 99 A.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Confirmation Hearing. ................................................................................... 99 B.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Requirements for Confirmation of the Plan. ....................................................... 100 C.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Acceptance by Impaired Classes. ....................................................................... 102 F.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Confirmation Without Acceptance by All Impaired Classes. ............................. 103 G.",
+     "tags": [
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "Definition of \"Underwriter\" Under Section 1145(b) of the Bankruptcy Code........................................................................................... 107 XVII.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Agreements upon Furnishing Ballots.................................................................. 128 F.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Tabulation Rules. ................................................................................................ 129 XIX.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "ALTERNATIVES TO CONFIRMATION AND CONSUMMATION OF THE PLAN. ......................................................................................................................................... 129 A.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Alternative Plan of Reorganization. .................................................................... 130 B.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Sale Under Section 363 of the Bankruptcy Code. .............................................. 130 C.",
+     "tags": [
+      "sale",
+      "distress"
+     ]
+    },
+    {
+     "s": "Liquidation Under Chapter 7 of the Bankruptcy Code. ...................................... 130 XX.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "RECOMMENDATION .................................................................................................. 131 xx EXHIBITS2 EXHIBIT A Plan of Reorganization EXHIBIT B Restructuring Support Agreement EXHIBIT C Company Organizational Chart EXHIBIT D Financial Projections EXHIBIT E Liquidation Analysis EXHIBIT F Valuation Analysis 2 Each Exhibit is incorporated herein by reference.",
+     "tags": [
+      "support",
+      "plan"
+     ]
+    },
+    {
+     "s": "Pursuant to the Restructuring Support Agreement, the Debtors have launched solicitation of votes to accept or reject the Joint Prepackaged Chapter 11 Plan of Reorganization of Getty Images Holdings, Inc. and Its Debtor Subsidiaries (as may be amended, modified, or supplemented from time to time, the \"Plan\" and such solicitation, the \"Solicitation\")3 to Holders of Revolving Loan Claims, Secured Funded Debt Claims, and Unsecured Notes Claims.",
+     "tags": [
+      "support",
+      "fight",
+      "vote",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Debtors intend to submit this disclosure statement (\"Disclosure Statement\") pursuant to section 1125 of the Bankruptcy Code, to Holders of Revolving Loan Claims, Secured Funded Debt Claims, and Unsecured Notes Claims in connection with the Solicitation.",
+     "tags": [
+      "vote",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Plan constitutes a separate chapter 11 plan for each of the Debtors.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "In connection with the Restructuring Support Agreement, and to seek Confirmation and Consummation of the Plan, the Debtors intend to promptly commence voluntary cases (the \"Chapter 11 Cases\") under chapter 11 of the Bankruptcy Code in the United States Bankruptcy Court for the District of Delaware (the \"Bankruptcy Court\").",
+     "tags": [
+      "support",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "THE DEBTORS AND CERTAIN STAKEHOLDERS THAT HAVE EXECUTED THE RESTRUCTURING SUPPORT AGREEMENT BELIEVE THAT THE COMPROMISES CONTEMPLATED UNDER THE PLAN ARE FAIR AND EQUITABLE, MAXIMIZE THE VALUE OF THE DEBTORS' ESTATES, AND PROVIDE THE BEST AVAILABLE RECOVERY TO STAKEHOLDERS.",
+     "tags": [
+      "support",
+      "plan"
+     ]
+    },
+    {
+     "s": "AT THIS TIME, THE DEBTORS BELIEVE THE PLAN REPRESENTS THE BEST AVAILABLE OPTION FOR SUCCESSFULLY COMPLETING THE CHAPTER 11 CASES.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "However, documents filed or furnished with the SEC are not part of this Disclosure Statement.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "As described in Article VII.N of this Disclosure Statement, the Reorganized Debtors will emerge from the Chapter 11 Cases as a private company and will be authorized to take all actions reasonably necessary or desirable to deregister under the Exchange Act and to suspend their reporting obligations thereunder as promptly as practicable.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "As a private company, 3 Capitalized terms used but not otherwise defined in this Disclosure Statement shall have the meaning ascribed to such terms in the Plan.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "In the case of any inconsistency between this Disclosure Statement and the Plan, the Plan will govern. 2 the Reorganized Debtors will not be subject to the reporting requirements of the Exchange Act, and holders of the New Interests, the New Preferred Interests, the New Notes, the New Term Loans, and obligations under the New RCF may not receive any information regarding the Reorganized Debtors except as required by the New Organizational Documents, the New Notes Documents, the New Term Loan Documents, or the New RCF Documents, as applicable.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Company intends to file the Chapter 11 Cases to implement a comprehensive financial restructuring, as set forth in the Restructuring Support Agreement, that will enable the Company to continue its long history of success.",
+     "tags": [
+      "support",
+      "distress"
+     ]
+    },
+    {
+     "s": "The Restructuring Support Agreement enjoys the support of the vast majority of the Company's key stakeholders, as the Consenting Stakeholders hold, in the aggregate, approximately 90 percent of the outstanding principal amount of the Secured Funded Debt Claims, 100 percent of the outstanding principal amount of the Revolving Loans, and approximately 83 percent of the outstanding principal amount of the Unsecured Notes.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Despite their history of strong operations and continued demand for high-quality visual content, the Debtors have faced financial distress as the result of a series of non-operational events, including: (a). over $200 million in judgments and interest related to litigation brought by holders of Holdings' Warrants;",
+     "tags": [
+      "fight",
+      "cause"
+     ]
+    },
+    {
+     "s": "Competition and Markets Authority; and (c). the resulting liquidity drain imposed by approximately $239 million in annual debt service on a capital structure that was designed to be a temporary bridge to the post-merger entity, and that is unsustainable for the current business.",
+     "tags": [
+      "cause",
+      "distress"
+     ]
+    },
+    {
+     "s": "In response to these challenges, the Company worked diligently to find a solution to restore its financial condition and allow it to focus on continued growth and success.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "The Company formed independent special committees of the Board to oversee the evaluation of strategic alternatives, engaged experienced financial and legal advisors, and took steps to preserve liquidity and extend the runway to negotiate a value-maximizing solution.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Such measures included negotiating a standstill on enforcement of the approximately $92 million New York State court warrant judgment and utilizing the thirty-day grace period on the September 1, 2026 interest 3 payment on the Unsecured Notes, which interest payment the Company made within the grace period on September 30, 2026.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The extensive negotiations culminated in the signing of the Restructuring Support Agreement which contemplates a comprehensive recapitalization of the Company's capital structure and will position the Company for future success.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Others proposed transactions that fell broadly into two baskets: (i) highly structured transactions that would have required a reorganization of the Debtors' business while leaving the Debtors highly levered with incremental, very expensive indebtedness and that assumed a consensual exchange or settlement with unsecured noteholders and/or parties with litigation Claims against the Debtors; or (ii) an amount of capital that would not have been sufficient to refinance the Debtors' current capital structure and would have likely necessitated a bankruptcy to implement.",
+     "tags": [
+      "fight",
+      "distress"
+     ]
+    },
+    {
+     "s": "The Debtors determined that, after considering, among other factors, the maturity extension, deleveraging and interest rate reductions in the deals reached with both Ad Hoc Groups, none of the proposals were as favorable as those available under the Restructuring Support Agreement.",
+     "tags": [
+      "support",
+      "group"
+     ]
+    },
+    {
+     "s": "Following good faith arm's-length negotiations in the months leading up to the Petition Date, the Company and certain of its stakeholders reached an agreement on the terms of a comprehensive recapitalization to be implemented through a prepackaged chapter 11 plan of reorganization, which is memorialized in the Restructuring Support Agreement.",
+     "tags": [
+      "support",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Restructuring Support Agreement preserves the Debtors' ability to consider superior alternatives and, pursuant to the \"fiduciary out\" in Section 12.02(b) of the Restructuring Support Agreement, the Company may terminate the Restructuring Support Agreement if the Board determines, after consulting with external counsel, that proceeding with the Restructuring Transactions would be inconsistent with the exercise of its fiduciary duties or applicable Law or, in the exercise of those duties, to pursue an Alternative Restructuring Proposal.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "See Article III.Z of this Disclosure Statement.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Restructuring Support Agreement and Plan are structured to support the Company's ongoing commitment to its customers, business partners, and stakeholders while strengthening the business as a going-concern.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "With the support of the Consenting Stakeholders, the Debtors seek authority to move through the chapter 11 process efficiently.",
+     "tags": [
+      "support",
+      "distress"
+     ]
+    },
+    {
+     "s": "The Debtors seek to proceed through these Chapter 11 Cases on a timeline that contemplates Confirmation and emergence within approximately fifty-five (55) days and seventy-five (75) days, respectively, of the Petition Date, in each case, subject to Court approval, to minimize disruption to the business and accrual of administrative expenses.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Debtors intend to use the proceeds of the DIP Facility to, among other things, facilitate a smooth landing into chapter 11 and fund go-forward business operations in the ordinary course, thereby maintaining strong customer, contributor, and vendor relationships, 5 and preserving the value inherent in the Company without prejudicing the ability for any party to assert its rights in the Chapter 11 Cases.",
+     "tags": [
+      "dip",
+      "distress"
+     ]
+    },
+    {
+     "s": "The Debtors, with broad support across their capital structure, strongly believe that the deleveraging and liquidity-enhancing Restructuring Transactions contemplated by the Restructuring Support Agreement and Plan are in the best interests of the Debtors' Estates and represent the best available alternative to the Company at this time.",
+     "tags": [
+      "support",
+      "distress"
+     ]
+    },
+    {
+     "s": "Given the Debtors' core strengths and strong relationships with their business partners, the Debtors are confident that they can implement the Restructuring Transactions contemplated by the Plan and the Restructuring Support Agreement to ensure the Debtors' long-term viability.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Ultimately, confirmation of the Plan will enable the Company to eliminate over $500 million of funded debt obligations and emerge from chapter 11 in a better position than ever to remain a global leader in the visual content industry.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "QUESTIONS AND ANSWERS REGARDING THIS DISCLOSURE STATEMENT AND THE PLAN.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Chapter 11 is the principal business reorganization chapter of the Bankruptcy Code.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "In addition to permitting debtor rehabilitation, chapter 11 promotes equality of treatment for similarly situated creditors and equity interest holders, subject to the priority of distributions prescribed by the Bankruptcy Code.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The commencement of a chapter 11 case creates an estate that comprises all of the legal and equitable interests of the debtor as of the date the chapter 11 case is commenced.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Bankruptcy Code provides that the debtor may continue to operate its business and remain in possession of its property as a \"debtor in possession.\" Consummating a chapter 11 plan is the principal objective of a chapter 11 case.",
+     "tags": [
+      "dip",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "A bankruptcy court's confirmation of a plan binds the debtor, any person acquiring property under the plan, any creditor or equity interest holder of the debtor (whether or not such creditor or equity interest holder voted to accept the plan), and any other entity as may be ordered by the bankruptcy court.",
+     "tags": [
+      "vote",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Subject to certain limited exceptions, the order issued by a bankruptcy court confirming a plan provides for the treatment of the debtor's liabilities in accordance with the terms of the confirmed plan.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Why Are the Debtors Sending Me this Disclosure Statement?",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Debtors are seeking to obtain Bankruptcy Court approval of the Plan.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Before soliciting acceptances of the Plan, section 1125 of the Bankruptcy Code requires that the Debtors (a) prepare a disclosure statement containing adequate information sufficient to enable a hypothetical 6 reasonable investor to make an informed decision regarding acceptance of the Plan and (b) share such disclosure statement with all Holders of Claims whose votes on the Plan are being solicited.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "This Disclosure Statement is being submitted in accordance with these requirements.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Why Are Votes Being Solicited Prior to the Bankruptcy Court Approval of the Disclosure Statement?",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "By sending this Disclosure Statement and soliciting votes for the Plan prior to approval by the Bankruptcy Court, the Debtors are preparing to seek Confirmation of the Plan shortly after commencing the Chapter 11 Cases.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Debtors will ask the Bankruptcy Court to approve this Disclosure Statement on a final basis together with Confirmation of the Plan at the same hearing, which the Debtors will request to be scheduled for December 14, 2026, subject to the Bankruptcy Court's approval and availability.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "A Claim or an Interest is classified in a particular Class for the purpose of receiving distributions under the Plan only to the extent that such Claim or Interest is an Allowed Claim or Interest in that Class and has not been paid, released, or otherwise satisfied prior to the Effective Date.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Plan constitutes a separate plan proposed by each Debtor, and the classification of Claims and Interests set forth in the Plan shall apply separately to each of the Debtors, except for (i) Class 3 Revolving Loan Claims and Class 4 Secured Funded Debt Claims, which shall not apply to Holdings, (ii) Class 5 Unsecured Notes Claims, which shall not apply to Griffey Midco (DE), LLC and Abe Investment Holdings, Inc., and (iii) Class 9 Holdings Interests, which shall only apply to Holdings.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Such groupings shall not affect any Debtor's status as a separate legal Entity, change the organizational structure of the Debtors' business enterprise, constitute a change of control of any Debtor for any purpose, cause a merger or consolidation of any legal Entities, or cause the transfer of any assets, and, except as otherwise provided by or permitted under the Plan, all Debtors shall continue to exist as separate legal Entities after the Effective Date.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Detailed instructions regarding how to vote on the Plan are contained on the ballots distributed to Holders of Claims that are entitled to vote on the Plan (the \"Ballots\").",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "For additional information regarding the procedures for voting on the Plan, see Article XVIII of this Disclosure Statement, entitled \"Voting Procedures and Requirements.\" For your vote to be counted, your Ballot must be properly completed, executed, and delivered as directed, so that it is actually received by the Claims and Noticing Agent on or before the Voting Deadline, i.e., November 30, 2026, at 5:00 p.m., prevailing Eastern Time.",
+     "tags": [
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "Why is the Bankruptcy Court holding a Confirmation Hearing?",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Section 1128(a) of the Bankruptcy Code requires the Bankruptcy Court to hold a hearing on Confirmation of the Plan and recognizes that any party in interest may object to Confirmation of the Plan.",
+     "tags": [
+      "fight",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Shortly after the commencement of the Chapter 11 Cases, the Debtors will request that the Bankruptcy Court schedule the Confirmation Hearing, at which time the Debtors will seek, among other things, Confirmation of the Plan.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "At the Confirmation Hearing, the Debtors will also seek Bankruptcy Court approval of this Disclosure Statement pursuant to section 1125 of the Bankruptcy Code as containing adequate information of a kind, and in sufficient detail, to enable a hypothetical reasonable investor to make an informed judgment regarding acceptance of the Plan and that the Debtors shared this Disclosure Statement with all Holders of Claims whose votes on the Plan are being solicited.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "All parties in interest will be served notice of the time, date, and location of the Confirmation Hearing once scheduled.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Confirmation Hearing may be adjourned from time to time without further notice. 8 H.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "What is the Purpose of the Confirmation Hearing?",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The purpose of the Confirmation Hearing is to seek approval of the Plan and this Disclosure Statement.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "If so approved, the Bankruptcy Court will have held that this Disclosure Statement has provided the Voting Classes with adequate information to make an informed decision as to whether to vote to accept or reject the Plan in accordance with section 1125(a)(1) of the Bankruptcy Code.",
+     "tags": [
+      "fight",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The confirmation of a plan of reorganization by a bankruptcy court binds the debtor, any issuer of securities under a plan of reorganization, any person acquiring property under a plan of reorganization, any creditor or interest holder of a debtor, and any other person or entity as may be ordered by the bankruptcy court in accordance with the applicable provisions of the Bankruptcy Code.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Subject to certain limited exceptions, the order issued by the bankruptcy court confirming a plan of reorganization discharges a debtor from any debt that arose before the confirmation of such plan of reorganization and provides for the treatment of such debt in accordance with the terms of the confirmed plan of reorganization.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Who Do I Contact If I Have Additional Questions with Respect to this Disclosure Statement or the Plan?",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "If you have any questions regarding this Disclosure Statement or the Plan, please contact the Claims and Noticing Agent, Kroll Restructuring Administration LLC, by calling (844) 408- 3675 (toll-free from U.S. / Canada) or +1 (646) 825-2402 (International), or e-mailing GettyImagesInfo@ra.kroll.com with \"Getty Images Holdings, Inc.\" in the subject line.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Copies of the Plan, this Disclosure Statement, and any other publicly filed documents in the Chapter 11 Cases are available free of charge, as applicable, by: (i) visiting the Debtors' restructuring website when made public;",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "You may also obtain copies of any pleadings filed in the Chapter 11 Cases by visiting the Bankruptcy Court's website at https://www.deb.uscourts.gov or the Clerk of the Court, 824 North Market Street, 3rd Floor, Wilmington, Delaware 19801, where they are available for review between the hours of 8:00 a.m. and 4:00 p.m., prevailing Eastern Time.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The following chart provides a summary of the anticipated recovery to Holders of Claims or Interests under the Plan.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Any estimates of Claims or Interests in this Disclosure Statement may vary from the final amounts allowed by the Bankruptcy Court, or otherwise.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Your ability to receive distributions under the Plan depends upon the ability of the Debtors to obtain Confirmation and meet the conditions necessary to consummate the Plan.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "THE PROJECTED RECOVERIES SET FORTH IN THE TABLE BELOW ARE ESTIMATES ONLY AND ARE THEREFORE SUBJECT TO CHANGE.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "(iii) Reinstatement of its Allowed Other Secured Claim; or (iv) such other treatment rendering its Allowed Other Secured Claim Unimpaired in accordance with section 1124 of the Bankruptcy Code.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "N/A 100% 2 Other Priority Claims On the Effective Date, except to the extent that such a Holder agrees to less favorable treatment, each Holder of an Allowed Other Priority Claim shall receive treatment in a manner consistent with section 1129(a)(9) of the Bankruptcy Code.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "(ii) on account of its USD Term Loan Claims representing the principal amount of the USD Term Loans, New $539,944,3 89.00 of 11.25% Secured Notes, $40,055,56 9.96 of 100% 10 SUMMARY OF EXPECTED RECOVERIES Class Claim/ Interest Treatment of Claim/Interest Projected Amount of Claims Estimated % Recovery Under Restructuring Transactions Notes in an equal principal amount or, solely to the extent the Holder of such USD Term Loan Claims does not agree to receive New Notes, New USD Term Loans in an equal principal amount;",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "(iii) on account of its EUR Term Loan Claims representing the principal amount of EUR Term Loans, if it is not a Plan Sponsor and its EUR Term Loan Claims are not subject to the Equitization Commitment, New EUR Term Loans in an equal principal amount (measured by the principal amount of EUR Term Loans held by such Holder as of the Distribution Record Date);",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "(ii) Reinstatement; or (iii) such other treatment rendering such Allowed General Unsecured Claim Unimpaired in accordance with section 1124 of the Bankruptcy Code.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "N/A 100% 7 Intercompany Claims On the Effective Date, each Holder of an Allowed Intercompany Claim shall have such Claim (i) Reinstated or (ii) cancelled, released, and extinguished without receiving any distribution on account of such Claim, at the Debtors' election and in their reasonable discretion with the consent of each Plan Sponsor, such that such Allowed Intercompany Claims are treated in a tax-efficient manner to the extent reasonably practicable.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "N/A 100% / 0% 8 Intercompany Interests On the Effective Date, each Holder of an Intercompany Interest shall have such Interest (i) Reinstated or (ii) cancelled, discharged, and extinguished without receiving any distribution on account of such Interest, or such other treatment as reasonably determined by the Debtors, at the Debtors' election and in their reasonable discretion with the consent of each Plan Sponsor, such that Intercompany Interests are treated in a tax-efficient manner to the extent reasonably practicable.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "N/A 100% / 0% 9 Holdings Interests On the Effective Date, each Holder of an Allowed Holdings Interest shall have such Interest cancelled, released, discharged, and extinguished without receiving any distribution on account of such Interest.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "N/A 0% 12 SUMMARY OF EXPECTED RECOVERIES Class Claim/ Interest Treatment of Claim/Interest Projected Amount of Claims Estimated % Recovery Under Restructuring Transactions 10 Section 510(b) Claims4 On the Effective Date, each Holder of an Allowed Section 510(b) Claim shall have its Claim cancelled, released, discharged, and extinguished without receiving any distribution on account of such Claim.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "What will I receive from the Debtors if I hold an Allowed Administrative Claim, DIP Claim, Professional Fee Claim, or a Priority Tax Claim?",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "In accordance with section 1123(a)(1) of the Bankruptcy Code, Administrative Claims, DIP Claims, Professional Fee Claims, and Priority Tax Claims have not been classified and, thus, are excluded from the Classes of Claims and Interests set forth in Article III of the Plan. i.",
+     "tags": [
+      "dip",
+      "distress"
+     ]
+    },
+    {
+     "s": "(b) if such Administrative Claim is not Allowed as of the Effective Date, no later than sixty (60) days after the date on which an order Allowing such Administrative Claim becomes a Final Order, or as soon as reasonably practicable thereafter;",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "(d) at such time and upon such terms as set forth in a Final Order of the Bankruptcy Court; or (e) at such time and upon such terms as may be agreed upon by such Holder and the Debtors or the Reorganized Debtors, as applicable. 4 \"Section 510(b) Claim\" means any Claim, including any Secured Claim, subject to subordination pursuant to section 510(b) of the Bankruptcy Code, including any Warrant Claim and any Claim for reimbursement, contribution, or subrogation allowed under section 502 or 509 of the Bankruptcy Code on account of any Warrant Claim. 13 ii.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "All DIP Claims shall be deemed Allowed as of the Effective Date in an amount equal to (a) the principal amount of the outstanding DIP Loans on such date, (b) all interest, including capitalized interest, accrued and unpaid thereon to the date of payment, and (c) all accrued and unpaid fees, premiums, expenses, and non-contingent indemnification obligations payable under the DIP Documents and the DIP Orders.",
+     "tags": [
+      "dip",
+      "plan"
+     ]
+    },
+    {
+     "s": "To the extent not already paid during the course of the Chapter 11 Cases, the fees, costs, expenses and other DIP Claims held by the DIP Agent incurred in such capacity, or estimated to be incurred, up to and including the Effective Date and to the extent Allowed under the DIP Documents, shall be paid by the Debtors in full in Cash without any further order, or approval of the Bankruptcy Court or any other Entity. iii.",
+     "tags": [
+      "dip",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "All requests for payment of Professional Fee Claims for services rendered and reimbursement of expenses incurred prior to the Confirmation Date must be Filed no later than forty-five (45) days after the Effective Date.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Bankruptcy Court shall determine the Allowed amounts of such Professional Fee Claims after notice and a hearing in accordance with the procedures established by the Bankruptcy Court.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Reorganized Debtors shall pay Professional Fee Claims in Cash in the amount Allowed by the Bankruptcy Court, including from the Professional Fee Escrow Account.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Professional Fee Claims Allowed by the Bankruptcy Court 14 shall not be subject to disallowance, setoff, recoupment, subordination, recharacterization, or reduction of any kind, including pursuant to section 502(d) of the Bankruptcy Code. b.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "No later than the Effective Date, the Debtors shall establish and fund the Professional Fee Escrow Account with Cash equal to the Professional Fee Amount.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Professional Fee Escrow Account shall be maintained in trust solely for the Professionals until all Professional Fee Claims Allowed by the Bankruptcy Court have been irrevocably paid in full pursuant to one or more Final Orders.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Such funds shall not be considered property of the Estates of the Debtors or the Reorganized Debtors.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "When all such Allowed Professional Fee Claims have been paid in full, the Professional Fee Remaining Amount shall promptly be transferred to the Reorganized Debtors without any further action or order of the Bankruptcy Court.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Professional Fee Escrow Account and any agreement establishing and governing disbursements from, the Professional Fee Escrow Account shall be in form and substance (i) reasonably acceptable to each Plan Sponsor solely with respect to the provision governing the disbursement of the Professional Fee Remaining Amount to the Reorganized Debtors and (ii) acceptable to the Debtors in all respects in their sole discretion. c.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Professionals shall reasonably estimate their unpaid Professional Fee Claims and other unpaid fees and expenses incurred in rendering services to the Debtors before and as of the Confirmation Date, and shall deliver such estimate to the Debtors no later than one (1) day before the Effective Date; provided that such estimate shall not be deemed to limit the amount of the fees and expenses that are the subject of each Professional's final request for payment in the Chapter 11 Cases.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "If a Professional does not provide an estimate, the Debtors or Reorganized Debtors may estimate the unpaid and unbilled fees and expenses of such Professional. d.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Post-Confirmation Date Fees and Expenses.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Except as otherwise specifically provided in the Plan, from and after the Confirmation Date, the Debtors or Reorganized Debtors, as applicable, shall, in the ordinary course of business and without any further notice to or action, order, or approval of the Bankruptcy Court, pay in Cash the reasonable and documented legal, professional, or other fees and expenses related to implementation of the Plan and Consummation incurred by the Debtors.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Upon the Confirmation Date, any requirement that Professionals comply with sections 327 through 331, 363, and 1103 of the Bankruptcy Code in seeking retention or compensation for services rendered after such date shall terminate, and the Debtors or the Reorganized Debtors, as applicable, may employ and pay 15 any Professional in the ordinary course of business without any further notice to or action, order, or approval of the Bankruptcy Court. iv.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Except to the extent that a Holder of an Allowed Priority Tax Claim agrees to a less favorable treatment, in full and final satisfaction, settlement, release, and discharge of and in exchange for each Allowed Priority Tax Claim, each Holder of such Allowed Priority Tax Claim shall receive treatment in accordance with the terms set forth in section 1129(a)(9)(C) of the Bankruptcy Code. v.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "All Quarterly Fees, to the extent applicable, due prior to the Effective Date shall be paid by the Debtors on the Effective Date.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "After the Effective Date, all Quarterly Fees shall be paid to the U.S.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Trustee when due and payable, until the applicable Chapter 11 Case of such Reorganized Debtor is converted, dismissed, or closed, whichever occurs first.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Reorganized Debtors shall timely file all required monthly operating reports and post-confirmation quarterly reports in a form prescribed by the U.S.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Trustee until the Chapter 11 Cases are converted, dismissed, or closed, whichever occurs first. vi.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Payment of all Restructuring Expenses is a condition precedent to the Effective Date under Article IX.A.14 of the Plan. 16 vii.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The obligations under Article II.G of the Plan shall not be discharged, released, or otherwise affected by the Plan or the Confirmation Order and shall survive any termination of the Restructuring Support Agreement or the ECL to the extent set forth in the Restructuring Support Agreement or the ECL.",
+     "tags": [
+      "support",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Expense Reimbursement and the indemnification obligations set forth in section 18 of the ECL shall constitute an Allowed Administrative Claim and shall survive the termination of the ECL and the occurrence of the Effective Date.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Section 510(b) of the Bankruptcy Code requires that, for purposes of distribution, a claim arising from rescission of a purchase or sale of a security of the debtor or of an affiliate of the debtor, for damages arising from the purchase or sale of such a security, or for reimbursement or contribution allowed under section 502 of the Bankruptcy Code on account of such a claim, be subordinated to all claims or interests that are senior to or equal to the claim or interest represented by such security, except that if such security is common stock, such claim has the same priority as common stock.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "A warrant to purchase an equity security is itself an \"equity security\" under section 101(16) of the Bankruptcy Code and a \"security\" under section 101(49) of the Bankruptcy Code.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Accordingly, section 510(b) of the Bankruptcy Code mandates that Warrant Claims be subordinated to the same priority as Holdings Interests.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Under the Plan, and notwithstanding anything to the contrary therein or in the Confirmation Order, each Warrant Claim is a Section 510(b) Claim and is subordinated pursuant to section 17 510(b) of the Bankruptcy Code to all Claims and Interests senior to or equal to the Interest represented by the applicable Warrant, has the same priority as Holdings Interests, and is classified and treated as a Section 510(b) Claim in Class 10 as provided in Article III.B.10 of the Plan, and is cancelled, released, discharged, and extinguished without receiving any distribution on account of such Claim.",
+     "tags": [
+      "vote",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Under section 510(b) of the Bankruptcy Code and Bankruptcy Rule 7001(h), Confirmation constitutes a final determination of the classification, priority, and subordination of each Warrant Claim, including any Claim on account of, related to, or in connection with the Warrant Litigation.",
+     "tags": [
+      "fight",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Any Holder disputing such classification, priority, or subordination must raise the dispute by Filing a timely objection to Confirmation.",
+     "tags": [
+      "fight",
+      "plan"
+     ]
+    },
+    {
+     "s": "Upon entry of the Confirmation Order, each Holder is bound by that determination, whether or not it Filed a Proof of Claim, voted on the Plan, or objected to Confirmation.",
+     "tags": [
+      "fight",
+      "plan"
+     ]
+    },
+    {
+     "s": "All issues related to the classification, priority, or subordination with respect to the Warrant Claims, including pursuant to section 510(b) of the Bankruptcy Code, are finally determined in connection with Confirmation.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Thereafter, no Holder may prosecute, continue, or seek or obtain relief in the Warrant Litigation or any other proceeding inconsistent with the classification, priority, subordination, or treatment of Warrant Claims under the Plan or the Confirmation Order.",
+     "tags": [
+      "fight",
+      "plan"
+     ]
+    },
+    {
+     "s": "What Happens to My Recovery If the Plan Is Not Confirmed or Does Not Go Effective?",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "In the event that the Plan is not confirmed or does not go effective, there is no assurance that the Debtors will be able to reorganize their business.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "For a more detailed description of the consequences of an extended Chapter 11 Case, or of a liquidation scenario, see Article XV.C of this Disclosure Statement, and the Liquidation Analysis attached hereto as Exhibit E.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "If the Plan Provides That I Get a Distribution, Do I Get it upon Confirmation or When the Plan Goes Effective, and What Is Meant by \"Confirmation,\" \"Effective Date,\" and \"Consummation?\" \"Confirmation\" of the Plan refers to approval of the Plan by the Bankruptcy Court.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Confirmation of the Plan does not guarantee that you will receive the distribution indicated under the Plan.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "After Confirmation of the Plan by the Bankruptcy Court, there are conditions that need to be satisfied or waived so that the Plan can become effective.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Initial distributions to Holders of Allowed Claims or Interests will only be made on the date the Plan becomes effective\u2014 the \"Effective Date\"\u2014or as soon as reasonably practicable thereafter, as specified in the Plan.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "\"Consummation\" of the Plan refers to the occurrence of the Effective Date.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "See Article XI of this Disclosure Statement, entitled \"Conditions Precedent to Confirmation and Consummation of the Plan,\" for a discussion of the conditions precedent to Consummation of the Plan.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Debtors and the Reorganized Debtors, as applicable, shall fund distributions and the Restructuring Transactions contemplated under the Plan with: (i) the Debtors' Cash on hand as of 18 the Effective Date;",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Is There Potential Litigation Related to the Plan?",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Parties in interest may object to the approval of this Disclosure Statement and Confirmation of the Plan, which objections potentially could give rise to litigation.",
+     "tags": [
+      "fight",
+      "plan"
+     ]
+    },
+    {
+     "s": "See Article XIV.C of this Disclosure Statement, entitled \"The Reorganized Debtors May Be Adversely Affected by Potential Litigation, Including Litigation Arising Out of the Chapter 11 Cases.\" In the event that it becomes necessary to confirm the Plan over the rejection of certain Classes, the Debtors may seek Confirmation of the Plan notwithstanding the dissent (whether deemed or otherwise) of rejecting Classes.",
+     "tags": [
+      "fight",
+      "vote",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Bankruptcy Court may confirm the Plan pursuant to the \"cramdown\" provisions of the Bankruptcy Code, which allow the Bankruptcy Court to confirm a plan that has been rejected by an impaired Class if it determines that the Plan satisfies section 1129(b) of the Bankruptcy Code.",
+     "tags": [
+      "fight",
+      "vote",
+      "distress"
+     ]
+    },
+    {
+     "s": "See Article XV.F of this Disclosure Statement, entitled \"Confirmation Without Acceptance by All Impaired Classes.\" Q.",
+     "tags": [
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Reorganized Debtors may pursue such retained Causes of Action, as appropriate, in accordance with the best interests of the Reorganized Debtors.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "No Entity (other than the Released Parties and the Exculpated Parties) may rely on the absence of a specific reference in the Plan, the Plan Supplement, or the Disclosure Statement to any Cause of Action against it as any indication that the Debtors or the Reorganized Debtors, as applicable, will not pursue any and all available Causes of Action against it.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Debtors or the Reorganized 19 Debtors, as applicable, expressly reserve all rights to prosecute any and all Causes of Action against any Entity, except as otherwise expressly provided in the Plan, including Article VIII thereof.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Unless any Causes of Action against an Entity are expressly waived, relinquished, exculpated, released, compromised, or settled in the Plan or a Bankruptcy Court order, the Reorganized Debtors expressly reserve all Causes of Action for later adjudication and, therefore, no preclusion doctrine, including the doctrines of res judicata, collateral estoppel, issue preclusion, claim preclusion, estoppel (judicial, equitable, or otherwise), or laches, shall apply to such Causes of Action upon, after, or as a consequence of the Confirmation or Consummation.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Reorganized Debtors reserve and shall retain such Causes of Action notwithstanding the rejection or repudiation of any Executory Contract or Unexpired Lease during the Chapter 11 Cases or pursuant to the Plan.",
+     "tags": [
+      "fight",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "In accordance with section 1123(b)(3) of the Bankruptcy Code, any Causes of Action that a Debtor may hold against any Entity shall vest in the Reorganized Debtors, except as otherwise expressly provided in the Plan, including Article VIII thereof, or pursuant to a Final Order of the Bankruptcy Court.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Reorganized Debtors, through their authorized agents or representatives, shall retain and may exclusively enforce any and all such Causes of Action.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Reorganized Debtors shall have the exclusive right, authority, and discretion to determine and to initiate, file, prosecute, enforce, abandon, settle, compromise, release, withdraw, or litigate to judgment any such Causes of Action and to decline to do any of the foregoing without the consent or approval of any third party or further notice to or action, order, or approval of the Bankruptcy Court.",
+     "tags": [
+      "fight",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Reorganized Debtors may settle any such retained Cause of Action without further notice to or action, order, or approval of the Bankruptcy Court.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Will There Be Releases, Injunction, and Exculpation Granted to Parties in Interest as Part of the Plan?",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "The Debtor Release, Third-Party Release, exculpation, and injunction provisions included in the Plan are an integral part of the Debtors' overall restructuring efforts and were essential elements of the negotiations among the Debtors and the parties to the Restructuring Support Agreement in obtaining their support for the Restructuring Transactions pursuant to the terms of the Restructuring Support Agreement.",
+     "tags": [
+      "support",
+      "fight"
+     ]
+    },
+    {
+     "s": "The Restructuring Transactions contemplated in the Plan represent the only path available to the Company to avoid a liquidation via chapter 7 of the Bankruptcy Code.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "As such, the Debtor Release and the Third-Party Release appropriately offer certain protections to, among others, parties who constructively participated in the Debtors' restructuring process by supporting the Plan.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Based on the foregoing, the Debtors believe that the Debtor Release, Third-Party Release, exculpation, and injunction provisions in the Plan are necessary and appropriate and meet the requisite legal standard promulgated by the United States Court of Appeals for the Third Circuit.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Moreover, the Debtors will present evidence at the Confirmation Hearing to demonstrate the basis for and propriety of the release and exculpation provisions.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The release, exculpation, and injunction provisions that are contained in the Plan are copied in pertinent part herein. i.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "For the avoidance of doubt, this discharge shall include (a) any liability of the Debtors (including withdrawal liability) to the extent such liability relates to services that employees of the Debtors have performed prior to the Effective Date, and that arise from a termination of employment of an employee of the Debtors, (b) any contingent or non-contingent liability on account of representations or warranties issued on or before the Effective Date, and (c) all debts of the kind specified in sections 502(g), 502(h), or 502(i) of the Bankruptcy Code.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "All of the foregoing Claims, Interests, and Causes of Action shall be discharged regardless of whether (a) a Proof of Claim based upon such debt or right is Filed or deemed Filed pursuant to section 501 of the Bankruptcy Code, (b) a Claim or Interest based upon such debt, right, or Interest is Allowed pursuant to section 502 of the Bankruptcy Code, or (c) the Holder of such a Claim or Interest has accepted the Plan.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Any default or \"event of default\" by the Debtors with respect to 21 any Claim or Interest that existed immediately before or on account of the filing of the Chapter 11 Cases shall be deemed cured (and no longer continuing) as of the Effective Date.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Any Holder of such Secured Claim (and the applicable Agents for such Holder) shall be authorized and directed, at the sole cost and expense of the Reorganized Debtors, to release any collateral or other property of any Debtor (including any cash collateral and possessory collateral) held by such Holder (or the applicable Agents for such Holder), and to take such actions as may be reasonably requested by the Reorganized Debtors to evidence the release of such Liens and/or security interests, including the execution, delivery, and filing or recording of such releases.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The presentation or filing of the Confirmation Order to or with any federal, state, provincial, or local agency, records office, or department shall constitute good and sufficient evidence of, but shall not be required to effect, the termination of such Liens.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Entry of the Confirmation Order shall constitute the Bankruptcy Court's approval, pursuant to Bankruptcy Rule 9019, of the Debtor Release, which shall include by reference each of the related provisions and definitions contained in the Plan, and further, shall constitute the Bankruptcy Court's finding that the Debtor Release is: (a) given in exchange for the good and valuable consideration provided by the Released Parties, including, the Released Parties' contributions to facilitating the Restructuring Transactions and implementing the Plan;",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "(e) given and made after reasonable investigation by the Debtors and after due notice and opportunity for a hearing; and (f) a bar to any of the Debtors, their Estates, or the Reorganized Debtors asserting any Claim or Cause of Action released pursuant to the Debtor Release against any of the Released Parties. iv.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Entry of the Confirmation Order shall constitute the Bankruptcy Court's approval, pursuant to Bankruptcy Rule 9019, of the Third-Party Release, which shall include by 25 reference each of the related provisions and definitions contained in the Plan, and further, shall constitute the Bankruptcy Court's finding that the Third-Party Release is: (a) given in exchange for the good and valuable consideration provided by the Released Parties, including, the Released Parties' contributions to facilitating the Restructuring Transactions and implementing the Plan;",
+     "tags": [
+      "fight",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "(b) a good faith settlement and compromise of the Claims or Causes of Action released by the Third-Party Release;",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "(e) given and made after reasonable investigation by the Debtors and after due notice and opportunity for a hearing; and (f) a bar to any of the Releasing Parties asserting any Claim or Cause of Action released pursuant to the Third-Party Release against any of the Released Parties. v.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Notwithstanding anything to the contrary in the foregoing, the exculpation set forth in the Plan shall not be construed as exculpating any party or Entity from its post-Effective Date obligations under the Plan, any Restructuring Transaction, or any document, instrument, or agreement (including those set forth in the Plan Supplement) executed to implement the Plan. vi.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The injunctions set forth above shall extend to any successors of the Debtors, the Reorganized Debtors, the Released Parties, and the Exculpated Parties and their respective property and interests in property.",
+     "tags": [
+      "fight",
+      "plan"
+     ]
+    },
+    {
+     "s": "Notwithstanding anything to the contrary in the foregoing, the injunction set forth above does not enjoin the enforcement of any post-Effective Date obligations of any Person or Entity under the Plan, any post-Effective Date transaction contemplated by the Restructuring Transactions or any document, instrument, or agreement (including those set forth in the Plan Supplement) executed to implement the Plan.",
+     "tags": [
+      "fight",
+      "plan"
+     ]
+    },
+    {
+     "s": "Does the Bankruptcy Code protect against discriminatory treatment?",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Consistent with section 525 of the Bankruptcy Code and the Supremacy Clause of the U.S.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Will the Company retain documents after the Effective Date?",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "On and after the Effective Date, the Reorganized Debtors may maintain documents in accordance with their standard document retention policy, as may be altered, amended, modified, or supplemented by the Reorganized Debtors.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "How Do I Opt in to the Third-Party Release Provided for in the Plan?",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Holders of Claims in the Voting Classes that wish to opt in to the Third-Party Release provided in the Plan may do so by checking the \"opt in\" box on their Ballots.",
+     "tags": [
+      "fight",
+      "vote"
+     ]
+    },
+    {
+     "s": "Holders of Claims 28 or Interests in Class 1 (Other Secured Claims), Class 2 (Other Priority Claims), Class 9 (Holdings Interests), and Class 10 (Section 510(b) Claims) that wish to opt in to the Third-Party Release may do so by submitting the Opt-In Form annexed to the applicable Notice of Non-Voting Status.",
+     "tags": [
+      "fight",
+      "vote"
+     ]
+    },
+    {
+     "s": "To be effective, a Ballot or Opt-In Form reflecting an election to opt in must be actually received by the Claims and Noticing Agent on or before November 30, 2026, at 5:00 p.m.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "A Holder that votes to accept the Plan will not be deemed to have opted in to the Third-Party Release unless such Holder also checks the \"opt in\" box on its Ballot.",
+     "tags": [
+      "fight",
+      "vote"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "EX-99.2",
+   "desc": "PRESS RELEASE, DATED OCTOBER 21, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026111193/ea030922501ex99-2.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "EX-99.2 3 ea030922501ex99-2.htm PRESS RELEASE, DATED OCTOBER 21, 2026 Exhibit 99.2 Getty Images Advances Financial Restructuring to Strengthen Balance Sheet and Support Future Growth Paves Way for Equity Investment of Up to $533 Million from Getty Family and Koch Equity Development, Significant Debt Reduction, and Resolution of Non-Operating Legal Liabilities Initiates Prepackaged Chapter 11 Process to Implement Agreed-Upon Plan of Reorganization, With No Impact on Operations, Employees, Contributors, Partners, or Customers NEW YORK, October 21, 2026 \u2013 Getty Images Holdings, Inc.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Company has launched a solicitation process for formal approval of the prepackaged plan of reorganization and, to implement the plan in the most efficient manner, has commenced voluntary Chapter 11 proceedings in the U.S.",
+     "tags": [
+      "vote",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Bankruptcy Court for the District of Delaware (the \u201cCourt\u201d) for certain of its U.S. entities.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Under a Restructuring Support Agreement entered into on October 12, 2026, the plan already has the support of the Company\u2019s major financial stakeholder groups, including the Equity Investors and lenders across the capital structure.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "The Company expects to complete the restructuring by year end after customary regulatory approvals are obtained and emerge as a privately held company owned by the Equity Investors.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Gibson, Dunn & Crutcher LLP is serving as legal counsel and Houlihan Lokey Capital, Inc. is serving as investment banker to the ad hoc group of secured creditors.",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "Akin Gump Strauss Hauer & Feld LLP is serving as legal counsel and Perella Weinberg Partners LP is serving as investment banker to the ad hoc committee of unsecured creditors.",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "This press release does not constitute an offer to sell or buy, nor the solicitation of an offer to sell or buy, any securities referred to herein, nor is this press release a solicitation of consents to or votes to accept any Chapter 11 plan.",
+     "tags": [
+      "vote",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Any solicitation or offer will only be made pursuant to a confidential offering memorandum and/or disclosure statement and only to such persons and in such jurisdictions as is permitted under applicable law.",
+     "tags": [
+      "vote",
+      "plan"
+     ]
+    }
+   ]
+  }
+ ]
+}

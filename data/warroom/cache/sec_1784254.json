@@ -1,0 +1,209 @@
+{
+ "events": [
+  {
+   "date": "2026-12-04",
+   "what": "Debt default / acceleration triggered (8-K item 2.04)",
+   "weight": 4,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1784254/000178425426000059/mdia-20261130.htm"
+  },
+  {
+   "date": "2026-12-04",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1784254/000178425426000059/mdia-20261130.htm"
+  },
+  {
+   "date": "2026-11-27",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1784254/000178425426000056/mdia-20261123.htm"
+  },
+  {
+   "date": "2026-11-06",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1784254/000178425426000047/mdia-20260630.htm"
+  },
+  {
+   "date": "2026-10-01",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1784254/000178425426000040/mdia-20260925.htm"
+  },
+  {
+   "date": "2026-07-21",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1784254/000178425426000029/mdia-20260717.htm"
+  },
+  {
+   "date": "2025-12-22",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1784254/000178425425000044/mdia-20251219.htm"
+  },
+  {
+   "date": "2025-11-25",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1784254/000178425425000042/mdia-20251121.htm"
+  },
+  {
+   "date": "2025-11-18",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1784254/000178425425000033/mdia-20251111.htm"
+  },
+  {
+   "date": "2025-11-14",
+   "what": "Late quarterly report (NT 10-Q)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1784254/000178425425000031/form12b-25.htm"
+  },
+  {
+   "date": "2025-07-03",
+   "what": "Someone filed a 13D (5%+ stake with intent)",
+   "weight": 2,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1784254/000095017025093943/xslSCHEDULE_13D_X01/primary_doc.xml"
+  },
+  {
+   "date": "2025-05-16",
+   "what": "Late quarterly report (NT 10-Q)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1784254/000092963825001935/mediaco_nt10q.htm"
+  },
+  {
+   "date": "2025-05-09",
+   "what": "Auditor changed (8-K item 4.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1784254/000092963825001815/a8k.htm"
+  },
+  {
+   "date": "2025-04-01",
+   "what": "Late annual report (NT 10-K)",
+   "weight": 4,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1784254/000092963825001414/mediaco_nt10k.htm"
+  }
+ ],
+ "profile": {
+  "name": "Mediaco Holding Inc.",
+  "sic": "Radio Broadcasting Stations",
+  "tickers": [
+   "MDIA"
+  ],
+  "exchanges": [
+   "Nasdaq"
+  ],
+  "state": "IN",
+  "fiscal_year_end": "1231"
+ },
+ "periodic": {
+  "form": "10-Q",
+  "filed": "2026-11-16",
+  "accession": "0001784254-26-000053",
+  "doc": "mdia-20260930.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1784254/000178425426000053/mdia-20260930.htm",
+  "period": "2026-09-30"
+ },
+ "totals": {
+  "revenue": 126538000,
+  "revenue_end": "2026-09-30",
+  "op_income": -24426000,
+  "op_income_end": "2026-09-30",
+  "da": 6428000,
+  "da_end": "2026-09-30",
+  "interest": 459000,
+  "interest_end": "2024-03-31",
+  "cfo": -2052000,
+  "cfo_end": "2026-09-30",
+  "capex": 660000,
+  "capex_end": "2026-09-30",
+  "net_income": -1302000,
+  "net_income_end": "2024-12-31",
+  "impair_all": 23099000,
+  "impair_all_end": "2025-12-31",
+  "impair_int": 3200000,
+  "impair_int_end": "2025-12-31",
+  "cash": 1480000,
+  "cash_end": "2026-09-30",
+  "debt": 72861000,
+  "debt_end": "2022-09-30",
+  "debt_nc": 0,
+  "debt_nc_end": "2026-09-30",
+  "debt_c": 75800000,
+  "debt_c_end": "2026-09-30",
+  "liabilities": 249088000,
+  "liabilities_end": "2026-09-30",
+  "assets": 268110000,
+  "assets_end": "2026-09-30",
+  "equity": 19022000,
+  "equity_end": "2026-09-30",
+  "impairments": 23099000,
+  "ebitda": 5101000,
+  "fcf": -2712000
+ },
+ "tranches": [
+  {
+   "tranche": "First Lien Term Loans",
+   "member": "",
+   "amount": 45000000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Second Lien Term Loan",
+   "member": "",
+   "amount": 32481000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "2nd lien",
+   "rank": 3
+  },
+  {
+   "tranche": "Delayed Draw Term Loans",
+   "member": "us-gaap:LineOfCreditMember / mdia:DelayedDrawTermLoansMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "capacity": 10000000.0,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  }
+ ],
+ "bs_date": "2026-09-30",
+ "diag": {
+  "DebtInstrumentBasisSpreadOnVariableRate1 | DebtInstrumentAxis + LongtermDebtTypeAxis + RelatedPartyTransactionsByRelatedPartyAxis": 3,
+  "LongTermDebtCurrent | (no axis)": 2,
+  "LongTermDebtNoncurrent | (no axis)": 2,
+  "AmortizationOfDebtDiscountPremium | (no axis)": 2,
+  "LongTermDebtCurrent | DebtInstrumentAxis + LongtermDebtTypeAxis": 2,
+  "StockIssuedDuringPeriodSharesConversionOfConvertibleSecurities | StatementClassOfStockAxis + StatementEquityComponentsAxis": 1,
+  "StockIssuedDuringPeriodValueConversionOfConvertibleSecurities | StatementClassOfStockAxis + StatementEquityComponentsAxis": 1,
+  "StockIssuedDuringPeriodValueConversionOfConvertibleSecurities | StatementEquityComponentsAxis": 1,
+  "StockIssuedDuringPeriodValueConversionOfConvertibleSecurities | (no axis)": 1,
+  "DebtInstrumentFaceAmount | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentBasisSpreadOnVariableRate1 | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "LineOfCreditFacilityMaximumBorrowingCapacity | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentUnamortizedDiscountPremiumAndDebtIssuanceCostsNetCurrent | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentFaceAmount | DebtInstrumentAxis + LongtermDebtTypeAxis + RelatedPartyTransactionsByRelatedPartyAxis": 1,
+  "StockIssuedDuringPeriodSharesConversionOfConvertibleSecurities | StatementEquityComponentsAxis": 1
+ },
+ "captable_source": "debt table in the filing (HTML)",
+ "parser": 5
+}

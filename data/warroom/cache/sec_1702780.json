@@ -1,0 +1,260 @@
+{
+ "events": [
+  {
+   "date": "2026-12-01",
+   "what": "Debt default / acceleration triggered (8-K item 2.04)",
+   "weight": 4,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1702780/000170278026000080/optu-20261201.htm"
+  },
+  {
+   "date": "2026-11-16",
+   "what": "Debt default / acceleration triggered (8-K item 2.04)",
+   "weight": 4,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1702780/000170278026000077/optu-20261116.htm"
+  },
+  {
+   "date": "2026-11-03",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1702780/000170278026000059/optu-20261028.htm"
+  },
+  {
+   "date": "2026-09-21",
+   "what": "Past financials can't be relied on (8-K item 4.02)",
+   "weight": 4,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1702780/000170278026000057/optu-20260916.htm"
+  },
+  {
+   "date": "2026-08-14",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1702780/000170278026000052/optu-20260813.htm"
+  },
+  {
+   "date": "2026-06-01",
+   "what": "Company tender / exchange offer (SC TO-I)",
+   "weight": 2,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026063179/ea0292029-01.htm"
+  },
+  {
+   "date": "2026-04-02",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1702780/000170278026000018/optu-20260401.htm"
+  },
+  {
+   "date": "2026-03-13",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1702780/000170278026000016/optu-20260312.htm"
+  },
+  {
+   "date": "2025-12-05",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1702780/000170278025000013/optu-20251201.htm"
+  },
+  {
+   "date": "2025-02-10",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1702780/000162828025004691/atus-20250204.htm"
+  },
+  {
+   "date": "2024-12-20",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1702780/000162828024052246/atus-20241218.htm"
+  }
+ ],
+ "profile": {
+  "name": "Optimum Communications, Inc.",
+  "sic": "Cable & Other Pay Television Services",
+  "tickers": [
+   "OPTU"
+  ],
+  "exchanges": [
+   "NYSE"
+  ],
+  "state": "DE",
+  "fiscal_year_end": "1231"
+ },
+ "periodic": {
+  "form": "10-Q",
+  "filed": "2026-11-06",
+  "accession": "0001702780-26-000074",
+  "doc": "optu-20260930.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1702780/000170278026000074/optu-20260930.htm",
+  "period": "2026-09-30"
+ },
+ "totals": {
+  "revenue": 8482417000,
+  "revenue_end": "2026-09-30",
+  "op_income": -2006340000,
+  "op_income_end": "2026-09-30",
+  "da": 1675926000,
+  "da_end": "2026-09-30",
+  "interest": 1253801000,
+  "interest_end": "2022-03-31",
+  "cfo": 959160000,
+  "cfo_end": "2026-09-30",
+  "capex": 1256902000,
+  "capex_end": "2026-09-30",
+  "net_income": -3127836000,
+  "net_income_end": "2026-09-30",
+  "impair_all": 0,
+  "impair_all_end": "2018-12-31",
+  "impair_gw": 0,
+  "impair_gw_end": "2025-12-31",
+  "impair_int": 1611308000,
+  "impair_int_end": "2025-12-31",
+  "cash": 1100796000,
+  "cash_end": "2026-09-30",
+  "debt": 26816903000,
+  "debt_end": "2026-09-30",
+  "debt_nc": 20445294000,
+  "debt_nc_end": "2026-09-30",
+  "debt_c": 6371609000,
+  "debt_c_end": "2026-09-30",
+  "liabilities": 31495101000,
+  "liabilities_end": "2026-09-30",
+  "assets": 24657844000,
+  "assets_end": "2026-09-30",
+  "equity": -7410371000,
+  "equity_end": "2026-09-30",
+  "shares": 273578000,
+  "impairments": 1611308000,
+  "ebitda": 1280894000,
+  "fcf": -297742000
+ },
+ "tranches": [
+  {
+   "tranche": "NYC ABS receivables facility loan",
+   "member": "",
+   "amount": 881175000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Revolver / ABL",
+   "rank": 1
+  },
+  {
+   "tranche": "Senior guaranteed notes and senior secured notes",
+   "member": "",
+   "amount": 10687543000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Credit facility debt",
+   "member": "",
+   "amount": 5027272000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "UnSub Group Credit Facility",
+   "member": "",
+   "amount": 3177504000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Secured Fiber Network Revenue Notes",
+   "member": "",
+   "amount": 1634185000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Senior notes",
+   "member": "",
+   "amount": 6160668000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "CSC Holdings Revolving Credit Facility",
+   "member": "us-gaap:RevolvingCreditFacilityMember / optu:CSCHoldingsRevolvingCreditFacilityMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "capacity": 2475000.0,
+   "available": 72021000.0,
+   "seniority": "Revolver / ABL",
+   "rank": 1
+  },
+  {
+   "tranche": "Lightpath Variable Funding Notes",
+   "member": "optu:LightpathVariableFundingNotesMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "capacity": 100000000.0,
+   "available": 93712000.0,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "Lightpath Liquidity Funding Notes",
+   "member": "optu:LightpathLiquidityFundingNotesMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "capacity": 45000000.0,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  }
+ ],
+ "bs_date": "2026-07-08",
+ "diag": {
+  "GainsLossesOnExtinguishmentOfDebt | (no axis)": 7,
+  "GainsLossesOnExtinguishmentOfDebt | LegalEntityAxis": 6,
+  "DebtInstrumentBasisSpreadOnVariableRate1 | CreditFacilityAxis + DebtInstrumentAxis + VariableRateAxis": 4,
+  "LongTermDebtCurrent | (no axis)": 3,
+  "LineOfCreditFacilityMaximumBorrowingCapacity | DebtInstrumentAxis": 3,
+  "LongTermDebtNoncurrent | (no axis)": 2,
+  "NotesPayable | LegalEntityAxis + RelatedPartyTransactionsByRelatedPartyAxis": 2,
+  "LongTermDebtNoncurrent | LegalEntityAxis": 2,
+  "LineOfCredit | CreditFacilityAxis + DebtInstrumentAxis": 2,
+  "DebtInstrumentInterestRateStatedPercentage | CreditFacilityAxis + DebtInstrumentAxis": 2,
+  "DebtInstrumentFaceAmount | CreditFacilityAxis + DebtInstrumentAxis": 2,
+  "DebtInstrumentInterestRateStatedPercentage | DebtInstrumentAxis + LongtermDebtTypeAxis": 2,
+  "NotesPayable | CounterpartyNameAxis + LegalEntityAxis + RelatedPartyTransactionsByRelatedPartyAxis": 2,
+  "LongTermDebtCurrent | LegalEntityAxis": 1,
+  "LineOfCreditFacilityRemainingBorrowingCapacity | CreditFacilityAxis + DebtInstrumentAxis": 1,
+  "LineOfCreditFacilityMaximumBorrowingCapacity | CreditFacilityAxis + DebtInstrumentAxis": 1,
+  "LineOfCreditFacilityPeriodicPaymentPrincipal | CreditFacilityAxis + DebtInstrumentAxis": 1,
+  "LineOfCreditFacilityRemainingBorrowingCapacity | DebtInstrumentAxis": 1,
+  "DebtInstrumentFaceAmount | DebtInstrumentAxis": 1,
+  "LineOfCreditFacilityAbilityToExpandMaximumBorrowingCapacity | DebtInstrumentAxis": 1,
+  "GainsLossesOnExtinguishmentOfDebt | CreditFacilityAxis + DebtInstrumentAxis": 1,
+  "GainsLossesOnExtinguishmentOfDebt | DebtInstrumentAxis": 1,
+  "ComplianceWithAConsolidatedTotalNetDebtRatio | DebtInstrumentAxis": 1,
+  "RedeemablePreferredUnitsIssuedNotConvertibleToShares | DebtInstrumentAxis": 1,
+  "LongTermDebtNoncurrent | ConsolidatedEntitiesAxis": 1,
+  "LiabilitiesOtherThanLongtermDebtNoncurrent | ConsolidatedEntitiesAxis": 1
+ },
+ "captable_source": "debt table in the filing (HTML)",
+ "parser": 5
+}

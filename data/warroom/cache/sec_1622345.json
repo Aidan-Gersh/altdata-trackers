@@ -1,0 +1,360 @@
+{
+ "events": [
+  {
+   "date": "2026-12-09",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1622345/000149315226055998/form8-k.htm"
+  },
+  {
+   "date": "2026-11-16",
+   "what": "Late quarterly report (NT 10-Q)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1622345/000149315226052571/formnt10-q.htm"
+  },
+  {
+   "date": "2026-10-23",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1622345/000149315226048231/form8-k.htm"
+  },
+  {
+   "date": "2026-10-21",
+   "what": "Someone filed a 13D (5%+ stake with intent)",
+   "weight": 2,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1622345/000149315226047866/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "date": "2026-10-13",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1622345/000149315226046869/form8-k.htm"
+  },
+  {
+   "date": "2026-09-28",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1622345/000149315226044656/form8-k.htm"
+  },
+  {
+   "date": "2026-08-28",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1622345/000149315226040635/form8-k.htm"
+  },
+  {
+   "date": "2026-08-24",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1622345/000149315226039867/form8-k.htm"
+  },
+  {
+   "date": "2026-08-14",
+   "what": "Late quarterly report (NT 10-Q)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1622345/000149315226038531/formnt10-q.htm"
+  },
+  {
+   "date": "2026-07-28",
+   "what": "Material contract terminated (8-K item 1.02)",
+   "weight": 2,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1622345/000149315226034876/form8-k.htm"
+  },
+  {
+   "date": "2026-07-06",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1622345/000149315226032201/form8-k.htm"
+  },
+  {
+   "date": "2026-05-22",
+   "what": "Material contract terminated (8-K item 1.02)",
+   "weight": 2,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1622345/000149315226025091/form8-k.htm"
+  },
+  {
+   "date": "2026-05-22",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1622345/000149315226025091/form8-k.htm"
+  },
+  {
+   "date": "2026-05-15",
+   "what": "Late quarterly report (NT 10-Q)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1622345/000149315226023913/formnt10-q.htm"
+  },
+  {
+   "date": "2026-05-14",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1622345/000149315226023191/form8-k.htm"
+  },
+  {
+   "date": "2026-05-07",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1622345/000149315226021707/form8-k.htm"
+  },
+  {
+   "date": "2026-03-31",
+   "what": "Late annual report (NT 10-K)",
+   "weight": 4,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1622345/000149315226014309/formnt10-k.htm"
+  },
+  {
+   "date": "2025-12-16",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1622345/000149315225027972/form8-k.htm"
+  },
+  {
+   "date": "2025-11-17",
+   "what": "Late quarterly report (NT 10-Q)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1622345/000149315225023905/formnt10-q.htm"
+  }
+ ],
+ "profile": {
+  "name": "Polar Power, Inc.",
+  "sic": "Miscellaneous Electrical Machinery, Equipment & Supplies",
+  "tickers": [
+   "POLA"
+  ],
+  "exchanges": [
+   "Nasdaq"
+  ],
+  "state": "DE",
+  "fiscal_year_end": "1231"
+ },
+ "periodic": {
+  "form": "10-Q",
+  "filed": "2026-11-23",
+  "accession": "0001493152-26-053820",
+  "doc": "form10-q.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1622345/000149315226053820/form10-q.htm",
+  "period": "2026-09-30"
+ },
+ "totals": {
+  "revenue": 19914141,
+  "revenue_end": "2020-03-31",
+  "op_income": -6185000,
+  "op_income_end": "2026-09-30",
+  "da": 65000,
+  "da_end": "2026-09-30",
+  "interest": 644000,
+  "interest_end": "2024-03-31",
+  "cfo": -3670000,
+  "cfo_end": "2026-09-30",
+  "capex": 19000,
+  "capex_end": "2024-12-31",
+  "net_income": -6956000,
+  "net_income_end": "2026-09-30",
+  "impair_all": 455000,
+  "impair_all_end": "2025-12-31",
+  "cash": 16000,
+  "cash_end": "2026-09-30",
+  "debt": 64000,
+  "debt_end": "2023-12-31",
+  "debt_nc": 47000,
+  "debt_nc_end": "2022-06-30",
+  "liabilities": 7999000,
+  "liabilities_end": "2026-09-30",
+  "assets": 9843000,
+  "assets_end": "2026-09-30",
+  "equity": 1844000,
+  "equity_end": "2026-09-30",
+  "shares": 8243654,
+  "impairments": 455000,
+  "ebitda": -5665000,
+  "fcf": -3689000
+ },
+ "tranches": [
+  {
+   "tranche": "Cash received for Shares (derived; see Note 5)",
+   "member": "",
+   "amount": 375000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "Additional paid-in capital (derived; see Note 5)",
+   "member": "",
+   "amount": 375000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "Cash received for Shares (derived; see Note 7)",
+   "member": "",
+   "amount": 348000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "Additional paid-in capital (derived; see Note 7)",
+   "member": "",
+   "amount": 348000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "Additional paid-in capital (derived; see Note 2)",
+   "member": "",
+   "amount": 275000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "Additional paid-in capital (derived; see Note 1)",
+   "member": "",
+   "amount": 269000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "Cash received for Shares (derived; see Note 6)",
+   "member": "",
+   "amount": 250000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "Additional paid-in capital (derived; see Note 6)",
+   "member": "",
+   "amount": 250000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "Notes payable-related party",
+   "member": "",
+   "amount": 201000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "Additional paid-in capital (derived; see Note 4)",
+   "member": "",
+   "amount": 161000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "Additional paid-in capital (derived; see Note 3)",
+   "member": "",
+   "amount": 136000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "Notes payable, current",
+   "member": "",
+   "amount": 26000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "Convertible notes payable, net of discount",
+   "member": "",
+   "amount": 484000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Convertible",
+   "rank": 5
+  }
+ ],
+ "bs_date": "2026-09-30",
+ "diag": {
+  "StockIssuedDuringPeriodFairValueOfSeriesPreferredStockAndWarrantsIssuedUponConversionOfNotesPayablerelatedParty | StatementEquityComponentsAxis": 8,
+  "DeemedDividendUponConversionOfNotesPayableRelatedParty | StatementEquityComponentsAxis": 7,
+  "DeemedDividendUponConversionOfNotesPayableRelatedParty | (no axis)": 6,
+  "NotesPayableCurrent | RelatedPartyTransactionsByRelatedPartyAxis": 4,
+  "InterestAndDebtExpense | TypeOfArrangementAxis": 4,
+  "ConvertibleNotesPayableCurrent | (no axis)": 2,
+  "StockIssuedDuringPeriodFairValueOfSeriesPreferredStockAndWarrantsIssuedUponConversionOfNotesPayablerelatedParty | StatementClassOfStockAxis + StatementEquityComponentsAxis": 2,
+  "DeemedDividendUponConversionOfNotesPayableRelatedParty | StatementClassOfStockAxis + StatementEquityComponentsAxis": 2,
+  "AmortizationOfDebtDiscountPremium | (no axis)": 2,
+  "RepaymentsOfNotesPayable | (no axis)": 2,
+  "RepaymentsOfRelatedPartyDebt | (no axis)": 2,
+  "ProceedsFromConvertibleDebt | (no axis)": 2,
+  "RepaymentsOfConvertibleDebt | (no axis)": 2,
+  "FairValueOfEmbeddedConversionFeatureRecognizedAsDerivativeLiabilitiesWithCorrespondingDebtDiscountUponIssuanceOfConvertibleNotes | (no axis)": 2,
+  "IssuanceOfCommonStockUponConversionOfConvertibleNotesPayable | (no axis)": 2,
+  "FairValueOfPreferredAndWarrantsIssuedUponNotesPayableToRelatedParty | (no axis)": 2,
+  "DeemedDividendOnConversionOfNotesPayablerelatedparty | (no axis)": 2,
+  "StockIssuedDuringPeriodSharesFairValueOfSeriesPreferredStockAndWarrantsIssuedUponConversionOfNotesPayablerelatedParty | StatementClassOfStockAxis + StatementEquityComponentsAxis": 2,
+  "StockIssuedDuringPeriodFairValueOfSeriesPreferredStockAndWarrantsIssuedUponConversionOfNotesPayablerelatedParty | (no axis)": 2,
+  "ProceedsFromRelatedPartyDebt | (no axis)": 2,
+  "LineOfCreditFacilityAverageOutstandingAmount | (no axis)": 2,
+  "LineOfCreditFacilityAverageOutstandingAmount | TypeOfArrangementAxis": 2,
+  "NotesAndLoansPayable | RelatedPartyTransactionsByRelatedPartyAxis + TypeOfArrangementAxis": 2,
+  "DebtConversionConvertedInstrumentSharesIssued1 | DebtInstrumentAxis + StatementClassOfStockAxis + SubsequentEventTypeAxis + TitleOfIndividualAxis": 2,
+  "DebtInstrumentFeeAmount | RangeAxis + SubsequentEventTypeAxis": 2,
+  "ProceedsFromDebtNetOfIssuanceCosts | (no axis)": 1,
+  "ProceedsFromConvertibleDebt | TypeOfArrangementAxis": 1,
+  "GainsLossesOnRestructuringOfDebt | TypeOfArrangementAxis": 1,
+  "DebtInstrumentUnamortizedDiscountCurrent | DebtInstrumentAxis": 1,
+  "InterestExpenseDebt | DebtInstrumentAxis": 1,
+  "AmortizationOfDebtDiscountPremium | DebtInstrumentAxis": 1,
+  "NotesPayable | DebtInstrumentAxis": 1,
+  "DebtInstrumentUnamortizedDiscount | DebtInstrumentAxis": 1,
+  "ConvertibleNotesPayable | DebtInstrumentAxis": 1,
+  "DebtInstrumentFairValue | (no axis)": 1,
+  "DeemedDividendUponConversionOfNotesPayableRelatedParty | StatementClassOfStockAxis + TitleOfIndividualAxis": 1,
+  "DebtInstrumentIssuedPrincipal | SubsequentEventTypeAxis + TypeOfArrangementAxis": 1,
+  "DebtInstrumentUnamortizedDiscount | SubsequentEventTypeAxis + TypeOfArrangementAxis": 1,
+  "ConvertibleRedeemableNotePercent | SubsequentEventTypeAxis": 1,
+  "DebtInstrumentIssuedPrincipal | SubsequentEventTypeAxis": 1,
+  "DebtInstrumentFeeAmount | SubsequentEventTypeAxis": 1,
+  "DebtInstrumentFaceAmount | DebtInstrumentAxis + LegalEntityAxis + SubsequentEventTypeAxis": 1,
+  "DebtInstrumentFaceAmount | DebtInstrumentAxis + LegalEntityAxis": 1,
+  "ProceedsFromConvertibleDebt | DebtInstrumentAxis + LegalEntityAxis": 1,
+  "DebtConversionConvertedInstrumentSharesIssued1 | DebtInstrumentAxis + LegalEntityAxis + StatementEquityComponentsAxis + SubsequentEventTypeAxis": 1
+ },
+ "captable_source": "debt table in the filing (HTML)",
+ "parser": 5
+}

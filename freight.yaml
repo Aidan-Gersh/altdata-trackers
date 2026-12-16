@@ -1,0 +1,81 @@
+# freight.yaml: what the freight + trucking tracker (freight_watch.py) follows.
+# Plain English: every Monday GitHub pulls free government data on US trucking (no keys, no
+# Claude credits) and turns it into a read on the freight cycle and on each public carrier.
+#
+#   FMCSA (the federal trucking regulator, data.transportation.gov, updated daily):
+#     - operating authorities GRANTED (new trucking companies and brokers allowed to haul for hire)
+#     - involuntary REVOCATIONS (almost always: the carrier's insurance lapsed = it stopped paying
+#       = it is going out of business). Grants minus revocations = net carriers entering or leaving.
+#     - out-of-service ORDERS (FMCSA shutting carriers down: failed audits, unfit, unpaid fines)
+#     - English-proficiency out-of-service violations (2025-26 enforcement that pulls drivers off the road)
+#     - roadside INSPECTIONS and CRASHES (how many trucks are on the road; per carrier too)
+#     - new DOT registrations and each public carrier's registered fleet (power units, drivers)
+#   FRED (St. Louis Fed, free CSV): Cass freight shipments + spend, ATA truck tonnage, truckload
+#     price index, diesel, trucking jobs, heavy truck sales, rail carloads, inventories/sales.
+#   Yahoo Finance: the trucking stocks vs the S&P 500.
+
+# How many years of weekly history to pull (needs at least 2 for year-over-year).
+years: 3
+
+# Reporting lag in days: a week only counts once it ended at least this many days ago
+# (states upload inspections ~1-2 weeks late, crashes ~1-2 months late).
+lag_days:
+  authority: 3
+  registrations: 3
+  oos_orders: 3
+  inspections: 14
+  crashes: 60
+  elp: 45
+  final_revocations: 60     # a revocation notice can still be cancelled ~30-45 days later
+
+# FMCSA moved to its new "Motus" system on 18 May 2026; the first months had backlogs and batch
+# clean-ups. Until a clean year exists, entry/exit series compare the last window_weeks with the
+# window_weeks before, using only weeks after clean_start.
+motus: {clean_start: "2026-09-01", window_weeks: 6}
+
+# Public carriers: ticker -> their US DOT numbers (find more at safer.fmcsa.dot.gov or in
+# data/freight/carriers.csv). Inspections of a carrier's trucks are a weekly read on how many
+# miles its fleet drives; its share of all US inspections is a rough market-share read.
+carriers:
+  KNX:  {name: Knight-Swift, segment: Truckload, dots: ["54283", "428823", "303024"]}   # Swift AZ, Knight, US Xpress
+  WERN: {name: Werner, segment: Truckload, dots: ["53467"]}
+  SNDR: {name: Schneider, segment: Truckload, dots: ["264184", "164311"]}
+  HTLD: {name: Heartland Express, segment: Truckload, dots: ["134697"]}
+  MRTN: {name: Marten Transport, segment: Truckload, dots: ["74432"]}
+  CVLG: {name: Covenant, segment: Truckload, dots: ["273818"]}
+  PAMT: {name: PAM Transport, segment: Truckload, dots: ["179752"]}
+  JBHT: {name: J.B. Hunt, segment: Intermodal + dedicated, dots: ["80806"]}
+  HUBG: {name: Hub Group, segment: Intermodal + dedicated, dots: ["801828"]}
+  ODFL: {name: Old Dominion, segment: LTL, dots: ["90849"]}
+  SAIA: {name: Saia, segment: LTL, dots: ["29124"]}
+  XPO:  {name: XPO, segment: LTL, dots: ["241829"]}
+  ARCB: {name: ArcBest (ABF), segment: LTL, dots: ["82866"]}
+  FDX:  {name: FedEx Freight, segment: LTL, dots: ["239039"]}
+  TFII: {name: TFI (TForce Freight), segment: LTL, dots: ["121058"]}
+  UPS:  {name: UPS, segment: Parcel, dots: ["21800"]}
+  R:    {name: Ryder, segment: Leasing + dedicated, dots: ["299073", "165420"]}
+  # Private benchmarks (no stock, but useful comparisons). Names starting with "_" are not tickers.
+  _ESTES: {name: Estes (private), segment: LTL, dots: ["121018"]}
+  _AMZN:  {name: Amazon Logistics, segment: Shipper fleet, dots: ["2881058"]}
+
+# FRED series (free CSV, no key). unit: index = show % change vs a year ago; price = level + YoY.
+fred:
+  - {code: FRGSHPUSM649NCIS, label: "Cass freight shipments", unit: index}
+  - {code: FRGEXPUSM649NCIS, label: "Cass freight expenditures", unit: index}
+  - {code: TRUCKD11, label: "ATA truck tonnage", unit: index}
+  - {code: TSIFRGHT, label: "Freight transportation services index (BTS)", unit: index}
+  - {code: PCU484121484121, label: "Truckload long-distance price index (PPI)", unit: index}
+  - {code: CES4348400001, label: "Truck transportation jobs (thousands)", unit: index}
+  - {code: GASDESW, label: "Diesel, US average ($/gal)", unit: price}
+  - {code: HTRUCKSSAAR, label: "Heavy truck sales (millions, annualized)", unit: index}
+  - {code: RAILFRTCARLOADSD11, label: "Rail freight carloads", unit: index}
+  - {code: ISRATIO, label: "Business inventories / sales", unit: price}
+
+# Stocks compared with the S&P 500 (SPY).
+stocks:
+  Truckload: [KNX, WERN, SNDR, HTLD, MRTN, CVLG, PAMT]
+  LTL: [ODFL, SAIA, XPO, ARCB, TFII]
+  Brokers: [CHRW, RXO, LSTR]
+  Intermodal: [JBHT, HUBG]
+  Parcel: [UPS, FDX]
+  Equipment + leasing: [R, PCAR, CMI]

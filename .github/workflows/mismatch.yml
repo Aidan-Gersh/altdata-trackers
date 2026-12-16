@@ -1,0 +1,72 @@
+# Weekly line-item mismatch scan (see mismatch.py and MISMATCH.md).
+# Every Monday, GitHub runs mismatch.py on a free computer: for every listed US company it checks
+# pairs of numbers that should move together (plants vs contracted work, deferred revenue vs
+# revenue, interest vs debt...) and saves the ones that came apart to data/mismatch/LATEST.md.
+# Uses no Claude credits. You never need to edit this file; to change WHAT it checks, edit mismatch.yaml.
+name: Weekly line-item mismatches
+
+on:
+  schedule:
+    - cron: "25 13 * * 1"     # every Monday 13:25 UTC = 8:25 AM Michigan time (after red flags, before the 14:00 digest)
+  workflow_dispatch:          # "Run workflow" button on the Actions tab
+  push:                       # also runs when Claude pushes changes to this tool on a test branch
+    branches: ["claude/**"]
+    paths: ["mismatch.py", "mismatch.yaml", ".github/workflows/mismatch.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mismatch
+  cancel-in-progress: false
+
+jobs:
+  mismatch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Offline self-test (fake numbers)
+        run: python examples/test_mismatch.py > /dev/null
+
+      - name: Scan every company for line items that came apart
+        env:
+          ALTDATA_CONTACT: ${{ secrets.ALTDATA_CONTACT }}
+        run: python mismatch.py
+
+      - name: Show the "Why it matters" box (Pitch HQ's run adds it to the report right after this)
+        if: always()
+        run: python why.py --print mismatch || true
+
+      - name: Show the report in the log
+        if: always()
+        run: cat data/mismatch/LATEST.md || true
+
+      - name: Keep a copy of the report on the run page
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mismatch-report
+          path: data/mismatch/
+
+      - name: Save the new data into the repo
+        if: always()
+        run: |
+          git config user.name "altdata-watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/mismatch
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "Weekly line-item mismatch scan $(date -u +%Y-%m-%d)"
+            git pull --rebase    # in case another watcher pushed in the meantime
+            git push
+          fi

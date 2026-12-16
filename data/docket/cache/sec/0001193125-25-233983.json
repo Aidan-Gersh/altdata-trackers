@@ -1,0 +1,61 @@
+{
+ "date": "2025-10-08",
+ "items": [
+  "1.01",
+  "2.02",
+  "2.03",
+  "3.02",
+  "5.02",
+  "7.01",
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1503802/000119312525233983/d940170d8k.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1503802/000119312525233983/d940170dex991.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "\u201cI would like to thank our lenders, noteholders and equity investors for their ongoing support to strengthen our balance sheet, equitize near-term debt maturities and support our potentially transformational Phase 3 myelofibrosis program.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Company\u2019s existing senior lenders have agreed to multi-faceted financing transactions with the following key components: \u2022 $67.5 million in financial flexibility and new capital consisting of $27.5 million in new term loan borrowings and new convertible notes, $25 million of near-term deferrals of interest and royalty payments, and a $15 million temporary reduction in the Company\u2019s minimum liquidity covenant.",
+     "tags": [
+      "support",
+      "distress"
+     ]
+    },
+    {
+     "s": "In addition, holders of the Company\u2019s convertible notes due 2029 have agreed to exchange $15 million of their notes for newly issued shares of common stock or pre-funded warrants in lieu thereof. \u2022 Holders of approximately $24.25 million aggregate principal amount of the Company\u2019s senior unsecured convertible notes due October 15, 2025 have agreed to exchange their notes and accrued interest due thereon at a discount to par value for newly issued shares of common stock, or pre-funded warrants in lieu thereof, plus warrants to purchase shares of common stock.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "The Company\u2019s final results may vary from these preliminary estimates as a result of the completion of customary quarterly review procedures, including those conducted by the Company\u2019s external auditors.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Ongoing Efforts to Further Enhance Liquidity and Maximize Value The Company expects to continue exploring potential financing and strategic alternatives to enhance liquidity and maximize value with the assistance of its advisors, including its financial advisor Centerview Partners LLC. 2 BELIEVERS IN THE EXTRAORDINARY Centerview Partners LLC and J.",
+     "tags": [
+      "distress"
+     ]
+    }
+   ]
+  }
+ ]
+}

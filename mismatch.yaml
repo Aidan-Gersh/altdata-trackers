@@ -1,0 +1,278 @@
+# mismatch.yaml: what the line-item mismatch scanner (mismatch.py) looks for.
+#
+# THE IDEA (your Samsung Biologics insight, run on every listed US company):
+#   Some numbers in a company's filings are supposed to move together. Plants (PP&E) get
+#   built because customers signed contracts; deferred revenue grows when customers prepay;
+#   interest expense tracks debt. When two linked numbers suddenly move APART, the gap is
+#   often the first visible sign that the business story changed, before management says so.
+#   Samsung Biologics: PP&E kept climbing while contract assets did not, i.e. capacity was
+#   being built for orders that weren't showing up.
+#
+# Every Monday, mismatch.py pulls each line item for every company at once from the SEC's
+# free XBRL "frames" API, compares this period with the same period a year earlier, and flags
+# companies where a pair has come apart. You can edit this file on github.com (pencil icon,
+# then "Commit changes").
+#
+# Already covered by redflags.py (so NOT repeated here): receivables vs sales, inventory vs
+# sales, profit vs operating cash flow.
+#
+# HOW A PAIR IS WRITTEN
+#   a, b      : the two line items. name = how the report prints it; concepts = the XBRL names
+#               companies use for it (first one a company reports wins); kind = instant (a
+#               balance on the last day of the period), flow (an amount over the period).
+#               scale: 4 turns one quarter's flow into a yearly rate (used for interest rates).
+#   period    : quarter (latest 10-Q vs a year earlier) or annual (last full year vs the year
+#               before). Cash-flow items (capex) are only annual: 10-Qs report them year-to-date.
+#   test      : gap          = a grew at least min_gap % MORE than b did, measured as growth
+#                              factors ((1+growth a)/(1+growth b) - 1), so two lines that both
+#                              jumped after an acquisition don't count as "apart". The report
+#                              also prints the plain gap in percentage points.
+#               ratio_change = a/b now vs a year ago changed by >= min_change_pct (direction up or down)
+#               ratio_level  = a/b now is above / below a number
+#   ratio_format: how a ratio is printed: pct (12.5%), days (x 91 days per quarter), x (2.1x)
+#   extra filters (all optional):
+#               min_a_growth / max_a_growth / min_b_growth / max_b_growth (% YoY),
+#               min_a_vs_revenue (a must be at least this share of the period's revenue, so
+#               tiny balances can't trip it), min_a / min_b (smallest $ size), min_b_vs_revenue (same as min_a_vs_revenue for b), min_level
+#               (ratio now must be at least this), b_ago_positive (b a year ago must be > 0),
+#               min_change_pct + direction on a ratio_level test (the ratio also moved that much)
+#   Rows where goodwill jumped 25%+ (by at least 10% of a quarter's revenue) are marked "likely an acquisition" (acquisitions move
+#   one side of a pair without anything being wrong).
+#   side      : short / long / restructuring / either: which way it usually points
+#   weight    : how strong the sign is. A company's score = sum of weights of its mismatches.
+#   meaning   : one plain-English line printed in the report. The longer "likely why / what it
+#               means for you / check next" text lives in why.yaml (tracker: mismatch).
+
+settings:
+  min_public_float: 200000000   # skip companies with < $200M public float (judges want liquid names)
+  min_quarter_revenue: 25000000 # skip companies with < $25M quarterly revenue
+  top_n: 15                     # rows per mismatch type in the report
+
+pairs:
+  - id: ppe_vs_contract_assets
+    label: Plants growing, contracted work not (Samsung Bio pattern)
+    side: short
+    weight: 4
+    period: quarter
+    a: {name: PP&E, kind: instant, concepts: [PropertyPlantAndEquipmentNet]}
+    b: {name: Contract assets, kind: instant, concepts: [ContractWithCustomerAssetNetCurrent, ContractWithCustomerAssetNet]}
+    test: gap
+    min_gap: 40
+    min_a_growth: 15
+    min_b: 5000000
+    min_a_vs_revenue: 0.25
+    meaning: >-
+      Capacity is being built faster than contracted, not-yet-billed work is piling up. The
+      plant is ahead of the orders: utilization and margins usually fall when it opens.
+
+  - id: ppe_vs_revenue
+    label: Capacity growing much faster than sales
+    side: short
+    weight: 3
+    period: quarter
+    a: {name: PP&E, kind: instant, concepts: [PropertyPlantAndEquipmentNet]}
+    b: {name: Revenue, kind: flow, concepts: revenue}
+    test: gap
+    min_gap: 30
+    min_a_growth: 25
+    min_a_vs_revenue: 0.5
+    meaning: >-
+      Assets per dollar of sales jumped (asset turnover falling). Either a big demand bet
+      that hasn't paid off yet, or growth slowing while the build-out was already committed.
+
+  - id: contract_assets_vs_revenue
+    label: Unbilled revenue piling up
+    side: short
+    weight: 3
+    period: quarter
+    a: {name: Contract assets, kind: instant, concepts: [ContractWithCustomerAssetNetCurrent, ContractWithCustomerAssetNet]}
+    b: {name: Revenue, kind: flow, concepts: revenue}
+    test: gap
+    min_gap: 40
+    min_a_growth: 30
+    min_a_vs_revenue: 0.1
+    meaning: >-
+      Revenue booked but not yet billable to the customer grew much faster than revenue.
+      Classic place where percentage-of-completion accounting gets stretched.
+
+  - id: deferred_revenue_shrinking
+    label: Prepaid revenue shrinking while sales grow
+    side: short
+    weight: 3
+    period: quarter
+    a: {name: Revenue, kind: flow, concepts: revenue}
+    b: {name: Deferred revenue, kind: instant, concepts: [ContractWithCustomerLiabilityCurrent, DeferredRevenueCurrent, ContractWithCustomerLiability, DeferredRevenue]}
+    test: gap
+    min_gap: 30
+    min_a_growth: 5
+    max_b_growth: -10
+    min_b: 10000000
+    min_b_vs_revenue: 0.1   # deferred revenue must be a real part of the business (10%+ of a quarter's sales)
+    meaning: >-
+      Customers are prepaying less even though reported sales still grow. Deferred revenue
+      is tomorrow's revenue, so this often shows up before a growth slowdown.
+
+  - id: deferred_revenue_accelerating
+    label: Prepaid revenue growing faster than sales
+    side: long
+    weight: 3
+    period: quarter
+    a: {name: Deferred revenue, kind: instant, concepts: [ContractWithCustomerLiabilityCurrent, DeferredRevenueCurrent, ContractWithCustomerLiability, DeferredRevenue]}
+    b: {name: Revenue, kind: flow, concepts: revenue}
+    test: gap
+    min_gap: 25
+    min_a_growth: 25
+    min_a_vs_revenue: 0.2
+    meaning: >-
+      Customers are paying up front faster than revenue is being recognized, so future
+      revenue is already locked in. A possible long if the market only looks at reported sales.
+
+  - id: payables_stretch
+    label: Paying suppliers much later
+    side: short
+    weight: 2
+    period: quarter
+    a: {name: Payables, kind: instant, concepts: [AccountsPayableCurrent, AccountsPayableTradeCurrent]}
+    b: {name: Cost of sales, kind: flow, concepts: [CostOfGoodsAndServicesSold, CostOfRevenue, CostOfGoodsSold]}
+    test: ratio_change
+    ratio_format: days
+    direction: up
+    min_change_pct: 50
+    min_a_growth: 25
+    min_a_vs_revenue: 0.1
+    meaning: >-
+      Days of payables jumped. Stretching suppliers props up operating cash flow for a
+      while, but it reverses, and sometimes it means the company can't pay on time.
+
+  - id: allowance_vs_receivables
+    label: Bad-debt reserve shrinking vs receivables
+    side: short
+    weight: 3
+    period: quarter
+    a: {name: Bad-debt allowance, kind: instant, concepts: [AllowanceForDoubtfulAccountsReceivableCurrent, AccountsReceivableAllowanceForCreditLossCurrent, AccountsReceivableAllowanceForCreditLoss]}
+    b: {name: Receivables, kind: instant, concepts: [AccountsReceivableNetCurrent, ReceivablesNetCurrent]}
+    test: ratio_change
+    ratio_format: pct
+    direction: down
+    min_change_pct: 40
+    min_b_growth: 5
+    min_a: 1000000
+    meaning: >-
+      Receivables grew but the reserve for customers who won't pay shrank as a share of
+      them. Releasing reserves quietly adds to earnings; it is a low-quality beat.
+
+  - id: warranty_vs_revenue
+    label: Warranty reserve shrinking vs sales
+    side: short
+    weight: 2
+    period: quarter
+    a: {name: Warranty reserve, kind: instant, concepts: [StandardProductWarrantyAccrual, StandardProductWarrantyAccrualCurrent]}
+    b: {name: Revenue, kind: flow, concepts: revenue}
+    test: ratio_change
+    ratio_format: pct
+    direction: down
+    min_change_pct: 30
+    min_b_growth: 0
+    min_a: 5000000
+    meaning: >-
+      Fewer dollars set aside for repairs per dollar of sales. Either quality really
+      improved, or the company is under-reserving to protect margins.
+
+  - id: interest_rate_jump
+    label: Rate paid on debt jumped
+    side: restructuring
+    weight: 3
+    period: quarter
+    a: {name: Interest expense (yearly rate), kind: flow, scale: 4, concepts: [InterestExpense, InterestExpenseNonoperating, InterestExpenseDebt]}
+    b: {name: Debt, kind: instant, concepts: [LongTermDebt, LongTermDebtNoncurrent, DebtLongtermAndShorttermCombinedAmount]}
+    test: ratio_change
+    ratio_format: pct
+    direction: up
+    min_change_pct: 30
+    min_level: 0.07
+    min_b: 100000000
+    min_b_growth: -20      # debt paid down mid-quarter makes the rate look high: skip those
+    meaning: >-
+      Interest expense divided by debt (the rate the company actually pays) rose a lot.
+      Cheap debt was refinanced at high rates, or a lender charged up for risk: an early
+      restructuring and LME sign.
+
+  - id: debt_vs_operating_income
+    label: Debt growing while operating income doesn't
+    side: restructuring
+    weight: 3
+    period: quarter
+    a: {name: Debt, kind: instant, concepts: [LongTermDebt, LongTermDebtNoncurrent, DebtLongtermAndShorttermCombinedAmount]}
+    b: {name: Operating income, kind: flow, concepts: [OperatingIncomeLoss]}
+    test: gap
+    min_gap: 50
+    min_a_growth: 20
+    max_b_growth: 10        # operating income flat or down (not just "debt grew faster", e.g. AI capex at Alphabet)
+    b_ago_positive: true
+    min_a_vs_revenue: 0.5
+    meaning: >-
+      Borrowing rose while operating profit fell behind, so leverage is climbing from
+      both sides. Watch interest coverage and the next maturity.
+
+  - id: capex_below_depreciation
+    label: Spending less than its assets wear out
+    side: short
+    weight: 2
+    period: annual
+    a: {name: Capex, kind: flow, concepts: [PaymentsToAcquirePropertyPlantAndEquipment, PaymentsToAcquireProductiveAssets]}
+    b: {name: Depreciation, kind: flow, concepts: [Depreciation, DepreciationDepletionAndAmortization, DepreciationAndAmortization]}
+    test: ratio_level
+    ratio_format: x
+    below: 0.5
+    min_change_pct: 30     # and capex/depreciation fell 30%+ vs the year before (new harvesting, not a steady state)
+    direction: down
+    min_b: 50000000
+    meaning: >-
+      Capex under half of depreciation and down 30%+ from a year earlier. Cutting investment flatters free cash flow today
+      (harvesting) but the asset base shrinks; common right before a sale or in distress.
+
+  - id: capex_boom
+    label: Capex far above depreciation
+    side: either
+    weight: 1
+    period: annual
+    a: {name: Capex, kind: flow, concepts: [PaymentsToAcquirePropertyPlantAndEquipment, PaymentsToAcquireProductiveAssets]}
+    b: {name: Depreciation, kind: flow, concepts: [Depreciation, DepreciationDepletionAndAmortization, DepreciationAndAmortization]}
+    test: ratio_level
+    ratio_format: x
+    above: 3.5
+    min_a: 200000000
+    meaning: >-
+      A big build-out (capex 3.5x+ depreciation). Long if demand is contracted, short if it
+      is a bet on demand that isn't signed yet (pair it with the contract assets rows above).
+
+  - id: rnd_cut
+    label: R&D cut while sales grow
+    side: short
+    weight: 2
+    period: quarter
+    a: {name: Revenue, kind: flow, concepts: revenue}
+    b: {name: R&D, kind: flow, concepts: [ResearchAndDevelopmentExpense, ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost]}
+    test: gap
+    min_gap: 25
+    min_a_growth: 0
+    max_b_growth: -10
+    min_b: 10000000
+    meaning: >-
+      R&D fell while revenue rose. Cutting R&D is the easiest way to hit an earnings
+      number; it costs growth a few years out.
+
+  - id: sga_vs_revenue
+    label: Overhead growing much faster than sales
+    side: short
+    weight: 1
+    period: quarter
+    a: {name: SG&A, kind: flow, concepts: [SellingGeneralAndAdministrativeExpense]}
+    b: {name: Revenue, kind: flow, concepts: revenue}
+    test: gap
+    min_gap: 30
+    min_a_growth: 30
+    min_a_vs_revenue: 0.15
+    meaning: >-
+      Selling and overhead costs outran sales. Buying growth with marketing, or a cost
+      base built for demand that didn't come: margins fall next.

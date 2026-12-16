@@ -1,0 +1,69 @@
+# Weekly macro + market dashboard (rates, credit spreads, stocks, oil, Fed expectations, economy).
+# Every Monday, GitHub runs macro.py on a free computer and saves the report to
+# data/macro/LATEST.md (it then shows up in the Monday digest email). Uses no Claude credits.
+# You never need to edit this file; to change WHICH numbers it tracks, edit macro.yaml.
+name: Weekly macro dashboard
+
+on:
+  schedule:
+    - cron: "15 13 * * 1"    # every Monday 13:15 UTC = 8:15 AM Michigan time (before the 14:00 digest)
+  workflow_dispatch:          # "Run workflow" button on the Actions tab
+  push:                       # test run when Claude changes the tracker on a claude/ branch
+    branches: ["claude/**"]
+    paths: ["macro.py", "macro.yaml", "examples/test_macro.py", ".github/workflows/macro.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: macro-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  macro:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Offline self-test
+        run: python examples/test_macro.py > /dev/null
+
+      - name: Pull this week's macro and market numbers
+        env:
+          ALTDATA_CONTACT: ${{ secrets.ALTDATA_CONTACT }}
+        run: python macro.py
+
+      - name: Show the report in the log
+        if: always()
+        run: cat data/macro/LATEST.md || true
+
+      - name: Keep a copy of the report on the run page
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: macro-dashboard
+          path: data/macro/
+
+      # Monday runs save into main. Test runs on a claude/ branch save into that branch instead,
+      # so Claude can read the real output (that branch's PR shows it before merging).
+      - name: Save the new data into the repo
+        if: always()
+        run: |
+          git config user.name "altdata-watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/macro
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "Macro dashboard $(date -u +%Y-%m-%d)"
+            git pull --rebase    # in case another watcher pushed in the meantime
+            git push
+          fi

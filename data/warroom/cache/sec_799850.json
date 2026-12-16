@@ -1,0 +1,385 @@
+{
+ "events": [
+  {
+   "date": "2026-12-11",
+   "what": "Late quarterly report (NT 10-Q)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000162828026078555/form12-b25nt10xqq2fy2027.htm"
+  },
+  {
+   "date": "2026-12-03",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184326007890/f8k_120226.htm"
+  },
+  {
+   "date": "2026-11-25",
+   "what": "Bankruptcy filed (8-K item 1.03)",
+   "weight": 5,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184326007728/f8ka_112426.htm"
+  },
+  {
+   "date": "2026-11-25",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184326007728/f8ka_112426.htm"
+  },
+  {
+   "date": "2026-11-25",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184326007728/f8ka_112426.htm"
+  },
+  {
+   "date": "2026-11-24",
+   "what": "Bankruptcy filed (8-K item 1.03)",
+   "weight": 5,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184326007671/f8k_112426.htm"
+  },
+  {
+   "date": "2026-11-24",
+   "what": "Debt default / acceleration triggered (8-K item 2.04)",
+   "weight": 4,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184326007671/f8k_112426.htm"
+  },
+  {
+   "date": "2026-11-24",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184326007671/f8k_112426.htm"
+  },
+  {
+   "date": "2026-11-24",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184326007671/f8k_112426.htm"
+  },
+  {
+   "date": "2026-11-19",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184326007588/f8k_111826.htm"
+  },
+  {
+   "date": "2026-11-17",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184326007505/f8k_111626.htm"
+  },
+  {
+   "date": "2026-11-13",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184326007415/f8k_111326.htm"
+  },
+  {
+   "date": "2026-11-10",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184326007312/f8k_111026.htm"
+  },
+  {
+   "date": "2026-11-05",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184326007147/f8k_110526.htm"
+  },
+  {
+   "date": "2026-11-02",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184326007015/f8k_110226.htm"
+  },
+  {
+   "date": "2026-10-21",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184326006742/f8k_102126.htm"
+  },
+  {
+   "date": "2026-10-15",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184326006667/f8k_101526.htm"
+  },
+  {
+   "date": "2026-10-08",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184326006538/f8k_100826.htm"
+  },
+  {
+   "date": "2026-10-01",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184326006326/f8k_093026.htm"
+  },
+  {
+   "date": "2026-09-24",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184326006216/f8k_092426.htm"
+  },
+  {
+   "date": "2026-09-24",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184326006214/f8k_092426.htm"
+  },
+  {
+   "date": "2026-09-18",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184326006114/f8k_091826.htm"
+  },
+  {
+   "date": "2026-09-11",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184326005989/f8k_091026.htm"
+  },
+  {
+   "date": "2026-09-04",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184326005895/f8k_090426.htm"
+  },
+  {
+   "date": "2026-06-25",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184326004311/f8k_062226.htm"
+  },
+  {
+   "date": "2026-06-05",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184326003947/f8k_060526.htm"
+  },
+  {
+   "date": "2026-05-29",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184326003809/f8k_052926.htm"
+  },
+  {
+   "date": "2026-04-07",
+   "what": "Layoffs / restructuring charges (8-K item 2.05)",
+   "weight": 2,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184326002302/f8k_040726.htm"
+  },
+  {
+   "date": "2026-04-07",
+   "what": "Asset write-down (8-K item 2.06)",
+   "weight": 2,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184326002302/f8k_040726.htm"
+  },
+  {
+   "date": "2025-11-05",
+   "what": "Material contract terminated (8-K item 1.02)",
+   "weight": 2,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184325007039/f8k_110525.htm"
+  },
+  {
+   "date": "2025-08-01",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184325004954/f8k_080125.htm"
+  },
+  {
+   "date": "2025-07-30",
+   "what": "Past financials can't be relied on (8-K item 4.02)",
+   "weight": 4,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184325004811/f8k_073025.htm"
+  },
+  {
+   "date": "2025-07-15",
+   "what": "Late annual report (NT 10-K)",
+   "weight": 4,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184325004472/fnt10k_071525.htm"
+  },
+  {
+   "date": "2025-05-13",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000117184325003122/f8k_051225.htm"
+  }
+ ],
+ "profile": {
+  "name": "AMERICAS CARMART INC",
+  "sic": "Retail-Auto Dealers & Gasoline Stations",
+  "tickers": [
+   "CRMTQ",
+   "CRMT"
+  ],
+  "exchanges": [
+   "OTC",
+   "Nasdaq"
+  ],
+  "state": "TX",
+  "fiscal_year_end": "0430"
+ },
+ "periodic": {
+  "form": "10-Q",
+  "filed": "2026-09-09",
+  "accession": "0001628280-26-061105",
+  "doc": "crmt-20260731.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/799850/000162828026061105/crmt-20260731.htm",
+  "period": "2026-07-31"
+ },
+ "totals": {
+  "revenue": 1085941000,
+  "revenue_end": "2026-07-31",
+  "da": 7870000,
+  "da_end": "2026-07-31",
+  "interest": 66808000,
+  "interest_end": "2024-10-31",
+  "cfo": 150946000,
+  "cfo_end": "2026-07-31",
+  "capex": 1441000,
+  "capex_end": "2026-07-31",
+  "net_income": 42319000,
+  "net_income_end": "2020-04-30",
+  "impair_all": 11016000,
+  "impair_all_end": "2026-04-30",
+  "impair_gw": 126000,
+  "impair_gw_end": "2026-07-31",
+  "cash": 27532000,
+  "cash_end": "2026-07-31",
+  "debt": 109000,
+  "debt_end": "2020-01-31",
+  "liabilities": 829259000,
+  "liabilities_end": "2026-07-31",
+  "assets": 1206139000,
+  "assets_end": "2026-07-31",
+  "equity": 376380000,
+  "equity_end": "2026-07-31",
+  "shares": 8338478,
+  "fcf": 149505000
+ },
+ "tranches": [
+  {
+   "tranche": "Senior Secured, Term Loan Facility",
+   "member": "us-gaap:SeniorNotesMember / crmt:SeniorSecuredTermLoanFacilityMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "face_issued": 300000000.0,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Senior Notes",
+   "member": "us-gaap:SeniorNotesMember",
+   "amount": 304100000.0,
+   "amount_concept": "DebtInstrumentCarryingAmount",
+   "maturity": "",
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "Notes Payable, 2024-2 Issuance",
+   "member": "crmt:NotesPayable20242IssuanceMember",
+   "amount": 300000000.0,
+   "amount_concept": "DebtInstrumentCarryingAmount",
+   "maturity": "",
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "Notes Payable 2025-2 Issuance",
+   "member": "crmt:NotesPayable20252IssuanceMember",
+   "amount": 216000000.0,
+   "amount_concept": "DebtInstrumentCarryingAmount",
+   "maturity": "",
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "Notes Payable, 2025 Issuance",
+   "member": "crmt:NotesPayable2025IssuanceMember",
+   "amount": 200000000.0,
+   "amount_concept": "DebtInstrumentCarryingAmount",
+   "maturity": "",
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "Notes Payable, 2023 Issuance",
+   "member": "crmt:NotesPayable2023IssuanceMember",
+   "amount": 171960000.0,
+   "amount_concept": "DebtInstrumentCarryingAmount",
+   "maturity": "",
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "Notes Payable, 2023-2 Issuance",
+   "member": "crmt:NotesPayable20232IssuanceMember",
+   "amount": 161264000.0,
+   "amount_concept": "DebtInstrumentCarryingAmount",
+   "maturity": "",
+   "seniority": "Senior unsecured",
+   "rank": 4
+  }
+ ],
+ "bs_date": "2026-07-31",
+ "diag": {
+  "DebtInstrumentCarryingAmount | DebtInstrumentAxis": 5,
+  "DebtWeightedAverageInterestRate | DebtInstrumentAxis": 5,
+  "ProvisionForLoanLossesExpensed | (no axis)": 4,
+  "DebtInstrumentBasisSpreadOnVariableRate1 | DebtInstrumentAxis + LongtermDebtTypeAxis + VariableRateAxis": 4,
+  "DebtInstrumentInterestRateEffectivePercentage | DebtInstrumentAxis + LongtermDebtTypeAxis + VariableRateAxis": 4,
+  "NotesReceivableNet | (no axis)": 2,
+  "OtherNotesPayable | (no axis)": 2,
+  "SeniorNotes | (no axis)": 2,
+  "InterestAndFeeIncomeLoansConsumerInstallmentAutomobilesMarineAndOtherVehicles | (no axis)": 2,
+  "PaymentsOfDebtIssuanceCosts | (no axis)": 2,
+  "ProceedsFromNotesPayable | (no axis)": 2,
+  "RepaymentsOfNotesPayable | (no axis)": 2,
+  "PaymentsOfDebtIssuanceCosts | DebtInstrumentAxis + LongtermDebtTypeAxis": 2,
+  "DebtInstrumentPortionOfInterestPaidInKind | DebtInstrumentAxis + LongtermDebtTypeAxis": 2,
+  "DebtInstrumentCarryingAmount | LongtermDebtTypeAxis": 2,
+  "FinanceReceivablesNumberOfLoanClasses | (no axis)": 1,
+  "FinanceReceivableNumberOfLoanPools | (no axis)": 1,
+  "DebtInstrumentFaceAmount | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentFeeAmount | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtIssuanceCostPaidInKind | DebtInstrumentAxis + LongtermDebtTypeAxis": 1
+ },
+ "captable_source": "XBRL tags",
+ "parser": 5
+}

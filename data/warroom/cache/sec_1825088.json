@@ -1,0 +1,205 @@
+{
+ "events": [
+  {
+   "date": "2026-11-23",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1825088/000162828026075482/dream-20261123.htm"
+  },
+  {
+   "date": "2026-08-21",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1825088/000162828026058483/dream-20260820.htm"
+  },
+  {
+   "date": "2026-07-17",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1825088/000162828026048580/dream-20260713.htm"
+  },
+  {
+   "date": "2026-06-05",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1825088/000162828026041265/dream-20260601.htm"
+  },
+  {
+   "date": "2026-05-15",
+   "what": "Auditor changed (8-K item 4.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1825088/000162828026035718/dream-20260513.htm"
+  },
+  {
+   "date": "2025-05-12",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1825088/000182508825000034/dream-20250508.htm"
+  },
+  {
+   "date": "2024-12-23",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1825088/000182508824000072/dream-20241223.htm"
+  }
+ ],
+ "profile": {
+  "name": "Dream Finders Homes, Inc.",
+  "sic": "Operative Builders",
+  "tickers": [
+   "DFH"
+  ],
+  "exchanges": [
+   "NYSE"
+  ],
+  "state": "TX",
+  "fiscal_year_end": "1231"
+ },
+ "periodic": {
+  "form": "10-Q",
+  "filed": "2026-11-03",
+  "accession": "0001628280-26-069387",
+  "doc": "dfh-20260930.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1825088/000162828026069387/dfh-20260930.htm",
+  "period": "2026-09-30"
+ },
+ "totals": {
+  "revenue": 4349093000,
+  "revenue_end": "2026-09-30",
+  "da": 11252000,
+  "da_end": "2022-12-31",
+  "interest": 32000,
+  "interest_end": "2022-12-31",
+  "cfo": -160726000,
+  "cfo_end": "2026-09-30",
+  "capex": 23794000,
+  "capex_end": "2026-09-30",
+  "net_income": 176853000,
+  "net_income_end": "2026-09-30",
+  "impair_all": 43100000,
+  "impair_all_end": "2026-09-30",
+  "impair_gw": 0,
+  "impair_gw_end": "2025-12-31",
+  "cash": 245645000,
+  "cash_end": "2026-09-30",
+  "debt": 1996015000,
+  "debt_end": "2026-09-30",
+  "liabilities": 2518291000,
+  "liabilities_end": "2026-09-30",
+  "assets": 4200430000,
+  "assets_end": "2026-09-30",
+  "equity": 1432002000,
+  "equity_end": "2026-09-30",
+  "fcf": -184520000
+ },
+ "tranches": [
+  {
+   "tranche": "Revolving credit facility",
+   "member": "",
+   "amount": 1199000000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Revolver / ABL",
+   "rank": 1
+  },
+  {
+   "tranche": "8.250 % senior unsecured notes, due August 2028",
+   "member": "",
+   "amount": 297337000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2028",
+   "rate": 8.25,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "6.875 % senior unsecured notes, due September 2030",
+   "member": "",
+   "amount": 295647000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2030",
+   "rate": 6.875,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "Credit Agreement",
+   "member": "us-gaap:LineOfCreditMember / us-gaap:RevolvingCreditFacilityMember / dfh:CreditAgreementMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "capacity": 1500000000.0,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Credit Agreement, Portion Maturing August 2028",
+   "member": "us-gaap:LineOfCreditMember / us-gaap:RevolvingCreditFacilityMember / dfh:CreditAgreementPortionMaturingAugust2028Member",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "2028",
+   "capacity": 1200000000.0,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Credit Agreement",
+   "member": "us-gaap:LineOfCreditMember / us-gaap:LetterOfCreditMember / dfh:CreditAgreementMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "capacity": 100000000.0,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  }
+ ],
+ "bs_date": "",
+ "diag": {
+  "DebtInstrumentRedemptionPricePercentage | DebtInstrumentAxis + DebtInstrumentRedemptionPeriodAxis + LongtermDebtTypeAxis": 7,
+  "LineOfCreditFacilityMaximumBorrowingCapacity | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 4,
+  "AvailableForSaleSecuritiesDebtSecurities | FairValueByFairValueHierarchyLevelAxis + FairValueByMeasurementBasisAxis": 4,
+  "SeniorNotes | FairValueByFairValueHierarchyLevelAxis + FairValueByMeasurementBasisAxis": 4,
+  "PreferredStockConvertibleConversionPrice | StatementClassOfStockAxis + StatementScenarioAxis": 3,
+  "DebtInstrumentInterestRateStatedPercentage | BusinessAcquisitionAxis + DebtInstrumentAxis + SubsequentEventTypeAxis": 3,
+  "LineOfCreditFacilityAndOtherDebt | (no axis)": 2,
+  "SeniorNotes | (no axis)": 2,
+  "WarehouseAgreementBorrowings | (no axis)": 2,
+  "IncreaseDecreaseInMortgageLoansHeldForSale | (no axis)": 2,
+  "ProceedsFromUnsecuredNotesPayable | (no axis)": 2,
+  "ProceedsFromShortTermDebt | (no axis)": 2,
+  "RepaymentsOfShortTermDebt | (no axis)": 2,
+  "PaymentsOfDebtIssuanceCosts | (no axis)": 2,
+  "ProceedsFromOtherDebtRelatedToInventoryNotOwned | (no axis)": 2,
+  "PaymentsForOtherDebtRelatedToInventoryNotOwned | (no axis)": 2,
+  "DebtInstrumentFaceAmount | DebtInstrumentAxis + LongtermDebtTypeAxis": 2,
+  "DebtInstrumentInterestRateStatedPercentage | DebtInstrumentAxis + LongtermDebtTypeAxis": 2,
+  "DebtInstrumentBasisSpreadAdjustmentOnVariableRate | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 2,
+  "DebtInstrumentBasisSpreadOnVariableRate1 | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis + RangeAxis": 2,
+  "DebtInstrumentCovenantDebtToCapitalizationRatioMaximum | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 2,
+  "LoanMortgageHeldForSaleInProcessDerivativeAmount | (no axis)": 2,
+  "LoanMortgageHeldForSaleInProcessDerivativeWeightedAverageInterestRate | (no axis)": 2,
+  "LoanMortgageHeldForSaleNotionalAmount | (no axis)": 2,
+  "LoanMortgageHeldForSaleWeightedAverageInterestRate | (no axis)": 2,
+  "LoanMortgageHeldForSaleOutstanding | (no axis)": 2,
+  "BusinessCombinationRecognizedIdentifiableAssetsAcquiredAndLiabilitiesAssumedNoncurrentLiabilitiesLongTermDebt | DebtInstrumentAxis + LongtermDebtTypeAxis + SubsequentEventTypeAxis": 2,
+  "LineOfCreditFacilityAccordionFeatureIncreaseLimit | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentCovenantComponentToDetermineAvailabilityOfFundsCashAndEscrowReceivablesMinimumThreshold | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "PaymentsForDividendsOfConvertiblePreferredStock | StatementClassOfStockAxis": 1,
+  "ProceedsFromIssuanceOfConvertiblePreferredStock | StatementClassOfStockAxis": 1,
+  "PreferredStockConvertibleConversionDiscountPercentage | StatementClassOfStockAxis + StatementScenarioAxis": 1,
+  "PreferredStockConvertibleConversionDiscountPercentageInEventOfBreachOfProtectiveProvisions | StatementClassOfStockAxis + StatementScenarioAxis": 1,
+  "ConvertiblePreferredStockBeneficialOwnershipChangeOfControl | StatementClassOfStockAxis": 1,
+  "LineOfCreditFacilityIncreaseDecreaseForPeriodNet | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis + SubsequentEventTypeAxis": 1,
+  "LineOfCreditFacilityMaximumBorrowingCapacity | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis + SubsequentEventTypeAxis": 1,
+  "RepaymentsOfSeniorDebt | BusinessAcquisitionAxis + DebtInstrumentAxis + SubsequentEventTypeAxis": 1
+ },
+ "captable_source": "debt table in the filing (HTML)",
+ "parser": 5
+}

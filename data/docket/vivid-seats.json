@@ -1,0 +1,173 @@
+{
+ "slug": "vivid-seats",
+ "name": "Vivid Seats",
+ "date": "2026-12-16",
+ "docket": null,
+ "one_look": [
+  "**Company side:** the company.",
+  "**Pushing back (from Demokratis.co.id):** \"Baltimore Sues Vivid Seats Over Hidden Ticket Fees\""
+ ],
+ "questions": [
+  "The press says: \"Baltimore Sues Vivid Seats Over Hidden Ticket Fees\" Who wins that fight, and why? (Hint: it is a lawsuit / standing fight.)"
+ ],
+ "health": {
+  "court": 0,
+  "rss": 0,
+  "sec": 12,
+  "letters": 0,
+  "news": 15
+ },
+ "why": {
+  "adversary": "Lawsuits and standing motions usually mean the committee wants to sue the lenders or the sponsor (lien challenges, fraudulent transfers from an earlier LME or dividend)."
+ },
+ "parties": [],
+ "fights": [],
+ "milestones": [],
+ "dip": {},
+ "support": [],
+ "votes": [],
+ "vote_lines": [],
+ "quotes": [
+  {
+   "quote": "(Nasdaq: SEAT) (\u201cVivid Seats\u201d), a leading marketplace that utilizes its technology platform to connect millions of buyers with thousands of ticket sellers across hundreds of thousands of events each year, today announced that it has entered into a Transaction Support Agreement (the \u201cTSA\u201d) with an ad hoc group comprising a substantial majority of its term loan lenders to implement a comprehensive recapitalization.",
+   "date": "2026-11-19",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856031/000114036126044808/ef20085996_ex99-1.htm",
+   "tags": [
+    "support",
+    "group"
+   ]
+  },
+  {
+   "quote": "Baltimore Sues Vivid Seats Over Hidden Ticket Fees",
+   "date": "2026-11-29",
+   "source": "Demokratis.co.id",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CUDFMb3ltcnNUOHpkX0hnUkhqcUgzX0xsY1VzZXFwS2xMS0dXU0FaQmdtOWZNaS1XbHdzR3RrLVZURjBITnJLdHZQT2NLVHBBR1QxTmQyS3prcnRzYjIybzlVQ3Z1ekROdE4wclNB?oc=5",
+   "tags": [
+    "fight"
+   ]
+  },
+  {
+   "quote": "City of Baltimore sues Vivid Seats over alleged \u2018bait-and-switch\u2019 ticket pricing",
+   "date": "2026-11-25",
+   "source": "Music Business Worldwide",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX0tJVW40S1Rkb0otWGVIRnVISkRvOTRwQ3pfRHRMRUQyT01BTVMyUjE5QkdBaG9jX2JvNkpOSHdDYl81c3ZmUzFXR0NLWnIxbUVsRnVvQTFPRXc1Y2doeTBZV0d0X2pKVmRsSTA5OGxVYUNzTUgzdWdGdWhSYnB5Y2QxaXpEbEtkaEhCak5QajhKX29TMExxaDhrX21qTmNheWdjTjBXNnIzWWxST0RhSHc2N0tCMU5kR2c?oc=5",
+   "tags": [
+    "fight"
+   ]
+  },
+  {
+   "quote": "Baltimore sues Vivid Seats, alleging hidden fees drive up concert ticket prices",
+   "date": "2026-11-24",
+   "source": "Baltimore Sun",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcHVZVW9UNUJVR2wxdFZ1Z1RCQldhRHpTaGN3NXliZURmVG1KNUxlRzJ5U3B0NTZpeDV3dDlNWFpjRGs3VmliVmpjdXRmUjluQll0Qnp2Mncwc1RtWFdTWi1fR0thRXdmZ2xvZFFDNEtVeEstRUs3WkZCSnRZTXZZU3ZBOFZCZDBqU3FhNG9n?oc=5",
+   "tags": [
+    "fight"
+   ]
+  },
+  {
+   "quote": "Ticket reseller Vivid Seats sued over alleged deceptive 'drip pricing' that misled fans on cost",
+   "date": "2026-11-24",
+   "source": "Scripps News",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYnlMTUlhM0JiT0hGNVZIX1pjdjlXajdCR00xTFI0d2F5QlhSUllKcGRFQ2wxNFBBWEFDUC1uS1MtcENxNkR1WkZoZ1lrc2hjS1ZLUXZEc3cwWmpZTmQ3VDZMbDNRbHctRnJROXQ2ZDlDMUNNVGtDZ19PM1lIcmZ5TTh6c3hHSEFWRHlHd1hRTjZ3OU9QREQzOU5Vajc3Z2J4aWR5Z2dMTWZ0UkpJMmx3cW5Mdlp0d1BqVFR0WUVHeU1wR2JTVnpDVWZxSE9QR2k0NTZYZmhxVmFicGs?oc=5",
+   "tags": [
+    "fight"
+   ]
+  },
+  {
+   "quote": "Baltimore City sues Vivid Seats, alleging hidden fees and deceptive ticket pricing",
+   "date": "2026-11-24",
+   "source": "WMAR 2 News Baltimore",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNam1ITXo2X0pNaGt6cV91QjNSSGItZTJOZy1VTHJVVmc0bWs1LXhXc19KOF9PeGEwNWJOaUl6NWl3WGRxRFltZEVmdGd6c0t3ZUxmM00xR21rQUtfZC13QkNmRWNiNktsTXA5d2FKOXFUbFJ2QmhPSmdKLVh1djg5QWxlQWFIcWZFbHNJczVSUXBmdFctcXRJNHNYUEJUa0tPVlVEbGpESkIwUnJGN0NZVTZial9qS203TVJhZVh0eFJlNFRtMUpncTBnWjdlcUU?oc=5",
+   "tags": [
+    "fight"
+   ]
+  },
+  {
+   "quote": "Baltimore City files lawsuit in Circuit Court accusing Vivid Seats of misleading pricing",
+   "date": "2026-11-23",
+   "source": "WBFF",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNVJ4U0diMjBwc1RLOUFGMzR6cml4VW5scDJLR0dkRnlkQk5ZNnprWE4tWEplS0o4TmpaMENtY2R2LUJuMjZZN0FVQU80c25kZEJ4azN6T2FOTVVpYUJnOWFDcVdscFhMb24wREl0RzJXWGxuQVpLbDVBbzdUZ0I1b1Jzei1wN0hMQXBaRDlFM3RPZDJ0c3dLZkxSRzNGRmY2RkgwSS1CNA?oc=5",
+   "tags": [
+    "fight"
+   ]
+  },
+  {
+   "quote": "A $156 J. Cole Ticket That Cost $238: Baltimore Sues Vivid Seats Over \u2018Bait-and-Switch\u2019 Pricing",
+   "date": "2026-11-23",
+   "source": "The Hype Magazine",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaWY4amp5MHhIaGR3em9ROUNhQ2xlV1NPRHRkUTRQRVozU0Z0QnR2QWh3OWNtZzkwZ202Vk8wVTlrNnp5aVU2VGptTENsWnJZbHVnSFNPMmpKYlg1c3UzTzk0R1pBck0ySWp4em9PWk9BWS02ck9ldWJzcVpsajVDMWY1cFZoYl9xS1E3UXFLZGJSYks3UFE?oc=5",
+   "tags": [
+    "fight"
+   ]
+  },
+  {
+   "quote": "Private Securities Litigation Reform Act of 1995.",
+   "date": "2026-11-19",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856031/000114036126044808/ef20085996_ex99-1.htm",
+   "tags": [
+    "fight"
+   ]
+  },
+  {
+   "quote": "D.C. Fights SeatGeek, Vivid Seats Bid to Block Ticket Resale Cap",
+   "date": "2026-11-11",
+   "source": "Law Commentary",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNG5WXzNHZDNCY21qTjNqU2JucklvVHNHQ3o4Wld4dzFXa2FIWmVxVVJaMXlMY2thaXVhZlpwWVlNbU9kU2p0eUV1ZTBmSmoxYnRicW5xRmdrSUE3dkhzazdyMU9GWG9XZWRwSVRMeTZSZ3hURGJvaFA0bUtjcVI5RDRNNDVqQ3FNYWhTUG02VU9IZw?oc=5",
+   "tags": [
+    "fight"
+   ]
+  }
+ ],
+ "cause": [],
+ "fight_lines": [
+  {
+   "quote": "Baltimore Sues Vivid Seats Over Hidden Ticket Fees",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CUDFMb3ltcnNUOHpkX0hnUkhqcUgzX0xsY1VzZXFwS2xMS0dXU0FaQmdtOWZNaS1XbHdzR3RrLVZURjBITnJLdHZQT2NLVHBBR1QxTmQyS3prcnRzYjIybzlVQ3Z1ekROdE4wclNB?oc=5",
+   "source": "Demokratis.co.id",
+   "date": "2026-11-29",
+   "about": "adversary"
+  },
+  {
+   "quote": "City of Baltimore sues Vivid Seats over alleged \u2018bait-and-switch\u2019 ticket pricing",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX0tJVW40S1Rkb0otWGVIRnVISkRvOTRwQ3pfRHRMRUQyT01BTVMyUjE5QkdBaG9jX2JvNkpOSHdDYl81c3ZmUzFXR0NLWnIxbUVsRnVvQTFPRXc1Y2doeTBZV0d0X2pKVmRsSTA5OGxVYUNzTUgzdWdGdWhSYnB5Y2QxaXpEbEtkaEhCak5QajhKX29TMExxaDhrX21qTmNheWdjTjBXNnIzWWxST0RhSHc2N0tCMU5kR2c?oc=5",
+   "source": "Music Business Worldwide",
+   "date": "2026-11-25",
+   "about": "adversary"
+  },
+  {
+   "quote": "Baltimore sues Vivid Seats, alleging hidden fees drive up concert ticket prices",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcHVZVW9UNUJVR2wxdFZ1Z1RCQldhRHpTaGN3NXliZURmVG1KNUxlRzJ5U3B0NTZpeDV3dDlNWFpjRGs3VmliVmpjdXRmUjluQll0Qnp2Mncwc1RtWFdTWi1fR0thRXdmZ2xvZFFDNEtVeEstRUs3WkZCSnRZTXZZU3ZBOFZCZDBqU3FhNG9n?oc=5",
+   "source": "Baltimore Sun",
+   "date": "2026-11-24",
+   "about": "adversary"
+  },
+  {
+   "quote": "Ticket reseller Vivid Seats sued over alleged deceptive 'drip pricing' that misled fans on cost",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYnlMTUlhM0JiT0hGNVZIX1pjdjlXajdCR00xTFI0d2F5QlhSUllKcGRFQ2wxNFBBWEFDUC1uS1MtcENxNkR1WkZoZ1lrc2hjS1ZLUXZEc3cwWmpZTmQ3VDZMbDNRbHctRnJROXQ2ZDlDMUNNVGtDZ19PM1lIcmZ5TTh6c3hHSEFWRHlHd1hRTjZ3OU9QREQzOU5Vajc3Z2J4aWR5Z2dMTWZ0UkpJMmx3cW5Mdlp0d1BqVFR0WUVHeU1wR2JTVnpDVWZxSE9QR2k0NTZYZmhxVmFicGs?oc=5",
+   "source": "Scripps News",
+   "date": "2026-11-24",
+   "about": "adversary"
+  },
+  {
+   "quote": "Baltimore City sues Vivid Seats, alleging hidden fees and deceptive ticket pricing",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNam1ITXo2X0pNaGt6cV91QjNSSGItZTJOZy1VTHJVVmc0bWs1LXhXc19KOF9PeGEwNWJOaUl6NWl3WGRxRFltZEVmdGd6c0t3ZUxmM00xR21rQUtfZC13QkNmRWNiNktsTXA5d2FKOXFUbFJ2QmhPSmdKLVh1djg5QWxlQWFIcWZFbHNJczVSUXBmdFctcXRJNHNYUEJUa0tPVlVEbGpESkIwUnJGN0NZVTZial9qS203TVJhZVh0eFJlNFRtMUpncTBnWjdlcUU?oc=5",
+   "source": "WMAR 2 News Baltimore",
+   "date": "2026-11-24",
+   "about": "adversary"
+  }
+ ],
+ "cleansing": [
+  {
+   "date": "2026-11-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856031/000114036126044808/ef20085996_ex99-2.htm",
+   "desc": "EXHIBIT 99.2"
+  },
+  {
+   "date": "2026-05-05",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856031/000114036126018995/ef20072417_ex99-2.htm",
+   "desc": "EXHIBIT 99.2"
+  }
+ ]
+}

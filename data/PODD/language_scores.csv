@@ -1,0 +1,4 @@
+run_date,doc,new_id,new_filed,compared_to,similarity,baseline,words,hedging_per10k,negative_per10k,confident_per10k,guidance_per10k,hedging_change,negative_change,confident_change,guidance_change,sent_added,sent_removed,sent_reworded
+2026-12-14,press_release,0001145197-26-000190,2026-11-04,earnings release filed 2026-08-05,56.8,65.5,2572,116.6,62.2,54.4,31.1,-0.1,-14.1,-17.4,-4.8,32,14,26
+2026-12-14,10q_mdna,0001145197-26-000192,2026-11-04,10-Q for period 2025-09-30 (filed 2025-11-06),47.7,48.8,4903,77.5,77.5,38.8,42.8,10.9,18.6,6.5,-18.0,65,75,71
+2026-12-14,10q_risk,0001145197-26-000192,2026-11-04,10-Q for period 2026-06-30 (filed 2026-08-05),50.0,,53,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,2

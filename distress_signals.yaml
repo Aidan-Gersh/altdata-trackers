@@ -1,0 +1,149 @@
+# distress_signals.yaml: what the distressed-company watcher (distress.py) searches for.
+#
+# Every Monday, distress.py searches the full text of every SEC filing from the past week for
+# the phrases below, groups the hits by company, and ranks companies by how many different
+# warning signs they show. The result is data/distress/LATEST.md: a shortlist of live
+# restructuring cases to practice on.
+#
+# You can edit this file on github.com (pencil icon, then "Commit changes").
+#   query   : words to search for. "Text in double quotes" must appear exactly. Several
+#             quoted phrases in one query must ALL appear in the same document.
+#   forms   : which SEC forms to search (8-K = news event, 10-Q = quarterly report,
+#             10-K = annual report, NT 10-K/NT 10-Q = "we'll be late filing our report").
+#   items   : (optional, 8-Ks only) keep a hit only if the 8-K lists one of these "item"
+#             numbers. 8-K items are the SEC's labels for what happened, e.g. 1.03 = the
+#             company filed for bankruptcy, 2.04 = a lender sped up when debt is due.
+#   include_contracts : (optional) true = also count hits inside contracts attached to the
+#             filing (loan agreements, indentures). Off by default because contracts are full
+#             of boilerplate like "grace period" and "event of default" that mean nothing.
+#   weight  : how serious the sign is (bigger = more serious). Companies are ranked by the
+#             sum of weights of their different signs.
+#   meaning : the plain-English explanation printed in the report.
+
+settings:
+  days_back: 8               # look at filings from the last 8 days (a little overlap is fine:
+                             # filings already seen are never counted as "new" twice)
+  max_hits_per_signal: 400   # safety cap so one very common phrase can't take forever
+  listed_only: true          # true = only companies with a NYSE/Nasdaq ticker (skips tiny
+                             # OTC shells, which are rarely usable for a competition)
+
+signals:
+  - id: chapter11
+    label: Filed for bankruptcy (Chapter 11)
+    query: '"Chapter 11"'
+    forms: 8-K
+    items: ["1.03"]
+    weight: 10
+    meaning: The company told the SEC it filed for bankruptcy (8-K Item 1.03). Look for the
+      first-day declaration in the court docket (kroll / stretto / epiq claims-agent sites),
+      the DIP loan size, and whether there is a restructuring support agreement already.
+
+  - id: rsa
+    label: Restructuring support agreement
+    query: '"restructuring support agreement"'
+    forms: 8-K
+    include_contracts: true
+    weight: 8
+    meaning: Creditors signed up to a restructuring plan. Usually a pre-packaged or
+      pre-negotiated bankruptcy, or an out-of-court deal, is coming within weeks.
+
+  - id: tsa
+    label: Transaction support agreement
+    query: '"transaction support agreement"'
+    forms: 8-K
+    include_contracts: true
+    weight: 7
+    meaning: Like an RSA but for an out-of-court deal (often a liability management exercise
+      that swaps old debt for new debt).
+
+  - id: grace_period
+    label: Skipped an interest payment (grace period)
+    query: '"grace period" "interest payment"'
+    forms: 8-K
+    weight: 8
+    meaning: The company used the grace period on a bond coupon instead of paying on time.
+      Classic sign it is negotiating with creditors. Check whether it pays before the grace
+      period ends (often 30 days).
+
+  - id: elected_not_to_pay
+    label: Chose not to pay interest
+    query: '"elected not to make" "interest payment"'
+    forms: 8-K,10-Q,10-K
+    weight: 9
+    meaning: Management chose to skip a coupon. Almost always means a restructuring is being
+      negotiated.
+
+  - id: acceleration
+    label: Debt accelerated / event of default
+    query: '"event of default"'
+    forms: 8-K
+    items: ["2.04"]
+    weight: 8
+    meaning: A default triggered (or could trigger) lenders demanding repayment early
+      (8-K Item 2.04).
+
+  - id: forbearance
+    label: Forbearance agreement
+    query: '"forbearance agreement"'
+    forms: 8-K,10-Q,10-K
+    weight: 7
+    meaning: Lenders agreed not to enforce a default for a while. Buys time, but signals the
+      company is already in default or about to be.
+
+  - id: covenant_waiver
+    label: Covenant waiver or relief
+    query: '"waiver" "financial covenant"'
+    forms: 8-K
+    weight: 4
+    meaning: The company asked lenders to waive or loosen a financial test (like max
+      debt/EBITDA). One waiver is common; repeated waivers are a warning.
+
+  - id: exchange_offer
+    label: Debt exchange offer + consent solicitation
+    query: '"exchange offer" "consent solicitation"'
+    forms: 8-K
+    weight: 5
+    meaning: Offering bondholders new debt for old, while asking them to strip protections
+      from the old bonds. Often a distressed exchange or liability management exercise (LME).
+
+  - id: cooperation_agreement
+    label: Creditor cooperation agreement
+    query: '"cooperation agreement" noteholders'
+    forms: 8-K,10-Q,10-K
+    weight: 6
+    meaning: Creditors banded together so the company can't pick them off one group at a
+      time in an LME. A sign a fight over the debt is coming.
+
+  - id: going_concern
+    label: Going-concern warning
+    query: '"substantial doubt" "going concern"'
+    forms: 10-K,10-Q
+    weight: 3
+    meaning: Management or the auditor says the company may not survive the next 12 months
+      without new money. Very common for tiny companies, so it matters most when combined
+      with other signs or for a bigger company.
+
+  - id: late_filing
+    label: Late filing notice
+    query: '"unreasonable effort or expense"'
+    forms: NT 10-K,NT 10-Q
+    weight: 3
+    meaning: The company says it can't file its quarterly or annual report on time. Often
+      covers for auditor problems, covenant breaches or restatements.
+
+  - id: delisting_notice
+    label: Exchange delisting warning
+    query: '"continued listing"'
+    forms: 8-K
+    items: ["3.01"]
+    weight: 2
+    meaning: NYSE or Nasdaq warned the company it is breaking a listing rule (usually stock
+      under $1 or market value too low).
+
+  - id: strategic_alternatives
+    label: Hired restructuring advisors / strategic alternatives
+    query: '"strategic alternatives" "restructuring"'
+    forms: 8-K
+    weight: 3
+    meaning: Often how companies announce they hired investment bankers and lawyers to look
+      at a sale, refinancing or restructuring.

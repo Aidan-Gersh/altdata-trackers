@@ -1,0 +1,130 @@
+# warn.yaml: what the WARN layoff notice tracker (warn_watch.py) follows.
+# Plain English: the US WARN Act makes employers with 100+ workers give 60 days' written notice
+# before a plant closing or mass layoff, and states post those notices online. A notice names
+# the company, the site and the headcount, usually weeks before the company says anything to
+# investors. The tracker downloads every state that posts them, matches each employer to a
+# listed stock ticker, and flags the ones that matter.
+
+# Which states to download. "all" = every state the free warn-scraper package supports
+# (~40). Some state sites block or break now and then; the report's Run status says which.
+states: all
+skip_states: []          # e.g. [ca] if a state keeps timing out
+state_timeout_sec: 900   # give up on one state after this long
+parallel: 6              # how many states to download at the same time
+
+keep_days: 760           # history kept in data/warn/notices.csv (2 years + a bit, for year-ago comparisons)
+new_days: 45             # a notice counts as "new this week" if first seen this run AND dated within this many days
+
+# Your names: always shown at the top, even for small notices. Watchlist tickers are added
+# automatically; put peers, suppliers and customers here.
+focus: [TNDM, DXCM, MDT, ABT, BBNX, CELH, KDP, PEP, KO, MNST, BRBR]
+
+# Employer names that the automatic matcher can't figure out (subsidiaries, brands, odd
+# spellings). Each pattern is a regular expression tested against the UPPER-CASE employer name.
+aliases:
+  '^AMAZON\b|AMAZON\.COM|WHOLE FOODS|^ZOOX\b|^ONE MEDICAL': AMZN
+  '^GOOGLE\b|^ALPHABET\b|^WAYMO\b|^VERILY\b': GOOGL
+  '^META PLATFORMS|^FACEBOOK\b|^INSTAGRAM\b': META
+  '^MICROSOFT\b|^LINKEDIN\b|^ACTIVISION\b|^BLIZZARD\b': MSFT
+  '^APPLE INC|^APPLE\b(?! ?(HEALTH|LEISURE|BANK|HOSPITALITY|VALLEY))': AAPL
+  '^WAL-?MART\b|^SAM.?S CLUB\b|^SAMS WEST': WMT
+  '^TESLA\b': TSLA
+  '^INTEL\b|^INTEL CORP': INTC
+  '^ORACLE\b|^CERNER\b': ORCL
+  '^SALESFORCE\b|^SLACK TECHNOLOGIES|^TABLEAU\b|^MULESOFT\b': CRM
+  '^CISCO\b': CSCO
+  '^BOEING\b': BA
+  '^STARBUCKS\b': SBUX
+  '^UNITED PARCEL|^UPS\b|^UPS SUPPLY': UPS
+  '^FEDEX\b|^FEDERAL EXPRESS': FDX
+  '^KROGER\b|^RALPHS\b|^FRED MEYER|^HARRIS TEETER|^KING SOOPERS|^SMITH.?S FOOD': KR
+  '^ALBERTSONS\b|^SAFEWAY\b|^VONS\b|^JEWEL.?OSCO|^ACME MARKETS|^SHAW.?S': ACI
+  '^CVS\b|^AETNA\b|^OAK STREET HEALTH|^SIGNIFY HEALTH': CVS
+  '^UNITEDHEALTH|^OPTUM\b|^CHANGE HEALTHCARE|^LHC GROUP': UNH
+  '^CIGNA\b|^EVERNORTH\b|^EXPRESS SCRIPTS': CI
+  '^ELEVANCE\b|^ANTHEM\b|^CAREBRIDGE\b': ELV
+  '^TYSON\b': TSN
+  '^PEPSICO\b|^PEPSI\b|^FRITO.?LAY|^QUAKER OATS|^GATORADE\b': PEP
+  '^GENERAL MOTORS|^GM\b|^CRUISE LLC': GM
+  '^FORD MOTOR': F
+  '^STELLANTIS|^FCA US': STLA
+  '^NIKE\b': NKE
+  '^DISNEY\b|^WALT DISNEY|^ESPN\b|^ABC INC': DIS
+  '^WELLS FARGO': WFC
+  '^JPMORGAN|^JP MORGAN|^CHASE BANK': JPM
+  '^BANK OF AMERICA|^MERRILL LYNCH': BAC
+  '^CITIGROUP|^CITIBANK': C
+  '^GOLDMAN SACHS': GS
+  '^MORGAN STANLEY': MS
+  '^HOSTESS\b|^J\.? ?M\.? SMUCKER': SJM
+  '^3M\b|^THREE M': MMM
+  '^GENERAL MILLS': GIS
+  '^CONAGRA\b': CAG
+  '^KRAFT HEINZ': KHC
+  '^MONDELEZ\b|^NABISCO\b': MDLZ
+  '^PROCTER': PG
+  '^JOHNSON ?& ?JOHNSON|^JANSSEN\b|^ETHICON\b|^DEPUY\b': JNJ
+  '^PFIZER\b': PFE
+  '^MERCK\b': MRK
+  '^ABBOTT\b': ABT
+  '^MEDTRONIC\b': MDT
+  '^DEXCOM\b': DXCM
+  '^INSULET\b': PODD
+  '^TANDEM DIABETES': TNDM
+  '^VITA COCO': COCO
+  '^LOWE.?S\b': LOW
+  '^HOME DEPOT': HD
+  '^TARGET CORP|^TARGET STORES': TGT
+  '^BEST BUY': BBY
+  '^DOLLAR TREE|^FAMILY DOLLAR': DLTR
+  '^DOLLAR GENERAL': DG
+  '^DICK.?S SPORTING': DKS
+  '^MACY.?S\b|^BLOOMINGDALE': M
+  '^KOHL.?S\b': KSS
+  '^IBM\b|^INTERNATIONAL BUSINESS MACHINES': IBM
+  '^HEWLETT PACKARD ENTERPRISE|^HPE\b|^JUNIPER NETWORKS': HPE
+  '^HP INC|^HEWLETT.?PACKARD\b(?! ENTERPRISE)': HPQ
+  '^DELL\b': DELL
+  '^QUALCOMM\b': QCOM
+  '^NVIDIA\b': NVDA
+  '^ADVANCED MICRO DEVICES|^AMD\b|^XILINX\b': AMD
+  '^MICRON\b': MU
+  '^APPLIED MATERIALS': AMAT
+  '^LAM RESEARCH': LRCX
+  '^WOLFSPEED\b': WOLF
+  '^UBER\b': UBER
+  '^LYFT\b': LYFT
+  '^DOORDASH\b': DASH
+  '^AIRBNB\b': ABNB
+  '^PAYPAL\b|^VENMO\b': PYPL
+  '^BLOCK,? INC|^SQUARE,? INC|^CASH APP': XYZ
+  '^LOCKHEED': LMT
+  '^RAYTHEON|^RTX\b|^PRATT ?& ?WHITNEY|^COLLINS AEROSPACE': RTX
+  '^NORTHROP': NOC
+  '^GENERAL DYNAMICS|^GULFSTREAM': GD
+  '^GENERAL ELECTRIC|^GE AEROSPACE': GE
+  '^GE VERNOVA': GEV
+  '^GE HEALTHCARE': GEHC
+  '^SPIRIT AEROSYSTEMS': SPR
+  '^CATERPILLAR\b': CAT
+  '^DEERE\b|^JOHN DEERE': DE
+  '^AT ?& ?T\b': T
+  '^VERIZON\b': VZ
+  '^T-?MOBILE\b': TMUS
+  '^COMCAST\b|^NBCUNIVERSAL|^UNIVERSAL CITY': CMCSA
+  '^CHARTER COMMUNICATIONS|^SPECTRUM\b': CHTR
+  '^WARNER BROS': WBD
+  '^PARAMOUNT\b': PSKY
+  '^SILGAN\b': SLGN
+  '^ARAMARK\b': ARMK
+  '^MEDLINE\b': MDLN
+  '^CONDUENT\b': CNDT
+
+# Employer names the automatic matcher gets wrong. Pattern -> "" means "not a listed company".
+not_public:
+  '^APPLE (HEALTH|LEISURE|BANK|HOSPITALITY)': ""
+  '^TARGET (LOGISTICS|HOSPITALITY)': ""
+  '^CEVA (SUPPLY|LOGISTICS)': ""     # CMA CGM's logistics arm, not CEVA Inc (chips)
+
+# What counts as a big layoff for one company (share of its total employees, Yahoo Finance)
+material_pct: 1.0

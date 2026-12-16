@@ -1,0 +1,56 @@
+# Weekly employee mood tracker: worker subreddits (stress topics + tone), Glassdoor/Indeed ratings
+# from the Internet Archive's saved copies, and App Store reviews of worker/gig-driver apps.
+# Free on GitHub's computers, no Claude credits, feeds the Monday digest email and Pitch HQ.
+# You never need to edit this file; to change WHAT it tracks, edit mood.yaml. Guide: MOOD.md.
+name: Employee mood
+
+on:
+  schedule:
+    - cron: "5 12 * * 1"     # Mondays 12:05 UTC = 7:05 AM Michigan time (done well before the 14:00 digest)
+  workflow_dispatch:          # "Run workflow" button on the Actions tab
+  push:                       # test run when Claude changes this tool on a claude/ branch
+    branches: ["claude/**"]
+    paths:
+      - "mood_watch.py"
+      - "mood.yaml"
+      - ".github/workflows/mood.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mood-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  track:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Run the tracker
+        env:
+          ALTDATA_CONTACT: ${{ secrets.ALTDATA_CONTACT }}
+        run: python mood_watch.py
+
+      - name: Save the new data into the repo
+        if: always()
+        run: |
+          git config user.name "altdata-watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/mood || true
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "Employee mood $(date -u +%Y-%m-%d)"
+            git pull --rebase
+            git push
+          fi

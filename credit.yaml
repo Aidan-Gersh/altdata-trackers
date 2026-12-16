@@ -1,0 +1,77 @@
+# =============================================================================
+# credit.yaml: the knobs for the restructuring / credit trackers.
+#   bankruptcy_watch.py   new Chapter 11 cases, first-day motions and DIP loans (court feeds + news)
+#   ratings_watch.py      credit rating downgrades, upgrades and watch / outlook changes (news)
+# Change a value, save, and the next run uses it. Anything after "#" is a note.
+# Same format rules as watchlist.yaml: 2 spaces of indentation, never Tab.
+# =============================================================================
+
+bankruptcy:
+  report_days: 7           # the report covers the last 7 days (the data itself is kept forever)
+
+  # Bankruptcy courts whose free public docket feeds (RSS) are read every day.
+  # The code is the court's short name in its web address: ecf.<code>.uscourts.gov
+  # Big corporate Chapter 11 cases go to a handful of courts; these cover nearly all of them.
+  courts:
+    deb:  Delaware
+    # txsb (Texas Southern, Houston) has no public docket feed (404), so Houston mega-cases come
+    # from the news searches below and from the deal tracker's 8-K scan instead.
+    njb:  New Jersey
+    nysb: New York Southern (Manhattan)
+    vaeb: Virginia Eastern (Richmond)
+    txnb: Texas Northern (Dallas)
+    ilnb: Illinois Northern (Chicago)
+    flsb: Florida Southern (Miami)
+    gamb: Georgia Middle
+    moeb: Missouri Eastern (St. Louis)
+
+  # A case counts as "big" (shown at the top) when at least this many related companies
+  # (affiliates) file together on the same day in the same court. Big companies file dozens.
+  big_case_min_debtors: 3
+
+  # Google News searches for bankruptcy news. Catches big private companies and cases in
+  # courts not listed above. "when:7d" is added automatically.
+  news_queries:
+    - '"files for Chapter 11"'
+    - '"filed for Chapter 11"'
+    - '"Chapter 11" "debtor-in-possession financing"'
+    - '"Chapter 11" "restructuring support agreement"'
+    - '"prepackaged" "Chapter 11"'
+
+ratings:
+  report_days: 7
+
+  # Google News searches for rating actions. Fitch publishes every rating action as a public
+  # press release, so Fitch coverage is the most complete. Moody's and S&P actions show up
+  # when news outlets or the company report them. "when:7d" is added automatically.
+  news_queries:
+    - '"Fitch Downgrades"'
+    - '"Fitch Upgrades"'
+    - '"Rating Watch Negative"'
+    - '"Moody''s downgrades"'
+    - '"Moody''s upgrades"'
+    - '"review for downgrade" Moody''s'
+    - '"S&P downgrades"'
+    - '"S&P Global Ratings lowered"'
+    - '"S&P upgrades"'
+    - '"CreditWatch with negative implications"'
+    - '"outlook to negative" rating'
+    - '"cut to junk"'
+    - '"downgraded to junk"'
+    - '"KBRA downgrades"'
+    - '"Morningstar DBRS downgrades"'
+
+  # Also flag these names (case-insensitive) wherever they show up, on top of the watchlist
+  # tickers and every company on this week's distressed list.
+  extra_names: []
+
+bonds:
+  max_price: 80            # a bond at or below 80 cents on the dollar counts as distressed
+  recent_trade_days: 10    # ...if it traded in the last 10 days (older prices are stale)
+  skip_convertibles: true  # convertibles trade on the stock price, not credit risk
+  max_bonds: 80000         # safety cap on how many bonds to download
+  # Always show these companies' bonds, even when they trade fine. Watchlist companies and the
+  # top of this week's distressed list (distress.py) are added automatically.
+  distress_top_n: 30
+  distress_min_float_usd: 50000000   # skip tiny companies from the distressed list (rarely have bonds)
+  issuers: [Cable One]     # names as FINRA spells them, e.g. "Cable One", "Spirit Airlines"

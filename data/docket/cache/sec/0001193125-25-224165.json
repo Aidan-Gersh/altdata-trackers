@@ -1,0 +1,70 @@
+{
+ "date": "2025-09-30",
+ "items": [
+  "7.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/849395/000119312525224165/d941868d8k.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/849395/000119312525224165/d941868dex991.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "In particular, the following, among other statements, are all forward-looking in nature: statements regarding CRH\u2019s 2025 financial guidance and related assumptions and 2030 financial targets; statements regarding CRH\u2019s growth and value creation prospects and its expected financial capacity and resulting optionality; and statements regarding advantages afforded to CRH as a result of its scale and connected portfolio.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Adjusted Free Cash Flow : Adjusted Free Cash Flow is a liquidity measure and is defined as net cash provided by operating activities adjusted for proceeds from disposal of long-lived assets less maintenance capital expenditures.",
+     "tags": [
+      "distress"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "EX-99.2",
+   "desc": "EX-99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/849395/000119312525224165/d941868dex992.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "EBITDA Fitch BBB+ Stable \u2022 Strong liquidity underpinned by cash generation capabilities \u2026 financial strength, flexibility & optionality to maximize shareholder value \u2026 For footnoted information, refer to Appendix.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Investor Day 2025 50 Non-GAAP Reconciliations Adjusted Free Cash Flow: Adjusted Free Cash Flow is a liquidity measure and is defined as net cash provided by operating activities adjusted for proceeds from disposal of long-lived assets less maintenance capital expenditures.",
+     "tags": [
+      "distress"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "EX-99.3",
+   "desc": "EX-99.3",
+   "url": "https://www.sec.gov/Archives/edgar/data/849395/000119312525224165/d941868dex993.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.4",
+   "desc": "EX-99.4",
+   "url": "https://www.sec.gov/Archives/edgar/data/849395/000119312525224165/d941868dex994.htm",
+   "cleansing": false,
+   "sentences": []
+  }
+ ]
+}

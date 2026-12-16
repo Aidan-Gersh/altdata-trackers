@@ -1,0 +1,42 @@
+{
+ "date": "2026-05-06",
+ "items": [
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1108109/000119312526208926/d107670d8k.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108109/000119312526208926/d107670dex991.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "As a result of the amount of 2031 Notes and 2032 Notes accepted for purchase on the Early Settlement Date, no Notes tendered after the Early Tender Date will, under the terms of the Offer to Purchase, be accepted for payment unless, in the Issuer\u2019s sole and absolute discretion, the terms of the Tender Offer are amended or waived by the Issuer to permit further purchases of the 2031 Notes or 2032 Notes.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "This notice does not constitute or form part of any offer or invitation to purchase or sell, or any solicitation of any offer to sell or purchase, the Notes or any other securities in the United States or any other jurisdiction, and neither this notice nor any part of it, nor the fact of its release, shall form the basis of, or be relied on or in connection with, any contract therefor.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "This announcement does not constitute an offer to buy or the solicitation of an offer to sell any securities in any jurisdiction or in any circumstances in which such offer or solicitation is unlawful.",
+     "tags": [
+      "vote"
+     ]
+    }
+   ]
+  }
+ ]
+}

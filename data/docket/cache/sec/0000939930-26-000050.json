@@ -1,0 +1,16 @@
+{
+ "date": "2026-11-06",
+ "items": [
+  "1.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K/A",
+   "desc": "8-K/A",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/939930/000093993026000050/pyx-20261105.htm",
+   "cleansing": false,
+   "sentences": []
+  }
+ ]
+}

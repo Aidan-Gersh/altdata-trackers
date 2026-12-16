@@ -1,0 +1,16 @@
+{
+ "date": "2025-10-09",
+ "items": [
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/849395/000119312525235823/d845349d8k.htm",
+   "cleansing": false,
+   "sentences": []
+  }
+ ]
+}

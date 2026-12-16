@@ -1,0 +1,35 @@
+cik,company,filings,last_filed,forms,in_exhibit,url,ticker,phrase,run_date,ticker_of
+1438133,TANDEM DIABETES CARE INC,4,2026-11-05,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1438133/000143813326000144/tndm-20260930.htm,TNDM,Insulet,2026-12-15,PODD
+885725,BOSTON SCIENTIFIC CORP,2,2026-11-17,8-K,True,https://www.sec.gov/Archives/edgar/data/885725/000088572526000073/ex102-2027tsrplan.htm,BSX,Insulet,2026-12-15,PODD
+1674632,"Beta Bionics, Inc.",2,2026-09-15,"10-K, 8-K",True,https://www.sec.gov/Archives/edgar/data/1674632/000119312526392088/d153052dex992.htm,BBNX,Insulet,2026-12-15,PODD
+2062583,"MiniMed Group, Inc.",1,2026-06-29,10-K,False,https://www.sec.gov/Archives/edgar/data/2062583/000162828026045915/mdt-20260424.htm,MMED,Omnipod,2026-12-15,PODD
+1074871,"Modular Medical, Inc.",1,2026-06-29,10-K,False,https://www.sec.gov/Archives/edgar/data/1074871/000121390026073223/ea0294762-10k_modular.htm,MODD,Omnipod,2026-12-15,PODD
+1093557,DEXCOM INC,1,2026-01-12,8-K,True,https://www.sec.gov/Archives/edgar/data/1093557/000109355726000003/dxcm20260107-exhibit992.htm,DXCM,Omnipod,2026-12-15,PODD
+1124140,EXACT SCIENCES CORP,1,2026-02-13,10-K,False,https://www.sec.gov/Archives/edgar/data/1124140/000112414026000011/exas-20251231.htm,,Omnipod,2026-12-15,PODD
+1294133,Inogen Inc,1,2026-03-30,8-K,True,https://www.sec.gov/Archives/edgar/data/1294133/000119312526131855/ingn-ex99_1.htm,INGN,Insulet,2026-12-15,PODD
+1472091,PDS Biotechnology Corp,1,2026-03-30,10-K,False,https://www.sec.gov/Archives/edgar/data/1472091/000114036126012030/ef20060644_10k.htm,PDSB,Insulet,2026-12-15,PODD
+1506983,"Glucotrack, Inc.",1,2026-03-30,10-K,False,https://www.sec.gov/Archives/edgar/data/1506983/000149315226013656/form10-k.htm,GCTK,Insulet,2026-12-15,PODD
+1861123,"Eikon Therapeutics, Inc.",1,2026-03-30,10-K,False,https://www.sec.gov/Archives/edgar/data/1861123/000119312526130395/eikn_form_10-k_2025.htm,EIKN,Insulet,2026-12-15,PODD
+1853816,"Dermata Therapeutics, Inc.",1,2026-03-26,10-K,False,https://www.sec.gov/Archives/edgar/data/1853816/000149315226012992/form10-k.htm,DRMA,Insulet,2026-12-15,PODD
+845982,SMITH & NEPHEW PLC,1,2026-03-16,20-F,False,https://www.sec.gov/Archives/edgar/data/845982/000110465926028258/snn-20251231x20f.htm,SNN,Insulet,2026-12-15,PODD
+1964738,Solventum Corp,1,2026-02-27,10-K,False,https://www.sec.gov/Archives/edgar/data/1964738/000196473826000007/solv-20251231.htm,SOLV,Insulet,2026-12-15,PODD
+2093101,"Atrium Therapeutics, Inc.",1,2026-02-26,8-K,True,https://www.sec.gov/Archives/edgar/data/2093101/000119312526077105/d14901dex991.htm,RNA,Insulet,2026-12-15,PODD
+1167379,ALCON INC,1,2026-02-24,20-F,False,https://www.sec.gov/Archives/edgar/data/1167379/000116737926000014/alc-20251231.htm,ALC,Insulet,2026-12-15,PODD
+1599901,"Avidity Biosciences, Inc.",1,2026-02-23,10-K,False,https://www.sec.gov/Archives/edgar/data/1599901/000159990126000031/rna-20251231.htm,,Insulet,2026-12-15,PODD
+1920092,Gelteq Ltd,1,2025-11-17,20-F,False,https://www.sec.gov/Archives/edgar/data/1920092/000121390025111090/ea0265278-20f_gelteq.htm,GELS,Insulet,2026-12-15,PODD
+1380106,"RAPID MICRO BIOSYSTEMS, INC.",6,2026-11-19,"10-Q, 8-K",True,https://www.sec.gov/Archives/edgar/data/1380106/000138010626000120/rmb-20260930.htm,RPID,Samsung Biologics,2026-12-15,207940.KS
+1730430,"Kiniksa Pharmaceuticals International, plc",6,2026-10-27,"10-K, 10-Q",True,https://www.sec.gov/Archives/edgar/data/1730430/000110465926119186/knsa-ex10d2.htm,KNSA,Samsung Biologics,2026-12-15,207940.KS
+1001316,"TG THERAPEUTICS, INC.",4,2026-11-09,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1001316/000162828026072257/tgtx-20260930.htm,TGTX,Samsung Biologics,2026-12-15,207940.KS
+1974640,"Apogee Therapeutics, Inc.",4,2026-08-10,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1974640/000119312526341289/apge-20260630.htm,,Samsung Biologics,2026-12-15,207940.KS
+1412558,Evotec SE,1,2026-04-08,20-F,False,https://www.sec.gov/Archives/edgar/data/1412558/000110465926040767/evo-20251231x20f.htm,EVO,Samsung Biologics,2026-12-15,207940.KS
+1498382,"TuHURA Biosciences, Inc./NV",1,2026-03-31,10-K,False,https://www.sec.gov/Archives/edgar/data/1498382/000119312526134950/hura-20251231.htm,HURA,Samsung Biologics,2026-12-15,207940.KS
+1131399,GSK plc,1,2026-03-06,20-F,False,https://www.sec.gov/Archives/edgar/data/1131399/000113139926000004/gsk-20251231.htm,GSK,Samsung Biologics,2026-12-15,207940.KS
+1159036,"HALOZYME THERAPEUTICS, INC.",1,2026-02-17,10-K,False,https://www.sec.gov/Archives/edgar/data/1159036/000115903626000024/halo-20251231.htm,HALO,Samsung Biologics,2026-12-15,207940.KS
+875045,BIOGEN INC.,1,2026-02-06,10-K,False,https://www.sec.gov/Archives/edgar/data/875045/000087504526000013/biib-20251231.htm,BIIB,Samsung Biologics,2026-12-15,207940.KS
+872589,"REGENERON PHARMACEUTICALS, INC.",1,2026-02-04,10-K,False,https://www.sec.gov/Archives/edgar/data/872589/000087258926000008/regn-20251231.htm,REGN,Samsung Biologics,2026-12-15,207940.KS
+1418135,Keurig Dr Pepper Inc.,6,2026-11-03,"10-K, 8-K",True,https://www.sec.gov/Archives/edgar/data/1418135/000141813526000064/ex991-keurigdrpepperreport.htm,KDP,Vita Coco,2026-12-15,COCO
+105132,WD 40 CO,1,2026-10-26,10-K,False,https://www.sec.gov/Archives/edgar/data/105132/000010513226000091/wdfc-20260831.htm,WDFC,Vita Coco,2026-12-15,COCO
+1469443,"Arcadia Biosciences, Inc.",1,2026-03-26,10-K,False,https://www.sec.gov/Archives/edgar/data/1469443/000119312526126238/rkda-20251231.htm,RKDA,Vita Coco,2026-12-15,COCO
+1843586,Oatly Group AB,1,2026-03-13,20-F,False,https://www.sec.gov/Archives/edgar/data/1843586/000184358626000004/otly-20251231.htm,OTLY,Vita Coco,2026-12-15,COCO
+910406,HAIN CELESTIAL GROUP INC,1,2026-02-09,10-Q,True,https://www.sec.gov/Archives/edgar/data/910406/000119312526041911/hain-ex10_3.htm,HAIN,Vita Coco,2026-12-15,COCO
+1133470,CALAVO GROWERS INC,1,2026-01-14,10-K,False,https://www.sec.gov/Archives/edgar/data/1133470/000110465926003786/cvgw-20251031x10k.htm,,Vita Coco,2026-12-15,COCO

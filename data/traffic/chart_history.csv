@@ -1,0 +1,326 @@
+date,chart,genre_id,genre,rank,app_id,name,developer,ticker
+2026-12-16,topfreeapplications,,Overall,79,951937596,Microsoft Outlook,Microsoft Corporation,MSFT
+2026-12-16,topfreeapplications,,Overall,88,556653197,DICK’S Sporting Goods,Dick's Sporting Goods,DKS
+2026-12-16,topfreeapplications,,Overall,93,298867247,Chase Mobile®: Bank & Invest,JPMorgan Chase & Co.,JPM
+2026-12-16,topfreeapplications,6013,Health & Fitness,99,1636906550,myAPP by AdaptHealth,AdaptHealth Corp,AHCO
+2026-12-16,topfreeapplications,6012,Lifestyle,94,399408958,myGMC,General Motors Company,GM
+2026-12-16,topfreeapplications,6000,Business,83,715886894,RingCentral,"RingCentral, Inc",RNG
+2026-12-16,topfreeapplications,6000,Business,85,307658513,VIP Access for iPhone,Broadcom Inc,AVGO
+2026-12-16,topgrossingapplications,,Overall,77,317469184,ESPN: Live Sports & Scores,Disney,DIS
+2026-12-16,topgrossingapplications,,Overall,79,469337564,Acrobat Reader: PDF Editor,Adobe Inc.,ADBE
+2026-12-16,topgrossingapplications,,Overall,97,363590051,Netflix,"Netflix, Inc.",NFLX
+2026-12-16,topfreeapplications,,Overall,2,6760173601,Muse from Meta,"Meta Platforms, Inc.",META
+2026-12-16,topfreeapplications,,Overall,9,1223471316,"Shop: Track, Pay, Discover",Shopify Inc.,SHOP
+2026-12-16,topfreeapplications,,Overall,11,6477489729,Google Gemini,Google,GOOGL
+2026-12-16,topfreeapplications,,Overall,14,284815942,Google,Google,GOOGL
+2026-12-16,topfreeapplications,,Overall,15,6447582581,Netflix Game Controller,"Netflix, Inc.",NFLX
+2026-12-16,topfreeapplications,,Overall,17,535886823,Google Chrome,Google,GOOGL
+2026-12-16,topfreeapplications,,Overall,19,422689480,Gmail - Email by Google,Google,GOOGL
+2026-12-16,topfreeapplications,,Overall,20,983156458,Microsoft Authenticator,Microsoft Corporation,MSFT
+2026-12-16,topfreeapplications,,Overall,21,338137227,Walmart: Shopping & Savings,Walmart,WMT
+2026-12-16,topfreeapplications,,Overall,22,310633997,WhatsApp,WhatsApp Inc.,META
+2026-12-16,topfreeapplications,,Overall,23,6446901002,Threads,"Instagram, Inc.",META
+2026-12-16,topfreeapplications,,Overall,25,297606951,Amazon Shopping,AMZN Mobile LLC,AMZN
+2026-12-16,topfreeapplications,,Overall,29,585027354,Google Maps,Google,GOOGL
+2026-12-16,topfreeapplications,,Overall,31,1641486558,Temu: Shop Like a Billionaire,Temu,PDD
+2026-12-16,topfreeapplications,,Overall,32,389801252,Instagram,"Instagram, Inc.",META
+2026-12-16,topfreeapplications,,Overall,34,1064216828,Reddit,"REDDIT, INC.",RDDT
+2026-12-16,topfreeapplications,,Overall,35,6744257048,Tesla Robotaxi,"Tesla, Inc.",TSLA
+2026-12-16,topfreeapplications,,Overall,37,842842640,Google Docs,Google,GOOGL
+2026-12-16,topfreeapplications,,Overall,38,719972451,"DoorDash: Food, Grocery, More","DoorDash, Inc.",DASH
+2026-12-16,topfreeapplications,,Overall,41,284882215,Facebook,"Meta Platforms, Inc.",META
+2026-12-16,topfreeapplications,,Overall,42,283646709,"PayPal - Pay, Send, Save","PayPal, Inc.",PYPL
+2026-12-16,topfreeapplications,,Overall,45,544007664,YouTube,Google,GOOGL
+2026-12-16,topfreeapplications,,Overall,46,324684580,Spotify: Music and Podcasts,Spotify,SPOT
+2026-12-16,topfreeapplications,,Overall,47,297430070,Target: Shop. Style. Save.,Target,TGT
+2026-12-16,topfreeapplications,,Overall,50,384830320,Life360: Family Safety & GPS,Life360,LIF
+2026-12-16,topfreeapplications,,Overall,53,1111876388,T-Life,T-Mobile,TMUS
+2026-12-16,topfreeapplications,,Overall,55,1113153706,Microsoft Teams,Microsoft Corporation,MSFT
+2026-12-16,topfreeapplications,,Overall,59,507874739,Google Drive,Google,GOOGL
+2026-12-16,topfreeapplications,,Overall,61,314855255,Best Buy: Tech Deals & Savings,"Best Buy Co., Inc.",BBY
+2026-12-16,topfreeapplications,,Overall,62,368677368,"Uber - Rides, Eats, Hotels","Uber Technologies, Inc.",UBER
+2026-12-16,topfreeapplications,,Overall,64,711923939,Cash App,"Block, Inc.",XYZ
+2026-12-16,topfreeapplications,,Overall,65,351727428,Venmo,Venmo,PYPL
+2026-12-16,topfreeapplications,,Overall,66,429047995,Pinterest,"Pinterest, Inc.",PINS
+2026-12-16,topfreeapplications,,Overall,67,545519333,Amazon Prime Video,AMZN Mobile LLC,AMZN
+2026-12-16,topfreeapplications,,Overall,71,6738967378,Edits: Video Editor,"Instagram, Inc.",META
+2026-12-16,topfreeapplications,,Overall,73,447188370,Snapchat,"Snap, Inc.",SNAP
+2026-12-16,topfreeapplications,,Overall,74,1558240027,Meta AI,"Meta Platforms, Inc.",META
+2026-12-16,topfreeapplications,,Overall,75,922103212,McDonald's,McDonald's USA,MCD
+2026-12-16,topfreeapplications,,Overall,76,1446075923,Disney+,Disney,DIS
+2026-12-16,topfreeapplications,,Overall,79,1451754591,DoorDash - Dasher,"DoorDash, Inc.",DASH
+2026-12-16,topfreeapplications,,Overall,82,546505307,Zoom Workplace,"Zoom Communications, Inc.",ZM
+2026-12-16,topfreeapplications,,Overall,83,535509415,Costco,Costco Wholesale Corporation,COST
+2026-12-16,topfreeapplications,,Overall,84,497387361,Taco Bell Fast Food & Delivery,Taco Bell,YUM
+2026-12-16,topfreeapplications,,Overall,85,388497605,Google Authenticator,Google,GOOGL
+2026-12-16,topfreeapplications,,Overall,86,282614216,eBay online shopping & selling,eBay Inc.,EBAY
+2026-12-16,topfreeapplications,,Overall,88,363590051,Netflix,"Netflix, Inc.",NFLX
+2026-12-16,topfreeapplications,,Overall,90,570060128,Duolingo: Learn Languages,Duolingo,DUOL
+2026-12-16,topfreeapplications,,Overall,91,1483998235,Spark Driver,Walmart,WMT
+2026-12-16,topfreeapplications,,Overall,94,477128284,Etsy: Shop from Real People,"Etsy, Inc.",ETSY
+2026-12-16,topfreeapplications,,Overall,96,967040652,"Affirm: Buy now, pay over time","Affirm, Inc.",AFRM
+2026-12-16,topfreeapplications,,Overall,97,401626263,Airbnb,"Airbnb, Inc.",ABNB
+2026-12-16,topfreeapplications,,Overall,100,436672029,AliExpress - Shopping App,Alibaba,BABA
+2026-12-16,topfreeapplications,6024,Shopping,2,1223471316,"Shop: Track, Pay, Discover",Shopify Inc.,SHOP
+2026-12-16,topfreeapplications,6024,Shopping,4,338137227,Walmart: Shopping & Savings,Walmart,WMT
+2026-12-16,topfreeapplications,6024,Shopping,5,297606951,Amazon Shopping,AMZN Mobile LLC,AMZN
+2026-12-16,topfreeapplications,6024,Shopping,7,1641486558,Temu: Shop Like a Billionaire,Temu,PDD
+2026-12-16,topfreeapplications,6024,Shopping,10,297430070,Target: Shop. Style. Save.,Target,TGT
+2026-12-16,topfreeapplications,6024,Shopping,13,314855255,Best Buy: Tech Deals & Savings,"Best Buy Co., Inc.",BBY
+2026-12-16,topfreeapplications,6024,Shopping,14,535509415,Costco,Costco Wholesale Corporation,COST
+2026-12-16,topfreeapplications,6024,Shopping,15,282614216,eBay online shopping & selling,eBay Inc.,EBAY
+2026-12-16,topfreeapplications,6024,Shopping,18,477128284,Etsy: Shop from Real People,"Etsy, Inc.",ETSY
+2026-12-16,topfreeapplications,6024,Shopping,19,967040652,"Affirm: Buy now, pay over time","Affirm, Inc.",AFRM
+2026-12-16,topfreeapplications,6024,Shopping,20,436672029,AliExpress - Shopping App,Alibaba,BABA
+2026-12-16,topfreeapplications,6024,Shopping,24,556653197,DICK’S Sporting Goods,Dick's Sporting Goods,DKS
+2026-12-16,topfreeapplications,6024,Shopping,33,457954781,Lowe's Home Improvement,"Lowe's Companies, Inc.",LOW
+2026-12-16,topfreeapplications,6024,Shopping,34,342527639,The Home Depot,"The Home Depot, Inc.",HD
+2026-12-16,topfreeapplications,6024,Shopping,37,326347260,"Gap: Apparel, denim and more",Gap Inc.,GAP
+2026-12-16,topfreeapplications,6024,Shopping,39,342792281,Old Navy: Shop for New Clothes,Gap Inc.,GAP
+2026-12-16,topfreeapplications,6024,Shopping,41,1076108089,Five Below: Fun Finds & Deals,Five Below. Inc,FIVE
+2026-12-16,topfreeapplications,6024,Shopping,43,1095459556,Nike: Engineered for Athletes,"Nike, Inc",NKE
+2026-12-16,topfreeapplications,6024,Shopping,44,339041767,Abercrombie & Fitch,Abercrombie & Fitch,ANF
+2026-12-16,topfreeapplications,6024,Shopping,45,1434922495,"Sezzle: Buy Now, Pay Later",Sezzle,SEZL
+2026-12-16,topfreeapplications,6024,Shopping,51,352683833,Groupon - Local Deals Near Me,"Groupon, Inc.",GRPN
+2026-12-16,topfreeapplications,6024,Shopping,53,383915209,Hollister Co.,Abercrombie & Fitch,ANF
+2026-12-16,topfreeapplications,6024,Shopping,58,814517475,CarGurus: Used & New Cars,CarGurus,CARG
+2026-12-16,topfreeapplications,6024,Shopping,60,836767708,Wayfair – Shop All Things Home,Wayfair LLC,W
+2026-12-16,topfreeapplications,6024,Shopping,62,1149449468,Chewy - Pet Care & Pharmacy,"Chewy, Inc.",CHWY
+2026-12-16,topfreeapplications,6024,Shopping,64,403901186,Kroger,The Kroger Co.,KR
+2026-12-16,topfreeapplications,6024,Shopping,66,467738064,AE + Aerie,American Eagle Outfitters,AEO
+2026-12-16,topfreeapplications,6024,Shopping,73,1231524763,T.J.Maxx,"The TJX Companies, Inc.",TJX
+2026-12-16,topfreeapplications,6024,Shopping,74,1273426583,Carvana: Buy/Sell Used Cars,Carvana,CVNA
+2026-12-16,topfreeapplications,6024,Shopping,76,353263352,Cars.com - New & Used Cars,Cars.com,CARS
+2026-12-16,topfreeapplications,6024,Shopping,86,521487551,Safeway: Grocery & Deals,"Albertsons Companies, LLC",ACI
+2026-12-16,topfreeapplications,6024,Shopping,94,1287596508,BJs Wholesale Club,BJ's Wholesale Club,BJ
+2026-12-16,topfreeapplications,6024,Shopping,96,6449706677,On: Shop Shoes & Apparel,On AG,ONON
+2026-12-16,topfreeapplications,6024,Shopping,98,463624852,Mercado Libre: Compras Online,MercadoLibre,MELI
+2026-12-16,topfreeapplications,6023,Food & Drink,1,719972451,"DoorDash: Food, Grocery, More","DoorDash, Inc.",DASH
+2026-12-16,topfreeapplications,6023,Food & Drink,2,922103212,McDonald's,McDonald's USA,MCD
+2026-12-16,topfreeapplications,6023,Food & Drink,3,497387361,Taco Bell Fast Food & Delivery,Taco Bell,YUM
+2026-12-16,topfreeapplications,6023,Food & Drink,6,1058959277,Uber Eats: Food & Groceries,"Uber Technologies, Inc.",UBER
+2026-12-16,topfreeapplications,6023,Food & Drink,8,331177714,Starbucks,Starbucks Coffee Company,SBUX
+2026-12-16,topfreeapplications,6023,Food & Drink,10,545599256,Instacart: Groceries & Food,Maplebear Inc,CART
+2026-12-16,topfreeapplications,6023,Food & Drink,11,436491861,Domino's Pizza USA,Domino's Pizza LLC,DPZ
+2026-12-16,topfreeapplications,6023,Food & Drink,12,327228455,Chipotle,Chipotle Mexican Grill,CMG
+2026-12-16,topfreeapplications,6023,Food & Drink,13,454719277,Wingstop,"Wingstop Restaurants, Inc.",WING
+2026-12-16,topfreeapplications,6023,Food & Drink,18,284910350,"Yelp: Food, Services & Reviews",Yelp,YELP
+2026-12-16,topfreeapplications,6023,Food & Drink,20,1529179884,Dutch Bros,"Dutch Bros., llc",BROS
+2026-12-16,topfreeapplications,6023,Food & Drink,21,1362180579,Toast - Local Restaurants,"Toast, Inc.",TOST
+2026-12-16,topfreeapplications,6023,Food & Drink,28,321560858,Pizza Hut - Delivery & Takeout,"Pizza Hut, Inc.",YUM
+2026-12-16,topfreeapplications,6023,Food & Drink,53,6753362006,The Cheesecake Factory,The Cheesecake Factory Inc,CAKE
+2026-12-16,topfreeapplications,6023,Food & Drink,54,1097534083,Texas Roadhouse Mobile,"TEXAS ROADHOUSE HOLDINGS, LLC",TXRH
+2026-12-16,topfreeapplications,6023,Food & Drink,55,317279545,Shake Shack,Shake Shack,SHAK
+2026-12-16,topfreeapplications,6023,Food & Drink,61,1283768751,Jack in the Box® Order App,"Jack in the Box, Inc.",JACK
+2026-12-16,topfreeapplications,6023,Food & Drink,62,1067313166,Olive Garden Italian Kitchen,"Darden Restaurants, Inc.",DRI
+2026-12-16,topfreeapplications,6023,Food & Drink,63,6755009073,MyRecipes,People Inc. Group,PPLI
+2026-12-16,topfreeapplications,6023,Food & Drink,67,911422904,NYT Cooking: Quick Tasty Meals,The New York Times Company,NYT
+2026-12-16,topfreeapplications,6023,Food & Drink,83,1138437085,El Pollo Loco - Loco Rewards,"El Pollo Loco, Inc.",LOCO
+2026-12-16,topfreeapplications,6003,Travel,1,6744257048,Tesla Robotaxi,"Tesla, Inc.",TSLA
+2026-12-16,topfreeapplications,6003,Travel,2,368677368,"Uber - Rides, Eats, Hotels","Uber Technologies, Inc.",UBER
+2026-12-16,topfreeapplications,6003,Travel,4,401626263,Airbnb,"Airbnb, Inc.",ABNB
+2026-12-16,topfreeapplications,6003,Travel,5,529379082,Lyft,"Lyft, Inc.",LYFT
+2026-12-16,topfreeapplications,6003,Travel,6,382698565,American Airlines,American Airlines,AAL
+2026-12-16,topfreeapplications,6003,Travel,7,388491656,Fly Delta,"Delta Air Lines, Inc.",DAL
+2026-12-16,topfreeapplications,6003,Travel,8,427916203,"Expedia: Hotels, Flights, Cars","Expedia, Inc.",EXPE
+2026-12-16,topfreeapplications,6003,Travel,9,344542975,Southwest Airlines: Travel App,Southwest Airlines Co.,LUV
+2026-12-16,topfreeapplications,6003,Travel,10,449945214,United Airlines,United Airlines,UAL
+2026-12-16,topfreeapplications,6003,Travel,13,367003839,Booking.com: Hotels & Travel,Booking.com,BKNG
+2026-12-16,topfreeapplications,6003,Travel,15,1245772818,Vrbo: Vacation Rentals,"HomeAway.com, Inc.",EXPE
+2026-12-16,topfreeapplications,6003,Travel,19,635150066,Hilton Honors: Book Hotels,Hilton Worldwide Holdings Inc.,HLT
+2026-12-16,topfreeapplications,6003,Travel,26,481370590,JetBlue,JetBlue Airways,JBLU
+2026-12-16,topfreeapplications,6003,Travel,28,547436543,My Disney Experience,Disney,DIS
+2026-12-16,topfreeapplications,6003,Travel,29,1260728016,Royal Caribbean International,Royal Caribbean Cruises Ltd.,RCL
+2026-12-16,topfreeapplications,6003,Travel,36,1022164656,Disneyland®,Disney,DIS
+2026-12-16,topfreeapplications,6003,Travel,40,6742465779,Amex Travel,American Express,AXP
+2026-12-16,topfreeapplications,6003,Travel,45,293622097,Google Earth,Google,GOOGL
+2026-12-16,topfreeapplications,6003,Travel,55,878217080,Universal Orlando Resort,"NBCUniversal Media, LLC",CMCSA
+2026-12-16,topfreeapplications,6003,Travel,58,6510931792,Norwegian Cruise Line,Norwegian Cruise Line®,NCLH
+2026-12-16,topfreeapplications,6003,Travel,59,1199780189,Lime - #RideGreen,Neutron Holdings. Inc.,LIME
+2026-12-16,topfreeapplications,6003,Travel,63,528413490,Allegiant,Allegiant Travel Company,ALGT
+2026-12-16,topfreeapplications,6003,Travel,85,308342527,Avis - Car Rental,Avis Budget Group,CAR
+2026-12-16,topfreeapplications,6003,Travel,100,1148662693,Universal Studios Hollywood™,"NBCUniversal Media, LLC",CMCSA
+2026-12-16,topfreeapplications,6005,Social Networking,1,310633997,WhatsApp,WhatsApp Inc.,META
+2026-12-16,topfreeapplications,6005,Social Networking,2,6446901002,Threads,"Instagram, Inc.",META
+2026-12-16,topfreeapplications,6005,Social Networking,4,284882215,Facebook,"Meta Platforms, Inc.",META
+2026-12-16,topfreeapplications,6005,Social Networking,6,384830320,Life360: Family Safety & GPS,Life360,LIF
+2026-12-16,topfreeapplications,6005,Social Networking,9,454638411,Messenger,"Meta Platforms, Inc.",META
+2026-12-16,topfreeapplications,6005,Social Networking,13,6756442328,"Instants, an Instagram app","Instagram, Inc.",META
+2026-12-16,topfreeapplications,6005,Social Networking,14,1096918571,Google Meet,Google,GOOGL
+2026-12-16,topfreeapplications,6005,Social Networking,17,6758308862,"Forum, a Facebook app","Meta Platforms, Inc.",META
+2026-12-16,topfreeapplications,6005,Social Networking,30,6761864604,Facebook Creator Studio,"Meta Platforms, Inc.",META
+2026-12-16,topfreeapplications,6005,Social Networking,33,1478573199,"BFF: Make new friends, meet up",Bumble Holding Limited,BMBL
+2026-12-16,topfreeapplications,6005,Social Networking,38,319881193,Grindr - Gay Dating & Chat,Grindr LLC,GRND
+2026-12-16,topfreeapplications,6005,Social Networking,72,1285713171,Messenger Kids,"Meta Platforms, Inc.",META
+2026-12-16,topfreeapplications,6005,Social Networking,82,1550351929,Garmin Messenger™,Garmin,GRMN
+2026-12-16,topfreeapplications,6020,Medical,4,395545555,CVS Health,CVS Pharmacy,CVS
+2026-12-16,topfreeapplications,6020,Medical,6,1463423283,Sydney Health,"Elevance Health, Inc",ELV
+2026-12-16,topfreeapplications,6020,Medical,12,1109518523,myAir™ by Resmed,Resmed,RMD
+2026-12-16,topfreeapplications,6020,Medical,14,485357017,GoodRx: Prescription Savings,GoodRx,GDRX
+2026-12-16,topfreeapplications,6020,Medical,15,748920931,MyQuest for Patients,"Quest Diagnostics, Inc.",DGX
+2026-12-16,topfreeapplications,6020,Medical,19,6478033538,Ambetter Health,Centene Corporation,CNC
+2026-12-16,topfreeapplications,6020,Medical,28,1569432518,Dexcom G7,Dexcom,DXCM
+2026-12-16,topfreeapplications,6020,Medical,38,1429270372,Hinge Health,"Hinge Health, Inc.",HNGE
+2026-12-16,topfreeapplications,6020,Medical,49,720207987,Allē,AbbVie,ABBV
+2026-12-16,topfreeapplications,6020,Medical,50,1493014954,MyHealthONE,"HCA Healthcare, Inc.",HCA
+2026-12-16,topfreeapplications,6020,Medical,58,6744534749,Lilly Health™,Eli Lilly and Company,LLY
+2026-12-16,topfreeapplications,6020,Medical,65,6746294350,Dexcom Follow,Dexcom,DXCM
+2026-12-16,topfreeapplications,6020,Medical,67,1325633853,My Invisalign,"Align Technology, Inc.",ALGN
+2026-12-16,topfreeapplications,6020,Medical,81,1087995311,My Molina,"Molina Healthcare, Inc.",MOH
+2026-12-16,topfreeapplications,6020,Medical,87,1591378876,Grifols Plasma Donor Hub,GRIFOLS SA,GRFS
+2026-12-16,topfreeapplications,6013,Health & Fitness,2,399857015,Planet Fitness,"Planet Fitness Holdings, LLC",PLNT
+2026-12-16,topfreeapplications,6013,Health & Fitness,20,583446403,Garmin Connect™,Garmin,GRMN
+2026-12-16,topfreeapplications,6013,Health & Fitness,26,569266174,myCigna,Cigna Corporation,CI
+2026-12-16,topfreeapplications,6013,Health & Fitness,39,779622024,MyHumana,Humana Inc.,HUM
+2026-12-16,topfreeapplications,6013,Health & Fitness,43,462638897,Google Health (Fitbit),Google,GOOGL
+2026-12-16,topfreeapplications,6013,Health & Fitness,61,1192326768,Life Time Digital,"Life Time, Inc.",LTH
+2026-12-16,topfreeapplications,6013,Health & Fitness,82,6473449658,CVS Flex Benefits,CVS Pharmacy,CVS
+2026-12-16,topfreeapplications,6013,Health & Fitness,95,387771637,Nike Run Club: Running Coach,"Nike, Inc",NKE
+2026-12-16,topfreeapplications,6015,Finance,4,283646709,"PayPal - Pay, Send, Save","PayPal, Inc.",PYPL
+2026-12-16,topfreeapplications,6015,Finance,7,711923939,Cash App,"Block, Inc.",XYZ
+2026-12-16,topfreeapplications,6015,Finance,8,351727428,Venmo,Venmo,PYPL
+2026-12-16,topfreeapplications,6015,Finance,10,298867247,Chase Mobile®: Bank & Invest,JPMorgan Chase & Co.,JPM
+2026-12-16,topfreeapplications,6015,Finance,11,836215269,Chime® – Mobile Banking,"Chime Financial, Inc.",CHYM
+2026-12-16,topfreeapplications,6015,Finance,17,284847138,Bank of America Mobile Banking,Bank of America,BAC
+2026-12-16,topfreeapplications,6015,Finance,20,1193801909,"Dave: Credit, Cash & Money App","Dave, Inc",DAVE
+2026-12-16,topfreeapplications,6015,Finance,24,362348516,Amex,American Express,AXP
+2026-12-16,topfreeapplications,6015,Finance,29,1280992496,MySynchrony,Synchrony Financial,SYF
+2026-12-16,topfreeapplications,6015,Finance,30,938003185,Robinhood: Trading & Investing,"Robinhood Markets, Inc.",HOOD
+2026-12-16,topfreeapplications,6015,Finance,47,642959434,HealthEquity Mobile,HealthEquity,HQY
+2026-12-16,topfreeapplications,6015,Finance,53,1600495551,Bread Financial,"Bread Financial Holdings, Inc.",BFH
+2026-12-16,topfreeapplications,6015,Finance,56,886427730,Coinbase: Buy Crypto & Stocks,"Coinbase, Inc.",COIN
+2026-12-16,topfreeapplications,6015,Finance,66,6502468755,myEquifax,Equifax,EFX
+2026-12-16,topfreeapplications,6015,Finance,68,424716908,Western Union: Send Money,"Western Union Holdings, Inc.",WU
+2026-12-16,topfreeapplications,6015,Finance,72,6462308655,Robinhood Banking,"Robinhood Markets, Inc.",HOOD
+2026-12-16,topfreeapplications,6015,Finance,84,514374715,"Ally: Bank, Auto & Invest",Ally Financial Inc.,ALLY
+2026-12-16,topfreeapplications,6015,Finance,86,1031312446,CareCredit Mobile,Synchrony Financial,SYF
+2026-12-16,topfreeapplications,6015,Finance,87,649008868,TransUnion®,TransUnion,TRU
+2026-12-16,topfreeapplications,6015,Finance,94,1055653645,Lemonade Insurance,Lemonade Inc.,LMND
+2026-12-16,topfreeapplications,6015,Finance,100,1433961188,Principal®,Principal Financial Group,PFG
+2026-12-16,topfreeapplications,6012,Lifestyle,1,1111876388,T-Life,T-Mobile,TMUS
+2026-12-16,topfreeapplications,6012,Lifestyle,3,429047995,Pinterest,"Pinterest, Inc.",PINS
+2026-12-16,topfreeapplications,6012,Lifestyle,8,680819774,Google Home,Google,GOOGL
+2026-12-16,topfreeapplications,6012,Lifestyle,9,944011620,Amazon Alexa,AMZN Mobile LLC,AMZN
+2026-12-16,topfreeapplications,6012,Lifestyle,10,547702041,Tinder Dating App: Date & Chat,Tinder LLC,MTCH
+2026-12-16,topfreeapplications,6012,Lifestyle,11,595287172,Hinge Dating App: Match & Date,"Hinge, Inc.",MTCH
+2026-12-16,topfreeapplications,6012,Lifestyle,12,310738695,Zillow Real Estate & Rentals,Zillow.com,Z
+2026-12-16,topfreeapplications,6012,Lifestyle,22,582007913,Tesla,"Tesla, Inc.",TSLA
+2026-12-16,topfreeapplications,6012,Lifestyle,23,930441707,Bumble Dating App: Meet & Date,Bumble Holding Limited,BMBL
+2026-12-16,topfreeapplications,6012,Lifestyle,24,1095418609,Ford™,Ford Motor Co.,F
+2026-12-16,topfreeapplications,6012,Lifestyle,37,1623896123,Square Go,"Block, Inc.",XYZ
+2026-12-16,topfreeapplications,6012,Lifestyle,44,1227019728,Google Opinion Rewards,Google,GOOGL
+2026-12-16,topfreeapplications,6012,Lifestyle,46,398596699,myChevrolet,General Motors Company,GM
+2026-12-16,topfreeapplications,6012,Lifestyle,53,6457097692,Resideo Connect,"Resideo Technologies, Inc.",REZI
+2026-12-16,topfreeapplications,6012,Lifestyle,63,6472498645,Apple Invites,Apple,AAPL
+2026-12-16,topfreeapplications,6012,Lifestyle,65,571044395,CarMax: Used Cars for Sale,CarMax,KMX
+2026-12-16,topfreeapplications,6012,Lifestyle,72,6754110310,Gist - Life Well Lived,AppLovin Corp,APP
+2026-12-16,topfreeapplications,6012,Lifestyle,88,1459289784,Arlo Secure: Home Security,Arlo Technologies Inc.,ARLO
+2026-12-16,topfreeapplications,6016,Entertainment,4,6447582581,Netflix Game Controller,"Netflix, Inc.",NFLX
+2026-12-16,topfreeapplications,6016,Entertainment,8,545519333,Amazon Prime Video,AMZN Mobile LLC,AMZN
+2026-12-16,topfreeapplications,6016,Entertainment,11,1446075923,Disney+,Disney,DIS
+2026-12-16,topfreeapplications,6016,Entertainment,15,363590051,Netflix,"Netflix, Inc.",NFLX
+2026-12-16,topfreeapplications,6016,Entertainment,21,1508186374,Peacock TV: Stream TV & Movies,Peacock TV LLC,CMCSA
+2026-12-16,topfreeapplications,6016,Entertainment,31,947984433,Amazon Fire TV,AMZN Mobile LLC,AMZN
+2026-12-16,topfreeapplications,6016,Entertainment,35,376510438,Hulu: Stream TV shows & movies,"Hulu, LLC",DIS
+2026-12-16,topfreeapplications,6016,Entertainment,39,1193350206,YouTube TV,Google,GOOGL
+2026-12-16,topfreeapplications,6016,Entertainment,47,435965836,Cinemark Theatres,Cinemark USA,CNK
+2026-12-16,topfreeapplications,6016,Entertainment,48,936971630,YouTube Kids,Google,GOOGL
+2026-12-16,topfreeapplications,6016,Entertainment,54,736179781,XBOX,Microsoft Corporation,MSFT
+2026-12-16,topfreeapplications,6016,Entertainment,55,366562751,StubHub: Event Tickets,StubHub Inc.,STUB
+2026-12-16,topfreeapplications,6016,Entertainment,64,905401434,Fubo: Watch Live TV & Sports,fuboTV Inc.,FUBO
+2026-12-16,topfreeapplications,6016,Entertainment,67,746894884,Google TV: Watch Movies & TV,Google,GOOGL
+2026-12-16,topfreeapplications,6016,Entertainment,77,1473663873,Angel: Stream TV & Movies,"Angel Studios, Inc.",ANGX
+2026-12-16,topfreeapplications,6016,Entertainment,89,963355757,Vivid Seats | Buy Tickets,Vivid Seats LLC,SEAT
+2026-12-16,topfreeapplications,6000,Business,1,1113153706,Microsoft Teams,Microsoft Corporation,MSFT
+2026-12-16,topfreeapplications,6000,Business,3,1451754591,DoorDash - Dasher,"DoorDash, Inc.",DASH
+2026-12-16,topfreeapplications,6000,Business,4,546505307,Zoom Workplace,"Zoom Communications, Inc.",ZM
+2026-12-16,topfreeapplications,6000,Business,5,1483998235,Spark Driver,Walmart,WMT
+2026-12-16,topfreeapplications,6000,Business,10,490179405,Okta Verify,"Okta, Inc.",OKTA
+2026-12-16,topfreeapplications,6000,Business,11,1454725763,Amazon Flex,AMZN Mobile LLC,AMZN
+2026-12-16,topfreeapplications,6000,Business,12,316800034,Workday,Workday,WDAY
+2026-12-16,topfreeapplications,6000,Business,13,1131342792,Uber - Driver: Drive & Deliver,"Uber Technologies, Inc.",UBER
+2026-12-16,topfreeapplications,6000,Business,15,1010729050,FedEx Mobile,FedEx,FDX
+2026-12-16,topfreeapplications,6000,Business,16,469337564,Acrobat Reader: PDF Editor,Adobe Inc.,ADBE
+2026-12-16,topfreeapplications,6000,Business,17,1386412985,WhatsApp Business,WhatsApp Inc.,META
+2026-12-16,topfreeapplications,6000,Business,18,1454056744,Instacart Shopper: Earn money,Maplebear Inc,CART
+2026-12-16,topfreeapplications,6000,Business,19,371294472,Shopify: Sell. Run a business.,Shopify Inc.,SHOP
+2026-12-16,topfreeapplications,6000,Business,20,652438572,Paylocity,Paylocity,PCTY
+2026-12-16,topfreeapplications,6000,Business,22,541933937,ZipRecruiter Job Search,"ZipRecruiter, Inc.",ZIP
+2026-12-16,topfreeapplications,6000,Business,32,514643583,Meta Business Suite,"Meta Platforms, Inc.",META
+2026-12-16,topfreeapplications,6000,Business,34,1163852619,Google Chat,Google,GOOGL
+2026-12-16,topfreeapplications,6000,Business,35,719171358,Intune Company Portal,Microsoft Corporation,MSFT
+2026-12-16,topfreeapplications,6000,Business,37,335393788,Square Point of Sale (POS),"Block, Inc.",XYZ
+2026-12-16,topfreeapplications,6000,Business,42,527740152,Paychex Flex,"Paychex, Inc",PAYX
+2026-12-16,topfreeapplications,6000,Business,46,1203077485,Lyft Driver,"Lyft, Inc.",LYFT
+2026-12-16,topfreeapplications,6000,Business,47,1199564834,Adobe Scan: PDF & Doc Scanner,Adobe Inc.,ADBE
+2026-12-16,topfreeapplications,6000,Business,50,964397083,Meta Ads Manager,"Meta Platforms, Inc.",META
+2026-12-16,topfreeapplications,6000,Business,51,864076487,QuickBooks Workforce,Intuit Inc.,INTU
+2026-12-16,topfreeapplications,6000,Business,53,1533425942,Adobe Connect,Adobe Inc.,ADBE
+2026-12-16,topfreeapplications,6000,Business,55,6766382815,"Seller, a Facebook app","Meta Platforms, Inc.",META
+2026-12-16,topfreeapplications,6000,Business,61,1498197033,Amazon Business: B2B Shopping,AMZN Mobile LLC,AMZN
+2026-12-16,topfreeapplications,6000,Business,64,584606479,Intuit QuickBooks for Business,Intuit Inc.,INTU
+2026-12-16,topfreeapplications,6000,Business,66,1537135259,Public Storage,Public Storage,PSA
+2026-12-16,topfreeapplications,6000,Business,81,1459898418,MyWalmart,Walmart,WMT
+2026-12-16,topfreeapplications,6000,Business,83,1509268882,MyToast,"Toast, Inc.",TOST
+2026-12-16,topfreeapplications,6000,Business,86,794141485,Amazon Seller,AMZN Mobile LLC,AMZN
+2026-12-16,topfreeapplications,6000,Business,89,6450954172,UniFi Endpoint,Ubiquiti Inc.,UI
+2026-12-16,topfreeapplications,6000,Business,90,414275302,Copart - Online Auto Auctions,"Copart, Inc.",CPRT
+2026-12-16,topfreeapplications,6000,Business,93,346080608,Fiverr - Freelance Services,Fiverr International Ltd.,FVRR
+2026-12-16,topfreeapplications,6000,Business,98,1413909063,Amazon A to Z,AMZN Mobile LLC,AMZN
+2026-12-16,topfreeapplications,6000,Business,99,1435368303,Square Team,"Block, Inc.",XYZ
+2026-12-16,topgrossingapplications,,Overall,3,544007664,YouTube,Google,GOOGL
+2026-12-16,topgrossingapplications,,Overall,4,447188370,Snapchat,"Snap, Inc.",SNAP
+2026-12-16,topgrossingapplications,,Overall,6,389801252,Instagram,"Instagram, Inc.",META
+2026-12-16,topgrossingapplications,,Overall,8,1508186374,Peacock TV: Stream TV & Movies,Peacock TV LLC,CMCSA
+2026-12-16,topgrossingapplications,,Overall,10,431946152,Roblox,Roblox Corporation,RBLX
+2026-12-16,topgrossingapplications,,Overall,15,284882215,Facebook,"Meta Platforms, Inc.",META
+2026-12-16,topgrossingapplications,,Overall,16,1017492454,YouTube Music,Google,GOOGL
+2026-12-16,topgrossingapplications,,Overall,19,422689480,Gmail - Email by Google,Google,GOOGL
+2026-12-16,topgrossingapplications,,Overall,21,1446075923,Disney+,Disney,DIS
+2026-12-16,topgrossingapplications,,Overall,23,384830320,Life360: Family Safety & GPS,Life360,LIF
+2026-12-16,topgrossingapplications,,Overall,24,547702041,Tinder Dating App: Date & Chat,Tinder LLC,MTCH
+2026-12-16,topgrossingapplications,,Overall,25,570060128,Duolingo: Learn Languages,Duolingo,DUOL
+2026-12-16,topgrossingapplications,,Overall,28,545519333,Amazon Prime Video,AMZN Mobile LLC,AMZN
+2026-12-16,topgrossingapplications,,Overall,32,962194608,Google Photos: Backup & Edit,Google,GOOGL
+2026-12-16,topgrossingapplications,,Overall,34,376510438,Hulu: Stream TV shows & movies,"Hulu, LLC",DIS
+2026-12-16,topgrossingapplications,,Overall,35,319881193,Grindr - Gay Dating & Chat,Grindr LLC,GRND
+2026-12-16,topgrossingapplications,,Overall,39,327630330,Dropbox: Cloud Storage Backup,"Dropbox, Inc.",DBX
+2026-12-16,topgrossingapplications,,Overall,49,595287172,Hinge Dating App: Match & Date,"Hinge, Inc.",MTCH
+2026-12-16,topgrossingapplications,,Overall,63,510855668,Amazon Music: Songs & Podcasts,AMZN Mobile LLC,AMZN
+2026-12-16,topgrossingapplications,,Overall,76,930441707,Bumble Dating App: Meet & Date,Bumble Holding Limited,BMBL
+2026-12-16,topgrossingapplications,,Overall,84,307569751,NYT Games: Wordle & Crossword,The New York Times Company,NYT
+2026-12-16,topgrossingapplications,,Overall,86,284862083,NYTimes: US and World News,The New York Times Company,NYT
+2026-12-16,topgrossingapplications,6024,Shopping,15,297606951,Amazon Shopping,AMZN Mobile LLC,AMZN
+2026-12-16,topgrossingapplications,6024,Shopping,95,1499531240,Williams Sonoma,"Williams-Sonoma, Inc.",WSM
+2026-12-16,topgrossingapplications,6023,Food & Drink,2,911422904,NYT Cooking: Quick Tasty Meals,The New York Times Company,NYT
+2026-12-16,topgrossingapplications,6023,Food & Drink,15,6755009073,MyRecipes,People Inc. Group,PPLI
+2026-12-16,topgrossingapplications,6023,Food & Drink,74,1217456898,"Tasty: Recipes, Cooking Videos",BuzzFeed,BZFD
+2026-12-16,topgrossingapplications,6003,Travel,1,547436543,My Disney Experience,Disney,DIS
+2026-12-16,topgrossingapplications,6003,Travel,5,1022164656,Disneyland®,Disney,DIS
+2026-12-16,topgrossingapplications,6005,Social Networking,1,284882215,Facebook,"Meta Platforms, Inc.",META
+2026-12-16,topgrossingapplications,6005,Social Networking,2,384830320,Life360: Family Safety & GPS,Life360,LIF
+2026-12-16,topgrossingapplications,6005,Social Networking,3,319881193,Grindr - Gay Dating & Chat,Grindr LLC,GRND
+2026-12-16,topgrossingapplications,6005,Social Networking,27,310633997,WhatsApp,WhatsApp Inc.,META
+2026-12-16,topgrossingapplications,6020,Medical,63,1077177456,Glow Baby Tracker & Growth App,Glow,GLOH
+2026-12-16,topgrossingapplications,6013,Health & Fitness,6,792750948,Peloton: Fitness & Workouts,"Peloton Interactive, Inc.",PTON
+2026-12-16,topgrossingapplications,6013,Health & Fitness,10,462638897,Google Health (Fitbit),Google,GOOGL
+2026-12-16,topgrossingapplications,6013,Health & Fitness,26,331308914,WeightWatchers Program,"WW International, Inc.",WW
+2026-12-16,topgrossingapplications,6013,Health & Fitness,49,1031660123,BODi Fitness: Home Workouts,"Beachbody, LLC",BODI
+2026-12-16,topgrossingapplications,6015,Finance,8,1422875903,LifeLock Identity,Gen Digital Inc.,GEN
+2026-12-16,topgrossingapplications,6012,Lifestyle,1,547702041,Tinder Dating App: Date & Chat,Tinder LLC,MTCH
+2026-12-16,topgrossingapplications,6012,Lifestyle,2,595287172,Hinge Dating App: Match & Date,"Hinge, Inc.",MTCH
+2026-12-16,topgrossingapplications,6012,Lifestyle,3,930441707,Bumble Dating App: Meet & Date,Bumble Holding Limited,BMBL
+2026-12-16,topgrossingapplications,6012,Lifestyle,10,1459289784,Arlo Secure: Home Security,Arlo Technologies Inc.,ARLO
+2026-12-16,topgrossingapplications,6016,Entertainment,3,1508186374,Peacock TV: Stream TV & Movies,Peacock TV LLC,CMCSA
+2026-12-16,topgrossingapplications,6016,Entertainment,6,1446075923,Disney+,Disney,DIS
+2026-12-16,topgrossingapplications,6016,Entertainment,7,545519333,Amazon Prime Video,AMZN Mobile LLC,AMZN
+2026-12-16,topgrossingapplications,6016,Entertainment,8,376510438,Hulu: Stream TV shows & movies,"Hulu, LLC",DIS
+2026-12-16,topgrossingapplications,6016,Entertainment,20,363590051,Netflix,"Netflix, Inc.",NFLX
+2026-12-16,topgrossingapplications,6016,Entertainment,21,1473663873,Angel: Stream TV & Movies,"Angel Studios, Inc.",ANGX
+2026-12-16,topgrossingapplications,6016,Entertainment,88,821068605,Gaia: Streaming Consciousness,Gaia,GAIA
+2026-12-16,topgrossingapplications,6000,Business,2,469337564,Acrobat Reader: PDF Editor,Adobe Inc.,ADBE
+2026-12-16,topgrossingapplications,6000,Business,3,584606479,Intuit QuickBooks for Business,Intuit Inc.,INTU
+2026-12-16,topgrossingapplications,6000,Business,7,546505307,Zoom Workplace,"Zoom Communications, Inc.",ZM
+2026-12-16,topgrossingapplications,6000,Business,10,1199564834,Adobe Scan: PDF & Doc Scanner,Adobe Inc.,ADBE
+2026-12-16,topgrossingapplications,6000,Business,33,1386412985,WhatsApp Business,WhatsApp Inc.,META
+2026-12-16,topgrossingapplications,6000,Business,82,399922064,eFax® Plus-Pro-Protect,Consensus Cloud Solutions LLC,CCSI

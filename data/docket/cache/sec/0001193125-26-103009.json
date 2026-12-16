@@ -1,0 +1,49 @@
+{
+ "date": "2026-03-12",
+ "items": [
+  "2.02",
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1856031/000119312526103009/seat-20260312.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526103009/seat-ex99_1.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "EX-99.1 2 seat-ex99_1.htm EX-99.1 EX-99.1 Exhibit 99.1 Vivid Seats Reports Fourth Quarter and Full Year 2025 Results Provides Q1 Guidance and Reaffirms 2026 Outlook Driven by Leading Value Proposition and Efficiency Initiatives CHICAGO, IL \u2013 March 12, 2026 \u2013 Vivid Seats Inc.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Private Securities Litigation Reform Act of 1995.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "(4) Relates to external legal costs, settlement costs, and insurance recoveries, none of which are considered indicative of our core operating performance.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "(12) Relates to severance-related payments made to terminated employees as a result of a reduction in employee headcount and the departure of certain members of our leadership team, which are not considered indicative of our core operating performance.",
+     "tags": [
+      "cause"
+     ]
+    }
+   ]
+  }
+ ]
+}

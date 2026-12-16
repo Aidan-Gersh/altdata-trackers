@@ -1,0 +1,45 @@
+{
+ "date": "2026-06-01",
+ "items": [
+  "2.01",
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1108109/000119312526251540/cyh-20260601.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108109/000119312526251540/cyh-ex99_1.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "Pro forma financial information illustrates only the isolated and objectively measurable (based on historically determined amounts) effects of a particular transaction, and excludes effects based on judgmental estimates of how historical management practices and operating decisions may or may not have changed as a result of the transaction.",
+     "tags": [
+      "cause"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "EX-99.2",
+   "desc": "EX-99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108109/000119312526251540/cyh-ex99_2.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "The Company\u2019s subsidiaries own or lease 60 affiliated hospitals with more than 8,000 beds and operate more than 800 sites of care, including physician practices, urgent care centers, freestanding emergency departments, occupational medicine clinics, imaging centers, cancer centers and ambulatory surgery centers.",
+     "tags": [
+      "plan"
+     ]
+    }
+   ]
+  }
+ ]
+}

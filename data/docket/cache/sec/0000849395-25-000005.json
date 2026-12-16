@@ -1,0 +1,24 @@
+{
+ "date": "2025-09-09",
+ "items": [
+  "5.02",
+  "7.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/849395/000084939525000005/crh-20250909.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/849395/000084939525000005/nmdappointment-form8xkxex9.htm",
+   "cleansing": false,
+   "sentences": []
+  }
+ ]
+}

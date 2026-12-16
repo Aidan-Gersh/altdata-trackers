@@ -1,0 +1,128 @@
+# =============================================================================
+# buzz.yaml: what the social product buzz tracker (buzz_watch.py) follows.
+# =============================================================================
+# Plain English: every Monday GitHub's free computers count how often each brand below is
+# talked about on Reddit last week, in the subreddits where its CUSTOMERS hang out, and
+# compare it with its rivals in the same places. Same subreddits for every brand in a group,
+# so the comparison is fair ("share of voice": brand mentions / all brands' mentions).
+# It also scores the tone of each mention (love / bought / switched to vs. cancel / returned /
+# switched from) and, if the free YOUTUBE_API_KEY secret is set, counts new videos about each
+# brand (short-video buzz; TikTok has no free data feed, see BUZZ.md).
+#
+# To add a group: copy a block. "aliases" are the words that count as a mention (whole words,
+# any capitals). Pick aliases that can't mean something else ("on running", not "on").
+# "comments: true" also counts comments (more data, slower; the archive answers in one
+# request per subreddit per alias, so keep it to groups with a few subreddits).
+# =============================================================================
+
+backfill_weeks: 16          # first run rebuilds this many weeks of history (posts; comments too if on)
+min_mentions: 8             # ignore moves in brands with fewer weekly mentions than this (noise)
+
+tone:
+  positive: [love, loving, obsessed, favorite, favourite, "switched to", "switching to", bought, "worth it",
+             best, amazing, recommend, "can't live without", repurchase, restock, "game changer"]
+  negative: [cancel, cancelled, canceled, returned, refund, broke, broken, worst, "switched from",
+             "switching from", "never again", overpriced, "price increase", "too expensive", recall,
+             "out of stock", "can't find", discontinued, defective, leak, leaking, failed, failure,
+             "customer service", disappointed, "went downhill", shrinkflation]
+
+groups:
+  - name: Insulin pumps
+    thesis: PODD
+    comments: true
+    subreddits: [diabetes_t1, Type1Diabetes, diabetes, Omnipod, Dexcom]
+    brands:
+      - {brand: Omnipod, ticker: PODD, aliases: [omnipod, "omni pod", insulet]}
+      - {brand: Tandem, ticker: TNDM, aliases: [tandem, "t:slim", tslim, "t slim", mobi]}
+      - {brand: Medtronic MiniMed, ticker: MDT, aliases: [medtronic, minimed, 780g, simplera]}
+      - {brand: Beta Bionics iLet, ticker: BBNX, aliases: [ilet, "beta bionics"]}
+      - {brand: Sequel twiist, ticker: "SEQUEL (private)", aliases: [twiist]}
+
+  - name: Coconut water and hydration
+    thesis: COCO
+    comments: true
+    subreddits: [Costco, traderjoes, nutrition, EatCheapAndHealthy, running, xxfitness, Sober]
+    brands:
+      - {brand: Vita Coco, ticker: COCO, aliases: ["vita coco", vitacoco]}
+      - {brand: Harmless Harvest, ticker: "HARMLESS (private)", aliases: ["harmless harvest"]}
+      - {brand: Zico, ticker: "ZICO (private)", aliases: [zico]}
+      - {brand: Liquid I.V., ticker: "UL (Unilever)", aliases: ["liquid iv", "liquid i.v", liquidiv]}
+      - {brand: LMNT, ticker: "LMNT (private)", aliases: [lmnt]}
+      - {brand: BodyArmor, ticker: KO, aliases: [bodyarmor, "body armor"]}
+      - {brand: Gatorade, ticker: PEP, aliases: [gatorade]}
+      - {brand: Electrolit, ticker: "ELECTROLIT (private)", aliases: [electrolit]}
+
+  - name: Drive-thru coffee
+    thesis: BROS
+    comments: false
+    subreddits: [Coffee, starbucks, starbucksbaristas, DutchBros, fastfood, dunkindonuts]
+    brands:
+      - {brand: Dutch Bros, ticker: BROS, aliases: ["dutch bros", dutchbros, "dutch brothers"]}
+      - {brand: Starbucks, ticker: SBUX, aliases: [starbucks, sbux]}
+      - {brand: Dunkin, ticker: "DUNKIN (private)", aliases: [dunkin, "dunkin'"]}
+      - {brand: 7 Brew, ticker: "7BREW (private)", aliases: ["7 brew", 7brew, "seven brew"]}
+      - {brand: Scooter's, ticker: "SCOOTERS (private)", aliases: ["scooter's coffee", "scooters coffee"]}
+
+  - name: Running shoes
+    thesis: ONON
+    comments: false
+    subreddits: [running, RunningShoeGeeks, AdvancedRunning, trailrunning, Sneakers]
+    brands:
+      - {brand: On, ticker: ONON, aliases: ["on running", "on cloud", cloudmonster, cloudsurfer, cloudflyer, cloudboom, cloudeclipse, cloudrunner, "on clouds"]}
+      - {brand: Hoka, ticker: DECK, aliases: [hoka, hokas, "clifton", "bondi", "mach 6", "mach x"]}
+      - {brand: Nike, ticker: NKE, aliases: [nike, pegasus, vaporfly, alphafly, vomero]}
+      - {brand: Brooks, ticker: BRK.B, aliases: [brooks, ghost 17, glycerin, adrenaline gts]}
+      - {brand: ASICS, ticker: 7936.T, aliases: [asics, novablast, "gel-kayano", kayano, superblast, nimbus]}
+      - {brand: New Balance, ticker: "NEWBALANCE (private)", aliases: ["new balance", "rebel v4", "fuelcell"]}
+      - {brand: Saucony, ticker: WWW, aliases: [saucony, endorphin, kinvara]}
+      - {brand: Adidas, ticker: ADS.DE, aliases: [adidas, adizero, boston 13, "evo sl"]}
+
+  - name: Western wear
+    thesis: BOOT
+    comments: true
+    subreddits: [BuyItForLife, goodyearwelt, Boots, cowboys, Rodeo, femalefashionadvice]
+    brands:
+      - {brand: Boot Barn, ticker: BOOT, aliases: ["boot barn", bootbarn, "cody james"]}
+      - {brand: Tecovas, ticker: "TECOVAS (private)", aliases: [tecovas]}
+      - {brand: Ariat, ticker: "ARIAT (private)", aliases: [ariat]}
+      - {brand: Lucchese, ticker: "LUCCHESE (private)", aliases: [lucchese]}
+      - {brand: Cavender's, ticker: "CAVENDERS (private)", aliases: ["cavender's", cavenders]}
+      - {brand: Justin Boots, ticker: BRK.B, aliases: ["justin boots", "justin boot"]}
+
+  - name: Vacation rentals
+    thesis: ABNB
+    comments: false
+    subreddits: [AirBnB, airbnb_hosts, travel, VRBO, TravelHacks]
+    brands:
+      - {brand: Airbnb, ticker: ABNB, aliases: [airbnb, "air bnb"]}
+      - {brand: Vrbo, ticker: EXPE, aliases: [vrbo]}
+      - {brand: Booking.com, ticker: BKNG, aliases: ["booking.com", "booking dot com"]}
+      - {brand: Expedia, ticker: EXPE, aliases: [expedia]}
+      - {brand: Marriott Homes, ticker: MAR, aliases: ["homes & villas", "homes and villas"]}
+
+  - name: Dating apps
+    thesis: MTCH
+    comments: false
+    subreddits: [OnlineDating, Tinder, hingeapp, Bumble, dating_advice]
+    brands:
+      - {brand: Tinder, ticker: MTCH, aliases: [tinder]}
+      - {brand: Hinge, ticker: MTCH, aliases: [hinge]}
+      - {brand: Bumble, ticker: BMBL, aliases: [bumble]}
+      - {brand: Raya, ticker: "RAYA (private)", aliases: [raya]}
+      - {brand: Feeld, ticker: "FEELD (private)", aliases: [feeld]}
+      - {brand: Grindr, ticker: GRND, aliases: [grindr]}
+
+  - name: Fast casual bowls
+    thesis: CAVA
+    comments: false
+    subreddits: [fastfood, Cava, sweetgreen, Chipotle, MealPrepSunday]
+    brands:
+      - {brand: CAVA, ticker: CAVA, aliases: [cava]}
+      - {brand: Sweetgreen, ticker: SG, aliases: [sweetgreen]}
+      - {brand: Chipotle, ticker: CMG, aliases: [chipotle]}
+
+# Optional short-video buzz. Needs the free YOUTUBE_API_KEY secret (see BUZZ.md for the
+# 3-minute setup). Each brand costs ~101 of the 10,000 free daily units, once a week.
+youtube:
+  enabled: true
+  region: US

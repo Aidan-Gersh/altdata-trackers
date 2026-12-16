@@ -1,0 +1,82 @@
+# jets.yaml: what the corporate jet tracker (jets_watch.py) follows. Guide: JETS.md.
+#
+# Plain English: every day adsb.lol (a free, open, volunteer-run flight tracking network) posts
+# the full-day path of every plane its receivers heard. Each plane's file carries its official
+# owner name (from the FAA registry). The tracker keeps ONLY planes registered to a company on
+# the list below, works out where each one took off and landed, and flags landings near ANOTHER
+# company's headquarters: the classic "the CEO's jet keeps flying to Omaha" M&A tell.
+#
+# Privacy rules built in (do not turn these off):
+#   - only aircraft whose registered owner is a company on this list (never private individuals)
+#   - aircraft on the FAA's "Limiting Aircraft Data Displayed" list (LADD) are skipped
+#   - aircraft using a temporary privacy address (PIA) are skipped
+#   - aircraft owned through a bank trustee or leasing company are skipped (owner can't be known)
+
+# Which companies' jets to follow. "sp500" = every S&P 500 company (list + HQ city downloaded
+# free each run). Add others (your watchlist names, rivals, likely buyers) under extra_companies.
+universe: sp500
+
+# Industries skipped: airlines, air freight, and plane makers own big fleets that fly for work
+# (test flights, deliveries), so their trips say nothing about deals.
+skip_sub_industries:
+  - Passenger Airlines
+  - Air Freight & Logistics
+  - Aerospace & Defense
+
+# A company with more matched aircraft than this is treated as an operator (e.g. Quest
+# Diagnostics' fleet of specimen-courier planes), not a flight department, and left out of the
+# "deal trip" table (it still shows in the fleet list).
+max_fleet: 8
+
+# Aircraft types skipped (ICAO type code starts with these): airliners and freighters (Amazon
+# Air's 767s are registered to Amazon) and small piston trainers (employee flying clubs).
+skip_types: [B7, A3, A2, MD1, DC1, B37, B38, B39, B3X, E17, E19, E75, E29, CRJ, AT4, AT7, DH8,
+             C130, C15, C17, C18, P28, PA2, SR2, DA4, BE35, BE36, M20]
+
+# Extra companies (not in the S&P 500) whose jets to follow and whose HQ counts as a destination.
+#   owner_names: exact FAA owner names, or the start of them (UPPER CASE is fine either way)
+#   hq: city + state (US) or lat/lon for anywhere else
+#   cik: SEC number (optional): lets the tracker also find jets registered at the HQ street address
+extra_companies:
+  - {ticker: PODD, name: Insulet, cik: 1145197, owner_names: ["INSULET CORP", "INSULET CORPORATION"], hq: {city: Acton, state: MA}}
+  - {ticker: COCO, name: Vita Coco, cik: 1482981, owner_names: ["VITA COCO", "THE VITA COCO COMPANY"], hq: {city: New York, state: NY}}
+  - {ticker: 207940.KS, name: Samsung Biologics, owner_names: ["SAMSUNG BIOLOGICS"], hq: {lat: 37.389, lon: 126.636}}
+  - {ticker: TNDM, name: Tandem Diabetes Care, cik: 1438133, owner_names: ["TANDEM DIABETES"], hq: {city: San Diego, state: CA}}
+  - {ticker: BRK.B, name: NetJets / Berkshire Hathaway, owner_names: [], hq: {city: Omaha, state: NE}}
+
+# Other owner names that belong to an S&P 500 company (flight departments often use their own
+# LLC). Key = ticker. Upper case. Add more as you spot them in data/jets/owners_seen.csv.
+aliases:
+  WMT: ["WAL-MART STORES", "WALMART INC", "WAL-MART"]
+  KO: ["COCA-COLA COMPANY", "THE COCA-COLA COMPANY"]
+  JNJ: ["JOHNSON & JOHNSON"]
+  PG: ["PROCTER & GAMBLE"]
+  XOM: ["EXXON MOBIL"]
+  CVX: ["CHEVRON U S A", "CHEVRON USA"]
+  GOOGL: ["GOOGLE LLC", "ALPHABET"]
+  META: ["META PLATFORMS", "FACEBOOK"]
+  AMZN: ["AMAZON.COM SERVICES", "AMAZON COM SERVICES"]
+
+# Owner names containing any of these are never matched (trustees, lessors, fractional owners:
+# the real user is hidden or is a private person).
+# Banks show up as owners mostly as lenders/trustees for other people's jets ("BANK OF AMERICA NA",
+# "WELLS FARGO EQUIPMENT FINANCE"), and "C/O" marks a jet co-owned with others.
+skip_owner_words: [TRUSTEE, " TRUST ", "TRUST CO", "BANK OF UTAH", "WILMINGTON", "LEASING",
+                   "LEASE", "FRACTIONAL", "NETJETS", "FLEXJET", "CAPITAL ONE", "FINANCIAL SERVICES",
+                   " BANK NA ", " BANK N A ", " AMERICA NA ", "EQUIPMENT FINANCE", " C/O ", " PTY ",
+                   "FLYING CLUB"]
+
+# Registration endings of shared fractional fleets (NetJets = ...QS, Flexjet = ...FX): whoever
+# owns a share, the plane flies for many owners, so it says nothing about one company.
+skip_reg_suffixes: [QS, FX]
+
+# A landing counts as "near" a headquarters when the airport is within this many miles of the HQ city.
+radius_miles: 15
+# A landing near this many HQs or fewer is "specific" (a real lead); near more = a busy business
+# hub like Teterboro/New York, shown separately because it could be any of dozens of companies.
+specific_max_hqs: 3
+
+# Report window and how many daily files to fetch per run (the scheduled run catches up on
+# any days it missed, up to this many; the manual "Run workflow" button can ask for more).
+report_days: 30
+max_days_per_run: 4

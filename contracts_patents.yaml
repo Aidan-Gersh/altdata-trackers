@@ -1,0 +1,24 @@
+# GOVERNMENT CONTRACTS AND PATENTS settings (used by contracts_patents_watch.py, every Monday).
+# Every company in watchlist.yaml is checked automatically, using the company's short SEC name
+# (e.g. "Insulet") for both searches. You only edit this file to ADD companies or FIX names.
+
+# Extra US-listed tickers to check every week (on top of watchlist.yaml), e.g. [PLTR, KTOS, BAH]
+extra_tickers: []
+
+# Per-company names.
+#   recipient: the name as the GOVERNMENT writes it on contracts (any recipient whose name
+#              contains this text matches). Check it at https://www.usaspending.gov/search
+#              (Recipient filter). Use false to skip contracts for that company.
+#   applicant: the company name on its patents (first applicant). Use false to skip patents.
+companies:
+  PODD:
+    recipient: INSULET
+    applicant: Insulet
+  COCO:
+    recipient: false          # sells coconut water, not to the government
+    applicant: Vita Coco
+  207940.KS:                  # Samsung Biologics (not an SEC filer, so names must be given)
+    recipient: SAMSUNG BIOLOGICS
+    applicant: Samsung Biologics
+
+# One-off: Actions tab > Contracts and patents > Run workflow, and type tickers (e.g. PLTR,KTOS).

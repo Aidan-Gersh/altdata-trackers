@@ -1,0 +1,16 @@
+# =============================================================================
+# comment_letters.yaml: settings for the weekly SEC comment letter tracker (comment_letters.py).
+# =============================================================================
+# You don't HAVE to edit this. Your watchlist.yaml companies are always included.
+# Same format rules as watchlist.yaml: 2 spaces of indentation, never Tab; "#" = note.
+
+lookback_days: 365          # the "most-questioned companies" table covers this many days
+new_days: 10                # a letter counts as "new this week" if published in the last N days
+max_reads: 300              # read at most this many NEW letters per run (each is read once, ever)
+first_run_reads: 2500      # the very first run reads the whole past year (about an hour, once)
+min_public_float_musd: 50   # skip companies smaller than this ($ millions held by outsiders); blank size = kept
+top_n: 25                   # rows per table
+
+# Extra tickers to always list in "Your watchlist" (on top of watchlist.yaml)
+extra_tickers: []
+#  - CPRT

@@ -1,0 +1,37 @@
+run_date,step,status,note
+2026-12-15,universe,OK,"175 of your names: AA, ABTC, ABX, ACDC, ACHR, ACMR, ACP, ADBE, ADNT, AGXI, ALB, ALHC, ALKT, AMPX, AMRC, APLD, ARDX, ARKO, ASIX, ASND, ATEC, AUGO, AVTR, BALY, BFH, BH, BHVN, BKV, BLBD, BN, BORR, BROS, BULL, BUR, CAI, CALX, CAT, CBIO, CENX, CLF, CLS, CMI, COCO, COLL, CORZ, COUR, CRC, CRCL, CRDO, CRL, "
+2026-12-15,download,OK,2.31 GB in 14s
+2026-12-15,index,OK,"228,411 usable calls, 6,596 companies, latest 2026-12-18"
+2026-12-15,not in source,NOTE,"ACP, AGXI, DDS, FIZZ, FRHC, GAIIX, IESC, LKFN, PBT, THO, TXO, VVVV, XRPN"
+2026-12-15,to score,OK,"2,039 calls (93 from the last 8 days)"
+2026-12-15,scoring,OK,"1,656 scored, 383 stubs/no Q&A skipped, 60s"
+2026-12-15,save scores,OK,"1,656 calls in scores.csv"
+2026-12-15,deep dives,OK,146 company reports
+2026-12-15,write report,OK,data/calls/LATEST.md
+2026-12-15,universe,OK,"175 of your names: AA, ABTC, ABX, ACDC, ACHR, ACMR, ACP, ADBE, ADNT, AGXI, ALB, ALHC, ALKT, AMPX, AMRC, APLD, ARDX, ARKO, ASIX, ASND, ATEC, AUGO, AVTR, BALY, BFH, BH, BHVN, BKV, BLBD, BN, BORR, BROS, BULL, BUR, CAI, CALX, CAT, CBIO, CENX, CLF, CLS, CMI, COCO, COLL, CORZ, COUR, CRC, CRCL, CRDO, CRL, "
+2026-12-15,download,OK,2.31 GB in 15s
+2026-12-15,index,OK,"228,411 usable calls, 6,596 companies, latest 2026-12-18"
+2026-12-15,not in source,NOTE,"ACP, AGXI, DDS, FIZZ, FRHC, GAIIX, IESC, LKFN, PBT, THO, TXO, VVVV, XRPN"
+2026-12-15,to score,OK,449 calls (93 from the last 8 days)
+2026-12-15,scoring,OK,"66 scored, 383 stubs/no Q&A skipped, 5s"
+2026-12-15,save scores,OK,"1,656 calls in scores.csv"
+2026-12-15,deep dives,OK,31 company reports
+2026-12-15,write report,OK,data/calls/LATEST.md
+2026-12-15,universe,OK,"175 of your names: AA, ABTC, ABX, ACDC, ACHR, ACMR, ACP, ADBE, ADNT, AGXI, ALB, ALHC, ALKT, AMPX, AMRC, APLD, ARDX, ARKO, ASIX, ASND, ATEC, AUGO, AVTR, BALY, BFH, BH, BHVN, BKV, BLBD, BN, BORR, BROS, BULL, BUR, CAI, CALX, CAT, CBIO, CENX, CLF, CLS, CMI, COCO, COLL, CORZ, COUR, CRC, CRCL, CRDO, CRL, "
+2026-12-15,download,OK,2.31 GB in 15s
+2026-12-15,index,OK,"228,411 usable calls, 6,596 companies, latest 2026-12-18"
+2026-12-15,not in source,NOTE,"ACP, AGXI, DDS, FIZZ, FRHC, GAIIX, IESC, LKFN, PBT, THO, TXO, VVVV, XRPN"
+2026-12-15,to score,OK,449 calls (93 from the last 8 days)
+2026-12-15,scoring,OK,"66 scored, 383 stubs/no Q&A skipped, 6s"
+2026-12-15,save scores,OK,"1,656 calls in scores.csv"
+2026-12-15,deep dives,OK,31 company reports
+2026-12-15,write report,OK,data/calls/LATEST.md
+2026-12-15,universe,OK,"175 of your names: AA, ABTC, ABX, ACDC, ACHR, ACMR, ACP, ADBE, ADNT, AGXI, ALB, ALHC, ALKT, AMPX, AMRC, APLD, ARDX, ARKO, ASIX, ASND, ATEC, AUGO, AVTR, BALY, BFH, BH, BHVN, BKV, BLBD, BN, BORR, BROS, BULL, BUR, CAI, CALX, CAT, CBIO, CENX, CLF, CLS, CMI, COCO, COLL, CORZ, COUR, CRC, CRCL, CRDO, CRL, "
+2026-12-15,download,OK,2.31 GB in 29s
+2026-12-15,index,OK,"228,411 usable calls, 6,596 companies, latest 2026-12-18"
+2026-12-15,not in source,NOTE,"ACP, AGXI, DDS, FIZZ, FRHC, GAIIX, IESC, LKFN, PBT, THO, TXO, VVVV, XRPN"
+2026-12-15,to score,OK,449 calls (93 from the last 8 days)
+2026-12-15,scoring,OK,"66 scored, 383 stubs/no Q&A skipped, 6s"
+2026-12-15,save scores,OK,"1,656 calls in scores.csv"
+2026-12-15,deep dives,OK,31 company reports
+2026-12-15,write report,OK,data/calls/LATEST.md

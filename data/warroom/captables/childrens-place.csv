@@ -1,0 +1,8 @@
+tranche,amount,seniority,rank,maturity,price,cum_debt,turns,amount_concept,fair_value,capacity,rate
+"DIP loan (new money, from the 8-K)",166000000.0,DIP (super-priority),0,,,166000000.0,,,,,
+First Mithaq Term Loan,18400000.0,1st lien / secured,2,,,184400000.0,,LineOfCredit,12100000.0,,
+Canadian Credit Facility,,1st lien / secured,2,,,184400000.0,,,,25000000.0,
+SLR Term Loan,,1st lien / secured,2,,,184400000.0,,,,100000000.0,10.1
+Second Mithaq Term Loan,,1st lien / secured,2,,,184400000.0,,,,90000000.0,7.6
+Mithaq Credit Facility,,1st lien / secured,2,,,184400000.0,,,,40000000.0,12.6
+Standby And Documentary Letters Of Credit,,Other debt,4,,,184400000.0,,,,30000000.0,

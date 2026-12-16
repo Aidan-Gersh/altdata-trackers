@@ -1,0 +1,108 @@
+{
+ "date": "2026-11-24",
+ "items": [
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1108109/000119312526473339/d76571d8k.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108109/000119312526473339/d76571dex991.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "EX-99.1 2 d76571dex991.htm EX-99.1 EX-99.1 Exhibit 99.1 COMMUNITY HEALTH SYSTEMS ANNOUNCES EARLY TENDER RESULTS TO PREVIOUSLY ANNOUNCED EXCHANGE OFFER AND CONSENT SOLICITATION FRANKLIN, Tenn., November 24, 2026 \u2013 Community Health Systems, Inc.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "(the \u201cIssuer\u201d), to exchange (the \u201cExchange Offer\u201d) any and all of its $1,244,476,000 aggregate principal amount of outstanding 6.875% Junior-Priority Secured Notes due 2029 (the \u201cOld Notes\u201d) for new 10.250% Senior Secured Notes due 2035 (the \u201cNew Notes\u201d), and of the related solicitation of consents (\u201cConsents\u201d and such solicitation, the \u201cConsent Solicitation\u201d) from eligible holders of the Old Notes to adopt certain proposed amendments (the \u201cProposed Amendments\u201d) to the indenture governing the Old Notes.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Issuer was advised by the exchange agent for the Exchange Offer that, as of the Early Tender Deadline, a total of $1,214,977,000 aggregate principal amount of outstanding Old Notes, representing approximately 97.63% of the outstanding Old Notes, were validly tendered (and not validly withdrawn) in the Exchange Offer, and the related Consents were validly delivered (and not validly revoked) in the Consent Solicitation.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "As of the Early Tender Deadline, the condition that certain institutional investors that are holders of the Old Notes (the \u201cSupporting Holders\u201d) validly tender (and not validly withdraw) $643,667,000 aggregate principal amount of the Old Notes held by them (representing approximately 52% of the aggregate principal amount of the Old Notes) had been satisfied.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "The Exchange Offer and the Consent Solicitation remain subject to the other conditions set forth in the offering memorandum and consent solicitation statement, dated November 9, 2026 (as amended or supplemented from time to time, the \u201cOffering Memorandum\u201d).",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Issuer reserves the right to terminate, withdraw or amend the Exchange Offer and the Consent Solicitation at any time and for any reason, as described in the Offering Memorandum.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Assuming that the other conditions to the Exchange Offer and the Consent Solicitation have been or concurrently are or will be satisfied or waived, the settlement date for the Old Notes validly tendered (and not validly withdrawn) in the Exchange Offer at or prior to the Expiration Date and accepted by the Issuer is expected to be December 14, 2026 (the \u201cSettlement Date\u201d).",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Such New Notes will be issued in a private exchange offer with the Supporting Holders and will form a single series with, and have terms identical to, the New Notes issued in the Exchange Offer.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "The complete terms and conditions of the Exchange Offer and the Consent Solicitation are set forth in the Offering Memorandum.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Copies of the Offering Memorandum may be obtained from Global Bondholder Services Corporation, the exchange agent and information agent for the Exchange Offer and the Consent Solicitation, at (833) 789-0200 (toll free) or (212) 222-0810 (collect).",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "This press release is neither an offer to sell nor a solicitation of an offer to buy any New Notes and is neither an offer to purchase nor a solicitation of an offer to sell any Old Notes or 2030 Junior-Priority Secured Notes and is not a solicitation of consents with respect to the Old Notes.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Exchange Offer and the Consent Solicitation are being made only by, and pursuant to, the terms set forth in the Offering Memorandum.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Exchange Offer and the Consent Solicitation are not being made to persons in any jurisdiction in which the making or acceptance thereof would not be in compliance with the securities, blue sky or other laws of such jurisdiction.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "CYH Announces Early Tender Results To Previously Announced Exchange Offer and Consent Solicitation Page 3 November 24, 2026 Investor Contacts: Kevin J.",
+     "tags": [
+      "vote"
+     ]
+    }
+   ]
+  }
+ ]
+}

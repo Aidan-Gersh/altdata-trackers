@@ -1,0 +1,200 @@
+{
+ "events": [
+  {
+   "date": "2026-12-11",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526494647/seat-20261208.htm"
+  },
+  {
+   "date": "2026-11-19",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1856031/000114036126044808/ef20085996_8-k.htm"
+  },
+  {
+   "date": "2026-11-19",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1856031/000114036126044808/ef20085996_8-k.htm"
+  },
+  {
+   "date": "2026-10-23",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526430446/seat-20261020.htm"
+  },
+  {
+   "date": "2026-10-16",
+   "what": "Stock delisted from the exchange (Form 25)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1856031/000135445726000993/xslF25X02/primary_doc.xml"
+  },
+  {
+   "date": "2026-01-20",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526016594/seat-20260114.htm"
+  },
+  {
+   "date": "2025-12-30",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1856031/000119312525337122/seat-20251219.htm"
+  },
+  {
+   "date": "2025-12-30",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1856031/000119312525337122/seat-20251219.htm"
+  },
+  {
+   "date": "2025-11-07",
+   "what": "Someone filed a 13D (5%+ stake with intent)",
+   "weight": 2,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1856031/000119312525272549/xslSCHEDULE_13D_X01/primary_doc.xml"
+  },
+  {
+   "date": "2025-11-06",
+   "what": "Material contract terminated (8-K item 1.02)",
+   "weight": 2,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1856031/000119312525267994/seat-20251031.htm"
+  },
+  {
+   "date": "2025-11-06",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1856031/000119312525267994/seat-20251031.htm"
+  }
+ ],
+ "profile": {
+  "name": "Vivid Seats Inc.",
+  "sic": "Services-Miscellaneous Amusement & Recreation",
+  "tickers": [
+   "SEAT"
+  ],
+  "exchanges": [
+   "Nasdaq"
+  ],
+  "state": "DE",
+  "fiscal_year_end": "1231"
+ },
+ "periodic": {
+  "form": "10-Q",
+  "filed": "2026-11-09",
+  "accession": "0001193125-26-452578",
+  "doc": "seat-20260930.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312526452578/seat-20260930.htm",
+  "period": "2026-09-30"
+ },
+ "totals": {
+  "revenue": 443916000,
+  "revenue_end": "2026-09-30",
+  "da": 48638000,
+  "da_end": "2026-09-30",
+  "interest": 24837000,
+  "interest_end": "2026-09-30",
+  "cfo": -70248000,
+  "cfo_end": "2026-09-30",
+  "capex": 146000,
+  "capex_end": "2026-09-30",
+  "net_income": 806054000,
+  "net_income_end": "2025-12-31",
+  "impair_all": 402574000,
+  "impair_all_end": "2026-09-30",
+  "impair_gw": 660700000,
+  "impair_gw_end": "2025-12-31",
+  "impair_int": 0,
+  "impair_int_end": "2025-12-31",
+  "cash": 44764000,
+  "cash_end": "2026-09-30",
+  "debt": 381046000,
+  "debt_end": "2026-09-30",
+  "debt_nc": 14655000,
+  "debt_nc_end": "2026-09-30",
+  "debt_c": 16452000,
+  "debt_c_end": "2025-12-31",
+  "liabilities": 689106000,
+  "liabilities_end": "2026-09-30",
+  "assets": 570672000,
+  "assets_end": "2026-09-30",
+  "equity": -118434000,
+  "equity_end": "2026-09-30",
+  "shares": 11458476,
+  "fcf": -70394000
+ },
+ "tranches": [
+  {
+   "tranche": "Two Thousand Twenty Six Revolving Facility",
+   "member": "seat:TwoThousandTwentySixRevolvingFacilityMember",
+   "amount": 60000000.0,
+   "amount_concept": "LineOfCredit",
+   "maturity": "August 3, 2029",
+   "rate": 2.75,
+   "eff_rate": 0.0375,
+   "seniority": "Revolver / ABL",
+   "rank": 1
+  },
+  {
+   "tranche": "Two Thousand Twenty Two Five Lien Loan",
+   "member": "seat:MoodyInvestorsServiceIncMember / seat:TwoThousandTwentyTwoFiveLienLoanMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "face_issued": 385000000.0,
+   "eff_rate": 0.063,
+   "fair_value": 205200000.0,
+   "seniority": "Other debt",
+   "rank": 4
+  }
+ ],
+ "bs_date": "2026-09-30",
+ "diag": {
+  "GainsLossesOnExtinguishmentOfDebt | RelatedPartyTransactionsByRelatedPartyAxis": 4,
+  "PaymentsForProceedsFromDepositOnLoan | DebtInstrumentAxis": 4,
+  "CurrentMaturitiesOfLongTermDebtNet | (no axis)": 2,
+  "LongTermDebt | (no axis)": 2,
+  "LongTermDebtAndCapitalLeaseObligations | (no axis)": 2,
+  "GainsLossesOnExtinguishmentOfDebt | (no axis)": 2,
+  "Write-OffOfSponsorshipLoan | (no axis)": 2,
+  "ProceedsFromFebruary2025FirstLienLoan | (no axis)": 2,
+  "DeferredFinancingCostsAndOtherDebt-RelatedExpensesRecordedInAccruedExpensesAndOtherCurrentLiabilities | (no axis)": 2,
+  "LineOfCredit | ExtinguishmentOfDebtAxis": 2,
+  "DebtInstrumentInterestRateEffectivePercentage | ExtinguishmentOfDebtAxis + LongtermDebtTypeAxis": 2,
+  "DebtInstrumentFeeExpense | ExtinguishmentOfDebtAxis": 2,
+  "DebtInstrumentLossesInLoanExtinguishment | ExtinguishmentOfDebtAxis": 2,
+  "DebtInstrumentThird-PartyFeesIncurredInRelationToTheFirstLienLoanIssuance | ExtinguishmentOfDebtAxis": 2,
+  "LineOfCredit | CreditFacilityAxis + RangeAxis": 2,
+  "DebtInstrumentThird-PartyFeesIncurredInRelationToTheFirstLienLoanIssuance | LongtermDebtTypeAxis": 2,
+  "LineOfCredit | CreditFacilityAxis": 2,
+  "LossOnWriteOffOfLoan | EquityMethodInvestmentNonconsolidatedInvesteeAxis": 2,
+  "LineOfCredit | CreditFacilityAxis + ExtinguishmentOfDebtAxis": 1,
+  "OutstandingBorrowings | CreditFacilityAxis": 1,
+  "DebtInstrumentInterestRateEffectivePercentage | ExtinguishmentOfDebtAxis + LongtermDebtTypeAxis + VariableRateAxis": 1,
+  "DebtInstrumentAnnualPrincipalPayment | ExtinguishmentOfDebtAxis": 1,
+  "DebtInstrumentInterestRateEffectivePercentage | LongtermDebtTypeAxis + VariableRateAxis": 1,
+  "DebtInstrumentFairValue | ExtinguishmentOfDebtAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentFaceAmount | ExtinguishmentOfDebtAxis + LongtermDebtTypeAxis": 1,
+  "LineOfCredit | CreditFacilityAxis + FinancialSupportToNonconsolidatedLegalEntityAxis": 1,
+  "DebtInstrumentInterestRateEffectivePercentage | CreditFacilityAxis": 1,
+  "DebtInstrumentInterestRateStatedPercentage | CreditFacilityAxis": 1,
+  "LineOfCreditFacilityCommitmentFeePercentage | CreditFacilityAxis": 1,
+  "DebtInstrumentFeeExpense | CreditFacilityAxis": 1,
+  "DebtInstrumentThird-PartyFeesIncurredInRelationToTheFirstLienLoanIssuance | CreditFacilityAxis": 1,
+  "LoansPayable | EquityMethodInvestmentNonconsolidatedInvesteeAxis": 1,
+  "DisbursedSponsorshipLoan | EquityMethodInvestmentNonconsolidatedInvesteeAxis": 1
+ },
+ "captable_source": "XBRL tags",
+ "parser": 5
+}

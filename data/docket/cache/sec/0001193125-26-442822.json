@@ -1,0 +1,175 @@
+{
+ "date": "2026-11-02",
+ "items": [
+  "7.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1503802/000119312526442822/d87273d8k.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526442822/d87273dex991.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "(Nasdaq: KPTI) (\u201cKaryopharm\u201d or the \u201cCompany\u201d), a commercial-stage pharmaceutical company pioneering novel cancer therapies, announced today it has entered into a Restructuring Support Agreement with its existing lenders and noteholders and other key stakeholders, which provides for a merger between Ayrmid Ltd.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "(\u201cAyrmid\u201d) and a reorganized Karyopharm (the \u201cTransaction\u201d).",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "To implement the Transaction, Karyopharm has filed voluntary petitions under Chapter 11 of the U.S.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Bankruptcy Code in the United States Bankruptcy Court for the Southern District of Texas.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Company anticipates completing the Transaction through a Chapter 11 plan, and the Company will seek Court approval of bidding procedures, which will allow other parties to submit competing proposals and bids for the Company\u2019s assets.",
+     "tags": [
+      "fight",
+      "sale",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Transaction is expected to close in the first quarter of 2027, subject to the conditions described in the Chapter 11 plan.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Subject to the successful completion of the transaction, we look forward to working with the Karyopharm team to realize that potential and continue delivering important therapies to patients in need.\u201d In connection with this process, Karyopharm has secured commitments for up to $55 million in debtor-in-possession (\u201cDIP\u201d) financing from its existing secured lenders.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "Once approved by the Court, this DIP financing, combined with cash generated from the Company\u2019s ongoing operations, is expected to support the go-forward business during the Chapter 11 process and to meet its financial obligations arising subsequent to the filing date.",
+     "tags": [
+      "dip",
+      "distress"
+     ]
+    },
+    {
+     "s": "An ad hoc group of term lenders and noteholders is advised in this matter by Latham & Watkins LLP and Haynes and Boone LLP as legal counsel and Houlihan Lokey Capital, Inc. as investment banker and financial advisor.",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "These risks and uncertainties include, but are not limited to: (i) risks related to the consummation of the transactions contemplated by the Restructuring Support Agreement;",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "(ii) potential adverse effects of the Cases on the Company\u2019s liquidity and results of operations;",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "(iii) the Company\u2019s ability to obtain timely approval by the Court of the motions filed in the Cases, including with respect to the DIP Facility and the bidding procedures;",
+     "tags": [
+      "dip",
+      "sale"
+     ]
+    },
+    {
+     "s": "(iv) objections to the transactions contemplated by the Restructuring Support Agreement and/or the Chapter 11 Plan of Reorganization (the \u201cPlan\u201d), the bidding procedures or other pleadings filed that could protract the Cases;",
+     "tags": [
+      "support",
+      "fight",
+      "sale",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "(vi) the Company\u2019s ability to comply with the restrictions imposed by the terms and conditions of the Company\u2019s financing arrangements, including the DIP Facility;",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "(vii) the Company\u2019s ability to maintain relationships with suppliers, vendors, collaboration and license partners, employees and other third parties and regulatory authorities as a result of the Cases;",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "(ix) the Court\u2019s rulings in the Cases, including the approval of the terms and conditions of the transactions contemplated by the Restructuring Support Agreement or the Plan, and the outcome of the Cases generally;",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "(x) the length of time that the Company will operate under Chapter 11 protection and the continued availability of operating capital during the pendency of the Cases;",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "(xi) risks associated with third party motions in the Cases, which may interfere with the Company\u2019s ability to consummate the transactions contemplated by the Restructuring Support Agreement Plan or an alternative transaction;",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "(xii) increased administrative and legal costs related to the Chapter 11 process;",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "(xiii) exposure to potential litigation, including related to the transactions contemplated by the Restructuring Support Agreement or the Plan, and inherent risks involved in a bankruptcy process;",
+     "tags": [
+      "support",
+      "fight",
+      "distress"
+     ]
+    },
+    {
+     "s": "(xiv) the occurrence of any event, change or other circumstances that could give rise to the right of any parties to the Restructuring Support Agreement to terminate the Restructuring Support Agreement;",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "(xv) the possibility that the anticipated benefits of the transactions contemplated by the Restructuring Support Agreement or the Plan are not realized when expected or at all;",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "(xvii) potential adverse reactions or changes to business or employee relationships, including those resulting from the bankruptcy proceedings of the Company or the announcement or completion of the transactions contemplated by the Restructuring Support Agreement or the Plan;",
+     "tags": [
+      "support",
+      "distress"
+     ]
+    }
+   ]
+  }
+ ]
+}

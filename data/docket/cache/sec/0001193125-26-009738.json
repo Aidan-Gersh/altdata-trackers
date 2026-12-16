@@ -1,0 +1,44 @@
+{
+ "date": "2026-01-12",
+ "items": [
+  "2.02",
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1503802/000119312526009738/kpti-20260112.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526009738/kpti-ex99_1.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "In addition, preliminary blinded aggregate safety data from the first 61 patients with a median follow-up of greater than 12 months may suggest improvements in both hematologic and non-hematologic treatment emergent adverse events as compared to the Phase 1 data evaluating selinexor 60 mg weekly in combination with standard of care ruxolitinib in JAKi-na\u00efve myelofibrosis patients, as well as historical ruxolitinib monotherapy data.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Company expects its existing liquidity, including the revenue it expects to generate from XPOVIO net product sales and its license agreements, will be sufficient to fund its planned operations into the second quarter of 2026. 2 The financial information presented in this press release may be adjusted as a result of the completion of customary annual review and audit procedures.",
+     "tags": [
+      "cause",
+      "distress"
+     ]
+    },
+    {
+     "s": "Karyopharm's ability to enroll patients in its clinical trials; unplanned cash requirements and expenditures; substantial doubt exists regarding Karyopharm's ability to continue as a going concern; development or regulatory approval of drug candidates by Karyopharm's 7 competitors for products or product candidates in which Karyopharm is currently commercializing or developing; and Karyopharm's ability to obtain, maintain and enforce patent and other intellectual property protection for any of its products or product candidates.",
+     "tags": [
+      "cause"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+ticker,step,ok,note,run_date
+SWKS,read 10-K 2026-11-10,True,"9 concentration tags, 26 named counterparties",2026-12-15
+SWKS,read 10-Q 2026-07-28,True,"8 concentration tags, 0 named counterparties",2026-12-15
+SWKS,read 10-Q 2026-05-05,True,"8 concentration tags, 0 named counterparties",2026-12-15
+SWKS,read 10-Q 2026-02-05,True,"4 concentration tags, 0 named counterparties",2026-12-15
+SWKS,read 10-K 2025-11-07,True,"9 concentration tags, 10 named counterparties",2026-12-15
+SWKS,read 10-K 2024-11-15,True,"9 concentration tags, 9 named counterparties",2026-12-15
+SWKS,"named by ""Skyworks""",True,22 companies,2026-12-15
+CELH,read 10-Q 2026-11-05,True,"32 concentration tags, 0 named counterparties",2026-12-15
+CELH,read 10-Q 2026-08-06,True,"32 concentration tags, 0 named counterparties",2026-12-15
+CELH,read 10-Q 2026-05-07,True,"22 concentration tags, 0 named counterparties",2026-12-15
+CELH,read 10-K 2026-03-02,True,"25 concentration tags, 26 named counterparties",2026-12-15
+CELH,read 10-K 2025-03-03,True,"23 concentration tags, 29 named counterparties",2026-12-15
+CELH,read 10-K 2024-02-29,True,"23 concentration tags, 21 named counterparties",2026-12-15
+CELH,"named by ""Celsius""",True,215 companies,2026-12-15
+LMT,read 10-Q 2026-10-22,True,"100 concentration tags, 0 named counterparties",2026-12-15
+LMT,read 10-Q 2026-07-23,True,"100 concentration tags, 0 named counterparties",2026-12-15
+LMT,read 10-Q 2026-04-23,True,"50 concentration tags, 0 named counterparties",2026-12-15
+LMT,read 10-K 2026-01-29,True,"76 concentration tags, 22 named counterparties",2026-12-15
+LMT,read 10-K 2025-01-28,True,"76 concentration tags, 25 named counterparties",2026-12-15
+LMT,read 10-K 2024-01-23,True,"76 concentration tags, 26 named counterparties",2026-12-15
+LMT,"named by ""Lockheed""",True,155 companies,2026-12-15
+SWKS,"named by ""Skyworks""",True,22 companies,2026-12-15
+CELH,"named by ""Celsius""",True,215 companies,2026-12-15
+LMT,"named by ""Lockheed""",True,155 companies,2026-12-15

@@ -1,0 +1,397 @@
+[
+ {
+  "step": "CMS catalog",
+  "ok": true,
+  "note": "partd_annual: 1 versions; partb_annual: 1 versions; partd_quarterly: 2 versions; partb_quarterly: 0 versions"
+ },
+ {
+  "step": "Medicare partd_annual",
+  "ok": true,
+  "note": "14536 rows (dataset 7e0b4365)"
+ },
+ {
+  "step": "Medicare partb_annual",
+  "ok": true,
+  "note": "799 rows (dataset 76a714ad)"
+ },
+ {
+  "step": "Medicare partd_quarterly",
+  "ok": true,
+  "note": "27515 rows (dataset 4ff7c618)"
+ },
+ {
+  "step": "Medicare partd_quarterly",
+  "ok": false,
+  "note": "404 Client Error: Not Found for url: https://data.cms.gov/data-api/v1/dataset/de465578-99df-4916-9564-b16a9f720dad/data?size=5000&offset=0"
+ },
+ {
+  "step": "Medicare partb_quarterly",
+  "ok": true,
+  "note": "skipped: no dataset found"
+ },
+ {
+  "step": "Medicaid 2026 PODD 08508",
+  "ok": true,
+  "note": "no rows"
+ },
+ {
+  "step": "Medicaid 2026 DXCM 08627",
+  "ok": true,
+  "note": "no rows"
+ },
+ {
+  "step": "Medicaid 2026 ABT 57599",
+  "ok": true,
+  "note": "no rows"
+ },
+ {
+  "step": "Medicaid 2026 LLY 00002",
+  "ok": true,
+  "note": "606 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2026 NVO 00169",
+  "ok": true,
+  "note": "380 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2026 MRK 00006",
+  "ok": true,
+  "note": "512 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2026 PFE 00069",
+  "ok": true,
+  "note": "753 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2026 PFE 00025",
+  "ok": true,
+  "note": "53 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2026 PFE 00071",
+  "ok": true,
+  "note": "109 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2026 ABBV 00074",
+  "ok": true,
+  "note": "490 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2026 BMY 00003",
+  "ok": true,
+  "note": "214 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2026 AMGN 55513",
+  "ok": true,
+  "note": "497 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2026 GILD 61958",
+  "ok": true,
+  "note": "180 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2026 JNJ 50458",
+  "ok": true,
+  "note": "324 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2026 VRTX 51167",
+  "ok": true,
+  "note": "84 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2026 REGN 61755",
+  "ok": true,
+  "note": "52 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2026 BIIB 64406",
+  "ok": true,
+  "note": "72 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2026 AZN 00310",
+  "ok": true,
+  "note": "297 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2026 AZN 00186",
+  "ok": true,
+  "note": "100 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2026 SNY 00024",
+  "ok": true,
+  "note": "178 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2026 SNY 58468",
+  "ok": true,
+  "note": "114 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2026 GSK 00173",
+  "ok": true,
+  "note": "351 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2026 NVS 00078",
+  "ok": true,
+  "note": "686 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2025 PODD 08508",
+  "ok": true,
+  "note": "no rows"
+ },
+ {
+  "step": "Medicaid 2025 DXCM 08627",
+  "ok": true,
+  "note": "no rows"
+ },
+ {
+  "step": "Medicaid 2025 ABT 57599",
+  "ok": true,
+  "note": "no rows"
+ },
+ {
+  "step": "Medicaid 2025 LLY 00002",
+  "ok": true,
+  "note": "1253 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2025 NVO 00169",
+  "ok": true,
+  "note": "748 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2025 MRK 00006",
+  "ok": true,
+  "note": "990 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2025 PFE 00069",
+  "ok": true,
+  "note": "1623 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2025 PFE 00025",
+  "ok": true,
+  "note": "143 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2025 PFE 00071",
+  "ok": true,
+  "note": "288 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2025 ABBV 00074",
+  "ok": true,
+  "note": "1094 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2025 BMY 00003",
+  "ok": true,
+  "note": "442 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2025 AMGN 55513",
+  "ok": true,
+  "note": "901 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2025 GILD 61958",
+  "ok": true,
+  "note": "335 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2025 JNJ 50458",
+  "ok": true,
+  "note": "679 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2025 VRTX 51167",
+  "ok": true,
+  "note": "167 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2025 REGN 61755",
+  "ok": true,
+  "note": "96 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2025 BIIB 64406",
+  "ok": true,
+  "note": "135 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2025 AZN 00310",
+  "ok": true,
+  "note": "667 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2025 AZN 00186",
+  "ok": true,
+  "note": "209 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2025 SNY 00024",
+  "ok": true,
+  "note": "397 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2025 SNY 58468",
+  "ok": true,
+  "note": "234 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2025 GSK 00173",
+  "ok": true,
+  "note": "713 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2025 NVS 00078",
+  "ok": true,
+  "note": "1515 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2024 PODD 08508",
+  "ok": true,
+  "note": "no rows"
+ },
+ {
+  "step": "Medicaid 2024 DXCM 08627",
+  "ok": true,
+  "note": "no rows"
+ },
+ {
+  "step": "Medicaid 2024 ABT 57599",
+  "ok": true,
+  "note": "no rows"
+ },
+ {
+  "step": "Medicaid 2024 LLY 00002",
+  "ok": true,
+  "note": "1215 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2024 NVO 00169",
+  "ok": true,
+  "note": "758 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2024 MRK 00006",
+  "ok": true,
+  "note": "958 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2024 PFE 00069",
+  "ok": true,
+  "note": "1586 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2024 PFE 00025",
+  "ok": true,
+  "note": "184 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2024 PFE 00071",
+  "ok": true,
+  "note": "326 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2024 ABBV 00074",
+  "ok": true,
+  "note": "1187 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2024 BMY 00003",
+  "ok": true,
+  "note": "404 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2024 AMGN 55513",
+  "ok": true,
+  "note": "839 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2024 GILD 61958",
+  "ok": true,
+  "note": "335 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2024 JNJ 50458",
+  "ok": true,
+  "note": "694 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2024 VRTX 51167",
+  "ok": true,
+  "note": "134 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2024 REGN 61755",
+  "ok": true,
+  "note": "88 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2024 BIIB 64406",
+  "ok": true,
+  "note": "121 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2024 AZN 00310",
+  "ok": true,
+  "note": "720 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2024 AZN 00186",
+  "ok": true,
+  "note": "214 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2024 SNY 00024",
+  "ok": true,
+  "note": "418 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2024 SNY 58468",
+  "ok": true,
+  "note": "236 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2024 GSK 00173",
+  "ok": true,
+  "note": "769 rows (national rows)"
+ },
+ {
+  "step": "Medicaid 2024 NVS 00078",
+  "ok": true,
+  "note": "1618 rows (national rows)"
+ },
+ {
+  "step": "Open Payments 2025",
+  "ok": true,
+  "note": "6365 rows"
+ },
+ {
+  "step": "Open Payments 2024",
+  "ok": true,
+  "note": "6494 rows"
+ },
+ {
+  "step": "Open Payments 2023",
+  "ok": true,
+  "note": "6538 rows"
+ },
+ {
+  "step": "Open Payments 2022",
+  "ok": true,
+  "note": "6541 rows"
+ }
+]

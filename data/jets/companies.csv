@@ -1,0 +1,507 @@
+ticker,company,hq,lat,lon,skipped_industry,owner_name_keys
+MMM,3M,"Saint Paul, Minnesota",45.061132,-92.954847,False,
+AOS,A. O. Smith,"Milwaukee, Wisconsin",43.0343,-87.9151,False,A O SMITH; SMITH A O
+ABT,Abbott Laboratories,"North Chicago, Illinois",42.318901,-87.847819,False,ABBOTT LABORATORIES
+ABBV,AbbVie,"North Chicago, Illinois",42.318901,-87.847819,False,ABBVIE
+ACN,Accenture,"Dublin, Ireland",,,False,ACCENTURE
+ADBE,Adobe Inc.,"San Jose, California",37.3894,-121.8868,False,ADOBE
+AMD,Advanced Micro Devices,"Santa Clara, California",37.34732,-121.954079,False,ADVANCED MICRO DEVICES
+AFL,Aflac,"Columbus, Georgia",32.473035,-84.979456,False,AFLAC
+A,Agilent Technologies,"Santa Clara, California",37.34732,-121.954079,False,AGILENT TECHNOLOGIES
+APD,Air Products,"Upper Macungie Township, Pennsylvania",40.57,-75.58,False,AIR PRODUCTS; AIR PRODUCTS AND CHEMICALS
+ABNB,Airbnb,"San Francisco, California",37.621944,-122.381944,False,AIRBNB
+AKAM,Akamai Technologies,"Cambridge, Massachusetts",42.377045,-71.125611,False,AKAMAI TECHNOLOGIES
+ALB,Albemarle Corporation,"Charlotte, North Carolina",35.2269,-80.8433,False,ALBEMARLE
+ARE,Alexandria Real Estate Equities,"Pasadena, California",34.146762,-118.139119,False,ALEXANDRIA REAL ESTATE EQUITIES
+ALGN,Align Technology,"Tempe, Arizona",33.4273,-111.9307,False,ALIGN TECHNOLOGY
+ALLE,Allegion,"Dublin, Ireland",,,False,ALLEGION
+LNT,Alliant Energy,"Madison, Wisconsin",43.073,-89.3817,False,ALLIANT ENERGY
+ALL,Allstate,"Northbrook, Illinois",42.125443,-87.846535,False,ALLSTATE
+GOOGL,Alphabet Inc. (Class A),"Mountain View, California",37.41001,-122.051944,False,ALPHABET; GOOGLE
+GOOG,Alphabet Inc. (Class C),"Mountain View, California",37.41001,-122.051944,False,ALPHABET; ALPHABET INC CLASS C
+MO,Altria,"Richmond, Virginia",37.5594,-77.4472,False,ALTRIA
+AMZN,Amazon,"Seattle, Washington",47.611435,-122.330456,False,AMAZON; AMAZON COM; AMAZON COM SERVICES
+AMCR,Amcor,"Warmley, Bristol, United Kingdom",,,False,AMCOR
+AEE,Ameren,"St. Louis, Missouri",38.634616,-90.191313,False,AMEREN
+AEP,American Electric Power,"Columbus, Ohio",40.105155,-83.010069,False,AMERICAN ELECTRIC POWER
+AXP,American Express,"New York City, New York",40.74838,-73.996705,False,AMERICAN EXPRESS
+AIG,American International Group,"New York City, New York",40.74838,-73.996705,False,AMERICAN INTERNATIONAL
+AMT,American Tower,"Boston, Massachusetts",42.357603,-71.068432,False,AMERICAN TOWER
+AWK,American Water Works,"Camden, New Jersey",39.925833,-75.12,False,AMERICAN WATER WORKS
+AMP,Ameriprise Financial,"Minneapolis, Minnesota",44.983473,-93.268251,False,AMERIPRISE FINANCIAL
+AME,Ametek,"Berwyn, Pennsylvania",40.041184,-75.447457,False,AMETEK
+AMGN,Amgen,"Thousand Oaks, California",34.170556,-118.836667,False,AMGEN
+APH,Amphenol,"Wallingford, Connecticut",41.459997,-72.822179,False,AMPHENOL
+ADI,Analog Devices,"Wilmington, Massachusetts",42.558143,-71.172306,False,ANALOG DEVICES
+AON,Aon plc,"London, United Kingdom",,,False,AON
+APA,APA Corporation,"Houston, Texas",29.7652,-95.3657,False,APA
+APO,Apollo Global Management,"New York City, New York",40.74838,-73.996705,False,APOLLO GLOBAL MANAGEMENT
+AAPL,Apple Inc.,"Cupertino, California",37.317363,-122.038604,False,APPLE
+AMAT,Applied Materials,"Santa Clara, California",37.34732,-121.954079,False,APPLIED MATERIALS
+APP,AppLovin,"Palo Alto, California",37.444324,-122.149685,False,APPLOVIN
+APTV,Aptiv,"Schaffhausen, Switzerland",,,False,APTIV
+ACGL,Arch Capital Group,"Hamilton, Bermuda",,,False,ARCH CAPITAL
+ADM,Archer Daniels Midland,"Chicago, Illinois",41.885847,-87.618123,False,ARCHER DANIELS MIDLAND
+ARES,Ares Management,"Los Angeles, California",33.973093,-118.247896,False,ARES MANAGEMENT
+ANET,Arista Networks,"Santa Clara, California",37.34732,-121.954079,False,ARISTA NETWORKS
+AJG,Arthur J. Gallagher & Co.,"Rolling Meadows, Illinois",42.072979,-88.019075,False,ARTHUR J GALLAGHER AND
+AIZ,Assurant,"Atlanta, Georgia",33.7564,-84.3918,False,ASSURANT
+T,AT&T,"Dallas, Texas",32.790439,-96.80439,False,AT AND T
+ATO,Atmos Energy,"Dallas, Texas",32.790439,-96.80439,False,ATMOS ENERGY
+ADSK,Autodesk,"San Francisco, California",37.621944,-122.381944,False,AUTODESK
+ADP,Automatic Data Processing,"Roseland, New Jersey",40.82034,-74.304688,False,AUTOMATIC DATA PROCESSING
+AZO,AutoZone,"Memphis, Tennessee",35.0337,-89.9343,False,AUTOZONE
+AVY,Avery Dennison,"Mentor, Ohio",41.689468,-81.342133,False,AVERY DENNISON
+AXON,Axon Enterprise,"Scottsdale, Arizona",33.521767,-111.904926,True,AXON ENTERPRISE
+BKR,Baker Hughes,"Houston, Texas",29.7652,-95.3657,False,BAKER HUGHES
+BALL,Ball Corporation,"Broomfield, Colorado",39.875996,-105.102837,False,BALL
+BAC,Bank of America,"Charlotte, North Carolina",35.2269,-80.8433,False,BANK OF AMERICA
+BAX,Baxter International,"Deerfield, Illinois",42.170494,-87.859033,False,BAXTER INTERNATIONAL
+BDX,Becton Dickinson,"Franklin Lakes, New Jersey",41.008095,-74.211347,False,BECTON DICKINSON; BECTON DICKINSON AND
+BRK.B,Berkshire Hathaway,"Omaha, Nebraska",41.168343,-96.209633,False,BERKSHIRE HATHAWAY
+BBY,Best Buy,"Richfield, Minnesota",44.883,-93.283,False,BEST BUY
+BIIB,Biogen,"Cambridge, Massachusetts",42.377045,-71.125611,False,BIOGEN
+BLK,BlackRock,"New York City, New York",40.74838,-73.996705,False,BLACKROCK
+BX,Blackstone Inc.,"New York City, New York",40.74838,-73.996705,False,BLACKSTONE
+XYZ,"Block, Inc.",none,,,False,BLOCK
+BE,Bloom Energy,"San Jose, California",37.3894,-121.8868,False,BLOOM ENERGY
+BNY,BNY Mellon,"New York City, New York",40.74838,-73.996705,False,BANK OF NEW YORK MELLON; BNY MELLON
+BA,Boeing,"Arlington, Virginia",38.887103,-77.093197,True,BOEING
+BKNG,Booking Holdings,"Norwalk, Connecticut",41.12222,-73.435827,False,BOOKING
+BSX,Boston Scientific,"Marlborough, Massachusetts",42.350861,-71.543355,False,BOSTON SCIENTIFIC
+BMY,Bristol Myers Squibb,"New York City, New York",40.74838,-73.996705,False,BRISTOL MYERS SQUIBB
+AVGO,Broadcom,"Palo Alto, California",37.444324,-122.149685,False,BROADCOM
+BR,Broadridge Financial Solutions,"Lake Success, New York",40.77,-73.718,False,BROADRIDGE FINANCIAL SOLUTIONS
+BRO,Brown & Brown,"Daytona Beach, Florida",29.201168,-81.037071,False,BROWN AND BROWN
+BF.B,Brown–Forman,"Louisville, Kentucky",38.2435,-85.7639,False,BROWN FORMAN
+BG,Bunge Global,"Chesterfield, Missouri",38.631832,-90.614185,False,BUNGE GLOBAL
+BXP,"BXP, Inc.","Boston, Massachusetts",42.357603,-71.068432,False,BXP
+CHRW,C.H. Robinson,"Eden Prairie, Minnesota",44.857426,-93.437573,True,C H ROBINSON; C H ROBINSON WORLDWIDE
+CDNS,Cadence Design Systems,"San Jose, California",37.3894,-121.8868,False,CADENCE DESIGN SYSTEMS
+CPT,Camden Property Trust,"Houston, Texas",29.7652,-95.3657,False,CAMDEN PROPERTY TRUST
+COF,Capital One,"Tysons Corner, Virginia",38.918,-77.231,False,CAPITAL ONE; CAPITAL ONE FINANCIAL
+CAH,Cardinal Health,"Dublin, Ohio",40.099167,-83.114167,False,CARDINAL HEALTH
+CCL,Carnival Corporation,"Miami, Florida",25.779,-80.1982,False,CARNIVAL
+CARR,Carrier Global,"Palm Beach Gardens, Florida",26.844373,-80.087304,False,CARRIER GLOBAL
+CVNA,Carvana,"Tempe, Arizona",33.4273,-111.9307,False,CARVANA
+CASY,Casey's,"Ankeny, Iowa",41.72755,-93.602175,False,CASEY S; CASEYS GENERAL STORES
+CAT,Caterpillar Inc.,"Irving, Texas",32.842,-96.9719,False,CATERPILLAR
+CBOE,Cboe Global Markets,"Chicago, Illinois",41.885847,-87.618123,False,CBOE GLOBAL MARKETS
+CBRE,CBRE Group,"Dallas, Texas",32.790439,-96.80439,False,CBRE
+CDW,CDW Corporation,"Vernon Hills, Illinois",42.228753,-87.971852,False,CDW
+COR,Cencora,"Conshohocken, Pennsylvania",40.079848,-75.301332,False,CENCORA
+CNC,Centene Corporation,"St. Louis, Missouri",38.634616,-90.191313,False,CENTENE
+CNP,CenterPoint Energy,"Houston, Texas",29.7652,-95.3657,False,CENTERPOINT ENERGY
+CF,CF Industries,"Deerfield, Illinois",42.170494,-87.859033,False,CF INDUSTRIES
+CRL,Charles River Laboratories,"Wilmington, Massachusetts",42.558143,-71.172306,False,CHARLES RIVER LABORATORIES; CHARLES RIVER LABORATORIES INTERNATIONAL
+SCHW,Charles Schwab Corporation,"Westlake, Texas",32.991,-97.195,False,CHARLES SCHWAB; SCHWAB CHARLES
+CHTR,Charter Communications,"Stamford, Connecticut",41.053083,-73.539039,False,CHARTER COMMUNICATIONS
+CVX,Chevron Corporation,"Houston, Texas",29.7652,-95.3657,False,CHEVRON; CHEVRON U S; CHEVRON USA
+CMG,Chipotle Mexican Grill,"Newport Beach, California",33.6398,-117.8643,False,CHIPOTLE MEXICAN GRILL
+CB,Chubb Limited,"Zurich, Switzerland",,,False,CHUBB
+CHD,Church & Dwight,"Ewing, New Jersey",40.237687,-74.782062,False,CHURCH AND DWIGHT
+CIEN,Ciena,"Hanover, Maryland",39.155069,-76.721535,False,CIENA
+CI,Cigna,"Bloomfield, Connecticut",41.831647,-72.72493,False,CIGNA
+CINF,Cincinnati Financial,"Fairfield, Ohio",39.326602,-84.547881,False,CINCINNATI FINANCIAL
+CTAS,Cintas,"Mason, Ohio",39.335741,-84.314935,False,CINTAS
+CSCO,Cisco,"San Jose, California",37.3894,-121.8868,False,CISCO; CISCO SYSTEMS
+C,Citigroup,"New York City, New York",40.74838,-73.996705,False,CITIGROUP
+CFG,Citizens Financial Group,"Providence, Rhode Island",41.8255,-71.4114,False,CITIZENS FINANCIAL; CITIZENS FINANCIAL GROUP INC RI
+CLX,Clorox,"Oakland, California",37.780595,-122.216587,False,CLOROX
+CME,CME Group,"Chicago, Illinois",41.885847,-87.618123,False,CME
+CMS,CMS Energy,"Jackson, Michigan",42.254522,-84.387476,False,CMS ENERGY
+KO,Coca-Cola Company (The),"Atlanta, Georgia",33.7564,-84.3918,False,COCA COLA
+CTSH,Cognizant,"Teaneck, New Jersey",40.89148,-74.011928,False,COGNIZANT; COGNIZANT TECHNOLOGY SOLUTIONS
+COHR,Coherent Corp.,"Saxonburg, Pennsylvania",40.736099,-79.835222,False,COHERENT
+COIN,Coinbase,"New York City, New York",40.74838,-73.996705,False,COINBASE; COINBASE GLOBAL
+CL,Colgate-Palmolive,"New York City, New York",40.74838,-73.996705,False,COLGATE PALMOLIVE
+CMCSA,Comcast,"Philadelphia, Pennsylvania",40.1162,-75.0141,False,COMCAST
+FIX,Comfort Systems USA,"Houston, Texas",29.7652,-95.3657,False,COMFORT SYSTEMS USA
+COP,ConocoPhillips,"Houston, Texas",29.7652,-95.3657,False,CONOCOPHILLIPS
+ED,Consolidated Edison,"New York City, New York",40.74838,-73.996705,False,CONSOLIDATED EDISON
+STZ,Constellation Brands,"Rochester, New York",43.1683,-77.6026,False,CONSTELLATION BRANDS
+CEG,Constellation Energy,"Baltimore, Maryland",39.29463,-76.625203,False,CONSTELLATION ENERGY
+COO,Cooper Companies (The),"San Ramon, California",37.78,-121.976944,False,COOPER COMPANIES
+CPRT,Copart,"Dallas, Texas",32.790439,-96.80439,False,COPART
+GLW,Corning Inc.,"Corning, New York",42.138331,-77.047546,False,CORNING; CORNING INC NY
+CPAY,Corpay,"Atlanta, Georgia",33.7564,-84.3918,False,CORPAY
+CSGP,CoStar Group,"Washington, D.C.",38.895,-77.036,False,COSTAR
+COST,Costco,"Issaquah, Washington",47.550911,-122.033517,False,COSTCO; COSTCO WHOLESALE CORP NEW
+CRH,CRH plc,"Dublin, Ireland",,,False,CRH; CRH PUBLIC
+CRWD,CrowdStrike,"Austin, Texas",30.505972,-97.747187,False,CROWDSTRIKE
+CCI,Crown Castle,"Houston, Texas",29.7652,-95.3657,False,CROWN CASTLE
+CSX,CSX Corporation,"Jacksonville, Florida",30.0759,-81.5803,False,CSX
+CMI,Cummins,"Columbus, Indiana",39.205507,-85.931745,False,CUMMINS
+CVS,CVS Health,"Woonsocket, Rhode Island",41.99948,-71.513683,False,CVS HEALTH
+DHR,Danaher Corporation,"Washington, D.C.",38.895,-77.036,False,DANAHER
+DRI,Darden Restaurants,"Orlando, Florida",28.539882,-81.372668,False,DARDEN RESTAURANTS
+DDOG,Datadog,"New York City, New York",40.74838,-73.996705,False,DATADOG
+DVA,DaVita,"Denver, Colorado",39.746931,-105.062036,False,DAVITA
+DECK,Deckers Brands,"Goleta, California",34.4901,-120.0384,False,DECKERS BRANDS; DECKERS OUTDOOR
+DE,Deere & Company,"Moline, Illinois",41.490609,-90.497968,False,DEERE AND
+DELL,Dell Technologies,"Round Rock, Texas",30.51452,-97.668028,False,DELL TECHNOLOGIES
+DAL,Delta Air Lines,"Atlanta, Georgia",33.7564,-84.3918,True,DELTA AIR LINES
+DVN,Devon Energy,"Oklahoma City, Oklahoma",35.473,-97.5177,False,DEVON ENERGY
+DXCM,Dexcom,"San Diego, California",32.71852,-117.159316,False,DEXCOM
+FANG,Diamondback Energy,"Midland, Texas",31.989636,-102.06261,False,DIAMONDBACK ENERGY
+DLR,Digital Realty,"Austin, Texas",30.505972,-97.747187,False,DIGITAL REALTY; DIGITAL REALTY TRUST
+DG,Dollar General,"Goodlettsville, Tennessee",36.323056,-86.713333,False,DOLLAR GENERAL
+DLTR,Dollar Tree,"Chesapeake, Virginia",36.735246,-76.23843,False,DOLLAR TREE
+D,Dominion Energy,"Richmond, Virginia",37.5594,-77.4472,False,DOMINION ENERGY
+DPZ,Domino's,"Ann Arbor, Michigan",42.279379,-83.783998,False,DOMINO S; DOMINOS PIZZA
+DASH,DoorDash,"San Francisco, California",37.621944,-122.381944,False,DOORDASH
+DOV,Dover Corporation,"Downers Grove, Illinois",41.803428,-88.013753,False,DOVER
+DOW,Dow Inc.,"Midland, Michigan",43.637562,-84.26796,False,DOW
+DHI,D. R. Horton,"Arlington, Texas",32.6336,-97.1469,False,D R HORTON; HORTON D R
+DTE,DTE Energy,"Detroit, Michigan",42.347429,-83.060398,False,DTE ENERGY
+DUK,Duke Energy,"Charlotte, North Carolina",35.2269,-80.8433,False,DUKE ENERGY
+DD,DuPont,"Wilmington, Delaware",39.737752,-75.549658,False,DUPONT; DUPONT DE NEMOURS
+ETN,Eaton Corporation,"Dublin, Ireland",,,False,EATON
+EBAY,eBay Inc.,"San Jose, California",37.3894,-121.8868,False,EBAY
+ECHO,EchoStar,"Englewood, Colorado",39.646027,-104.990022,False,ECHOSTAR
+ECL,Ecolab,"Saint Paul, Minnesota",45.061132,-92.954847,False,ECOLAB
+EIX,Edison International,"Rosemead, California",34.065767,-118.08529,False,EDISON INTERNATIONAL
+EW,Edwards Lifesciences,"Irvine, California",33.7357,-117.7672,False,EDWARDS LIFESCIENCES
+ELV,Elevance Health,"Indianapolis, Indiana",39.775006,-86.109348,False,ELEVANCE HEALTH
+EME,Emcor,"Norwalk, Connecticut",41.12222,-73.435827,False,EMCOR
+EMR,Emerson Electric,"Ferguson, Missouri",38.744,-90.305,False,EMERSON ELECTRIC
+ETR,Entergy,"New Orleans, Louisiana",29.960484,-90.075301,False,ENTERGY
+EOG,EOG Resources,"Houston, Texas",29.7652,-95.3657,False,EOG RESOURCES
+EQT,EQT Corporation,"Pittsburgh, Pennsylvania",40.474536,-79.952524,False,EQT
+EFX,Equifax,"Atlanta, Georgia",33.7564,-84.3918,False,EQUIFAX
+EQIX,Equinix,"Redwood City, California",37.464661,-122.230406,False,EQUINIX
+ERIE,Erie Indemnity,"Erie, Pennsylvania",42.125962,-80.08601,False,ERIE INDEMNITY
+ESS,Essex Property Trust,"San Mateo, California",37.572271,-122.320262,False,ESSEX PROPERTY TRUST
+EL,Estée Lauder Companies (The),"New York City, New York",40.74838,-73.996705,False,EST E LAUDER COMPANIES; ESTEE LAUDER COMPANIES
+EG,Everest Group,"Hamilton, Bermuda",,,False,EVEREST
+EVRG,Evergy,"Kansas City, Missouri",39.213876,-94.63318,False,EVERGY
+P,Everpure,"Santa Clara, California",37.34732,-121.954079,False,EVERPURE
+ES,Eversource Energy,"Hartford, Connecticut",41.7636,-72.6855,False,EVERSOURCE ENERGY
+EXC,Exelon,"Chicago, Illinois",41.885847,-87.618123,False,EXELON
+EXE,Expand Energy,"Oklahoma City, Oklahoma",35.473,-97.5177,False,EXPAND ENERGY
+EXPE,Expedia Group,"Seattle, Washington",47.611435,-122.330456,False,EXPEDIA
+EXPD,Expeditors International,"Seattle, Washington",47.611435,-122.330456,True,EXPEDITORS INTERNATIONAL; EXPEDITORS INTERNATIONAL OF WASHINGTON
+EXR,Extra Space Storage,"Salt Lake City, Utah",40.755851,-111.896657,False,EXTRA SPACE STORAGE
+XOM,ExxonMobil,"Irving, Texas",32.842,-96.9719,False,EXXON MOBIL; EXXONMOBIL
+FFIV,"F5, Inc.","Seattle, Washington",47.611435,-122.330456,False,
+FDS,FactSet,"Norwalk, Connecticut",41.12222,-73.435827,False,FACTSET; FACTSET RESEARCH SYSTEMS
+FICO,Fair Isaac,"Bozeman, Montana",45.669269,-111.043057,False,FAIR ISAAC
+FAST,Fastenal,"Winona, Minnesota",44.039132,-91.653348,False,FASTENAL
+FRT,Federal Realty Investment Trust,"Rockville, Maryland",39.0838,-77.153,False,FEDERAL REALTY INVESTMENT TRUST
+FDX,FedEx,"Memphis, Tennessee",35.0337,-89.9343,True,FEDEX
+FDXF,FedEx Freight,"Memphis, Tennessee",35.0337,-89.9343,False,FEDEX FREIGHT
+FERG,Ferguson Enterprises,"Newport News, Virginia",37.057951,-76.460722,False,FERGUSON ENTERPRISES
+FIS,Fidelity National Information Services,"Jacksonville, Florida",30.0759,-81.5803,False,FIDELITY NATIONAL INFORMATION SERVICES
+FITB,Fifth Third Bancorp,"Cincinnati, Ohio",39.1063,-84.5356,False,FIFTH THIRD BANCORP
+FSLR,First Solar,"Tempe, Arizona",33.4273,-111.9307,False,FIRST SOLAR
+FE,FirstEnergy,"Akron, Ohio",41.044852,-81.520048,False,FIRSTENERGY
+FISV,Fiserv,"Brookfield, Wisconsin",43.062173,-88.098,False,FISERV
+FLEX,Flex Ltd.,"Austin, Texas",30.505972,-97.747187,False,FLEX
+F,Ford Motor Company,"Dearborn, Michigan",42.305295,-83.160488,False,FORD MOTOR
+FTNT,Fortinet,"Sunnyvale, California",37.368889,-122.035278,False,FORTINET
+FTV,Fortive,"Everett, Washington",47.988431,-122.200571,False,FORTIVE
+FOXA,Fox Corporation (Class A),"New York City, New York",40.74838,-73.996705,False,FOX
+FOX,Fox Corporation (Class B),"New York City, New York",40.74838,-73.996705,False,FOX
+BEN,Franklin Resources,"San Mateo, California",37.572271,-122.320262,False,FRANKLIN RESOURCES; FRANKLIN TEMPLETON
+FCX,Freeport-McMoRan,"Phoenix, Arizona",33.451,-112.0685,False,FREEPORT MCMORAN
+GRMN,Garmin,"Schaffhausen, Switzerland",,,False,GARMIN
+IT,Gartner,"Stamford, Connecticut",41.053083,-73.539039,False,GARTNER
+GE,GE Aerospace,"Evendale, Ohio",39.256,-84.418,True,GE AEROSPACE; GENERAL ELECTRIC
+GEHC,GE HealthCare,"Chicago, Illinois",41.885847,-87.618123,False,GE HEALTHCARE; GE HEALTHCARE TECHNOLOGIES
+GEV,GE Vernova,"Cambridge, Massachusetts",42.377045,-71.125611,False,GE VERNOVA
+GEN,Gen Digital,"Tempe, Arizona",33.4273,-111.9307,False,GEN DIGITAL
+GNRC,Generac,"Waukesha, Wisconsin",42.999304,-88.219559,False,GENERAC
+GD,General Dynamics,"Reston, Virginia",38.96,-77.3456,True,GENERAL DYNAMICS
+GIS,General Mills,"Golden Valley, Minnesota",44.99,-93.36,False,GENERAL MILLS
+GM,General Motors,"Detroit, Michigan",42.347429,-83.060398,False,GENERAL MOTORS
+GPC,Genuine Parts Company,"Atlanta, Georgia",33.7564,-84.3918,False,GENUINE PARTS
+GILD,Gilead Sciences,"Foster City, California",37.559,-122.271,False,GILEAD SCIENCES
+GPN,Global Payments,"Atlanta, Georgia",33.7564,-84.3918,False,GLOBAL PAYMENTS
+GL,Globe Life,"McKinney, Texas",33.196558,-96.608488,False,GLOBE LIFE
+GDDY,GoDaddy,"Tempe, Arizona",33.4273,-111.9307,False,GODADDY
+GS,Goldman Sachs,"New York City, New York",40.74838,-73.996705,False,GOLDMAN SACHS
+HAL,Halliburton,"Houston, Texas",29.7652,-95.3657,False,HALLIBURTON
+HIG,Hartford (The),"Hartford, Connecticut",41.7636,-72.6855,False,HARTFORD; HARTFORD INSURANCE
+HAS,Hasbro,"Pawtucket, Rhode Island",41.872873,-71.390713,False,HASBRO
+HCA,HCA Healthcare,"Nashville, Tennessee",36.167028,-86.778441,False,HCA HEALTHCARE
+DOC,Healthpeak Properties,"Denver, Colorado",39.746931,-105.062036,False,HEALTHPEAK PROPERTIES
+HSIC,Henry Schein,"Melville, New York",40.794606,-73.402963,False,HENRY SCHEIN
+HSY,Hershey Company (The),"Hershey, Pennsylvania",40.263767,-76.654518,False,HERSHEY
+HPE,Hewlett Packard Enterprise,"Houston, Texas",29.7652,-95.3657,False,HEWLETT PACKARD ENTERPRISE
+HLT,Hilton Worldwide,"Tysons Corner, Virginia",38.918,-77.231,False,HILTON WORLDWIDE
+HD,Home Depot (The),"Atlanta, Georgia",33.7564,-84.3918,False,HOME DEPOT
+HONA,Honeywell Aerospace,"Phoenix, Arizona",33.451,-112.0685,True,HONEYWELL AEROSPACE
+HON,Honeywell Technologies,"Charlotte, North Carolina",35.2269,-80.8433,False,HONEYWELL INTERNATIONAL; HONEYWELL TECHNOLOGIES
+HRL,Hormel Foods,"Austin, Minnesota",43.669538,-92.978374,False,HORMEL FOODS
+HST,Host Hotels & Resorts,"Bethesda, Maryland",38.9806,-77.1008,False,HOST HOTELS AND RESORTS
+HWM,Howmet Aerospace,"Pittsburgh, Pennsylvania",40.474536,-79.952524,True,HOWMET AEROSPACE
+HPQ,HP Inc.,"Palo Alto, California",37.444324,-122.149685,False,
+HUBB,Hubbell Incorporated,"Shelton, Connecticut",41.304689,-73.129439,False,HUBBELL
+HUM,Humana,"Louisville, Kentucky",38.2435,-85.7639,False,HUMANA
+HBAN,Huntington Bancshares,"Columbus, Ohio; Detroit, Michigan",40.105155,-83.010069,False,HUNTINGTON BANCSHARES
+HII,Huntington Ingalls Industries,"Newport News, Virginia",37.057951,-76.460722,True,HUNTINGTON INGALLS INDUSTRIES
+IBM,IBM,"Armonk, New York",41.136002,-73.700942,False,IBM; INTERNATIONAL BUSINESS MACHINES
+IEX,IDEX Corporation,"Northbrook, Illinois",42.125443,-87.846535,False,IDEX
+IDXX,Idexx Laboratories,"Westbrook, Maine",43.684268,-70.358033,False,IDEXX LABORATORIES
+ITW,Illinois Tool Works,"Glenview, Illinois",42.075785,-87.822299,False,ILLINOIS TOOL WORKS
+ILMN,"Illumina, Inc.","San Diego, California",32.71852,-117.159316,False,ILLUMINA
+INCY,Incyte,"Wilmington, Delaware",39.737752,-75.549658,False,INCYTE
+IR,Ingersoll Rand,"Davidson, North Carolina",35.499167,-80.848889,False,INGERSOLL RAND
+PODD,Insulet Corporation,"Acton, Massachusetts",42.475076,-71.448255,False,INSULET
+INTC,Intel,"Santa Clara, California",37.34732,-121.954079,False,INTEL
+IBKR,Interactive Brokers,"Greenwich, Connecticut",41.030238,-73.630047,False,INTERACTIVE BROKERS
+ICE,Intercontinental Exchange,"Atlanta, Georgia",33.7564,-84.3918,False,INTERCONTINENTAL EXCHANGE
+IFF,International Flavors & Fragrances,"New York City, New York",40.74838,-73.996705,False,INTERNATIONAL FLAVORS AND FRAGRANCES
+IP,International Paper,"Memphis, Tennessee",35.0337,-89.9343,False,INTERNATIONAL PAPER
+INTU,Intuit,"Mountain View, California",37.41001,-122.051944,False,INTUIT
+ISRG,Intuitive Surgical,"Sunnyvale, California",37.368889,-122.035278,False,INTUITIVE SURGICAL
+IVZ,Invesco,"Atlanta, Georgia",33.7564,-84.3918,False,INVESCO
+INVH,Invitation Homes,"Dallas, Texas",32.790439,-96.80439,False,INVITATION HOMES
+IQV,IQVIA,"Durham, North Carolina",35.996725,-78.896613,False,IQVIA
+IRM,Iron Mountain,"Portsmouth, New Hampshire",43.066524,-70.780412,False,IRON MOUNTAIN
+JBHT,J.B. Hunt,"Lowell, Arkansas",36.243318,-94.082725,False,HUNT J B TRANSPORT SERVICES; J B HUNT
+JBL,Jabil,"St. Petersburg, Florida",27.772318,-82.638609,False,JABIL
+JKHY,Jack Henry & Associates,"Monett, Missouri",36.921242,-93.925766,False,JACK HENRY AND ASSOCIATES
+J,Jacobs Solutions,"Dallas, Texas",32.790439,-96.80439,False,JACOBS SOLUTIONS
+JNJ,Johnson & Johnson,"New Brunswick, New Jersey",40.489073,-74.448193,False,JOHNSON AND JOHNSON
+JCI,Johnson Controls,"Cork, Ireland",,,False,JOHNSON CONTROLS; JOHNSON CONTROLS INTERNATIONAL
+JPM,JPMorgan Chase,"New York City, New York",40.74838,-73.996705,False,JPMORGAN CHASE; JPMORGAN CHASE AND
+KDP,Keurig Dr Pepper,"Burlington, Massachusetts",42.508942,-71.200437,False,KEURIG DR PEPPER
+KEY,KeyCorp,"Cleveland, Ohio",41.4918,-81.6757,False,KEYCORP
+KEYS,Keysight Technologies,"Santa Rosa, California",38.443123,-122.751722,False,KEYSIGHT TECHNOLOGIES
+KMB,Kimberly-Clark,"Irving, Texas",32.842,-96.9719,False,KIMBERLY CLARK
+KIM,Kimco Realty,"Jericho, New York",40.788118,-73.533067,False,KIMCO REALTY
+KMI,Kinder Morgan,"Houston, Texas",29.7652,-95.3657,False,KINDER MORGAN
+KKR,KKR & Co.,"New York City, New York",40.74838,-73.996705,False,KKR AND
+KLAC,KLA Corporation,"Milpitas, California",37.436491,-121.892885,False,KLA
+KHC,Kraft Heinz,"Chicago, Illinois; Pittsburgh, Pennsylvania",41.885847,-87.618123,False,KRAFT HEINZ
+KR,Kroger,"Cincinnati, Ohio",39.1063,-84.5356,False,KROGER
+LHX,L3Harris,"Melbourne, Florida",28.069132,-80.620015,True,L3HARRIS; L3HARRIS TECHNOLOGIES
+LH,Labcorp,"Burlington, North Carolina",36.072011,-79.462152,False,LABCORP
+LRCX,Lam Research,"Fremont, California",37.560493,-121.999935,False,LAM RESEARCH
+LVS,Las Vegas Sands,"Las Vegas, Nevada",36.172082,-115.122366,False,LAS VEGAS SANDS
+LDOS,Leidos,"Reston, Virginia",38.96,-77.3456,False,LEIDOS
+LEN,Lennar,"Miami, Florida",25.779,-80.1982,False,LENNAR
+LII,Lennox International,"Richardson, Texas",32.965986,-96.745249,False,LENNOX INTERNATIONAL
+LLY,Lilly (Eli),"Indianapolis, Indiana",39.775006,-86.109348,False,ELI LILLY AND; LILLY ELI
+LIN,Linde plc,"Guildford, United Kingdom",,,False,LINDE
+LYV,Live Nation Entertainment,"Beverly Hills, California",34.0732,-118.3927,False,LIVE NATION ENTERTAINMENT
+LMT,Lockheed Martin,"Bethesda, Maryland",38.9806,-77.1008,True,LOCKHEED MARTIN
+L,Loews Corporation,"New York City, New York",40.74838,-73.996705,False,LOEWS
+LOW,Lowe's,"Mooresville, North Carolina",35.577358,-80.822629,False,LOWE S; LOWES COMPANIES
+LULU,Lululemon Athletica,"Vancouver, Canada",,,False,LULULEMON ATHLETICA
+LITE,Lumentum,"San Jose, California",37.3894,-121.8868,False,LUMENTUM
+LYB,LyondellBasell,"Rotterdam, Netherlands",,,False,LYONDELLBASELL; LYONDELLBASELL INDUSTRIES N V
+MTB,M&T Bank,"Buffalo, New York",42.896659,-78.884575,False,M AND T BANK
+MPC,Marathon Petroleum,"Findlay, Ohio",41.044167,-83.65,False,MARATHON PETROLEUM
+MAR,Marriott International,"Bethesda, Maryland",38.9806,-77.1008,False,MARRIOTT INTERNATIONAL
+MRSH,Marsh McLennan,"New York City, New York",40.74838,-73.996705,False,MARSH AND MCLENNAN COMPANIES; MARSH MCLENNAN
+MLM,Martin Marietta Materials,"Raleigh, North Carolina",35.772701,-78.632439,False,MARTIN MARIETTA MATERIALS
+MRVL,Marvell Technology,"Santa Clara, California",37.34732,-121.954079,False,MARVELL TECHNOLOGY
+MAS,Masco,"Livonia, Michigan",42.361503,-83.36494,False,MASCO
+MA,Mastercard,"Harrison, New York",40.971876,-73.718068,False,MASTERCARD
+MKC,McCormick & Company,"Hunt Valley, Maryland",39.502623,-76.659844,False,MCCORMICK AND
+MCD,McDonald's,"Chicago, Illinois",41.885847,-87.618123,False,MCDONALD S; MCDONALDS
+MCK,McKesson,"Irving, Texas",32.842,-96.9719,False,MCKESSON
+MDT,Medtronic,"Galway, Ireland",,,False,MEDTRONIC
+MRK,Merck & Co.,"Kenilworth, New Jersey",40.675869,-74.294419,False,MERCK AND
+META,Meta Platforms,"Menlo Park, California",37.453401,-122.179136,False,FACEBOOK; META PLATFORMS
+MET,MetLife,"New York City, New York",40.74838,-73.996705,False,METLIFE
+MTD,Mettler Toledo,"Columbus, Ohio",40.105155,-83.010069,False,METTLER TOLEDO; METTLER TOLEDO INTERNATIONAL
+MGM,MGM Resorts,"Paradise, Nevada",36.097,-115.147,False,MGM RESORTS; MGM RESORTS INTERNATIONAL
+MCHP,Microchip Technology,"Chandler, Arizona",33.330091,-111.863156,False,MICROCHIP TECHNOLOGY
+MU,Micron Technology,"Boise, Idaho",43.6154,-116.2161,False,MICRON TECHNOLOGY
+MSFT,Microsoft,"Redmond, Washington",47.671796,-122.123242,False,MICROSOFT
+MAA,Mid-America Apartment Communities,"Memphis, Tennessee",35.0337,-89.9343,False,MID AMERICA APARTMENT COMMUNITIES
+MRNA,Moderna,"Cambridge, Massachusetts",42.377045,-71.125611,False,MODERNA
+MDLZ,Mondelez International,"Chicago, Illinois",41.885847,-87.618123,False,MONDELEZ INTERNATIONAL
+MPWR,Monolithic Power Systems,"Kirkland, Washington",47.678597,-122.189442,False,MONOLITHIC POWER SYSTEMS
+MNST,Monster Beverage,"Corona, California",33.8815,-117.6078,False,MONSTER BEVERAGE
+MCO,Moody's Corporation,"New York City, New York",40.74838,-73.996705,False,MOODY S; MOODYS
+MS,Morgan Stanley,"New York City, New York",40.74838,-73.996705,False,MORGAN STANLEY
+MOS,Mosaic Company (The),"Tampa, Florida",27.9428,-82.4549,False,MOSAIC
+MSI,Motorola Solutions,"Chicago, Illinois",41.885847,-87.618123,False,MOTOROLA SOLUTIONS
+MSCI,MSCI,"New York City, New York",40.74838,-73.996705,False,MSCI
+NDAQ,"Nasdaq, Inc.","New York City, New York",40.74838,-73.996705,False,NASDAQ
+NTAP,NetApp,"San Jose, California",37.3894,-121.8868,False,NETAPP
+NFLX,Netflix,"Los Gatos, California",37.1536,-121.9812,False,NETFLIX
+NEM,Newmont,"Denver, Colorado",39.746931,-105.062036,False,NEWMONT
+NWSA,News Corp (Class A),"New York City, New York",40.74838,-73.996705,False,NEWS
+NWS,News Corp (Class B),"New York City, New York",40.74838,-73.996705,False,NEWS
+NEE,NextEra Energy,"Juno Beach, Florida",26.879,-80.053,False,NEXTERA ENERGY
+NKE,"Nike, Inc.","Washington County, Oregon",45.487,-122.804,False,NIKE
+NI,NiSource,"Merrillville, Indiana",41.4957,-87.350932,False,NISOURCE
+NDSN,Nordson Corporation,"Westlake, Ohio",32.991,-97.195,False,NORDSON
+NSC,Norfolk Southern,"Atlanta, Georgia",33.7564,-84.3918,False,NORFOLK SOUTHERN
+NTRS,Northern Trust,"Chicago, Illinois",41.885847,-87.618123,False,NORTHERN TRUST
+NOC,Northrop Grumman,"West Falls Church, Virginia[2]",38.89,-77.172,True,NORTHROP GRUMMAN
+NCLH,Norwegian Cruise Line Holdings,"Miami-Dade County, Florida[3]",25.774,-80.19,False,NORWEGIAN CRUISE LINE
+NRG,NRG Energy,"Houston, Texas",29.7652,-95.3657,False,NRG ENERGY
+NUE,Nucor,"Charlotte, North Carolina",35.2269,-80.8433,False,NUCOR
+NVDA,Nvidia,"Santa Clara, California",37.34732,-121.954079,False,NVIDIA
+NVR,"NVR, Inc.","Reston, Virginia",38.96,-77.3456,False,NVR
+NXPI,NXP Semiconductors,"Eindhoven, Netherlands",,,False,NXP SEMICONDUCTORS; NXP SEMICONDUCTORS N V
+ORLY,O'Reilly Automotive,"Springfield, Missouri",37.2152,-93.295,False,O REILLY AUTOMOTIVE
+OXY,Occidental Petroleum,"Houston, Texas",29.7652,-95.3657,False,OCCIDENTAL PETROLEUM
+OKTA,"Okta, Inc.","San Francisco, California",37.621944,-122.381944,False,OKTA
+ODFL,Old Dominion,"Thomasville, North Carolina",35.87128,-80.09128,False,OLD DOMINION; OLD DOMINION FREIGHT LINE
+OMC,Omnicom Group,"New York City, New York",40.74838,-73.996705,False,OMNICOM
+ON,ON Semiconductor,"Phoenix, Arizona",33.451,-112.0685,False,ON SEMICONDUCTOR
+OKE,Oneok,"Tulsa, Oklahoma",36.1504,-95.9953,False,ONEOK
+ORCL,Oracle Corporation,"Austin, Texas",30.505972,-97.747187,False,ORACLE
+OTIS,Otis Worldwide,"Farmington, Connecticut",41.7323,-72.7917,False,OTIS WORLDWIDE
+PCAR,Paccar,"Bellevue, Washington",47.619899,-122.207371,False,PACCAR
+PKG,Packaging Corporation of America,"Lake Forest, Illinois",42.237398,-87.848154,False,PACKAGING CORP OF AMERICA; PACKAGING CORPORATION OF AMERICA
+PLTR,Palantir Technologies,"Aventura, Florida",25.956,-80.139,False,PALANTIR TECHNOLOGIES
+PANW,Palo Alto Networks,"Santa Clara, California",37.34732,-121.954079,False,PALO ALTO NETWORKS
+PH,Parker Hannifin,"Cleveland, Ohio",41.4918,-81.6757,False,PARKER HANNIFIN
+PAYX,Paychex,"Penfield, New York",43.139638,-77.456043,False,PAYCHEX
+PYPL,PayPal,"San Jose, California",37.3894,-121.8868,False,PAYPAL
+PNR,Pentair,"Worsley, United Kingdom",,,False,PENTAIR
+PEP,PepsiCo,"Purchase, New York",41.038396,-73.715629,False,PEPSICO
+PFE,Pfizer,"New York City, New York",40.74838,-73.996705,False,PFIZER
+PCG,PG&E Corporation,"Oakland, California",37.780595,-122.216587,False,PG AND E
+PM,Philip Morris International,"New York City, New York",40.74838,-73.996705,False,PHILIP MORRIS INTERNATIONAL
+PSX,Phillips 66,"Houston, Texas",29.7652,-95.3657,False,PHILLIPS 66
+PNW,Pinnacle West Capital,"Phoenix, Arizona",33.451,-112.0685,False,PINNACLE WEST CAPITAL
+PNC,PNC Financial Services,"Pittsburgh, Pennsylvania",40.474536,-79.952524,False,PNC FINANCIAL SERVICES
+PPG,PPG Industries,"Pittsburgh, Pennsylvania",40.474536,-79.952524,False,PPG INDUSTRIES
+PPL,PPL Corporation,"Allentown, Pennsylvania",40.602729,-75.470955,False,PPL
+PFG,Principal Financial Group,"Des Moines, Iowa",41.6005,-93.6088,False,PRINCIPAL FINANCIAL
+PG,Procter & Gamble,"Cincinnati, Ohio",39.1063,-84.5356,False,PROCTER AND GAMBLE
+PGR,Progressive Corporation,"Mayfield Village, Ohio",41.552,-81.439,False,PROGRESSIVE
+PLD,Prologis,"San Francisco, California",37.621944,-122.381944,False,PROLOGIS
+PRU,Prudential Financial,"Newark, New Jersey",40.7308,-74.1744,False,PRUDENTIAL FINANCIAL
+PTC,PTC Inc.,"Boston, Massachusetts",42.357603,-71.068432,False,PTC
+PEG,Public Service Enterprise Group,"Newark, New Jersey",40.7308,-74.1744,False,PUBLIC SERVICE ENTERPRISE
+PSA,Public Storage,"Glendale, California",34.171606,-118.289892,False,PUBLIC STORAGE
+PHM,PulteGroup,"Atlanta, Georgia",33.7564,-84.3918,False,PULTEGROUP
+Q,Qnity Electronics,"Wilmington, Delaware",39.737752,-75.549658,False,QNITY ELECTRONICS
+QCOM,Qualcomm,"San Diego, California",32.71852,-117.159316,False,QUALCOMM
+PWR,Quanta Services,"Houston, Texas",29.7652,-95.3657,False,QUANTA SERVICES
+DGX,Quest Diagnostics,"Secaucus, New Jersey",40.79101,-74.063416,False,QUEST DIAGNOSTICS
+RL,Ralph Lauren Corporation,"New York City, New York",40.74838,-73.996705,False,RALPH LAUREN
+RJF,Raymond James Financial,"St. Petersburg, Florida",27.772318,-82.638609,False,RAYMOND JAMES FINANCIAL
+RDDT,Reddit,"San Francisco, California",37.621944,-122.381944,False,REDDIT
+O,Realty Income,"San Diego, California",32.71852,-117.159316,False,REALTY INCOME
+REG,Regency Centers,"Jacksonville, Florida",30.0759,-81.5803,False,REGENCY CENTERS
+REGN,Regeneron Pharmaceuticals,"Tarrytown, New York",41.078108,-73.859335,False,REGENERON PHARMACEUTICALS
+RF,Regions Financial Corporation,"Birmingham, Alabama",33.401559,-86.705511,False,REGIONS FINANCIAL
+RSG,Republic Services,"Phoenix, Arizona",33.451,-112.0685,False,REPUBLIC SERVICES
+RMD,ResMed,"San Diego, California",32.71852,-117.159316,False,RESMED
+RVTY,Revvity,"Waltham, Massachusetts",42.3954,-71.2508,False,REVVITY
+HOOD,Robinhood Markets,"Menlo Park, California",37.453401,-122.179136,False,ROBINHOOD MARKETS
+RKT,Rocket Companies,"Detroit, Michigan",42.347429,-83.060398,False,ROCKET COMPANIES
+ROK,Rockwell Automation,"Milwaukee, Wisconsin",43.0343,-87.9151,False,ROCKWELL AUTOMATION
+ROL,"Rollins, Inc.","Atlanta, Georgia",33.7564,-84.3918,False,ROLLINS
+ROP,Roper Technologies,"Sarasota, Florida",27.3348,-82.5375,False,ROPER TECHNOLOGIES
+ROST,Ross Stores,"Dublin, California",37.716597,-121.922589,False,ROSS STORES
+RCL,Royal Caribbean Group,"Miami, Florida",25.779,-80.1982,False,ROYAL CARIBBEAN; ROYAL CARIBBEAN CRUISES
+RTX,RTX Corporation,"Waltham, Massachusetts",42.3954,-71.2508,True,RTX
+SPGI,S&P Global,"New York City, New York",40.74838,-73.996705,False,S AND P GLOBAL
+CRM,Salesforce,"San Francisco, California",37.621944,-122.381944,False,SALESFORCE
+SNDK,Sandisk,"Milpitas, California",37.436491,-121.892885,False,SANDISK
+SBAC,SBA Communications,"Boca Raton, Florida",26.3583,-80.0833,False,SBA COMMUNICATIONS
+SLB,Schlumberger,"Houston, Texas",29.7652,-95.3657,False,SCHLUMBERGER; SLB
+STX,Seagate Technology,"Dublin, Ireland",,,False,SEAGATE TECHNOLOGY
+SRE,Sempra,"San Diego, California",32.71852,-117.159316,False,SEMPRA
+NOW,ServiceNow,"Santa Clara, California",37.34732,-121.954079,False,SERVICENOW
+SN,SharkNinja,"Needham, Massachusetts",42.2778,-71.235,False,SHARKNINJA
+SHW,Sherwin-Williams,"Cleveland, Ohio",41.4918,-81.6757,False,SHERWIN WILLIAMS
+SPG,Simon Property Group,"Indianapolis, Indiana",39.775006,-86.109348,False,SIMON PROPERTY
+SKYD,Skydance,"New York City, New York",40.74838,-73.996705,False,SKYDANCE
+SWKS,Skyworks Solutions,"Irvine, California",33.7357,-117.7672,False,SKYWORKS SOLUTIONS
+SJM,J.M. Smucker Company (The),"Orrville, Ohio",40.845836,-81.774109,False,J M SMUCKER
+SW,Smurfit Westrock,"Dublin, Ireland",,,False,SMURFIT WESTROCK
+SNA,Snap-on,"Kenosha, Wisconsin",42.605228,-87.829945,False,SNAP ON
+SOLV,Solventum,"Saint Paul, Minnesota",45.061132,-92.954847,False,SOLVENTUM
+SO,Southern Company,"Atlanta, Georgia",33.7564,-84.3918,False,SOUTHERN
+LUV,Southwest Airlines,"Dallas, Texas",32.790439,-96.80439,True,SOUTHWEST AIRLINES
+SWK,Stanley Black & Decker,"New Britain, Connecticut",41.661111,-72.78,False,STANLEY BLACK AND DECKER
+SBUX,Starbucks,"Seattle, Washington",47.611435,-122.330456,False,STARBUCKS
+STT,State Street Corporation,"Boston, Massachusetts",42.357603,-71.068432,False,STATE STREET
+STLD,Steel Dynamics,"Fort Wayne, Indiana",41.0716,-85.1367,False,STEEL DYNAMICS
+STE,Steris,"Dublin, Ireland",,,False,STERIS
+SYK,Stryker Corporation,"Kalamazoo, Michigan",42.273565,-85.545653,False,STRYKER
+SMCI,Supermicro,"San Jose, California",37.3894,-121.8868,False,SUPER MICRO COMPUTER; SUPERMICRO
+SYF,Synchrony Financial,"Stamford, Connecticut",41.053083,-73.539039,False,SYNCHRONY FINANCIAL
+SNPS,Synopsys,"Sunnyvale, California",37.368889,-122.035278,False,SYNOPSYS
+SYY,Sysco,"Houston, Texas",29.7652,-95.3657,False,SYSCO
+TMUS,T-Mobile US,"Bellevue, Washington",47.619899,-122.207371,False,T MOBILE US
+TROW,T. Rowe Price,"Baltimore, Maryland",39.29463,-76.625203,False,PRICE T ROWE; T ROWE PRICE
+TTWO,Take-Two Interactive,"New York City, New York",40.74838,-73.996705,False,TAKE TWO INTERACTIVE; TAKE TWO INTERACTIVE SOFTWARE
+TPR,"Tapestry, Inc.","New York City, New York",40.74838,-73.996705,False,TAPESTRY
+TRGP,Targa Resources,"Houston, Texas",29.7652,-95.3657,False,TARGA RESOURCES
+TGT,Target Corporation,"Minneapolis, Minnesota",44.983473,-93.268251,False,TARGET
+TEL,TE Connectivity,"Galway, Ireland",,,False,TE CONNECTIVITY
+TDY,Teledyne Technologies,"Thousand Oaks, California",34.170556,-118.836667,False,TELEDYNE TECHNOLOGIES
+TER,Teradyne,"North Reading, Massachusetts",42.581898,-71.094711,False,TERADYNE
+TSLA,"Tesla, Inc.","Austin, Texas",30.505972,-97.747187,False,TESLA
+TXN,Texas Instruments,"Dallas, Texas",32.790439,-96.80439,False,TEXAS INSTRUMENTS
+TPL,Texas Pacific Land Corporation,"Dallas, Texas",32.790439,-96.80439,False,TEXAS PACIFIC LAND
+TXT,Textron,"Providence, Rhode Island",41.8255,-71.4114,True,TEXTRON
+TMO,Thermo Fisher Scientific,"Waltham, Massachusetts",42.3954,-71.2508,False,THERMO FISHER SCIENTIFIC
+TJX,TJX Companies,"Framingham, Massachusetts",42.300665,-71.425486,False,TJX COMPANIES
+TKO,TKO Group Holdings,"New York City, New York",40.74838,-73.996705,False,TKO
+TSCO,Tractor Supply,"Brentwood, Tennessee",36.033056,-86.782778,False,TRACTOR SUPPLY
+TT,Trane Technologies,"Dublin, Ireland",,,False,TRANE TECHNOLOGIES
+TDG,TransDigm Group,"Cleveland, Ohio",41.4918,-81.6757,True,TRANSDIGM
+TRV,Travelers Companies (The),"New York City, New York",40.74838,-73.996705,False,TRAVELERS COMPANIES
+TRMB,Trimble Inc.,"Westminster, Colorado",39.854238,-105.037086,False,TRIMBLE
+TFC,Truist Financial,"Charlotte, North Carolina",35.2269,-80.8433,False,TRUIST FINANCIAL
+TWLO,Twilio,"San Francisco, California",37.621944,-122.381944,False,TWILIO
+TYL,Tyler Technologies,"Plano, Texas",33.054972,-96.736454,False,TYLER TECHNOLOGIES
+TSN,Tyson Foods,"Springdale, Arkansas",36.183521,-94.176216,False,TYSON FOODS
+USB,U.S. Bancorp,"Minneapolis, Minnesota",44.983473,-93.268251,False,U S BANCORP; US BANCORP
+UBER,Uber,"San Francisco, California",37.621944,-122.381944,False,UBER; UBER TECHNOLOGIES
+UDR,"UDR, Inc.","Highlands Ranch, Colorado",39.554,-104.969,False,UDR
+ULTA,Ulta Beauty,"Bolingbrook, Illinois",41.697605,-88.087315,False,ULTA BEAUTY
+UNP,Union Pacific Corporation,"Omaha, Nebraska",41.168343,-96.209633,False,UNION PACIFIC
+UAL,United Airlines Holdings,"Chicago, Illinois",41.885847,-87.618123,True,UNITED AIRLINES
+UPS,United Parcel Service,"Sandy Springs, Georgia",33.924,-84.379,True,UNITED PARCEL SERVICE
+URI,United Rentals,"Stamford, Connecticut",41.053083,-73.539039,False,UNITED RENTALS
+UNH,UnitedHealth Group,"Eden Prairie, Minnesota",44.857426,-93.437573,False,UNITEDHEALTH
+UHS,Universal Health Services,"King of Prussia, Pennsylvania",40.095581,-75.373706,False,UNIVERSAL HEALTH SERVICES
+VLO,Valero Energy,"San Antonio, Texas",29.644226,-98.312774,False,VALERO ENERGY; VALERO ENERGY CORP TX
+VEEV,Veeva Systems,"Pleasanton, California",37.665804,-121.8755,False,VEEVA SYSTEMS
+VTR,Ventas,"Chicago, Illinois",41.885847,-87.618123,False,VENTAS
+VLTO,Veralto,"Waltham, Massachusetts",42.3954,-71.2508,False,VERALTO
+VRSN,Verisign,"Reston, Virginia",38.96,-77.3456,False,VERISIGN; VERISIGN INC CA
+VRSK,Verisk Analytics,"Jersey City, New Jersey",40.7164,-74.038,False,VERISK ANALYTICS
+VZ,Verizon,"New York City, New York",40.74838,-73.996705,False,VERIZON; VERIZON COMMUNICATIONS
+VRTX,Vertex Pharmaceuticals,"Boston, Massachusetts",42.357603,-71.068432,False,VERTEX PHARMACEUTICALS; VERTEX PHARMACEUTICALS INC MA
+VRT,Vertiv,"Westerville, Ohio",40.114569,-82.910504,False,VERTIV
+VTRS,Viatris,"Pittsburgh, Pennsylvania",40.474536,-79.952524,False,VIATRIS
+VICI,Vici Properties,"New York City, New York",40.74838,-73.996705,False,VICI PROPERTIES
+V,Visa Inc.,"San Francisco, California",37.621944,-122.381944,False,VISA
+VST,Vistra Corp.,"Irving, Texas",32.842,-96.9719,False,VISTRA
+VMRK,Vivmark Residential,"Chicago, Illinois",41.885847,-87.618123,False,VIVMARK RESIDENTIAL
+VMC,Vulcan Materials Company,"Birmingham, Alabama",33.401559,-86.705511,False,VULCAN MATERIALS
+VYLR,Vylor,"Johnston, Iowa",41.673017,-93.702792,False,VYLOR
+WRB,W. R. Berkley Corporation,"Greenwich, Connecticut",41.030238,-73.630047,False,BERKLEY W R; W R BERKLEY
+GWW,W. W. Grainger,"Lake Forest, Illinois",42.237398,-87.848154,False,W W GRAINGER
+WAB,Wabtec,"Pittsburgh, Pennsylvania",40.474536,-79.952524,False,WABTEC; WESTINGHOUSE AIR BRAKE TECHNOLOGIES
+WMT,Walmart,"Bentonville, Arkansas",36.357703,-94.22242,False,WAL MART; WAL MART STORES; WALMART
+DIS,Walt Disney Company (The),"Burbank, California",34.186238,-118.300898,False,WALT DISNEY
+WM,Waste Management,"Houston, Texas",29.7652,-95.3657,False,WASTE MANAGEMENT
+WAT,Waters Corporation,"Milford, Massachusetts",42.151142,-71.527402,False,WATERS
+WEC,WEC Energy Group,"Milwaukee, Wisconsin",43.0343,-87.9151,False,WEC ENERGY
+WFC,Wells Fargo,"San Francisco, California",37.621944,-122.381944,False,WELLS FARGO; WELLS FARGO AND COMPANY MN
+WELL,Welltower,"Toledo, Ohio",41.642,-83.5438,False,WELLTOWER
+WST,West Pharmaceutical Services,"Exton, Pennsylvania",40.046817,-75.643196,False,WEST PHARMACEUTICAL SERVICES
+WDC,Western Digital,"San Jose, California",37.3894,-121.8868,False,WESTERN DIGITAL
+WY,Weyerhaeuser,"Seattle, Washington",47.611435,-122.330456,False,WEYERHAEUSER
+WSM,"Williams-Sonoma, Inc.","San Francisco, California",37.621944,-122.381944,False,WILLIAMS SONOMA
+WMB,Williams Companies,"Tulsa, Oklahoma",36.1504,-95.9953,False,WILLIAMS COMPANIES
+WTW,Willis Towers Watson,"London, United Kingdom",,,False,WILLIS TOWERS WATSON
+WDAY,"Workday, Inc.","Pleasanton, California",37.665804,-121.8755,False,WORKDAY
+WYNN,Wynn Resorts,"Paradise, Nevada",36.097,-115.147,False,WYNN RESORTS
+XEL,Xcel Energy,"Minneapolis, Minnesota",44.983473,-93.268251,False,XCEL ENERGY
+XYL,Xylem Inc.,"White Plains, New York",41.032955,-73.765231,False,XYLEM
+YUM,Yum! Brands,"Louisville, Kentucky",38.2435,-85.7639,False,YUM BRANDS
+ZBRA,Zebra Technologies,"Lincolnshire, Illinois",42.192872,-87.904823,False,ZEBRA TECHNOLOGIES
+ZBH,Zimmer Biomet,"Warsaw, Indiana",41.24377,-85.85078,False,ZIMMER BIOMET
+ZTS,Zoetis,"Parsippany, New Jersey",40.862106,-74.411663,False,ZOETIS
+COCO,Vita Coco,"New York, NY",40.74838,-73.996705,False,VITA COCO
+207940.KS,Samsung Biologics,abroad,37.389,126.636,False,SAMSUNG BIOLOGICS
+TNDM,Tandem Diabetes Care,"San Diego, CA",32.71852,-117.159316,False,TANDEM DIABETES

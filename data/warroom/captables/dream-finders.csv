@@ -1,0 +1,6 @@
+tranche,amount,amount_concept,maturity,seniority,rank,price,cum_debt,turns,capacity,bonds_matched,rate
+Revolving credit facility,1199000000.0,debt table (HTML),,Revolver / ABL,1,,1199000000.0,,,,
+Credit Agreement,,,,1st lien / secured,2,,1199000000.0,,1500000000.0,,
+"Credit Agreement, Portion Maturing August 2028",,,2028,1st lien / secured,2,91.35499999999999,1199000000.0,,1200000000.0,2.0,
+"8.250 % senior unsecured notes, due August 2028",297337000.0,debt table (HTML),2028,Senior unsecured,4,91.35499999999999,1496337000.0,,,2.0,8.25
+"6.875 % senior unsecured notes, due September 2030",295647000.0,debt table (HTML),2030,Senior unsecured,4,80.88,1791984000.0,,,1.0,6.875

@@ -1,0 +1,21 @@
+# =============================================================================
+# footnotes.yaml: settings for the FOOTNOTE DIFF (footnote_watch.py). Guide: FOOTNOTES.md
+#
+# Which companies? Every company in watchlist.yaml with `filings: true`, plus the names the
+# paper fund holds right now (if include_fund_holdings is true), plus extra_tickers below.
+# Same format rules as watchlist.yaml: 2 spaces, never Tab.
+# =============================================================================
+
+# Any other US tickers to check every week (e.g. a pitch you're researching or its peers).
+extra_tickers: []
+
+# Also check every stock the paper fund holds right now (longs and shorts). Free, just slower.
+include_fund_holdings: true
+
+# A footnote change needs at least this score to make the main table (20 = worth reading).
+min_score: 12
+
+# How many rows the main table shows (the per-company files show everything).
+max_rows: 40
+
+# The email alert for big footnote changes on YOUR names is set in alerts.yaml (footnote_change).

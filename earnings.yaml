@@ -1,0 +1,27 @@
+# =============================================================================
+# earnings.yaml: settings for the EARNINGS SEASON TRACKER (earnings.py)
+# =============================================================================
+# The tracker already follows every company in watchlist.yaml. You only need this file to
+# follow EXTRA names (peers, competitors, pitch ideas) without turning on all the alt-data
+# checks for them. Same YAML rules as watchlist.yaml: 2 spaces, never Tab.
+
+# Extra tickers to track on top of watchlist.yaml, e.g. [TNDM, DXCM, CELH]
+extra_tickers: []
+
+# Tickers in watchlist.yaml to leave out of the earnings tracker
+skip_tickers: []
+
+# "Reported this week" means reported within this many days of the run
+new_within_days: 7
+
+# The "Coming up" table lists reports in the next this-many days
+upcoming_days: 21
+
+# What each stock's move is compared with. Key = the end of the ticker ("" = US tickers).
+benchmarks:
+  "": SPY          # S&P 500 ETF
+  ".KS": "^KS11"   # KOSPI for Korean tickers
+  ".KQ": "^KQ11"
+  ".T": "^N225"
+  ".L": "^FTSE"
+  ".TO": "^GSPTSE"

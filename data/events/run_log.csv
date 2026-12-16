@@ -1,0 +1,31 @@
+run_date,step,result,note
+2026-12-15,Nasdaq IPO calendar,PASS,"199 priced, 1 upcoming, 23 filed"
+2026-12-15,lock-up lengths from prospectuses,PASS,checked 15 of 15
+2026-12-15,spinoff filings,PASS,"16 companies with a Form 10; read 30 docs, 0 failed, 5 dated"
+2026-12-15,PDUFA dates,PASS,"129 companies mention PDUFA, read 70 docs, 0 failed, 28 dated"
+2026-12-15,adcomm,FAIL,HTTPError: 404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html
+2026-12-15,investor days,PASS,"270 filings matched, read 50, 0 failed, 2 dated"
+2026-12-15,Nasdaq IPO calendar,PASS,"199 priced, 1 upcoming, 23 filed"
+2026-12-15,lock-up lengths from prospectuses,PASS,checked 15 of 15
+2026-12-15,spinoff filings,PASS,"16 companies with a Form 10; read 30 docs, 0 failed, 5 dated"
+2026-12-15,pdufa,FAIL,ValueError: 'qui' is not in list
+2026-12-15,FDA advisory committees (Federal Register),PASS,1 upcoming meetings
+2026-12-15,investor days,PASS,"270 filings matched, read 50, 0 failed, 2 dated"
+2026-12-15,Nasdaq IPO calendar,PASS,"199 priced, 1 upcoming, 23 filed"
+2026-12-15,lock-up lengths from prospectuses,PASS,checked 15 of 15
+2026-12-15,spinoff filings,PASS,"16 companies with a Form 10; read 30 docs, 0 failed, 5 dated"
+2026-12-15,PDUFA dates,PASS,"129 companies mention PDUFA, read 70 docs, 0 failed, 28 dated"
+2026-12-15,FDA advisory committees (Federal Register),PASS,1 upcoming meetings
+2026-12-15,investor days,PASS,"270 filings matched, read 80, 0 failed, 6 dated"
+2026-12-15,Nasdaq IPO calendar,PASS,"199 priced, 1 upcoming, 23 filed"
+2026-12-15,lock-up lengths from prospectuses,PASS,checked 15 of 15
+2026-12-15,spinoff filings,PASS,"16 companies with a Form 10; read 30 docs, 0 failed, 3 dated"
+2026-12-15,PDUFA dates,PASS,"129 companies mention PDUFA, read 70 docs, 0 failed, 27 dated"
+2026-12-15,FDA advisory committees (Federal Register),PASS,1 upcoming meetings
+2026-12-15,investor days,PASS,"270 filings matched, read 80, 0 failed, 6 dated"
+2026-12-15,Nasdaq IPO calendar,PASS,"199 priced, 1 upcoming, 23 filed"
+2026-12-15,lock-up lengths from prospectuses,PASS,checked 15 of 15
+2026-12-15,spinoff filings,PASS,"16 companies with a Form 10; read 30 docs, 0 failed, 3 dated"
+2026-12-15,PDUFA dates,PASS,"129 companies mention PDUFA, read 70 docs, 0 failed, 26 dated"
+2026-12-15,FDA advisory committees (Federal Register),PASS,1 upcoming meetings
+2026-12-15,investor days,PASS,"270 filings matched, read 80, 0 failed, 3 dated"

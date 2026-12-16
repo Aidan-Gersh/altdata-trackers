@@ -1,0 +1,23 @@
+{
+ "date": "2025-07-29",
+ "items": [
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/849395/000162828025036321/crh-20250729.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/849395/000162828025036321/projectelephant-form8xkxex.htm",
+   "cleansing": false,
+   "sentences": []
+  }
+ ]
+}

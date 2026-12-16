@@ -1,0 +1,253 @@
+{
+ "events": [
+  {
+   "date": "2026-12-01",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1006837/000100683726000144/hchc-20261130.htm"
+  },
+  {
+   "date": "2026-10-09",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1006837/000100683726000121/hchc-20261009.htm"
+  },
+  {
+   "date": "2026-10-05",
+   "what": "Material contract terminated (8-K item 1.02)",
+   "weight": 2,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1006837/000100683726000118/hchc-20261002.htm"
+  },
+  {
+   "date": "2026-10-05",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1006837/000100683726000118/hchc-20261002.htm"
+  },
+  {
+   "date": "2026-10-05",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1006837/000100683726000118/hchc-20261002.htm"
+  },
+  {
+   "date": "2026-09-02",
+   "what": "Material contract terminated (8-K item 1.02)",
+   "weight": 2,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1006837/000100683726000110/hchc-20260828.htm"
+  },
+  {
+   "date": "2026-08-14",
+   "what": "Someone filed a 13D (5%+ stake with intent)",
+   "weight": 2,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1006837/000162102026000003/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "date": "2025-05-21",
+   "what": "Material contract terminated (8-K item 1.02)",
+   "weight": 2,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1006837/000100683725000050/hchc-20250520.htm"
+  }
+ ],
+ "profile": {
+  "name": "INNOVATE Corp.",
+  "sic": "Fabricated Structural Metal Products",
+  "tickers": [
+   "VATE"
+  ],
+  "exchanges": [
+   "NYSE"
+  ],
+  "state": "DE",
+  "fiscal_year_end": "1231"
+ },
+ "periodic": {
+  "form": "10-Q",
+  "filed": "2026-11-12",
+  "accession": "0001006837-26-000129",
+  "doc": "vate-20260930.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1006837/000100683726000129/vate-20260930.htm",
+  "period": "2026-09-30"
+ },
+ "totals": {
+  "revenue": 1394400000,
+  "revenue_end": "2026-09-30",
+  "op_income": 52200000,
+  "op_income_end": "2026-09-30",
+  "da": 24600000,
+  "da_end": "2026-09-30",
+  "interest": 69800000,
+  "interest_end": "2024-03-31",
+  "cfo": 157000000,
+  "cfo_end": "2026-09-30",
+  "capex": 18100000,
+  "capex_end": "2025-03-31",
+  "net_income": -25200000,
+  "net_income_end": "2026-09-30",
+  "impair_all": 0,
+  "impair_all_end": "2025-12-31",
+  "impair_gw": 47300000,
+  "impair_gw_end": "2019-12-31",
+  "cash": 4900000,
+  "cash_end": "2026-09-30",
+  "debt": 388702000,
+  "debt_end": "2016-12-31",
+  "debt_nc": 496592000,
+  "debt_nc_end": "2017-09-30",
+  "debt_c": 574500000,
+  "debt_c_end": "2026-09-30",
+  "liabilities": 1216300000,
+  "liabilities_end": "2026-09-30",
+  "assets": 1020300000,
+  "assets_end": "2026-09-30",
+  "equity": -228300000,
+  "equity_end": "2026-09-30",
+  "shares": 13854658,
+  "impairments": 47300000,
+  "ebitda": 124100000,
+  "fcf": 138900000
+ },
+ "tranches": [
+  {
+   "tranche": "SOFR plus 5.75 % Revolving Line of Credit",
+   "member": "",
+   "amount": 20000000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "rate": 5.75,
+   "seniority": "Revolver / ABL",
+   "rank": 1
+  },
+  {
+   "tranche": "10.50 % Senior Secured Notes",
+   "member": "",
+   "amount": 400900000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "rate": 10.5,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "8.50 % Senior Secured Notes",
+   "member": "",
+   "amount": 1900000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "rate": 8.5,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Lancer Promissory Note",
+   "member": "",
+   "amount": 52400000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "CGIC Promissory Note",
+   "member": "",
+   "amount": 51100000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "9.50 % Convertible Senior Secured Notes",
+   "member": "",
+   "amount": 58900000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "rate": 9.5,
+   "seniority": "Convertible",
+   "rank": 5
+  },
+  {
+   "tranche": "7.50 % Convertible Senior Notes",
+   "member": "",
+   "amount": 200000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "rate": 7.5,
+   "seniority": "Convertible",
+   "rank": 5
+  }
+ ],
+ "bs_date": "2026-08-03",
+ "diag": {
+  "DebtInstrumentInterestRateStatedPercentage | DebtInstrumentAxis + LongtermDebtTypeAxis + StatementBusinessSegmentsAxis": 73,
+  "GainsLossesOnExtinguishmentOfDebt | (no axis)": 10,
+  "DebtInstrumentInterestRateStatedPercentage | DebtInstrumentAxis + LongtermDebtTypeAxis + SubsequentEventTypeAxis": 9,
+  "LongTermDebt | DebtInstrumentAxis + LongtermDebtTypeAxis + StatementBusinessSegmentsAxis": 9,
+  "DebtInstrumentInterestRateEffectivePercentage | DebtInstrumentAxis + LongtermDebtTypeAxis + StatementBusinessSegmentsAxis": 7,
+  "AmortizationOfDebtDiscountPremium | DebtInstrumentAxis + LongtermDebtTypeAxis + StatementBusinessSegmentsAxis": 6,
+  "DebtInstrumentInterestRateStatedPercentage | DebtInstrumentAxis + DisposalGroupClassificationAxis + IncomeStatementBalanceSheetAndAdditionalDisclosuresByDisposalGroupsIncludingDiscontinuedOperationsAxis + LongtermDebtTypeAxis": 6,
+  "UnamortizedDebtIssuanceExpense | DebtInstrumentAxis + LongtermDebtTypeAxis + StatementBusinessSegmentsAxis": 6,
+  "InterestExpenseDebt | DebtInstrumentAxis + LongtermDebtTypeAxis + StatementBusinessSegmentsAxis": 6,
+  "LongTermDebtFairValue | FairValueByFairValueHierarchyLevelAxis + FairValueByMeasurementBasisAxis": 6,
+  "DebtInstrumentConvertibleConversionRatio1 | DebtInstrumentAxis + LongtermDebtTypeAxis + StatementBusinessSegmentsAxis": 5,
+  "DebtInstrumentUnamortizedDiscount | DebtInstrumentAxis + LongtermDebtTypeAxis + StatementBusinessSegmentsAxis": 5,
+  "SubsequentEventDebtRedeemedAmount | DebtInstrumentAxis + LongtermDebtTypeAxis + StatementBusinessSegmentsAxis + SubsequentEventTypeAxis": 4,
+  "LongTermDebt | CreditFacilityAxis + DebtInstrumentAxis + DisposalGroupClassificationAxis + IncomeStatementBalanceSheetAndAdditionalDisclosuresByDisposalGroupsIncludingDiscontinuedOperationsAxis + LegalEntityAxis + LongtermDebtTypeAxis": 4,
+  "LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities | DisposalGroupClassificationAxis + IncomeStatementBalanceSheetAndAdditionalDisclosuresByDisposalGroupsIncludingDiscontinuedOperationsAxis": 4,
+  "LongTermDebt | DebtInstrumentAxis + DisposalGroupClassificationAxis + IncomeStatementBalanceSheetAndAdditionalDisclosuresByDisposalGroupsIncludingDiscontinuedOperationsAxis + LongtermDebtTypeAxis": 4,
+  "DebtInstrumentInterestRateEffectivePercentage | CreditFacilityAxis + DebtInstrumentAxis + DisposalGroupClassificationAxis + IncomeStatementBalanceSheetAndAdditionalDisclosuresByDisposalGroupsIncludingDiscontinuedOperationsAxis + LineOfCreditFacilityAxis + LongtermDebtTypeAxis": 4,
+  "DebtInstrumentInterestRateStatedPercentage | CounterpartyNameAxis + DebtInstrumentAxis + RelatedPartyTransactionsByRelatedPartyAxis + StatementBusinessSegmentsAxis": 4,
+  "InterestExpenseDebt | CounterpartyNameAxis + DebtInstrumentAxis + RelatedPartyTransactionsByRelatedPartyAxis + StatementBusinessSegmentsAxis": 4,
+  "DebtConversionOriginalDebtAmount1 | DebtInstrumentAxis + LongtermDebtTypeAxis + StatementBusinessSegmentsAxis": 4,
+  "LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities | DebtInstrumentAxis + LongtermDebtTypeAxis + StatementBusinessSegmentsAxis": 4,
+  "DebtInstrumentInterestRateStatedPercentage | CounterpartyNameAxis + DebtInstrumentAxis + LongtermDebtTypeAxis + StatementBusinessSegmentsAxis": 4,
+  "InterestExpenseDebt | CounterpartyNameAxis + DebtInstrumentAxis + LongtermDebtTypeAxis + StatementBusinessSegmentsAxis": 4,
+  "ConvertiblePreferredStockSharesIssuedUponConversion | StatementClassOfStockAxis": 4,
+  "LongTermDebtFairValue | FairValueByMeasurementBasisAxis": 4,
+  "DebtInstrumentRedemptionPricePercentageOfPrincipalAmountRedeemed | DebtInstrumentAxis + LongtermDebtTypeAxis + SubsequentEventTypeAxis": 3,
+  "GainsLossesOnExtinguishmentOfDebt | CreditFacilityAxis + DebtInstrumentAxis + DisposalGroupClassificationAxis + IncomeStatementBalanceSheetAndAdditionalDisclosuresByDisposalGroupsIncludingDiscontinuedOperationsAxis + LongtermDebtTypeAxis": 3,
+  "NotesReceivable | AccountsNotesLoansAndFinancingReceivableByReceivableTypeAxis + ScheduleOfEquityMethodInvestmentEquityMethodInvesteeNameAxis + StatementBusinessSegmentsAxis": 3,
+  "ShortTermBorrowings | CounterpartyNameAxis + DebtInstrumentAxis + RelatedPartyTransactionsByRelatedPartyAxis + StatementBusinessSegmentsAxis": 3,
+  "DebtInstrumentFaceAmount | DebtInstrumentAxis + LongtermDebtTypeAxis + StatementBusinessSegmentsAxis": 3,
+  "LongTermDebtCurrent | (no axis)": 2,
+  "TemporaryEquityExchangeOfPreferredStockForDebt | (no axis)": 2,
+  "ProceedsFromIssuanceOfOtherLongTermDebt | (no axis)": 2,
+  "RepaymentsOfOtherLongTermDebt | (no axis)": 2,
+  "PaymentsOfDebtIssuanceCosts | (no axis)": 2,
+  "RepaymentsOfDebt | DebtInstrumentAxis + LongtermDebtTypeAxis + StatementBusinessSegmentsAxis + SubsequentEventTypeAxis": 2,
+  "ExtinguishmentOfDebtAmount | CreditFacilityAxis + DebtInstrumentAxis + DisposalGroupClassificationAxis + IncomeStatementBalanceSheetAndAdditionalDisclosuresByDisposalGroupsIncludingDiscontinuedOperationsAxis + LongtermDebtTypeAxis": 2,
+  "LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities | DisposalGroupClassificationAxis": 2,
+  "DebtInstrumentUnamortizedDiscountPremiumAndDebtIssuanceCostsNet | DisposalGroupClassificationAxis": 2,
+  "LongTermDebtCurrent | DisposalGroupClassificationAxis": 2,
+  "LongTermDebtAndCapitalLeaseObligations | DisposalGroupClassificationAxis": 2,
+  "LineOfCreditFacilityMaximumBorrowingCapacity | CreditFacilityAxis + DebtInstrumentAxis + DisposalGroupClassificationAxis + IncomeStatementBalanceSheetAndAdditionalDisclosuresByDisposalGroupsIncludingDiscontinuedOperationsAxis + LongtermDebtTypeAxis": 2,
+  "LineOfCreditFacilityRemainingBorrowingCapacity | CreditFacilityAxis + DebtInstrumentAxis + DisposalGroupClassificationAxis + IncomeStatementBalanceSheetAndAdditionalDisclosuresByDisposalGroupsIncludingDiscontinuedOperationsAxis + LineOfCreditFacilityAxis + LongtermDebtTypeAxis": 2,
+  "DebtInstrumentMilestoneRequirementNumberOfShareHeldByLenders | CounterpartyNameAxis + DisposalGroupClassificationAxis + IncomeStatementBalanceSheetAndAdditionalDisclosuresByDisposalGroupsIncludingDiscontinuedOperationsAxis + LongtermDebtTypeAxis": 2,
+  "NotesReceivableFaceAmount | AccountsNotesLoansAndFinancingReceivableByReceivableTypeAxis + ScheduleOfEquityMethodInvestmentEquityMethodInvesteeNameAxis + StatementBusinessSegmentsAxis": 2,
+  "DebtInstrumentInterestRateEffectivePercentage | CounterpartyNameAxis + DebtInstrumentAxis + RelatedPartyTransactionsByRelatedPartyAxis + StatementBusinessSegmentsAxis": 2,
+  "DebtInstrumentFaceAmount | CounterpartyNameAxis + DebtInstrumentAxis + RelatedPartyTransactionsByRelatedPartyAxis + StatementBusinessSegmentsAxis": 2,
+  "LongTermDebtCurrent | CounterpartyNameAxis + DebtInstrumentAxis + RelatedPartyTransactionsByRelatedPartyAxis + StatementBusinessSegmentsAxis": 2,
+  "DebtInstrumentConsentFeePercentage | DebtInstrumentAxis + LongtermDebtTypeAxis": 2,
+  "DebtInstrumentExpectedInterestDue | DebtInstrumentAxis + LongtermDebtTypeAxis": 2,
+  "DebtInstrumentHoldersPercentageRequiredToDeclareDefault | DebtInstrumentAxis + LongtermDebtTypeAxis + StatementBusinessSegmentsAxis": 2,
+  "DebtInstrumentJudgmentDefaultThreshold | DebtInstrumentAxis + LongtermDebtTypeAxis + StatementBusinessSegmentsAxis": 2,
+  "DebtInstrumentIssuedPercentageOfParValue | DebtInstrumentAxis + LongtermDebtTypeAxis + StatementBusinessSegmentsAxis": 2,
+  "DebtInstrumentUnamortizedPremium | DebtInstrumentAxis + LongtermDebtTypeAxis + StatementBusinessSegmentsAxis": 2,
+  "DebtInstrumentConvertibleConversionPrice1 | DebtInstrumentAxis + LongtermDebtTypeAxis + StatementBusinessSegmentsAxis": 2,
+  "LineOfCredit | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis + StatementBusinessSegmentsAxis": 2,
+  "DebtInstrumentInterestRateEffectivePercentage | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis + StatementBusinessSegmentsAxis": 2,
+  "DebtInstrumentExtensionFeeCapitalized | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis + StatementBusinessSegmentsAxis": 2,
+  "DebtInstrumentSharesExchangedForAdditionalPrincipalAmount | CounterpartyNameAxis + DebtInstrumentAxis + LongtermDebtTypeAxis + StatementBusinessSegmentsAxis": 2,
+  "LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities | LongtermDebtTypeAxis + StatementBusinessSegmentsAxis": 2
+ },
+ "captable_source": "debt table in the filing (HTML)",
+ "parser": 5
+}

@@ -1,0 +1,61 @@
+# LAWSUIT RADAR (lawsuit_watch.py): new securities class actions and big commercial suits against
+# listed companies that are not in bankruptcy, each with a why-it-matters note.
+# Free on GitHub's computers, no Claude credits, feeds the Monday digest email and Pitch HQ.
+# You never need to edit this file; to change WHO it flags, edit lawsuits.yaml. Guide: LAWSUITS.md.
+name: Lawsuit radar
+
+on:
+  schedule:
+    - cron: "15 13 * * 1-5"   # every weekday 13:15 UTC = 8:15 AM Michigan time (Monday's run is before the 14:00 digest)
+  workflow_dispatch:          # "Run workflow" button on the Actions tab
+  push:                       # test run when Claude changes this tool on a claude/ branch
+    branches: ["claude/**"]
+    paths:
+      - "lawsuit_watch.py"
+      - "lawsuits.yaml"
+      - ".github/workflows/lawsuits.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lawsuits-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  track:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Self-test (offline)
+        run: python examples/test_lawsuits.py
+
+      - name: Run the tracker
+        env:
+          ALTDATA_CONTACT: ${{ secrets.ALTDATA_CONTACT }}
+          COURTLISTENER_TOKEN: ${{ secrets.COURTLISTENER_TOKEN }}
+          LAWSUIT_DEBUG: ${{ github.event_name == 'push' && '1' || '0' }}
+        run: python lawsuit_watch.py
+
+      - name: Save the new data into the repo
+        if: always()
+        run: |
+          git config user.name "altdata-watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/lawsuits || true
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "Lawsuit radar $(date -u +%Y-%m-%d)"
+            git pull --rebase
+            git push
+          fi

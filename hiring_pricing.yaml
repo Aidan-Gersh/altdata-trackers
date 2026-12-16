@@ -1,0 +1,33 @@
+# =============================================================================
+# hiring_pricing.yaml: settings for the hiring + pricing page tracker (hiring_pricing.py).
+# Read HIRING_PRICING.md for what it does.
+# =============================================================================
+# HIRING: every company in watchlist.yaml with a "jobs:" line is covered automatically.
+# Add more companies (e.g. rivals) under extra_jobs, same format as the watchlist:
+#   board: <word from a Greenhouse / Lever / Ashby careers URL>
+#   workday: <Workday careers page URL>   (Workday often blocks GitHub's computers; it's
+#                                          tried once, politely, and reported if blocked)
+extra_jobs: {}
+#  TNDM:
+#    workday: https://tandemdiabetes.wd5.myworkdayjobs.com/External
+
+# Words to count in job titles (a sudden jump is a lead), for every company.
+title_keywords: [AI, automation, restructuring, transformation, integration, international,
+                 sales, manufacturing, quality, regulatory, supply chain]
+
+# ONLINE STORES on Shopify (many consumer brands). We read the store's public product list
+# (<site>/products.json) and track every price, discount ("was $X") and sold-out flag.
+# Rising discounts or sold-outs are a read on demand and pricing power.
+shopify:
+  COCO: https://vitacoco.com
+
+# PRICING / INFO PAGES: any web page. Saves the text, pulls every $ price, and when the page
+# changes, lists the sentences that were added and removed. On the first run it also reads
+# up to 24 old copies from the Wayback Machine to build price history.
+# (Pages already listed under "pages:" in watchlist.yaml are included automatically.)
+pages:
+  PODD:
+    - url: https://www.omnipod.com/en-au/omnipod-5-price-made-simple
+      keywords: [price, per pod, per day, subsidy, NDSS]
+    - url: https://www.omnipod.com/is-omnipod-right-for-me/coverage/pharmacy
+      keywords: [pharmacy, copay, coverage, Medicare, "$0"]

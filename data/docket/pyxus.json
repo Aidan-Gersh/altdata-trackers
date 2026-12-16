@@ -1,0 +1,130 @@
+{
+ "slug": "pyxus",
+ "name": "Pyxus International",
+ "date": "2026-12-16",
+ "docket": null,
+ "one_look": [
+  "**Company side:** the company.",
+  "**Pushing back:** no court case yet. Out of court, watch for a creditor cooperation agreement, lenders left out of an exchange (uptier / drop-down) and lawsuits from them."
+ ],
+ "questions": [
+  "Read the first-day declaration for Pyxus International: what went wrong, and who is lending the DIP?"
+ ],
+ "health": {
+  "court": 0,
+  "rss": 0,
+  "sec": 12,
+  "letters": 0,
+  "news": 5
+ },
+ "why": {},
+ "parties": [],
+ "fights": [],
+ "milestones": [],
+ "dip": {},
+ "support": [],
+ "votes": [],
+ "vote_lines": [],
+ "quotes": [
+  {
+   "quote": "Pursuant to the Transaction Support Agreement, the Company and its subsidiaries have agreed to commence the Notes Exchange Offer no later than ten days after the effective date of the Transaction Support Agreement, and to commence the Pyxus Term Loan Exchange Offer, the Intabex Term Loan Exchange Offer and the Equity Offering (as defined below) as promptly as reasonably practicable thereafter.",
+   "date": "2026-11-05",
+   "source": "SEC EX-99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/939930/000093993026000047/tsapressreleaseexhibit992.htm",
+   "tags": [
+    "support",
+    "plan"
+   ]
+  },
+  {
+   "quote": "Pyxus International, Inc. Enters Transaction Support Agreement for Debt Exchanges and $85,000,000 Equity Offering",
+   "date": "2026-11-06",
+   "source": "Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYlFRMGR5SFg4UmZyc0dFTWVtS2dkUktDVnpmdE0xMGt4TmNiWjFwUnBYM3dpeDRmU0lfaUthSmNPa0pVVHo3NGM0aTlEempOZ01PNThIQzM2bjJlY0ptcFZHQUhQY3NnM2RPZmExOWxrWkJILXlQQURfTndJa2VLLS02akVMLXc3MDJBU2EyVm5LRnZyYmpqQTJfS0hFREpvUkU1b1hyQWV4TmttZVZkNmtyQkgyQnlfUWlzOQ?oc=5",
+   "tags": [
+    "support"
+   ]
+  },
+  {
+   "quote": "The remaining $42,500,000 will be allocated pro rata among all Eligible Holder participants, and of which $37,500,000 will be backstopped by the Backstop Parties (as defined below).",
+   "date": "2026-11-05",
+   "source": "SEC EX-99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/939930/000093993026000047/tsapressreleaseexhibit992.htm",
+   "tags": [
+    "support"
+   ]
+  },
+  {
+   "quote": "Pyxus Announces Transaction Support Agreement",
+   "date": "2026-11-06",
+   "source": "Tobacco Reporter",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd3pnaE9Ud2I2M0xGRUp6eV9PeWZXUVhSZnctUWQzYlBaT0JUc0Qxa3ZHYWR6ZEUtQmZ5YUVkZi01OGYzSlQzY25teVNHQUFsZnR4VjdtNmdSWFhDVlRRbzJ3RUhZVFRNc3NqYkRxQ0J6bTdWdGFxa21WSTFCSmlwbzI3aWhWM3ZkbHdKMVhB?oc=5",
+   "tags": [
+    "support"
+   ]
+  },
+  {
+   "quote": "The Supporting Holders hold approximately (i) 67.9% of the aggregate principal amount of the loans outstanding under Pyxus Holdings\u2019 Intabex term loan facility (the \"Intabex Term Loans\");",
+   "date": "2026-11-05",
+   "source": "SEC EX-99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/939930/000093993026000047/tsapressreleaseexhibit992.htm",
+   "tags": [
+    "support"
+   ]
+  },
+  {
+   "quote": "The settlement date for the Exchange Offer and the Consent Solicitation is expected to occur on December 15, 2026 (the \"Settlement Date\"), which is the third business day following the Expiration Date.",
+   "date": "2026-12-11",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/939930/000093993026000063/exhibit991pressreleaseford.htm",
+   "tags": [
+    "vote"
+   ]
+  },
+  {
+   "quote": "Kroll Issuer Services (US) has been appointed as the exchange agent and information agent for the Exchange Offer and the Consent Solicitation (the \"Information Agent\").",
+   "date": "2026-12-11",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/939930/000093993026000063/exhibit991pressreleaseford.htm",
+   "tags": [
+    "vote"
+   ]
+  },
+  {
+   "quote": "You may also contact your broker, dealer, commercial bank, trust company or other nominee for assistance concerning the Exchange Offer or Consent Solicitation.",
+   "date": "2026-12-11",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/939930/000093993026000063/exhibit991pressreleaseford.htm",
+   "tags": [
+    "vote"
+   ]
+  },
+  {
+   "quote": "Pyxus International, Inc. Announces Expiration and Final Results of its Previously Announced Exchange Offer and Consent Solicitation",
+   "date": "2026-12-11",
+   "source": "Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbFFtOEw1akpfR1pINFdYUGRmSjNjeHNCTDdOT1dkQ3dIRVkzV3ROZnZFaGsyaHlkUXdlQmFSZlhFd29HR2NNSThTMVVaemdwT1hiU3Y0cDRqbGxUZmZUNno3STJkRnpHM01MUDdCYXcycnFxYU5kbFJyY0pYVFVDdzFrWE84VTVERDBqbnJ4dGpUWlVOU3R1X3FoNWVTM0JTeFdUYnR0WkR2M2VSVnA2WEtuWW16NWU1akln?oc=5",
+   "tags": [
+    "vote"
+   ]
+  },
+  {
+   "quote": "Pyxus Announces Expiration and Final Results of its Previously Announced Exchange Offer and Consent Solicitation",
+   "date": "2026-12-11",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNakotZTF6Ul9nYktKQ2pMRHlXdVZXWkdJNm43N0NKVVlWWUIzbDNoS0duN1lJOHE3NjZUUHhrbDBkQW1aMWpZQkI4dE1RTEtCWUYyWTJrYXNqUkZmZkJHNDJSYmR3cXJHY1czdmpMRXZaUG5vZGxKTjZ5VXcwTEZMak91cjFJTVVmaUJaTWVKMUh5cUVSZkUza29YNFJ2MXJMQ1JzZWNIZ2RJLTVVeW4yTS1NMkx0eWRNOXVDUzZ0djlVRE9ZQ3ZSVndRZG5yTk1lWDRjVWRxbDlwRWJzYVFDd3VNbEZQcUVud2pDM0N0NHpUd0pwT2FIRWRicFU0cWhJM0c0?oc=5",
+   "tags": [
+    "vote"
+   ]
+  }
+ ],
+ "cause": [],
+ "fight_lines": [],
+ "cleansing": [
+  {
+   "date": "2026-11-05",
+   "url": "https://www.sec.gov/Archives/edgar/data/939930/000093993026000047/ex991-pyxusxcleansingmat.htm",
+   "desc": "EX-99.1"
+  }
+ ]
+}

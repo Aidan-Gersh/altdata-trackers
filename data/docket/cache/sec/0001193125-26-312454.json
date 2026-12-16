@@ -1,0 +1,55 @@
+{
+ "date": "2026-07-22",
+ "items": [
+  "2.02",
+  "7.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1108109/000119312526312454/cyh-20260722.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108109/000119312526312454/cyh-ex99_1.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "Net income attributable to Community Health Systems, Inc. stockholders for the three months ended June 30, 2026, decreased when compared to the same period in 2025, primarily due to a period-over-period change in loss (gain) from early extinguishment of debt, a period-over-period change in impairment and (gain) loss on sale of businesses and the factors that contributed to a decrease in Adjusted EBITDA as noted below, partially offset by a decrease in the provision for income taxes and interest expense.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "The decrease in Adjusted EBITDA for the three months ended June 30, 2026, compared to the same period in 2025, is primarily attributable to divestitures, an unfavorable change in payor mix and higher medical specialist fees, partially offset by increased volumes and reimbursement rates, a higher net benefit from supplemental reimbursement programs, and lower contract labor and professional liability expenses.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Net income attributable to Community Health Systems, Inc. stockholders for the six months ended June 30, 2026, decreased when compared to the same period in 2025, primarily due to a period-over-period change in loss (gain) from early extinguishment of debt, an increase in the provision for income taxes and the factors that contributed to a decrease in Adjusted EBITDA as noted below, partially offset by lower interest expense.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "The decrease in Adjusted EBITDA for the six months ended June 30, 2026, compared to the same period in 2025, is primarily attributable to divestitures, an unfavorable change in payor mix and higher medical specialist fees, partially offset by increased reimbursement rates, a higher net benefit from supplemental reimbursement programs, and lower contract labor and professional liability expenses.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "As of July 22, 2026, the Company\u2019s subsidiaries own or lease 60 affiliated hospitals with more than 8,000 beds and operate more than 800 sites of care, including physician practices, urgent care centers, freestanding emergency departments, occupational medicine clinics, imaging centers, cancer centers and ambulatory surgery centers.",
+     "tags": [
+      "plan"
+     ]
+    }
+   ]
+  }
+ ]
+}

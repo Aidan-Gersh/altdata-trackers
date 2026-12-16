@@ -1,0 +1,80 @@
+# Weekly catalyst calendar (earnings, debt maturities, lock-ups, FDA dates, readouts...).
+# Every Monday, GitHub runs catalysts_watch.py on a free computer and saves the calendar to
+# data/catalysts/LATEST.md and data/catalysts/catalysts.ics. Uses no Claude credits.
+# You never need to edit this file; to change WHAT it covers, edit catalysts.yaml or watchlist.yaml.
+name: Weekly catalyst calendar
+
+on:
+  schedule:
+    - cron: "0 13 * * 1"     # every Monday 13:00 UTC = 8 AM Michigan time (before the 14:00 digest email)
+  workflow_dispatch:          # "Run workflow" button on the Actions tab
+  pull_request:               # test run when the calendar code changes (saves nothing to the repo)
+    paths:
+      - "catalysts_watch.py"
+      - "catalysts.yaml"
+      - "altdata/catalysts.py"
+      - ".github/workflows/catalysts.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalyst-calendar-${{ github.event_name }}
+  cancel-in-progress: false
+
+jobs:
+  catalysts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Offline self-test
+        run: python examples/test_catalysts.py > /dev/null
+
+      - name: Build the catalyst calendar
+        env:
+          ALTDATA_CONTACT: ${{ secrets.ALTDATA_CONTACT }}
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            python catalysts_watch.py --out test-output/catalysts --dry-run
+            # also try a few outside names that exercise every source (biotech, bonds, recent IPO)
+            python catalysts_watch.py --only VKTX,CCL,CRCL --out test-output/sample --dry-run
+          else
+            python catalysts_watch.py
+          fi
+
+      - name: Show the calendar in the log
+        if: always()
+        run: cat data/catalysts/LATEST.md test-output/*/LATEST.md 2>/dev/null || true
+
+      - name: Keep a copy on the run page (download the .ics from here too)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: catalyst-calendar
+          path: |
+            data/catalysts/
+            test-output/
+          if-no-files-found: ignore
+
+      - name: Save the new calendar into the repo
+        if: always() && github.event_name != 'pull_request'
+        run: |
+          git config user.name "altdata-watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/catalysts
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "Weekly catalyst calendar $(date -u +%Y-%m-%d)"
+            git pull --rebase    # in case another watcher pushed in the meantime
+            git push
+          fi

@@ -1,0 +1,5 @@
+tranche,amount,amount_concept,maturity,seniority,rank,price,cum_debt,turns,capacity
+Foreign Line of Credit,1204262000.0,DebtInstrumentCarryingAmount,,Revolver / ABL,1,,1204262000.0,6.7,
+ABL Credit Facility,,,,Revolver / ABL,1,,1204262000.0,6.7,150000000.0
+Revolving Line of Credit,,,,Revolver / ABL,1,,1204262000.0,6.7,170000000.0
+Line of Credit,,,,Revolver / ABL,1,,1204262000.0,6.7,317925000.0

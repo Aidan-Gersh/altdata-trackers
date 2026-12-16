@@ -1,0 +1,17 @@
+{
+ "date": "2025-08-22",
+ "items": [
+  "1.01",
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1898795/000189879525000176/lvwr-20250822.htm",
+   "cleansing": false,
+   "sentences": []
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-11",
+ "items": [
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/939930/000093993026000063/pyx-20261211.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/939930/000093993026000063/exhibit991pressreleaseford.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "Tel: (919) 379-4300 6001 Hospitality Court Fax: (919) 379-4346 Suite 100 www.pyxus.com Morrisville, NC 27560-2009 USA NEWS RELEASE Contact: Tomas Grigera (919) 379-4300 Pyxus Announces Expiration and Final Results of its Previously Announced Exchange Offer and Consent Solicitation 96% Participation Across all Debt Exchange Offers Morrisville, N.C. \u2013 December 11, 2026 \u2013 Pyxus International, Inc.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Company also announced the final results of the related solicitation of consents (the \"Consent Solicitation\") to adopt certain proposed amendments to the indenture governing the Existing Notes (the \"Existing Notes Indenture\"), the Existing Notes and the related intercreditor and security documents (the \"Proposed Amendments\") and to release all of the collateral securing the Existing Notes (the \"Proposed Collateral Release\"), each as more fully described in the Offering Memorandum (as defined below) and in the Company\u2019s press release dated December 3, 2026.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Exchange Offer and the Consent Solicitation are being made on the terms and subject to the conditions set forth in the Confidential Offering Memorandum and Consent Solicitation Statement, dated November 10, 2026 (the \"Offering Memorandum\").",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The settlement date for the Exchange Offer and the Consent Solicitation is expected to occur on December 15, 2026 (the \"Settlement Date\"), which is the third business day following the Expiration Date.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "As previously announced, since the Issuer received the requisite consents in the Consent Solicitation to adopt the Proposed Amendments and the Proposed Collateral Release, the Issuer, the guarantors party to the Existing Notes Indenture, the trustee and the collateral agent thereunder will execute a supplemental indenture (the \"Existing Notes Supplemental Indenture\") to amend the Existing Notes Indenture to give effect to the Proposed Amendments and the Proposed Collateral Release, which will become operative as of the Settlement Date.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Kroll Issuer Services (US) has been appointed as the exchange agent and information agent for the Exchange Offer and the Consent Solicitation (the \"Information Agent\").",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Any questions regarding the Exchange Offer and the Consent Solicitation and requests for copies of the Offering Memorandum may be directed to the Information Agent by phone at (833) 412-3297 (U.S./Canada) or by phone at (646) 825-2899 (International) or by email at pyxus@is.kroll.com.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "You may also contact your broker, dealer, commercial bank, trust company or other nominee for assistance concerning the Exchange Offer or Consent Solicitation.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Holders of Existing Notes who certified that they are eligible to participate in the Exchange Offer and the Consent Solicitation pursuant to at least one of the foregoing conditions are referred to as \"Eligible Holders.\" Only Eligible Holders who have completed and returned the Eligibility Letter to the Information Agent are authorized to receive or review the Offering Memorandum or to participate in the Exchange Offer and the Consent Solicitation.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Additionally, in order to participate in the Exchange Offer and the Consent Solicitation, Eligible Holders that are resident in Canada are required to be \"accredited investors\" and \"permitted clients\" (each as defined under applicable Canadian securities laws) and were required to complete, sign and submit to the Information Agent a Canadian Eligibility Form, which was attached to the Eligibility Letter.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Driven by a united purpose-to transform people's lives, so that together we can grow a better world-Pyxus International, its subsidiaries and affiliates, are trusted providers of responsibly sourced, independently verified, sustainable and traceable products and ingredients.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Disclaimer This press release is for informational purposes only and does not constitute an offer to sell or the solicitation of an offer to buy any securities, nor a solicitation of consents from any holders of securities, nor shall there be any sale of securities or solicitation of consents in any jurisdiction in which such offer, solicitation or sale would be unlawful prior to the registration or qualification under the securities laws of any such jurisdiction.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Exchange Offer and the Consent Solicitation are being made solely on the terms and subject to the conditions set forth in the Offering Memorandum and the information in this press release is qualified by reference to such Offering Memorandum.",
+     "tags": [
+      "vote"
+     ]
+    }
+   ]
+  }
+ ]
+}

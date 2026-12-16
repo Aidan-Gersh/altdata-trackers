@@ -1,0 +1,21 @@
+ticker,step,ok,note,run_date
+PODD,read 10-Q 2026-11-04,True,"18 concentration tags, 0 named counterparties",2026-12-15
+PODD,read 10-Q 2026-08-05,True,"18 concentration tags, 0 named counterparties",2026-12-15
+PODD,read 10-Q 2026-05-06,True,"12 concentration tags, 0 named counterparties",2026-12-15
+PODD,read 10-K 2026-02-18,True,"15 concentration tags, 10 named counterparties",2026-12-15
+PODD,read 10-K 2025-02-21,True,"15 concentration tags, 9 named counterparties",2026-12-15
+PODD,read 10-K 2024-02-23,True,"13 concentration tags, 17 named counterparties",2026-12-15
+PODD,"named by ""Omnipod""",True,5 companies,2026-12-15
+PODD,"named by ""Insulet""",True,18 companies,2026-12-15
+207940.KS,"named by ""Samsung Biologics""",True,10 companies,2026-12-15
+COCO,read 10-Q 2026-10-22,True,"18 concentration tags, 0 named counterparties",2026-12-15
+COCO,read 10-Q 2026-07-23,True,"18 concentration tags, 0 named counterparties",2026-12-15
+COCO,read 10-Q 2026-04-29,True,"18 concentration tags, 0 named counterparties",2026-12-15
+COCO,read 10-K 2026-02-18,True,"21 concentration tags, 11 named counterparties",2026-12-15
+COCO,read 10-K 2025-02-26,True,"19 concentration tags, 20 named counterparties",2026-12-15
+COCO,read 10-K 2024-02-29,True,"23 concentration tags, 17 named counterparties",2026-12-15
+COCO,"named by ""Vita Coco""",True,6 companies,2026-12-15
+PODD,"named by ""Omnipod""",True,5 companies,2026-12-15
+PODD,"named by ""Insulet""",True,18 companies,2026-12-15
+207940.KS,"named by ""Samsung Biologics""",True,10 companies,2026-12-15
+COCO,"named by ""Vita Coco""",True,6 companies,2026-12-15

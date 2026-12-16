@@ -1,0 +1,31 @@
+{
+ "date": "2026-07-29",
+ "items": [
+  "3.01",
+  "7.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1898795/000189879526000078/lvwr-20260723.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000078/lvwrexhibit9917-29x2026.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "Some of these risks and uncertainties may in the future be amplified by new risk factors and uncertainties that may emerge from time to time, and it is not possible for management to predict all risk factors and uncertainties.",
+     "tags": [
+      "plan"
+     ]
+    }
+   ]
+  }
+ ]
+}

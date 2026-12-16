@@ -1,0 +1,57 @@
+# Weekly satellite pictures + ship tracking (IMF PortWatch + Sentinel-2). Free, no keys.
+# Runs on GitHub's computers, no Claude credits, feeds the Monday digest email and Pitch HQ.
+# You never need to edit this file; to change WHAT it tracks, edit satship.yaml.
+name: Satellite + shipping
+
+on:
+  schedule:
+    - cron: "55 12 * * 1"    # every Monday 12:55 UTC = 7:55 AM Michigan time (before the 14:00 digest)
+  workflow_dispatch:          # "Run workflow" button on the Actions tab
+  push:                       # test run when Claude changes this tool on a claude/ branch
+    branches: ["claude/**"]
+    paths:
+      - "satship_watch.py"
+      - "satship.yaml"
+      - ".github/workflows/satship.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: satship-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  track:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      # rasterio reads small windows of the satellite files straight from Amazon's cloud
+      - run: pip install -r requirements.txt rasterio pillow
+
+      - name: Run the tracker
+        env:
+          AWS_NO_SIGN_REQUEST: "YES"                  # Sentinel-2 files are public: no account needed
+          GDAL_DISABLE_READDIR_ON_OPEN: "EMPTY_DIR"   # makes reading cloud files much faster
+        run: python satship_watch.py
+
+      - name: Save the new data into the repo
+        if: always()
+        run: |
+          git config user.name "altdata-watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/satship || true
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "Satellite + shipping $(date -u +%Y-%m-%d)"
+            git pull --rebase
+            git push
+          fi

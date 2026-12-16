@@ -1,0 +1,81 @@
+# =============================================================================
+# lme.yaml: the knobs for the LME tracker (lme_watch.py).
+#
+# An LME ("liability management exercise") is an OUT-OF-COURT deal where a stressed company
+# reshuffles its debt: some lenders get moved ahead of others (uptier), valuable assets get
+# moved away from lenders' collateral (drop-down), or new debt gets two claims instead of one
+# (double-dip). They are the hottest topic in restructuring interviews. Full primer: LME.md.
+#
+# Every weekday lme_watch.py searches SEC filings and news for new LMEs, labels each one by
+# type, and writes data/lme/LATEST.md (in the Monday digest) + data/lme/events.csv (history).
+# The restructuring war room reads events.csv and adds an LME section to each case file.
+#
+# You can edit this file on github.com (pencil icon, then "Commit changes").
+# Same format rules as watchlist.yaml: 2 spaces of indentation, never Tab. "#" = a note.
+# =============================================================================
+
+settings:
+  days_back: 10            # SEC filings from the last 10 days (an event is never counted twice)
+  report_days: 7           # the report's "this week" section covers 7 days
+  max_hits_per_search: 200 # safety cap per SEC search
+  max_docs: 120            # most SEC documents to open per run (each one is one SEC request)
+  scoreboard_days: 120     # how far back the "running scoreboard" section looks
+
+# SEC full-text searches. "Text in double quotes" must appear exactly. Two quoted phrases
+# side by side must BOTH appear. OR = either one.
+#   forms: 8-K = news event; SC TO-I = a company offering to swap / buy back its own debt.
+sec_searches:
+  - id: lme_words
+    query: '"uptier" OR "up-tier" OR "drop-down transaction" OR "dropdown transaction" OR "double-dip" OR "pari plus"'
+    forms: 8-K,SC TO-I
+  - id: lme_named
+    query: '"liability management transaction" OR "liability management transactions" OR "liability management exercise"'
+    forms: 8-K,SC TO-I
+  - id: super_priority
+    query: '"super-priority" "exchange" OR "superpriority" "exchange" OR "super priority" "exchange"'
+    forms: 8-K,SC TO-I
+  - id: first_out
+    query: '"first-out" "second-out" OR "first out" "second out"'
+    forms: 8-K,SC TO-I
+  - id: exchange_consent
+    query: '"exchange offer" "consent solicitation" OR "exchange offers" "consent solicitations" OR "exit consents"'
+    forms: 8-K,SC TO-I
+  - id: non_pro_rata
+    query: '"non-pro rata" OR "non pro rata" OR "priming"'
+    forms: 8-K
+  - id: amend_extend
+    query: '"amend and extend" OR "amend-and-extend" OR "maturity extension" OR "extend the maturity"'
+    forms: 8-K
+  - id: tsa_exchange
+    query: '"transaction support agreement" OR "cooperation agreement" "lenders"'
+    forms: 8-K
+
+# Google News searches (catch private, sponsor-owned companies, which do most LMEs, plus rating
+# agencies calling an LME a default). "when:Nd" is added automatically.
+news_days: 7
+news_engines: [google, bing]   # both free; Bing catches trade press Google sometimes misses
+news_queries:
+  - '"uptier"'
+  - '"up-tier" debt'
+  - '"drop-down" lenders'
+  - '"dropdown" lenders'
+  - '"double-dip" lenders OR financing OR notes'
+  - '"liability management" lenders'
+  - '"liability management exercise"'
+  - '"liability management transaction"'
+  - '"distressed exchange"'
+  - '"distressed debt exchange"'
+  - '"selective default"'
+  - '"restricted default" Fitch'
+  - '"limited default" Moody''s'
+  - '"cooperation agreement" lenders'
+  - '"pari plus"'
+  - '"non-pro rata" lenders'
+  - '"priming" lenders debt'
+  - '"excluded lenders"'
+
+# Companies to always flag (shown at the top when they appear). Use the name the news uses.
+watch: []
+# Headlines / companies to ignore (any part of the name or headline, not case-sensitive).
+ignore:
+  - "double-dip recession"

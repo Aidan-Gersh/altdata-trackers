@@ -1,0 +1,257 @@
+{
+ "events": [
+  {
+   "date": "2026-12-04",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526487276/d33471d8k.htm"
+  },
+  {
+   "date": "2026-11-13",
+   "what": "Late quarterly report (NT 10-Q)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526460615/d157101dnt10q.htm"
+  },
+  {
+   "date": "2026-11-05",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526448516/d122780d8k.htm"
+  },
+  {
+   "date": "2026-11-03",
+   "what": "Bankruptcy filed (8-K item 1.03)",
+   "weight": 5,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526444164/d141618d8k.htm"
+  },
+  {
+   "date": "2026-11-03",
+   "what": "Debt default / acceleration triggered (8-K item 2.04)",
+   "weight": 4,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526444164/d141618d8k.htm"
+  },
+  {
+   "date": "2026-11-03",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526444164/d141618d8k.htm"
+  },
+  {
+   "date": "2026-09-11",
+   "what": "Debt default / acceleration triggered (8-K item 2.04)",
+   "weight": 4,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526388621/d94769d8k.htm"
+  },
+  {
+   "date": "2026-09-11",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526388621/d94769d8k.htm"
+  },
+  {
+   "date": "2026-07-17",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526307964/d116036d8k.htm"
+  },
+  {
+   "date": "2026-05-28",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1503802/000150380226000027/kpti-20260521.htm"
+  },
+  {
+   "date": "2025-10-08",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1503802/000119312525233983/d940170d8k.htm"
+  },
+  {
+   "date": "2025-09-11",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1503802/000150380225000006/kpti-20250905.htm"
+  },
+  {
+   "date": "2025-05-29",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1503802/000095017025079009/kpti-20250528.htm"
+  },
+  {
+   "date": "2025-01-31",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1503802/000119312525018385/d914351d8k.htm"
+  },
+  {
+   "date": "2025-01-02",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1503802/000095017025000092/kpti-20250102.htm"
+  }
+ ],
+ "profile": {
+  "name": "Karyopharm Therapeutics Inc.",
+  "sic": "Pharmaceutical Preparations",
+  "tickers": [
+   "KPTIQ"
+  ],
+  "exchanges": [
+   "OTC"
+  ],
+  "state": "DE",
+  "fiscal_year_end": "1231"
+ },
+ "periodic": {
+  "form": "10-Q",
+  "filed": "2026-08-13",
+  "accession": "0001193125-26-347906",
+  "doc": "kpti-20260630.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526347906/kpti-20260630.htm",
+  "period": "2026-06-30"
+ },
+ "totals": {
+  "revenue": 141570000,
+  "revenue_end": "2026-06-30",
+  "op_income": -88846000,
+  "op_income_end": "2026-06-30",
+  "da": 959000,
+  "da_end": "2020-09-30",
+  "interest": 26988000,
+  "interest_end": "2024-06-30",
+  "cfo": -65347000,
+  "cfo_end": "2026-06-30",
+  "capex": 0,
+  "capex_end": "2025-12-31",
+  "net_income": -225810000,
+  "net_income_end": "2026-06-30",
+  "cash": 54980000,
+  "cash_end": "2026-06-30",
+  "debt": 169293000,
+  "debt_end": "2021-12-31",
+  "liabilities": 441485000,
+  "liabilities_end": "2026-06-30",
+  "assets": 111317000,
+  "assets_end": "2026-06-30",
+  "equity": -330168000,
+  "equity_end": "2026-06-30",
+  "shares": 22681460,
+  "impairments": 0,
+  "ebitda": -87887000,
+  "fcf": -65347000
+ },
+ "tranches": [
+  {
+   "tranche": "Senior secured term loan, net of current portion",
+   "member": "",
+   "amount": 85047000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Senior secured term loan",
+   "member": "",
+   "amount": 40307000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Convertible senior notes due 2029",
+   "member": "",
+   "amount": 98650000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2029",
+   "seniority": "Convertible",
+   "rank": 5
+  },
+  {
+   "tranche": "Convertible senior notes due 2028",
+   "member": "",
+   "amount": 25937000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2028",
+   "seniority": "Convertible",
+   "rank": 5
+  },
+  {
+   "tranche": "Credit Agreement and Term Loan",
+   "member": "kpti:CreditAgreementAndTermLoanMember / us-gaap:LineOfCreditMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "capacity": 100000000.0,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  }
+ ],
+ "bs_date": "",
+ "diag": {
+  "InterestExpenseDebtExcludingAmortization | DebtInstrumentAxis": 6,
+  "InterestExpenseDebt | DebtInstrumentAxis": 6,
+  "DebtInstrumentFaceAmount | DebtInstrumentAxis": 5,
+  "DebtConversionConvertedInstrumentSharesIssued1 | DebtInstrumentAxis": 5,
+  "DebtConversionConvertedInstrumentAmount1 | DebtInstrumentAxis": 5,
+  "DebtInstrumentInterestRateDuringPeriod | DebtInstrumentAxis": 4,
+  "DebtInstrumentBasisSpreadOnVariableRate1 | CreditFacilityAxis + VariableRateAxis": 4,
+  "DebtConversionConvertedInstrumentAmount1 | DebtInstrumentAxis + ShortTermDebtTypeAxis": 4,
+  "DebtInstrumentEstimatedFairValue | DebtInstrumentAxis": 4,
+  "DebtInstrumentInterestRateEffectivePercentage | DebtInstrumentAxis": 3,
+  "AvailableForSaleSecuritiesDebtSecuritiesCurrent | (no axis)": 2,
+  "SecuredDebtCurrent | (no axis)": 2,
+  "ConvertibleSeniorNotesDueTwoThousandTwentyNine | (no axis)": 2,
+  "ConvertibleSeniorNotesDueTwoThousandTwentyEight | (no axis)": 2,
+  "SecuredLongTermDebt | (no axis)": 2,
+  "InterestExpenseLongTermDebt | (no axis)": 2,
+  "PaymentsToAcquireAvailableForSaleSecuritiesDebt | (no axis)": 2,
+  "MinimumLiquidityCovenantPercentageOfNetCashProceedsReceivedFromCertainDebtAndEquityIssuances | DebtInstrumentAxis + RangeAxis + StatementScenarioAxis": 2,
+  "DebtInstrumentFaceAmount | DebtInstrumentAxis + LegalEntityAxis": 2,
+  "DebtConversionConvertedInstrumentSharesIssued1 | DebtInstrumentAxis + ShortTermDebtTypeAxis": 2,
+  "DebtInstrumentConvertibleConversionPrice1 | DebtInstrumentAxis + ShortTermDebtTypeAxis": 2,
+  "DebtInstrumentRedemptionPricePercentage | DebtInstrumentAxis": 2,
+  "CumulativePaymentsOfDebt | LegalEntityAxis + TypeOfArrangementAxis": 2,
+  "RepaymentsOfDebt | DebtInstrumentAxis": 1,
+  "LineOfCreditFacilityMaximumBorrowingCapacity | CreditFacilityAxis + DebtInstrumentAxis": 1,
+  "ProceedsFromIssuanceOfDebt | DebtInstrumentAxis": 1,
+  "LineOfCreditFacilityPeriodicPaymentPrincipal | CreditFacilityAxis + StatementScenarioAxis": 1,
+  "PercentageOfLineOfCreditFacilityPeriodicPayment | CreditFacilityAxis": 1,
+  "DebtInstrumentPrepaymentPremiumPercentage | StatementScenarioAxis": 1,
+  "DebtInstrumentPrepaymentPremiumPercentageThereafter | (no axis)": 1,
+  "DebtInstrumentPrepaymentPremiumPercentage | (no axis)": 1,
+  "UnamortizedDebtIssuanceCostsAmortizedToInterestExpense | DebtInstrumentAxis": 1,
+  "ProceedsFromConvertibleDebt | DebtInstrumentAxis + ShortTermDebtTypeAxis": 1,
+  "DebtConversionConvertedInstrumentSharesIssued1 | DebtInstrumentAxis + StatementEquityComponentsAxis": 1,
+  "DebtConversionConvertedInstrumentOfPreFundedWarrants | DebtInstrumentAxis + StatementEquityComponentsAxis": 1,
+  "ProceedsFromConvertibleDebt | DebtInstrumentAxis": 1,
+  "DebtInstrumentConvertibleConversionPrice1 | DebtInstrumentAxis": 1,
+  "DebtInstrumentConvertibleThresholdTradingDays | DebtInstrumentAxis": 1,
+  "DebtInstrumentConvertibleThresholdConsecutiveTradingDays1 | DebtInstrumentAxis": 1,
+  "PercentageOfRedeemNotesAtPremiumWithProceeds | DebtInstrumentAxis": 1,
+  "DebtInstrumentFaceAmount | LongtermDebtTypeAxis": 1,
+  "DebtInstrumentFaceAmount | TypeOfArrangementAxis": 1,
+  "DebtInstrumentMaximumRemainingAmount | LegalEntityAxis": 1,
+  "DebtInstrumentInterestRateEffectivePercentage | TypeOfArrangementAxis": 1,
+  "DebtConversionConvertedInstrumentOfPreFundedWarrants | ClassOfWarrantOrRightAxis + DebtInstrumentAxis": 1
+ },
+ "captable_source": "debt table in the filing (HTML)",
+ "parser": 5
+}

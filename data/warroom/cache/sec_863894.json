@@ -1,0 +1,109 @@
+{
+ "events": [
+  {
+   "date": "2026-03-13",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/863894/000143774926008216/veru20260312_8k.htm"
+  },
+  {
+   "date": "2025-09-26",
+   "what": "Material contract terminated (8-K item 1.02)",
+   "weight": 2,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/863894/000143774925029912/veru20250923_8k.htm"
+  },
+  {
+   "date": "2025-03-14",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/863894/000143774925007742/veru20250314_8k.htm"
+  },
+  {
+   "date": "2025-02-28",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/863894/000119312525042467/d821788d8k.htm"
+  },
+  {
+   "date": "2025-01-03",
+   "what": "Material contract terminated (8-K item 1.02)",
+   "weight": 2,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/863894/000143774925000208/veru20241220_8k.htm"
+  },
+  {
+   "date": "2025-01-03",
+   "what": "Debt default / acceleration triggered (8-K item 2.04)",
+   "weight": 4,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/863894/000143774925000208/veru20241220_8k.htm"
+  }
+ ],
+ "profile": {
+  "name": "VERU INC.",
+  "sic": "Pharmaceutical Preparations",
+  "tickers": [
+   "VERU"
+  ],
+  "exchanges": [
+   "Nasdaq"
+  ],
+  "state": "WI",
+  "fiscal_year_end": "0930"
+ },
+ "periodic": {
+  "form": "10-K",
+  "filed": "2026-12-09",
+  "accession": "0001437749-26-039188",
+  "doc": "veru20260930_10k.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/863894/000143774926039188/veru20260930_10k.htm",
+  "period": "2026-09-30"
+ },
+ "totals": {
+  "revenue": 13846292,
+  "revenue_end": "2024-03-31",
+  "op_income": -26140684,
+  "op_income_end": "2026-09-30",
+  "da": 112859,
+  "da_end": "2026-09-30",
+  "interest": 1874658,
+  "interest_end": "2024-03-31",
+  "cfo": -27495295,
+  "cfo_end": "2026-09-30",
+  "capex": 3048,
+  "capex_end": "2026-09-30",
+  "net_income": -21573732,
+  "net_income_end": "2026-09-30",
+  "impair_int": 0,
+  "impair_int_end": "2024-09-30",
+  "cash": 17920915,
+  "cash_end": "2026-09-30",
+  "debt": 1702576,
+  "debt_end": "2018-12-31",
+  "debt_nc": 1702576,
+  "debt_nc_end": "2018-12-31",
+  "liabilities": 5939055,
+  "liabilities_end": "2026-09-30",
+  "assets": 29548588,
+  "assets_end": "2026-09-30",
+  "equity": 23609533,
+  "equity_end": "2026-09-30",
+  "shares": 18422365,
+  "impairments": 0,
+  "ebitda": -26027825,
+  "fcf": -27498343
+ },
+ "tranches": [],
+ "bs_date": "",
+ "diag": {
+  "GainsLossesOnExtinguishmentOfDebt | (no axis)": 4,
+  "UnamortizedDebtIssuanceExpense | SubsidiarySaleOfStockAxis": 3,
+  "PaymentsOfDebtExtinguishmentCosts | (no axis)": 2
+ },
+ "captable_source": "XBRL tags",
+ "parser": 5
+}

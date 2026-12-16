@@ -1,0 +1,37 @@
+# =============================================================================
+# device_complaints.yaml: settings for the FDA device complaints tracker
+# (device_complaints.py). Read DEVICE_COMPLAINTS.md for what it does.
+# =============================================================================
+# Your own names: every company in watchlist.yaml that has "fda_devices:" is covered
+# automatically (PODD today). Add more here. For each company give:
+#   manufacturer  the maker's name as the FDA writes it (one distinctive word is best,
+#                 e.g. INSULET). This counts EVERY product they make, so a product switch
+#                 (old pump -> new pump) doesn't look like a spike.
+#   devices       optional brand names to break the total down (e.g. OMNIPOD 5).
+#
+# Peers are rivals, used as a control group: if everyone's complaints jump at once, it's
+# probably an FDA reporting change, not a company problem. Give a ticker when the peer
+# is a US-listed company so its revenue can be pulled from SEC filings.
+# =============================================================================
+
+months: 36            # how far back to pull monthly counts (36 = 3 years)
+
+companies:
+  PODD:
+    name: Insulet
+    manufacturer: INSULET
+    devices: [OMNIPOD 5, OMNIPOD DASH]
+
+peers:
+  PODD:
+    - name: Tandem Diabetes Care
+      ticker: TNDM
+      manufacturer: TANDEM DIABETES
+    - name: Beta Bionics
+      ticker: BBNX
+      manufacturer: BETA BIONICS
+    - name: Medtronic MiniMed (diabetes)
+      manufacturer: MINIMED
+    - name: Dexcom (CGMs used with pumps)
+      ticker: DXCM
+      manufacturer: DEXCOM

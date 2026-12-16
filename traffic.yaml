@@ -1,0 +1,211 @@
+# =============================================================================
+# traffic.yaml: what the web traffic + app rank tracker (traffic_watch.py) follows.
+# =============================================================================
+# Plain English: every day GitHub's free computers check, for each company below,
+#   * its App Store app: star rating, TOTAL number of ratings (the daily increase is a
+#     download proxy), and where it ranks on Apple's top charts (overall and its category)
+#   * its Google Play app: the EXACT install count (Google shows "100M+" on the page but the
+#     data underneath has the real number, so the daily increase = installs per day)
+#   * its websites: Tranco rank (a research-grade ranking of the top 1 million websites,
+#     built from several traffic panels; the free stand-in for Similarweb)
+#   * the Wayback Machine's old copies of the App Store page, to rebuild YEARS of rating
+#     counts the company never published, and line them up against reported revenue.
+# It also saves the whole top 200 of Apple's charts every day and flags PUBLIC companies'
+# apps that are climbing or falling fast (an idea screen across the market).
+#
+# To add a company: copy a block, change the values. "apple"/"play" find the app by its
+# store search name; "developer" must be part of the developer's name (stops look-alike apps
+# from matching). Leave out any part you don't need. peer_of: marks a control group (is it the
+# company, or the whole category?).
+# =============================================================================
+
+companies:
+  # ---- your watchlist
+  - ticker: PODD
+    apps:
+      - {apple: "Omnipod 5", play: "Omnipod 5", developer: Insulet}
+    domains: [omnipod.com, insulet.com]
+  - ticker: TNDM
+    peer_of: PODD
+    apps:
+      - {apple: "t:slim mobile app", play: "t:slim mobile", developer: Tandem}
+    domains: [tandemdiabetes.com]
+  - ticker: COCO
+    domains: [vitacoco.com]
+  - ticker: HARMLESS (private)
+    peer_of: COCO
+    domains: [harmlessharvest.com]
+  - ticker: 207940.KS
+    domains: [samsungbiologics.com]
+  - ticker: LONN.SW
+    peer_of: 207940.KS
+    domains: [lonza.com]
+
+  # ---- names from your pitch library (and their closest peers)
+  - ticker: ABNB
+    apps:
+      - {apple: "Airbnb", play: "Airbnb", developer: Airbnb}
+    domains: [airbnb.com]
+  - ticker: EXPE
+    peer_of: ABNB
+    apps:
+      - {apple: "Vrbo Vacation Rentals", play: "Vrbo Vacation Rentals", developer: "Expedia"}
+      - {apple: "Expedia: Hotels, Flights & Car", play: "Expedia", developer: "Expedia"}
+    domains: [vrbo.com, expedia.com]
+  - ticker: BKNG
+    peer_of: ABNB
+    apps:
+      - {apple: "Booking.com: Hotels & Travel", play: "Booking.com", developer: "Booking.com"}
+    domains: [booking.com]
+  - ticker: BROS
+    apps:
+      - {apple: "Dutch Bros", play: "Dutch Bros", developer: "Dutch"}
+    domains: [dutchbros.com]
+  - ticker: SBUX
+    peer_of: BROS
+    apps:
+      - {apple: "Starbucks", play: "Starbucks", developer: "Starbucks"}
+    domains: [starbucks.com]
+  - ticker: MTCH
+    apps:
+      - {apple: "Tinder Dating App", play: "Tinder", developer: "Tinder"}
+      - {apple: "Hinge Dating App", play: "Hinge", developer: "Hinge"}
+    domains: [tinder.com, hinge.co, match.com]
+  - ticker: BMBL
+    peer_of: MTCH
+    apps:
+      - {apple: "Bumble Dating App", play: "Bumble", developer: "Bumble"}
+    domains: [bumble.com]
+  - ticker: SIG
+    domains: [kay.com, zales.com, jared.com]
+  - ticker: CPRT
+    apps:
+      - {apple: "Copart", play: "Copart", developer: "Copart"}
+    domains: [copart.com]
+  - ticker: RBA
+    peer_of: CPRT
+    domains: [iaai.com]     # IAA's buyer app didn't match a store search; add it here if you find its exact name
+  - ticker: DRVN
+    domains: [take5.com, drivenbrands.com]
+  - ticker: ONON
+    domains: [on.com]
+  - ticker: DECK
+    peer_of: ONON
+    domains: [hoka.com]
+  - ticker: BOOT
+    apps:
+      - {apple: "Boot Barn", play: "Boot Barn", developer: "Boot Barn"}
+    domains: [bootbarn.com]
+
+# Apple top charts saved every day (top 200 each). Overall charts always; plus these
+# categories (Apple's genre numbers). Your apps' own categories are added automatically.
+charts: [topfreeapplications, topgrossingapplications]
+genres:
+  6024: Shopping
+  6023: Food & Drink
+  6003: Travel
+  6005: Social Networking
+  6020: Medical
+  6013: Health & Fitness
+  6015: Finance
+  6012: Lifestyle
+  6016: Entertainment
+
+# App developers whose names don't match their parent's SEC name. The tracker matches the
+# rest automatically against the SEC's list of public companies.
+developer_tickers:
+  Google LLC: GOOGL
+  Amazon Mobile LLC: AMZN
+  AMZN Mobile LLC: AMZN
+  Amazon.com Services LLC: AMZN
+  WhatsApp Inc.: META
+  Instagram, Inc.: META
+  Facebook, Inc.: META
+  Tinder Inc.: MTCH
+  Tinder LLC: MTCH
+  Hinge, Inc.: MTCH
+  Match Group, LLC: MTCH
+  Starbucks Coffee Company: SBUX
+  McDonald's USA, LLC: MCD
+  Taco Bell Corp: YUM
+  Pizza Hut, LLC: YUM
+  KFC Corporation: YUM
+  Domino's Pizza LLC: DPZ
+  Dutch Bros Coffee: BROS
+  Spotify: SPOT
+  Spotify AB: SPOT
+  Coinbase, Inc.: COIN
+  Booking.com: BKNG
+  Booking.com BV: BKNG
+  HomeAway.com, Inc.: EXPE
+  Expedia, Inc.: EXPE
+  Temu: PDD
+  Bumble Holding Limited: BMBL
+  Bumble Inc.: BMBL
+  Grindr LLC: GRND
+  Zillow.com: Z
+  Wayfair LLC: W
+  Maplebear Inc.: CART
+  Instacart: CART
+  The Home Depot: HD
+  Home Depot Product Authority, LLC: HD
+  CVS Pharmacy, Inc.: CVS
+  Disney: DIS
+  Disney Electronic Content, Inc.: DIS
+  Hulu, LLC: DIS
+  ESPN: DIS
+  Shopify Inc.: SHOP
+  Affirm, Inc.: AFRM
+  PayPal, Inc.: PYPL
+  Venmo: PYPL
+  Cash App: XYZ
+  Block, Inc.: XYZ
+  Square, Inc.: XYZ
+  Copart, Inc.: CPRT
+  Insurance Auto Auctions, Inc.: RBA
+  Insulet Corporation: PODD
+  Tandem Diabetes Care, Inc.: TNDM
+  Uber Technologies, Inc.: UBER
+  Lyft, Inc.: LYFT
+  Netflix, Inc.: NFLX
+  Roblox Corporation: RBLX
+  Duolingo: DUOL
+  Peacock TV LLC: CMCSA
+  NBCUniversal Media, LLC: CMCSA
+  Warner Bros. Discovery: WBD
+  Paramount Streaming: PSKY
+  Walmart: WMT
+  Target Corporation: TGT
+  Nike, Inc.: NKE
+  Chewy, Inc.: CHWY
+  Robinhood Markets, Inc.: HOOD
+  SoFi Technologies, Inc.: SOFI
+  Chime Financial, Inc.: CHYM
+  Hims & Hers Health, Inc.: HIMS
+  Pinterest: PINS
+  Snap, Inc.: SNAP
+  Reddit, Inc.: RDDT
+  eBay Inc.: EBAY
+  Etsy, Inc: ETSY
+  Microsoft Corporation: MSFT
+  Apple: AAPL
+  Chipotle Mexican Grill: CMG
+  Wingstop Restaurants Inc.: WING
+  Sweetgreen: SG
+  CAVA: CAVA
+  Peloton Interactive, Inc.: PTON
+  Planet Fitness: PLNT
+  Lowe's Companies, Inc.: LOW
+  Costco Wholesale Corporation: COST
+  DoorDash, Inc.: DASH
+  Pandora A/S: PNDORA.CO
+
+# Developers that look like a public company by name but aren't (auto-match mistakes).
+not_public: ["Anthropic PBC"]
+
+# Wayback Machine back-history of App Store pages: how far back, and how many old pages
+# to download per run (the Internet Archive is slow and free; the backfill finishes over a
+# few daily runs, then only new quarters are fetched).
+backfill:
+  start_year: 2019
+  per_run: 70

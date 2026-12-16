@@ -1,0 +1,77 @@
+# RESTRUCTURING / CREDIT trackers: Chapter 11 docket watcher, distressed bond prices, rating changes.
+# Runs on GitHub's free computers (no Claude credits) and feeds the Monday 14:00 digest email.
+#   - Bankruptcy docket + ratings news: EVERY DAY, because court feeds only show the last day or so.
+#   - Bond prices (FINRA): Mondays only.
+# You never need to edit this file; the knobs are in credit.yaml.
+name: Credit trackers (bankruptcies, bonds, ratings)
+
+on:
+  schedule:
+    - cron: "50 12 * * *"    # every day 12:50 UTC = 7:50 AM Michigan time (Mondays: before the digest)
+  workflow_dispatch:          # "Run workflow" button on the Actions tab
+  push:                       # test run when Claude changes these tools on a claude/ branch
+    branches: ["claude/**"]
+    paths:
+      - "bankruptcy_watch.py"
+      - "ratings_watch.py"
+      - "bond_watch.py"
+      - "credit.yaml"
+      - ".github/workflows/credit.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: credit-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      # Each tracker runs even if another one breaks ("continue-on-error").
+      - name: Chapter 11 docket watcher
+        continue-on-error: true
+        env:
+          ALTDATA_CONTACT: ${{ secrets.ALTDATA_CONTACT }}
+        run: python bankruptcy_watch.py
+
+      - name: Distressed bond prices (FINRA; Mondays, manual and test runs)
+        continue-on-error: true
+        env:
+          ALTDATA_CONTACT: ${{ secrets.ALTDATA_CONTACT }}
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date -u +%u)" != "1" ]; then
+            echo "Not Monday: bond prices run weekly."; exit 0
+          fi
+          python bond_watch.py
+
+      - name: Credit rating changes
+        continue-on-error: true
+        env:
+          ALTDATA_CONTACT: ${{ secrets.ALTDATA_CONTACT }}
+        run: python ratings_watch.py
+
+      - name: Save the results into the repo
+        if: always()
+        run: |
+          git config user.name "altdata-watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/bankruptcy data/bonds data/ratings 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "Credit trackers $(date -u +%Y-%m-%d)"
+            git pull --rebase
+            git push
+          fi

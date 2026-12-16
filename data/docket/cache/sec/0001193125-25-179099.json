@@ -1,0 +1,94 @@
+{
+ "date": "2025-08-12",
+ "items": [
+  "1.01",
+  "2.03",
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1108109/000119312525179099/d20116d8k.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108109/000119312525179099/d20116dex991.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "Only holders of 2027 Notes who validly tendered their 2027 Notes at or prior to the Early Tender Deadline, and whose 2027 Notes have been accepted for purchase, will receive the Early Tender Consideration (which includes the Early Tender Payment).",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Holders of 2027 Notes tendered following the Early Tender Deadline, but on or prior to the Expiration Time (as defined below) and accepted for purchase will receive an amount equal to the Early Tender Consideration minus the Early Tender Payment (the \u201cLate Tender Consideration\u201d). -MORE- Community Health Systems, Inc.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "This press release shall not constitute an offer to buy or sell, or the solicitation of any offer to buy or sell, any securities.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Any offer or solicitation with respect to the Tender Offer will be made only by means of the Offer to Purchase, and the information in this press release is qualified by reference to the Offer to Purchase.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Tender Offer is not being made to holders of 2027 Notes in any jurisdiction in which the making or acceptance thereof would not be in compliance with the securities, blue sky or other laws of such jurisdiction.",
+     "tags": [
+      "support"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "EX-99.2",
+   "desc": "EX-99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108109/000119312525179099/d20116dex992.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "(3) Per $1,000 principal amount of 2027 Notes validly tendered (and not validly withdrawn) and accepted for purchase by us Only holders of 2027 Notes who validly tendered their 2027 Notes at or prior to the Early Tender Deadline, and whose 2027 Notes have been accepted for purchase, will receive the Early Tender Consideration (which includes the Early Tender Payment).",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Holders of 2027 Notes tendered following the Early Tender Deadline, but on or prior to the Expiration Time (as defined below) and accepted for purchase will receive an amount equal to the Early Tender Consideration minus the Early Tender Payment (the \u201cLate Tender Consideration\u201d).",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "This press release shall not constitute an offer to buy or sell, or the solicitation of any offer to buy or sell, any securities.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Any offer or solicitation with respect to the Tender Offer will be made only by means of the Offer to Purchase, and the information in this press release is qualified by reference to the Offer to Purchase.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Tender Offer is not being made to holders of 2027 Notes in any jurisdiction in which the making or acceptance thereof would not be in compliance with the securities, blue sky or other laws of such jurisdiction.",
+     "tags": [
+      "support"
+     ]
+    }
+   ]
+  }
+ ]
+}

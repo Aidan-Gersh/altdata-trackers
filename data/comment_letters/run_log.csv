@@ -1,0 +1,20 @@
+run_date,step,result,note
+2026-12-15,list letters (SEC search),PASS,3867 filings
+2026-12-15,ticker list,PASS,7944 companies
+2026-12-15,public float (company size),PASS,5988 companies
+2026-12-15,watchlist PODD,PASS,3 letters in 3 years
+2026-12-15,watchlist COCO,PASS,0 letters in 3 years
+2026-12-15,read letters,PASS,"read 2083, failed 2"
+2026-12-15,re-scored saved letters,PASS,2083 of 2085
+2026-12-15,list letters (SEC search),PASS,3867 filings
+2026-12-15,ticker list,PASS,7944 companies
+2026-12-15,public float (company size),PASS,5988 companies
+2026-12-15,watchlist PODD,PASS,3 letters in 3 years
+2026-12-15,watchlist COCO,PASS,0 letters in 3 years
+2026-12-15,read letters,PASS,"read 0, failed 0"
+2026-12-15,list letters (SEC search),PASS,3867 filings
+2026-12-15,ticker list,PASS,7944 companies
+2026-12-15,public float (company size),PASS,5988 companies
+2026-12-15,watchlist PODD,PASS,3 letters in 3 years
+2026-12-15,watchlist COCO,PASS,0 letters in 3 years
+2026-12-15,read letters,PASS,"read 0, failed 0"

@@ -1,0 +1,58 @@
+# Weekly power tracker: grid interconnection queues, planned power plants (EIA-860M),
+# data center power deals (SEC 8-Ks) and FERC filings. Free on GitHub's computers, no Claude
+# credits, no keys. Feeds the Monday digest and Pitch HQ. Guide: POWER.md.
+# You never need to edit this file; to change WHAT it tracks, edit power.yaml.
+name: Power queues and data centers
+
+on:
+  schedule:
+    - cron: "50 12 * * 1"    # every Monday 12:50 UTC = 7:50 AM Michigan time (before the 14:00 digest)
+  workflow_dispatch:          # "Run workflow" button on the Actions tab
+  push:                       # test run when Claude changes this tool on a claude/ branch
+    branches: ["claude/**"]
+    paths:
+      - "power_watch.py"
+      - "power.yaml"
+      - ".github/workflows/power.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: power-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  track:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      # gridstatus = free open-source library that downloads every US grid operator's queue
+      - run: pip install -r requirements.txt gridstatus openpyxl
+
+      - name: Run the tracker
+        env:
+          ALTDATA_CONTACT: ${{ secrets.ALTDATA_CONTACT }}
+          PJM_API_KEY: ${{ secrets.PJM_API_KEY }}   # optional, not needed today
+        run: python power_watch.py
+
+      - name: Save the new data into the repo
+        if: always()
+        run: |
+          git config user.name "altdata-watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/power || true
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "Power queues $(date -u +%Y-%m-%d)"
+            git pull --rebase
+            git push
+          fi

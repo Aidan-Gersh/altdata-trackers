@@ -1,0 +1,140 @@
+# =============================================================================
+# exits.yaml: settings for the EXIT-SIGN TRACKER (exits_watch.py). Guide: EXITS.md.
+#
+# "Exit signs" are the moments when the people who know the numbers best walk away, or when
+# the numbers themselves can't be delivered on time:
+#   finance_exit         CFO / chief accounting officer / controller / treasurer / general counsel
+#                        leaves (8-K Item 5.02)
+#   director_disagreement a director quits and says it's because of a disagreement (5.02(a))
+#   auditor_change       the audit firm is fired or quits (8-K Item 4.01)
+#   non_reliance         "don't rely on our past financial statements" (8-K Item 4.02)
+#   late_filing          "we can't file our 10-K / 10-Q on time" (NT 10-K, NT 10-Q)
+#   fiscal_year_change   the company moves its fiscal year end (8-K Item 5.03)
+#   segment_change       the company redraws its reporting segments (recast 8-Ks, 10-Q/10-K text)
+#
+# The red-flag scanner (redflags.py) already COUNTS several of these. This tracker READS each
+# filing and grades it: how was it worded, was a successor named, did it happen right before
+# the books were due, was it a Big 4 auditor replaced by a small one, what reason did the late
+# filer give, and has the same company shown other exit signs in the last 12 months (a "chain").
+#
+# Same format rules as watchlist.yaml: 2 spaces of indentation, never Tab. Edit on github.com
+# (pencil icon > Commit changes); the next Monday run uses it.
+# =============================================================================
+
+settings:
+  days_back: 8                  # weekly run reads filings from the last 8 days (small overlap is fine)
+  min_public_float: 100000000   # skip companies with less than $100M public float (0 = keep all).
+                                # Lower than the red-flag scanner on purpose: exits at small caps are
+                                # where the forensic edge is, but sub-$100M names are hard to short.
+  max_reads_per_kind: 120       # most filings read per kind per run (safety cap)
+  chain_days: 180               # signs within this many days of each other count as one "chain"
+  history_days: 400             # how long events stay in data/exits/events.csv for chain-building
+  top_n: 25                     # rows per table in the report
+  big_float_alert: 1000000000   # chains at companies with float above this ($1B) can email you
+
+# What to search for. query: SEC full-text search (quoted text must appear exactly; a list = any of
+# these). forms: which SEC forms. items: keep 8-Ks listing one of these items. base: starting
+# severity points before the filing is read (reading adds or removes points; see EXITS.md).
+kinds:
+  finance_exit:
+    label: Finance or legal chief left
+    query: ['"Chief Financial Officer" resigned', '"Chief Financial Officer" resignation',
+            '"Chief Financial Officer" "step down"', '"Chief Financial Officer" terminated',
+            '"Chief Financial Officer" depart', '"Chief Financial Officer" "will leave"',
+            '"Chief Accounting Officer" resigned', '"Chief Accounting Officer" resignation',
+            '"Chief Accounting Officer" "step down"', '"Controller" resigned',
+            '"General Counsel" resigned', '"Chief Legal Officer" resigned', '"Treasurer" resigned']
+    forms: 8-K
+    items: ["5.02"]
+    base: 3
+  director_disagreement:
+    label: Director quit over a disagreement
+    query: ['director resign "disagreement"', '"5.02(a)"']
+    forms: 8-K
+    items: ["5.02"]
+    base: 6
+  auditor_change:
+    label: Auditor fired or quit
+    query: '"certifying accountant"'
+    forms: 8-K
+    items: ["4.01"]
+    base: 2
+  non_reliance:
+    label: Past numbers can't be trusted
+    query: ['"non-reliance"', '"should no longer be relied upon"', '"should not be relied upon"']
+    forms: 8-K
+    items: ["4.02"]
+    base: 7
+  late_filing:
+    label: Report filed late
+    query: null                  # every NT 10-K / NT 10-Q
+    forms: "NT 10-K,NT 10-Q"
+    base: 2                      # +1 more for an annual report (NT 10-K)
+  fiscal_year_change:
+    label: Changed fiscal year
+    query: ['"change its fiscal year"', '"changed its fiscal year"', '"fiscal year end from"',
+            '"transition report"']   # NOT "change in fiscal year": that's the Item 5.03 title on every bylaw 8-K
+    forms: 8-K
+    items: ["5.03"]
+    base: 2
+  segment_change:
+    label: Redrew its segments
+    query: ['"recast" "reportable segments"', '"realigned its reportable segments"',
+            '"change in reportable segments"', '"changed its reportable segments"',
+            '"new reportable segments"']
+    forms: "8-K,10-Q,10-K"
+    base: 1
+
+# Auditors. "Big 4" replaced by anyone else = a downgrade worth reading about.
+big4: ["Deloitte", "PricewaterhouseCoopers", "PwC", "Ernst & Young", "KPMG"]
+next_tier: ["Grant Thornton", "BDO", "RSM", "Crowe", "Moss Adams", "Baker Tilly", "Forvis", "CohnReznick",
+            "Marcum", "CBIZ", "Wipfli", "Plante", "Eide Bailly", "Mazars", "Withum", "Cherry Bekaert"]
+
+# Paper fund backtest (fund/history.py job "exit_signs"): text searches that can be rebuilt month
+# by month back to 2023, so the fund can test which exit signs actually predicted returns.
+# Each id becomes a shadow signal in fund.yaml (weight 0 = tracked, not traded) until it proves itself.
+backtest:
+  - id: exit_cfo_immediate
+    query: ['"Chief Financial Officer" "effective immediately"', '"Chief Accounting Officer" "effective immediately"']
+    forms: 8-K
+    items: ["5.02"]
+  - id: exit_cfo_interim
+    query: ['"interim Chief Financial Officer"', '"Interim CFO"', '"acting Chief Financial Officer"']
+    forms: 8-K
+    items: ["5.02"]
+  - id: exit_cfo_retire
+    query: ['"Chief Financial Officer" retire', '"Chief Financial Officer" retirement']
+    forms: 8-K
+    items: ["5.02"]
+  - id: exit_auditor_big4_out
+    query: ['"dismissed" "Deloitte"', '"dismissed" "PricewaterhouseCoopers"', '"dismissed" "Ernst & Young"',
+            '"dismissed" "KPMG"', '"Deloitte" resigned', '"PricewaterhouseCoopers" resigned',
+            '"Ernst & Young" resigned', '"KPMG" resigned']
+    forms: 8-K
+    items: ["4.01"]
+  - id: exit_auditor_quit
+    query: ['"certifying accountant" resigned', '"declined to stand for re-election"', '"declined to stand for reappointment"']
+    forms: 8-K
+    items: ["4.01"]
+  - id: exit_nonreliance
+    query: ['"non-reliance"', '"should no longer be relied upon"']
+    forms: 8-K
+    items: ["4.02"]
+  - id: exit_late_10k
+    query: null
+    forms: NT 10-K
+    max_hits: 3000
+  - id: exit_late_10q
+    query: null
+    forms: NT 10-Q
+    max_hits: 3000
+  - id: exit_late_review
+    query: ['"restatement"', '"Audit Committee" investigation', '"material weakness"']
+    forms: "NT 10-K,NT 10-Q"
+  - id: exit_fiscal_year
+    query: ['"change its fiscal year"', '"changed its fiscal year"', '"fiscal year end from"']
+    forms: 8-K
+    items: ["5.03"]
+  - id: exit_segment_recast
+    query: ['"recast" "reportable segments"', '"realigned its reportable segments"']
+    forms: 8-K

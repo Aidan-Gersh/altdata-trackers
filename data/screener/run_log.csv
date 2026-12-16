@@ -1,0 +1,22 @@
+run_date,screen,status,note
+2026-12-14,prices,PASS,2257 tickers
+2026-12-14,insiders,PASS,OpenInsider: 78 companies
+2026-12-14,earnings,PASS,"83 reports checked, 20 big drops"
+2026-12-14,beaten,PASS,221 names
+2026-12-14,specials,FAIL,KeyError: 'form'
+2026-12-14,daily index,FAIL,"0 days, 0 filings"
+2026-12-14,prices,PASS,2258 tickers
+2026-12-14,insiders,PASS,OpenInsider: 78 companies
+2026-12-14,earnings,PASS,"85 reports checked, 20 big drops"
+2026-12-14,beaten,PASS,121 names
+2026-12-14,specials,PASS,32 flags
+2026-12-14,prices,PASS,2259 tickers
+2026-12-14,insiders,PASS,OpenInsider: 78 companies
+2026-12-14,earnings,PASS,"87 reports checked, 20 big drops"
+2026-12-14,beaten,PASS,121 names
+2026-12-14,specials,PASS,59 flags
+2026-12-14,prices,PASS,2259 tickers
+2026-12-14,insiders,PASS,OpenInsider: 78 companies
+2026-12-14,earnings,PASS,"88 reports checked, 20 big drops"
+2026-12-14,beaten,PASS,121 names
+2026-12-14,specials,PASS,58 flags

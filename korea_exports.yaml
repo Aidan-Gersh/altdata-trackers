@@ -1,0 +1,39 @@
+# =============================================================================
+# korea_exports.yaml: settings for the Korea biopharma exports tracker (korea_exports.py).
+# Read KOREA_EXPORTS.md for what it does.
+# =============================================================================
+# HS codes are the customs "product codes" every shipment is filed under. 3002 is the
+# family for biologic drugs (antibodies, vaccines, blood products, cell therapies).
+# The split that matters for Samsung Biologics:
+#   300213 / 300214  immunological products NOT in doses = bulk drug substance shipped to a
+#                    client who fills/finishes it. This is what a CDMO (contract manufacturer)
+#                    like Samsung Biologics mostly ships.
+#   300215           the same products IN doses (vials, pens) = finished drugs, mostly
+#                    biosimilars from Celltrion and Samsung Bioepis.
+# Both Samsung Biologics and Celltrion are in Incheon, so the national number mixes them;
+# the bulk-vs-dosed split is how we try to separate them. It's a proxy, not a perfect match.
+# =============================================================================
+
+reporter: 410            # 410 = Republic of Korea in the UN's country codes
+ticker: 207940.KS        # company whose quarterly revenue we compare the exports with
+years: 3                 # how many years of monthly history to keep
+
+codes:
+  "3002":   All biologics (HS 3002 total)
+  "300213": Bulk, single product, not in doses (CDMO-type)
+  "300214": Bulk, mixed, not in doses (CDMO-type)
+  "300215": Finished, in doses (biosimilars)
+  "300241": Vaccines for people
+
+bulk_codes: ["300213", "300214"]   # added together as the "CDMO proxy"
+
+# Destination countries to show by name (UN codes). The total to the world is always included.
+partners:
+  842: United States
+  757: Switzerland
+  276: Germany
+  528: Netherlands
+  372: Ireland
+  392: Japan
+  826: United Kingdom
+  56: Belgium

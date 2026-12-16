@@ -1,0 +1,22 @@
+# customs.yaml: what the customs tracker (customs_watch.py) follows.
+# Plain English: every month the US Census publishes what the US imported, by product code
+# and country: the value, the amount (liters), the freight+insurance paid to get it here,
+# and the duty (tariff) paid. That is the whole coconut water category's supply, cost and
+# freight bill, about 5-6 weeks after each month ends. Free; needs a free CENSUS_API_KEY secret.
+
+products:
+  coconut_water:
+    ticker: COCO
+    label: Coconut water
+    # The tracker asks Census for every 10-digit code under hts_prefix and keeps the ones
+    # whose official description contains hts_search. Add codes to extra_codes to force them in.
+    hts_search: COCONUT
+    hts_prefix: "200989"
+    extra_codes: []
+    # Countries to call out by name in the report (the rest are summed as "Other")
+    focus_countries: [Philippines, Thailand, Vietnam, Indonesia, Brazil, Sri Lanka, Malaysia]
+    years: 4
+
+# ImportYeti exports you download BY HAND (their free-account rules ban bots) go in
+# data/customs/manual/ as .csv or .xlsx. The tracker counts shipments per month in them.
+manual_folder: data/customs/manual

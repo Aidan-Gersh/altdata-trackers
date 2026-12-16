@@ -1,0 +1,189 @@
+step,status,note,run_date
+SEC ticker list,PASS,"10,348 companies",2026-12-15
+live: insider clusters,PASS,9 signal events,2026-12-15
+live: activists / 13D,PASS,35 signal events,2026-12-15
+live: idea screen,PASS,117 signal events,2026-12-15
+live: distress,PASS,298 signal events,2026-12-15
+live: red flags,PASS,339 signal events,2026-12-15
+live: comment letters,PASS,31 signal events,2026-12-15
+live: short interest,PASS,66 signal events,2026-12-15
+live: lock-ups,PASS,25 signal events,2026-12-15
+live: bond prices + rating cuts,PASS,0 signal events,2026-12-15
+signal log,PASS,"920 events this run, 920 saved in total",2026-12-15
+history: insider_cluster,PASS,"1 months fetched, 0 failed, 1944 rows saved",2026-12-15
+history: thirteen_d,PASS,"1 months fetched, 0 failed, 2989 rows saved",2026-12-15
+history: distress,PASS,"1 months fetched, 0 failed, 13379 rows saved",2026-12-15
+history: accounting_redflag,PASS,"1 months fetched, 0 failed, 21841 rows saved",2026-12-15
+history: letters,PASS,"1 months fetched, 0 failed, 30524 rows saved",2026-12-15
+history: lockup_expiry,PASS,"1 months fetched, 0 failed, 273 rows saved",2026-12-15
+history events,PASS,"52,745 events: accounting_redflag 21841, distress 13352, comment_letter 12652, stake_13d 2522, insider_cluster 1944, lockup_expiry 273, activist_13d 134, bankrupt 27",2026-12-15
+prices (Yahoo),PASS,"3,823 of 5,503 tickers, 1022 days",2026-12-15
+event study,PASS,"52,718 events, 34,467 with prices",2026-12-15
+backtest portfolio,PASS,"203 weeks, total +273.5% vs SPY +82.6%",2026-12-15
+live decision,PASS,"20 longs, 15 shorts, 35 trades",2026-12-15
+credit: FINRA bond universe,PASS,"15,500 bonds priced 40-103",2026-12-15
+credit: candidate bonds,PASS,14 candidates,2026-12-15
+total run time,PASS,12.8 minutes,2026-12-15
+SEC ticker list,PASS,"10,348 companies",2026-12-15
+live: insider clusters,PASS,9 signal events,2026-12-15
+live: activists / 13D,PASS,35 signal events,2026-12-15
+live: idea screen,PASS,117 signal events,2026-12-15
+live: distress,PASS,298 signal events,2026-12-15
+live: red flags,PASS,339 signal events,2026-12-15
+live: comment letters,PASS,31 signal events,2026-12-15
+live: short interest,PASS,66 signal events,2026-12-15
+live: lock-ups,PASS,25 signal events,2026-12-15
+live: bond prices + rating cuts,PASS,0 signal events,2026-12-15
+signal log,PASS,"920 events this run, 920 saved in total",2026-12-15
+history: insider_cluster,PASS,"1 months fetched, 0 failed, 1944 rows saved",2026-12-15
+history: thirteen_d,PASS,"1 months fetched, 0 failed, 2988 rows saved",2026-12-15
+history: distress_v2,PASS,"48 months fetched, 0 failed, 15803 rows saved",2026-12-15
+history: accounting_redflag_v2,PASS,"48 months fetched, 0 failed, 24463 rows saved",2026-12-15
+history: letters,PASS,"1 months fetched, 0 failed, 30533 rows saved",2026-12-15
+history: lockup_expiry,PASS,"1 months fetched, 0 failed, 273 rows saved",2026-12-15
+history events,PASS,"55,707 events: accounting_redflag 23005, distress 15151, comment_letter 12652, stake_13d 2521, insider_cluster 1944, lockup_expiry 273, activist_13d 134, bankrupt 27",2026-12-15
+prices (Yahoo),PASS,"5,266 of 5,503 tickers, 1022 days",2026-12-15
+event study,PASS,"55,680 events, 50,612 with prices",2026-12-15
+backtest portfolio,PASS,"203 weeks, total +440.2% vs SPY +81.9%",2026-12-15
+same-week re-run,PASS,replacing the decision of 2026-12-15,2026-12-15
+live decision,PASS,"20 longs, 15 shorts, 35 trades",2026-12-15
+credit: FINRA bond universe,PASS,"15,744 bonds priced 40-103",2026-12-15
+credit: candidate bonds,PASS,15 candidates,2026-12-15
+total run time,PASS,74.2 minutes,2026-12-15
+SEC ticker list,PASS,"10,348 companies",2026-12-15
+live: insider clusters,PASS,9 signal events,2026-12-15
+live: activists / 13D,PASS,35 signal events,2026-12-15
+live: idea screen,PASS,117 signal events,2026-12-15
+live: distress,PASS,298 signal events,2026-12-15
+live: red flags,PASS,339 signal events,2026-12-15
+live: comment letters,PASS,31 signal events,2026-12-15
+live: short interest,PASS,66 signal events,2026-12-15
+live: lock-ups,PASS,25 signal events,2026-12-15
+live: bond prices + rating cuts,PASS,0 signal events,2026-12-15
+signal log,PASS,"920 events this run, 920 saved in total",2026-12-15
+history: insider_cluster,PASS,"1 months fetched, 0 failed, 1945 rows saved",2026-12-15
+history: thirteen_d,PASS,"1 months fetched, 0 failed, 2990 rows saved",2026-12-15
+history: distress_v2,PASS,"1 months fetched, 0 failed, 15803 rows saved",2026-12-15
+history: accounting_redflag_v2,PASS,"1 months fetched, 0 failed, 24463 rows saved",2026-12-15
+history: letters,PASS,"1 months fetched, 0 failed, 30533 rows saved",2026-12-15
+history: lockup_expiry,PASS,"1 months fetched, 0 failed, 273 rows saved",2026-12-15
+history events,PASS,"55,710 events: accounting_redflag 23005, distress 15151, comment_letter 12652, stake_13d 2523, insider_cluster 1945, lockup_expiry 273, activist_13d 134, bankrupt 27",2026-12-15
+prices (Yahoo),PASS,"4,819 of 5,503 tickers, 1022 days",2026-12-15
+event study,PASS,"55,683 events, 46,743 with prices",2026-12-15
+backtest portfolio,PASS,"203 weeks, total +403.9% vs SPY +81.8%",2026-12-15
+same-week re-run,PASS,replacing the decision of 2026-12-15,2026-12-15
+live decision,PASS,"20 longs, 15 shorts, 35 trades",2026-12-15
+credit: FINRA bond universe,PASS,"15,875 bonds priced 40-103",2026-12-15
+credit: candidate bonds,PASS,14 candidates,2026-12-15
+total run time,PASS,13.7 minutes,2026-12-15
+SEC ticker list,PASS,"10,348 companies",2026-12-15
+live: insider clusters,PASS,9 signal events,2026-12-15
+live: activists / 13D,PASS,35 signal events,2026-12-15
+live: idea screen,PASS,117 signal events,2026-12-15
+live: distress,PASS,298 signal events,2026-12-15
+live: red flags,PASS,339 signal events,2026-12-15
+live: comment letters,PASS,31 signal events,2026-12-15
+live: short interest,PASS,66 signal events,2026-12-15
+live: lock-ups,PASS,25 signal events,2026-12-15
+live: bond prices + rating cuts,PASS,0 signal events,2026-12-15
+signal log,PASS,"920 events this run, 920 saved in total",2026-12-15
+history: insider_cluster,PASS,"1 months fetched, 0 failed, 1945 rows saved",2026-12-15
+history: thirteen_d,PASS,"1 months fetched, 0 failed, 2990 rows saved",2026-12-15
+history: distress_v2,PASS,"1 months fetched, 0 failed, 15803 rows saved",2026-12-15
+history: accounting_redflag_v2,PASS,"1 months fetched, 0 failed, 24463 rows saved",2026-12-15
+history: letters,PASS,"1 months fetched, 0 failed, 30533 rows saved",2026-12-15
+history: lockup_expiry,PASS,"1 months fetched, 0 failed, 273 rows saved",2026-12-15
+history events,PASS,"55,710 events: accounting_redflag 23005, distress 15151, comment_letter 12652, stake_13d 2523, insider_cluster 1945, lockup_expiry 273, activist_13d 134, bankrupt 27",2026-12-15
+prices (Yahoo),PASS,"4,666 of 5,503 tickers, 1022 days",2026-12-15
+event study,PASS,"55,683 events, 44,981 with prices",2026-12-15
+backtest portfolio,PASS,"203 weeks, total +242.5% vs SPY +81.9%",2026-12-15
+same-week re-run,PASS,replacing the decision of 2026-12-15,2026-12-15
+live decision,PASS,"20 longs, 15 shorts, 35 trades",2026-12-15
+credit: FINRA bond universe,PASS,"15,875 bonds priced 40-103",2026-12-15
+credit: candidate bonds,PASS,14 candidates,2026-12-15
+total run time,PASS,15.2 minutes,2026-12-15
+SEC ticker list,PASS,"10,348 companies",2026-12-15
+live: insider clusters,PASS,9 signal events,2026-12-15
+live: activists / 13D,PASS,35 signal events,2026-12-15
+live: idea screen,PASS,117 signal events,2026-12-15
+live: distress,PASS,298 signal events,2026-12-15
+live: red flags,PASS,339 signal events,2026-12-15
+live: comment letters,PASS,31 signal events,2026-12-15
+live: short interest,PASS,66 signal events,2026-12-15
+live: lock-ups,PASS,25 signal events,2026-12-15
+live: analyst mood (earnings calls),PASS,87 signal events,2026-12-15
+live: bond prices + rating cuts,PASS,4 signal events,2026-12-15
+signal log,PASS,"1011 events this run, 1,010 saved in total",2026-12-15
+history: insider_cluster,PASS,"1 months fetched, 0 failed, 1945 rows saved",2026-12-15
+history: thirteen_d,PASS,"1 months fetched, 0 failed, 2990 rows saved",2026-12-15
+history: distress_v2,PASS,"1 months fetched, 0 failed, 15803 rows saved",2026-12-15
+history: accounting_redflag_v2,PASS,"1 months fetched, 0 failed, 24463 rows saved",2026-12-15
+history: letters,PASS,"1 months fetched, 0 failed, 30535 rows saved",2026-12-15
+history: lockup_expiry,PASS,"1 months fetched, 0 failed, 273 rows saved",2026-12-15
+history events,PASS,"61,372 events: accounting_redflag 23005, distress 15151, comment_letter 12652, analyst_warm 3301, stake_13d 2523, analyst_sour 2361, insider_cluster 1945, lockup_expiry 273, activist_13d 134, bankrupt 27",2026-12-15
+prices (Yahoo),PASS,"3,765 of 5,842 tickers, 1022 days",2026-12-15
+event study,PASS,"61,345 events, 37,933 with prices",2026-12-15
+backtest portfolio,PASS,"203 weeks, total +111.4% vs SPY +81.4%",2026-12-15
+same-week re-run,PASS,replacing the decision of 2026-12-15,2026-12-15
+live decision,PASS,"20 longs, 15 shorts, 35 trades",2026-12-15
+credit: FINRA bond universe,PASS,"16,370 bonds priced 40-103",2026-12-15
+credit: candidate bonds,PASS,15 candidates,2026-12-15
+total run time,PASS,14.1 minutes,2026-12-15
+SEC ticker list,PASS,"10,348 companies",2026-12-16
+live: insider clusters,PASS,9 signal events,2026-12-16
+live: activists / 13D,PASS,35 signal events,2026-12-16
+live: idea screen,PASS,117 signal events,2026-12-16
+live: distress,PASS,298 signal events,2026-12-16
+live: red flags,PASS,339 signal events,2026-12-16
+live: comment letters,PASS,31 signal events,2026-12-16
+live: exit signs,FAIL,FileNotFoundError: data/exits/events.csv not found (has that tracker run yet?),2026-12-16
+live: short interest,PASS,66 signal events,2026-12-16
+live: lock-ups,PASS,24 signal events,2026-12-16
+live: analyst mood (earnings calls),PASS,87 signal events,2026-12-16
+live: bond prices + rating cuts,PASS,4 signal events,2026-12-16
+signal log,PASS,"1010 events this run, 1,010 saved in total",2026-12-16
+history: insider_cluster,PASS,"1 months fetched, 0 failed, 1946 rows saved",2026-12-16
+history: thirteen_d,PASS,"1 months fetched, 0 failed, 2998 rows saved",2026-12-16
+history: distress_v2,PASS,"1 months fetched, 0 failed, 15814 rows saved",2026-12-16
+history: accounting_redflag_v2,PASS,"1 months fetched, 0 failed, 24471 rows saved",2026-12-16
+history: letters,PASS,"1 months fetched, 0 failed, 30535 rows saved",2026-12-16
+history: lockup_expiry,PASS,"1 months fetched, 0 failed, 273 rows saved",2026-12-16
+history: exit_signs,PASS,"48 months fetched, 0 failed, 18039 rows saved",2026-12-16
+history events,PASS,"80,315 events: accounting_redflag 23013, distress 15161, comment_letter 12652, exit_fiscal_year 6309, exit_cfo_retire 3443, analyst_warm 3301, exit_cfo_immediate 2570, stake_13d 2526, analyst_sour 2361, insider_cluster 1946, exit_cfo_interim 1750, exit_late_10q 1392, exit_chain 882, exit_late_10k 83",2026-12-16
+prices (Yahoo),PASS,"3,844 of 6,041 tickers, 1022 days",2026-12-16
+event study,PASS,"80,288 events, 48,954 with prices",2026-12-16
+backtest portfolio,PASS,"203 weeks, total +111.0% vs SPY +82.5%",2026-12-16
+same-week re-run,PASS,replacing the decision of 2026-12-15,2026-12-16
+live decision,PASS,"11 longs, 15 shorts, 26 trades",2026-12-16
+credit: FINRA bond universe,PASS,"16,509 bonds priced 40-103",2026-12-16
+credit: candidate bonds,PASS,15 candidates,2026-12-16
+total run time,PASS,39.3 minutes,2026-12-16
+SEC ticker list,PASS,"10,348 companies",2026-12-16
+live: insider clusters,PASS,9 signal events,2026-12-16
+live: activists / 13D,PASS,35 signal events,2026-12-16
+live: idea screen,PASS,117 signal events,2026-12-16
+live: distress,PASS,298 signal events,2026-12-16
+live: red flags,PASS,339 signal events,2026-12-16
+live: comment letters,PASS,31 signal events,2026-12-16
+live: exit signs,FAIL,FileNotFoundError: data/exits/events.csv not found (has that tracker run yet?),2026-12-16
+live: short interest,PASS,66 signal events,2026-12-16
+live: lock-ups,PASS,24 signal events,2026-12-16
+live: analyst mood (earnings calls),PASS,87 signal events,2026-12-16
+live: bond prices + rating cuts,PASS,4 signal events,2026-12-16
+signal log,PASS,"1010 events this run, 1,010 saved in total",2026-12-16
+history: insider_cluster,PASS,"1 months fetched, 0 failed, 1946 rows saved",2026-12-16
+history: thirteen_d,PASS,"1 months fetched, 0 failed, 2998 rows saved",2026-12-16
+history: distress_v2,PASS,"1 months fetched, 0 failed, 15814 rows saved",2026-12-16
+history: accounting_redflag_v2,PASS,"1 months fetched, 0 failed, 24471 rows saved",2026-12-16
+history: letters,PASS,"1 months fetched, 0 failed, 30535 rows saved",2026-12-16
+history: lockup_expiry,PASS,"1 months fetched, 0 failed, 273 rows saved",2026-12-16
+history: exit_signs_v2,PASS,"48 months fetched, 0 failed, 11782 rows saved",2026-12-16
+history events,PASS,"74,058 events: accounting_redflag 23013, distress 15161, comment_letter 12652, exit_cfo_retire 3443, analyst_warm 3301, exit_cfo_immediate 2570, stake_13d 2526, analyst_sour 2361, insider_cluster 1946, exit_cfo_interim 1750, exit_late_10q 1392, exit_chain 882, exit_late_10k 834, exit_segment_recast ",2026-12-16
+prices (Yahoo),PASS,"5,474 of 5,928 tickers, 1022 days",2026-12-16
+event study,PASS,"74,031 events, 65,947 with prices",2026-12-16
+backtest portfolio,PASS,"203 weeks, total +225.6% vs SPY +82.5%",2026-12-16
+same-week re-run,PASS,replacing the decision of 2026-12-16,2026-12-16
+live decision,PASS,"16 longs, 15 shorts, 31 trades",2026-12-16
+credit: FINRA bond universe,PASS,"16,509 bonds priced 40-103",2026-12-16
+credit: candidate bonds,PASS,15 candidates,2026-12-16
+total run time,PASS,35.0 minutes,2026-12-16

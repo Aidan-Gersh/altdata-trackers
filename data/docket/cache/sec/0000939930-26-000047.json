@@ -1,0 +1,167 @@
+{
+ "date": "2026-11-05",
+ "items": [
+  "1.01",
+  "3.03",
+  "7.01",
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/939930/000093993026000047/pyx-20261105.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/939930/000093993026000047/ex991-pyxusxcleansingmat.htm",
+   "cleansing": true,
+   "sentences": [
+    {
+     "s": "This Presentation does not constitute an offer to sell or a solicitation of an offer to purchase any security, option, commodity, future, loan or currency, nor a commitment to underwrite any security, to loan any funds or to make any investment, nor shall there be any such offer or solicitation in any jurisdiction in which such an offer or solicitation is not authorized or would be unlawful.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "This Presentation (including the information contained herein) is not, and under no circumstances is to be construed as, a prospectus, a public offering, an offering memorandum, a disclosure statement or a plan of reorganization or liquidation as defined under applicable securities, bankruptcy or other law.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "EX-99.2",
+   "desc": "EX-99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/939930/000093993026000047/tsapressreleaseexhibit992.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "Tel: (919) 379-4300 6001 Hospitality Court Fax: (919) 379-4346 Suite 100 www.pyxus.com Morrisville, NC 27560-2009 USA NEWS RELEASE Contact: Tomas Grigera (919) 379-4300 Pyxus Announces Transaction Support Agreement with a Majority of Creditors for Exchange Transactions and Equity Offering The transactions will meaningfully reduce outstanding debt, extend maturities, provide additional financial flexibility and support long-term growth Morrisville, N.C. \u2013 November 5, 2026 \u2013 Pyxus International, Inc.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "(\"Pyxus Holdings\"), entered into a Transaction Support Agreement (the \"Transaction Support Agreement\") with a group of creditors, including Glendon Capital Management, LP, Intermarket Corporation, Owl Creek Asset Management, L.P., Acasta Partners, Concise Capital Management, Park West Asset Management LLC and Northeast Investors Trust, on behalf of certain funds managed by them and/or certain of their advisory clients (collectively, the \"Supporting Holders\").",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "The Supporting Holders hold approximately (i) 67.9% of the aggregate principal amount of the loans outstanding under Pyxus Holdings\u2019 Intabex term loan facility (the \"Intabex Term Loans\");",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Pursuant to the Transaction Support Agreement, the Company and its subsidiaries intend to commence comprehensive exchange transactions offered to all qualified holders of its Existing Secured Debt, by which such holders will be offered the opportunity to exchange or sell all of their Existing Secured Debt for newly issued secured debt and, with respect to holders of Pyxus Term Loans and Existing Notes, newly issued common stock (the \"Exchange Transactions\").",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "(iii) subordinate the Pyxus Term Loans and Intabex Term Loans in right of payment and the guarantees thereof to the Exchange Notes; and (iv) waive or eliminate certain defaults and events of default, if any.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Pursuant to the Transaction Support Agreement, the Company and its subsidiaries have agreed to commence the Notes Exchange Offer no later than ten days after the effective date of the Transaction Support Agreement, and to commence the Pyxus Term Loan Exchange Offer, the Intabex Term Loan Exchange Offer and the Equity Offering (as defined below) as promptly as reasonably practicable thereafter.",
+     "tags": [
+      "support",
+      "plan"
+     ]
+    },
+    {
+     "s": "Holders that participate thereafter will receive 95% of such consideration, including, in the case of the Notes Exchange Offer and the Pyxus Term Loan Exchange Offer, $327.15 in value of shares of Common Stock at the Equitization Price and $642.11 in aggregate principal amount of Exchange Notes per $1,000 aggregate principal amount of Existing Notes or Pyxus Term Loans, as applicable, and in the case of the Intabex Term Loan Exchange Offer, $645.44 in aggregate principal amount of Exchange Notes and $327.15 in cash consideration per $1,000 aggregate principal amount of Intabex Term Loans.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The remaining $42,500,000 will be allocated pro rata among all Eligible Holder participants, and of which $37,500,000 will be backstopped by the Backstop Parties (as defined below).",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "On November 5, 2026, certain of the Supporting Holders (in such capacity, the \"Backstop Parties\") entered into a backstop purchase agreement, dated as of the date of the Transaction Support Agreement, pursuant to which the Backstop Parties have committed, subject to the terms and conditions set forth therein, to backstop a portion of the Equity Offering.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "In consideration for such commitment, the Backstop Parties will receive, on the closing date of the Exchange Transactions, a premium payable in shares of Common Stock at the Subscription Price.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "In addition, the Company has agreed to pay, on the closing date of the Exchange Transactions, an early signing payment to the members of the ad hoc group of Supporting Holders that executed the Transaction Support Agreement on or prior to its effective date, payable in shares of Common Stock at the Subscription Price, subject to the terms and conditions of the Transaction Support Agreement and the backstop purchase agreement.",
+     "tags": [
+      "support",
+      "group",
+      "plan"
+     ]
+    },
+    {
+     "s": "In conjunction with the Exchange Transactions, the Company has agreed to use its commercially reasonable efforts to implement and consummate the Exchange Transactions and Equity Offering, and the Supporting Holders have agreed to, among other things, exchange their Existing Secured Debt in the Exchange Transactions, provide consents in the consent solicitations and under certain existing documents governing the Existing Secured Debt, and, in the case of the Backstop Parties, backstop the Equity Offering.",
+     "tags": [
+      "support",
+      "vote"
+     ]
+    },
+    {
+     "s": "\"We appreciate the engagement and support we have received from lenders and noteholders as this process moves forward and believe these transactions will strengthen Pyxus\u2019 foundation for long-term success, support strategic execution and enhance stakeholder value.\" The Transaction Support Agreement, Equity Offering and Exchange Transactions described above were recommended by a special committee of the Board of Directors of the Company comprising a majority of the disinterested members and approved by the Board of Directors of the Company.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "The transactions contemplated by the Transaction Support Agreement are subject to certain conditions, including execution and delivery of definitive documentation, receipt of all necessary consents, including the consent of the requisite lenders under the credit agreement governing the Company\u2019s asset-based revolving credit facility (the \"ABL Credit Agreement\"), the satisfaction of minimum participation thresholds with respect to each of the Intabex Term Loans, the Pyxus Term Loans and the Existing Notes, and other customary closing conditions.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "The Company expects to commence the Notes Exchange Offer no later than ten days after the effective date of the Transaction Support Agreement, and the Pyxus Term Loan Exchange Offer, the Intabex Term Loan Exchange Offer and the Equity Offering promptly thereafter, and expects that the transactions will be completed on or prior to December 15, 2026, unless extended as otherwise agreed by the Company and the requisite Supporting Holders.",
+     "tags": [
+      "support",
+      "plan"
+     ]
+    },
+    {
+     "s": "Paul Hastings LLP is serving as legal advisor to the Supporting Holders.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Any questions regarding the transactions described above may be directed to the Company\u2019s investor relations team at https://investors.pyxus.com/investors/overview/default.aspx.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Driven by a united purpose\u2014to transform people\u2019s lives, so that together we can grow a better world\u2014Pyxus International, its subsidiaries and affiliates, are trusted providers of responsibly sourced, independently verified, sustainable and traceable products and ingredients.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Disclaimer This press release is for informational purposes only and does not constitute an offer to sell or the solicitation of an offer to buy any securities, nor a solicitation of consents from any holders of securities, nor shall there be any sale of securities or solicitation of consents in any jurisdiction in which such offer, solicitation or sale would be unlawful prior to the registration or qualification under the securities laws of any such jurisdiction.",
+     "tags": [
+      "vote"
+     ]
+    }
+   ]
+  }
+ ]
+}

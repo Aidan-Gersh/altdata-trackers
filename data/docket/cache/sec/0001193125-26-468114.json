@@ -1,0 +1,66 @@
+{
+ "date": "2026-11-19",
+ "items": [
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/849395/000119312526468114/d32801d8k.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/849395/000119312526468114/d32801dex991.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "EX-99.1 2 d32801dex991.htm EX-99.1 EX-99.1 Exhibit 99.1 1350 Avenue of the Americas New York, NY 10019 Press Release CRH announces Early Results of Tender Offers, Exchange Offers and Consent Solicitations for Arcosa, Inc.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The terms and conditions of the Offers and related Consent Solicitations are described in the Offer to Purchase, dated November 4, 2026 (the \u201cOffer to Purchase\u201d), and the Offering Memorandum, dated November 4, 2026 (the \u201cOffering Memorandum\u201d), as applicable, and remain unchanged.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Withdrawal and revocation rights for the Offers and related Consent Solicitations expired at 5:00 p.m., New York City time, on November 18, 2026.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "TD Securities (USA) LLC is the sole Dealer Manager and Solicitation Agent for each of the Offers.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Tender Offers, Exchange Offers and the Consent Solicitations are being made only to persons to whom such offers may be lawfully made and only pursuant to the Offer to Purchase or the Offering Memorandum, as applicable, and the information in this press release is qualified by reference to the Offer to Purchase or the Offering Memorandum, as applicable.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "This press release does not constitute an offer to sell or purchase, or the solicitation of an offer to sell or purchase, any securities including the Arcosa Notes.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "No offer, solicitation, purchase or sale will be made in any jurisdiction in which such an offer, solicitation, or sale would be unlawful.",
+     "tags": [
+      "vote"
+     ]
+    }
+   ]
+  }
+ ]
+}

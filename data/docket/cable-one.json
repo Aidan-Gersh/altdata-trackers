@@ -1,0 +1,196 @@
+{
+ "slug": "cable-one",
+ "name": "Cable One",
+ "date": "2026-12-16",
+ "docket": null,
+ "one_look": [
+  "**Company side:** the company.",
+  "**Pushing back:** CoBank ACB, GTCR, CoBank."
+ ],
+ "questions": [
+  "The press says: \"Cable One has begun to plan for a Chapter 11 bankruptcy as its planned acquisition of a 55% stake in Mega Broadband Investments from privat\u2026\" Who wins that fight, and why? (Hint: it is a lawsuit / standing fight.)",
+  "If you represented CoBank ACB, what would you ask the company for, and what is your fallback?"
+ ],
+ "health": {
+  "court": 0,
+  "rss": 0,
+  "sec": 20,
+  "letters": 9,
+  "news": 14
+ },
+ "why": {
+  "adversary": "Lawsuits and standing motions usually mean the committee wants to sue the lenders or the sponsor (lien challenges, fraudulent transfers from an earlier LME or dividend).",
+  "valuation": "Valuation fights decide who is 'in the money': juniors and shareholders argue the company is worth more (so they get something); seniors argue it is worth less (so they take all the new equity)."
+ },
+ "parties": [
+  {
+   "name": "CoBank ACB",
+   "side": "pushing back",
+   "mentions": 1,
+   "fight": 1,
+   "support": 0,
+   "sources": [
+    "newsletter"
+   ]
+  },
+  {
+   "name": "GTCR",
+   "side": "pushing back",
+   "mentions": 1,
+   "fight": 1,
+   "support": 0,
+   "sources": [
+    "newsletter"
+   ]
+  },
+  {
+   "name": "CoBank",
+   "side": "pushing back",
+   "mentions": 1,
+   "fight": 1,
+   "support": 0,
+   "sources": [
+    "newsletter"
+   ]
+  }
+ ],
+ "fights": [],
+ "milestones": [],
+ "dip": {},
+ "support": [],
+ "votes": [],
+ "vote_lines": [],
+ "quotes": [
+  {
+   "quote": "Cable One has begun to plan for a Chapter 11 bankruptcy as its planned acquisition of a 55% stake in Mega Broadband Investments from private equity firm GTCR has remained blocked by court order following a lawsuit from lender CoBank ACB.",
+   "date": "2026-12-06",
+   "source": "Restructuring Course Pari Passu",
+   "url": "newsletters/library/restructuring-course-pari-passu/2026-12-06-car-mart-venezuela-altice-citgo-and-cable-one.md",
+   "tags": [
+    "fight",
+    "distress"
+   ]
+  },
+  {
+   "quote": "The transaction has been blocked since October, when lender CoBank secured a temporary restraining order alleging that the purchase price would constitute a constructive fraudulent transfer.",
+   "date": "2026-11-15",
+   "source": "Restructuring Course Pari Passu",
+   "url": "newsletters/library/restructuring-course-pari-passu/2026-11-15-children-s-place-braskem-thames-water-and-poundland.md",
+   "tags": [
+    "fight"
+   ]
+  },
+  {
+   "quote": "GTCR is asking a federal judge to accelerate litigation over Cable One's stalled $480mm acquisition of the remaining 55% of Mega Broadband Investments (MBI).",
+   "date": "2026-11-15",
+   "source": "Restructuring Course Pari Passu",
+   "url": "newsletters/library/restructuring-course-pari-passu/2026-11-15-children-s-place-braskem-thames-water-and-poundland.md",
+   "tags": [
+    "fight"
+   ]
+  },
+  {
+   "quote": "Cable One preps for bankruptcy as Mega Broadband fight drags on \u2013 report",
+   "date": "2026-12-04",
+   "source": "Light Reading",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQXg2Z05CUUxTcmtXaEp0UW0xdUVMTXRUelpfVzRROGVJaEtzSWd0S2ZLblFSMUtFNnlCbXd0T2t4enRNRE44aEtFY003czZyUEI2R1B4QXpZOFAweEVqdldyUEdYSlRCREtRRTVmMlFSbWVDSVVQZWh1VnNUUVpkUmZ4eUJ5ZHB1WkMxSTR3STROU2xDYU5vSGFTcDh0dVp6OGRNd3VoaW5YQ28?oc=5",
+   "tags": [
+    "fight",
+    "distress"
+   ]
+  },
+  {
+   "quote": "S&P believes that the lawsuit is hindering Cable One\u2019s refinancing plans, as it is \u201cadding to an already difficult refinancing environment because of weakening subscriber trends and depressed industry valuations.\u201d",
+   "date": "2026-12-06",
+   "source": "Restructuring Course Pari Passu",
+   "url": "newsletters/library/restructuring-course-pari-passu/2026-12-06-car-mart-venezuela-altice-citgo-and-cable-one.md",
+   "tags": [
+    "fight"
+   ]
+  },
+  {
+   "quote": "Neither proposal has been finalized, and the acquisition remains on hold as the parties contest how to address the debt.",
+   "date": "2026-11-15",
+   "source": "Restructuring Course Pari Passu",
+   "url": "newsletters/library/restructuring-course-pari-passu/2026-11-15-children-s-place-braskem-thames-water-and-poundland.md",
+   "tags": [
+    "fight"
+   ]
+  },
+  {
+   "quote": "Cable One Says Lender Lawsuit Threatens $1.3 Billion Deal",
+   "date": "2026-10-13",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVHgzbVpPSXk4YjQ4NUM5R01KcUVMTTIxSGRPcTJ2RDhPbHdHN2EtWTc2UGNXVEZfVEpob3NULWRqRE42SlRyYUsybjNxRENTdWNvbUl0WHE0MHdIU1IxVEp1RHp0ckpuNEJfS283Vk9KWF81Mmk2U1ItRUMwa1MwQWt1MEgwUVFySzBaYlpJWG5fYk1fb3FyN0dfeFVnb0FfLXc?oc=5",
+   "tags": [
+    "fight"
+   ]
+  },
+  {
+   "quote": "Last-Minute Lawsuit Upends Cable One\u2019s $480 Million Buyout",
+   "date": "2026-10-10",
+   "source": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQzRkMEtQemVndmFrdGZOT3pTRlJrdDNOajdtTFh6LW5nYVNhM0U5WWxTWGlTNzBjM1pVMnpFckg0d0wxQnkzWlYyNEE4RXk1S2JYVzR5UzV1a3YtR3hiamVkS1pwS0xOM2duTWhLSTVCeWxZT2tpcjN6ZlBzeHVOemhLcDFzQWxMRm9YaG1wS1hFNXk1bWtTUEU2SnBZRmtNNG9qc01jYWsyWXJyNk1qOWttRDlOb3VtQmQya1pSOFpvUQ?oc=5",
+   "tags": [
+    "fight"
+   ]
+  },
+  {
+   "quote": "CoBank Not Backing Down after Court Setback in Debt Battle with Cable One",
+   "date": "2026-12-14",
+   "source": "Broadband Breakfast",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYWlORElMNWgwSEdaTmJlTEFVRnpNSEtYZnpjczl4ejRXdWx6LVc2NHVlV2owb2dRaGtpUFpfWUt5ZFU2YlVhUjVYWHNvWmQxeFJzUkxnSkFqUktsNndSNjMxZ1RyRUxRZGMyVUJxM3VBbHVhbkVhVUdKRjhYUTF0WFN3UGNFSGJXWm0wNGd1aTJuQXVZT3ZjZjNMdmhHN3hIXzNJTndkMnM?oc=5",
+   "tags": [
+    "fight"
+   ]
+  },
+  {
+   "quote": "CoBank issues statement regarding ongoing litigation with Cable One",
+   "date": "2026-12-12",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTmVkT1p1N0pBOUQzYlQ3UGcwaGJBaERqdW8zalBxZ2FjNjM2NkVWajdqV013UnhPNllpZjhLeUhLZTB4RXM2VTBmOXFZN3BGX0E2Yl9Yc1VoRVNMV1Y5aW1jRWlMOERoT0ZJazVzNFhsQTFfWUNvN3BCQkRlZ3U0Mi1ESFJUbXpXOGt5eHdoUE9iMjNkaUl1Z3hTMmkwVjg4OW9MaVlQUmlNUQ?oc=5",
+   "tags": [
+    "fight"
+   ]
+  }
+ ],
+ "cause": [],
+ "fight_lines": [
+  {
+   "quote": "Cable One has begun to plan for a Chapter 11 bankruptcy as its planned acquisition of a 55% stake in Mega Broadband Investments from private equity firm GTCR has remained blocked by court order following a lawsuit from lender CoBank ACB.",
+   "url": "newsletters/library/restructuring-course-pari-passu/2026-12-06-car-mart-venezuela-altice-citgo-and-cable-one.md",
+   "source": "Restructuring Course Pari Passu",
+   "date": "2026-12-06",
+   "about": "adversary"
+  },
+  {
+   "quote": "S&P believes that the lawsuit is hindering Cable One\u2019s refinancing plans, as it is \u201cadding to an already difficult refinancing environment because of weakening subscriber trends and depressed industry valuations.\u201d",
+   "url": "newsletters/library/restructuring-course-pari-passu/2026-12-06-car-mart-venezuela-altice-citgo-and-cable-one.md",
+   "source": "Restructuring Course Pari Passu",
+   "date": "2026-12-06",
+   "about": "valuation"
+  },
+  {
+   "quote": "GTCR is asking a federal judge to accelerate litigation over Cable One's stalled $480mm acquisition of the remaining 55% of Mega Broadband Investments (MBI).",
+   "url": "newsletters/library/restructuring-course-pari-passu/2026-11-15-children-s-place-braskem-thames-water-and-poundland.md",
+   "source": "Restructuring Course Pari Passu",
+   "date": "2026-11-15",
+   "about": "adversary"
+  },
+  {
+   "quote": "CoBank Not Backing Down after Court Setback in Debt Battle with Cable One",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYWlORElMNWgwSEdaTmJlTEFVRnpNSEtYZnpjczl4ejRXdWx6LVc2NHVlV2owb2dRaGtpUFpfWUt5ZFU2YlVhUjVYWHNvWmQxeFJzUkxnSkFqUktsNndSNjMxZ1RyRUxRZGMyVUJxM3VBbHVhbkVhVUdKRjhYUTF0WFN3UGNFSGJXWm0wNGd1aTJuQXVZT3ZjZjNMdmhHN3hIXzNJTndkMnM?oc=5",
+   "source": "Broadband Breakfast",
+   "date": "2026-12-14",
+   "about": "other"
+  },
+  {
+   "quote": "CoBank issues statement regarding ongoing litigation with Cable One",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTmVkT1p1N0pBOUQzYlQ3UGcwaGJBaERqdW8zalBxZ2FjNjM2NkVWajdqV013UnhPNllpZjhLeUhLZTB4RXM2VTBmOXFZN3BGX0E2Yl9Yc1VoRVNMV1Y5aW1jRWlMOERoT0ZJazVzNFhsQTFfWUNvN3BCQkRlZ3U0Mi1ESFJUbXpXOGt5eHdoUE9iMjNkaUl1Z3hTMmkwVjg4OW9MaVlQUmlNUQ?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-12",
+   "about": "adversary"
+  }
+ ],
+ "cleansing": []
+}

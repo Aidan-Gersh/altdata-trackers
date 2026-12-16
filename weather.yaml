@@ -1,0 +1,156 @@
+# weather.yaml: what the weather + crop exposure tracker (weather_watch.py) follows.
+# Plain English: for each crop that a public company depends on (coconuts for COCO, coffee for
+# SBUX/BROS, cocoa for HSY/MDLZ...), the tracker checks the weather in the places that crop is
+# grown, every Monday, for free:
+#   * soil moisture and rain over the last 30-90 days, ranked against the same weeks of every
+#     year since 1991 ("8th percentile" = drier than 92% of years),
+#   * heat days and frost nights vs normal, and the next 16 days' forecast (frost/rain),
+#   * the El Nino / La Nina state (it tilts whole regions dry or wet for months),
+#   * active cyclones/floods/droughts near the farms (GDACS),
+#   * US Drought Monitor for the US regions,
+#   * and whether the futures price and the exposed stocks have already moved ("priced in?").
+# The satellite tracker (satship.yaml) already photographs three coconut belts; this one adds the
+# weather that CAUSES browning, months earlier, and many more crops. They are read together.
+#
+# To add a region: give it a name, at: [latitude, longitude] (Google Maps right-click gives
+# "lat, lon" in that order), a weight (rough share of the crop's supply), and the months when
+# weather matters most (critical: [1-12]). Optional: frost_c (frost risk below this temp, C),
+# heat_c (heat damage above this max temp, C), state (US 2-letter code for the Drought Monitor),
+# satship (a word that matches a crop area name in the satellite tracker).
+
+baseline_start: 1991-01-01   # "normal" = the same weeks of every year from here to last year
+off_season_factor: 0.5       # weather outside the critical months counts half
+
+alerts:
+  region_score: 60           # a growing region's stress score (0-100) at or above this = alert line
+  crop_score: 45             # a crop's weighted stress score at or above this = crop alert
+  not_priced_futures_pct: 5  # crop stressed but futures up less than this over 3 months = "not priced?"
+  rally_futures_pct: 15      # futures up more than this over 3 months while weather is calm
+  calm_score: 20
+  storm_km: 500              # cyclone / flood / drought alert within this distance of a region
+  persistent_runs: 3         # region stressed this many Mondays in a row = persistent
+
+crops:
+  - name: Coconut
+    futures: []              # no traded coconut future; see the satellite + customs trackers
+    hurt: [COCO]             # costs rise when this crop is short
+    helped: []
+    lag: "6-18 months (nuts set during a drought are smaller/fewer; Philippine output fell ~20% in early 2025 after the 2023-24 El Nino)"
+    el_nino: "Drier in the Philippines and Indonesia, especially Jan-May after a winter El Nino peak"
+    regions:
+      - {name: "Quezon, Philippines", at: [13.93, 121.55], weight: 3, critical: [1,2,3,4,5,6,7,8,9,10,11,12], heat_c: 35, satship: Quezon}
+      - {name: "Davao, Mindanao (Philippines)", at: [7.30, 125.70], weight: 3, critical: [1,2,3,4,5,6,7,8,9,10,11,12], heat_c: 35}
+      - {name: "North Sulawesi, Indonesia", at: [1.30, 124.90], weight: 2, critical: [1,2,3,4,5,6,7,8,9,10,11,12], heat_c: 35}
+      - {name: "Ben Tre, Vietnam", at: [10.22, 106.44], weight: 2, critical: [1,2,3,4,5,6,7,8,9,10,11,12], heat_c: 36, satship: "Ben Tre"}
+      - {name: "Ratchaburi, Thailand", at: [13.54, 99.96], weight: 1, critical: [1,2,3,4,5,6,7,8,9,10,11,12], heat_c: 38, satship: Ratchaburi}
+      - {name: "Kurunegala, Sri Lanka", at: [7.49, 80.36], weight: 1, critical: [1,2,3,4,5,6,7,8,9,10,11,12], heat_c: 36}
+
+  - name: Coffee
+    futures: [KC=F]          # arabica (ICE). Robusta has no free Yahoo quote.
+    hurt: [SBUX, BROS, SJM, KDP]
+    helped: []
+    lag: "Frost hits next year's crop at once; drought at flowering (Sep-Nov) shows up in the harvest 6-9 months later"
+    el_nino: "Hot/dry in Vietnam's Central Highlands (robusta) and often southeast Brazil; wetter south Brazil"
+    regions:
+      - {name: "Sul de Minas, Brazil (arabica)", at: [-21.50, -45.40], weight: 3, critical: [6,7,8,9,10,11,12,1,2,3], frost_c: 3, heat_c: 33}
+      - {name: "Cerrado Mineiro, Brazil (arabica)", at: [-18.90, -46.90], weight: 2, critical: [6,7,8,9,10,11,12,1,2,3], frost_c: 3, heat_c: 34}
+      - {name: "Dak Lak, Vietnam (robusta)", at: [12.70, 108.10], weight: 2, critical: [1,2,3,4,5], heat_c: 35}
+      - {name: "Espirito Santo, Brazil (robusta)", at: [-19.40, -40.30], weight: 1, critical: [9,10,11,12,1,2,3], heat_c: 35}
+      - {name: "Huila, Colombia (arabica)", at: [2.20, -75.60], weight: 1, critical: [1,2,3,4,5,6,7,8,9,10,11,12], heat_c: 32}
+
+  - name: Cocoa
+    futures: [CC=F]
+    hurt: [HSY, MDLZ]
+    helped: []
+    lag: "Main crop (Oct-Mar) is set by Jun-Sep rain; a harsh Harmattan (Dec-Feb) cuts the mid-crop 2-4 months later"
+    el_nino: "Drier West Africa and a stronger Harmattan (dry dusty wind) in Dec-Feb"
+    wet_risk: true           # too much rain spreads black pod disease
+    regions:
+      - {name: "Soubre, Ivory Coast", at: [5.78, -6.60], weight: 3, critical: [12,1,2,3,6,7,8,9], heat_c: 35}
+      - {name: "Daloa, Ivory Coast", at: [6.90, -6.45], weight: 2, critical: [12,1,2,3,6,7,8,9], heat_c: 35}
+      - {name: "Western/Ashanti, Ghana", at: [6.40, -2.30], weight: 2, critical: [12,1,2,3,6,7,8,9], heat_c: 35}
+
+  - name: Sugar
+    futures: [SB=F]
+    hurt: [HSY, MDLZ]
+    helped: [CSAN]
+    lag: "Brazil cane grows on Oct-Mar rain and is crushed Apr-Nov; India/Thailand depend on the Jun-Sep monsoon. 3-9 months"
+    el_nino: "Weak Indian and Thai monsoon (less sugar); wetter south Brazil"
+    regions:
+      - {name: "Ribeirao Preto, Brazil", at: [-21.20, -47.80], weight: 3, critical: [10,11,12,1,2,3], frost_c: 2, heat_c: 35}
+      - {name: "Maharashtra, India", at: [17.70, 74.50], weight: 2, critical: [6,7,8,9], heat_c: 40}
+      - {name: "Nakhon Sawan, Thailand", at: [15.70, 100.10], weight: 1, critical: [6,7,8,9,10], heat_c: 38}
+
+  - name: Orange juice
+    futures: [OJ=F]
+    hurt: []
+    helped: []
+    lag: "A Florida freeze or hurricane hits the current crop within weeks; Sao Paulo drought hits the next season"
+    el_nino: "Wetter, cooler Florida winters (fewer hard freezes); variable for Sao Paulo"
+    regions:
+      - {name: "Polk County, Florida", at: [27.90, -81.70], weight: 1, critical: [12,1,2,8,9,10], frost_c: 0, state: FL}
+      - {name: "Araraquara, Sao Paulo (Brazil)", at: [-21.80, -48.20], weight: 3, critical: [9,10,11,12,1,2,3], heat_c: 35}
+
+  - name: Corn and soybeans (animal feed)
+    futures: [ZC=F, ZS=F]
+    hurt: [TSN, PPC, CALM]
+    helped: [ADM, BG]
+    lag: "US corn is made or lost at July pollination; Brazil soy in Dec-Feb. Feed costs reach chicken/egg margins 1-2 quarters later"
+    el_nino: "Usually good US Midwest summers; drier north/northeast Brazil, wetter south Brazil/Argentina"
+    regions:
+      - {name: "Central Iowa", at: [42.00, -93.50], weight: 3, critical: [6,7,8], heat_c: 35, state: IA}
+      - {name: "Central Illinois", at: [40.00, -89.00], weight: 3, critical: [6,7,8], heat_c: 35, state: IL}
+      - {name: "Mato Grosso, Brazil (soy)", at: [-12.60, -55.70], weight: 3, critical: [11,12,1,2], heat_c: 36}
+
+  - name: Wheat
+    futures: [ZW=F]
+    hurt: [GIS, FLO]
+    helped: []
+    lag: "Winter wheat is set in Oct-Nov (planting) and Mar-May (heading); harvest Jun-Jul. Flour costs follow within 1-2 quarters"
+    el_nino: "Drought risk for Australian wheat (Jul-Oct); usually wetter US southern Plains winters"
+    regions:
+      - {name: "Central Kansas", at: [38.50, -98.50], weight: 3, critical: [10,11,3,4,5], heat_c: 33, state: KS}
+      - {name: "Krasnodar, Russia", at: [45.00, 39.00], weight: 3, critical: [4,5,6], heat_c: 33}
+      - {name: "New South Wales, Australia", at: [-33.50, 147.00], weight: 1, critical: [7,8,9,10], heat_c: 33}
+
+  - name: Cattle pasture (beef)
+    futures: [LE=F]
+    hurt: [TSN, TXRH]
+    helped: []
+    lag: "Pasture drought forces ranchers to sell cows (more beef now), then the herd is smaller for 2-3 years (pricier cattle, squeezed packers)"
+    el_nino: "Usually wetter southern Plains winters (good for Texas pasture)"
+    regions:
+      - {name: "Central Texas pasture", at: [31.50, -99.50], weight: 3, critical: [3,4,5,6,7,8,9], heat_c: 38, state: TX}
+      - {name: "Central Nebraska", at: [41.50, -99.80], weight: 2, critical: [4,5,6,7,8,9], heat_c: 36, state: NE}
+      - {name: "Central Oklahoma", at: [35.60, -97.50], weight: 2, critical: [3,4,5,6,7,8,9], heat_c: 38, state: OK}
+
+  - name: Potatoes (fries)
+    futures: []
+    hurt: [LW]
+    helped: []
+    lag: "Heat or drought in Jun-Aug cuts yield and fry length; shows up in Lamb Weston's crop-year margins (from the fall harvest)"
+    el_nino: "Weak link"
+    regions:
+      - {name: "Snake River Plain, Idaho", at: [42.90, -113.50], weight: 2, critical: [6,7,8], heat_c: 32, state: ID}
+      - {name: "Columbia Basin, Washington", at: [46.60, -119.30], weight: 2, critical: [6,7,8], heat_c: 33, state: WA}
+      - {name: "Belgium/Netherlands", at: [51.00, 4.50], weight: 2, critical: [6,7,8], heat_c: 28}
+
+  - name: Avocados
+    futures: []
+    hurt: []
+    helped: []
+    mixed: [AVO, CVGW]       # shortages raise prices but cut volumes: effect on these two is mixed
+    lag: "Heat/drought during flowering (Feb-May) cuts the next season's crop 6-12 months later"
+    el_nino: "Often drier, hotter western Mexico summers"
+    regions:
+      - {name: "Michoacan, Mexico", at: [19.40, -102.10], weight: 1, critical: [2,3,4,5], heat_c: 33}
+
+  - name: Cotton
+    futures: [CT=F]
+    hurt: [HBI, GIL, LEVI]
+    helped: []
+    lag: "West Texas dryland cotton is abandoned in a dry summer; apparel costs follow 2-3 quarters later"
+    el_nino: "Weak Indian monsoon (Gujarat); wetter West Texas"
+    regions:
+      - {name: "Lubbock, West Texas", at: [33.60, -101.90], weight: 2, critical: [6,7,8,9], heat_c: 38, state: TX}
+      - {name: "Gujarat, India", at: [22.30, 71.20], weight: 2, critical: [7,8,9], heat_c: 40}

@@ -1,0 +1,75 @@
+# Weekly supply chain map: customers, suppliers, competitors, customer concentration, and who
+# names each company in their filings (all from SEC EDGAR). Free on GitHub's computers, no
+# Claude credits. You never need to edit this file; to change WHO is covered, edit
+# watchlist.yaml or supplychain.yaml.
+name: Supply chain map
+
+on:
+  schedule:
+    - cron: "15 12 * * 1"    # every Monday 12:15 UTC = 7:15 AM Michigan time (before the 14:00 digest)
+  workflow_dispatch:          # "Run workflow" button on the Actions tab
+    inputs:
+      tickers:
+        description: "Optional: map these tickers once (comma-separated, e.g. CELH,MNST). Blank = the watchlist."
+        required: false
+        default: ""
+  push:                       # test run when Claude changes this tool on a claude/ branch
+    branches: ["claude/**"]
+    paths:
+      - "supply_chain_watch.py"
+      - "supplychain.yaml"
+      - "altdata/supplychain.py"
+      - ".github/workflows/supply_chain.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: supply-chain-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  map:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Offline self-test
+        run: python examples/test_supply_chain.py > /dev/null
+
+      - name: Build the supply chain map
+        env:
+          ALTDATA_CONTACT: ${{ secrets.ALTDATA_CONTACT }}
+        run: |
+          if [ -n "${{ github.event.inputs.tickers }}" ]; then
+            # one-off tickers go to their own folder so they don't clutter the weekly email
+            python supply_chain_watch.py --only "${{ github.event.inputs.tickers }}" --out data/supply_chain/one_off
+          else
+            python supply_chain_watch.py
+          fi
+          if [ "${{ github.event_name }}" = "push" ]; then
+            # test run: also try a few outside names with known customer concentration
+            python supply_chain_watch.py --only SWKS,CELH,LMT --out data/supply_chain/one_off
+          fi
+
+      - name: Save the map into the repo
+        if: always()
+        run: |
+          git config user.name "altdata-watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/supply_chain
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "Supply chain map $(date -u +%Y-%m-%d)"
+            git pull --rebase
+            git push
+          fi

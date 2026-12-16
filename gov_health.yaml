@@ -1,0 +1,113 @@
+# gov_health.yaml: what the government healthcare spending tracker (gov_health.py) follows.
+#
+# Plain English: Medicare and Medicaid publish, drug by drug, how much they paid. Drug companies
+# publish (by law) every payment they make to doctors. For a healthcare stock that is a free,
+# official read on how many prescriptions its drugs are getting, what each one costs the
+# government, and how hard the company is pushing doctors, months before the 10-K spells it out.
+#
+# Sources (all free, no key needed):
+#   - Medicare Part D Spending by Drug (pharmacy drugs) and Part B (drugs given in a doctor's
+#     office), annual (5 years of history) and quarterly (year-to-date, ~6 month lag)   data.cms.gov
+#   - Medicaid State Drug Utilization Data: every NDC, every quarter, units and $ (~2 quarter lag)
+#                                                                                       data.medicaid.gov
+#   - Open Payments: what each company paid doctors, by year and type                  openpaymentsdata.cms.gov
+#
+# To add a company: copy a block. Fields (all optional except name):
+#   name:        what to call it in the report
+#   cms_names:   words that appear in Medicare's manufacturer column (Mftr_Name), any match counts
+#   labelers:    the 5-digit "labeler code" = first 5 digits of the company's NDC drug codes
+#                (Medicaid data is keyed on these). The report lists the drug names found under
+#                each code, so a wrong code is easy to spot.
+#   payments:    words in the company's name in Open Payments (UPPER CASE there)
+#   brands:      brand names to follow by name: Part B drugs (Medicare lists them without the
+#                maker), and brands another company sells (e.g. Samsung Bioepis
+#                biosimilars are sold in the US by Organon and Sandoz). Shown with their share of
+#                all Medicare spending on the same molecule when molecule_share: true.
+# Medicare cuts maker names to 15 letters ("BMS Primarycare", "Celgene/BMS"), so list short
+# pieces. CGMs (Dexcom, Libre) are Part B equipment, not Part D, so they show only in Medicaid
+# and Open Payments.
+
+companies:
+  # ---------------------------------------------------------- your watchlist
+  PODD:
+    name: Insulet (Omnipod)
+    cms_names: [Insulet]
+    labelers: ["08508"]
+    payments: [INSULET]
+  207940.KS:
+    name: Samsung Bioepis biosimilars (Samsung Biologics' affiliate, sold by partners)
+    brands: [Hadlima, Renflexis, Ontruzant, Pyzchiva, Opuviz, Epysqli, Byooviz, Ospomyv, Xbryk, Obodence]
+    payments: [SAMSUNG BIOEPIS]
+    molecule_share: true      # show each brand's share of all Medicare spend on its molecule
+  # ---------------------------------------------------------- diabetes devices (PODD's peers)
+  DXCM:
+    name: Dexcom
+    cms_names: [Dexcom]
+    labelers: ["08627"]
+    payments: [DEXCOM]
+  ABT:
+    name: Abbott (FreeStyle Libre)
+    cms_names: [Abbott Diabetes]
+    labelers: ["57599"]
+    payments: [ABBOTT DIABETES]
+  TNDM:
+    name: Tandem Diabetes
+    cms_names: [Tandem]
+    payments: [TANDEM DIABETES]
+  # ---------------------------------------------------------- large-cap pharma / biotech
+  LLY:  {name: Eli Lilly, cms_names: [Eli Lilly, Lilly], labelers: ["00002"], payments: [ELI LILLY], brands: [Verzenio, Taltz, Kisunla, Cyramza, Erbitux, Alimta]}
+  NVO:  {name: Novo Nordisk, cms_names: [Novo Nordisk], labelers: ["00169"], payments: [NOVO NORDISK]}
+  MRK:  {name: Merck, cms_names: [Merck Sharp], labelers: ["00006"], payments: [MERCK SHARP], brands: [Keytruda, Gardasil, Prevymis, Winrevair]}
+  PFE:  {name: Pfizer, cms_names: [Pfizer, Pharmacia, Wyeth, Seagen], labelers: ["00069", "00025", "00071"], payments: [PFIZER], brands: [Xeljanz, Ibrance, Vyndaqel, Vyndamax, Prevnar, Inflectra, Ruxience, Zirabev, Padcev, Adcetris]}
+  ABBV: {name: AbbVie, cms_names: [Abbvie, Allergan, Pharmacyclics], labelers: ["00074"], payments: [ABBVIE], brands: [Skyrizi, Rinvoq, Humira, Botox, Elahere, Venclexta]}
+  BMY:  {name: Bristol Myers Squibb, cms_names: [Bristol, BMS, Celgene, Myokardia], labelers: ["00003"], payments: [BRISTOL], brands: [Opdivo, Orencia, Yervoy, Reblozyl, Breyanzi, Abecma, Empliciti, Abraxane]}
+  AMGN: {name: Amgen, cms_names: [Amgen], labelers: ["55513"], payments: [AMGEN], brands: [Prolia, Xgeva, Evenity, Blincyto, Kyprolis, Vectibix, Neulasta, Aranesp, Epogen, Tepezza, Krystexxa, Uplizna]}
+  GILD: {name: Gilead, cms_names: [Gilead], labelers: ["61958"], payments: [GILEAD], brands: [Trodelvy, Yescarta, Tecartus, Veklury]}
+  JNJ:  {name: Johnson & Johnson (Janssen), cms_names: [Janssen, Actelion], labelers: ["50458"], payments: [JANSSEN], brands: [Darzalex, Remicade, Simponi Aria, Rybrevant, Carvykti, Tremfya]}
+  VRTX: {name: Vertex, cms_names: [Vertex], labelers: ["51167"], payments: [VERTEX PHARMACEUTICALS]}
+  REGN: {name: Regeneron, cms_names: [Regeneron], labelers: ["61755"], payments: [REGENERON], brands: [Eylea, Libtayo]}
+  BIIB: {name: Biogen, cms_names: [Biogen], labelers: ["64406"], payments: [BIOGEN], brands: [Tysabri, Spinraza, Leqembi]}
+  AZN:  {name: AstraZeneca, cms_names: [Astrazeneca, Alexion], labelers: ["00310", "00186"], payments: [ASTRAZENECA], brands: [Imfinzi, Enhertu, Fasenra, Saphnelo, Imjudo]}
+  SNY:  {name: Sanofi, cms_names: [Sanofi, Genzyme], labelers: ["00024", "58468"], payments: [SANOFI, GENZYME], brands: [Sarclisa, Dupixent, Fabrazyme, Lemtrada, Cerezyme]}
+  GSK:  {name: GSK, cms_names: [Glaxosmithkline, Glaxo, Viiv], labelers: ["00173"], payments: [GLAXOSMITHKLINE], brands: [Benlysta, Nucala, Jemperli, Zejula]}
+  NVS:  {name: Novartis, cms_names: [Novartis], labelers: ["00078"], payments: [NOVARTIS], brands: [Kisqali, Leqvio, Cosentyx, Pluvicto, Lutathera, Xolair, Entresto]}
+
+# Drugs picked for Medicare price negotiation (Inflation Reduction Act). Year = when the lower
+# "maximum fair price" starts. Sources: CMS press releases (Aug 2023, Jan 2025, Jan 27 2026).
+# Matched against the start of Medicare's brand name, so "Novolog" also catches "Novolog Mix".
+negotiation:
+  2026: [Eliquis, Jardiance, Xarelto, Januvia, Farxiga, Entresto, Enbrel, Imbruvica, Stelara, Fiasp, Novolog]
+  2027: [Ozempic, Rybelsus, Wegovy, Trelegy Ellipta, Xtandi, Pomalyst, Ibrance, Ofev, Linzess, Calquence,
+         Austedo, Breo Ellipta, Tradjenta, Xifaxan, Vraylar, Janumet, Otezla]
+  2028: [Anoro Ellipta, Biktarvy, Botox, Cimzia, Cosentyx, Entyvio, Erleada, Kisqali, Lenvima, Orencia,
+         Rexulti, Trulicity, Verzenio, Xeljanz, Xolair]
+
+# Medicare dataset titles on data.cms.gov (looked up fresh each run, so new years are picked up
+# automatically). fallback = dataset ids to use if the catalog lookup fails.
+cms_datasets:
+  partd_annual:    {title: Medicare Part D Spending by Drug,           fallback: [7e0b4365-fd63-4a29-8f5e-e0ac9f66a81b]}
+  partb_annual:    {title: Medicare Part B Spending by Drug,           fallback: [76a714ad-3a2c-43ac-b76d-9dadf8f7d890]}
+  partd_quarterly: {title: Medicare Quarterly Part D Spending by Drug, fallback: [4ff7c618-4e40-483a-b390-c8a58c94fa15, de465578-99df-4916-9564-b16a9f720dad]}
+  partb_quarterly: {title: Medicare Quarterly Part B Spending by Drug, fallback: []}
+
+# Medicaid State Drug Utilization Data: which years to read (newest first). The tracker finds
+# each year's dataset by its title "State Drug Utilization Data <year>".
+medicaid_years: 3
+medicaid_fallback: {2025: 158a1baa-5506-400a-8ec3-97756f0b0536}
+
+# Open Payments "Summary by reporting entity and nature of payment" datasets, one per year.
+# The tracker looks these up by title too; these ids are the fallback.
+open_payments_fallback:
+  2025: 8798d245-2096-4fbf-b73e-78d689ed0c01
+  2024: d7e3f320-9ddc-4a5b-8aaf-45048cbd7386
+  2023: 72008dab-0953-4226-a4cd-9f1872e8170d
+  2022: cedcd327-4e5d-43f9-8eb1-c11850fa7c66
+
+# How big a move has to be before it makes the headlines
+thresholds:
+  min_spend_usd: 20000000     # ignore drugs with less Medicare spend than this (noise)
+  min_medicaid_usd: 5000000   # same, per quarter, for Medicaid
+  ramp_pct: 50                # spend up this much vs a year ago = launch ramp
+  fall_pct: -25               # spend down this much = losing share / generic / IRA
+  per_claim_pct: -15          # spend per claim down this much = price squeeze
+  payments_pct: 30            # doctor payments up/down this much = push or pullback

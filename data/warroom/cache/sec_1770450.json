@@ -1,0 +1,259 @@
+{
+ "events": [
+  {
+   "date": "2026-11-13",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1770450/000119312526460692/d134827d8k.htm"
+  },
+  {
+   "date": "2026-11-12",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1770450/000119312526458602/d128835d8k.htm"
+  },
+  {
+   "date": "2026-10-29",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1770450/000119312526437046/d18274d8k.htm"
+  },
+  {
+   "date": "2026-07-02",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1770450/000119312526294480/d111689d8k.htm"
+  },
+  {
+   "date": "2026-05-27",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1770450/000119312526241888/d152056d8k.htm"
+  },
+  {
+   "date": "2026-05-14",
+   "what": "Someone filed a 13D (5%+ stake with intent)",
+   "weight": 2,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1770450/000149315226023060/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "date": "2026-04-08",
+   "what": "Someone filed a 13D (5%+ stake with intent)",
+   "weight": 2,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1770450/000110465926040727/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "date": "2026-04-08",
+   "what": "Someone filed a 13D (5%+ stake with intent)",
+   "weight": 2,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1770450/000110465926040725/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "date": "2026-04-02",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1770450/000119312526140584/d40139d8k.htm"
+  },
+  {
+   "date": "2026-03-02",
+   "what": "Late annual report (NT 10-K)",
+   "weight": 4,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1770450/000119312526085664/d91360dnt10k.htm"
+  },
+  {
+   "date": "2025-12-09",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1770450/000119312525312947/d13348d8k.htm"
+  },
+  {
+   "date": "2025-11-19",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1770450/000119312525288323/d119538d8k.htm"
+  },
+  {
+   "date": "2025-08-15",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1770450/000119312525181917/d45394d8k.htm"
+  },
+  {
+   "date": "2025-05-27",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1770450/000119312525127623/d49201d8k.htm"
+  },
+  {
+   "date": "2025-01-21",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1770450/000119312525008605/d890502d8k.htm"
+  }
+ ],
+ "profile": {
+  "name": "Xerox Holdings Corp",
+  "sic": "Computer Peripheral Equipment, NEC",
+  "tickers": [
+   "XRX",
+   "XRXDW"
+  ],
+  "exchanges": [
+   "Nasdaq",
+   "Nasdaq"
+  ],
+  "state": "CT",
+  "fiscal_year_end": "1231"
+ },
+ "periodic": {
+  "form": "10-Q",
+  "filed": "2026-11-05",
+  "accession": "0001770450-26-000051",
+  "doc": "xrx-20260930.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1770450/000177045026000051/xrx-20260930.htm",
+  "period": "2026-09-30"
+ },
+ "totals": {
+  "revenue": 117000000,
+  "revenue_end": "2018-12-31",
+  "da": 319000000,
+  "da_end": "2026-09-30",
+  "interest": 343000000,
+  "interest_end": "2026-09-30",
+  "cfo": 131000000,
+  "cfo_end": "2026-09-30",
+  "capex": 55000000,
+  "capex_end": "2026-09-30",
+  "net_income": -1284000000,
+  "net_income_end": "2026-09-30",
+  "impair_all": 25000000,
+  "impair_all_end": "2026-06-30",
+  "impair_gw": 959000000,
+  "impair_gw_end": "2026-09-30",
+  "cash": 412000000,
+  "cash_end": "2026-09-30",
+  "debt": 4063000000,
+  "debt_end": "2026-09-30",
+  "debt_nc": 3836000000,
+  "debt_nc_end": "2020-09-30",
+  "debt_c": 231000000,
+  "debt_c_end": "2025-12-31",
+  "liabilities": 9095000000,
+  "liabilities_end": "2026-09-30",
+  "assets": 8642000000,
+  "assets_end": "2026-09-30",
+  "equity": -683000000,
+  "equity_end": "2026-09-30",
+  "shares": 133208753,
+  "fcf": 76000000
+ },
+ "tranches": [
+  {
+   "tranche": "Convertible notes",
+   "member": "",
+   "amount": 18793000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Convertible",
+   "rank": 5
+  },
+  {
+   "tranche": "Convertible preferred stock",
+   "member": "",
+   "amount": 6742000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Convertible",
+   "rank": 5
+  },
+  {
+   "tranche": "Asset-Based Revolving Credit Agreement",
+   "member": "us-gaap:RevolvingCreditFacilityMember / xrx:AssetBasedRevolvingCreditAgreementMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "capacity": 425000000.0,
+   "seniority": "Revolver / ABL",
+   "rank": 1
+  },
+  {
+   "tranche": "Asset-Based Revolving Credit Agreement",
+   "member": "us-gaap:LetterOfCreditMember / xrx:AssetBasedRevolvingCreditAgreementMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "capacity": 125000000.0,
+   "seniority": "Revolver / ABL",
+   "rank": 1
+  },
+  {
+   "tranche": "Letter of Credit / SICA Agreement",
+   "member": "us-gaap:LetterOfCreditMember / xrx:SICAAgreementMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "capacity": 45000000.0,
+   "seniority": "Other debt",
+   "rank": 4
+  }
+ ],
+ "bs_date": "",
+ "diag": {
+  "DebtInstrumentInterestRateStatedPercentage | DebtInstrumentAxis + LongtermDebtTypeAxis": 6,
+  "LineOfCreditFacilityMaximumBorrowingCapacity | CreditFacilityAxis + DebtInstrumentAxis": 6,
+  "LongTermDebt | LegalEntityAxis + RelatedPartyTransactionsByRelatedPartyAxis": 4,
+  "GainsLossesOnExtinguishmentOfDebt | LongtermDebtTypeAxis": 3,
+  "DebtInstrumentFaceAmount | DebtInstrumentAxis + LongtermDebtTypeAxis + SubsequentEventTypeAxis": 3,
+  "DebtCurrent | (no axis)": 2,
+  "LongTermDebt | (no axis)": 2,
+  "GainsLossesOnExtinguishmentOfDebt | (no axis)": 2,
+  "ProceedsFromRepaymentsOfShortTermDebt | (no axis)": 2,
+  "ProceedsFromIssuanceOfLongTermDebt | (no axis)": 2,
+  "RepaymentsOfLongTermDebt | (no axis)": 2,
+  "DebtCurrent | LegalEntityAxis": 2,
+  "ShortTermBorrowings | LegalEntityAxis + RelatedPartyTransactionsByRelatedPartyAxis": 2,
+  "GainsLossesOnExtinguishmentOfDebt | LegalEntityAxis": 2,
+  "ProceedsFromRepaymentsOfShortTermDebt | LegalEntityAxis": 2,
+  "ProceedsFromIssuanceOfLongTermDebt | LegalEntityAxis": 2,
+  "RepaymentsOfLongTermDebt | LegalEntityAxis": 2,
+  "DebtInstrumentFaceAmount | CounterpartyNameAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 2,
+  "GainsLossesOnExtinguishmentOfDebt | DebtInstrumentAxis + LongtermDebtTypeAxis": 2,
+  "PaymentsOfDebtIssuanceCosts | CounterpartyNameAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 2,
+  "DebtInstrumentRepurchasedFaceAmount | DebtInstrumentAxis + LongtermDebtTypeAxis": 2,
+  "LongTermDebt | DebtInstrumentAxis + LegalEntityAxis + LongtermDebtTypeAxis + RelatedPartyTransactionsByRelatedPartyAxis": 2,
+  "DebtInstrumentInterestRateStatedPercentage | DebtInstrumentAxis + LongtermDebtTypeAxis + SubsequentEventTypeAxis": 2,
+  "LongTermDebt | CounterpartyNameAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "ProceedsFromIssuanceOfLongTermDebt | CounterpartyNameAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentInterestRateFloor | CounterpartyNameAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentBasisSpreadOnVariableRate1 | CounterpartyNameAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentInterestRateFloor | CounterpartyNameAxis + StatementClassOfStockAxis + SubsidiarySaleOfStockAxis": 1,
+  "DebtInstrumentBasisSpreadOnVariableRate1 | CounterpartyNameAxis + StatementClassOfStockAxis + SubsidiarySaleOfStockAxis": 1,
+  "DebtInstrumentPeriodicPaymentQuarterlyPercentage | CounterpartyNameAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentRepurchaseAmount | LongtermDebtTypeAxis": 1,
+  "DebtInstrumentCapedCallTransactionCost | DebtInstrumentAxis + LongtermDebtTypeAxis + OptionIndexedToIssuersEquityTypeAxis": 1,
+  "LineOfCreditFacilityCurrentBorrowingCapacity | CreditFacilityAxis + DebtInstrumentAxis + SubsequentEventTypeAxis": 1,
+  "LineOfCreditFacilityRemainingBorrowingCapacity | CreditFacilityAxis + DebtInstrumentAxis + SubsequentEventTypeAxis": 1,
+  "LineOfCreditFacilityMaximumBorrowingCapacity | CreditFacilityAxis + DebtInstrumentAxis + SubsequentEventTypeAxis": 1,
+  "DebtInstrumentFeeAmount | CreditFacilityAxis + DebtInstrumentAxis": 1,
+  "DebtInstrumentRedesignationNoticeThresholdConsecutiveBusinessDays | (no axis)": 1,
+  "StockIssuedDuringPeriodSharesConversionOfConvertibleSecurities | LongtermDebtTypeAxis + SubsequentEventTypeAxis": 1,
+  "DebtInstrumentIncreaseDecreaseForPeriodNet | LongtermDebtTypeAxis + SubsequentEventTypeAxis": 1
+ },
+ "captable_source": "debt table in the filing (HTML)",
+ "parser": 5
+}

@@ -1,0 +1,274 @@
+date,ticker,signal,strength,company,detail,link,source,month
+2022-12-11 00:00:00,IE,lockup_expiry,0.8,Ivanhoe Electric Inc.,IPO priced 2022-06-28 ($169M); 180-day lock-up ends ~2022-12-25.,https://www.nasdaq.com/market-activity/ipos,history,2022-06
+2022-12-28 00:00:00,HKD,lockup_expiry,0.8,AMTD Digital Inc.,IPO priced 2022-07-15 ($125M); 180-day lock-up ends ~2023-01-11.,https://www.nasdaq.com/market-activity/ipos,history,2022-07
+2023-03-12 00:00:00,AMV,lockup_expiry,0.8,"Nxu, Inc.",IPO priced 2022-09-27 ($51M); 180-day lock-up ends ~2023-03-26.,https://www.nasdaq.com/market-activity/ipos,history,2022-09
+2023-02-28 00:00:00,THRD,lockup_expiry,0.8,"Third Harmonic Bio, Inc.",IPO priced 2022-09-15 ($185M); 180-day lock-up ends ~2023-03-14.,https://www.nasdaq.com/market-activity/ipos,history,2022-09
+2023-02-28 00:00:00,CRBG,lockup_expiry,0.8,"Corebridge Financial, Inc.","IPO priced 2022-09-15 ($1,680M); 180-day lock-up ends ~2023-03-14.",https://www.nasdaq.com/market-activity/ipos,history,2022-09
+2023-04-10 00:00:00,MBLY,lockup_expiry,0.8,Mobileye Global Inc.,IPO priced 2022-10-26 ($861M); 180-day lock-up ends ~2023-04-24.,https://www.nasdaq.com/market-activity/ipos,history,2022-10
+2023-04-04 00:00:00,PRME,lockup_expiry,0.8,"Prime Medicine, Inc.",IPO priced 2022-10-20 ($175M); 180-day lock-up ends ~2023-04-18.,https://www.nasdaq.com/market-activity/ipos,history,2022-10
+2023-04-30 00:00:00,ACRV,lockup_expiry,0.8,"Acrivon Therapeutics, Inc.",IPO priced 2022-11-15 ($94M); 180-day lock-up ends ~2023-05-14.,https://www.nasdaq.com/market-activity/ipos,history,2022-11
+2023-04-26 00:00:00,ATAT,lockup_expiry,0.8,Atour Lifestyle Holdings Ltd,IPO priced 2022-11-11 ($52M); 180-day lock-up ends ~2023-05-10.,https://www.nasdaq.com/market-activity/ipos,history,2022-11
+2023-07-12 00:00:00,TXO,lockup_expiry,0.8,"TXO Partners, L.P.",IPO priced 2023-01-27 ($100M); 180-day lock-up ends ~2023-07-26.,https://www.nasdaq.com/market-activity/ipos,history,2023-01
+2023-06-28 00:00:00,SKWD,lockup_expiry,0.8,"Skyward Specialty Insurance Group, Inc.",IPO priced 2023-01-13 ($134M); 180-day lock-up ends ~2023-07-12.,https://www.nasdaq.com/market-activity/ipos,history,2023-01
+2023-07-26 00:00:00,MLYS,lockup_expiry,0.8,"Mineralys Therapeutics, Inc.",IPO priced 2023-02-10 ($192M); 180-day lock-up ends ~2023-08-09.,https://www.nasdaq.com/market-activity/ipos,history,2023-02
+2023-07-26 00:00:00,ENLT,lockup_expiry,0.8,Enlight Renewable Energy Ltd.,IPO priced 2023-02-10 ($252M); 180-day lock-up ends ~2023-08-09.,https://www.nasdaq.com/market-activity/ipos,history,2023-02
+2023-07-25 00:00:00,NXT,lockup_expiry,0.8,Nextpower Inc.,IPO priced 2023-02-09 ($638M); 180-day lock-up ends ~2023-08-08.,https://www.nasdaq.com/market-activity/ipos,history,2023-02
+2023-07-25 00:00:00,HSAI,lockup_expiry,0.8,Hesai Group,IPO priced 2023-02-09 ($190M); 180-day lock-up ends ~2023-08-08.,https://www.nasdaq.com/market-activity/ipos,history,2023-02
+2023-07-19 00:00:00,GPCR,lockup_expiry,0.8,Structure Therapeutics Inc.,IPO priced 2023-02-03 ($161M); 180-day lock-up ends ~2023-08-02.,https://www.nasdaq.com/market-activity/ipos,history,2023-02
+2023-08-22 00:00:00,AESI,lockup_expiry,0.8,AESI Holdings Inc.,IPO priced 2023-03-09 ($324M); 180-day lock-up ends ~2023-09-05.,https://www.nasdaq.com/market-activity/ipos,history,2023-03
+2023-10-18 00:00:00,SLRN,lockup_expiry,0.8,"ACELYRIN, Inc.",IPO priced 2023-05-05 ($540M); 180-day lock-up ends ~2023-11-01.,https://www.nasdaq.com/market-activity/ipos,history,2023-05
+2023-10-17 00:00:00,KVUE,lockup_expiry,0.8,Kenvue Inc.,"IPO priced 2023-05-04 ($3,802M); 180-day lock-up ends ~2023-10-31.",https://www.nasdaq.com/market-activity/ipos,history,2023-05
+2023-12-13 00:00:00,VTMX,lockup_expiry,0.8,"Vesta Real Estate Corporation, S.A.B. de C.V.",IPO priced 2023-06-30 ($388M); 180-day lock-up ends ~2023-12-27.,https://www.nasdaq.com/market-activity/ipos,history,2023-06
+2023-12-12 00:00:00,FIHL,lockup_expiry,0.8,Pelagos Insurance Capital Ltd,IPO priced 2023-06-29 ($210M); 180-day lock-up ends ~2023-12-26.,https://www.nasdaq.com/market-activity/ipos,history,2023-06
+2023-12-12 00:00:00,KGS,lockup_expiry,0.8,"Kodiak Gas Services, Inc.",IPO priced 2023-06-29 ($256M); 180-day lock-up ends ~2023-12-26.,https://www.nasdaq.com/market-activity/ipos,history,2023-06
+2023-12-12 00:00:00,SVV,lockup_expiry,0.8,"Savers Value Village, Inc.",IPO priced 2023-06-29 ($401M); 180-day lock-up ends ~2023-12-26.,https://www.nasdaq.com/market-activity/ipos,history,2023-06
+2023-11-28 00:00:00,CAVA,lockup_expiry,0.8,"CAVA GROUP, INC.",IPO priced 2023-06-15 ($318M); 180-day lock-up ends ~2023-12-12.,https://www.nasdaq.com/market-activity/ipos,history,2023-06
+2024-01-09 00:00:00,SRFM,lockup_expiry,0.8,SURF AIR MOBILITY INC.,IPO priced 2023-07-27 ($408M); 180-day lock-up ends ~2024-01-23.,https://www.nasdaq.com/market-activity/ipos,history,2023-07
+2024-01-03 00:00:00,TSBX,lockup_expiry,0.8,Turnstone Biologics Corp.,IPO priced 2023-07-21 ($80M); 180-day lock-up ends ~2024-01-17.,https://www.nasdaq.com/market-activity/ipos,history,2023-07
+2024-01-01 00:00:00,ODD,lockup_expiry,0.8,Oddity Tech Ltd,IPO priced 2023-07-19 ($424M); 180-day lock-up ends ~2024-01-15.,https://www.nasdaq.com/market-activity/ipos,history,2023-07
+2023-12-27 00:00:00,APGE,lockup_expiry,0.8,"Apogee Therapeutics, Inc.",IPO priced 2023-07-14 ($300M); 180-day lock-up ends ~2024-01-10.,https://www.nasdaq.com/market-activity/ipos,history,2023-07
+2023-12-27 00:00:00,SGMT,lockup_expiry,0.8,Sagimet Biosciences Inc.,IPO priced 2023-07-14 ($85M); 180-day lock-up ends ~2024-01-10.,https://www.nasdaq.com/market-activity/ipos,history,2023-07
+2024-03-13 00:00:00,ANL,lockup_expiry,0.8,Adlai Nortye Group Ltd.,IPO priced 2023-09-29 ($58M); 180-day lock-up ends ~2024-03-27.,https://www.nasdaq.com/market-activity/ipos,history,2023-09
+2024-03-04 00:00:00,KVYO,lockup_expiry,0.8,"Klaviyo, Inc.",IPO priced 2023-09-20 ($576M); 180-day lock-up ends ~2024-03-18.,https://www.nasdaq.com/market-activity/ipos,history,2023-09
+2024-03-03 00:00:00,CART,lockup_expiry,0.8,Maplebear Inc.,IPO priced 2023-09-19 ($660M); 180-day lock-up ends ~2024-03-17.,https://www.nasdaq.com/market-activity/ipos,history,2023-09
+2024-02-28 00:00:00,NMRA,lockup_expiry,0.8,"Neumora Therapeutics, Inc.",IPO priced 2023-09-15 ($250M); 180-day lock-up ends ~2024-03-13.,https://www.nasdaq.com/market-activity/ipos,history,2023-09
+2024-02-28 00:00:00,RYZB,lockup_expiry,0.8,"RayzeBio, Inc.",IPO priced 2023-09-15 ($311M); 180-day lock-up ends ~2024-03-13.,https://www.nasdaq.com/market-activity/ipos,history,2023-09
+2024-02-27 00:00:00,ARM,lockup_expiry,0.8,ARM HOLDINGS PLC /UK,"IPO priced 2023-09-14 ($4,870M); 180-day lock-up ends ~2024-03-12.",https://www.nasdaq.com/market-activity/ipos,history,2023-09
+2024-04-08 00:00:00,MNR,lockup_expiry,0.8,MACH NATURAL RESOURCES LP,IPO priced 2023-10-25 ($190M); 180-day lock-up ends ~2024-04-22.,https://www.nasdaq.com/market-activity/ipos,history,2023-10
+2024-04-06 00:00:00,AIRE,lockup_expiry,0.8,reAlpha Tech Corp.,IPO priced 2023-10-23 ($96M); 180-day lock-up ends ~2024-04-20.,https://www.nasdaq.com/market-activity/ipos,history,2023-10
+2024-04-03 00:00:00,ABVX,lockup_expiry,0.8,Abivax S.A.,IPO priced 2023-10-20 ($217M); 180-day lock-up ends ~2024-04-17.,https://www.nasdaq.com/market-activity/ipos,history,2023-10
+2024-03-25 00:00:00,BIRK,lockup_expiry,0.8,Birkenstock Holding plc,"IPO priced 2023-10-11 ($1,484M); 180-day lock-up ends ~2024-04-08.",https://www.nasdaq.com/market-activity/ipos,history,2023-10
+2024-04-24 00:00:00,HG,lockup_expiry,0.8,"Hamilton Insurance Group, Ltd.",IPO priced 2023-11-10 ($225M); 180-day lock-up ends ~2024-05-08.,https://www.nasdaq.com/market-activity/ipos,history,2023-11
+2024-04-24 00:00:00,CRGX,lockup_expiry,0.8,"CARGO Therapeutics, Inc.",IPO priced 2023-11-10 ($281M); 180-day lock-up ends ~2024-05-08.,https://www.nasdaq.com/market-activity/ipos,history,2023-11
+2024-04-17 00:00:00,LXEO,lockup_expiry,0.8,"Lexeo Therapeutics, Inc.",IPO priced 2023-11-03 ($100M); 180-day lock-up ends ~2024-05-01.,https://www.nasdaq.com/market-activity/ipos,history,2023-11
+2024-05-29 00:00:00,ZKH,lockup_expiry,0.8,ZKH Group Ltd,IPO priced 2023-12-15 ($62M); 180-day lock-up ends ~2024-06-12.,https://www.nasdaq.com/market-activity/ipos,history,2023-12
+2024-07-15 00:00:00,FBLG,lockup_expiry,0.8,"FibroBiologics, Inc.",IPO priced 2024-01-31 ($144M); 180-day lock-up ends ~2024-07-29.,https://www.nasdaq.com/market-activity/ipos,history,2024-01
+2024-07-10 00:00:00,AVBP,lockup_expiry,0.8,"ArriVent Biopharma, Inc.",IPO priced 2024-01-26 ($175M); 180-day lock-up ends ~2024-07-24.,https://www.nasdaq.com/market-activity/ipos,history,2024-01
+2024-07-10 00:00:00,BTSG,lockup_expiry,0.8,"BrightSpring Health Services, Inc.",IPO priced 2024-01-26 ($693M); 180-day lock-up ends ~2024-07-24.,https://www.nasdaq.com/market-activity/ipos,history,2024-01
+2024-07-09 00:00:00,CGON,lockup_expiry,0.8,"CG Oncology, Inc.",IPO priced 2024-01-25 ($380M); 180-day lock-up ends ~2024-07-23.,https://www.nasdaq.com/market-activity/ipos,history,2024-01
+2024-07-03 00:00:00,KSPI,lockup_expiry,0.8,Joint Stock Co Kaspi.kz,"IPO priced 2024-01-19 ($1,040M); 180-day lock-up ends ~2024-07-17.",https://www.nasdaq.com/market-activity/ipos,history,2024-01
+2024-06-25 00:00:00,SDHC,lockup_expiry,0.8,Smith Douglas Homes Corp.,IPO priced 2024-01-11 ($162M); 180-day lock-up ends ~2024-07-09.,https://www.nasdaq.com/market-activity/ipos,history,2024-01
+2024-07-24 00:00:00,TBBB,lockup_expiry,0.8,BBB FOODS INC,IPO priced 2024-02-09 ($589M); 180-day lock-up ends ~2024-08-07.,https://www.nasdaq.com/market-activity/ipos,history,2024-02
+2024-07-24 00:00:00,MGX,lockup_expiry,0.8,"Metagenomi Therapeutics, Inc.",IPO priced 2024-02-09 ($94M); 180-day lock-up ends ~2024-08-07.,https://www.nasdaq.com/market-activity/ipos,history,2024-02
+2024-07-23 00:00:00,KYTX,lockup_expiry,0.8,"Kyverna Therapeutics, Inc.",IPO priced 2024-02-08 ($319M); 180-day lock-up ends ~2024-08-06.,https://www.nasdaq.com/market-activity/ipos,history,2024-02
+2024-07-22 00:00:00,AHR,lockup_expiry,0.8,"American Healthcare REIT, Inc.",IPO priced 2024-02-07 ($672M); 180-day lock-up ends ~2024-08-05.,https://www.nasdaq.com/market-activity/ipos,history,2024-02
+2024-07-17 00:00:00,ANRO,lockup_expiry,0.8,"Alto Neuroscience, Inc.",IPO priced 2024-02-02 ($129M); 180-day lock-up ends ~2024-07-31.,https://www.nasdaq.com/market-activity/ipos,history,2024-02
+2024-07-17 00:00:00,GUTS,lockup_expiry,0.8,"FRACTYL HEALTH, INC.",IPO priced 2024-02-02 ($110M); 180-day lock-up ends ~2024-07-31.,https://www.nasdaq.com/market-activity/ipos,history,2024-02
+2024-07-16 00:00:00,AS,lockup_expiry,0.8,"Amer Sports, Inc.","IPO priced 2024-02-01 ($1,365M); 180-day lock-up ends ~2024-07-30.",https://www.nasdaq.com/market-activity/ipos,history,2024-02
+2024-09-10 00:00:00,BOLD,lockup_expiry,0.8,"Boundless Bio, Inc.",IPO priced 2024-03-28 ($100M); 180-day lock-up ends ~2024-09-24.,https://www.nasdaq.com/market-activity/ipos,history,2024-03
+2024-09-04 00:00:00,AUNA,lockup_expiry,0.8,AUNA S.A.,IPO priced 2024-03-22 ($360M); 180-day lock-up ends ~2024-09-18.,https://www.nasdaq.com/market-activity/ipos,history,2024-03
+2024-09-03 00:00:00,RDDT,lockup_expiry,0.8,"Reddit, Inc.",IPO priced 2024-03-21 ($748M); 180-day lock-up ends ~2024-09-17.,https://www.nasdaq.com/market-activity/ipos,history,2024-03
+2024-09-02 00:00:00,ALAB,lockup_expiry,0.8,"Astera Labs, Inc.",IPO priced 2024-03-20 ($713M); 180-day lock-up ends ~2024-09-16.,https://www.nasdaq.com/market-activity/ipos,history,2024-03
+2024-10-08 00:00:00,MRX,lockup_expiry,0.8,Marex Group Ltd,IPO priced 2024-04-25 ($292M); 180-day lock-up ends ~2024-10-22.,https://www.nasdaq.com/market-activity/ipos,history,2024-04
+2024-10-08 00:00:00,RBRK,lockup_expiry,0.8,"Rubrik, Inc.",IPO priced 2024-04-25 ($752M); 180-day lock-up ends ~2024-10-22.,https://www.nasdaq.com/market-activity/ipos,history,2024-04
+2024-10-08 00:00:00,LOAR,lockup_expiry,0.8,Loar Holdings Inc.,IPO priced 2024-04-25 ($308M); 180-day lock-up ends ~2024-10-22.,https://www.nasdaq.com/market-activity/ipos,history,2024-04
+2024-10-01 00:00:00,IBTA,lockup_expiry,0.8,"Ibotta, Inc.",IPO priced 2024-04-18 ($577M); 180-day lock-up ends ~2024-10-15.,https://www.nasdaq.com/market-activity/ipos,history,2024-04
+2024-10-01 00:00:00,CTRI,lockup_expiry,0.8,"Centuri Holdings, Inc.",IPO priced 2024-04-18 ($260M); 180-day lock-up ends ~2024-10-15.,https://www.nasdaq.com/market-activity/ipos,history,2024-04
+2024-09-25 00:00:00,ULS,lockup_expiry,0.8,UL Solutions Inc.,IPO priced 2024-04-12 ($946M); 180-day lock-up ends ~2024-10-09.,https://www.nasdaq.com/market-activity/ipos,history,2024-04
+2024-09-24 00:00:00,PACS,lockup_expiry,0.8,"PACS Group, Inc.",IPO priced 2024-04-11 ($450M); 180-day lock-up ends ~2024-10-08.,https://www.nasdaq.com/market-activity/ipos,history,2024-04
+2024-09-18 00:00:00,CTNM,lockup_expiry,0.8,"Contineum Therapeutics, Inc.",IPO priced 2024-04-05 ($110M); 180-day lock-up ends ~2024-10-02.,https://www.nasdaq.com/market-activity/ipos,history,2024-04
+2024-11-05 00:00:00,BOW,lockup_expiry,0.8,Bowhead Specialty Holdings Inc.,IPO priced 2024-05-23 ($128M); 180-day lock-up ends ~2024-11-19.,https://www.nasdaq.com/market-activity/ipos,history,2024-05
+2024-10-30 00:00:00,HDL,lockup_expiry,0.8,SUPER HI INTERNATIONAL HOLDING LTD.,IPO priced 2024-05-17 ($53M); 180-day lock-up ends ~2024-11-13.,https://www.nasdaq.com/market-activity/ipos,history,2024-05
+2024-10-23 00:00:00,ZK,lockup_expiry,0.8,ZEEKR Intelligent Technology Holding Ltd,IPO priced 2024-05-10 ($441M); 180-day lock-up ends ~2024-11-06.,https://www.nasdaq.com/market-activity/ipos,history,2024-05
+2024-10-22 00:00:00,PAL,lockup_expiry,0.8,"Proficient Auto Logistics, Inc",IPO priced 2024-05-09 ($215M); 180-day lock-up ends ~2024-11-05.,https://www.nasdaq.com/market-activity/ipos,history,2024-05
+2024-10-22 00:00:00,SVCO,lockup_expiry,0.8,"Silvaco Group, Inc.",IPO priced 2024-05-09 ($114M); 180-day lock-up ends ~2024-11-05.,https://www.nasdaq.com/market-activity/ipos,history,2024-05
+2024-10-14 00:00:00,VIK,lockup_expiry,0.8,Viking Holdings Ltd,"IPO priced 2024-05-01 ($1,537M); 180-day lock-up ends ~2024-10-28.",https://www.nasdaq.com/market-activity/ipos,history,2024-05
+2024-12-11 00:00:00,ALMS,lockup_expiry,0.8,ALUMIS INC.,IPO priced 2024-06-28 ($210M); 180-day lock-up ends ~2024-12-25.,https://www.nasdaq.com/market-activity/ipos,history,2024-06
+2024-12-11 00:00:00,LB,lockup_expiry,0.8,LandBridge Corp,IPO priced 2024-06-28 ($246M); 180-day lock-up ends ~2024-12-25.,https://www.nasdaq.com/market-activity/ipos,history,2024-06
+2024-12-10 00:00:00,WBTN,lockup_expiry,0.8,WEBTOON Entertainment Inc.,IPO priced 2024-06-27 ($315M); 180-day lock-up ends ~2024-12-24.,https://www.nasdaq.com/market-activity/ipos,history,2024-06
+2024-12-10 00:00:00,TBN,lockup_expiry,0.8,Tamboran Resources Corp,IPO priced 2024-06-27 ($75M); 180-day lock-up ends ~2024-12-24.,https://www.nasdaq.com/market-activity/ipos,history,2024-06
+2024-11-27 00:00:00,TEM,lockup_expiry,0.8,"Tempus AI, Inc.",IPO priced 2024-06-14 ($411M); 180-day lock-up ends ~2024-12-11.,https://www.nasdaq.com/market-activity/ipos,history,2024-06
+2024-11-20 00:00:00,WAY,lockup_expiry,0.8,Waystar Holding Corp.,IPO priced 2024-06-07 ($968M); 180-day lock-up ends ~2024-12-04.,https://www.nasdaq.com/market-activity/ipos,history,2024-06
+2024-11-20 00:00:00,RAPP,lockup_expiry,0.8,"Rapport Therapeutics, Inc.",IPO priced 2024-06-07 ($136M); 180-day lock-up ends ~2024-12-04.,https://www.nasdaq.com/market-activity/ipos,history,2024-06
+2024-11-19 00:00:00,GAUZ,lockup_expiry,0.8,Gauzy Ltd.,IPO priced 2024-06-06 ($75M); 180-day lock-up ends ~2024-12-03.,https://www.nasdaq.com/market-activity/ipos,history,2024-06
+2024-11-19 00:00:00,LIF,lockup_expiry,0.8,"Life360, Inc.",IPO priced 2024-06-06 ($155M); 180-day lock-up ends ~2024-12-03.,https://www.nasdaq.com/market-activity/ipos,history,2024-06
+2025-01-07 00:00:00,CON,lockup_expiry,0.8,"Concentra Group Holdings Parent, Inc.",IPO priced 2024-07-25 ($529M); 180-day lock-up ends ~2025-01-21.,https://www.nasdaq.com/market-activity/ipos,history,2024-07
+2025-01-07 00:00:00,LINE,lockup_expiry,0.8,"Lineage, Inc.","IPO priced 2024-07-25 ($4,437M); 180-day lock-up ends ~2025-01-21.",https://www.nasdaq.com/market-activity/ipos,history,2024-07
+2025-01-06 00:00:00,OS,lockup_expiry,0.8,"OneStream, Inc.",IPO priced 2024-07-24 ($490M); 180-day lock-up ends ~2025-01-20.,https://www.nasdaq.com/market-activity/ipos,history,2024-07
+2025-01-01 00:00:00,ARTV,lockup_expiry,0.8,"Artiva Biotherapeutics, Inc.",IPO priced 2024-07-19 ($167M); 180-day lock-up ends ~2025-01-15.,https://www.nasdaq.com/market-activity/ipos,history,2024-07
+2024-12-31 00:00:00,ARDT,lockup_expiry,0.8,"Ardent Health, Inc.",IPO priced 2024-07-18 ($192M); 180-day lock-up ends ~2025-01-14.,https://www.nasdaq.com/market-activity/ipos,history,2024-07
+2024-12-31 00:00:00,TWFG,lockup_expiry,0.8,"TWFG, Inc.",IPO priced 2024-07-18 ($187M); 180-day lock-up ends ~2025-01-14.,https://www.nasdaq.com/market-activity/ipos,history,2024-07
+2025-03-11 00:00:00,BKV,lockup_expiry,0.8,BKV Corp,IPO priced 2024-09-26 ($270M); 180-day lock-up ends ~2025-03-25.,https://www.nasdaq.com/market-activity/ipos,history,2024-09
+2025-03-11 00:00:00,BIOA,lockup_expiry,0.8,"BioAge Labs, Inc.",IPO priced 2024-09-26 ($198M); 180-day lock-up ends ~2025-03-25.,https://www.nasdaq.com/market-activity/ipos,history,2024-09
+2025-03-11 00:00:00,GRDN,lockup_expiry,0.8,"Guardian Pharmacy Services, Inc.",IPO priced 2024-09-26 ($112M); 180-day lock-up ends ~2025-03-25.,https://www.nasdaq.com/market-activity/ipos,history,2024-09
+2025-02-26 00:00:00,ZBIO,lockup_expiry,0.8,"Zenas BioPharma, Inc.",IPO priced 2024-09-13 ($225M); 180-day lock-up ends ~2025-03-12.,https://www.nasdaq.com/market-activity/ipos,history,2024-09
+2025-02-26 00:00:00,MBX,lockup_expiry,0.8,"MBX Biosciences, Inc.",IPO priced 2024-09-13 ($163M); 180-day lock-up ends ~2025-03-12.,https://www.nasdaq.com/market-activity/ipos,history,2024-09
+2025-02-26 00:00:00,BCAX,lockup_expiry,0.8,Bicara Therapeutics Inc.,IPO priced 2024-09-13 ($315M); 180-day lock-up ends ~2025-03-12.,https://www.nasdaq.com/market-activity/ipos,history,2024-09
+2025-04-09 00:00:00,SEPN,lockup_expiry,0.8,"Septerna, Inc.",IPO priced 2024-10-25 ($288M); 180-day lock-up ends ~2025-04-23.,https://www.nasdaq.com/market-activity/ipos,history,2024-10
+2025-04-09 00:00:00,WRD,lockup_expiry,0.8,WeRide Inc.,IPO priced 2024-10-25 ($120M); 180-day lock-up ends ~2025-04-23.,https://www.nasdaq.com/market-activity/ipos,history,2024-10
+2025-04-08 00:00:00,INGM,lockup_expiry,0.8,Ingram Micro Holding Corp,IPO priced 2024-10-24 ($409M); 180-day lock-up ends ~2025-04-22.,https://www.nasdaq.com/market-activity/ipos,history,2024-10
+2025-03-26 00:00:00,CAMP,lockup_expiry,0.8,Camp4 Therapeutics Corp,IPO priced 2024-10-11 ($75M); 180-day lock-up ends ~2025-04-09.,https://www.nasdaq.com/market-activity/ipos,history,2024-10
+2025-03-26 00:00:00,CBLL,lockup_expiry,0.8,"Ceribell, Inc.",IPO priced 2024-10-11 ($180M); 180-day lock-up ends ~2025-04-09.,https://www.nasdaq.com/market-activity/ipos,history,2024-10
+2025-03-26 00:00:00,UPB,lockup_expiry,0.8,"Upstream Bio, Inc.",IPO priced 2024-10-11 ($255M); 180-day lock-up ends ~2025-04-09.,https://www.nasdaq.com/market-activity/ipos,history,2024-10
+2025-03-24 00:00:00,KLC,lockup_expiry,0.8,"KinderCare Learning Companies, Inc.",IPO priced 2024-10-09 ($576M); 180-day lock-up ends ~2025-04-07.,https://www.nasdaq.com/market-activity/ipos,history,2024-10
+2025-03-19 00:00:00,FLX,lockup_expiry,0.8,BingEx Ltd,IPO priced 2024-10-04 ($66M); 180-day lock-up ends ~2025-04-02.,https://www.nasdaq.com/market-activity/ipos,history,2024-10
+2025-03-17 00:00:00,SARO,lockup_expiry,0.8,"StandardAero, Inc.","IPO priced 2024-10-02 ($1,440M); 180-day lock-up ends ~2025-03-31.",https://www.nasdaq.com/market-activity/ipos,history,2024-10
+2025-03-17 00:00:00,FVR,lockup_expiry,0.8,"FrontView REIT, Inc.",IPO priced 2024-10-02 ($251M); 180-day lock-up ends ~2025-03-31.,https://www.nasdaq.com/market-activity/ipos,history,2024-10
+2025-05-12 00:00:00,PONY,lockup_expiry,0.8,Pony AI Inc.,IPO priced 2024-11-27 ($260M); 180-day lock-up ends ~2025-05-26.,https://www.nasdaq.com/market-activity/ipos,history,2024-11
+2025-04-27 00:00:00,ACOG,lockup_expiry,0.8,Alpha Cognition Inc.,IPO priced 2024-11-12 ($50M); 180-day lock-up ends ~2025-05-11.,https://www.nasdaq.com/market-activity/ipos,history,2024-11
+2025-05-28 00:00:00,AVR,lockup_expiry,0.8,Anteris Technologies Global Corp.,IPO priced 2024-12-13 ($89M); 180-day lock-up ends ~2025-06-11.,https://www.nasdaq.com/market-activity/ipos,history,2024-12
+2025-05-27 00:00:00,TTAN,lockup_expiry,0.8,"ServiceTitan, Inc.",IPO priced 2024-12-12 ($625M); 180-day lock-up ends ~2025-06-10.,https://www.nasdaq.com/market-activity/ipos,history,2024-12
+2025-07-16 00:00:00,INR,lockup_expiry,0.8,"INFINITY NATURAL RESOURCES, INC.",IPO priced 2025-01-31 ($265M); 180-day lock-up ends ~2025-07-30.,https://www.nasdaq.com/market-activity/ipos,history,2025-01
+2025-07-16 00:00:00,MTSR,lockup_expiry,0.8,"Metsera, Inc.",IPO priced 2025-01-31 ($275M); 180-day lock-up ends ~2025-07-30.,https://www.nasdaq.com/market-activity/ipos,history,2025-01
+2025-07-16 00:00:00,MAZE,lockup_expiry,0.8,"Maze Therapeutics, Inc.",IPO priced 2025-01-31 ($140M); 180-day lock-up ends ~2025-07-30.,https://www.nasdaq.com/market-activity/ipos,history,2025-01
+2025-07-15 00:00:00,BBNX,lockup_expiry,0.8,"Beta Bionics, Inc.",IPO priced 2025-01-30 ($204M); 180-day lock-up ends ~2025-07-29.,https://www.nasdaq.com/market-activity/ipos,history,2025-01
+2025-07-13 00:00:00,SFD,lockup_expiry,0.8,SMITHFIELD FOODS INC,IPO priced 2025-01-28 ($522M); 180-day lock-up ends ~2025-07-27.,https://www.nasdaq.com/market-activity/ipos,history,2025-01
+2025-07-09 00:00:00,VG,lockup_expiry,0.8,"Venture Global, Inc.","IPO priced 2025-01-24 ($1,750M); 180-day lock-up ends ~2025-07-23.",https://www.nasdaq.com/market-activity/ipos,history,2025-01
+2025-07-09 00:00:00,AAPG,lockup_expiry,0.8,ASCENTAGE PHARMA GROUP INTERNATIONAL,IPO priced 2025-01-24 ($126M); 180-day lock-up ends ~2025-07-23.,https://www.nasdaq.com/market-activity/ipos,history,2025-01
+2025-07-01 00:00:00,FLOC,lockup_expiry,0.8,Flowco Holdings Inc.,IPO priced 2025-01-16 ($427M); 180-day lock-up ends ~2025-07-15.,https://www.nasdaq.com/market-activity/ipos,history,2025-01
+2025-07-30 00:00:00,NPB,lockup_expiry,0.8,NORTHPOINTE BANCSHARES INC,IPO priced 2025-02-14 ($151M); 180-day lock-up ends ~2025-08-13.,https://www.nasdaq.com/market-activity/ipos,history,2025-02
+2025-07-29 00:00:00,SAIL,lockup_expiry,0.8,"SailPoint, Inc.","IPO priced 2025-02-13 ($1,380M); 180-day lock-up ends ~2025-08-12.",https://www.nasdaq.com/market-activity/ipos,history,2025-02
+2025-07-29 00:00:00,KRMN,lockup_expiry,0.8,Karman Holdings Inc.,IPO priced 2025-02-13 ($506M); 180-day lock-up ends ~2025-08-12.,https://www.nasdaq.com/market-activity/ipos,history,2025-02
+2025-07-29 00:00:00,AARD,lockup_expiry,0.8,"Aardvark Therapeutics, Inc.",IPO priced 2025-02-13 ($94M); 180-day lock-up ends ~2025-08-12.,https://www.nasdaq.com/market-activity/ipos,history,2025-02
+2025-07-23 00:00:00,SION,lockup_expiry,0.8,"Sionna Therapeutics, Inc.",IPO priced 2025-02-07 ($191M); 180-day lock-up ends ~2025-08-06.,https://www.nasdaq.com/market-activity/ipos,history,2025-02
+2025-07-23 00:00:00,TTAM,lockup_expiry,0.8,Titan America SA,IPO priced 2025-02-07 ($384M); 180-day lock-up ends ~2025-08-06.,https://www.nasdaq.com/market-activity/ipos,history,2025-02
+2025-09-10 00:00:00,CRWV,lockup_expiry,0.8,"CoreWeave, Inc.","IPO priced 2025-03-28 ($1,500M); 180-day lock-up ends ~2025-09-24.",https://www.nasdaq.com/market-activity/ipos,history,2025-03
+2025-08-19 00:00:00,KMTS,lockup_expiry,0.8,"KESTRA MEDICAL TECHNOLOGIES, LTD.",IPO priced 2025-03-06 ($202M); 180-day lock-up ends ~2025-09-02.,https://www.nasdaq.com/market-activity/ipos,history,2025-03
+2025-09-30 00:00:00,CHA,lockup_expiry,0.8,Chagee Holdings Ltd.,IPO priced 2025-04-17 ($411M); 180-day lock-up ends ~2025-10-14.,https://www.nasdaq.com/market-activity/ipos,history,2025-04
+2025-09-15 00:00:00,SMA,lockup_expiry,0.8,"SmartStop Self Storage REIT, Inc.",IPO priced 2025-04-02 ($810M); 180-day lock-up ends ~2025-09-29.,https://www.nasdaq.com/market-activity/ipos,history,2025-04
+2025-11-04 00:00:00,HNGE,lockup_expiry,0.8,"Hinge Health, Inc.",IPO priced 2025-05-22 ($437M); 180-day lock-up ends ~2025-11-18.,https://www.nasdaq.com/market-activity/ipos,history,2025-05
+2025-11-04 00:00:00,MNTN,lockup_expiry,0.8,"MNTN, Inc.",IPO priced 2025-05-22 ($187M); 180-day lock-up ends ~2025-11-18.,https://www.nasdaq.com/market-activity/ipos,history,2025-05
+2025-10-28 00:00:00,ARAI,lockup_expiry,0.8,Arrive AI Inc.,IPO priced 2025-05-15 ($373M); 180-day lock-up ends ~2025-11-11.,https://www.nasdaq.com/market-activity/ipos,history,2025-05
+2025-10-27 00:00:00,ETOR,lockup_expiry,0.8,eToro Group Ltd.,IPO priced 2025-05-14 ($620M); 180-day lock-up ends ~2025-11-10.,https://www.nasdaq.com/market-activity/ipos,history,2025-05
+2025-10-21 00:00:00,AII,lockup_expiry,0.8,"American Integrity Insurance Group, Inc.",IPO priced 2025-05-08 ($110M); 180-day lock-up ends ~2025-11-04.,https://www.nasdaq.com/market-activity/ipos,history,2025-05
+2025-10-21 00:00:00,AHL,lockup_expiry,0.8,ASPEN INSURANCE HOLDINGS LTD,IPO priced 2025-05-08 ($398M); 180-day lock-up ends ~2025-11-04.,https://www.nasdaq.com/market-activity/ipos,history,2025-05
+2025-12-09 00:00:00,JCAP,lockup_expiry,0.8,"Jefferson Capital, Inc. / DE",IPO priced 2025-06-26 ($150M); 180-day lock-up ends ~2025-12-23.,https://www.nasdaq.com/market-activity/ipos,history,2025-06
+2025-12-01 00:00:00,SLDE,lockup_expiry,0.8,"Slide Insurance Holdings, Inc.",IPO priced 2025-06-18 ($408M); 180-day lock-up ends ~2025-12-15.,https://www.nasdaq.com/market-activity/ipos,history,2025-06
+2025-12-01 00:00:00,CAI,lockup_expiry,0.8,"Caris Life Sciences, Inc.",IPO priced 2025-06-18 ($494M); 180-day lock-up ends ~2025-12-15.,https://www.nasdaq.com/market-activity/ipos,history,2025-06
+2025-11-25 00:00:00,CHYM,lockup_expiry,0.8,"Chime Financial, Inc.",IPO priced 2025-06-12 ($864M); 180-day lock-up ends ~2025-12-09.,https://www.nasdaq.com/market-activity/ipos,history,2025-06
+2025-11-24 00:00:00,VOYG,lockup_expiry,0.8,"Voyager Technologies, Inc./TX",IPO priced 2025-06-11 ($383M); 180-day lock-up ends ~2025-12-08.,https://www.nasdaq.com/market-activity/ipos,history,2025-06
+2025-11-24 00:00:00,ASIC,lockup_expiry,0.8,Ategrity Specialty Insurance Co Holdings,IPO priced 2025-06-11 ($113M); 180-day lock-up ends ~2025-12-08.,https://www.nasdaq.com/market-activity/ipos,history,2025-06
+2025-11-19 00:00:00,OMDA,lockup_expiry,0.8,"Omada Health, Inc.",IPO priced 2025-06-06 ($150M); 180-day lock-up ends ~2025-12-03.,https://www.nasdaq.com/market-activity/ipos,history,2025-06
+2025-11-18 00:00:00,CRCL,lockup_expiry,0.8,"Circle Internet Group, Inc.","IPO priced 2025-06-05 ($1,054M); 180-day lock-up ends ~2025-12-02.",https://www.nasdaq.com/market-activity/ipos,history,2025-06
+2026-01-13 00:00:00,SI,lockup_expiry,0.8,"SHOULDER INNOVATIONS, INC.",IPO priced 2025-07-31 ($75M); 180-day lock-up ends ~2026-01-27.,https://www.nasdaq.com/market-activity/ipos,history,2025-07
+2026-01-13 00:00:00,FIG,lockup_expiry,0.8,"Figma, Inc.","IPO priced 2025-07-31 ($1,219M); 180-day lock-up ends ~2026-01-27.",https://www.nasdaq.com/market-activity/ipos,history,2025-07
+2026-01-12 00:00:00,AMBQ,lockup_expiry,0.8,"Ambiq Micro, Inc.",IPO priced 2025-07-30 ($96M); 180-day lock-up ends ~2026-01-26.,https://www.nasdaq.com/market-activity/ipos,history,2025-07
+2026-01-06 00:00:00,ARX,lockup_expiry,0.8,Accelerant Holdings,IPO priced 2025-07-24 ($724M); 180-day lock-up ends ~2026-01-20.,https://www.nasdaq.com/market-activity/ipos,history,2025-07
+2026-01-06 00:00:00,MH,lockup_expiry,0.8,"McGraw Hill, Inc.",IPO priced 2025-07-24 ($415M); 180-day lock-up ends ~2026-01-20.,https://www.nasdaq.com/market-activity/ipos,history,2025-07
+2026-01-05 00:00:00,NIQ,lockup_expiry,0.8,NIQ Global Intelligence plc,"IPO priced 2025-07-23 ($1,050M); 180-day lock-up ends ~2026-01-19.",https://www.nasdaq.com/market-activity/ipos,history,2025-07
+2026-01-05 00:00:00,CARL,lockup_expiry,0.8,"CARLSMED, INC.",IPO priced 2025-07-23 ($100M); 180-day lock-up ends ~2026-01-19.,https://www.nasdaq.com/market-activity/ipos,history,2025-07
+2025-12-29 00:00:00,AUGO,lockup_expiry,0.8,Aura Minerals Inc.,IPO priced 2025-07-16 ($196M); 180-day lock-up ends ~2026-01-12.,https://www.nasdaq.com/market-activity/ipos,history,2025-07
+2026-01-27 00:00:00,MIAX,lockup_expiry,0.8,"MIAMI INTERNATIONAL HOLDINGS, INC.",IPO priced 2025-08-14 ($345M); 180-day lock-up ends ~2026-02-10.,https://www.nasdaq.com/market-activity/ipos,history,2025-08
+2026-01-26 00:00:00,BLSH,lockup_expiry,0.8,Bullish,"IPO priced 2025-08-13 ($1,110M); 180-day lock-up ends ~2026-02-09.",https://www.nasdaq.com/market-activity/ipos,history,2025-08
+2026-01-21 00:00:00,HTFL,lockup_expiry,0.8,"Heartflow, Inc.",IPO priced 2025-08-08 ($317M); 180-day lock-up ends ~2026-02-04.,https://www.nasdaq.com/market-activity/ipos,history,2025-08
+2026-01-20 00:00:00,WYFI,lockup_expiry,0.8,"WhiteFiber, Inc.",IPO priced 2025-08-07 ($159M); 180-day lock-up ends ~2026-02-03.,https://www.nasdaq.com/market-activity/ipos,history,2025-08
+2026-03-04 00:00:00,PTRN,lockup_expiry,0.8,Pattern Group Inc.,IPO priced 2025-09-19 ($300M); 180-day lock-up ends ~2026-03-18.,https://www.nasdaq.com/market-activity/ipos,history,2025-09
+2026-03-03 00:00:00,NTSK,lockup_expiry,0.8,Netskope Inc,IPO priced 2025-09-18 ($908M); 180-day lock-up ends ~2026-03-17.,https://www.nasdaq.com/market-activity/ipos,history,2025-09
+2026-03-02 00:00:00,WBI,lockup_expiry,0.8,WaterBridge Infrastructure LLC,IPO priced 2025-09-17 ($634M); 180-day lock-up ends ~2026-03-16.,https://www.nasdaq.com/market-activity/ipos,history,2025-09
+2026-03-02 00:00:00,STUB,lockup_expiry,0.8,"StubHub Holdings, Inc.",IPO priced 2025-09-17 ($800M); 180-day lock-up ends ~2026-03-16.,https://www.nasdaq.com/market-activity/ipos,history,2025-09
+2026-02-25 00:00:00,LGN,lockup_expiry,0.8,Legence Corp.,IPO priced 2025-09-12 ($728M); 180-day lock-up ends ~2026-03-11.,https://www.nasdaq.com/market-activity/ipos,history,2025-09
+2026-02-25 00:00:00,BRCB,lockup_expiry,0.8,"Black Rock Coffee Bar, Inc.",IPO priced 2025-09-12 ($294M); 180-day lock-up ends ~2026-03-11.,https://www.nasdaq.com/market-activity/ipos,history,2025-09
+2026-02-25 00:00:00,VIA,lockup_expiry,0.8,"Via Transportation, Inc.",IPO priced 2025-09-12 ($493M); 180-day lock-up ends ~2026-03-11.,https://www.nasdaq.com/market-activity/ipos,history,2025-09
+2026-02-24 00:00:00,FIGR,lockup_expiry,0.8,"Figure Technology Solutions, Inc.",IPO priced 2025-09-11 ($788M); 180-day lock-up ends ~2026-03-10.,https://www.nasdaq.com/market-activity/ipos,history,2025-09
+2026-02-24 00:00:00,LBRX,lockup_expiry,0.8,LB PHARMACEUTICALS INC,IPO priced 2025-09-11 ($285M); 180-day lock-up ends ~2026-03-10.,https://www.nasdaq.com/market-activity/ipos,history,2025-09
+2026-02-23 00:00:00,KLAR,lockup_expiry,0.8,Klarna Group plc,"IPO priced 2025-09-10 ($1,372M); 180-day lock-up ends ~2026-03-09.",https://www.nasdaq.com/market-activity/ipos,history,2025-09
+2026-04-14 00:00:00,NAVN,lockup_expiry,0.8,"Navan, Inc.",IPO priced 2025-10-30 ($923M); 180-day lock-up ends ~2026-04-28.,https://www.nasdaq.com/market-activity/ipos,history,2025-10
+2026-04-11 00:00:00,MPLT,lockup_expiry,0.8,"MapLight Therapeutics, Inc.",IPO priced 2025-10-27 ($251M); 180-day lock-up ends ~2026-04-25.,https://www.nasdaq.com/market-activity/ipos,history,2025-10
+2026-03-24 00:00:00,ALH,lockup_expiry,0.8,Alliance Laundry Holdings Inc.,IPO priced 2025-10-09 ($826M); 180-day lock-up ends ~2026-04-07.,https://www.nasdaq.com/market-activity/ipos,history,2025-10
+2026-03-24 00:00:00,PXED,lockup_expiry,0.8,"Phoenix Education Partners, Inc.",IPO priced 2025-10-09 ($136M); 180-day lock-up ends ~2026-04-07.,https://www.nasdaq.com/market-activity/ipos,history,2025-10
+2026-03-17 00:00:00,CBK,lockup_expiry,0.8,"Commercial Bancgroup, Inc.",IPO priced 2025-10-02 ($172M); 180-day lock-up ends ~2026-03-31.,https://www.nasdaq.com/market-activity/ipos,history,2025-10
+2026-03-16 00:00:00,NP,lockup_expiry,0.8,Neptune Insurance Holdings Inc.,IPO priced 2025-10-01 ($368M); 180-day lock-up ends ~2026-03-30.,https://www.nasdaq.com/market-activity/ipos,history,2025-10
+2026-03-16 00:00:00,FRMI,lockup_expiry,0.8,Fermi Inc.,IPO priced 2025-10-01 ($682M); 180-day lock-up ends ~2026-03-30.,https://www.nasdaq.com/market-activity/ipos,history,2025-10
+2026-05-05 00:00:00,CBC,lockup_expiry,0.8,"Central Bancompany, Inc.",IPO priced 2025-11-20 ($373M); 180-day lock-up ends ~2026-05-19.,https://www.nasdaq.com/market-activity/ipos,history,2025-11
+2026-05-04 00:00:00,GLOO,lockup_expiry,0.8,"Gloo Holdings, Inc.",IPO priced 2025-11-19 ($73M); 180-day lock-up ends ~2026-05-18.,https://www.nasdaq.com/market-activity/ipos,history,2025-11
+2026-04-21 00:00:00,EVMN,lockup_expiry,0.8,"Evommune, Inc.",IPO priced 2025-11-06 ($150M); 180-day lock-up ends ~2026-05-05.,https://www.nasdaq.com/market-activity/ipos,history,2025-11
+2026-04-21 00:00:00,AERO,lockup_expiry,0.8,"Grupo Aeromexico, S.A.B. de C.V.",IPO priced 2025-11-06 ($223M); 180-day lock-up ends ~2026-05-05.,https://www.nasdaq.com/market-activity/ipos,history,2025-11
+2026-04-21 00:00:00,BLLN,lockup_expiry,0.8,"BillionToOne, Inc.",IPO priced 2025-11-06 ($273M); 180-day lock-up ends ~2026-05-05.,https://www.nasdaq.com/market-activity/ipos,history,2025-11
+2026-04-20 00:00:00,XZO,lockup_expiry,0.8,"Exzeo Group, Inc.",IPO priced 2025-11-05 ($168M); 180-day lock-up ends ~2026-05-04.,https://www.nasdaq.com/market-activity/ipos,history,2025-11
+2026-04-19 00:00:00,BETA,lockup_expiry,0.8,"BETA Technologies, Inc.","IPO priced 2025-11-04 ($1,015M); 180-day lock-up ends ~2026-05-03.",https://www.nasdaq.com/market-activity/ipos,history,2025-11
+2026-06-01 00:00:00,MDLN,lockup_expiry,0.8,Medline Inc.,"IPO priced 2025-12-17 ($6,265M); 180-day lock-up ends ~2026-06-15.",https://www.nasdaq.com/market-activity/ipos,history,2025-12
+2026-06-01 00:00:00,ANDG,lockup_expiry,0.8,Andersen Group Inc.,IPO priced 2025-12-17 ($176M); 180-day lock-up ends ~2026-06-15.,https://www.nasdaq.com/market-activity/ipos,history,2025-12
+2026-05-27 00:00:00,WLTH,lockup_expiry,0.8,WEALTHFRONT CORP,IPO priced 2025-12-12 ($485M); 180-day lock-up ends ~2026-06-10.,https://www.nasdaq.com/market-activity/ipos,history,2025-12
+2026-05-26 00:00:00,LMRI,lockup_expiry,0.8,"Lumexa Imaging Holdings, Inc.",IPO priced 2025-12-11 ($462M); 180-day lock-up ends ~2026-06-09.,https://www.nasdaq.com/market-activity/ipos,history,2025-12
+2026-05-25 00:00:00,CDNL,lockup_expiry,0.8,Cardinal Infrastructure Group Inc.,IPO priced 2025-12-10 ($242M); 180-day lock-up ends ~2026-06-08.,https://www.nasdaq.com/market-activity/ipos,history,2025-12
+2026-07-14 00:00:00,LIFE,lockup_expiry,0.8,Ethos Technologies Inc.,IPO priced 2026-01-29 ($200M); 180-day lock-up ends ~2026-07-28.,https://www.nasdaq.com/market-activity/ipos,history,2026-01
+2026-07-14 00:00:00,PICS,lockup_expiry,0.8,PicS N.V.,IPO priced 2026-01-29 ($434M); 180-day lock-up ends ~2026-07-28.,https://www.nasdaq.com/market-activity/ipos,history,2026-01
+2026-07-13 00:00:00,PPHC,lockup_expiry,0.8,"Public Policy Holding Company, Inc.",IPO priced 2026-01-28 ($51M); 180-day lock-up ends ~2026-07-27.,https://www.nasdaq.com/market-activity/ipos,history,2026-01
+2026-07-08 00:00:00,EQPT,lockup_expiry,0.8,EquipmentShare.com Inc,IPO priced 2026-01-23 ($747M); 180-day lock-up ends ~2026-07-22.,https://www.nasdaq.com/market-activity/ipos,history,2026-01
+2026-07-07 00:00:00,BTGO,lockup_expiry,0.8,"BITGO HOLDINGS, INC.",IPO priced 2026-01-22 ($213M); 180-day lock-up ends ~2026-07-21.,https://www.nasdaq.com/market-activity/ipos,history,2026-01
+2026-06-24 00:00:00,AKTS,lockup_expiry,0.8,"Aktis Oncology, Inc.",IPO priced 2026-01-09 ($318M); 180-day lock-up ends ~2026-07-08.,https://www.nasdaq.com/market-activity/ipos,history,2026-01
+2026-08-12 00:00:00,GENB,lockup_expiry,0.8,"Generate Biomedicines, Inc.",IPO priced 2026-02-27 ($400M); 180-day lock-up ends ~2026-08-26.,https://www.nasdaq.com/market-activity/ipos,history,2026-02
+2026-08-03 00:00:00,SHAZ,lockup_expiry,0.8,SharonAI Holdings Inc.,IPO priced 2026-02-18 ($125M); 180-day lock-up ends ~2026-08-17.,https://www.nasdaq.com/market-activity/ipos,history,2026-02
+2026-07-28 00:00:00,APC,lockup_expiry,0.8,ARKO Petroleum Corp.,IPO priced 2026-02-12 ($200M); 180-day lock-up ends ~2026-08-11.,https://www.nasdaq.com/market-activity/ipos,history,2026-02
+2026-07-27 00:00:00,AGBK,lockup_expiry,0.8,AGI Inc,IPO priced 2026-02-11 ($240M); 180-day lock-up ends ~2026-08-10.,https://www.nasdaq.com/market-activity/ipos,history,2026-02
+2026-07-27 00:00:00,MWH,lockup_expiry,0.8,"SOLV Energy, Inc.",IPO priced 2026-02-11 ($512M); 180-day lock-up ends ~2026-08-10.,https://www.nasdaq.com/market-activity/ipos,history,2026-02
+2026-07-22 00:00:00,AGMB,lockup_expiry,0.8,Agomab Therapeutics NV,IPO priced 2026-02-06 ($200M); 180-day lock-up ends ~2026-08-05.,https://www.nasdaq.com/market-activity/ipos,history,2026-02
+2026-07-22 00:00:00,OFRM,lockup_expiry,0.8,"Once Upon a Farm, PBC",IPO priced 2026-02-06 ($198M); 180-day lock-up ends ~2026-08-05.,https://www.nasdaq.com/market-activity/ipos,history,2026-02
+2026-07-22 00:00:00,SGP,lockup_expiry,0.8,"SpyGlass Pharma, Inc.",IPO priced 2026-02-06 ($150M); 180-day lock-up ends ~2026-08-05.,https://www.nasdaq.com/market-activity/ipos,history,2026-02
+2026-07-21 00:00:00,EIKN,lockup_expiry,0.8,"Eikon Therapeutics, Inc.",IPO priced 2026-02-05 ($381M); 180-day lock-up ends ~2026-08-04.,https://www.nasdaq.com/market-activity/ipos,history,2026-02
+2026-07-21 00:00:00,BOBS,lockup_expiry,0.8,"Bob's Discount Furniture, Inc.",IPO priced 2026-02-05 ($331M); 180-day lock-up ends ~2026-08-04.,https://www.nasdaq.com/market-activity/ipos,history,2026-02
+2026-07-21 00:00:00,FPS,lockup_expiry,0.8,"Forgent Power Solutions, Inc.","IPO priced 2026-02-05 ($1,512M); 180-day lock-up ends ~2026-08-04.",https://www.nasdaq.com/market-activity/ipos,history,2026-02
+2026-07-20 00:00:00,MANE,lockup_expiry,0.8,"VeraDermics, Inc",IPO priced 2026-02-04 ($256M); 180-day lock-up ends ~2026-08-03.,https://www.nasdaq.com/market-activity/ipos,history,2026-02
+2026-09-02 00:00:00,GMTL,lockup_expiry,0.8,Guardian Metal Resources PLC,IPO priced 2026-03-20 ($60M); 180-day lock-up ends ~2026-09-16.,https://www.nasdaq.com/market-activity/ipos,history,2026-03
+2026-09-02 00:00:00,JAN,lockup_expiry,0.8,"Janus Living, Inc.",IPO priced 2026-03-20 ($840M); 180-day lock-up ends ~2026-09-16.,https://www.nasdaq.com/market-activity/ipos,history,2026-03
+2026-08-25 00:00:00,PAYP,lockup_expiry,0.8,PayPay Corp,IPO priced 2026-03-12 ($880M); 180-day lock-up ends ~2026-09-08.,https://www.nasdaq.com/market-activity/ipos,history,2026-03
+2026-08-19 00:00:00,MMED,lockup_expiry,0.8,"MiniMed Group, Inc.",IPO priced 2026-03-06 ($560M); 180-day lock-up ends ~2026-09-02.,https://www.nasdaq.com/market-activity/ipos,history,2026-03
+2026-10-13 00:00:00,SBMT,lockup_expiry,0.8,SILVER BOW MINING CORP.,IPO priced 2026-04-30 ($60M); 180-day lock-up ends ~2026-10-27.,https://www.nasdaq.com/market-activity/ipos,history,2026-04
+2026-10-13 00:00:00,AVLN,lockup_expiry,0.8,Avalyn Pharma Inc.,IPO priced 2026-04-30 ($300M); 180-day lock-up ends ~2026-10-27.,https://www.nasdaq.com/market-activity/ipos,history,2026-04
+2026-10-12 00:00:00,PS,lockup_expiry,0.8,PERSHING SQUARE INC.,"IPO priced 2026-04-29 ($2,026M); 180-day lock-up ends ~2026-10-26.",https://www.nasdaq.com/market-activity/ipos,history,2026-04
+2026-10-07 00:00:00,XE,lockup_expiry,0.8,"X-Energy, Inc.","IPO priced 2026-04-24 ($1,018M); 180-day lock-up ends ~2026-10-21.",https://www.nasdaq.com/market-activity/ipos,history,2026-04
+2026-10-06 00:00:00,ELMT,lockup_expiry,0.8,Elmet Group Co.,IPO priced 2026-04-23 ($120M); 180-day lock-up ends ~2026-10-20.,https://www.nasdaq.com/market-activity/ipos,history,2026-04
+2026-10-05 00:00:00,NHP,lockup_expiry,0.8,"National Healthcare Properties, Inc.",IPO priced 2026-04-22 ($462M); 180-day lock-up ends ~2026-10-19.,https://www.nasdaq.com/market-activity/ipos,history,2026-04
+2026-10-05 00:00:00,YSWY,lockup_expiry,0.8,"Yesway, Inc.",IPO priced 2026-04-22 ($280M); 180-day lock-up ends ~2026-10-19.,https://www.nasdaq.com/market-activity/ipos,history,2026-04
+2026-09-30 00:00:00,KLRA,lockup_expiry,0.8,"Kailera Therapeutics, Inc.",IPO priced 2026-04-17 ($625M); 180-day lock-up ends ~2026-10-14.,https://www.nasdaq.com/market-activity/ipos,history,2026-04
+2026-09-30 00:00:00,ALMR,lockup_expiry,0.8,"Alamar Biosciences, Inc.",IPO priced 2026-04-17 ($191M); 180-day lock-up ends ~2026-10-14.,https://www.nasdaq.com/market-activity/ipos,history,2026-04
+2026-09-30 00:00:00,AVEX,lockup_expiry,0.8,AEVEX Corp.,IPO priced 2026-04-17 ($320M); 180-day lock-up ends ~2026-10-14.,https://www.nasdaq.com/market-activity/ipos,history,2026-04
+2026-09-29 00:00:00,ARXS,lockup_expiry,0.8,"Arxis, Inc.","IPO priced 2026-04-16 ($1,134M); 180-day lock-up ends ~2026-10-13.",https://www.nasdaq.com/market-activity/ipos,history,2026-04
+2026-09-29 00:00:00,MAIR,lockup_expiry,0.8,Madison Air Solutions Corp,"IPO priced 2026-04-16 ($2,233M); 180-day lock-up ends ~2026-10-13.",https://www.nasdaq.com/market-activity/ipos,history,2026-04
+2026-09-14 00:00:00,HMH,lockup_expiry,0.8,HMH Holding Inc,IPO priced 2026-04-01 ($210M); 180-day lock-up ends ~2026-09-28.,https://www.nasdaq.com/market-activity/ipos,history,2026-04
+2026-11-02 00:00:00,LCLN,lockup_expiry,0.8,"Lincoln International, Inc.",IPO priced 2026-05-20 ($421M); 180-day lock-up ends ~2026-11-16.,https://www.nasdaq.com/market-activity/ipos,history,2026-05
+2026-10-27 00:00:00,CBRS,lockup_expiry,0.8,Cerebras Systems Inc.,"IPO priced 2026-05-14 ($5,550M); 180-day lock-up ends ~2026-11-10.",https://www.nasdaq.com/market-activity/ipos,history,2026-05
+2026-10-27 00:00:00,EROK,lockup_expiry,0.8,"EagleRock Land, LLC",IPO priced 2026-05-14 ($320M); 180-day lock-up ends ~2026-11-10.,https://www.nasdaq.com/market-activity/ipos,history,2026-05
+2026-10-27 00:00:00,BXDC,lockup_expiry,0.8,Blackstone Digital Infrastructure Trust Inc.,"IPO priced 2026-05-14 ($1,750M); 180-day lock-up ends ~2026-11-10.",https://www.nasdaq.com/market-activity/ipos,history,2026-05
+2026-10-26 00:00:00,GMRS,lockup_expiry,0.8,GMR Solutions Inc.,IPO priced 2026-05-13 ($479M); 180-day lock-up ends ~2026-11-09.,https://www.nasdaq.com/market-activity/ipos,history,2026-05
+2026-10-26 00:00:00,FRVO,lockup_expiry,0.8,Fervo Energy Co,"IPO priced 2026-05-13 ($1,890M); 180-day lock-up ends ~2026-11-09.",https://www.nasdaq.com/market-activity/ipos,history,2026-05
+2026-10-21 00:00:00,ODTX,lockup_expiry,0.8,"Odyssey Therapeutics, Inc.",IPO priced 2026-05-08 ($279M); 180-day lock-up ends ~2026-11-04.,https://www.nasdaq.com/market-activity/ipos,history,2026-05
+2026-10-21 00:00:00,MOBI,lockup_expiry,0.8,"Mobia Medical, Inc.",IPO priced 2026-05-08 ($150M); 180-day lock-up ends ~2026-11-04.,https://www.nasdaq.com/market-activity/ipos,history,2026-05
+2026-10-20 00:00:00,HAWK,lockup_expiry,0.8,"HawkEye 360, Inc.",IPO priced 2026-05-07 ($416M); 180-day lock-up ends ~2026-11-03.,https://www.nasdaq.com/market-activity/ipos,history,2026-05
+2026-10-20 00:00:00,SUJA,lockup_expiry,0.8,"SUJA LIFE, INC.",IPO priced 2026-05-07 ($187M); 180-day lock-up ends ~2026-11-03.,https://www.nasdaq.com/market-activity/ipos,history,2026-05
+2026-10-19 00:00:00,REA,lockup_expiry,0.8,"Rare Earths Americas, Inc.",IPO priced 2026-05-06 ($63M); 180-day lock-up ends ~2026-11-02.,https://www.nasdaq.com/market-activity/ipos,history,2026-05
+2026-10-14 00:00:00,SPTX,lockup_expiry,0.8,"Seaport Therapeutics, Inc.",IPO priced 2026-05-01 ($255M); 180-day lock-up ends ~2026-10-28.,https://www.nasdaq.com/market-activity/ipos,history,2026-05
+2026-10-14 00:00:00,COAG,lockup_expiry,0.8,"Hemab Therapeutics Holdings, Inc.",IPO priced 2026-05-01 ($302M); 180-day lock-up ends ~2026-10-28.,https://www.nasdaq.com/market-activity/ipos,history,2026-05
+2026-12-09 00:00:00,SIND,lockup_expiry,0.8,Sinda Ltd.,IPO priced 2026-06-26 ($213M); 180-day lock-up ends ~2026-12-23.,https://www.nasdaq.com/market-activity/ipos,history,2026-06
+2026-12-08 00:00:00,DPC,lockup_expiry,0.8,DPC Holdings PLC,IPO priced 2026-06-25 ($919M); 180-day lock-up ends ~2026-12-22.,https://www.nasdaq.com/market-activity/ipos,history,2026-06
+2026-12-08 00:00:00,DSC,lockup_expiry,0.8,DSC Holdings Ltd.,IPO priced 2026-06-25 ($51M); 180-day lock-up ends ~2026-12-22.,https://www.nasdaq.com/market-activity/ipos,history,2026-06
+2026-12-01 00:00:00,FCBM,lockup_expiry,0.8,"First Carolina Financial Services, Inc.",IPO priced 2026-06-18 ($69M); 180-day lock-up ends ~2026-12-15.,https://www.nasdaq.com/market-activity/ipos,history,2026-06
+2026-12-01 00:00:00,KARD,lockup_expiry,0.8,"Kardigan, Inc.",IPO priced 2026-06-18 ($400M); 180-day lock-up ends ~2026-12-15.,https://www.nasdaq.com/market-activity/ipos,history,2026-06
+2026-11-24 00:00:00,FRBT,lockup_expiry,0.8,"Forbright, Inc.",IPO priced 2026-06-11 ($142M); 180-day lock-up ends ~2026-12-08.,https://www.nasdaq.com/market-activity/ipos,history,2026-06
+2026-11-23 00:00:00,EROC,lockup_expiry,0.8,"ERock, Inc.",IPO priced 2026-06-10 ($600M); 180-day lock-up ends ~2026-12-07.,https://www.nasdaq.com/market-activity/ipos,history,2026-06
+2026-11-23 00:00:00,PBLS,lockup_expiry,0.8,"Parabilis Medicines, Inc.",IPO priced 2026-06-10 ($670M); 180-day lock-up ends ~2026-12-07.,https://www.nasdaq.com/market-activity/ipos,history,2026-06
+2026-11-22 00:00:00,WHK,lockup_expiry,0.8,WhiteHawk Minerals Corp.,IPO priced 2026-06-09 ($200M); 180-day lock-up ends ~2026-12-06.,https://www.nasdaq.com/market-activity/ipos,history,2026-06
+2026-11-17 00:00:00,LFTO,lockup_expiry,0.8,"Liftoff Mobile, Inc.",IPO priced 2026-06-04 ($437M); 180-day lock-up ends ~2026-12-01.,https://www.nasdaq.com/market-activity/ipos,history,2026-06
+2026-11-17 00:00:00,SSMR,lockup_expiry,0.8,Sunshine Silver Mining & Refining Co,IPO priced 2026-06-04 ($270M); 180-day lock-up ends ~2026-12-01.,https://www.nasdaq.com/market-activity/ipos,history,2026-06
+2026-11-17 00:00:00,QNT,lockup_expiry,0.8,Quantinuum Inc.,"IPO priced 2026-06-04 ($1,680M); 180-day lock-up ends ~2026-12-01.",https://www.nasdaq.com/market-activity/ipos,history,2026-06
+2026-11-17 00:00:00,INIO,lockup_expiry,0.8,INNIO N.V.,"IPO priced 2026-06-04 ($2,430M); 180-day lock-up ends ~2026-12-01.",https://www.nasdaq.com/market-activity/ipos,history,2026-06
+2027-01-13 00:00:00,APMD,lockup_expiry,0.8,"Apnimed, Inc.",IPO priced 2026-07-31 ($192M); 180-day lock-up ends ~2027-01-27.,https://www.nasdaq.com/market-activity/ipos,history,2026-07
+2027-01-12 00:00:00,JMKE,lockup_expiry,0.8,Jersey Mike's Subs Inc.,"IPO priced 2026-07-30 ($1,000M); 180-day lock-up ends ~2027-01-26.",https://www.nasdaq.com/market-activity/ipos,history,2026-07
+2027-01-12 00:00:00,REF,lockup_expiry,0.8,Reformation Inc.,IPO priced 2026-07-30 ($211M); 180-day lock-up ends ~2027-01-26.,https://www.nasdaq.com/market-activity/ipos,history,2026-07
+2027-01-06 00:00:00,SCTX,lockup_expiry,0.8,"Scribe Therapeutics, Inc.",IPO priced 2026-07-24 ($129M); 180-day lock-up ends ~2027-01-20.,https://www.nasdaq.com/market-activity/ipos,history,2026-07
+2026-12-29 00:00:00,CSQR,lockup_expiry,0.8,"Csquare, Inc.","IPO priced 2026-07-16 ($1,050M); 180-day lock-up ends ~2027-01-12.",https://www.nasdaq.com/market-activity/ipos,history,2026-07
+2026-12-29 00:00:00,STDN,lockup_expiry,0.8,"Standard Nuclear, Inc.",IPO priced 2026-07-16 ($150M); 180-day lock-up ends ~2027-01-12.,https://www.nasdaq.com/market-activity/ipos,history,2026-07
+2026-12-23 00:00:00,SKHY,lockup_expiry,0.8,SK hynix Inc.,"IPO priced 2026-07-10 ($26,507M); 180-day lock-up ends ~2027-01-06.",https://www.nasdaq.com/market-activity/ipos,history,2026-07
+2026-12-14 00:00:00,LIME,lockup_expiry,0.8,"Neutron Holdings, Inc.",IPO priced 2026-07-01 ($174M); 180-day lock-up ends ~2026-12-28.,https://www.nasdaq.com/market-activity/ipos,history,2026-07
+2026-12-14 00:00:00,ITG,lockup_expiry,0.8,"ITG, Inc./DE/",IPO priced 2026-07-01 ($312M); 180-day lock-up ends ~2026-12-28.,https://www.nasdaq.com/market-activity/ipos,history,2026-07
+2026-12-14 00:00:00,BSP,lockup_expiry,0.8,Bending Spoons S.p.A.,"IPO priced 2026-07-01 ($1,681M); 180-day lock-up ends ~2026-12-28.",https://www.nasdaq.com/market-activity/ipos,history,2026-07
+2027-02-01 00:00:00,LYNX,lockup_expiry,0.8,Lyntris Inc.,IPO priced 2026-08-19 ($298M); 180-day lock-up ends ~2027-02-15.,https://www.nasdaq.com/market-activity/ipos,history,2026-08
+2027-01-25 00:00:00,FOIL,lockup_expiry,0.8,Londian Wason New Energy Tech Inc.,IPO priced 2026-08-12 ($94M); 180-day lock-up ends ~2027-02-08.,https://www.nasdaq.com/market-activity/ipos,history,2026-08
+2027-01-25 00:00:00,VOGX,lockup_expiry,0.8,"Vogenx, Inc.",IPO priced 2026-08-12 ($81M); 180-day lock-up ends ~2027-02-08.,https://www.nasdaq.com/market-activity/ipos,history,2026-08
+2027-01-20 00:00:00,LTGO,lockup_expiry,0.8,"Latigo Biotherapeutics, Inc.",IPO priced 2026-08-07 ($346M); 180-day lock-up ends ~2027-02-03.,https://www.nasdaq.com/market-activity/ipos,history,2026-08
+2027-01-20 00:00:00,BLSM,lockup_expiry,0.8,"BlossomHill Therapeutics, Inc.",IPO priced 2026-08-07 ($150M); 180-day lock-up ends ~2027-02-03.,https://www.nasdaq.com/market-activity/ipos,history,2026-08
+2027-01-19 00:00:00,BRVE,lockup_expiry,0.8,"Braveheart Bio, Inc.",IPO priced 2026-08-06 ($382M); 180-day lock-up ends ~2027-02-02.,https://www.nasdaq.com/market-activity/ipos,history,2026-08
+2027-01-18 00:00:00,ATTO,lockup_expiry,0.8,"Attovia Therapeutics, Inc.",IPO priced 2026-08-05 ($289M); 180-day lock-up ends ~2027-02-01.,https://www.nasdaq.com/market-activity/ipos,history,2026-08
+2027-03-15 00:00:00,ACCV,lockup_expiry,0.8,Accelevation Holdings Corp.,IPO priced 2026-09-30 ($540M); 180-day lock-up ends ~2027-03-29.,https://www.nasdaq.com/market-activity/ipos,history,2026-09
+2027-03-10 00:00:00,ADRX,lockup_expiry,0.8,"ADARx Pharmaceuticals, Inc.",IPO priced 2026-09-25 ($446M); 180-day lock-up ends ~2027-03-24.,https://www.nasdaq.com/market-activity/ipos,history,2026-09
+2027-03-03 00:00:00,OIG,lockup_expiry,0.8,Orion180 Insurance Group Inc.,IPO priced 2026-09-18 ($240M); 180-day lock-up ends ~2027-03-17.,https://www.nasdaq.com/market-activity/ipos,history,2026-09
+2027-03-03 00:00:00,ETRA,lockup_expiry,0.8,"Electra Therapeutics, Inc.",IPO priced 2026-09-18 ($350M); 180-day lock-up ends ~2027-03-17.,https://www.nasdaq.com/market-activity/ipos,history,2026-09
+2027-04-14 00:00:00,BBTX,lockup_expiry,0.8,"Bambusa Therapeutics, Inc.",IPO priced 2026-10-30 ($169M); 180-day lock-up ends ~2027-04-28.,https://www.nasdaq.com/market-activity/ipos,history,2026-10
+2027-04-14 00:00:00,ASPE,lockup_expiry,0.8,"Aspen Neuroscience, Inc.",IPO priced 2026-10-30 ($141M); 180-day lock-up ends ~2027-04-28.,https://www.nasdaq.com/market-activity/ipos,history,2026-10
+2027-04-07 00:00:00,LYCA,lockup_expiry,0.8,"Lycia Therapeutics, Inc.",IPO priced 2026-10-23 ($318M); 180-day lock-up ends ~2027-04-21.,https://www.nasdaq.com/market-activity/ipos,history,2026-10
+2027-03-31 00:00:00,CTY,lockup_expiry,0.8,"CITY THERAPEUTICS, INC.",IPO priced 2026-10-16 ($200M); 180-day lock-up ends ~2027-04-14.,https://www.nasdaq.com/market-activity/ipos,history,2026-10
+2027-03-30 00:00:00,IAM,lockup_expiry,0.8,"Iambic Therapeutics, Inc.",IPO priced 2026-10-15 ($150M); 180-day lock-up ends ~2027-04-13.,https://www.nasdaq.com/market-activity/ipos,history,2026-10
+2027-03-24 00:00:00,TRXB,lockup_expiry,0.8,"TRex Bio, Inc.",IPO priced 2026-10-09 ($117M); 180-day lock-up ends ~2027-04-07.,https://www.nasdaq.com/market-activity/ipos,history,2026-10
+2027-05-04 00:00:00,ANT,lockup_expiry,0.8,"Anthropic, PBC","IPO priced 2026-11-19 ($81,340M); 180-day lock-up ends ~2027-05-18.",https://www.nasdaq.com/market-activity/ipos,history,2026-11
+2027-04-28 00:00:00,WWB,lockup_expiry,0.8,WINDWARD BIO GROUP AG,IPO priced 2026-11-13 ($175M); 180-day lock-up ends ~2027-05-12.,https://www.nasdaq.com/market-activity/ipos,history,2026-11
+2027-04-28 00:00:00,VVVV,lockup_expiry,0.8,vVARDIS Holding AG,IPO priced 2026-11-13 ($175M); 180-day lock-up ends ~2027-05-12.,https://www.nasdaq.com/market-activity/ipos,history,2026-11

@@ -1,0 +1,60 @@
+# The EARNINGS SEASON TRACKER (earnings.py). Runs on GitHub's free computers, so it costs no
+# Claude credits. Output: data/earnings/LATEST.md (also included in the Monday digest email).
+#
+# Why every weekday and not just Monday? Each run saves the Wall Street consensus. After a
+# company reports, the tracker compares the results with the LAST consensus saved before the
+# report. Daily saves mean that number is at most a day old. Each run takes ~2-3 minutes
+# (well inside the 2,000 free minutes a month).
+name: Earnings season tracker
+
+on:
+  schedule:
+    - cron: "0 13 * * 1-5"   # Mon-Fri 13:00 UTC = 8 AM Michigan time (before the 14:00 UTC digest)
+  workflow_dispatch:          # "Run workflow" button on the Actions tab for a manual run
+  push:                       # also runs when Claude pushes changes to this tool on a test branch
+    branches: ["claude/**"]
+    paths: ["earnings.py", "earnings.yaml", "altdata/guidance.py", ".github/workflows/earnings.yml"]
+
+permissions:
+  contents: write             # lets the run save its report back into the repo
+
+concurrency:
+  group: earnings-tracker
+  cancel-in-progress: false
+
+jobs:
+  earnings:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Get the code and the saved history
+        uses: actions/checkout@v4
+
+      - name: Install Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install the libraries
+        run: pip install -r requirements.txt
+
+      - name: Run the earnings tracker
+        env:
+          ALTDATA_CONTACT: ${{ secrets.ALTDATA_CONTACT }}
+          EARNINGS_DEBUG: ${{ github.event_name == 'push' && '1' || '' }}   # test runs keep press-release text
+        run: python earnings.py
+
+      - name: Save the report into the repo
+        if: always()
+        run: |
+          git config user.name "altdata-watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/earnings
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "Earnings tracker $(date -u +%Y-%m-%d)"
+            git pull --rebase || true
+            git push
+          fi

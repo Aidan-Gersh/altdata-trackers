@@ -1,0 +1,42 @@
+{
+ "date": "2025-07-11",
+ "items": [
+  "7.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1503802/000095017025095167/kpti-20250711.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1503802/000095017025095167/kpti-ex99_1.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "This presentation and any oral statements made in connection with this presentation shall not constitute an offer to sell or the solicitation of an offer to buy securities, nor shall there by any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "One-sided nominal P-value = 0.0825 0.50 No. at risk Selinexor Placebo 32.8 months of follow up 13 5 9 4 8 2 8 2 4 2 8 2 2 2 1 1 0 1 48 Treatment Emergent Adverse Events Data cutoff date: April 1, 2024;",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Presented at ASCO 2024 Annual Meeting TEAE, treatment-emergent adverse event;",
+     "tags": [
+      "plan"
+     ]
+    }
+   ]
+  }
+ ]
+}

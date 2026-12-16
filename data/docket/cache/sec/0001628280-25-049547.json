@@ -1,0 +1,93 @@
+{
+ "date": "2025-11-05",
+ "items": [
+  "2.02",
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/849395/000162828025049547/crh-20251105.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/849395/000162828025049547/q3resultsannouncement2025.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "Total revenues of $11.1 billion (Q3 2024: $10.5 billion) were 5% ahead of the prior year period driven by positive demand, strong commercial execution and contributions from acquisitions.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Adjusted EBITDA* of $2.7 billion (Q3 2024: $2.5 billion) increased by 10% as a result of continued pricing momentum, good contributions from acquisitions and further operational efficiencies.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Jim Mintern, Chief Executive Officer, stated 1 \"CRH delivered a strong third quarter performance driven by favorable underlying demand, positive pricing momentum and further contributions from acquisitions.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Americas Building Solutions' total revenues were 2% ahead of Q3 2024, driven by contributions from acquisitions, good demand in the energy sector and ongoing reindustrialization activity.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Adjusted EBITDA was 15% ahead of the prior year, driven by operational efficiencies, resilient pricing and contributions from acquisitions.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Other Financial Items Depreciation, depletion, amortization and impairment expenses of $0.6 billion were $0.1 billion higher than the prior year (Q3 2024: $0.5 billion), primarily due to the impact of acquisitions and higher capital expenditure.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Interest expense of $209 million was higher than the comparable period (Q3 2024: $164 million), primarily due to an increase in gross debt balances.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Balance Sheet and Liquidity Total short and long-term debt was $18.7 billion at September 30, 2025, compared with $14.0 billion at December 31, 2024.",
+     "tags": [
+      "distress"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "EX-99.2",
+   "desc": "EX-99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/849395/000162828025049547/q3dividendsannouncement2025.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "(GMT), Nov. 25, 2025 * The default payment currency is U.S.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Dollar for shareholders who hold their Ordinary Shares through a Depository Trust Company (DTC) participant or in registered form, unless a currency election has been registered with Computershare Trust Company N.A., by the Deadline above. ** The default payment currency is Euro for shareholders holding their Ordinary Shares in the form of depository interests, unless an election to receive in U.S.",
+     "tags": [
+      "distress"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "date": "2025-11-06",
+ "items": [
+  "1.01",
+  "1.02",
+  "2.02",
+  "3.02",
+  "5.02",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1856031/000119312525267994/seat-20251031.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856031/000119312525267994/seat-ex99_1.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "Announces CEO Transition Lawrence Fey Appointed Chief Executive Officer Provides 2026 Initial Outlook Driven by Leading Value Proposition & Efficiency Initiatives CHICAGO, IL \u2013 November 6, 2025 \u2013 Vivid Seats Inc.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "As a result, we expect to substantially reduce our annual cash tax payments to approximately $3 million, with future taxes primarily the result of taxable income generated in foreign jurisdictions.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Private Securities Litigation Reform Act of 1995.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "GAAP and specifically excludes certain recurring costs such as income tax expense (benefit), interest expense \u2013 net, depreciation and amortization, sales tax liabilities, transaction costs, equity-based compensation, litigation, settlements, and related costs, change in fair value of warrants, loss on asset disposals, change in fair value of derivative asset, foreign currency loss (gain) \u2013 net, loss on extinguishment of debt, adjustment of liabilities under our Tax Receivable Agreement, impairment charges, and severance compensation.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "(4) Relates to external legal costs, settlement costs, and insurance recoveries, none of which are considered indicative of our core operating performance.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "(12) Relates to severance-related payments paid to terminated employees as a result of a reduction in employee headcount during the three and nine months ended September 30, 2025.",
+     "tags": [
+      "cause"
+     ]
+    }
+   ]
+  }
+ ]
+}

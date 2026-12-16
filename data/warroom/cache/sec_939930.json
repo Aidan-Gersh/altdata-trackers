@@ -1,0 +1,208 @@
+{
+ "events": [
+  {
+   "date": "2026-11-13",
+   "what": "Someone filed a 13D (5%+ stake with intent)",
+   "weight": 2,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/939930/000089914026001318/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "date": "2026-11-12",
+   "what": "Someone filed a 13D (5%+ stake with intent)",
+   "weight": 2,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/939930/000090266426004499/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "date": "2026-11-06",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/939930/000093993026000050/pyx-20261105.htm"
+  },
+  {
+   "date": "2026-11-05",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/939930/000093993026000047/pyx-20261105.htm"
+  },
+  {
+   "date": "2025-06-13",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/939930/000093993025000040/pyx-20250611.htm"
+  },
+  {
+   "date": "2025-03-20",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/939930/000093993025000016/pyx-20250319.htm"
+  },
+  {
+   "date": "2025-02-14",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/939930/000093993025000013/pyx-20250212.htm"
+  }
+ ],
+ "profile": {
+  "name": "PYXUS INTERNATIONAL, INC.",
+  "sic": "Wholesale-Farm Product Raw Materials",
+  "tickers": [
+   "PYYX"
+  ],
+  "exchanges": [
+   "OTC"
+  ],
+  "state": "",
+  "fiscal_year_end": "0331"
+ },
+ "periodic": {
+  "form": "10-Q",
+  "filed": "2026-11-05",
+  "accession": "0000939930-26-000045",
+  "doc": "pyx-20260930.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/939930/000093993026000045/pyx-20260930.htm",
+  "period": "2026-09-30"
+ },
+ "totals": {
+  "revenue": 2377210000,
+  "revenue_end": "2026-09-30",
+  "op_income": 155940000,
+  "op_income_end": "2026-09-30",
+  "da": 21259000,
+  "da_end": "2026-09-30",
+  "interest": 136656000,
+  "interest_end": "2020-03-31",
+  "cfo": -129230000,
+  "cfo_end": "2026-09-30",
+  "capex": 24101000,
+  "capex_end": "2026-09-30",
+  "net_income": 19594000,
+  "net_income_end": "2026-09-30",
+  "impair_all": 2990000,
+  "impair_all_end": "2024-03-31",
+  "impair_gw": 0,
+  "impair_gw_end": "2024-03-31",
+  "cash": 96572000,
+  "cash_end": "2026-09-30",
+  "debt": 455757000,
+  "debt_end": "2026-03-31",
+  "debt_nc": 456262000,
+  "debt_nc_end": "2026-09-30",
+  "debt_c": 0,
+  "debt_c_end": "2026-03-31",
+  "liabilities": 1869505000,
+  "liabilities_end": "2026-09-30",
+  "assets": 2047988000,
+  "assets_end": "2026-09-30",
+  "lsts": 0,
+  "lsts_end": "2021-06-30",
+  "equity": 172095000,
+  "equity_end": "2026-09-30",
+  "shares": 24607791,
+  "impairments": 2990000,
+  "ebitda": 180189000,
+  "fcf": -153331000
+ },
+ "tranches": [
+  {
+   "tranche": "Foreign Line of Credit",
+   "member": "us-gaap:LineOfCreditMember / us-gaap:ForeignLineOfCreditMember",
+   "amount": 1204262000.0,
+   "amount_concept": "DebtInstrumentCarryingAmount",
+   "maturity": "",
+   "seniority": "Revolver / ABL",
+   "rank": 1
+  },
+  {
+   "tranche": "ABL Credit Facility",
+   "member": "us-gaap:LineOfCreditMember / pyx:ABLCreditFacilityMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "capacity": 150000000.0,
+   "seniority": "Revolver / ABL",
+   "rank": 1
+  },
+  {
+   "tranche": "Revolving Line of Credit",
+   "member": "pyx:RevolvingLineOfCreditMember / pyx:ABLCreditFacilityMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "capacity": 170000000.0,
+   "seniority": "Revolver / ABL",
+   "rank": 1
+  },
+  {
+   "tranche": "Line of Credit",
+   "member": "us-gaap:LineOfCreditMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "capacity": 317925000.0,
+   "seniority": "Revolver / ABL",
+   "rank": 1
+  },
+  {
+   "tranche": "Senior Secured First Lien Notes due 2027",
+   "member": "pyx:IntabexTermLoansMember / pyx:SeniorSecuredFirstLienNotesDue2027Member",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "2027",
+   "face_issued": 189033000.0,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Term Loan Credit Agreement",
+   "member": "pyx:PyxusCreditFacilityMember / pyx:TermLoanCreditAgreementMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "face_issued": 130550000.0,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "8.50 Percentage Senior Secured Notes Due 2027",
+   "member": "pyx:NewPyxusCreditFacilityMember / pyx:A850PercentageSeniorSecuredNotesDue2027Member",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "2027",
+   "face_issued": 260452000.0,
+   "rate": 8.5,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  }
+ ],
+ "bs_date": "2026-09-30",
+ "diag": {
+  "NotesPayableToBank | (no axis)": 3,
+  "LongTermDebtNoncurrent | (no axis)": 3,
+  "DebtInstrumentFaceAmount | CreditFacilityAxis + DebtInstrumentAxis": 3,
+  "ProceedsFromShortTermDebt | (no axis)": 2,
+  "PaymentsOfDebtIssuanceCosts | (no axis)": 2,
+  "MortgageLoanRelatedToPropertySales1 | (no axis)": 2,
+  "LineOfCreditFacilityMaximumBorrowingCapacity | CreditFacilityAxis + LongtermDebtTypeAxis": 2,
+  "DebtInstrumentInterestRateStatedPercentage | CreditFacilityAxis + DebtInstrumentAxis + RangeAxis + VariableRateAxis": 2,
+  "DebtInstrumentBasisSpreadOnVariableRate1 | CreditFacilityAxis + DebtInstrumentAxis + RangeAxis + VariableRateAxis": 2,
+  "DebtInstrumentBasisSpreadOnVariableRate1 | CreditFacilityAxis + DebtInstrumentAxis + VariableRateAxis": 2,
+  "DebtInstrumentInterestRateStatedPercentage | DebtInstrumentAxis + LongtermDebtTypeAxis": 2,
+  "LineOfCreditFacilityAdditionalBorrowingCapacity | CreditFacilityAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentCovenantComplianceShareholderElectionPercent | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentPercentageOfAggregatePrincipalOutstanding | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentInterestRateStatedPercentage | CreditFacilityAxis + DebtInstrumentAxis": 1,
+  "DebtInstrumentCarryingAmount | CreditFacilityAxis + LongtermDebtTypeAxis": 1,
+  "ShorttermDebtMaximumMonthendOutstandingAmount | ShortTermDebtTypeAxis": 1,
+  "LineOfCreditFacilityMaximumBorrowingCapacity | ShortTermDebtTypeAxis": 1
+ },
+ "captable_source": "XBRL tags",
+ "parser": 5
+}

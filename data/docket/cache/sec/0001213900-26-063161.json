@@ -1,0 +1,79 @@
+{
+ "date": "2026-06-01",
+ "items": [
+  "1.01",
+  "3.02",
+  "7.01",
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "CURRENT REPORT",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1702780/000121390026063161/ea0292871-8k_optimum.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "PRESS RELEASE OF OPTIMUM, DATED JUNE 1, 2026, REGARDING THE TRANSACTIONS",
+   "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026063161/ea029287101ex99-1.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "In June 2024, a group of investors that claim to hold approximately 99% of the CSC Holdings Debt entered into a Cooperation Agreement (the \u201c Co-Op Agreement \u201d and the parties thereto, the \u201c Co-Op Group \u201d), which prevents individual members of the Co-Op Group, or subsets thereof, from entering into facility-specific or one-off restructuring or financing transactions with CSC Holdings.",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "The structure has the added benefit of insulating the Optimum East Cable business from any potential consequences of a future default under the CSC Holdings Debt documents or the failure to reach a consensual comprehensive resolution with the Co-Op Group, including reducing the possibility that the Unsub Topco Group would file for relief under chapter 11 if the Company determines that it would be prudent for CSC Holdings to do so.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Structuring flexibility for CSC Holdings in this manner would mitigate a potential multi-billion-dollar U.S. federal income tax liability for which Optimum and its subsidiaries would be jointly and severally liable and which would otherwise substantially diminish the value of creditor recoveries.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Securities Law Matters This press release is not a recommendation to buy or sell any of the Company\u2019s securities and shall not constitute an offer to purchase or the solicitation of an offer to sell any securities of the Company.",
+     "tags": [
+      "vote"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "EX-99.2",
+   "desc": "PRESENTATION OF OPTIMUM",
+   "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026063161/ea029287101ex99-2.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "Unless legally required, Optimum Communications undertakes no obligation to update pu bli cly any forward - looking statements, whether as a result of new information, future events or otherwise.",
+     "tags": [
+      "cause"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "EX-99.3",
+   "desc": "PRESS RELEASE OF OPTIMUM, DATED JUNE 1, 2026, RELATING TO TENDER OFFER",
+   "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026063161/ea029287101ex99-3.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "This press release is not a recommendation to buy or sell shares of Class A Common Stock or any other securities, and it is neither an offer to purchase nor a solicitation of an offer to sell shares of Class A Common Stock or any other securities.",
+     "tags": [
+      "vote"
+     ]
+    }
+   ]
+  }
+ ]
+}

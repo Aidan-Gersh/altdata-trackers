@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-15",
+ "items": [
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/939930/000093993026000067/pyx-20261215.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/939930/000093993026000067/exhibit991pressreleaseford.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "Driven by a united purpose-to transform people's lives, so that together we can grow a better world-Pyxus International, its subsidiaries and affiliates, are trusted providers of responsibly sourced, independently verified, sustainable and traceable products and ingredients.",
+     "tags": [
+      "cause"
+     ]
+    }
+   ]
+  }
+ ]
+}

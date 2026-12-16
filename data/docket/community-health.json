@@ -1,0 +1,131 @@
+{
+ "slug": "community-health",
+ "name": "Community Health Systems",
+ "date": "2026-12-16",
+ "docket": null,
+ "one_look": [
+  "**Company side:** the company (RSA support: 52% of Old Notes).",
+  "**Pushing back:** no court case yet. Out of court, watch for a creditor cooperation agreement, lenders left out of an exchange (uptier / drop-down) and lawsuits from them."
+ ],
+ "questions": [
+  "The RSA has 52% of Old Notes. Who is NOT in the deal, and what leverage do they have?"
+ ],
+ "health": {
+  "court": 0,
+  "rss": 0,
+  "sec": 40,
+  "letters": 0,
+  "news": 1
+ },
+ "why": {},
+ "parties": [],
+ "fights": [],
+ "milestones": [],
+ "dip": {},
+ "support": [
+  {
+   "pct": 52.0,
+   "of": "Old Notes",
+   "quote": "As of the Early Tender Deadline, the condition that certain institutional investors that are holders of the Old Notes (the \u201cSupporting Holders\u201d) validly tender (and not validly withdraw) $643,667,000 aggregate principal amount of the Old Notes held by them (representing approximately 52% of the aggregate principal amount of the Old Notes) had been satisfied.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108109/000119312526473339/d76571dex991.htm"
+  }
+ ],
+ "votes": [],
+ "vote_lines": [],
+ "quotes": [
+  {
+   "quote": "Prior to November 15, 2027, the New Notes will be redeemable, at the Issuer\u2019s option, subject to a standard make-whole provision.",
+   "date": "2026-11-10",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108109/000119312526454058/d266722dex991.htm",
+   "tags": [
+    "fight"
+   ]
+  },
+  {
+   "quote": "As of the Early Tender Deadline, the condition that certain institutional investors that are holders of the Old Notes (the \u201cSupporting Holders\u201d) validly tender (and not validly withdraw) $643,667,000 aggregate principal amount of the Old Notes held by them (representing approximately 52% of the aggregate principal amount of the Old Notes) had been satisfied.",
+   "date": "2026-11-24",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108109/000119312526473339/d76571dex991.htm",
+   "tags": [
+    "support"
+   ]
+  },
+  {
+   "quote": "In addition, the Issuer intends to solicit consents (\u201cConsents\u201d and such solicitation, the \u201cConsent Solicitation\u201d) from eligible holders of the Old Notes to adopt certain proposed amendments (the \u201cProposed Amendments\u201d) to the indenture governing the Old Notes (the \u201cOld Notes Indenture\u201d), to eliminate substantially all restrictive covenants, certain events of default and certain other provisions contained in the Old Notes Indenture.",
+   "date": "2026-11-10",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108109/000119312526454058/d266722dex991.htm",
+   "tags": [
+    "vote",
+    "distress"
+   ]
+  },
+  {
+   "quote": "The Issuer was advised by the exchange agent for the Exchange Offer that, as of the Early Tender Deadline, a total of $1,214,977,000 aggregate principal amount of outstanding Old Notes, representing approximately 97.63% of the outstanding Old Notes, were validly tendered (and not validly withdrawn) in the Exchange Offer, and the related Consents were validly delivered (and not validly revoked) in the Consent Solicitation.",
+   "date": "2026-11-24",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108109/000119312526473339/d76571dex991.htm",
+   "tags": [
+    "vote"
+   ]
+  },
+  {
+   "quote": "Such New Notes will be issued in a private exchange offer with the Supporting Holders and will form a single series with, and have terms identical to, the New Notes issued in the Exchange Offer.",
+   "date": "2026-11-24",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108109/000119312526473339/d76571dex991.htm",
+   "tags": [
+    "support"
+   ]
+  },
+  {
+   "quote": "Only holders of 2027 Notes who validly tendered their 2027 Notes at or prior to the Early Tender Deadline, and whose 2027 Notes have been accepted for purchase, will receive the Early Tender Consideration (which includes the Early Tender Payment).",
+   "date": "2025-08-12",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108109/000119312525179099/d20116dex991.htm",
+   "tags": [
+    "support"
+   ]
+  },
+  {
+   "quote": "Holders of 2027 Notes tendered following the Early Tender Deadline, but on or prior to the Expiration Time (as defined below) and accepted for purchase will receive an amount equal to the Early Tender Consideration minus the Early Tender Payment (the \u201cLate Tender Consideration\u201d). -MORE- Community Health Systems, Inc.",
+   "date": "2025-08-12",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108109/000119312525179099/d20116dex991.htm",
+   "tags": [
+    "support"
+   ]
+  },
+  {
+   "quote": "(3) Per $1,000 principal amount of 2027 Notes validly tendered (and not validly withdrawn) and accepted for purchase by us Only holders of 2027 Notes who validly tendered their 2027 Notes at or prior to the Early Tender Deadline, and whose 2027 Notes have been accepted for purchase, will receive the Early Tender Consideration (which includes the Early Tender Payment).",
+   "date": "2025-08-12",
+   "source": "SEC EX-99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108109/000119312525179099/d20116dex992.htm",
+   "tags": [
+    "support"
+   ]
+  },
+  {
+   "quote": "Community Health Systems Announces Early Tender Results to Previously Announced Exchange Offer and Consent Solicitation",
+   "date": "2026-11-24",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZXN5LTF2MG0zRXM2ak1HNkpOMi1xdktycWV6bktEVkM1RHM0YWlyMU5sUEZhV3hIdTZNS1VXODRZa1QzTnlpTFYxZTM2alY0NUF4RTFzYVJ5MXYyZWJ3RHN5NDJEN1hjbGEyOHU4UFE3VDlFY3BadDQ0R09yT1BlYXI5U3cwU0pmSXRDcEMzVEJBNU5yTlhva1VUWXpLQm9oZ1pn?oc=5",
+   "tags": [
+    "vote"
+   ]
+  },
+  {
+   "quote": "If, after the Expiration Date, all conditions to the Exchange Offer and the Consent Solicitation have been or concurrently are or will be satisfied or waived by the Issuer, the Issuer will accept for exchange all Old Notes validly tendered (and not validly withdrawn) in the Exchange Offer at or prior to the Expiration Date.",
+   "date": "2026-11-10",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108109/000119312526454058/d266722dex991.htm",
+   "tags": [
+    "vote"
+   ]
+  }
+ ],
+ "cause": [],
+ "fight_lines": [],
+ "cleansing": []
+}

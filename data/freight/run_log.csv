@@ -1,0 +1,112 @@
+step,ok,note,run_date
+FMCSA authority grants + revocations,True,12276 rows,2026-12-16
+FMCSA new DOT registrations,True,1094 rows,2026-12-16
+FMCSA out-of-service orders,True,3159 rows,2026-12-16
+FMCSA roadside inspections,True,1094 rows,2026-12-16
+FMCSA crashes,True,1091 rows,2026-12-16
+FMCSA English-proficiency violations,True,1259 rows,2026-12-16
+FMCSA inspections of public carriers,True,15127 rows,2026-12-16
+FMCSA registered fleets,True,23 rows,2026-12-16
+FRED FRGSHPUSM649NCIS,True,,2026-12-16
+FRED FRGEXPUSM649NCIS,True,,2026-12-16
+FRED TRUCKD11,True,,2026-12-16
+FRED TSIFRGHT,True,,2026-12-16
+FRED PCU484121484121,True,,2026-12-16
+FRED CES4348400001,True,,2026-12-16
+FRED GASDESW,True,,2026-12-16
+FRED HTRUCKSSAAR,True,,2026-12-16
+FRED RAILFRTCARLOADSD11,True,,2026-12-16
+FRED ISRATIO,True,,2026-12-16
+Yahoo prices,True,23 tickers,2026-12-16
+FMCSA Motus authorities granted,True,1604 rows,2026-12-16
+FMCSA legacy revocation notices (to May 2026),True,1663 rows,2026-12-16
+FMCSA Motus involuntary suspension notices,True,1295 rows,2026-12-16
+FMCSA Motus authorities ended,True,751 rows,2026-12-16
+FMCSA Motus liability insurance cancellations,True,1097 rows,2026-12-16
+FMCSA new DOT registrations,True,1094 rows,2026-12-16
+FMCSA out-of-service orders,True,3159 rows,2026-12-16
+FMCSA roadside inspections,True,1094 rows,2026-12-16
+FMCSA crashes,True,1094 rows,2026-12-16
+FMCSA English-proficiency violations,True,1259 rows,2026-12-16
+FMCSA inspections of public carriers,True,15127 rows,2026-12-16
+FMCSA registered fleets,True,23 rows,2026-12-16
+FRED FRGSHPUSM649NCIS,True,,2026-12-16
+FRED FRGEXPUSM649NCIS,True,,2026-12-16
+FRED TRUCKD11,True,,2026-12-16
+FRED TSIFRGHT,True,,2026-12-16
+FRED PCU484121484121,True,,2026-12-16
+FRED CES4348400001,True,,2026-12-16
+FRED GASDESW,True,,2026-12-16
+FRED HTRUCKSSAAR,True,,2026-12-16
+FRED RAILFRTCARLOADSD11,True,,2026-12-16
+FRED ISRATIO,True,,2026-12-16
+Yahoo prices,True,23 tickers,2026-12-16
+FMCSA Motus authorities granted,True,1604 rows,2026-12-16
+FMCSA legacy revocation notices (to May 2026),True,1663 rows,2026-12-16
+FMCSA Motus involuntary suspension notices,True,1295 rows,2026-12-16
+FMCSA Motus authorities ended,True,751 rows,2026-12-16
+FMCSA Motus liability insurance cancellations,True,1097 rows,2026-12-16
+FMCSA new DOT registrations,True,1094 rows,2026-12-16
+FMCSA out-of-service orders,True,3159 rows,2026-12-16
+FMCSA roadside inspections,True,1094 rows,2026-12-16
+FMCSA crashes,True,1094 rows,2026-12-16
+FMCSA English-proficiency violations,True,1259 rows,2026-12-16
+FMCSA inspections of public carriers,True,15127 rows,2026-12-16
+FMCSA registered fleets,True,23 rows,2026-12-16
+FRED FRGSHPUSM649NCIS,True,,2026-12-16
+FRED FRGEXPUSM649NCIS,True,,2026-12-16
+FRED TRUCKD11,True,,2026-12-16
+FRED TSIFRGHT,True,,2026-12-16
+FRED PCU484121484121,True,,2026-12-16
+FRED CES4348400001,True,,2026-12-16
+FRED GASDESW,True,,2026-12-16
+FRED HTRUCKSSAAR,True,,2026-12-16
+FRED RAILFRTCARLOADSD11,True,,2026-12-16
+FRED ISRATIO,True,,2026-12-16
+Yahoo prices,True,23 tickers,2026-12-16
+FMCSA Motus authorities granted,True,1604 rows,2026-12-16
+FMCSA legacy revocation notices (to May 2026),True,1663 rows,2026-12-16
+FMCSA Motus involuntary suspension notices,True,1295 rows,2026-12-16
+FMCSA Motus authorities ended,True,751 rows,2026-12-16
+FMCSA Motus liability insurance cancellations,True,1097 rows,2026-12-16
+FMCSA new DOT registrations,True,1095 rows,2026-12-16
+FMCSA out-of-service orders,True,3159 rows,2026-12-16
+FMCSA roadside inspections,True,1094 rows,2026-12-16
+FMCSA crashes,True,1094 rows,2026-12-16
+FMCSA English-proficiency violations,True,1259 rows,2026-12-16
+FMCSA inspections of public carriers,True,15127 rows,2026-12-16
+FMCSA registered fleets,True,23 rows,2026-12-16
+FRED FRGSHPUSM649NCIS,True,,2026-12-16
+FRED FRGEXPUSM649NCIS,True,,2026-12-16
+FRED TRUCKD11,True,,2026-12-16
+FRED TSIFRGHT,True,,2026-12-16
+FRED PCU484121484121,True,,2026-12-16
+FRED CES4348400001,True,,2026-12-16
+FRED GASDESW,True,,2026-12-16
+FRED HTRUCKSSAAR,True,,2026-12-16
+FRED RAILFRTCARLOADSD11,True,,2026-12-16
+FRED ISRATIO,True,,2026-12-16
+Yahoo prices,True,23 tickers,2026-12-16
+FMCSA Motus authorities granted,True,1604 rows,2026-12-16
+FMCSA legacy revocation notices (to May 2026),True,1663 rows,2026-12-16
+FMCSA Motus involuntary suspension notices,True,1295 rows,2026-12-16
+FMCSA Motus authorities ended,True,751 rows,2026-12-16
+FMCSA Motus liability insurance cancellations,True,1097 rows,2026-12-16
+FMCSA new DOT registrations,False,429 Client Error: Too Many Requests for url: https://data.transportation.gov/resource/az4n-8mr2.json?%24limit=50000&%24select=add_date%2C+count%28%2A%29+as+count&%24where=add_date+%3E%3D+%2720231216%27&%24group=add_date,2026-12-16
+FMCSA out-of-service orders,True,3159 rows,2026-12-16
+FMCSA roadside inspections,True,1094 rows,2026-12-16
+FMCSA crashes,True,1094 rows,2026-12-16
+FMCSA English-proficiency violations,True,1259 rows,2026-12-16
+FMCSA inspections of public carriers,True,15127 rows,2026-12-16
+FMCSA registered fleets,True,23 rows,2026-12-16
+FRED FRGSHPUSM649NCIS,True,,2026-12-16
+FRED FRGEXPUSM649NCIS,True,,2026-12-16
+FRED TRUCKD11,True,,2026-12-16
+FRED TSIFRGHT,True,,2026-12-16
+FRED PCU484121484121,True,,2026-12-16
+FRED CES4348400001,True,,2026-12-16
+FRED GASDESW,True,,2026-12-16
+FRED HTRUCKSSAAR,True,,2026-12-16
+FRED RAILFRTCARLOADSD11,True,,2026-12-16
+FRED ISRATIO,True,,2026-12-16
+Yahoo prices,True,23 tickers,2026-12-16

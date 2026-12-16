@@ -1,0 +1,16 @@
+{
+ "date": "2026-03-16",
+ "items": [
+  "2.03",
+  "8.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1632127/000163212726000008/cabo-20260312.htm",
+   "cleansing": false,
+   "sentences": []
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "date": "2026-04-21",
+ "items": [
+  "2.02",
+  "7.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1108109/000119312526167000/cyh-20260421.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108109/000119312526167000/cyh-ex99_1.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "Net loss attributable to Community Health Systems, Inc. stockholders for the three months ended March 31, 2026, increased when compared to the net loss for the same period in 2025, primarily due to divestitures, lower same-store volumes, an unfavorable change in payor mix, a period-over-period change in loss from early extinguishment of debt and an increase in the provision for income taxes, partially offset by increased reimbursement rates, a higher net benefit from supplemental reimbursement programs and a period-over-period change in impairment and (gain) loss on sale of businesses.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "The decrease in Adjusted EBITDA for the three months ended March 31, 2026, compared to the same period in 2025, is primarily due to divestitures, lower same-store volumes and an unfavorable change in payor mix, partially offset by increased reimbursement rates and a higher net benefit from supplemental reimbursement programs.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "As of April 21, 2026, the Company\u2019s subsidiaries own or lease 64 affiliated hospitals with more than 9,000 beds and operate more than 900 sites of care, including physician practices, urgent care centers, freestanding emergency departments, occupational medicine clinics, imaging centers, cancer centers and ambulatory surgery centers.",
+     "tags": [
+      "plan"
+     ]
+    }
+   ]
+  }
+ ]
+}

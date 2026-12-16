@@ -1,0 +1,474 @@
+{
+ "events": [
+  {
+   "date": "2026-12-10",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/849395/000119312526492693/d121621d8k.htm"
+  },
+  {
+   "date": "2026-06-16",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/849395/000162828026043417/crh-20260616.htm"
+  },
+  {
+   "date": "2026-05-15",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/849395/000162828026035552/crh-20260511.htm"
+  },
+  {
+   "date": "2025-12-05",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/849395/000119312525309854/d97832d8k.htm"
+  },
+  {
+   "date": "2025-09-09",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/849395/000084939525000005/crh-20250909.htm"
+  },
+  {
+   "date": "2025-05-09",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/849395/000162828025024227/crh-20250509.htm"
+  },
+  {
+   "date": "2025-04-17",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/849395/000162828025018116/crh-20250417.htm"
+  },
+  {
+   "date": "2025-02-28",
+   "what": "Auditor changed (8-K item 4.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/849395/000162828025009105/crh-20250228.htm"
+  },
+  {
+   "date": "2024-12-23",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/849395/000162828024052290/crh-20240927.htm"
+  }
+ ],
+ "profile": {
+  "name": "CRH PUBLIC LTD CO",
+  "sic": "Cement, Hydraulic",
+  "tickers": [
+   "CRH"
+  ],
+  "exchanges": [
+   "NYSE"
+  ],
+  "state": "L2",
+  "fiscal_year_end": "1231"
+ },
+ "periodic": {
+  "form": "10-Q",
+  "filed": "2026-10-29",
+  "accession": "0000849395-26-000013",
+  "doc": "crh-20260930.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/849395/000084939526000013/crh-20260930.htm",
+  "period": "2026-09-30"
+ },
+ "totals": {
+  "revenue": 37774000000,
+  "revenue_end": "2026-09-30",
+  "op_income": 5255000000,
+  "op_income_end": "2026-09-30",
+  "da": 2150000000,
+  "da_end": "2026-09-30",
+  "interest": 458000000,
+  "interest_end": "2024-06-30",
+  "cfo": 5186000000,
+  "cfo_end": "2026-09-30",
+  "capex": 2713000000,
+  "capex_end": "2025-12-31",
+  "net_income": 3495000000,
+  "net_income_end": "2026-09-30",
+  "impair_all": 178000000,
+  "impair_all_end": "2026-09-30",
+  "impair_gw": 72000000,
+  "impair_gw_end": "2024-12-31",
+  "cash": 5108000000,
+  "cash_end": "2026-09-30",
+  "debt": 19503000000,
+  "debt_end": "2026-09-30",
+  "debt_nc": 14804000000,
+  "debt_nc_end": "2026-09-30",
+  "debt_c": 4699000000,
+  "debt_c_end": "2026-09-30",
+  "liabilities": 34922000000,
+  "liabilities_end": "2026-09-30",
+  "assets": 61347000000,
+  "assets_end": "2026-09-30",
+  "equity": 24997000000,
+  "equity_end": "2026-09-30",
+  "shares": 665230751,
+  "impairments": 178000000,
+  "ebitda": 7583000000,
+  "fcf": 2473000000
+ },
+ "tranches": [
+  {
+   "tranche": "AUD interest-bearing loan due 2029",
+   "member": "",
+   "amount": 569000000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2029",
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "6.400 % Senior Notes due 2033 (i)",
+   "member": "",
+   "amount": 6430000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2033",
+   "rate": 6.4,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "AUD interest-bearing loan due 2028",
+   "member": "",
+   "amount": 6090000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2028",
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "5.875 % Senior Notes due 2055",
+   "member": "",
+   "amount": 5970000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2055",
+   "rate": 5.875,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "PHP interest-bearing loan due 2027",
+   "member": "",
+   "amount": 5950000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2027",
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "5.600 % Senior Notes due 2056",
+   "member": "",
+   "amount": 5740000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2056",
+   "rate": 5.6,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "5.500 % Senior Notes due 2035",
+   "member": "",
+   "amount": 5570000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2035",
+   "rate": 5.5,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "5.400 % Senior Notes due 2034",
+   "member": "",
+   "amount": 5520000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2034",
+   "rate": 5.4,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "5.200 % Senior Notes due 2029",
+   "member": "",
+   "amount": 5300000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2029",
+   "rate": 5.2,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "AUD interest-bearing loan due 2030",
+   "member": "",
+   "amount": 5270000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2030",
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "5.125 % Senior Notes due 2030",
+   "member": "",
+   "amount": 5250000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2030",
+   "rate": 5.125,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "5.125 % Senior Notes due 2045",
+   "member": "",
+   "amount": 5250000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2045",
+   "rate": 5.125,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "5.000 % Senior Notes due 2036",
+   "member": "",
+   "amount": 5150000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2036",
+   "rate": 5.0,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "USD interest-bearing loan due 2027",
+   "member": "",
+   "amount": 4960000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2027",
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "4.500 % Senior Notes due 2048",
+   "member": "",
+   "amount": 4630000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2048",
+   "rate": 4.5,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "4.400 % Senior Notes due 2031",
+   "member": "",
+   "amount": 4580000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2031",
+   "rate": 4.4,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "4.400 % Senior Notes due 2047",
+   "member": "",
+   "amount": 4440000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2047",
+   "rate": 4.4,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "4.250 % euro Senior Notes due 2035",
+   "member": "",
+   "amount": 4380000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2035",
+   "rate": 4.25,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "4.125 % Sterling Senior Notes due 2029",
+   "member": "",
+   "amount": 4220000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2029",
+   "rate": 4.125,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "4.000 % euro Senior Notes due 2027",
+   "member": "",
+   "amount": 4130000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2027",
+   "rate": 4.0,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "4.000 % euro Senior Notes due 2031",
+   "member": "",
+   "amount": 4099999.9999999995,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2031",
+   "rate": 4.0,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "3.950 % Senior Notes due 2028",
+   "member": "",
+   "amount": 4070000.0000000005,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2028",
+   "rate": 3.95,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "3.400 % Senior Notes due 2027",
+   "member": "",
+   "amount": 3490000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2027",
+   "rate": 3.4,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "1.625 % euro Senior Notes due 2030",
+   "member": "",
+   "amount": 1720000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2030",
+   "rate": 1.625,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "1.375 % euro Senior Notes due 2028",
+   "member": "",
+   "amount": 1420000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2028",
+   "rate": 1.375,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "1.250 % euro Senior Notes due 2026",
+   "member": "",
+   "amount": 1250000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2026",
+   "rate": 1.25,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "Line of Credit / Commercial Paper / Commercial Paper Programs",
+   "member": "us-gaap:LineOfCreditMember / us-gaap:CommercialPaperMember / crh:CommercialPaperProgramsMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "capacity": 4000000000.0,
+   "seniority": "Revolver / ABL",
+   "rank": 1
+  },
+  {
+   "tranche": "Line of Credit / Euro Commercial Paper / Commercial Paper Programs",
+   "member": "us-gaap:LineOfCreditMember / crh:EuroCommercialPaperMember / crh:CommercialPaperProgramsMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "capacity": 1500000000.0,
+   "seniority": "Revolver / ABL",
+   "rank": 1
+  },
+  {
+   "tranche": "Line of Credit / Bridge Loan / Commercial Paper Programs",
+   "member": "us-gaap:LineOfCreditMember / us-gaap:BridgeLoanMember / crh:CommercialPaperProgramsMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "capacity": 750000000.0,
+   "seniority": "Revolver / ABL",
+   "rank": 1
+  },
+  {
+   "tranche": "Term Loan Facility",
+   "member": "us-gaap:LineOfCreditMember / crh:TermLoanFacilityMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "capacity": 2500000000.0,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "National Westminster Bank Facility",
+   "member": "us-gaap:LineOfCreditMember / us-gaap:RevolvingCreditFacilityMember / crh:NationalWestminsterBankFacilityMember",
+   "amount": 0.0,
+   "amount_concept": "LongTermDebt",
+   "maturity": "",
+   "capacity": 3500000000.0,
+   "available": 3973000000.0,
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "Seven Hundredth Fifty Million Loan",
+   "member": "us-gaap:LineOfCreditMember / us-gaap:RevolvingCreditFacilityMember / crh:SevenHundredthFiftyMillionLoanMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "capacity": 750000000.0,
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "Bridge Facility",
+   "member": "us-gaap:LineOfCreditMember / crh:BridgeFacilityMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "capacity": 3300000000.0,
+   "seniority": "Other debt",
+   "rank": 4
+  }
+ ],
+ "bs_date": "2026-09-30",
+ "diag": {
+  "DebtInstrumentInterestRateStatedPercentage | DebtInstrumentAxis + LongtermDebtTypeAxis": 15,
+  "LineOfCreditFacilityMaximumBorrowingCapacity | RelatedPartyTransactionsByRelatedPartyAxis": 6,
+  "LineOfCreditFacilityMaximumBorrowingCapacity | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 5,
+  "LineOfCreditFacilityMaximumBorrowingCapacity | DebtInstrumentAxis + LongtermDebtTypeAxis": 4,
+  "DebtCurrent | (no axis)": 3,
+  "LongTermDebtNoncurrent | (no axis)": 3,
+  "DebtInstrumentBasisSpreadOnVariableRate1 | DebtInstrumentAxis + DebtInstrumentVariableRatePeriodAxis + LongtermDebtTypeAxis": 3,
+  "ProceedsFromIssuanceOfDebt | (no axis)": 2,
+  "RepaymentsOfDebt | (no axis)": 2,
+  "LongTermDebt | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 2,
+  "LineOfCreditFacilityRemainingBorrowingCapacity | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 2,
+  "DebtInstrumentRedemptionPricePercentage | LongtermDebtTypeAxis": 1,
+  "DebtInstrumentCashRepurchasePercentageOfPrincipalAmount | LongtermDebtTypeAxis": 1,
+  "DebtInstrumentStepUpPaymentOnNotesBasisPointsIncreaseIncrements | LongtermDebtTypeAxis": 1,
+  "DebtInstrumentStepUpPaymentOnNotesBasisPointsCapped | LongtermDebtTypeAxis": 1,
+  "LineOfCreditFacilityCurrentBorrowingCapacity | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 1
+ },
+ "captable_source": "debt table in the filing (HTML)",
+ "parser": 5
+}

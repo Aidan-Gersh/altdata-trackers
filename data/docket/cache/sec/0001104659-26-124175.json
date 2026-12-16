@@ -1,0 +1,71 @@
+{
+ "date": "2026-11-09",
+ "items": [
+  "1.01",
+  "1.03",
+  "2.04",
+  "5.02",
+  "7.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "FORM 8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1041859/000110465926124175/tm2629319d1_8k.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EXHIBIT 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1041859/000110465926124175/tm2629319d1_ex99-1.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "EX-99.1 2 tm2629319d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 The Children\u2019s Place Commences Process to Effectuate Value-Maximizing Sale Transaction Company pursuing sale process with goal of continuing the business as a going concern All stores and e-commerce sites remain open and continue to serve customers, offering deep discounts on fashionable, high-quality, head-to-toe outfits Secaucus, New Jersey \u2013 November 8, 2026 \u2013 The Children\u2019s Place, Inc.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "(Nasdaq: PLCE) (\u201cThe Children\u2019s Place\u201d or the \u201cCompany\u201d) , one of the only pure-play children\u2019s specialty retailers in North America with an omni-channel presence, today announced that the Company voluntarily filed petitions for chapter 11 relief in the United States Bankruptcy Court for the District of New Jersey (the \u201cCourt\u201d).",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Company seeks to sell substantially all of its assets, pursuant to section 363 of the U.S.",
+     "tags": [
+      "sale"
+     ]
+    },
+    {
+     "s": "Bankruptcy Code, and is in discussions with multiple parties regarding potential transactions that would permit the Company to continue its business enterprise as a going concern and preserve the value of its brands.",
+     "tags": [
+      "cause",
+      "distress"
+     ]
+    },
+    {
+     "s": "This process is designed to elicit the highest or otherwise best bid for the Company\u2019s assets with the goal of continuing the Company\u2019s business as a going concern and preserving the value of its brands.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Subject to Court approval, The Children\u2019s Place intends to continue its ongoing inventory sales across its store fleet designed to enhance liquidity and maintain operational flexibility while providing families with access to deep discounts on fashionable, high-quality, head-to-toe outfits.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Children\u2019s Place is also seeking recognition of the U.S. chapter 11 proceedings in Canada to include its Canadian assets and operations in the sale process.",
+     "tags": [
+      "distress"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+ticker,step,ok,note,run_date
+PLTR,contracts PALANTIR,True,43 active awards,2026-12-14
+PLTR,subcontracts PALANTIR,True,6 subawards,2026-12-14
+PLTR,contract $ by quarter PALANTIR,True,17 quarters,2026-12-14
+KTOS,contracts KRATOS,True,22 active awards,2026-12-14
+KTOS,subcontracts KRATOS,True,61 subawards,2026-12-14
+KTOS,contract $ by quarter KRATOS,True,17 quarters,2026-12-14
+PLTR,contracts PALANTIR,True,43 active awards,2026-12-15
+PLTR,subcontracts PALANTIR,True,6 subawards,2026-12-15
+PLTR,contract $ by quarter PALANTIR,True,17 quarters,2026-12-15
+KTOS,contracts KRATOS,True,22 active awards,2026-12-15
+KTOS,subcontracts KRATOS,True,61 subawards,2026-12-15
+KTOS,contract $ by quarter KRATOS,True,17 quarters,2026-12-15

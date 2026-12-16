@@ -1,0 +1,55 @@
+{
+ "date": "2025-10-23",
+ "items": [
+  "2.02",
+  "7.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1108109/000119312525248834/cyh-20251023.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108109/000119312525248834/cyh-ex99_1.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "The refinancing that we completed in August, along with completed and pending divestitures, provides additional runway and liquidity to continue executing on our strategic initiatives and further deleverage.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The increase in Adjusted EBITDA for the three months ended September 30, 2025, compared to the same period in 2024, is primarily attributable to increased non-patient revenue, resulting primarily from the receipt of $28 million for the settlement of a legal matter, increased reimbursement rates, a higher net benefit from supplemental reimbursement programs and favorable changes in payor mix, partially offset by lower acuity.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Net income attributable to Community Health Systems, Inc. stockholders for the nine months ended September 30, 2025, increased when compared to the net loss for the same period in 2024, primarily due to a net gain on the sale of businesses in the 2025 period versus a net loss on the sale of businesses in the 2024 period, increased gain from early extinguishment of debt as well as the factors that contributed to an increase in Adjusted EBITDA as noted below.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "In October 2025, in connection with the Company\u2019s divestiture of Tennova Healthcare \u2013 Cleveland, which was completed effective August 1, 2024, the Company received additional cash consideration of approximately $91 million as a result of modifications to applicable supplemental reimbursement programs.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "As of October 23, 2025, the Company\u2019s subsidiaries own or lease 70 affiliated hospitals with more than 10,000 beds and operate more than 1,000 sites of care, including physician practices, urgent care centers, freestanding emergency departments, occupational medicine clinics, imaging centers, cancer centers and ambulatory surgery centers.",
+     "tags": [
+      "plan"
+     ]
+    }
+   ]
+  }
+ ]
+}

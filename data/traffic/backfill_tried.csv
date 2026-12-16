@@ -1,0 +1,109 @@
+app_id,timestamp,note
+1528575090,20241201005115,
+1528575090,20250207030409,
+1528575090,20250505052232,
+1528575090,20250804153717,
+1528575090,20251103031119,
+1528575090,20260312143742,
+1528575090,20260505045738,
+1528575090,20260828021716,
+1528575090,20261004140837,
+1455916023,20200829074034,
+1455916023,20210206180547,
+1455916023,20220316195549,
+1455916023,20221007104229,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+1455916023,20251105145509,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+1455916023,20260311090147,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+1455916023,20260505045731,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+1455916023,20260908193633,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+1455916023,20261002122440,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+595287172,20231222165614,
+595287172,20240308150900,
+595287172,20240413034210,
+595287172,20251201025430,
+595287172,20260301193506,
+595287172,20260601100734,
+595287172,20260901193802,
+595287172,20261201010226,
+930441707,20190227022200,
+930441707,20190403145402,
+930441707,20190925085612,
+930441707,20191207021437,
+930441707,20200518040403,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+930441707,20210308194520,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+930441707,20210907133429,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+930441707,20220806172426,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+930441707,20221006000322,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+930441707,20230925024752,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+930441707,20240604104220,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+930441707,20240901202312,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+930441707,20241203063100,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+930441707,20250318050538,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+930441707,20250605163440,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+930441707,20250802024729,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+930441707,20251201025430,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+930441707,20260301021912,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+930441707,20260601100807,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+930441707,20260901193802,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+930441707,20261201010231,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+401626263,20190614195816,
+401626263,20190901041224,
+401626263,20191202181835,
+401626263,20200303022330,
+401626263,20200602083753,
+401626263,20200924092905,
+401626263,20201205034157,
+401626263,20210303214845,
+401626263,20210620065010,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+401626263,20210915213347,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+401626263,20211102105120,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+401626263,20220312201128,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+401626263,20220627040855,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+401626263,20220904085357,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+401626263,20221108102719,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+401626263,20230306000511,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+401626263,20230618112555,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+401626263,20230905003637,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+401626263,20231202192854,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+401626263,20240312030947,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+401626263,20240607031625,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+401626263,20240902005655,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+401626263,20241201002337,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+401626263,20250303113339,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+401626263,20250616015027,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+401626263,20250918021957,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+401626263,20251201030728,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+401626263,20260301114101,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+401626263,20260601100922,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+401626263,20260901191856,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+401626263,20261201021304,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+547702041,20190915062936,
+547702041,20201108024048,
+547702041,20211202080956,
+547702041,20220831021743,
+547702041,20221002043445,
+547702041,20250324003029,
+547702041,20250607221056,
+547702041,20250903111044,
+547702041,20251201024906,
+547702041,20260301012717,
+547702041,20260601100806,
+547702041,20260901193801,
+547702041,20261201010231,
+427916203,20190917005451,
+427916203,20191005125531,
+427916203,20200812031143,
+427916203,20210518011655,
+427916203,20210921074537,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+427916203,20220926120324,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+427916203,20221207211200,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+427916203,20230326020819,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+427916203,20230925103241,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+427916203,20250217042935,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+427916203,20250619065235,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+427916203,20250905211427,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+427916203,20251201050252,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+427916203,20260301062424,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+427916203,20260601040126,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+427916203,20260901202326,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+427916203,20261201190353,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"

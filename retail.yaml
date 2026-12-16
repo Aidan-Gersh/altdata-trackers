@@ -1,0 +1,97 @@
+# =============================================================================
+# retail.yaml: settings for the DAILY retail price + stock-out tracker (retail_watch.py).
+# Read RETAIL_PRICES.md for what it does and how to read it.
+# =============================================================================
+# STORES: brand online stores. The tracker figures out the kind of store by itself
+# (Shopify, WooCommerce) and follows each site's robots.txt. For any other site, list
+# product page addresses under urls: and it reads the price data the page gives Google.
+#
+#   Name shown in the report:
+#     site: https://brand.com
+#     ticker: COCO            # public company that owns it, or "private" for a private peer
+#     group: coconut + better-for-you drinks   # peers in the same group are compared
+#     exclude: <words>        # optional: items to leave out (default list is below)
+#     include: <words>        # optional: ONLY count items whose name has one of these words
+#     urls: [..]              # optional: product pages, for sites that aren't Shopify/Woo
+#
+# Private brands are there on purpose: a control group. If everyone in a group is discounting,
+# it's the category (season, a retailer promo calendar); if only your company is, it's the company.
+
+# Items left out by default (merch, gift cards, add-ons). Apparel stores override this.
+exclude: "gift card|e-gift|giftcard|t-shirt|\\btee\\b|hoodie|crewneck|sweatshirt|\\bhat\\b|\\bcap\\b|beanie|sticker|tote|\\bsocks?\\b|floatie|merch|swatch|sample|warranty|shipping|protection|\\broute\\b|donation"
+
+stores:
+  # ---------------------------------------------------------- coconut water + better-for-you drinks
+  Vita Coco:          {site: https://vitacoco.com, ticker: COCO, group: drinks}
+  Harmless Harvest:   {site: https://harmlessharvest.com, ticker: private, group: drinks}
+  Zevia:              {site: https://zevia.com, ticker: ZVIA, group: drinks}
+  Liquid I.V.:        {site: https://www.liquid-iv.com, ticker: UL, group: drinks}
+  Hint:               {site: https://drinkhint.com, ticker: private, group: drinks}
+  Olipop:             {site: https://drinkolipop.com, ticker: private, group: drinks}
+  Liquid Death:       {site: https://liquiddeath.com, ticker: private, group: drinks}
+  # ---------------------------------------------------------- energy + sports nutrition
+  Alani Nu:           {site: https://www.alaninu.com, ticker: CELH, group: energy}
+  Ghost:              {site: https://www.ghostlifestyle.com, ticker: KDP, group: energy}
+  # ---------------------------------------------------------- coffee + pantry
+  Black Rifle Coffee: {site: https://www.blackriflecoffee.com, ticker: BRCB, group: coffee + pantry}
+  Laird Superfood:    {site: https://lairdsuperfood.com, ticker: LSF, group: coffee + pantry}
+  # ---------------------------------------------------------- apparel + footwear (clothes ARE the product here)
+  Allbirds:           {site: https://www.allbirds.com, ticker: BIRD, group: apparel, exclude: "gift card|shipping|protection|warranty|donation|insole|laces"}
+  # Vuori and Skims aren't on Shopify: a fixed sample of 40 product pages from their sitemap
+  # (price + sold out only; those pages don't show a "was" price, so no markdown numbers).
+  Vuori:              {site: https://vuoriclothing.com, platform: sitemap, ticker: private, group: apparel, exclude: "gift card|shipping|protection|warranty|donation"}
+  Skims:              {site: https://skims.com, ticker: private, group: apparel, exclude: "gift card|shipping|protection|warranty|donation"}
+  # ---------------------------------------------------------- beauty
+  Olaplex:            {site: https://olaplex.com, ticker: OLPX, group: beauty}
+  Rhode:              {site: https://www.rhodeskin.com, ticker: ELF, group: beauty}
+  Naturium:           {site: https://naturium.com, ticker: ELF, group: beauty}
+  Kylie Cosmetics:    {site: https://kyliecosmetics.com, ticker: COTY, group: beauty}
+  Rare Beauty:        {site: https://www.rarebeauty.com, ticker: private, group: beauty}
+  Glossier:           {site: https://www.glossier.com, ticker: private, group: beauty}
+  # ---------------------------------------------------------- home + outdoor
+  Lovesac:            {site: https://www.lovesac.com, platform: sitemap, ticker: LOVE, group: home + outdoor}
+  Stanley:            {site: https://www.stanley1913.com, ticker: private, group: home + outdoor}
+
+  # Tried Dec 16 and NOT tracked: Gymshark, Solo Stove, Hydro Flask (refuse robots, 403), Bombas (429,
+  # asks robots to slow down), Celsius, Poppi, Siete, Traeger (no public product list), FIGS, Hey Dude,
+  # Purple (no readable product pages). Robots refusals are respected, never worked around.
+
+# What counts as "notable" for the flags at the top of the report.
+thresholds:
+  markdown_jump_pts: 10     # share of items marked down rose 10+ points in a week
+  vs_peers_pts: 15          # marked down 15+ points more than the group's median
+  soldout_jump_pts: 10      # share sold out rose 10+ points in a week
+  long_soldout_days: 14     # an item sold out this long is a supply problem, not a blip
+  list_up_share: 0.10       # list price raised on 10%+ of items (and at least 3) in a week
+
+# History from the Wayback Machine's saved copies of each Shopify store's product list.
+# Done once per store; at most this many stores per day so runs stay short.
+wayback: true
+wayback_backfills_per_run: 4
+
+# KROGER (official free API: shelf price, promo price, in-stock level at real stores).
+# Needs secrets KROGER_CLIENT_ID + KROGER_CLIENT_SECRET (steps in RETAIL_PRICES.md).
+kroger:
+  zips: ["48104", "45202", "30305", "75201", "77002", "90012", "80202", "98109", "28202", "46204"]
+  searches:
+    - term: coconut water
+    - term: energy drink
+    - term: prebiotic soda
+  brands:                       # brand names as Kroger writes them -> ticker
+    COCO: [Vita Coco]
+    CELH: [Celsius, Alani Nu]
+    ZVIA: [Zevia]
+    PEP: [poppi, Poppi]
+    KDP: [Ghost]
+    MNST: [Monster Energy, Monster, Reign]
+  store_brands: [Kroger, Simple Truth, Simple Truth Organic, Private Selection]
+
+# BEST BUY (official free API: price, sale price, sold out online).
+# Needs secret BESTBUY_API_KEY (steps in RETAIL_PRICES.md).
+bestbuy:
+  manufacturers:                # ticker: manufacturer name as Best Buy writes it
+    SONO: Sonos
+    GPRO: GoPro
+    LOGI: Logitech
+    CRSR: Corsair
+    GRMN: Garmin

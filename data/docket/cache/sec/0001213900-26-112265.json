@@ -1,0 +1,407 @@
+{
+ "date": "2026-10-26",
+ "items": [
+  "1.01",
+  "1.03",
+  "2.03",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "CURRENT REPORT",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1898496/000121390026112265/ea0309581-8k_getty.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-10.1",
+   "desc": "DEBTOR-IN-POSSESSION CREDIT AGREEMENT, DATED AS OF OCTOBER 23, 2026, AMONG GETTY",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026112265/ea030958101ex10-1.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "Administrative Agent\u2019s Clawback 46 Section 2.13 Sharing of Payments 48 Section 2.14 Priority and Liens. 48 Section 2.15 Defaulting Lenders 49 i Table of Contents (continued) ARTICLE III TAXES, INCREASED COSTS PROTECTION AND ILLEGALITY Page Section 3.01 Taxes 50 Section 3.02 Illegality 52 Section 3.03 Inability to Determine Rates. 53 Section 3.04 Increased Cost and Reduced Return;",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "No Material Adverse Effect 62 Section 5.06 Litigation 63 Section 5.07 Use of Proceeds 63 Section 5.08 Reserved. 64 Section 5.09 Environmental Compliance 64 Section 5.10 Taxes 65 Section 5.11 ERISA Compliance. 65 Section 5.12 Subsidiaries;",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Licenses, Etc. 67 Section 5.17 [Reserved] 67 Section 5.18 Chapter 11 Cases;",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Tax Compliance Certificate vi This DEBTOR-IN-POSSESSION CREDIT AGREEMENT (this \u201c Agreement \u201d) is entered into as of October 23, 2026, by and among GETTY IMAGES HOLDINGS, INC., a Delaware corporation and a debtor and debtor in possession under Chapter 11 of the Bankruptcy Code (the \u201c Borrower \u201d), each lender from time to time party hereto (collectively, the \u201c Lenders \u201d and each, individually, a \u201c Lender \u201d), and CANTOR FITZGERALD SECURITIES, as Administrative Agent and as Collateral Agent.",
+     "tags": [
+      "dip",
+      "distress"
+     ]
+    },
+    {
+     "s": "WHEREAS, the Borrower has requested that the Lenders provide a debtor-in-possession credit facility in an aggregate principal amount of up to $143,000,000.00 (the \u201c DIP Facility \u201d), with all of the Borrower\u2019s obligations under the DIP Facility to be guaranteed by each Guarantor, and the Lenders are willing to extend such credit to the Borrower on the terms and subject to the conditions set forth herein;",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "\u201c Approved Budget \u201d means, initially, the Initial Approved Budget, and, thereafter, the most recent Updated Budget accepted by the Required Lenders in accordance with Section 6.01(d) ; provided, that no Approved Budget shall include a budgeted payment of Delayed Draw Payments in excess of the undrawn Delayed Draw Term Loan Commitments.",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "\u201c Bankruptcy Court \u201d has the meaning specified in the preliminary statements to this Agreement.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Any change in the Base Rate due to a change in the Prime Rate, the NYFRB Rate or the Adjusted Term SOFR Rate shall be effective from and including the effective date of such change in the Prime Rate, the NYFRB Rate or the Adjusted Term SOFR Rate, respectively.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "\u201c Budget \u201d means any 13-week consolidated weekly operating budget of the Debtors and their respective Subsidiaries setting forth, among other things, projected receipts, disbursements, liquidity and net cash flow for the period described therein prepared by management of the Debtors, in form and level of detail substantially consistent with the Initial Approved Budget.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "\u201c Carve Out \u201d has the meaning specified in the Interim DIP Order or the Final DIP Order, as applicable.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "\u201c Carve Out Reserve \u201d has the meaning specified in the Interim DIP Order or the Final DIP Order, as applicable.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "\u201c Cash Collateral \u201d has the meaning specified in the Interim DIP Order or the Final DIP Order, as applicable.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "\u201c Chapter 11 Plan \u201d means a joint chapter 11 plan of the Debtors, as may be amended, supplemented, or modified from time to time, including all exhibits and schedules thereto.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "\u201c Claim \u201d has the meaning ascribed to it in section 101(5) of the Bankruptcy Code.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "\u201c Collateral \u201d means all of the \u201cCollateral\u201d, \u201cDIP Collateral\u201d or words of similar intent as defined in the Interim DIP Order (and, when applicable, the Final DIP Order) or the Collateral Documents and all of the other property and assets that are or are required under the terms of the Orders and Collateral Documents to be subject to Liens in favor of the Collateral Agent for the benefit of the Secured Parties.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "\u201c Collateral Documents \u201d means, collectively, the Security Agreement, the Pledge Agreement, the Segregated DIP Account Control Agreement, the Orders, security agreements, pledge agreements or other similar agreements delivered to the Administrative Agent or the Collateral Agent and the Lenders pursuant to \u200e Section 6.12 or \u200e 6.16, and each of the other agreements, instruments or documents that creates or purports to create a Lien in favor of the Collateral Agent for the benefit of the Secured Parties.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "\u201c Compliance Certificate \u201d means a certificate substantially in the form of Exhibit D or such other form as may be agreed between the Borrower and the Administrative Agent (at the direction of the Required Lenders). 9 \u201c Confirmation Order \u201d means the confirmation order with respect to the Chapter 11 Plan entered by the Bankruptcy Court, including all exhibits and schedules thereto.",
+     "tags": [
+      "group",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "\u201c Credit Bid \u201d means any credit bid by any Lender in respect of the Obligations, pursuant to section 363(k) of the Bankruptcy Code or otherwise.",
+     "tags": [
+      "sale",
+      "distress"
+     ]
+    },
+    {
+     "s": "\u201c Default \u201d means any event or condition that constitutes an Event of Default or that, with the giving of any notice, the passage of time, or both, would be an Event of Default.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "\u201c Default Rate \u201d means an interest rate equal to (after as well as before judgment), ( a ) with respect to any overdue principal, the applicable interest rate plus 2.00% per annum and ( b ) with respect to any other overdue amount, including overdue interest, the interest rate applicable to Base Rate Loans that are Term Loans plus 2.00% per annum, in each case, to the fullest extent permitted by applicable Laws.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "\u201c Default Right \u201d has the meaning assigned to that term in, and shall be interpreted in accordance with, 12 C.F.R. \u00a7\u00a7 252.81, 47.2 or 382.1, as applicable.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "\u201c Delayed Draw Term Loan Commitment \u201d means, as to each Term Lender, its obligation to make Delayed Draw Term Loans to the Borrower pursuant to \u200e Section 2.01(a) in an aggregate principal amount not to exceed the amount set forth opposite such Term Lender\u2019s name on Schedule 2.01 under the caption \u201cDelayed Draw Term Loan Commitment\u201d or opposite such caption in the Assignment and Assumption pursuant to which such Term Lender becomes a party hereto, as applicable, as such amount may be adjusted from time to time in accordance with this Agreement.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "\u201c DIP Facility \u201d has the meaning specified in the preliminary statements to this Agreement.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "\u201c DIP Liens \u201d has the meaning specified in the preliminary statements to this Agreement.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "\u201c DIP Superpriority Claim \u201d has the meaning specified in the Interim DIP Order or the Final DIP Order, as applicable.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "\u201c ECL \u201d has the meaning given to such term in the RSA.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "\u201c Event of Default \u201d has the meaning specified in \u200e Section 8.01.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "\u201c Final Borrowing Date \u201d means the date on which all the conditions precedent set forth in Section 4.03 shall be satisfied or waived; provided that such date shall be no later than five (5) Business Days after the Milestone set forth in Section 6.20(d) is satisfied, as may be extended with the consent of the Required Lenders.",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "\u201c Final DIP Order \u201d means the final order of the Bankruptcy Court that is in form and substance satisfactory to the Required Lenders (and as the same may be amended, supplemented, or modified from time to time after entry thereof with the consent of the Required Lenders (with an email from counsel being sufficient) which may be withheld in their sole discretion).",
+     "tags": [
+      "dip",
+      "group",
+      "distress"
+     ]
+    },
+    {
+     "s": "\u201c Final Term Loan Commitment \u201d means, as to each Term Lender, its obligation to make Final Term Loans to the Borrower pursuant to \u200e Section 2.01(a) in an aggregate principal amount not to exceed the amount set forth opposite such Term Lender\u2019s name on Schedule 2.01 under the caption \u201cFinal Term Loan Commitment\u201d or opposite such caption in the Assignment and Assumption pursuant to which such Term Lender becomes a party hereto, as applicable, as such amount may be adjusted from time to time in accordance with this Agreement.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "\u201c First Day Orders \u201d means an order entered by the Bankruptcy Court approving the relief requested in the First Day Pleadings (as defined in the RSA).",
+     "tags": [
+      "support",
+      "distress"
+     ]
+    },
+    {
+     "s": "\u201c Funded Reserve \u201d has the meaning specified in the Interim DIP Order or the Final DIP Order, as applicable.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "\u201c Initial Approved Budget \u201d means the initial Budget for the 13-week period commencing on the Closing Date, in form and substance acceptable to the Required Lenders, a copy of which is attached as Exhibit J.",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "\u201c Interim Term Loan Commitment \u201d means, as to each Term Lender, its obligation to make Interim Term Loans to the Borrower pursuant to \u200e Section 2.01(a) in an aggregate principal amount not to exceed the amount set forth opposite such Term Lender\u2019s name on Schedule 2.01 under the caption \u201cInterim Term Loan Commitment\u201d or opposite such caption in the Assignment and Assumption pursuant to which such Term Lender becomes a party hereto, as applicable, as such amount may be adjusted from time to time in accordance with this Agreement.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "\u201c Maturity Date \u201d means the earliest to occur of (i) the Scheduled Maturity Date, (ii) the Plan Effective Date, (iii) the consummation of a sale or other disposition of all or substantially all assets of the Debtors, taken as a whole, under section 363 of the Bankruptcy Code, (iv) the date the Bankruptcy Court orders the conversion of the bankruptcy case of any of the Debtors to a Chapter 7 liquidation or the dismissal of the bankruptcy case of any Debtor and (v) the date of acceleration or termination of the DIP Facility in accordance with the terms hereof .",
+     "tags": [
+      "dip",
+      "sale",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "\u201c New Interests \u201d has the meaning given to such term in the Chapter 11 Plan.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "\u201c New Preferred Interests \u201d has the meaning given to such term in the Chapter 11 Plan.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "\u201c Orders \u201d means individually or collectively, as the context may require, the Interim DIP Order and the Final DIP Order.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "\u201c Plan Effective Date \u201d has the meaning given to the term \u201cEffective Date\u201d in the Chapter 11 Plan.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "\u201c Previously Unencumbered Property \u201d means all property of the Debtors, whether existing on the Petition Date or thereafter acquired, that is not subject to (i) valid, perfected, and non-avoidable liens in existence immediately prior to the Petition Date or (ii) valid and non-avoidable liens perfected after the Petition Date to the extent permitted by section 546(b) of the Bankruptcy Code.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The initial Pro Rata Share of each Lender is set forth opposite the name of such Lender on Schedule \u200e 2.01 or in the Assignment and Assumption pursuant to which such Lender became a party hereto, as applicable.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "\u201c Required Lenders \u201d means, as of any date of determination, Lenders having more than 50% of the sum of the ( a ) Total Outstandings and ( b ) aggregate unused Commitments; provided that the unused Commitments of, and the portion of the Total Outstandings held or deemed held by, any Defaulting Lender shall in each case be excluded for purposes of making a determination of Required Lenders.",
+     "tags": [
+      "group",
+      "distress"
+     ]
+    },
+    {
+     "s": "\u201c Restructuring Transaction Steps \u201d has the meaning given to such term in the Chapter 11 Plan.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "\u201c Reuters \u201d has the meaning specified in the definition of \u201cDollar Equivalent.\u201d \u201c RSA \u201d shall mean that certain Restructuring Support Agreement, dated as of October 12, 2026, by and among the Borrower, the other Debtors, certain lenders holding Prepetition Debt party thereto from time to time and the other parties party thereto from time to time, as the same may be amended, restated, supplemented or otherwise modified from time to time in accordance with the terms thereof.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "\u201c Uniform Commercial Code \u201d or \u201c UCC \u201d means the Uniform Commercial Code as the same may from time to time be in effect in the State of New York or the Uniform Commercial Code (or similar code or statute) of another jurisdiction, to the extent it may be required to apply to any item or items of Collateral.",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "During the existence of an Event of Default, at the election of the Administrative Agent or the Required Lenders, no Loan denominated in Dollars may be requested as, converted to or continued as Term Benchmark Loans.",
+     "tags": [
+      "group",
+      "distress"
+     ]
+    },
+    {
+     "s": "Each prepayment of outstanding Term Loans pursuant to this \u200e Section 2.05(a) shall be applied to the applicable Tranche of Term Loans and to the principal repayment installments thereof as determined by the Administrative Agent (at the direction of the Required Lenders); and provided that each such prepayment shall be paid to the Appropriate Lenders on a pro rata basis. 42 (ii) [Reserved].",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "(iii) Notwithstanding anything to the contrary contained in this Agreement, any such notice of prepayment pursuant to \u200e Section 2.05(a)(i) may state that it is conditioned upon the occurrence or non-occurrence of any event specified therein (including the effectiveness of other credit facilities), in which case such notice may be revoked by the Borrower (by written notice to the Administrative Agent on or prior to the specified effective date) if such condition is not satisfied.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "(vi) Each prepayment of Term Loans pursuant to this Section 2.05(b) shall be applied to the applicable Tranche of Term Loans and to the principal repayment installments thereof as determined by the Administrative Agent (at the direction of the Required Lenders), and shall be paid to the Term Lenders of that Tranche ratably in accordance with their respective Pro Rata Share, together with accrued and unpaid interest thereon, which shall be paid in cash in connection with such prepayment.",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "All commitment fees accrued until the effective date of any termination of the Aggregate Commitments and unpaid, shall be paid on the effective date of such termination.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Unless (i) the outstanding Interim Term Loans and outstanding Final Term Loans are equitized into New Interests and (ii) the outstanding Delayed Draw Term Loans are equitized into New Preferred Interests, in each case, in accordance with the ECL and Chapter 11 Plan, the Borrower shall repay each outstanding Term Loan in cash on the Maturity Date. 44 Section 2.08 Interest .",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "(b) The Borrower shall pay interest on all overdue Obligations hereunder, which shall include all Obligations following an acceleration pursuant to \u200e Section 8.02 (including an automatic acceleration) at a fluctuating interest rate per annum at all times equal to the Default Rate to the fullest extent permitted by applicable Laws.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "(a) If at any time prior to the Plan Effective Date, the RSA is terminated pursuant to Sections 12.01(d) or 12.02(b) thereof, the Borrower shall immediately become obligated to pay to the Administrative Agent, for the ratable account of each Lender, a fee in cash equal to 2.00% of the total aggregate outstanding Loans (including (i) all paid in kind interest added to the outstanding principal amount of the Loans in accordance with Section 2.08 and (ii) any accrued interest that has not yet been paid in kind) at the time such fee is paid (the \u201c DIP Exit Fee \u201d).",
+     "tags": [
+      "dip",
+      "support",
+      "plan"
+     ]
+    },
+    {
+     "s": "The DIP Orders are effective to create, in favor of the Collateral Agent, for the benefit of the Secured Parties, legal, valid, binding and enforceable perfected security interests in the Collateral (except to the extent limited under non-U.S. law) without the necessity of the execution of mortgages, security agreements, pledge agreements, financing statements or other agreements or documents.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "(a) Notwithstanding anything to the contrary contained in this Agreement, if any Lender becomes a Defaulting Lender, then, until such time as that Lender is no longer a Defaulting Lender, to the extent permitted by applicable Law: (i) That Defaulting Lender\u2019s right to approve or disapprove any amendment, waiver or consent with respect to this Agreement shall be restricted as set forth in \u200e Section 10.01.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Any payments, prepayments or other amounts paid or payable to a Defaulting Lender that are applied (or held) to pay amounts owed by a Defaulting Lender pursuant to this \u200e Section 2.15(a)(ii) shall be deemed paid to and redirected by that Defaulting Lender, and each Lender irrevocably consents hereto.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "(iii) That Defaulting Lender shall not earn or be entitled to receive any fee pursuant to Section 2.09(a) or any other provision of any Loan Document for any period during which that Lender is a Defaulting Lender (and the Borrower shall not be required to pay any such fee that otherwise would have been required to have been paid to that Defaulting Lender). 49 ARTICLE III TAXES, INCREASED COSTS PROTECTION AND ILLEGALITY Section 3.01 Taxes .",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Borrower hereby agrees to pay all reasonable costs and expenses incurred by any Lender as a result of a request by the Borrower under this \u200e Section 3.01(f).",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Notwithstanding anything to the contrary in Section 10.01, such amendment shall become effective without any further action or consent of any other party to this Agreement so long as the Administrative Agent shall not have received, within five Business Days of the date notice of such alternate rate of interest is provided to the Lenders, a written notice from the Required Lenders stating that such Required Lenders object to such amendment.",
+     "tags": [
+      "fight",
+      "group"
+     ]
+    },
+    {
+     "s": "Upon written demand of any Lender (with a copy to the Administrative Agent) from time to time, setting forth in reasonable detail the basis for calculating such compensation, the Borrower shall promptly compensate such Lender for and hold such Lender harmless from any loss, cost or expense actually incurred by it as a result of: (a) any continuation, conversion, payment or prepayment of any Loan (other than a Base Rate Loan) on a day other than the last day of the Interest Period for such Loan (whether voluntary, mandatory, automatic, by reason of acceleration, or otherwise);",
+     "tags": [
+      "cause"
+     ]
+    }
+   ]
+  }
+ ]
+}

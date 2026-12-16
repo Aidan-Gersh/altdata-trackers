@@ -1,0 +1,36 @@
+{
+ "date": "2026-04-23",
+ "items": [
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1108109/000119312526171305/d31708d8k.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108109/000119312526171305/d31708dex991.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "This notice does not constitute or form part of any offer or invitation to purchase or sell, or any solicitation of any offer to sell or purchase, the Notes or any other securities in the United States or any other jurisdiction, and neither this notice nor any part of it, nor the fact of its release, shall form the basis of, or be relied on or in connection with, any contract therefor.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "This announcement does not constitute an offer to buy or the solicitation of an offer to sell any securities in any jurisdiction or in any circumstances in which such offer or solicitation is unlawful.",
+     "tags": [
+      "vote"
+     ]
+    }
+   ]
+  }
+ ]
+}

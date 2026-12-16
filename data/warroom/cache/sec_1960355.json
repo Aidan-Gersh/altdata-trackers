@@ -1,0 +1,264 @@
+{
+ "events": [
+  {
+   "date": "2026-11-23",
+   "what": "Past financials can't be relied on (8-K item 4.02)",
+   "weight": 4,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1960355/000110465926130752/tm2630408d1_8k.htm"
+  },
+  {
+   "date": "2026-11-17",
+   "what": "Late quarterly report (NT 10-Q)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1960355/000110465926128618/tm2624524d2_nt10q.htm"
+  },
+  {
+   "date": "2026-11-12",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1960355/000110465926126235/tm2629654d1_8k.htm"
+  },
+  {
+   "date": "2026-08-25",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1960355/000110465926100914/tm2623989d2_8k.htm"
+  },
+  {
+   "date": "2026-08-17",
+   "what": "Late quarterly report (NT 10-Q)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1960355/000110465926097946/tm2621375d2_nt10q.htm"
+  },
+  {
+   "date": "2026-08-06",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1960355/000110465926091438/tm2622300d1_8k.htm"
+  },
+  {
+   "date": "2026-06-30",
+   "what": "Late quarterly report (NT 10-Q)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1960355/000110465926079216/tm2619257d2_nt10q.htm"
+  },
+  {
+   "date": "2026-05-20",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1960355/000110465926064568/tm2615237d1_8k.htm"
+  }
+ ],
+ "profile": {
+  "name": "Exyn Technologies, Inc.",
+  "sic": "Services-Prepackaged Software",
+  "tickers": [
+   "EXYN",
+   "EXYNW"
+  ],
+  "exchanges": [
+   "Nasdaq",
+   "Nasdaq"
+  ],
+  "state": "DE",
+  "fiscal_year_end": "1231"
+ },
+ "periodic": {
+  "form": "10-Q",
+  "filed": "2026-11-23",
+  "accession": "0001104659-26-131113",
+  "doc": "exyn-20260930x10q.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1960355/000110465926131113/exyn-20260930x10q.htm",
+  "period": "2026-09-30"
+ },
+ "totals": {
+  "interest": 433244,
+  "interest_end": "2026-09-30",
+  "cfo": -15085073,
+  "cfo_end": "2026-09-30",
+  "net_income": -13332298,
+  "net_income_end": "2026-09-30",
+  "cash": 2159526,
+  "cash_end": "2026-09-30",
+  "debt": 1401994,
+  "debt_end": "2026-09-30",
+  "liabilities": 6008781,
+  "liabilities_end": "2026-09-30",
+  "assets": 6980757,
+  "assets_end": "2026-09-30",
+  "equity": 971976,
+  "equity_end": "2026-09-30",
+  "shares": 7953957,
+  "fcf": -15085073
+ },
+ "tranches": [
+  {
+   "tranche": "NeoLync Holdings, Ltd, Term Loan",
+   "member": "exyn:NeolyncHoldingsLtdTermLoanMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "face_issued": 1500000.0,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Maximcash Solutions LLC, Term Loan",
+   "member": "exyn:MaximcashSolutionsLlcTermLoanMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "face_issued": 600000.0,
+   "rate": 38.5,
+   "eff_rate": 0.385,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Loan And Security Agreement",
+   "member": "exyn:LoanAndSecurityAgreementMember",
+   "amount": NaN,
+   "amount_concept": "DebtInstrumentCarryingAmount",
+   "maturity": "",
+   "face_issued": 3500000.0,
+   "eff_rate": 0.0861,
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "Loan And Security Agreement, Term A",
+   "member": "exyn:LoanAndSecurityAgreementTermMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "face_issued": 3500000.0,
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "Loan And Security Agreement, Term B",
+   "member": "exyn:LoanAndSecurityAgreementTermBMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "face_issued": 1500000.0,
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "Standby Letters of Credit",
+   "member": "us-gaap:StandbyLettersOfCreditMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "capacity": 3500000.0,
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "NeoLync Holdings, Ltd, Convertible Promissory Note",
+   "member": "exyn:NeolyncHoldingsLtdConvertiblePromissoryNoteMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "face_issued": 1500000.0,
+   "rate": 12.0,
+   "seniority": "Convertible",
+   "rank": 5
+  },
+  {
+   "tranche": "NCH Ventures LLC Convertible Promissory Note",
+   "member": "exyn:NchVenturesLlcConvertiblePromissoryNoteMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "face_issued": 750000.0,
+   "rate": 8.0,
+   "unamortized": 750000.0,
+   "seniority": "Convertible",
+   "rank": 5
+  },
+  {
+   "tranche": "Evergreen Capital Management, LLC, Convertible Promissory Note",
+   "member": "exyn:EvergreenCapitalManagementLlcConvertiblePromissoryNoteMember",
+   "amount": NaN,
+   "amount_concept": "ConvertibleDebt",
+   "maturity": "",
+   "face_issued": 1200000.0,
+   "rate": 10.0,
+   "seniority": "Convertible",
+   "rank": 5
+  }
+ ],
+ "bs_date": "2026-09-30",
+ "diag": {
+  "InterestExpenseDebt | DebtInstrumentAxis": 11,
+  "DebtInstrumentFaceAmount | DebtInstrumentAxis": 10,
+  "GainsLossesOnExtinguishmentOfDebtBeforeWriteOffOfDeferredDebtIssuanceCost | (no axis)": 5,
+  "DebtInstrumentInterestRateStatedPercentage | DebtInstrumentAxis": 5,
+  "NotesPayableCurrent | (no axis)": 4,
+  "StockIssuedDuringPeriodValueConversionOfConvertibleSecurities | DebtInstrumentAxis": 4,
+  "NotesPayableCurrent | RestatementAxis": 4,
+  "AmortizationOfDebtDiscount | (no axis)": 4,
+  "StockholdersEquityNoteStockSplitConversionRatio1 | (no axis)": 3,
+  "AmortizationOfDebtDiscountPremium | (no axis)": 3,
+  "StockIssuedDuringPeriodSharesConversionOfConvertibleSecurities | DebtInstrumentAxis": 3,
+  "GainsLossesOnExtinguishmentOfDebtBeforeWriteOffOfDeferredDebtIssuanceCost | RestatementAxis": 3,
+  "DebtInstrumentInterestRateEffectivePercentage | DebtInstrumentAxis": 3,
+  "StockIssuedDuringPeriodValueConversionOfConvertibleSecurities | FinancialInstrumentAxis + StatementEquityComponentsAxis": 2,
+  "StockIssuedDuringPeriodValueConversionOfConvertibleSecurities | DebtInstrumentAxis + StatementEquityComponentsAxis": 2,
+  "ProceedsFromNotesPayable | (no axis)": 2,
+  "ProceedsFromNotesPayable | DebtInstrumentAxis": 2,
+  "LongTermNotesPayable | RestatementAxis": 2,
+  "AmortizationOfDebtDiscountPremium | RestatementAxis": 2,
+  "DebtInstrumentCarryingAmount | DebtInstrumentAxis": 2,
+  "NotesPayableCurrent | DebtInstrumentAxis": 2,
+  "AmortizationOfDebtDiscountPremium | DebtInstrumentAxis": 2,
+  "GainsLossesOnExtinguishmentOfDebt | DebtInstrumentAxis": 2,
+  "DebtConversionConvertedInstrumentSharesIssued1 | DebtInstrumentAxis": 2,
+  "RepaymentsOfConvertibleDebt | DebtInstrumentAxis": 2,
+  "DebtSettlementExpense | (no axis)": 1,
+  "StockIssuedDuringPeriodSharesConversionOfConvertibleSecurities | FinancialInstrumentAxis + StatementEquityComponentsAxis": 1,
+  "StockIssuedDuringPeriodValueConversionOfConvertibleSecurities | FinancialInstrumentAxis": 1,
+  "StockIssuedDuringPeriodSharesConversionOfConvertibleSecurities | DebtInstrumentAxis + StatementEquityComponentsAxis": 1,
+  "StockPaymentsMadeForSettlementOfDebt | (no axis)": 1,
+  "RepaymentsOfNotesPayable | (no axis)": 1,
+  "DebtConversionConvertedInstrumentWarrantsAmount | (no axis)": 1,
+  "DebtConversionConvertedInstrumentCommonStockAmount | (no axis)": 1,
+  "DebtInstrumentInitialRecognitionAmount | DebtInstrumentAxis": 1,
+  "ExtinguishmentOfDebtAmount | DebtInstrumentAxis": 1,
+  "DebtInstrumentValuationCap | DebtInstrumentAxis": 1,
+  "DebtInstrumentChangeOfControlCashRepaymentMultiple | DebtInstrumentAxis": 1,
+  "DebtInstrumentFaceAmount | ClassOfWarrantOrRightAxis + DebtInstrumentAxis": 1,
+  "DebtInstrumentInterestRateEffectivePercentage | DebtInstrumentAxis + RangeAxis": 1,
+  "DebtInstrumentConvertibleNumberOfEquityInstruments | DebtInstrumentAxis": 1,
+  "LineOfCreditFacilityMaximumBorrowingCapacity | CreditFacilityAxis": 1,
+  "DebtInstrumentConvertibleConversionPercentageOnPublicEvent | DebtInstrumentAxis": 1,
+  "DebtConversionAccruedInterestAmount | DebtInstrumentAxis": 1,
+  "DebtInstrumentPrincipalOutstandingAmount | DebtInstrumentAxis": 1,
+  "DebtInstrumentPrepaidInterest | DebtInstrumentAxis": 1,
+  "RepaymentsOfLongTermDebt | DebtInstrumentAxis": 1,
+  "ProceedsFromConvertibleDebt | DebtInstrumentAxis": 1,
+  "DebtInstrumentConversionConversionPriceAsPercentageOfIpoPrice | DebtInstrumentAxis + RangeAxis": 1,
+  "DebtInstrumentConversionValuationCapAmount | DebtInstrumentAxis": 1,
+  "DebtInstrumentConversionChangeOfControlCashSettlementMultiple | DebtInstrumentAxis": 1,
+  "ResidualProceedsAllocatedToDebtInstrument | DebtInstrumentAxis": 1,
+  "DebtInstrumentUnamortizedDiscount | DebtInstrumentAxis": 1,
+  "DebtConversionConvertedInstrumentAmount1 | DebtInstrumentAxis": 1,
+  "DebtInstrumentOriginalIssueDiscountRate | DebtInstrumentAxis": 1,
+  "ProceedsFromIssuanceOfDebtWarrantsAndEquity | DebtInstrumentAxis": 1,
+  "DebtInstrumentAggregateInstallmentAmount | DebtInstrumentAxis": 1,
+  "DebtSettlementExpense | DebtInstrumentAxis": 1,
+  "ConvertibleDebt | DebtInstrumentAxis": 1
+ },
+ "captable_source": "XBRL tags",
+ "parser": 5
+}

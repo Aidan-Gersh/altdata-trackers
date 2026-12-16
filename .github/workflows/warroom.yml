@@ -1,0 +1,79 @@
+# RESTRUCTURING WAR ROOM (+ docket reader, docket.py, + claims trading watch, claims_watch.py): builds a case file for every big live restructuring (cap table, bond
+# prices, ratings, docket timeline, advisors, newsletter coverage, interview brief).
+# Runs on GitHub's free computers (no Claude credits) and feeds the Monday 14:00 digest email.
+# Runs every weekday after the credit trackers (12:50 UTC) so the case files stay live.
+# You never need to edit this file; the knobs are in warroom.yaml.
+name: Restructuring war room
+
+on:
+  schedule:
+    - cron: "40 13 * * 1-5"   # weekdays 13:40 UTC = 8:40 AM Michigan time (Mondays: before the digest)
+  workflow_dispatch:           # "Run workflow" button on the Actions tab
+  push:                        # test run when Claude changes the war room on a claude/ branch
+    branches: ["claude/**"]
+    paths:
+      - "warroom.py"
+      - "warroom.yaml"
+      - "docket.py"
+      - ".github/workflows/warroom.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: warroom-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Build the war room
+        env:
+          ALTDATA_CONTACT: ${{ secrets.ALTDATA_CONTACT }}
+        run: python warroom.py
+
+      # Docket reader: who is fighting whom in each case (court filings, DIP terms, plan votes).
+      # If it fails, the war room above is still saved.
+      - name: Read the court dockets
+        continue-on-error: true
+        env:
+          ALTDATA_CONTACT: ${{ secrets.ALTDATA_CONTACT }}
+          COURTLISTENER_TOKEN: ${{ secrets.COURTLISTENER_TOKEN }}
+        run: python docket.py
+
+      # Claims trading watch: who is buying bankruptcy claims (Rule 3001(e) transfer notices).
+      # If it fails, everything above is still saved.
+      - name: Watch claims trading
+        continue-on-error: true
+        timeout-minutes: 16
+        env:
+          ALTDATA_CONTACT: ${{ secrets.ALTDATA_CONTACT }}
+          COURTLISTENER_TOKEN: ${{ secrets.COURTLISTENER_TOKEN }}
+        run: |
+          python examples/test_claims.py > /dev/null
+          python claims_watch.py $([ "${{ github.event_name }}" = push ] && echo --debug)
+
+      - name: Save the results into the repo
+        if: always()
+        run: |
+          git config user.name "altdata-watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/warroom data/docket data/claims 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "War room $(date -u +%Y-%m-%d)"
+            git pull --rebase
+            git push
+          fi

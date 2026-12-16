@@ -1,0 +1,27 @@
+ticker,store,query,app_id,name,developer,genre_id,genre
+PODD,apple,Omnipod 5,1528575090,Omnipod 5 App,Insulet Corporation,6020,Medical
+PODD,play,Omnipod 5,com.insulet.myblue.pdm,Omnipod 5,Insulet Corporation,,Medical
+TNDM,apple,t:slim mobile app,1455916023,Tandem t:slim Mobile App,"Tandem Diabetes Care, Inc.",6020,Medical
+TNDM,play,t:slim mobile,com.tandemdiabetes.tconnect,Tandem t:slim® mobile app,"Tandem Diabetes Care, Inc.",,Health & Fitness
+ABNB,apple,Airbnb,401626263,Airbnb,"Airbnb, Inc.",6003,Travel
+ABNB,play,Airbnb,com.airbnb.android,Airbnb,Airbnb,,Travel & Local
+EXPE,apple,Vrbo Vacation Rentals,427916203,"Expedia: Hotels, Flights, Cars","Expedia, Inc.",6003,Travel
+EXPE,play,Vrbo Vacation Rentals,com.expedia.bookings,"Expedia: Hotels, Flights, Cars",Expedia,,Travel & Local
+EXPE,apple,"Expedia: Hotels, Flights & Car",427916203,"Expedia: Hotels, Flights, Cars","Expedia, Inc.",6003,Travel
+EXPE,play,Expedia,com.expedia.bookings,"Expedia: Hotels, Flights, Cars",Expedia,,Travel & Local
+BKNG,apple,Booking.com: Hotels & Travel,367003839,Booking.com: Hotels & Travel,Booking.com B.V.,6003,Travel
+BKNG,play,Booking.com,com.booking,Booking.com: Hotels & Travel,Booking.com Hotels & Vacation Rentals,,Travel & Local
+BROS,apple,Dutch Bros,1529179884,Dutch Bros,"Dutch Bros., llc",6023,Food & Drink
+BROS,play,Dutch Bros,com.dutchbros.loyalty,Dutch Bros,Dutch Bros Coffee,,Food & Drink
+SBUX,apple,Starbucks,331177714,Starbucks,Starbucks Coffee Company,6023,Food & Drink
+SBUX,play,Starbucks,com.starbucks.mobilecard,Starbucks,Starbucks Coffee Company,,Food & Drink
+MTCH,apple,Tinder Dating App,547702041,Tinder Dating App: Date & Chat,Tinder LLC,6012,Lifestyle
+MTCH,play,Tinder,com.tinder,Tinder: Match & Meet Singles,Tinder LLC,,Dating
+MTCH,apple,Hinge Dating App,595287172,Hinge Dating App: Match & Date,"Hinge, Inc.",6012,Lifestyle
+MTCH,play,Hinge,co.hinge.app,Hinge Dating App: Date & Chat,"Hinge, Inc.",,Dating
+BMBL,apple,Bumble Dating App,930441707,Bumble Dating App: Meet & Date,Bumble Holding Limited,6012,Lifestyle
+BMBL,play,Bumble,com.bumble.app,Bumble Dating App: Meet & Date,Bumble Holding Limited,,Dating
+CPRT,apple,Copart,414275302,Copart - Online Auto Auctions,"Copart, Inc",6000,Business
+CPRT,play,Copart,com.copart.membermobile,Copart - Online Auto Auctions,Copart,,Shopping
+BOOT,apple,Boot Barn,6443680217,Boot Barn,Boot Barn Inc,6024,Shopping
+BOOT,play,Boot Barn,com.bootbarn.app,Boot Barn,Boot Barn,,Shopping

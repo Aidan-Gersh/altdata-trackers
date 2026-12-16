@@ -1,0 +1,61 @@
+{
+ "date": "2026-02-18",
+ "items": [
+  "2.02",
+  "7.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1108109/000119312526057162/cyh-20260218.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108109/000119312526057162/cyh-ex99_1.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "Net income attributable to Community Health Systems, Inc. stockholders for the three months ended December 31, 2025, increased when compared to the net loss for the same period in 2024, primarily due to a net gain on the sale of businesses in the 2025 period versus a net loss on the sale of businesses in the 2024 period, partially offset by the factors that contributed to a decrease in Adjusted EBITDA as noted below.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "The decrease in Adjusted EBITDA for the three months ended December 31, 2025, compared to the same period in 2024, is primarily attributable to lower volumes and lower net benefit from supplemental reimbursement programs, partially offset by increased reimbursement rates.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Net income attributable to Community Health Systems, Inc. stockholders for the year ended December 31, 2025, increased when compared to the net loss for the same period in 2024, primarily due to a net gain on the sale of businesses in the 2025 period versus a net loss on the sale of businesses in the 2024 period and an increased gain from early extinguishment of debt, partially offset by the factors that contributed to a decrease in Adjusted EBITDA as noted below.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "The decrease in Adjusted EBITDA for the year ended December 31, 2025, compared to the same period in 2024, is primarily attributable to lower acuity and higher medical specialist fees, partially offset by increased non-patient revenue, resulting primarily from the receipt during the three months ended September 30, 2025 of $28 million for the settlement of a legal matter, favorable changes in payor mix, increased reimbursement rates and a higher net benefit from supplemental reimbursement programs.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Additional cash consideration may be received by the Company in one or more future periods contingent upon collections of certain accounts receivable during the 90-day period following the closing effective date.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "As of February 18, 2026, the Company\u2019s subsidiaries own or lease 65 affiliated hospitals with more than 9,000 beds and operate more than 900 sites of care, including physician practices, urgent care centers, freestanding emergency departments, occupational medicine clinics, imaging centers, cancer centers and ambulatory surgery centers.",
+     "tags": [
+      "plan"
+     ]
+    }
+   ]
+  }
+ ]
+}

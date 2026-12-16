@@ -1,0 +1,74 @@
+# Weekly government contracts (USAspending.gov) and patents (USPTO) for every company you follow.
+# Free on GitHub's computers, no Claude credits. You never need to edit this file; to change
+# WHO is covered or the names searched, edit watchlist.yaml or contracts_patents.yaml.
+name: Contracts and patents
+
+on:
+  schedule:
+    - cron: "45 12 * * 1"    # every Monday 12:45 UTC = 7:45 AM Michigan time (before the 14:00 digest)
+  workflow_dispatch:
+    inputs:
+      tickers:
+        description: "Optional: check these tickers once (comma-separated, e.g. PLTR,KTOS). Blank = the watchlist."
+        required: false
+        default: ""
+  push:                       # test run when Claude changes this tool on a claude/ branch
+    branches: ["claude/**"]
+    paths:
+      - "contracts_patents_watch.py"
+      - "contracts_patents.yaml"
+      - "altdata/contracts.py"
+      - ".github/workflows/contracts_patents.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contracts-patents-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Offline self-test
+        run: python examples/test_contracts_patents.py > /dev/null
+
+      - name: Check contracts and patents
+        env:
+          ALTDATA_CONTACT: ${{ secrets.ALTDATA_CONTACT }}
+          USPTO_API_KEY: ${{ secrets.USPTO_API_KEY }}     # optional, free; patents are skipped without it
+        run: |
+          if [ -n "${{ github.event.inputs.tickers }}" ]; then
+            python contracts_patents_watch.py --only "${{ github.event.inputs.tickers }}" --out data/contracts_patents/one_off
+          else
+            python contracts_patents_watch.py
+          fi
+          if [ "${{ github.event_name }}" = "push" ]; then
+            # test run: also try names that definitely have federal contracts
+            PATENT_DEBUG=1 python contracts_patents_watch.py --only PLTR,KTOS --out data/contracts_patents/one_off
+          fi
+
+      - name: Save the results into the repo
+        if: always()
+        run: |
+          git config user.name "altdata-watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/contracts_patents
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "Contracts and patents $(date -u +%Y-%m-%d)"
+            git pull --rebase
+            git push
+          fi

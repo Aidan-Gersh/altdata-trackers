@@ -1,0 +1,45 @@
+# Settings for the distress contagion map (contagion.py). Plain English; edit freely.
+#
+# The map takes companies your credit trackers say are in trouble (war room, SEC distress
+# language, LME events, distressed bonds, rating downgrades) and asks SEC full-text search
+# which OTHER public companies name them in their 10-K / 10-Q as a customer, tenant,
+# borrower, supplier or competitor. Those are the second-order winners and losers.
+
+# How many distressed names to check per run (each one costs ~3 SEC searches + up to
+# docs_per_name document downloads). 35 x 12 fits easily in GitHub's free time limit.
+max_names: 35
+docs_per_name: 12
+# Only look at filings from the last N days (the latest 10-K + 10-Qs).
+lookback_days: 400
+# Skip SEC-distress names smaller than this (micro-caps rarely show up in anyone's 10-K).
+min_public_float: 50000000
+# At most this many names from the distressed-bond list (lowest prices first).
+max_bond_names: 12
+
+# Always check these, whatever the trackers say (name as it appears in filings).
+# Example:  - {name: "Spirit Airlines", stage: ch11}
+extra: []
+
+# Better search phrases for names that are ambiguous or spelled oddly in filings.
+# Key = the name as the trackers write it (lower case is fine), value = the phrase(s) to search.
+phrases:
+  childrens place: ["Children's Place"]
+  cable one: ["Cable One"]
+  community health systems: ["Community Health Systems", "CHS/Community Health"]
+  optimum communications: ["Optimum Communications", "Altice USA"]
+  apollo-backed brightspeed: ["Brightspeed"]
+  americas carmart: ["America's Car-Mart", "Car-Mart"]
+  iheartcommunications: ["iHeartMedia", "iHeartCommunications"]
+  xerox: ["Xerox"]
+  livewire group: ["LiveWire Group", "LiveWire EV"]
+  hertz: ["Hertz Global", "Hertz Corporation"]
+
+# Names never to check (too generic, or not really distressed).
+ignore:
+  - major broadband provider
+  - discovery communications llc
+  - time warner inc new
+  - viacom inc new
+  - warnermedia hldgs
+  - crh public ltd
+  - chicago

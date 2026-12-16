@@ -1,0 +1,36 @@
+name,ticker,cik,stage,stage_label,weight,size,sources,detail,phrases,duplicate,run_date
+Brightspeed,,,ch11,Chapter 11,3.0,2500000000.0,war room,"war room case, Chapter 11",Brightspeed,False,2026-12-16
+Apollo-Backed Brightspeed,,,ch11,Chapter 11,3.0,2500000000.0,war room,"war room case, Chapter 11",,True,2026-12-16
+Getty Images Holdings,GETYQ,1898496.0,ch11,Chapter 11,3.0,1938131000.0,war room,"war room case, Chapter 11",Getty Images,False,2026-12-16
+Childrens Place,PLCEQ,1041859.0,ch11,Chapter 11,3.0,881279000.0,war room,"war room case, Chapter 11",Children's Place,False,2026-12-16
+Karyopharm Therapeutics,KPTIQ,1503802.0,ch11,Chapter 11,3.0,441485000.0,war room,"war room case, Chapter 11",Karyopharm Therapeutics,False,2026-12-16
+LiveWire Group,LVWR,1898795.0,ch11,Chapter 11,3.0,109357000.0,"distress watch, war room","war room case, Chapter 11","LiveWire Group, LiveWire EV",False,2026-12-16
+Sangamo Therapeutics,SGMOQ,1001233.0,ch11,Chapter 11,3.0,78920000.0,war room,"war room case, Chapter 11",Sangamo Therapeutics,False,2026-12-16
+Innventure,INVVQ,2001557.0,ch11,Chapter 11,3.0,74442000.0,war room,"war room case, Chapter 11",Innventure,False,2026-12-16
+Pyxus International,PYYX,939930.0,rsa,RSA signed (Ch 11 likely),2.8,1869505000.0,war room,"war room case, RSA signed (Ch 11 likely)",Pyxus International,False,2026-12-16
+Vivid Seats,SEAT,1856031.0,rsa,RSA signed (Ch 11 likely),2.8,689106000.0,"distress watch, war room","war room case, RSA signed (Ch 11 likely)",Vivid Seats,False,2026-12-16
+Community Health Systems,CYH,1108109.0,lme,LME / distressed exchange,2.5,13045000000.0,"distress watch, war room","war room case, LME / distressed exchange","Community Health Systems, CHS/Community Health",False,2026-12-16
+Dream Finders Homes,DFH,1825088.0,lme,LME / distressed exchange,2.5,2518291000.0,"distress watch, war room","war room case, LME / distressed exchange",Dream Finders Homes,False,2026-12-16
+JELD-WEN Holding,JELD,1674335.0,lme,LME / distressed exchange,2.5,2109993000.0,"distress watch, war room","war room case, LME / distressed exchange",Jeld-wen,False,2026-12-16
+Xerox,XRX,1770450.0,bonds,Bonds trade at distressed prices,2.0,9095000000.0,"bond prices, war room",bonds as low as 4 cents (Caa3/CCC-),Xerox,False,2026-12-16
+Cable One,CABO,1632127.0,bonds,Bonds trade at distressed prices,2.0,4794432000.0,"bond prices, distress watch, war room",bonds as low as 15 cents (C/CC),Cable One,False,2026-12-16
+Embarq,,,bonds,Bonds trade at distressed prices,2.0,0.0,bond prices,bonds as low as 1 cents (Ca/CCC-),Embarq,False,2026-12-16
+Cornerstone Building Brands,,,bonds,Bonds trade at distressed prices,2.0,0.0,bond prices,bonds as low as 2 cents (Ca/CCC-),Cornerstone Building Brands,False,2026-12-16
+Realtruck Group,,,bonds,Bonds trade at distressed prices,2.0,0.0,bond prices,bonds as low as 3 cents (C/CCC-),Realtruck,False,2026-12-16
+Accendra Health,ACCH,75252.0,bonds,Bonds trade at distressed prices,2.0,0.0,bond prices,bonds as low as 3 cents (Caa2/B-),Accendra Health,False,2026-12-16
+Graftech Global Enterprises,,,bonds,Bonds trade at distressed prices,2.0,0.0,bond prices,bonds as low as 7 cents (Caa3/CCC),Graftech Global Enterprises,False,2026-12-16
+Qwest,CTGG,68622.0,bonds,Bonds trade at distressed prices,2.0,0.0,bond prices,bonds as low as 7 cents (Caa1/B),Qwest,False,2026-12-16
+Hertz,HTZ,1657853.0,bonds,Bonds trade at distressed prices,2.0,0.0,bond prices,bonds as low as 10 cents (B3/CCC+),"Hertz Global, Hertz Corporation",False,2026-12-16
+Mercer International,MERCQ,1333274.0,bonds,Bonds trade at distressed prices,2.0,0.0,bond prices,bonds as low as 15 cents (NR/D),Mercer International,False,2026-12-16
+Optimum Communications,OPTU,1702780.0,stressed,Stressed (warning signs),1.6,31495101000.0,war room,"war room case, Stressed (warning signs)","Optimum Communications, Altice USA",False,2026-12-16
+INNOVATE,VATE,1006837.0,stressed,Stressed (warning signs),1.6,1216300000.0,war room,"war room case, Stressed (warning signs)",,False,2026-12-16
+PennantPark Floating Rate Capital Ltd.,PFLT,1504619.0,distress,SEC distress warnings,1.6,790600000.0,distress watch,SEC signs: going_concern,Pennantpark Floating Rate Capital,False,2026-12-16
+New Fortress Energy Inc.,NFE,1749723.0,distress,SEC distress warnings,1.6,557500000.0,distress watch,SEC signs: going_concern,New Fortress Energy,False,2026-12-16
+Brand Engagement Network Inc.,BNAI,1838163.0,distress,SEC distress warnings,1.6,298460000.0,distress watch,"SEC signs: forbearance, late_filing, delisting_notice",Brand Engagement Network,False,2026-12-16
+Mediaco Holding,MDIA,1784254.0,stressed,Stressed (warning signs),1.6,249088000.0,war room,"war room case, Stressed (warning signs)",Mediaco,False,2026-12-16
+FARADAY FUTURE INTELLIGENT ELECTRIC INC.,FFAI,1805521.0,distress,SEC distress warnings,1.6,223500520.0,distress watch,"SEC signs: going_concern, delisting_notice",Faraday Future Intelligent Electric,False,2026-12-16
+"Liminatus Pharma, Inc.",LIMN,1971387.0,distress,SEC distress warnings,1.6,221000000.0,distress watch,"SEC signs: late_filing, going_concern",Liminatus Pharma,False,2026-12-16
+KINGSWAY Corp,KWY,1072627.0,distress,SEC distress warnings,1.6,217756671.0,distress watch,SEC signs: covenant_waiver,Kingsway,False,2026-12-16
+ONE Nuclear Energy Inc.,ONEN,1846416.0,distress,SEC distress warnings,1.6,200050400.0,distress watch,SEC signs: going_concern,One Nuclear Energy,False,2026-12-16
+COMTECH TELECOMMUNICATIONS CORP /DE/,CMTL,23197.0,distress,SEC distress warnings,1.6,162900000.0,distress watch,SEC signs: covenant_waiver,Comtech Telecommunications,False,2026-12-16
+"SmartRent, Inc.",SMRT,1837014.0,distress,SEC distress warnings,1.6,116100000.0,distress watch,SEC signs: covenant_waiver,Smartrent,False,2026-12-16

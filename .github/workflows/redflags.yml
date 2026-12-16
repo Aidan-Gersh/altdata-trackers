@@ -1,0 +1,75 @@
+# Weekly short-idea red-flag scan (see redflags.py).
+# Every Monday, GitHub runs redflags.py on a free computer and saves the shortlist to
+# data/redflags/LATEST.md. Uses no Claude credits. You never need to edit this file;
+# to change WHAT it looks for, edit redflags.yaml.
+name: Weekly short red flags
+
+on:
+  schedule:
+    - cron: "0 13 * * 1"     # every Monday 13:00 UTC = 8:00 AM Michigan time (before the 14:00 digest email)
+  workflow_dispatch:          # "Run workflow" button on the Actions tab
+    inputs:
+      days:
+        description: "How many days back to search for events (blank = 8). Try 30 for a first run."
+        required: false
+        default: ""
+  push:                       # also runs when Claude pushes changes to this tool on a test branch
+    branches: ["claude/**"]
+    paths: ["redflags.py", "redflags.yaml", ".github/workflows/redflags.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: redflags
+  cancel-in-progress: false
+
+jobs:
+  redflags:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Scan for short-idea red flags
+        env:
+          ALTDATA_CONTACT: ${{ secrets.ALTDATA_CONTACT }}
+          DAYS: ${{ github.event.inputs.days }}
+        run: |
+          if [ -n "$DAYS" ]; then
+            python redflags.py --days "$DAYS"
+          else
+            python redflags.py
+          fi
+
+      - name: Show the report in the log
+        if: always()
+        run: cat data/redflags/LATEST.md || true
+
+      - name: Keep a copy of the report on the run page
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: redflags-report
+          path: data/redflags/
+
+      - name: Save the new data into the repo
+        if: always()
+        run: |
+          git config user.name "altdata-watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/redflags
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "Weekly red-flag scan $(date -u +%Y-%m-%d)"
+            git pull --rebase    # in case another watcher pushed in the meantime
+            git push
+          fi

@@ -1,0 +1,12 @@
+requests>=2.31
+pandas>=2.0
+beautifulsoup4>=4.12
+pytrends>=4.9          # Google Trends (unofficial, sometimes rate-limited)
+google-play-scraper>=1.2   # Google Play app data (optional)
+pyyaml>=6.0
+yfinance>=0.2.50       # Yahoo Finance prices for the pitch idea screen (free)
+lxml>=5.0              # reads HTML tables (OpenInsider)
+pypdf>=4.0              # reads SEC comment letters, which are PDFs (free)
+matplotlib>=3.8        # charts for the paper fund's performance page (fund.py)
+duckdb>=1.1              # reads the free earnings call transcript file (earnings call lie detector)
+vaderSentiment>=3.3     # tone score of worker posts (employee mood tracker, mood_watch.py)

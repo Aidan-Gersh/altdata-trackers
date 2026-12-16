@@ -1,0 +1,1397 @@
+{
+ "date": "2026-10-13",
+ "items": [
+  "1.01",
+  "7.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "CURRENT REPORT",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1898496/000121390026108700/ea0308343-8k_getty.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-10.1",
+   "desc": "RESTRUCTURING SUPPORT AGREEMENT, DATED AS OF OCTOBER 12, 2026, BY AND AMONG THE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026108700/ea030834301ex10-1.htm",
+   "cleansing": true,
+   "sentences": [
+    {
+     "s": "EX-10.1 2 ea030834301ex10-1.htm RESTRUCTURING SUPPORT AGREEMENT, DATED AS OF OCTOBER 12, 2026, BY AND AMONG THE COMPANY PARTIES AND THE CONSENTING STAKEHOLDERS (INCLUDING THE RESTRUCTURING TERM SHEET, THE FINANCING TERM SHEET, THE EQUITY COMMITMENT LETTER, THE EXIT TERM SHEET Exhibit 10.1 Execution Version THIS RESTRUCTURING SUPPORT AGREEMENT IS NOT AN OFFER OR ACCEPTANCE WITH RESPECT TO ANY SECURITIES OR A SOLICITATION OF ACCEPTANCES OF A CHAPTER 11 PLAN WITHIN THE MEANING OF SECTION 1125 OF THE BANKRUPTCY CODE.",
+     "tags": [
+      "support",
+      "vote",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "ANY SUCH OFFER OR SOLICITATION WILL COMPLY WITH ALL APPLICABLE SECURITIES LAWS AND/OR PROVISIONS OF THE BANKRUPTCY CODE.",
+     "tags": [
+      "vote",
+      "distress"
+     ]
+    },
+    {
+     "s": "NOTHING CONTAINED IN THIS RESTRUCTURING SUPPORT AGREEMENT SHALL BE AN ADMISSION OF FACT OR LIABILITY OR, UNTIL THE OCCURRENCE OF THE AGREEMENT EFFECTIVE DATE ON THE TERMS DESCRIBED HEREIN, DEEMED BINDING ON ANY OF THE PARTIES HERETO.",
+     "tags": [
+      "support",
+      "plan"
+     ]
+    },
+    {
+     "s": "THIS RESTRUCTURING SUPPORT AGREEMENT IS THE PRODUCT OF SETTLEMENT DISCUSSIONS AMONG THE PARTIES HERETO.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "ACCORDINGLY, THIS RESTRUCTURING SUPPORT AGREEMENT IS PROTECTED BY RULE 408 OF THE FEDERAL RULES OF EVIDENCE AND ANY OTHER APPLICABLE STATUTES OR DOCTRINES PROTECTING THE USE OR DISCLOSURE OF CONFIDENTIAL SETTLEMENT DISCUSSIONS.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "THIS RESTRUCTURING SUPPORT AGREEMENT DOES NOT PURPORT TO SUMMARIZE ALL OF THE TERMS, CONDITIONS, REPRESENTATIONS, WARRANTIES, AND OTHER PROVISIONS WITH RESPECT TO THE TRANSACTIONS DESCRIBED HEREIN, WHICH TRANSACTIONS WILL BE SUBJECT TO THE COMPLETION OF DEFINITIVE DOCUMENTS INCORPORATING THE TERMS SET FORTH HEREIN AND THE CLOSING OF ANY TRANSACTION SHALL BE SUBJECT TO THE TERMS AND CONDITIONS SET FORTH IN SUCH DEFINITIVE DOCUMENTS AND THE APPROVAL RIGHTS OF THE PARTIES SET FORTH HEREIN AND IN SUCH DEFINITIVE DOCUMENTS, IN EACH CASE, SUBJECT TO THE TERMS HEREOF.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "RESTRUCTURING SUPPORT AGREEMENT This RESTRUCTURING SUPPORT AGREEMENT (including all exhibits, annexes, and schedules hereto in accordance with Section 14.02, this \"Agreement\") is made and entered into as of October 12, 2026 (the \"Execution Date\"), by and among the following parties (each of the following described in sub-clauses (i) through (v) of this preamble, collectively, the \"Parties\"):1 (i).",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "RECITALS WHEREAS, the Company Parties and the Consenting Stakeholders have in good faith and at arm's length negotiated or been apprised of certain restructuring and recapitalization transactions with respect to the Company Parties' capital structure on the terms set forth in this Agreement and as specified in the term sheet attached as Exhibit A hereto (the \"Restructuring Term Sheet\" and, such transactions as described in this Agreement and the Restructuring Term Sheet, the \"Restructuring Transactions\");",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "\"Affiliate\" has the meaning set forth in section 101(2) of the Bankruptcy Code as if such entity was a debtor in a case under the Bankruptcy Code.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "\"Agents\" means the Credit Agreement Agent, the DIP Agent, or any other administrative agent, collateral agent, or similar Entity under the Credit Agreement or Indentures, as applicable, that may exist from time to time, including, in each case, any successors thereto.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "\"Agreement Effective Date\" means the date on which all of the conditions set forth in Section 2 have been satisfied or waived by the appropriate Party or Parties in accordance with this Agreement.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "\"Agreement Effective Period\" means, with respect to a Party, the period from the Agreement Effective Date to the Termination Date applicable to that Party.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "\"Approved Budget\" has the meaning set forth in the DIP Term Sheet.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "\"Bankruptcy Code\" has the meaning set forth in the recitals to this Agreement.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "\"Bankruptcy Court\" has the meaning set forth in the recitals to this Agreement.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "\"Chapter 11 Cases\" has the meaning set forth in the recitals to this Agreement.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "\"Claim\" has the meaning ascribed to it in section 101(5) of the Bankruptcy Code.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "\"Confirmation Order\" means the confirmation order with respect to the Plan entered by the Bankruptcy Court, including all exhibits and schedules thereto.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "\"Consenting Creditors\" has the meaning set forth in the preamble of this Agreement.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "\"Consenting RCF Lender Fees and Expenses\" means the reasonable and documented fees and expenses of the Consenting RCF Lender Advisors, in each case as properly incurred and invoiced before, on, or after the Agreement Effective Date and in accordance with the applicable fee letters or fee arrangements between the Consenting RCF Lender Advisors and the Company Parties, if any.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "\"Consenting Stakeholders\" has the meaning set forth in the preamble of this Agreement.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "\"Consenting Unsecured Noteholder Advisors\" means (i) Akin Gump Strauss Hauer & Feld LLP as counsel to the Unsecured Noteholders Ad Hoc Committee;",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "(ii) Perella Weinberg Partners LP as investment banker to the Unsecured Noteholders Ad Hoc Committee; and (iii) one local counsel to the Unsecured Noteholders Ad Hoc Committee.",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "\"Debtors\" means, collectively, (a) the Company Parties and (b) if applicable, any of their Affiliates or subsidiaries that commence Chapter 11 Cases in consultation with the Required Consenting Stakeholders.",
+     "tags": [
+      "support",
+      "distress"
+     ]
+    },
+    {
+     "s": "\"DIP Agent\" has the meaning set forth in the DIP Term Sheet.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "\"DIP Claims\" means any Claim on account of, related to, or in connection with the DIP Facility (including, for the avoidance of doubt, all amounts borrowed by the Debtors under the DIP Facility, and all fees, expenses and other amounts owed by the Debtors under or relating to the DIP Documents).",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "\"DIP Credit Agreement\" has the meaning set forth in the DIP Term Sheet.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "\"DIP Documents\" means (a) the DIP Term Sheet;",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "(c) the DIP Credit Agreement; and (d) the related ancillary documents.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "\"DIP Exit Fee\" has the meaning set forth in the DIP Term Sheet.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "\"DIP Facility\" has the meaning set forth in the DIP Term Sheet.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "\"DIP Lenders\" means any Entity providing commitments and funding the loans incurred under the DIP Facility, including the Consenting Shareholders that provide such commitments and fund such loans.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "\"DIP Orders\" means the Interim DIP Order and the Final DIP Order.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "\"DIP Term Sheet\" means the term sheet setting forth the terms and conditions of the DIP Facility, attached hereto as Exhibit B.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "\"Disclosure Statement\" means the disclosure statement with respect to the Plan, that is prepared and distributed to holders of Company Claims/Interests entitled to vote on the Plan in accordance with, among other things, sections 1125, 1126(b), and 1145 of the Bankruptcy Code, Rule 3018 of the Federal Rules of Bankruptcy Procedure, and other applicable Law, and all exhibits, schedules, supplements, modifications, and amendments thereto.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "\"Disclosure Statement Order\" means the order of the Bankruptcy Court approving the Disclosure Statement as a disclosure statement meeting the applicable requirements of the 8 Bankruptcy Code and, to the extent necessary, approving the related Solicitation Materials, which order may be the Confirmation Order.",
+     "tags": [
+      "vote",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "\"Entity\" shall have the meaning set forth in section 101(15) of the Bankruptcy Code.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "\"Equitization Commitment\" has the meaning set forth in the ECL.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "\"Final DIP Order\" means the order entered by the Bankruptcy Court approving the DIP Facility and the consensual use of cash collateral on a final basis.",
+     "tags": [
+      "dip",
+      "distress"
+     ]
+    },
+    {
+     "s": "\"First Day Pleadings\" means the first-day pleadings that the Company Parties determine are necessary or desirable to file with the Bankruptcy Court in connection with the Chapter 11 Cases.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "\"Governance Documents\" means the new organizational documents, shareholders' agreement, registration rights agreement, and all other governance documents of New Getty 9 Images and the other Reorganized Company Parties, the terms of which shall be determined by the Consenting Shareholders.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "\"Injunction\" has the meaning set forth in the Restructuring Term Sheet.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "\"Interim DIP Order\" means the order entered by the Bankruptcy Court approving the DIP Facility and the consensual use of cash collateral on an interim basis.",
+     "tags": [
+      "dip",
+      "distress"
+     ]
+    },
+    {
+     "s": "\"Law\" means any federal, state, local, or foreign law (including common law), statute, code, ordinance, rule, regulation, order, ruling, or judgment, in each case, that is validly adopted, promulgated, issued, or entered by a governmental authority of competent jurisdiction (including the Bankruptcy Court).",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "\"Lien\" has the meaning set forth in section 101(37) of the Bankruptcy Code.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "\"MIP\" means the management incentive plan described in the Restructuring Term Sheet, reserving up to 10% of the New Interests, the terms of which shall be determined by the New Board after the Restructuring Effective Date.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "\"New Credit Agreement\" means that certain credit agreement, dated as of the Restructuring Effective Date, that sets forth the terms and conditions of the New Term Loans and the New RCF in accordance with the Exit Term Sheet.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "\"New EUR Term Loans\" means the senior secured term loans denominated in Euros to be incurred by the applicable Reorganized Company Parties on the Restructuring Effective Date pursuant to the New Credit Agreement.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "\"New Getty Images\" means the parent of the Reorganized Debtors on and after the Restructuring Effective Date, which may be a new entity or the reorganized Holdings.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "\"New Notes\" means new senior secured notes to be issued by the applicable Reorganized Company Parties on the Restructuring Effective Date pursuant to the New Notes Indenture.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "\"New Notes Indenture\" means that certain Indenture, dated as of the Restructuring Effective Date, that sets forth the terms and conditions of the New Notes in accordance with the Exit Term Sheet.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "\"New RCF\" means an amended and restated senior secured revolving credit facility with an aggregate commitment of $150,000,000.00 to be incurred by the applicable Reorganized Company Parties on the Restructuring Effective Date pursuant to the New Credit Agreement.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "\"New USD Term Loans\" means the senior secured term loans denominated in United States dollars to be incurred by the applicable Reorganized Company Parties on the Restructuring Effective Date pursuant to the New Credit Agreement in accordance with the Exit Term Sheet, solely to the extent that holders of USD Term Loans do not consent to receive New Notes under the Plan.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "\"Outside Date\" means the date that is 150 days from the Agreement Effective Date.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "\"Petition Date\" means the date on which the first Debtor files a voluntary petition with the Bankruptcy Court to commence its Chapter 11 Case.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "\"Plan\" means the joint chapter 11 plan of the Debtors, as may be amended, supplemented, or modified from time to time in accordance with its terms (and the consent rights set forth herein), including all exhibits and schedules thereto.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "\"Plan Supplement\" means the compilation of documents and/or forms of documents, agreements, schedules, and exhibits to the Plan that will be filed by the Debtors with the Bankruptcy Court, and all schedules, exhibits, ballots, solicitation procedures, and other documents and instruments related thereto, as may be amended, supplemented, or modified from time to time in accordance with their terms (and the consent rights set forth herein).",
+     "tags": [
+      "vote",
+      "distress"
+     ]
+    },
+    {
+     "s": "\"RCF Lender Consent Right\" means the right of the Required Consenting RCF Lenders to consent to or approve: (a) the Plan, the Disclosure Statement, the Disclosure Statement Order, the Confirmation Order, the DIP Documents, and the New RCF Documents, in each case to the extent 12 not otherwise agreed to in accordance with the terms hereof, the DIP Term Sheet, and the Exit Term Sheet;",
+     "tags": [
+      "dip",
+      "plan"
+     ]
+    },
+    {
+     "s": "\"Reorganized Company Parties\" means, collectively, New Getty Images and the Reorganized Debtors.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "\"Reorganized Debtors\" means, other than Holdings, a Debtor, or any successor or assign thereto, by merger, consolidation, reorganization, or otherwise, in the form of a corporation, limited liability company, partnership, or other form, as the case may be, on and after the Restructuring Effective Date.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "\"Required Consenting Unsecured Noteholders\" means, as of the relevant date, Consenting Unsecured Noteholders (a) collectively holding more than 50% of the aggregate outstanding principal amount of the Unsecured Notes that are held by the Consenting Unsecured Noteholders and (b) constituting a majority in number of the members of the Unsecured Noteholders Ad Hoc Committee; provided that any Unsecured Notes Claims held by any Consenting Shareholder or any of its Affiliates shall be disregarded for purposes of this definition.",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "\"Restructuring Effective Date\" means the effective date of the Plan as set forth therein.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "\"Section 510(b) Claim\" means any Claim against the Debtors subject to subordination under section 510(b) of the Bankruptcy Code, including any Warrant Claim.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "\"Solicitation\" means the solicitation of votes on the Plan pursuant to sections 1125 and 1126 of the Bankruptcy Code.",
+     "tags": [
+      "vote",
+      "distress"
+     ]
+    },
+    {
+     "s": "\"Solicitation Commencement Date\" means the date on which Solicitation is commenced.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "\"Solicitation Materials\" means all documents, forms, and other materials provided in connection with the Solicitation (other than the Disclosure Statement).",
+     "tags": [
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "\"Third-Party Release\" has the meaning set forth in the Restructuring Term Sheet.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "\"Unsecured Noteholder Consent Right\" means the right of the Required Consenting Unsecured Noteholders to consent to or approve of (a) the Plan, the Disclosure Statement, the Disclosure Statement Order, and the Confirmation Order;",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "(b) any other Definitive Document (or any amendment, modification, or supplement thereto), in each case solely to the extent that such Definitive Document adversely affects the treatment or economic recovery of the Consenting Unsecured Noteholders on account of their Unsecured Notes Claims;",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "(c) any other Definitive Document (or any amendment, modification, or supplement thereto), in each case solely to the extent that such Definitive Document materially and adversely affects (i) the rights of, or the consents or waivers proposed to be granted to or received by, the Consenting Unsecured Noteholders or their Affiliates pursuant to this Agreement or any Definitive Document (including the Plan and the Confirmation Order);",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "\"Unsecured Noteholders Ad Hoc Committee\" means that certain ad hoc committee of holders of Unsecured Notes represented by Akin Gump Strauss Hauer & Feld LLP and Perella Weinberg Partners LP.",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "\"Unsecured Notes Recovery\" means cash in an aggregate amount equal to $170,212,922.50.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "\"Voting Deadline\" means the date on which Solicitation concludes.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "In accordance with section 510(b) of the Bankruptcy Code, Warrant Claims shall have the same priority as Holdings Equity Interests.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "(b) capitalized terms defined only in the plural or singular form shall nonetheless have their defined meanings when used in the opposite form;",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "This Agreement shall become effective and binding upon each of the Parties at 12:00 a.m., prevailing Eastern Time, on the Agreement Effective Date, which is the date on which all of the following conditions have been satisfied or waived in accordance with this Agreement: (a) each of the Company Parties shall have executed and delivered signature pages of this Agreement to counsel to each of the other Parties;",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "(d) the Company Parties shall have paid all outstanding Consenting Creditor Fees and Expenses for which an invoice has been received by the Company Parties at least two (2) Business Days prior to the Agreement Effective Date; and (e) counsel to the Company Parties shall have given notice to counsel to the Consenting Stakeholders in the manner set forth in Section 14.10 hereof (by email or otherwise) that the other conditions to the Agreement Effective Date set forth in this Section 2 have occurred.",
+     "tags": [
+      "support",
+      "plan"
+     ]
+    },
+    {
+     "s": "(b) the Disclosure Statement; 18 (c) the Disclosure Statement Order (including all exhibits and attachments thereto) and the Solicitation Materials;",
+     "tags": [
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "(f) the Plan Supplement documents (including, without limitation, any schedule of executory contracts and unexpired leases to be assumed, assumed and assigned, or rejected);",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "(m) the Governance Documents; and (n) any order, or amendment or modification of any order, entered by the Bankruptcy Court, and all other documents, motions, pleadings, briefs, applications, orders, agreements, supplements, and other filings by the Debtors, including any summaries or term sheets in respect thereof, that are related to the Restructuring Transactions or any of the foregoing; provided that any monthly or quarterly operating reports, retention applications, fee applications, fee statements, or declarations in support thereof shall not constitute Definitive Documents. 3.02.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Commitments of the Consenting Stakeholders. 4.01.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "General Commitments, Forbearances, and Waivers.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "(v) use commercially reasonable efforts to recall any Loaned Notes as soon as reasonably practicable following the Agreement Effective Date; provided that upon such recall of Loaned Notes, the associated Loaned Note Claim held by the recalling Consenting Stakeholders shall become Company Claims/Interests bound by this Agreement;",
+     "tags": [
+      "support",
+      "plan"
+     ]
+    },
+    {
+     "s": "(vi) with respect to the Consenting Unsecured Noteholders, the Consenting Secured Lenders, and the Consenting RCF Lenders, not to object to, impede, or interfere with any settlement between the Company Parties and any holder of Warrant Claims if such settlement does not (A) adversely affect the treatment or economic recovery of the Consenting Unsecured Noteholders on account of their Unsecured Notes Claims or (B) reduce, dilute, impair, or otherwise adversely affect the treatment of, or the recovery on account of, the Secured Funded Debt Claims or the Revolving Loan Claims;",
+     "tags": [
+      "fight",
+      "plan"
+     ]
+    },
+    {
+     "s": "(iii) file any motion, pleading, or other document with the Bankruptcy Court or any other court (including any modifications or amendments thereof) that is not materially consistent with this Agreement or the Plan;",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "(v) object to any First Day Pleadings and \"second day\" pleadings consistent with this Agreement, including the applicable consent rights contained herein, filed by the Debtors in furtherance of the Restructuring Transactions, including any motion seeking approval of the DIP Facility on the terms set forth in the DIP Documents;",
+     "tags": [
+      "dip",
+      "fight"
+     ]
+    },
+    {
+     "s": "Commitments with Respect to Chapter 11 Cases.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "(iv) support all of the Debtor Release, the Third-Party Release, the Exculpation, and the Injunction provisions provided for in the Plan, substantially consistent with those set forth in the Restructuring Term Sheet;",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Additional Provisions Regarding the Consenting Stakeholders' Commitments. 5.01.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "(b) impair or waive the rights of any Consenting Stakeholder to assert or raise any objection permitted under this Agreement in connection with the Restructuring Transactions;",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "(c) prevent any Consenting Stakeholder from enforcing this Agreement or any Definitive Document, or contesting whether any matter, fact, or thing is a breach of, or is inconsistent with, this Agreement or any Definitive Document;",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "(d) limit the rights of a Consenting Stakeholder to appear and be heard in the Chapter 11 Cases, including appearing as a party in interest in any matter to be adjudicated in order to be heard concerning any matter arising in the Chapter 11 Cases, so long as the exercise of any such right is not inconsistent with such Consenting Stakeholder's obligations hereunder;",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "(j) limit the ability of any Consenting Stakeholder to defend against, or to assert any right, claim, or defense with respect to, any Cause of Action threatened or commenced against it or any of its Related Parties by any Entity (including any Company Party, special committee, official committee, or any other party in interest), or subject to Section 4.01(b) hereof, to take any customary action to preserve, perfect, or defend the validity, existence, or priority of its Company Claims/Interests or any Lien securing the same;",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "The Plan shall provide that the Trademark Option Agreement shall be assumed by the applicable Debtor pursuant to section 365 of the Bankruptcy Code, effective as of the Restructuring Effective Date, without any amendment, modification, or supplement thereto (it being agreed that the Trademark Option Agreement shall be assumed on an \"as is\" basis) and, upon such assumption, shall remain in full force and effect in accordance with its terms and shall continue to bind the applicable Reorganized Company Parties.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "(b) support and take all steps reasonably necessary and desirable to effect the Debtor Release, the Third-Party Release, the Exculpation, and the Injunction provisions provided in the Plan, which shall be substantially consistent with the Restructuring Term Sheet;",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "(c) to the extent any legal or structural impediment arises that would prevent, hinder, or delay the consummation of the Restructuring Transactions contemplated herein, take all steps reasonably necessary and desirable (as determined in consultation with the Required Consenting Stakeholders) to address any such impediment;",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "(e) negotiate in good faith and use commercially reasonable efforts to execute and deliver the Definitive Documents and any other required agreements to effectuate and consummate the Restructuring Transactions as contemplated by this Agreement, including obtaining any necessary Bankruptcy Court approval of the relief requested in any motions that constitute or relate to Definitive Documents and timely opposing any objections filed with respect to such motions that are inconsistent with this Agreement;",
+     "tags": [
+      "fight",
+      "distress"
+     ]
+    },
+    {
+     "s": "(i) use commercially reasonable efforts to obtain, and to cooperate with the Consenting Stakeholders in obtaining, all regulatory, antitrust, and third-party approvals necessary to consummate the Restructuring Transactions (including under the HSR Act and any applicable foreign investment or antitrust regime), with all filing fees and related costs borne by the Company Parties; provided that no Consenting Shareholder shall be required to divest any asset, agree to any restriction on its business or investments, or make any payment in connection therewith;",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "(j) deliver to the Consenting Stakeholder Advisors and Credit Agreement Agent all budgets, variance reports, and other financial reporting delivered under the DIP Documents;",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "(m) except as otherwise expressly set forth in this Agreement, operate their businesses and operations in the ordinary course in a manner that is consistent with this Agreement, and use commercially reasonable efforts to preserve intact the Company Parties' business organization and relationships with third parties (including, without limitation, suppliers, customers, and governmental and regulatory authorities and employees), except to the extent that any failure to maintain such Company Party's good standing arises solely from the filing of the Chapter 11 Cases;",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "(n) promptly inform the Consenting Stakeholders in writing (email being sufficient) as soon as reasonably practicable after becoming aware (and in any event within two (2) Business Days after becoming so aware) of: (i) any event or circumstance that has occurred that would permit any Party to terminate or that would result in the termination of, this Agreement;",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "(iii) the threat or commencement of any insolvency proceeding, material lawsuit, investigation, hearing, or enforcement action from or by any person or entity in respect of any Company Party; or (iv) a breach of this Agreement by any Party;",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "(o) to the extent applicable, oppose and, if necessary, timely file a formal objection to any motion filed with the Bankruptcy Court by a third party seeking the entry of an order: (i) terminating, annulling, or modifying the automatic stay (as set forth in Section 362 of the Bankruptcy Code) with regard to any material asset that, to the extent such relief is granted, would have a material adverse effect on or delay the consummation of the Restructuring Transactions;",
+     "tags": [
+      "fight",
+      "distress"
+     ]
+    },
+    {
+     "s": "(ii) directing the appointment of a trustee or examiner (with expanded powers beyond those set forth in sections 1106(a)(3) and (4) of the Bankruptcy Code);",
+     "tags": [
+      "fight",
+      "distress"
+     ]
+    },
+    {
+     "s": "(iii) converting the Chapter 11 Cases to cases under chapter 7 of the Bankruptcy Code;",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "(iv) dismissing the Chapter 11 Cases; or (v) providing relief that is materially inconsistent with this Agreement or that would reasonably be expected to frustrate, delay, or compromise the purpose of the Restructuring Transactions;",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "(p) to the extent applicable, oppose and, if necessary, timely file a formal objection to any motion filed with the Bankruptcy Court by a third party seeking the entry of an order modifying or terminating the Company Parties' exclusive right to file and/or solicit acceptances for a plan of reorganization, as applicable;",
+     "tags": [
+      "fight",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "(q) from the Agreement Effective Date through and including the Restructuring Effective Date, pay in full and in cash all Consenting Creditor Fees and Expenses within five (5) Business Days (or as soon as reasonably practicable thereafter) following the applicable Consenting Creditor Advisor's delivery of any invoice therefor and subject to any relevant engagement letters and/or fee arrangements, if any; provided that (i) the Consenting RCF Lender Fees and Expenses and the Consenting Secured Lender Fees and Expenses shall be paid in accordance with the DIP Documents;",
+     "tags": [
+      "dip",
+      "plan"
+     ]
+    },
+    {
+     "s": "(r) after the Restructuring Effective Date, pay (or cause the Reorganized Company Parties to pay) all accrued and unpaid Consenting Shareholder Fees and Expenses as of the Restructuring Effective Date in accordance with the ECL; provided that if the ECL is terminated, the Company Parties shall remain obligated to pay all obligations owing to the non-breaching Consenting Shareholders under the ECL in accordance with the ECL;",
+     "tags": [
+      "fight",
+      "plan"
+     ]
+    },
+    {
+     "s": "Except as set forth in Section 7, during the Agreement Effective Period, the Company Parties shall not directly or indirectly: (a) object to, delay, impede, or take any other action to interfere with acceptance, implementation, or consummation of the Restructuring Transactions;",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "(e) subject to Section 4.01(a)(vi) hereof, settle, compromise, or seek authority to settle or compromise any Claim or Cause of Action outside the ordinary course of business without the prior written consent of the Required Consenting Stakeholders, in each case not to be unreasonably withheld, conditioned, or delayed;",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "(h) subject to Section 5.02 hereof, assume, assume and assign, or reject any executory contract or unexpired lease without the prior written consent of the Consenting Shareholders, not to be unreasonably withheld, conditioned, or delayed; provided that assumption or amendment of employment agreements, indemnification agreements, or other employment-related agreements shall be governed by the \"Employment Obligations\" section in the Restructuring Term Sheet;",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "(j) commence any proceeding or other action that (i) challenges the amount, validity, allowance, character, enforceability, or priority of any Company Claims/Interests of any of the Consenting Stakeholders;",
+     "tags": [
+      "support",
+      "fight"
+     ]
+    },
+    {
+     "s": "(ii) seeks to disgorge or avoid any payment made to any of the Consenting Stakeholders; or (iii) challenges the validity, enforceability, or perfection of any lien or other encumbrance securing (or purporting to secure) any Company Claims/Interests of any of the Consenting Stakeholders, or support any person in connection with any of the acts described in the foregoing clauses (i), (ii), and (iii);",
+     "tags": [
+      "support",
+      "fight"
+     ]
+    },
+    {
+     "s": "(k) amend or change, or propose to amend or change, any of their respective existing organizational documents without the prior written consent of the Required Consenting Stakeholders;",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Nothing in this Agreement shall: (a) impair or waive the rights of a Company Party to assert or raise any objection permitted under this Agreement in connection with the Restructuring Transactions; or (b) prevent a Company Party from enforcing this Agreement or contesting whether any matter, fact, or thing is a breach of, or is inconsistent with, this Agreement. 31 7.04.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "In the event that, whether as a result of any Permitted Action or otherwise, any Company Party has determined to pursue any Alternative Restructuring Proposal or exercise its rights under Section 7.01, the Company Parties shall provide notice of such determination within twenty-four (24) hours after such determination to the counsel to Consenting Stakeholders (such notice, an \"Alternative Restructuring Notice\").",
+     "tags": [
+      "support",
+      "cause"
+     ]
+    },
+    {
+     "s": "Upon compliance with the requirements of Section 8, the transferor shall be deemed to relinquish its rights (and be released from its obligations) under this Agreement to the extent of the rights and obligations in respect of such transferred Company Claims/Interests without prejudice to the accrued rights of the transferor against any Party or the accrued rights of any other Party against the transferor with respect to any prior breach of any of the terms of this Agreement.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Any holder of Secured Funded Debt Claims, Revolving Loan Claims, or Unsecured Notes Claims may, at any time after the Agreement Effective Date, become a Party to this Agreement as a Consenting Creditor (an \"Additional Consenting Creditor\") by executing and delivering to counsel to the Company Parties a Joinder pursuant to which such Additional Consenting Creditor shall be bound by the terms of this Agreement as a Consenting Creditor, as applicable, and shall be deemed a Consenting Creditor for all purposes hereunder. 8.04.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Representations and Warranties of Consenting Stakeholders.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "(b) except as expressly provided in this Agreement, the Plan, and the Bankruptcy Code, if applicable, no consent or approval is required by any other person or entity in order for it to effectuate the Restructuring Transactions contemplated by, and perform its respective obligations under, this Agreement;",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "(c) any Company Party (i) publicly announces, or announces in writing, to any of the Consenting Stakeholders or other holders of Company Claims/Interests (including but not limited to Section 7) its intention not to support or pursue the Restructuring Transactions, (ii) delivers (or is required to deliver) an Alternative Restructuring Notice, or (iii) breaches any of the covenants, agreements, or obligations herein in respect of an Alternative Restructuring Notice or Alternative Restructuring Proposal;",
+     "tags": [
+      "support",
+      "fight"
+     ]
+    },
+    {
+     "s": "(g) any Company Party loses the exclusive right to file a chapter 11 plan or to solicit acceptance thereof pursuant to section 1121 of the Bankruptcy Code;",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "(i) any of the DIP Orders are reversed, stayed, dismissed, vacated, reconsidered, modified, or amended without the consent of the Required Consenting Secured Lenders, the Required Consenting RCF Lenders, and the Consenting Shareholders;",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "(j) the Bankruptcy Court enters any order authorizing the use of postpetition financing or cash or other collateral that is not in the form of the DIP Orders or otherwise acceptable to the Required Consenting Secured Lenders, the Required Consenting RCF Lenders, and the Consenting Shareholders;",
+     "tags": [
+      "dip",
+      "distress"
+     ]
+    },
+    {
+     "s": "(k) (i) the occurrence of any \"Event of Default\" under (and as defined in) the DIP Orders or the DIP Documents that has not been cured (if susceptible to cure) or waived in accordance with the applicable DIP Documents, (ii) the termination of the DIP Facility in accordance with its terms, or (iii) the Company Parties fail to provide adequate protection provided to existing creditors under the DIP Orders, in each case, subject to the applicable \"remedies notice period\" in the DIP Orders;",
+     "tags": [
+      "dip",
+      "distress"
+     ]
+    },
+    {
+     "s": "(l) without the prior written consent of the Required Consenting Secured Lenders, the Required Consenting RCF Lenders, and the Consenting Shareholders, a Company Party pays or grants adequate protection that is senior to or pari passu with the Secured Funded Debt Claims or the Revolving Loan Claims, as applicable, except pursuant to the professional fee \"carve out\" as set forth in the DIP Orders;",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "(o) the Bankruptcy Court enters an order denying confirmation of the Plan unless such an order is stayed, modified, vacated, or reversed within fifteen (15) Business Days after such terminating party delivers a written notice in accordance with Section 14.10;",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "(p) the Confirmation Order is (i) reversed, stayed, dismissed, vacated, or reconsidered or (ii) modified or amended by an order of the Bankruptcy Court or a court of competent jurisdiction in a manner that is inconsistent with this Agreement, in each case without the prior written consent of the Required Consenting Stakeholders, unless such an order is stayed, modified, vacated, or reversed within fifteen (15) Business Days after such terminating party delivers a written notice in accordance with Section 14.10;",
+     "tags": [
+      "support",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "(x) the entry of an order by the Bankruptcy Court rejecting or impairing the enforcement of Getty Investments L.L.C.'s rights under the Trademark Option Agreement; or (y) the Plan, the Disclosure Statement, or the Confirmation Order is filed or entered without the Debtor Release, the Third-Party Release, the Exculpation, or the Injunction contemplated by this Agreement. 12.02.",
+     "tags": [
+      "fight",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "This Agreement, and the obligations of all Parties hereunder, may be terminated by mutual written agreement among the Required Consenting Stakeholders and each Company Party. 12.05.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "This Agreement shall terminate automatically without any further required action or notice immediately after the Restructuring Effective Date. 12.06.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Nothing in this Agreement shall be construed as prohibiting a Company Party or any of the Consenting Stakeholders from contesting whether any such termination is in accordance with its terms or to seek enforcement of any rights under this Agreement that arose or existed before a Termination Date.",
+     "tags": [
+      "support",
+      "fight"
+     ]
+    },
+    {
+     "s": "No purported termination of this Agreement shall be effective under this Section 12.06 or otherwise if the Party seeking to terminate this Agreement is in material breach of this Agreement and the basis of the applicable termination event was the result of a breach or non-compliance by the Party seeking termination, except a termination pursuant to Section 12.02(a) or Section 12.02(d).",
+     "tags": [
+      "fight",
+      "cause"
+     ]
+    },
+    {
+     "s": "Notwithstanding any other provision in this Agreement, nothing permits any Party to terminate this Agreement as a result of its own breach of this Agreement or its own act, omission, or delay in violation of such Party's obligations under this Agreement.",
+     "tags": [
+      "fight",
+      "cause"
+     ]
+    },
+    {
+     "s": "If a proposed modification, amendment, waiver, or supplement has a material, disproportionate, and adverse effect (economic or non-economic) on any Consenting Stakeholder or any of the Company Claims/Interests held by a Consenting Stakeholder, in each case as compared to similarly situated Consenting Stakeholders in the same class, then the consent of each such affected Consenting Stakeholder shall also be required to effectuate such modification, amendment, waiver, or supplement.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Any modification of the definitions of \"Required Consenting RCF Lenders\", \"Required Consenting Secured Lenders\", \"Required Consenting Unsecured Noteholders\", and \"Required Consenting Stakeholders\" shall require the consent of (x) all Consenting RCF Lenders, all Consenting Secured Lenders, all Consenting Unsecured Noteholders, and all Consenting Stakeholders, respectively and (y) the Company Parties. 13.05.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "The waiver by any Party of a breach of any provision of this Agreement shall not operate or be construed as a further or continuing waiver of such breach or as a waiver of any other or subsequent breach.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Notwithstanding any other provision herein, this Agreement is not and shall not be deemed to be an offer with respect to any securities or solicitation of votes for the acceptance of a plan of reorganization for purposes of sections 1125 and 1126 of the Bankruptcy Code or otherwise.",
+     "tags": [
+      "vote",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Any such offer or solicitation will be made only in compliance with all applicable securities Laws, provisions of the Bankruptcy Code, and/or other applicable Law. 43 14.02.",
+     "tags": [
+      "vote",
+      "distress"
+     ]
+    },
+    {
+     "s": "Except as otherwise set forth herein, in the event of any inconsistency between this Restructuring Support Agreement (without reference to the exhibits, annexes, and schedules hereto) and the exhibits, annexes, and schedules hereto, the Restructuring Support Agreement (without reference to the exhibits, annexes, and schedules thereto) shall govern with respect to such provision; provided that in the event of any inconsistency between this Restructuring Support Agreement and the Restructuring Term Sheet, the Restructuring Term Sheet shall govern.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Notwithstanding the foregoing, (a) the DIP Term Sheet shall govern with respect to the DIP Facility, (b) the Exit Term Sheet shall govern with respect to the New Notes, the New Term Loans, and the New RCF, and (c) the ECL shall govern with respect to the New Equity Investment. 14.03.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "Subject to the other terms of this Agreement, the Parties hereby covenant and agree to execute and deliver such other instruments and perform such acts, in addition to the matters herein specified, as may be reasonably appropriate or necessary, or as may be required by order of the Bankruptcy Court, from time to time, to carry out the purposes and intent of this Agreement, including to effectuate the Restructuring Transactions, as applicable. 14.04.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "If the Chapter 11 Cases are commenced, each Party agrees that it shall bring any action or proceeding in respect of any claim or dispute arising out of or related to this Agreement, to the extent possible, in the Bankruptcy Court, and solely in connection with claims arising under this Agreement: (a) irrevocably submits to the exclusive jurisdiction of the Bankruptcy Court;",
+     "tags": [
+      "fight",
+      "distress"
+     ]
+    },
+    {
+     "s": "(b) waives any objection to laying venue in any such action or proceeding in the Bankruptcy Court; and (c) waives any objection that the Bankruptcy Court is an inconvenient forum or does not have jurisdiction over any Party. 14.06.",
+     "tags": [
+      "fight",
+      "distress"
+     ]
+    },
+    {
+     "s": "This Agreement is the product of negotiations among the Company Parties and the Consenting Stakeholders, and in the enforcement or interpretation hereof, is to be interpreted in a neutral manner, and any presumption with regard to interpretation for or against any Party by reason of that Party having drafted or caused to be drafted this Agreement, or any portion hereof, shall not be effective in regard to the interpretation hereof.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "The Company Parties and the Consenting Stakeholders were each represented by counsel during the negotiations and drafting of this Agreement and continue to be represented by counsel. 14.09.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "For the avoidance of doubt, (i) no Consenting RCF Lender shall be required to fund any portion of the New RCF in excess of its commitment as of the Agreement Effective Date, including, without limitation, if this Agreement is terminated with respect to a Consenting RCF Lender or if a Consenting RCF Lender otherwise fails to fund its portion of the New RCF and (ii) if this Agreement is terminated with respect to a Consenting RCF Lender prior to the Restructuring Effective Date, such Consenting RCF Lender shall not be required to fund any portion of the New RCF. 14.12.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "If the Chapter 11 Cases are commenced, each Party, to the extent enforceable, waives any right to assert that the exercise of termination rights under this Agreement is subject to the automatic stay provisions of the Bankruptcy Code, and expressly stipulates and consents hereunder to the prospective modification of the automatic stay provisions 46 of the Bankruptcy Code for purposes of exercising termination rights under this Agreement, to the extent the Bankruptcy Court determines that such relief is required. 14.14.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "It is understood and agreed by the Parties that money damages would be an insufficient remedy for any breach of this Agreement by any Party, and each non-breaching Party shall be entitled to specific performance and injunctive or other equitable relief (without the posting of any bond and without proof of actual damages) as a remedy of any such breach, including an order of the Bankruptcy Court or other court of competent jurisdiction requiring any Party to comply promptly with any of its obligations hereunder.",
+     "tags": [
+      "fight",
+      "distress"
+     ]
+    },
+    {
+     "s": "Nothing in this Section 14.15 shall limit, or be deemed to limit, the obligations of the Company Parties to pay the Consenting Stakeholder Fees and Expenses as set forth in this Agreement, the DIP Exit Fee as set forth in the DIP Documents, or any amounts due under the ECL. 14.16.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "No prior history, pattern, or practice of sharing confidences among or between any of the Consenting Stakeholders and/or the Company Parties shall in any way affect or negate this understanding and agreement.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "The Parties understand that the Consenting Stakeholders are engaged in a wide range of financial services and businesses, including the trading of public securities.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "IN WITNESS WHEREOF, the Parties have executed this Agreement on the day and year first above written. [Signature Page to Restructuring Support Agreement] Company Parties' Signature Page to the Restructuring Support Agreement GETTY IMAGES HOLDINGS, INC.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Notwithstanding anything to the contrary herein, no Milestone (including the Restructuring Effective Date Milestone) may be extended to a date later than the Termination Date (as defined in the DIP Term Sheet) without the prior written consent of the DIP Lenders in their sole discretion, and it shall be deemed reasonable for any Consenting Shareholder that is a DIP Lender to withhold its consent to any extension that would (x) extend any Milestone beyond such date or (y) require DIP Facility borrowings in excess of, or inconsistent with, the Approved Budget.",
+     "tags": [
+      "dip",
+      "plan"
+     ]
+    },
+    {
+     "s": "Exhibit A Restructuring Term Sheet Execution Version THIS RESTRUCTURING TERM SHEET IS NOT AN OFFER WITH RESPECT TO ANY SECURITIES OR A SOLICITATION OF ACCEPTANCES OF A CHAPTER 11 PLAN WITHIN THE MEANING OF SECTION 1125 OF THE BANKRUPTCY CODE.",
+     "tags": [
+      "vote",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "ANY SUCH OFFER OR SOLICITATION WILL COMPLY WITH ALL APPLICABLE SECURITIES LAWS AND/OR PROVISIONS OF THE BANKRUPTCY CODE.",
+     "tags": [
+      "vote",
+      "distress"
+     ]
+    },
+    {
+     "s": "NOTHING CONTAINED IN THIS RESTRUCTURING TERM SHEET SHALL BE AN ADMISSION OF FACT OR LIABILITY OR, UNTIL THE OCCURRENCE OF THE AGREEMENT EFFECTIVE DATE OF THE RESTRUCTURING SUPPORT AGREEMENT (\"RSA\") ON THE TERMS DESCRIBED HEREIN AND IN THE RSA, DEEMED BINDING ON ANY OF THE PARTIES HERETO.",
+     "tags": [
+      "support",
+      "plan"
+     ]
+    },
+    {
+     "s": "This Restructuring Term Sheet does not include a description of all terms, conditions, and other provisions that will be contained in the Definitive Documents governing the Restructuring Transactions, which remain subject to negotiation and completion in accordance with the RSA.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "The Restructuring Transactions will not contain any material terms or conditions that are inconsistent with this Restructuring Term Sheet or the RSA.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "This Restructuring Term Sheet incorporates the rules of construction as set forth in section 102 of the Bankruptcy Code. 1 Capitalized terms used but not defined in this Restructuring Term Sheet have the meanings given to such terms in the RSA. 2 GENERAL PROVISIONS REGARDING THE RESTRUCTURING Summary of Restructuring Transactions2 The Restructuring Transactions will be consummated through the commencement by the Debtors of the Chapter 11 Cases in the Bankruptcy Court on a prepackaged basis on the terms and subject to the conditions set forth in the RSA and this Restructuring Term Sheet.",
+     "tags": [
+      "support",
+      "distress"
+     ]
+    },
+    {
+     "s": "The Chapter 11 Cases shall be funded by the DIP Facility and Cash Collateral.",
+     "tags": [
+      "dip",
+      "distress"
+     ]
+    },
+    {
+     "s": "For the avoidance of doubt, on the Restructuring Effective Date, the Consenting Shareholders (and/or their designated Affiliates) shall receive 100% of the New Interests issued under the Plan (subject only to dilution by the MIP Interests) and New Preferred Interests issued under the Plan (if any), and no other holder of Claims against or Interests in the Debtors shall receive or retain any New Interests, New Preferred Interests, or other Equity Interest in New Getty Images on account of such Claims or Interests.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Cash Collateral The Consenting Secured Lenders and the Consenting RCF Lenders shall consent to the Debtors' use of cash collateral in which they have an interest (\"Cash Collateral\") on the terms set forth in the DIP Orders.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "Exit Facilities On the Restructuring Effective Date, the Reorganized Company Parties shall incur the New Notes, the New EUR Term Loans, and the New RCF on the terms set forth in the Exit Term Sheet.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "To the extent the Debtors incur any Delayed-Draw DIP Loans and such Delayed- Draw DIP Loans are outstanding on the Restructuring Effective Date (the principal amount thereof,4 the \"Delayed Draw DIP Amount\"), such Delayed-Draw DIP Loans shall be converted into the New Preferred Interests on the Restructuring Effective Date and shall not reduce the amount of the New Equity Investment.",
+     "tags": [
+      "dip",
+      "plan"
+     ]
+    },
+    {
+     "s": "The documentation governing the Exit Facilities shall permit the Reorganized Company Parties (through a separate restricted payment basket and otherwise) to redeem the New Preferred Interests by paying the Consenting Shareholder holder thereof an amount equal to the Delayed Draw DIP Amount; provided that such separate basket shall not include basket capacity to pay any PIK interest, dividends, or fees accrued on the New Preferred Interests after the Restructuring Effective Date.",
+     "tags": [
+      "dip",
+      "plan"
+     ]
+    },
+    {
+     "s": "For the avoidance of doubt, if the New Preferred Interests are redeemed in full within three (3) Business Days of the Restructuring Effective Date, the \"Accrued Stated Value\" shall be equal only to the initial stated value of such New Preferred Interests.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Any documents related to the Restructuring Transactions, including any Definitive Documents, that remain the subject of negotiation as of the Agreement Effective Date shall be subject to the consent rights and obligations set forth in Section 3 of the RSA.",
+     "tags": [
+      "support",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Restructuring Transaction Steps, including whether the Restructuring Transactions are structured as a taxable transaction or in a manner intended to preserve favorable tax attributes of the Company Parties, shall be determined by the Consenting Shareholders and the Company Parties, subject to the consent rights contained in the RSA.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Type of Claim Treatment Impairment / Voting Unclassified Non-Voting Claims N/A DIP Claims On the Restructuring Effective Date, except to the extent that such a holder agrees to less favorable treatment, each holder of an allowed DIP Claim shall receive (a) its pro rata share of (i) the DIP New Interests, subject to dilution by the MIP Interests and (ii) the New Preferred Interests (if any), in each case, as set forth in the ECL, or (b) such other treatment agreed upon between the Company Parties, the Required Consenting Stakeholders, and holders of allowed DIP Claims.",
+     "tags": [
+      "dip",
+      "support",
+      "plan"
+     ]
+    },
+    {
+     "s": "N/A N/A Administrative Claims On the Restructuring Effective Date, except to the extent that such a holder agrees to less favorable treatment, each holder of an allowed Administrative Claim shall receive payment in full in cash or other treatment consistent with section 1129(a)(9) of the Bankruptcy Code.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "N/A N/A Priority Tax Claims On the Restructuring Effective Date, except to the extent that such a holder agrees to less favorable treatment, each holder of an allowed Priority Tax Claim shall receive treatment consistent with section 1129(a)(9)(C) of the Bankruptcy Code.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "N/A Classified Claims and Interests of the Debtors Class 1 Other Secured Claims On the Restructuring Effective Date, except to the extent that such a holder agrees to less favorable treatment, each holder of an allowed Other Secured Claim shall receive, at the Debtors' option (with the consent of the Consenting Shareholders): (a) payment in full in cash;",
+     "tags": [
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "Type of Claim Treatment Impairment / Voting Secured Claim Unimpaired in accordance with section 1124 of the Bankruptcy Code.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Class 2 Other Priority Claims On the Restructuring Effective Date, except to the extent that such a holder agrees to less favorable treatment, each holder of an allowed Other Priority Claim shall receive treatment in a manner consistent with section 1129(a)(9) of the Bankruptcy Code.",
+     "tags": [
+      "vote",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Unimpaired / Presumed to Accept Class 3 Revolving Loan Claims The Revolving Loan Claims shall be deemed allowed in the aggregate amount of $150,000,000.00, in respect of principal amount, plus any accrued and unpaid interest at non-default rate, fees, and other amounts due under the Credit Agreement on account of the Revolving Loans, and shall not be subject to objection, reduction, subordination, or recharacterization by the Parties to the RSA.",
+     "tags": [
+      "support",
+      "fight",
+      "vote",
+      "distress"
+     ]
+    },
+    {
+     "s": "Class 5 Unsecured Notes Claims The Unsecured Notes Claims shall be deemed allowed in the aggregate principal amount of $270,000,000.00 plus any accrued and unpaid prepetition interest, and shall not be subject to objection, reduction, subordination, or recharacterization by the Parties to the RSA.",
+     "tags": [
+      "support",
+      "fight",
+      "vote"
+     ]
+    },
+    {
+     "s": "On the Restructuring Effective Date, except to the extent that such a holder agrees to less favorable treatment, each holder of an allowed Unsecured Notes Claim shall receive its pro rata share of the Unsecured Notes Recovery.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Unsecured Notes Recovery shall be paid in full in cash (or deposited with the applicable Trustees for distribution to holders of allowed Unsecured Notes Claims) substantially concurrently with the occurrence of the Restructuring Effective Date and shall not be subject to any reduction, holdback, setoff, recoupment, or reallocation.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The reasonable and documented fees and expenses of the Trustees under the Unsecured Notes (including any amounts secured by such Trustees' charging liens) up to $200,000.00 shall be paid by the Debtors directly and shall not reduce the Unsecured Notes Recovery.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Type of Claim Treatment Impairment / Voting Class 6 General Unsecured Claims On the Restructuring Effective Date, except to the extent that such a holder agrees to less favorable treatment, each holder of an allowed General Unsecured Claim shall receive, at the Debtors' option with the consent of the Consenting Shareholders, (a) payment in full in cash;",
+     "tags": [
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "(b) reinstatement; or (c) such other treatment rendering such Allowed General Unsecured Claim unimpaired in accordance with section 1124 of the Bankruptcy Code.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Unimpaired / Presumed to Accept Class 7 Intercompany Claims On the Restructuring Effective Date, each holder of an allowed Intercompany Claim shall have such Claim reinstated or cancelled, released, and extinguished without receiving any distribution on account of such Claim at the Debtors' election and in their reasonable discretion (with the consent of the Consenting Shareholders) such that such Allowed Intercompany Claims are treated in a tax-efficient manner to the extent reasonably practicable.",
+     "tags": [
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "Impaired / Deemed to Reject or Unimpaired / Presumed to Accept Class 8 Intercompany Interests On the Restructuring Effective Date, each holder of an Intercompany Interest shall have such Interest reinstated or cancelled, discharged, and extinguished without receiving any distribution on account of such Interest, or such other treatment as reasonably determined by the Debtors, at the Debtors' election and in their reasonable discretion (with the consent of the Consenting Shareholders) such that Intercompany Interests are treated in a tax-efficient manner to the extent reasonably practicable.",
+     "tags": [
+      "fight",
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "Impaired / Deemed to Reject or Unimpaired / Presumed to Accept Class 9 Holdings Equity Interests On the Restructuring Effective Date, each holder of an Allowed Holdings Equity Interest shall have such Interest cancelled, discharged, and extinguished without receiving any distribution on account of such Interest.",
+     "tags": [
+      "fight",
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "Impaired / Deemed to Reject Class 10 Section 510(b) Claims On the Restructuring Effective Date, each holder of a Section 510(b) Claim (including any Warrant Claims) shall have its Claim cancelled, released, and extinguished without receiving any distribution on account of such Claim.",
+     "tags": [
+      "fight",
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "On the Restructuring Effective Date, the Company Parties, as applicable, shall issue or reserve all securities, notes, instruments, certificates, and other documents required to be issued or reserved pursuant to the Restructuring Transactions in accordance with the Definitive Documents.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "On the Restructuring Effective Date and the closing of the Restructuring Transaction contemplated hereunder, the Trademark Option Agreement shall be assumed pursuant to section 365 of the Bankruptcy Code by the applicable Reorganized Debtor.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Confirmation Order shall approve the assumption of the RSA by the Debtors pursuant to section 365 of the Bankruptcy Code, effective as of entry of the Confirmation Order.",
+     "tags": [
+      "support",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Retention of Jurisdiction The Plan will provide that the Bankruptcy Court shall retain jurisdiction for usual and customary matters.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "For the avoidance of doubt, this discharge shall include (a) any liability of the Debtors (including withdrawal liability) to the extent such liability relates to services that employees of the Debtors have performed prior to the Restructuring Effective Date, and that arise from a termination of employment of an employee of the Debtors, (b) any contingent or non-contingent liability on account of representations or warranties issued on or before the Restructuring Effective Date, and (c) all debts of the kind specified in sections 502(g), 502(h), or 502(i) of the Bankruptcy Code.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "All of the foregoing Claims, Interests, and Causes of Action shall be discharged regardless of whether (a) a Proof of Claim based upon such debt or right is filed or deemed filed pursuant to section 501 of the Bankruptcy Code, (b) a Claim or Interest based upon such debt, right, or Interest is Allowed pursuant to section 502 of the Bankruptcy Code, or (c) the holder of such a Claim or Interest has accepted the Plan.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Any default or \"event of default\" by the Debtors with respect to any Claim or Interest that existed immediately before or on account of the filing of the Chapter 11 Cases shall be deemed cured (and no longer continuing) as of the Restructuring Effective Date.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Without prejudice to the distributions, rights, and treatment that are provided by the Plan, the Confirmation Order shall be a judicial determination of the discharge of all Claims and Interests subject to the occurrence of the Restructuring Effective Date, and, upon the Restructuring Effective Date, all Holders of such Claims and Interests shall be forever precluded and enjoined, pursuant to Section 524 of the Bankruptcy Code, from prosecuting or asserting any such Claim or Interest against the Debtors, Reorganized Debtors, or any of their assets or property.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Entry of the Confirmation Order shall constitute the Bankruptcy Court's approval, pursuant to Bankruptcy Rule 9019, of the Debtor Release, which shall include by reference each of the related provisions and definitions contained in the Plan, and further, shall constitute the Bankruptcy Court's finding that the Debtor Release is: (i) given in exchange for the good and valuable consideration provided by the Released Parties, including, the Released Parties' contributions to facilitating the Restructuring Transactions and implementing the Plan;",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "(v) given and made after reasonable investigation by the Debtors and after due notice and opportunity for a hearing; and (vi) a bar to any of the Debtors, their Estates, or the Reorganized Debtors asserting any Claim or Cause of Action released pursuant to the Debtor Release against any of the Released Parties.",
+     "tags": [
+      "plan"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "PRESS RELEASE, DATED OCTOBER 12, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026108700/ea030834301ex99-1.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "The RSA is the successful culmination of collaborative discussions with key stakeholders across the Company\u2019s capital structure.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Upon completion of the restructuring, Getty Images will become a privately held company, with the Equity Investors owning 100% of the reorganized Company upon emergence.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Their commitment to achieving this transaction and an enhanced balance sheet will enable us to accelerate investment into the business and better position Getty Images for long-term success.\u201d To implement the transactions provided for in the RSA, the Company plans to solicit approval of the agreed-upon plan of reorganization (the \u201cPlan\u201d), which implements its terms, in the coming days and subsequently commence a prepackaged Chapter 11 filing process in the coming weeks.",
+     "tags": [
+      "support",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The RSA and related disclosure materials are available here.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Additional details regarding the RSA will be provided in the Company\u2019s Form 8-K to be filed with the U.S.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Gibson, Dunn & Crutcher LLP is serving as legal counsel and Houlihan Lokey Capital, Inc. is serving as investment banker to the ad hoc group of secured creditors.",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "No Solicitation or Offer Any new securities to be issued pursuant to the restructuring transactions may not be registered under the Securities Act of 1933, as amended (the \u201cSecurities Act\u201d), or any state securities laws but may be issued pursuant to an exemption from such registration provided in the U.S. bankruptcy code and/or another exemption under the Securities Act and any state securities laws.",
+     "tags": [
+      "vote",
+      "distress"
+     ]
+    },
+    {
+     "s": "This press release does not constitute an offer to sell or buy, nor the solicitation of an offer to sell or buy, any securities referred to herein, nor is this press release a solicitation of consents to or votes to accept any chapter 11 plan.",
+     "tags": [
+      "vote",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Any solicitation or offer will only be made pursuant to a confidential offering memorandum and/or disclosure statement and only to such persons and in such jurisdictions as is permitted under applicable law.",
+     "tags": [
+      "vote",
+      "plan"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "EX-99.2",
+   "desc": "CLEANSING MATERIAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026108700/ea030834301ex99-2.htm",
+   "cleansing": true,
+   "sentences": [
+    {
+     "s": "This Presentation does not constitute or form part of, and should not be construed as, an offer to sell or issue or the solicitation of an offer to buy or acquire securities of the Company in the United States or in any other jurisdiction.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Excludes any potential payments related to the New York State warrant cases or Lapp & Berner cases \u25aa Stability AI Litigation: costs associated with ongoing Stability AI litigation in US and UK Liquidity Bridge (12/31/2024 \u2013 6/30/2026) $271 $355 ($61) ($258) ($108) ($81) ($25) ($17) $4 $82 Liquidity as of 12/31/2024 Adj.",
+     "tags": [
+      "fight",
+      "distress"
+     ]
+    },
+    {
+     "s": "EBITDA less Capex Income Taxes Paid Debt Service Costs SSTK Merger Warrant Litigation Other Financing Costs Stability AI Litigation Other Liquidity as of 6/30/2026 1 2 3 4 1 2 3 4 5 ($ in millions) Source: Company filings, Company analysis. 1 Liquidity represents cash + undrawn revolver commitments. 2 Includes foreign taxes withheld. 3 Excludes SSTK merger financing costs.",
+     "tags": [
+      "fight",
+      "distress"
+     ]
+    },
+    {
+     "s": "Non-Operating Expenses The Company's Cash Flow and Liquidity Have Been Consumed by Debt Service and Non-Operating Expenses (3) (1) (4) 5 (2) 9 #2286494153, Shi Tang \u2022 Cash taxes assumed to be ~14% - 17% of Adj.",
+     "tags": [
+      "distress"
+     ]
+    }
+   ]
+  }
+ ]
+}

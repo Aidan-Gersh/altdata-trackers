@@ -1,0 +1,7 @@
+tranche,amount,seniority,rank,maturity,price,cum_debt,turns,amount_concept,capacity
+"DIP loan (new money, from the 8-K)",110000000.0,DIP (super-priority),0,,,110000000.0,,,
+"Senior secured term loan, net of current portion",85047000.0,1st lien / secured,2,,,195047000.0,,debt table (HTML),
+Senior secured term loan,40307000.0,1st lien / secured,2,,,235354000.0,,debt table (HTML),
+Credit Agreement and Term Loan,,1st lien / secured,2,,,235354000.0,,,100000000.0
+Convertible senior notes due 2029,98650000.0,Convertible,5,2029,,334004000.0,,debt table (HTML),
+Convertible senior notes due 2028,25937000.0,Convertible,5,2028,,359941000.0,,debt table (HTML),

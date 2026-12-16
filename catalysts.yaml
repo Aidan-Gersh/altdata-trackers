@@ -1,0 +1,35 @@
+# =============================================================================
+# catalysts.yaml: settings for the weekly catalyst calendar (catalysts_watch.py).
+# =============================================================================
+# You don't HAVE to edit this file. By default the calendar covers every company in
+# watchlist.yaml. Use this file to:
+#   1. add tickers you want dates for but don't want full alt-data tracking on,
+#   2. type in catalysts you found yourself (a conference, a contract renewal, a court date),
+#   3. tell it a company's ClinicalTrials.gov sponsor name (biotech / medtech).
+# Same format rules as watchlist.yaml: 2 spaces of indentation, never Tab; "#" = note.
+
+# How far ahead the calendar looks. The "next N days" table is the top of the report.
+near_days: 60
+horizon_days: 730          # ignore anything further out than ~2 years (except debt maturities)
+
+# Extra tickers on top of watchlist.yaml (e.g. peers, or ideas you're still screening).
+extra_tickers: []
+#  - CPRT
+#  - SIG
+
+# Per-ticker options. Everything is optional.
+#   sponsor: ClinicalTrials.gov lead sponsor name. If watchlist.yaml already has
+#            trials: sponsor: for the ticker, that is used automatically.
+#   all_trial_phases: true   include device / Phase 1 / "not applicable" studies (default: Phase 2-3 only)
+#   skip: [guided, debt, lockup, annual_meeting, yahoo, trials]   leave a source out
+#   manual: your own dated events. date is YYYY-MM-DD. precision: exact / window / estimated.
+tickers:
+  PODD:
+    all_trial_phases: true      # Insulet's studies are device studies, not Phase 2/3 drug trials
+#  COCO:
+#    manual:
+#      - date: 2027-02-01
+#        title: Walmart spring shelf reset (heard on channel check)
+#        note: who told me, how confident
+#        precision: window
+#        date_end: 2027-03-15

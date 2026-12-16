@@ -1,0 +1,50 @@
+# =============================================================================
+# warroom.yaml: the knobs for the restructuring war room (warroom.py).
+# Change a value, save, and the next run uses it. Anything after "#" is a note.
+# Same format rules as watchlist.yaml: 2 spaces of indentation, never Tab.
+# =============================================================================
+
+featured_count: 3            # how many live cases to feature at the top (2-3 is the sweet spot)
+case_files: 15               # how many cases get a full case file (featured first, then by score)
+sec_deep_dives: 25           # how many public cases get the SEC cap table + financials pulled
+active_days: 60              # a case stays "live" while something happened in the last N days
+min_featured_size_usd: 250000000   # featured cases must be at least $250m (liabilities / DIP / deal size)
+docket_cases: 12             # how many live cases the docket reader (docket.py) reads court filings for
+claims_cases: 8              # how many live court cases the claims trading watch (claims_watch.py) searches one by one
+claims_days: 120             # look back this many days of claim transfers per case
+claims_sweep_days: 21        # market-wide sweep: every claim transfer in the big courts over the last N days
+claims_sweep_pages: 3        # pages of 20 court cases each for the sweep (each page is one CourtListener call)
+claims_sweep_deep: 4         # the busiest cases in the sweep get a full count of their notices (1-2 calls each)
+claims_max_calls: 25         # CourtListener allows 125 free calls a DAY across all trackers; this one uses at most 25
+
+# A bankruptcy found only in the news (usually a private company) becomes a case when it has
+# at least this many different headlines, or a headline with a $ amount at least this big.
+news_min_headlines: 3
+news_min_size_usd: 100000000
+
+# A company with no filing yet becomes a "stressed" case when at least this many of its bonds
+# trade distressed and their median price is at or below this many cents.
+bond_case_min_bonds: 3
+bond_case_max_median_price: 70
+
+# Always feature these (exact or close company names). Example: pin: [LiveWire, Brightspeed]
+pin: []
+
+# Never show these. Example: hide: [Some Hospital]
+hide: []
+
+# Extra situations to track even before anything is filed (stressed names you want to know).
+# ticker / cik are optional; aliases = other names the company goes by (bond issuer names on
+# FINRA are often abbreviated, e.g. "CSC HLDGS" for Optimum / Altice USA).
+watch: []
+#  - name: Optimum Communications
+#    ticker: OPTU
+#    aliases: [CSC HLDGS, Altice USA, Cablevision]
+
+# Other names a company goes by, so every source is matched to the same case.
+# Left side = the name to show; right side = names it appears under elsewhere.
+aliases:
+  Optimum Communications: [Altice USA, CSC Holdings, CSC HLDGS, Cablevision]
+  LiveWire Group: [LiveWire]
+  Childrens Place: [The Children's Place, Childrens Place]
+  Community Health Systems: [CHS/Community Health Systems, CHS Community Health]

@@ -1,0 +1,126 @@
+{
+ "date": "2026-11-10",
+ "items": [
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/939930/000093993026000054/pyx-20261110.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/939930/000093993026000054/exhibit991pressreleasefort.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "Tel: (919) 379-4300 6001 Hospitality Court Fax: (919) 379-4346 Suite 100 www.pyxus.com Morrisville, NC 27560-2009 USA NEWS RELEASE Contact: Tomas Grigera (919) 379-4300 Pyxus Announces the Commencement of Exchange Offer and Consent Solicitation With Respect to its 8.50% Senior Secured Notes due 2027 Morrisville, N.C. \u2013 November 10, 2026 \u2013 Pyxus International, Inc.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "In addition, holders of Existing Notes participating in the Exchange Offer and Consent Solicitation must agree to participate fully with respect to all of their holdings of Existing Notes, Intabex Term Loans and Pyxus Term Loans in the Exchange Transactions (each as defined below), as applicable.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Exchange Offer and the Consent Solicitation are being made on the terms and subject to the conditions set forth in a Confidential Offering Memorandum and Consent Solicitation Statement, dated November 10, 2026 (as it may be amended or supplemented from time to time, the \"Offering Memorandum\").",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Exchange Offer and the Consent Solicitation will expire at 5:00 p.m., New York City time, on December 10, 2026, unless extended or earlier terminated by the Company (such date and time, as the same may be extended or earlier terminated, the \"Expiration Date\").",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Tenders of Existing Notes in the Exchange Offer are irrevocable and therefore may not be withdrawn (and the related Consents may not be revoked), except in certain limited circumstances where additional withdrawal rights are required by the Transaction Support Agreement (as defined below) or by law (as determined by the Company in consultation with the Majority Creditor Parties (as defined in the Transaction Support Agreement)).",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Pursuant to the Transaction Support Agreement, the Supporting Holders, holding approximately 56.0% of the aggregate principal amount of the outstanding Existing Notes, have agreed to, among other things, Consent to the Proposed Amendments and the Proposed Collateral Release (subject to certain terms, conditions and limitations set forth therein).",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Holders are advised to check with any bank, securities broker or other intermediary through which they hold any Existing Notes as to when such intermediary needs to receive instructions from a holder in order for that holder to be able to participate in the Exchange Offer or the Consent Solicitation, before the deadlines specified herein and in the Offering Memorandum.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "None of the Company, Issuer, the Guarantors, the Information Agent, the Existing Notes Trustee, the Existing Notes Collateral Agent or any other person is making any recommendation as to whether or not you should tender your Existing Notes for exchange in the Exchange Offer or provide Consents in the Consent Solicitation.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "You must make your own decision whether to tender your Existing Notes in the Exchange Offer and provide Consents in the Consent Solicitation.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Kroll Issuer Services (US) has been appointed as the exchange agent and information agent for the Exchange Offer and the Consent Solicitation (the \"Information Agent\").",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Any questions regarding the Exchange Offer and the Consent Solicitation or the procedures for tendering Existing Notes and requests for copies of the Offering Memorandum may be directed to the Information Agent by phone at (833) 412-3297 (U.S./Canada) or (646) 825-2899 (international) or by email at pyxus@is.kroll.com.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "You may also contact your broker, dealer, commercial bank, trust company or other nominee for assistance concerning the Exchange Offer or Consent Solicitation.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Holders of Existing Notes who certify that they are eligible to participate in the Exchange Offer and the Consent Solicitation pursuant to at least one of the foregoing conditions are referred to as \"Eligible Holders.\" Only Eligible Holders who have completed and returned the Eligibility Letter to the Information Agent are authorized to receive or review the Offering Memorandum or to participate in the Exchange Offer and the Consent Solicitation.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Additionally, in order to participate in the Exchange Offer and the Consent Solicitation, Eligible Holders that are resident in Canada are required to be \"accredited investors\" and \"permitted clients\" (each as defined under applicable Canadian securities laws) and to complete, sign and submit to the Information Agent a Canadian Eligibility Form, which is attached to the Eligibility Letter available from the Information Agent.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Driven by a united purpose\u2014to transform people\u2019s lives, so that together we can grow a better world\u2014Pyxus International, its subsidiaries and affiliates, are trusted providers of responsibly sourced, independently verified, sustainable and traceable products and ingredients.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Disclaimer This press release is for informational purposes only and does not constitute an offer to sell or the solicitation of an offer to buy any securities, nor a solicitation of consents from any holders of securities, nor shall there be any sale of securities or solicitation of consents in any jurisdiction in which such offer, solicitation or sale would be unlawful prior to the registration or qualification under the securities laws of any such jurisdiction.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Exchange Offer and the Consent Solicitation is being made solely on the terms and subject to the conditions set forth in the Offering Memorandum and the information in this press release is qualified by reference to such Offering Memorandum.",
+     "tags": [
+      "vote"
+     ]
+    }
+   ]
+  }
+ ]
+}

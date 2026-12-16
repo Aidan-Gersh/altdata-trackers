@@ -1,0 +1,2127 @@
+{
+ "date": "2026-11-03",
+ "items": [
+  "1.01",
+  "1.03",
+  "2.03",
+  "2.04",
+  "7.01",
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1503802/000119312526444164/d141618d8k.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526444164/d141618dex991.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "IN THE UNITED STATES BANKRUPTCY COURT FOR THE SOUTHERN DISTRICT OF TEXAS HOUSTON DIVISION In re: KARYOPHARM THERAPEUTICS INC., et al. , 1 Debtors.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Chapter 11 Case No. 26-_____ (___) (Joint Administration Requested) DISCLOSURE STATEMENT FOR THE JOINT PREPACKAGED CHAPTER 11 PLAN OF KARYOPHARM THERAPEUTICS INC.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Ferrell ( pro hac vice pending) Daniela Rakowski ( pro hac vice pending) One South Dearborn Chicago, Illinois 60603 Telephone: (312) 853-7000 Facsimile: (312) 853-7036 Email: iferrell@sidley.com drakowski@sidley.com 1 The Debtors in these chapter 11 cases, together with the last four digits of the Debtors\u2019 federal tax identification numbers, are: Karyopharm Therapeutics Inc.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "THIS IS A SOLICITATION OF VOTES TO ACCEPT OR REJECT THE PREPACKAGED PLAN IN ACCORDANCE WITH BANKRUPTCY CODE SECTION 1125 AND WITHIN THE MEANING OF BANKRUPTCY CODE SECTION 1126, 11 U.S.C. \u00a7\u00a7 1125, 1126.",
+     "tags": [
+      "fight",
+      "vote",
+      "distress"
+     ]
+    },
+    {
+     "s": "THIS DISCLOSURE STATEMENT HAS NOT BEEN APPROVED BY THE BANKRUPTCY COURT.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "THE DEBTORS INTEND TO SUBMIT THIS DISCLOSURE STATEMENT TO THE BANKRUPTCY COURT FOR APPROVAL FOLLOWING COMMENCEMENT OF SOLICITATION AND THE DEBTORS\u2019 FILING FOR RELIEF UNDER CHAPTER 11 OF THE BANKRUPTCY CODE.",
+     "tags": [
+      "vote",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "THE INFORMATION IN THIS DISCLOSURE STATEMENT IS SUBJECT TO CHANGE.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "THIS DISCLOSURE STATEMENT IS NOT AN OFFER TO SELL ANY SECURITIES AND IS NOT SOLICITING AN OFFER TO BUY ANY SECURITIES.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "IMPORTANT INFORMATION ABOUT THIS DISCLOSURE STATEMENT SOLICITATION OF VOTES ON THE JOINT PREPACKAGED CHAPTER 11 PLAN OF KARYOPHARM THERAPEUTICS INC.",
+     "tags": [
+      "vote",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "AND ITS DEBTOR AFFILIATE PURSUANT TO CHAPTER 11 OF THE BANKRUPTCY CODE FROM THE HOLDERS OF THE FOLLOWING OUTSTANDING CLAIMS: VOTING CLASS NAME OF CLASS UNDER PREPACKAGED PLAN CLASS 3 1L TERM LOAN CLAIMS CLASS 4 1.5L 2028 NOTES CLAIMS CLASS 5 2L 2029 NOTES CLAIMS CLASS 6 RIFA CLAIMS IF YOU HOLD A CLAIM IN CLASS 3, CLASS 4, CLASS 5, OR CLASS 6, YOU ARE RECEIVING THIS DOCUMENT AND THE ACCOMPANYING MATERIALS BECAUSE YOU ARE ENTITLED TO VOTE ON THE PREPACKAGED PLAN.",
+     "tags": [
+      "vote",
+      "distress"
+     ]
+    },
+    {
+     "s": "FOR YOUR VOTE TO BE COUNTED, YOU MUST RETURN YOUR PROPERLY COMPLETED BALLOT TO THE CLAIMS AND BALLOTING AGENT, STRETTO, INC., SO THAT YOUR BALLOT IS ACTUALLY RECEIVED BY THE CLAIMS AND BALLOTING AGENT BEFORE THE VOTING DEADLINE.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "THE BALLOTS CONTAIN DETAILED VOTING INSTRUCTIONS AND SET FORTH, AMONG OTHER THINGS, THE DEADLINES, PROCEDURES, AND INSTRUCTIONS FOR VOTING TO ACCEPT OR REJECT THE PREPACKAGED PLAN, AND THE APPLICABLE STANDARDS FOR TABULATING BALLOTS. ii IF YOU HAVE ANY QUESTIONS CONCERNING THIS DISCLOSURE STATEMENT OR THE VOTING PROCEDURES, PLEASE CONTACT THE CLAIMS AND BALLOTING AGENT, STRETTO, INC., BY TELEPHONE AT (866) 270-4922 (TOLL-FREE WITHIN THE UNITED STATES OR CANADA) OR +1 (949) 561-0471 (INTERNATIONAL).",
+     "tags": [
+      "fight",
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Debtors are providing the information in this Disclosure Statement to certain Holders of Claims for purposes of soliciting votes to accept or reject the Prepackaged Plan.",
+     "tags": [
+      "fight",
+      "plan"
+     ]
+    },
+    {
+     "s": "Pursuant to the Restructuring Support Agreement, the Prepackaged Plan is supported by the Debtors and certain Consenting Stakeholders that have executed the Restructuring Support Agreement, including Holders of 100% of the 1L Term Loan Claims, 100% of the 1.5L 2028 Notes Claims, 100% of the 2L 2029 Notes Claims, 100% of the RIFA Claims, and 100% of the Existing Preferred Interests. 2 The consummation and effectiveness of the Prepackaged Plan are subject to certain material conditions precedent described herein and set forth in Article IX of the Prepackaged Plan.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "There is no assurance that the Bankruptcy Court will confirm the Prepackaged Plan or, if the Bankruptcy Court does confirm the Prepackaged Plan, that the conditions necessary for the Prepackaged Plan to become effective will be satisfied or, in the alternative, waived.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Debtors urge each Holder of a Claim or Interest to consult with its own advisors with respect to any legal, financial, securities, tax, or business advice in reviewing this Disclosure Statement, the Prepackaged Plan, and each proposed transaction contemplated by the Prepackaged Plan.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Debtors strongly encourage Holders of Claims in Class 3, Class 4, Class 5, and Class 6 to read this Disclosure Statement (including the Risk Factors described in Article VIII hereof) and the Prepackaged Plan in their entirety before voting to accept or reject the Prepackaged Plan.",
+     "tags": [
+      "fight",
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "Assuming the requisite acceptances to the Prepackaged Plan are obtained, the Debtors will seek the Bankruptcy Court\u2019s approval of the Prepackaged Plan at the Combined Hearing. 1 Capitalized terms used but not otherwise defined herein shall have the meanings ascribed to such terms in the Prepackaged Plan.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "EACH OF THE DEBTORS THEREFORE STRONGLY RECOMMENDS THAT ALL HOLDERS OF CLAIMS WHOSE VOTES ARE BEING SOLICITED SUBMIT BALLOTS TO ACCEPT THE PREPACKAGED PLAN BY RETURNING THEIR BALLOTS SO AS TO BE ACTUALLY RECEIVED BY THE CLAIMS AND BALLOTING AGENT NO LATER THAN NOVEMBER 30, 2026, AT 4:00 P.M.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "(PREVAILING CENTRAL TIME) PURSUANT TO THE INSTRUCTIONS SET FORTH HEREIN AND ON THE BALLOTS.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Prepackaged Plan has not been approved or disapproved by the SEC or any state regulatory authority and neither the SEC nor any state regulatory authority has passed upon the accuracy or adequacy of the information contained in this Disclosure Statement or the Prepackaged Plan.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Neither the Solicitation nor this Disclosure Statement constitutes an offer to sell or the solicitation of an offer to buy securities in any state or jurisdiction in which such offer or solicitation is not authorized.",
+     "tags": [
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "No action has been taken, nor will be taken, in connection with the Prepackaged Plan in any jurisdiction that would permit a public offering of any securities (other than securities issued pursuant to section 1145 of the Bankruptcy Code) in any jurisdiction where such action for that purpose is required.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Except to the extent publicly available, this Disclosure Statement, the Prepackaged Plan, and the information set forth herein and therein are confidential and may contain material non-public information concerning the Debtors, their subsidiaries, and their respective debt and Securities.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The information included in this Disclosure Statement is provided solely for the purpose of providing adequate information to enable Holders of Claims or Interests who are entitled to vote on the Prepackaged Plan to make an informed decision in exercising their respective right to vote on the Prepackaged Plan and should not be relied upon for any purpose other than to determine whether and how to vote on the Prepackaged Plan.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "All Holders of Claims entitled to vote to accept or reject the Prepackaged Plan are advised and encouraged to read this Disclosure Statement and the Prepackaged Plan in their entirety before voting to accept or reject the Prepackaged Plan.",
+     "tags": [
+      "fight",
+      "plan"
+     ]
+    },
+    {
+     "s": "The summaries of the financial information and the documents that are attached to, or incorporated by reference in, this Disclosure Statement are qualified in their entirety by reference to such information and documents.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "In the event of any inconsistency or discrepancy between a description in this Disclosure Statement, on the one hand, and the terms and provisions of the Prepackaged Plan or the financial information and documents incorporated in this Disclosure Statement by reference, on the other hand, the Prepackaged Plan or the financial information and documents, as applicable, shall govern for all purposes.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Except as otherwise provided in the Prepackaged Plan, by order of the Bankruptcy Court, or in accordance with applicable law, the Debtors are under no duty to update or supplement this Disclosure Statement.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Bankruptcy Court\u2019s approval of this Disclosure Statement does not constitute a guarantee of the accuracy or completeness of the information contained herein or the Bankruptcy Court\u2019s endorsement of the merits of the Prepackaged Plan.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The statements and financial information contained in this Disclosure Statement have been made as of the date hereof unless otherwise specified.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holders of Claims or Interests reviewing this Disclosure Statement should not assume at the time of such review that there have been no changes in the facts set forth in this Disclosure Statement since the date of this Disclosure Statement.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "No Holder of a Claim or Interest should rely on any information, representations, or inducements that are not contained in or are inconsistent with the information contained in this Disclosure Statement, the documents attached to this Disclosure Statement, and the Prepackaged Plan.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "This Disclosure Statement does not constitute legal, business, financial, or tax advice.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Additionally, this Disclosure Statement has not been approved or disapproved by the Bankruptcy Court, the SEC, or any securities regulatory authority of any state under Blue Sky Laws.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Debtors are soliciting acceptances to the Prepackaged Plan prior to and after commencing any cases under chapter 11 of the Bankruptcy Code.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The financial information contained in or incorporated by reference into this Disclosure Statement has not been audited, except as specifically indicated otherwise.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "In the event the Reorganization Transaction is consummated, the Debtors\u2019 management, in consultation with the Debtors\u2019 advisors and Ayrmid, will prepare projections of the pro forma operating performance of the Reorganized Debtors following consummation of the Reorganization Transaction (the \u201c Financial Projections \u201d), which will be filed with the Plan Supplement.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Regarding contested matters, adversary proceedings, and other pending, threatened, or potential litigation or other actions, this Disclosure Statement does not constitute, and may not be construed as, an admission of fact, liability, stipulation, or waiver by the Debtors or any other party, but rather as a statement made in the context of settlement negotiations in accordance with Rule 408 of the Federal Rules of Evidence and any analogous state or foreign laws or rules.",
+     "tags": [
+      "fight",
+      "plan"
+     ]
+    },
+    {
+     "s": "As such, this Disclosure Statement shall not be admissible in any non-bankruptcy proceeding involving the Debtors or any other party in interest, nor shall it be construed to be conclusive advice on the tax, securities, financial, or other effects of the Prepackaged Plan to Holders of Claims against, or Interests in, the Debtors or any other party in interest.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Please refer to Article VIII of this Disclosure Statement, entitled \u201cRisk Factors,\u201d for a discussion of certain risk factors that Holders of Claims voting on the Prepackaged Plan should consider.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "No person is authorized by the Debtors in connection with this Disclosure Statement, the Prepackaged Plan, or the Solicitation to give any information or to make any representation or statement regarding this Disclosure Statement, the Prepackaged Plan, or the Solicitation, in each case, other than as contained in this Disclosure Statement and the exhibits attached hereto or as otherwise incorporated herein by reference or referred to herein.",
+     "tags": [
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "Except as required by law, the Debtors expressly disclaim any obligation to update any forward-looking statement, whether as a result of new information, future events, or otherwise. ix TABLE OF CONTENTS I.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "QUESTIONS AND ANSWERS REGARDING THIS DISCLOSURE STATEMENT AND PREPACKAGED PLAN 4 A.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Why are the Debtors sending me this Disclosure Statement? 5 C.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Why are votes being solicited prior to Bankruptcy Court approval of this Disclosure Statement? 5 D.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "What will I receive from the Debtors if I hold an Allowed Administrative Claim, DIP Claim, Professional Fee Claim, or a Priority Tax Claim? 12 G.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "What happens to my recovery if the Prepackaged Plan is not confirmed or does not go effective? 17 I.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "If the Prepackaged Plan provides that I get a distribution, do I get it upon Confirmation or when the Prepackaged Plan goes effective, and what is meant by \u201cConfirmation,\u201d \u201cEffective Date,\u201d and \u201cConsummation?\u201d 17 J.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Are there risks to owning the New Common Stock and the MF CVRs upon emergence from chapter 11? 18 L.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Is there potential litigation related to the Prepackaged Plan? 18 M.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Will the final amount of Allowed General Unsecured Claims affect the recovery of Holders of Allowed General Unsecured Claims under the Prepackaged Plan? 19 N.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "How will the preservation of the Causes of Action impact my recovery under the Prepackaged Plan? 19 O.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "How do I vote to accept or reject the Prepackaged Plan? 27 R.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Why is the Bankruptcy Court holding a Combined Hearing? 27 S.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Will any party have significant influence over the corporate governance and operations of NewCo and the Reorganized Debtors? 28 x V.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Who do I contact if I have additional questions with respect to this Disclosure Statement or the Prepackaged Plan? 29 W.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "THE RESTRUCTURING SUPPORT AGREEMENT AND PREPACKAGED PLAN 30 A.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "EVENTS LEADING TO THE CHAPTER 11 FILINGS 58 A.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The February 2026 Forbearance Agreement and the March 2026 Private Placement 61 D.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The September 2026 Forbearance Agreement and Fee Agreement 63 G.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Restructuring Support Agreement and the Restructuring Transactions 67 VII.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "MATERIAL DEVELOPMENTS AND ANTICIPATED EVENTS OF THE CHAPTER 11 CASES 69 A.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Bidding Procedures and the Continued Marketing and Sale Process 70 D.",
+     "tags": [
+      "sale"
+     ]
+    },
+    {
+     "s": "Risks Related to Recoveries Under the Prepackaged Plan 79 C.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Disclosure Statement Disclaimer 90 xi IX.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "CONFIRMATION OF THE PREPACKAGED PLAN 95 A.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Requirements for Confirmation of the Prepackaged Plan 96 C.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Confirmation Without Acceptance by All Impaired Classes 98 G.",
+     "tags": [
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "Federal Income Tax Consequences to the Debtors and the Reorganized Debtors/Post-Effective Date Debtors 104 B.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "RECOMMENDATION 115 xii EXHIBITS EXHIBIT A Prepackaged Plan EXHIBIT B Restructuring Support Agreement EXHIBIT C Corporate Organization Chart EXHIBIT D Liquidation Analysis xiii I.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "(\u201c Parent \u201d or \u201c Karyopharm \u201d) and its debtor affiliate, as debtors and debtors in possession (collectively, the \u201c Debtors ,\u201d and together with any non-Debtor subsidiaries, the \u201c Company \u201d), submit this Disclosure Statement, pursuant to section 1125 of the Bankruptcy Code, to Holders of Claims against, and Interests in, the Debtors in connection with the solicitation of votes for acceptance of the Joint Prepackaged Chapter 11 Plan of Karyopharm Therapeutics Inc. and its Debtor Affiliate , dated November 2, 2026.",
+     "tags": [
+      "vote",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Prepackaged Plan constitutes a separate chapter 11 plan for each of the Debtors.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "THE DEBTORS AND CERTAIN CONSENTING STAKEHOLDERS THAT HAVE EXECUTED THE RESTRUCTURING SUPPORT AGREEMENT, INCLUDING HOLDERS OF 100% OF THE 1L TERM LOAN CLAIMS, 100% OF THE 1.5L 2028 NOTES CLAIMS, 100% OF THE 2L 2029 NOTES CLAIMS, 100% OF THE RIFA CLAIMS, AND 100% OF THE EXISTING PREFERRED INTERESTS , BELIEVE THAT THE COMPROMISES CONTEMPLATED UNDER THE PREPACKAGED PLAN ARE FAIR AND EQUITABLE, MAXIMIZE THE VALUE OF THE DEBTORS\u2019 ESTATES, AND PROVIDE THE BEST RECOVERY TO STAKEHOLDERS.",
+     "tags": [
+      "support",
+      "plan"
+     ]
+    },
+    {
+     "s": "AT THIS TIME, THE DEBTORS BELIEVE THE PREPACKAGED PLAN REPRESENTS THE BEST AVAILABLE OPTION FOR COMPLETING THE CHAPTER 11 CASES.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "When the Company\u2019s two Phase 3 readouts in 2026 fell short of expectations and the Company faced increasing liquidity constraints, the Company\u2019s secured creditors worked constructively with the Company\u2014first to give the Company time to reach the trial readouts, and then to give it time to evaluate its alternatives in light of the results\u2014through a series of payment deferrals, forbearances, and out-of-court transactions.",
+     "tags": [
+      "cause",
+      "distress"
+     ]
+    },
+    {
+     "s": "Although the Marketing and Sale Process generated multiple proposals, none were actionable before the Company exhausted its liquidity.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Following negotiations among the Company, Ayrmid, the Ad Hoc Group, and the Royalty Investors, the Debtors entered into a restructuring support agreement, dated as of November 2, 2026 (as may be amended, supplemented, or otherwise modified from time to time, the \u201c Restructuring Support Agreement \u201d), a copy of which is attached hereto as Exhibit B , with Ayrmid and the Consenting Stakeholders.",
+     "tags": [
+      "support",
+      "group"
+     ]
+    },
+    {
+     "s": "Subject to the Debtors electing to pursue a Sale Transaction, the core terms of the Restructuring Support Agreement will be implemented through the Reorganization Transaction under the Prepackaged Plan (described more fully in Article IV.C of this Disclosure Statement, entitled \u201cThe Prepackaged Plan\u201d).",
+     "tags": [
+      "support",
+      "plan"
+     ]
+    },
+    {
+     "s": "In a Reorganization Transaction, the Funded Debt Claims will be exchanged for Reorganized Parent Common Stock which, immediately thereafter shall be exchanged for New Common Stock and the MF CVRs, and NewCo will emerge with no more than $135 million of funded debt under the NewCo Facility\u2014a reduction of approximately $141 million in funded debt\u2014and the obligations under the RIFA will be replaced by the unsecured royalty under the New Royalty Agreement.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "In a Sale Transaction, the Successful Bid Mandatory Conditions require net proceeds at closing of not less than $335,384,812\u2014an amount sufficient to pay in full in Cash the Allowed DIP Claims, the Allowed 1L Term Loan Claims, and the Allowed 1.5L 2028 Notes Claims and to provide the agreed minimum recoveries on the Allowed 2L 2029 Notes Claims and the Allowed RIFA Claims (which, for the Holders of RIFA Claims, may consist of Cash or non-Cash consideration acceptable to them).",
+     "tags": [
+      "dip",
+      "plan"
+     ]
+    },
+    {
+     "s": "With a prepackaged chapter 11 plan and key stakeholder support in place pursuant to the Restructuring Support Agreement, the Debtors expect to either (a) emerge as part of a single, better-capitalized enterprise with committed financing sufficient to fund its business plan or (b) implement a value-maximizing Sale Transaction.",
+     "tags": [
+      "support",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "QUESTIONS AND ANSWERS REGARDING THIS DISCLOSURE STATEMENT AND PREPACKAGED PLAN A.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Chapter 11 is the principal business reorganization chapter of the Bankruptcy Code.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "In addition to permitting debtor rehabilitation, chapter 11 promotes equality of treatment for creditors and similarly situated equity interest holders, subject to the priority of distributions prescribed by the Bankruptcy Code. 4 The commencement of a chapter 11 case creates an estate that comprises all of the legal and equitable interests of the debtor as of the date the chapter 11 case is commenced.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Bankruptcy Code provides that the debtor may continue to operate its business and remain in possession of its property as a \u201cdebtor in possession.\u201d Consummating a chapter 11 plan is the principal objective of a chapter 11 case.",
+     "tags": [
+      "dip",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "A bankruptcy court\u2019s confirmation of a plan binds the debtor, any person acquiring property under the plan, any creditor or equity interest holder of the debtor, and any other entity as may be ordered by the bankruptcy court.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Subject to certain limited exceptions, the order issued by a bankruptcy court confirming a plan provides for the treatment of the debtor\u2019s liabilities in accordance with the terms of the confirmed plan.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Why are the Debtors sending me this Disclosure Statement?",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Debtors are seeking to obtain Bankruptcy Court approval of the Prepackaged Plan.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Before soliciting acceptances of the Prepackaged Plan, section 1125 of the Bankruptcy Code requires the Debtors to prepare a disclosure statement containing adequate information of a kind, and in sufficient detail, to enable a hypothetical reasonable investor to make an informed judgment regarding acceptance of the Prepackaged Plan and to share such disclosure statement with all holders of claims whose votes on the Prepackaged Plan are being solicited.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "This Disclosure Statement is being submitted in accordance with these requirements.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Why are votes being solicited prior to Bankruptcy Court approval of this Disclosure Statement?",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "By sending this Disclosure Statement and soliciting the Prepackaged Plan prior to approval by the Bankruptcy Court, the Debtors are preparing to seek Confirmation of the Prepackaged Plan shortly after commencing the Chapter 11 Cases.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Consenting Stakeholders, which hold 100% of the Claims in the Voting Classes, have agreed under the Restructuring Support Agreement to vote to accept the Prepackaged Plan, and the Debtors expect to receive their Ballots promptly following the commencement of the Solicitation.",
+     "tags": [
+      "support",
+      "vote"
+     ]
+    },
+    {
+     "s": "Following the Voting Deadline, the Debtors will file a final declaration of the Claims and Balloting Agent setting forth the final tabulation of votes.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Debtors will ask the Bankruptcy Court to approve this Disclosure Statement together with Confirmation of the Prepackaged Plan at the same hearing, which the Debtors have requested be held on January 11, 2027, all subject to the Bankruptcy Court\u2019s approval and availability.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The following chart provides a summary of the anticipated recovery to Holders of Claims or Interests under the Prepackaged Plan.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Any estimates of Claims or Interests in this Disclosure Statement may vary from the final amounts allowed by the Bankruptcy Court.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Your ability to receive distributions under the Prepackaged Plan depends upon the ability of the Debtors to obtain Confirmation and meet the conditions necessary to consummate the Prepackaged Plan.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The estimated recoveries shown are illustrative and are based on the Allowed amounts of Claims set forth in the chart and, in the case of the Reorganization Transaction, the Debtors\u2019 and their advisors\u2019 estimates of the value of the consideration to be distributed under the Prepackaged Plan (including the New Common Stock, the MF CVRs, and the rights under the New Royalty Agreement), which are informed by the Marketing and Sale Process rather than by a separate valuation analysis (see Article X.G of this Disclosure Statement).",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Actual recoveries may vary materially depending on, among other things, which Restructuring Transaction is ultimately consummated pursuant to the Prepackaged Plan (i.e., the Reorganization Transaction or a Sale Transaction), the final Allowed amounts of Claims, and the other factors described in Article VIII of this Disclosure Statement, entitled \u201cRisk Factors.\u201d 6 THE PROJECTED RECOVERIES SET FORTH IN THE TABLE BELOW ARE ESTIMATES ONLY AND THEREFORE ARE SUBJECT TO CHANGE.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "FOR A COMPLETE DESCRIPTION OF THE DEBTORS\u2019 CLASSIFICATION AND TREATMENT OF CLAIMS AND INTERESTS, REFERENCE SHOULD BE MADE TO THE ENTIRE PREPACKAGED PLAN. 4 SUMMARY OF EXPECTED RECOVERIES Class Claim/Interest Treatment of Claim/Interest Projected Allowed Amount of Claims Estimated % Recovery Under the Prepackaged Plan 1 Other Secured Claims The legal, equitable, and contractual rights of the Holders of Allowed Other Secured Claims are unaltered by the Prepackaged Plan.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "(c) Reinstatement of its Allowed Other Secured Claim; or (d) such other treatment that renders its Allowed Other Secured Claim Unimpaired in accordance with section 1124 of the Bankruptcy Code.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Except to the extent that a Holder of an Allowed Other Priority Claim agrees to a lesser treatment, each Holder of an Allowed Other Priority Claim shall receive, at the option of the applicable Debtor with the consent of the Required Consenting Funded Debt Parties, (a) payment in full in Cash or (b) such other treatment that renders its Allowed Other Priority Claim Unimpaired in accordance with section 1124 of the Bankruptcy Code.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "In the event of a Sale Transaction, each Holder of an Allowed 1L Term Loan Claim shall receive payment in full in Cash, including, for the avoidance of doubt, all principal amounts outstanding under the 1L Credit Agreement and any pre- and postpetition interest at the default rate, fees, redemption premium, expenses, costs, and other charges arising thereunder or related thereto, as applicable.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "All distributions to Holders of Allowed 1L Term Loan Claims (in both a Reorganization Transaction and a Sale Transaction) shall be made in accordance with the Intercreditor Agreement. $128,981,938.62 5 100% 5 The 1L Term Loan Claims shall be deemed Allowed in the aggregate principal amount of $128,981,938.62, plus all interest at the default rate, fees, redemption premiums, expenses, costs, and other charges due under the 1L Credit Agreement.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "In the event of a Sale Transaction, each Holder of an Allowed 1.5L 2028 Notes Claim shall receive payment in full in Cash, including, for the avoidance of doubt, all principal amounts outstanding under the 1.5L 2028 Notes Indenture and any pre- and postpetition interest at the default rate, fees, redemption premium, expenses, costs, and other charges arising thereunder or related thereto, as applicable.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "In the event of a Sale Transaction, each Holder of an Allowed 2L 2029 Notes Claim shall receive either (x) payment in full in Cash, including, for the avoidance of doubt, all principal amounts outstanding under the 2L 2029 Notes Indenture and any pre- and postpetition interest at the default rate, fees, redemption premium, expenses, costs, and other charges arising thereunder or related thereto, as applicable, or, if the Successful Bid so provides, (y) payment in accordance with the Successful Bid Mandatory Conditions set forth in Article IV.B of the Prepackaged Plan.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "As of the Petition Date, approximately $114 million is outstanding under the 2L 2029 Notes, including accrued and unpaid interest. 8 The estimated recovery shown is illustrative and reflects the recovery to a Holder of a 2L 2029 Notes Claim in a Reorganization Transaction.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Except to the extent that a Holder of an Allowed General Unsecured Claim agrees to different treatment, on and after the Effective Date, the Debtors shall continue to pay or dispute each General Unsecured Claim in the ordinary course of business as if the Chapter 11 Cases had never been commenced.",
+     "tags": [
+      "fight",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "As of the Petition Date, the Company\u2019s future royalty obligations under the RIFA totaled approximately $113.5 million. 10 The estimated recovery shown is illustrative and reflects the recovery to a Holder of a RIFA Claim in a Reorganization Transaction.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "It is possible a Holder of a RIFA Claim may receive a greater recovery in a hypothetical Sale Transaction from a Qualified Bid that satisfies the Successful Bid Mandatory Conditions, with the ultimate recovery dependent on, among other things, the value of such Qualified Bid. 11 SUMMARY OF EXPECTED RECOVERIES Class Claim/Interest Treatment of Claim/Interest Projected Allowed Amount of Claims Estimated % Recovery Under the Prepackaged Plan 9 Existing Preferred Interests All Existing Preferred Interests shall be canceled, released, and extinguished and will be of no further force or effect.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "N/A 0% 11 Other Equity Interests Holders of Other Equity Interests will not receive any distribution on account of such Interests, which will be canceled, released, and extinguished as of the Effective Date, and will be of no further force or effect.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "What will I receive from the Debtors if I hold an Allowed Administrative Claim, DIP Claim, Professional Fee Claim, or a Priority Tax Claim?",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "In accordance with section 1123(a)(1) of the Bankruptcy Code, Administrative Claims, DIP Claims, Professional Fee Claims, Restructuring Expenses, and Priority Tax Claims have not been classified and, thus, are excluded from the Classes of Claims and Interests set forth in Article III of the Prepackaged Plan.",
+     "tags": [
+      "dip",
+      "distress"
+     ]
+    },
+    {
+     "s": "(2) if such Administrative Claim is not Allowed as of the Effective Date, no later than thirty (30) days after the date on which an order allowing such Administrative Claim becomes a Final Order, or as soon as reasonably practicable thereafter;",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "(4) at such time and upon such terms as may be agreed upon by such Holder and the Debtors or the Reorganized Debtors, as applicable, and as is consistent with the DIP Budget or otherwise with the consent of the Required Consenting Funded Debt Parties; or (5) at such time and upon such terms as set forth in an order of the Bankruptcy Court. 2.",
+     "tags": [
+      "dip",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "For the avoidance of doubt, the Holders of Allowed DIP Claims shall not be deemed to have waived their right to have the DIP Claims paid in full in Cash in connection with any transaction or chapter 11 plan other than the Reorganization Transaction. 3.",
+     "tags": [
+      "dip",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "All requests for payment of Professional Fee Claims for services rendered and reimbursement of expenses incurred through and including the Confirmation Date must be Filed no later than forty-five (45) days after the Effective Date.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Bankruptcy Court shall determine the Allowed amounts of such Professional Fee Claims after notice and a hearing in accordance with the procedures established by the Bankruptcy Court.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Reorganized Debtors or the Post-Effective Date Debtors, as applicable, shall pay Professional Fee Claims in Cash in the amount the Bankruptcy Court allows, including from the Professional Fee Account, which the Reorganized Debtors or the Post-Effective Date Debtors, as applicable, will establish in trust for the Professionals and fund with Cash equal to the Professional Fee Amount on the Effective Date. b.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "On the Effective Date, the Reorganized Debtors or the Post-Effective Date Debtors, as applicable, shall establish and fund the Professional Fee Account with Cash equal to the Professional Fee Amount.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Professional Fee Account shall be funded from the proceeds of the DIP Facility or the Debtors\u2019 Cash on hand, and NewCo shall not be responsible for any Professional Fee Claims (including any earned and payable restructuring, sale, success, or other transaction or similar fee).",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "The amount of Allowed Professional Fee Claims shall be paid in Cash to the Professionals by the Reorganized Debtors or the Post-Effective Date Debtors, as applicable, from the Professional Fee Account as soon as reasonably practicable after such Professional Fee Claims are Allowed.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "When such Allowed Professional Fee Claims have been paid in full, any remaining amount in the Professional Fee Account shall promptly be paid to the Reorganized Debtors or the Post-Effective Date Debtors, as applicable, without any further action or order of the Bankruptcy Court. 14 c.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Professionals shall reasonably estimate their unpaid Professional Fee Claims and other unpaid fees and expenses incurred in rendering services to the Debtors before and as of the Effective Date, and shall deliver such estimate to the Debtors no later than five (5) days before the Effective Date; provided that such estimate shall not be deemed to limit the amount of the fees and expenses that are the subject of each Professional\u2019s final request for payment in the Chapter 11 Cases.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "If a Professional does not provide a timely estimate, the Debtors, the Reorganized Debtors, or the Post-Effective Date Debtors, as applicable, may estimate the unpaid and unbilled fees and expenses of such Professional. d.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Except as otherwise specifically provided in the Prepackaged Plan, from and after the Confirmation Date, the Debtors shall, in the ordinary course of business and without any further notice to or action, order, or approval of the Bankruptcy Court, pay in Cash the reasonable and documented legal, professional, or other fees and expenses related to implementation of the Prepackaged Plan and Consummation incurred by the Debtors.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Upon the Confirmation Date, any requirement that Professionals comply with sections 327 through 331, 363, and 1103 of the Bankruptcy Code in seeking retention or compensation for services rendered after such date shall terminate, and the Debtors may employ and pay any Professional in the ordinary course of business without any further notice to or action, order, or approval of the Bankruptcy Court. 4.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Except to the extent that a Holder of an Allowed Priority Tax Claim agrees to a less favorable treatment, in full and final satisfaction, settlement, release, and discharge of and in exchange for each Allowed Priority Tax Claim, each Holder of such Allowed Priority Tax Claim shall be treated in accordance with the terms set forth in section 1129(a)(9)(C) of the Bankruptcy Code. 5.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "All Restructuring Expenses to be paid on the Effective Date shall be estimated prior to and as of the Effective Date and such estimates shall be delivered to the Debtors at least five (5) calendar days before the anticipated Effective Date; provided that such estimates 15 shall not be considered an admission or limitation with respect to such Restructuring Expenses.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "On the Effective Date, or as soon as practicable thereafter, final invoices for all Restructuring Expenses incurred prior to and as of the Effective Date shall be submitted to the Debtors.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "In addition, the Debtors, the Reorganized Debtors, or the Post-Effective Date Debtors, as applicable, shall continue to pay pre- and post-Effective Date Restructuring Expenses related to implementation, consummation, and defense of the Prepackaged Plan, whether incurred before, on, or after the Effective Date, without any requirement for Bankruptcy Court review or approval.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "To the extent any such regulatory approvals or other authorizations, consents, rulings, or documents are necessary to implement and effectuate the Prepackaged Plan, it is a condition precedent to the Effective Date that they be obtained. 1.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Parent will remain the holder of the new drug application for XPOVIO \u00ae (selinexor) following the Effective Date, and neither the Reorganization Transaction nor the Sale Transaction (if structured as an equity sale) is expected to require a transfer of the Company\u2019s FDA approvals.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The applicable waiting period is generally 30 days, except that it is 15 days for acquisitions of assets or voting securities of a debtor effected pursuant to section 363(b) of the Bankruptcy Code.",
+     "tags": [
+      "sale",
+      "distress"
+     ]
+    },
+    {
+     "s": "Any Sale Transaction may also be subject to premerger notification under the HSR Act and, to the extent the Purchaser is a foreign person, review by CFIUS, as well as other applicable federal, state, local, or foreign antitrust, competition, foreign investment, or sector-specific approvals.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "In the event of a Reorganization Transaction, the Existing Common Stock Interests will be canceled, and the Reorganized Debtors will take all actions reasonably necessary, to the extent permitted by applicable law, to delist the Existing Common Stock Interests from Nasdaq (to the extent not previously delisted), to terminate Parent\u2019s registration under section 12 of the Exchange Act, to terminate Parent\u2019s effective registration statements under the Securities Act, and to suspend Parent\u2019s reporting obligations under section 15(d) of the Exchange Act.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "NewCo will emerge from the Chapter 11 Cases as a privately held company, the New Common Stock and the MF CVRs will not be listed on any securities exchange at the time of consummation of the Reorganization Transaction, and NewCo will not voluntarily report under the Exchange Act or any other reporting requirements promulgated by the SEC.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "See Article IV.C of this Disclosure Statement, entitled \u201cThe Prepackaged Plan,\u201d and Article XI of this Disclosure Statement, entitled \u201cCertain Securities Law Matters.\u201d H.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "What happens to my recovery if the Prepackaged Plan is not confirmed or does not go effective?",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "In the event that the Prepackaged Plan is not confirmed or does not go effective, there is no assurance that the Debtors will be able to reorganize their businesses or consummate any sale transaction.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "For a more detailed description of the consequences of an extended chapter 11 case, see Article VIII.A of this Disclosure Statement, entitled \u201cBankruptcy Law Considerations.\u201d For a more detailed description of a liquidation scenario, see Article X.C of this Disclosure Statement, entitled \u201cBest Interests of Creditors/Liquidation Analysis,\u201d and the Liquidation Analysis attached hereto as Exhibit D .",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "If the Prepackaged Plan provides that I get a distribution, do I get it upon Confirmation or when the Prepackaged Plan goes effective, and what is meant by \u201cConfirmation,\u201d \u201cEffective Date,\u201d and \u201cConsummation?\u201d \u201cConfirmation\u201d of the Prepackaged Plan refers to approval of the Prepackaged Plan by the Bankruptcy Court.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Confirmation of the Prepackaged Plan does not guarantee that you will receive the distribution indicated under the Prepackaged Plan.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "After Confirmation of the Prepackaged Plan by the Bankruptcy Court, there are conditions that need to be satisfied or waived so that the Prepackaged Plan can go effective. 17 Initial distributions to Holders of Allowed Claims will only be made on the date the Prepackaged Plan becomes effective\u2014the \u201c Effective Date \u201d\u2014or as soon as reasonably practicable thereafter, as specified in the Prepackaged Plan.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "\u201cConsummation\u201d of the Prepackaged Plan refers to the occurrence of the Effective Date.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "See Article IV.C of this Disclosure Statement, entitled \u201cThe Prepackaged Plan,\u201d and Article X of this Disclosure Statement, entitled \u201cConfirmation of the Prepackaged Plan,\u201d for a discussion of the conditions precedent to Consummation of the Prepackaged Plan, which, in the event of a Reorganization Transaction, include the consummation of the Merger substantially concurrently with the Effective Date.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Debtors, the Reorganized Debtors, or Post-Effective Date Debtors, as applicable, shall fund distributions under the Prepackaged Plan with (a) the Debtors\u2019 Cash on hand, (b) Cash generated from operations, (c) if the Reorganization Transaction is consummated, the Reorganized Parent Common Stock, the DIP Facility, and the NewCo Facility, and (d) if the Sale Transaction is consummated, the proceeds of the Sale Transaction.",
+     "tags": [
+      "dip",
+      "plan"
+     ]
+    },
+    {
+     "s": "Are there risks to owning the New Common Stock and the MF CVRs upon emergence from chapter 11?",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "See Article VIII of this Disclosure Statement, entitled \u201cRisk Factors,\u201d including Article VIII.C, entitled \u201cRisks Related to the Merger and the Consideration to Be Issued in a Reorganization Transaction.\u201d L.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Is there potential litigation related to the Prepackaged Plan?",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Parties in interest may object to the approval of this Disclosure Statement and may object to Confirmation of the Prepackaged Plan as well, which objections potentially could give rise to litigation.",
+     "tags": [
+      "fight",
+      "plan"
+     ]
+    },
+    {
+     "s": "In the event that it becomes necessary to confirm the Prepackaged Plan over the rejection of certain Classes, the Debtors may seek confirmation of the Prepackaged Plan notwithstanding the dissent of such rejecting Classes.",
+     "tags": [
+      "fight",
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Bankruptcy Court may confirm the Prepackaged Plan pursuant to the \u201ccramdown\u201d provisions of the Bankruptcy Code, which allow the Bankruptcy Court to confirm a plan that has been rejected by an impaired Class if it determines that the Prepackaged Plan satisfies section 1129(b) of the Bankruptcy Code.",
+     "tags": [
+      "fight",
+      "vote",
+      "distress"
+     ]
+    },
+    {
+     "s": "The Prepackaged Plan provides that section 1129(a)(10) of the Bankruptcy Code will be satisfied for purposes of Confirmation by acceptance of the Prepackaged Plan by one or more of the Classes entitled to vote.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Because Classes 9, 10, and 11 are deemed to reject the Prepackaged Plan, the Debtors will seek nonconsensual Confirmation of the Prepackaged Plan with respect to such Classes.",
+     "tags": [
+      "fight",
+      "plan"
+     ]
+    },
+    {
+     "s": "See Article X.F of this Disclosure Statement, entitled \u201cConfirmation Without Acceptance by All Impaired Classes.\u201d 18 M.",
+     "tags": [
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "Will the final amount of Allowed General Unsecured Claims affect the recovery of Holders of Allowed General Unsecured Claims under the Prepackaged Plan?",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Except to the extent that a Holder of an Allowed General Unsecured Claim agrees to different treatment, on and after the Effective Date, the Debtors shall continue to pay or dispute each General Unsecured Claim in the ordinary course of business as if the Chapter 11 Cases had never been commenced.",
+     "tags": [
+      "fight",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "How will the preservation of the Causes of Action impact my recovery under the Prepackaged Plan?",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Reorganized Debtors or Post-Effective Date Debtors, as applicable, may pursue such retained Causes of Action, as appropriate, in accordance with the best interests of the Reorganized Debtors or Post-Effective Date Debtors.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "No Entity (other than the Released Parties) may rely on the absence of a specific reference in the Prepackaged Plan, the Plan Supplement, or this Disclosure Statement to any Cause of Action against it as any indication that the Debtors or the Reorganized Debtors (or Post-Effective Date Debtors), as applicable, will not pursue any and all available Causes of Action of the Debtors against it.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Debtors and Reorganized Debtors (or Post-Effective Date Debtors, as applicable) expressly reserve all rights to prosecute any and all Causes of Action against any Entity, except as otherwise expressly provided in the Prepackaged Plan, including Article VIII of the Prepackaged Plan.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "For the avoidance of doubt, the Debtors and the Reorganized Debtors (or Post- 19 Effective Date Debtors, as applicable) do not reserve any Causes of Action that have been expressly released or exculpated pursuant to the Prepackaged Plan (including, for the avoidance of doubt, Claims and Causes of Action against the Consenting Stakeholders released pursuant to the releases by the Debtors provided in Article VIII.C of the Prepackaged Plan and the exculpation contained in Article VIII.E of the Prepackaged Plan).",
+     "tags": [
+      "support",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Reorganized Debtors and Post-Effective Date Debtors reserve and shall retain such Causes of Action of the Debtors notwithstanding the rejection or repudiation of any Executory Contract or Unexpired Lease during the Chapter 11 Cases or pursuant to the Prepackaged Plan.",
+     "tags": [
+      "fight",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "In accordance with section 1123(b)(3) of the Bankruptcy Code, any Causes of Action that a Debtor may hold against any Entity shall vest in the Reorganized Debtors or Post-Effective Date Debtors, except as otherwise expressly provided in the Prepackaged Plan, including Article VIII of the Prepackaged Plan.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The applicable Reorganized Debtors or Post-Effective Date Debtors, through their authorized agents or representatives, shall retain and may exclusively enforce any and all such Causes of Action.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Reorganized Debtors or Post-Effective Date Debtors shall have the exclusive right, authority, and discretion to determine and to initiate, file, prosecute, enforce, abandon, settle, compromise, release, withdraw, or litigate to judgment any such Causes of Action and to decline to do any of the foregoing without the consent or approval of any third party or further notice to or action, order, or approval of the Bankruptcy Court.",
+     "tags": [
+      "fight",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Debtors\u2019 releases, third-party releases, exculpation, and injunction provisions included in the Prepackaged Plan are an integral part of the Debtors\u2019 overall restructuring efforts and were an essential element of the negotiations among the Debtors and the Consenting Stakeholders in obtaining their support for the Prepackaged Plan pursuant to the terms of the Restructuring Support Agreement.",
+     "tags": [
+      "support",
+      "fight"
+     ]
+    },
+    {
+     "s": "(B) EACH REORGANIZED DEBTOR OR POST-EFFECTIVE DATE DEBTOR, AS APPLICABLE;",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "(M) ALL HOLDERS OF CLAIMS OR INTERESTS THAT ABSTAIN FROM VOTING ON THE PREPACKAGED PLAN AND WHO DO NOT AFFIRMATIVELY OPT OUT OF THE RELEASES PROVIDED BY THE PREPACKAGED PLAN BY CHECKING THE BOX ON THE APPLICABLE BALLOT INDICATING THAT THEY OPT NOT TO GRANT THE RELEASES PROVIDED IN THE PREPACKAGED PLAN;",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "(N) ALL HOLDERS OF CLAIMS OR INTERESTS THAT VOTE TO REJECT THE PREPACKAGED PLAN AND WHO DO NOT AFFIRMATIVELY OPT OUT OF THE RELEASES PROVIDED BY THE PREPACKAGED PLAN BY CHECKING THE BOX ON THE APPLICABLE BALLOT OR NOTICE OF NON-VOTING STATUS, AS APPLICABLE, INDICATING THAT THEY OPT NOT TO GRANT THE RELEASES PROVIDED IN THE PREPACKAGED PLAN;",
+     "tags": [
+      "fight",
+      "vote"
+     ]
+    },
+    {
+     "s": "(O) ALL HOLDERS OF CLAIMS OR INTERESTS THAT ARE DEEMED TO REJECT THE PREPACKAGED PLAN AND WHO AFFIRMATIVELY OPT IN TO THE RELEASES PROVIDED BY THE PREPACKAGED PLAN BY CHECKING THE BOX ON THE APPLICABLE NOTICE OF NON-VOTING STATUS INDICATING THAT THEY OPT TO GRANT THE RELEASES PROVIDED IN THE PREPACKAGED PLAN;",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Based on the foregoing, the Debtors believe that the releases and exculpations in the Prepackaged Plan are necessary and appropriate and meet the requisite legal standard promulgated by the United States Court of Appeals for the Fifth Circuit.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "The release, exculpation, and injunction provisions that are contained in the Prepackaged Plan are copied in pertinent part below. 1.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "The presentation or filing of the Confirmation Order to or with any federal, state, provincial, or local agency, records office, or department shall constitute good and sufficient evidence of, but shall not be required to effect, the termination of such Liens.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Entry of the Confirmation Order shall constitute the Bankruptcy Court\u2019s approval, pursuant to Bankruptcy Rule 9019, of the Debtor Release, which includes by reference each of the related provisions and definitions contained in the Prepackaged Plan and, further, shall constitute the Bankruptcy Court\u2019s finding that the Debtor Release is: (i) in exchange for good and valuable consideration provided by the Released Parties, including the Released Parties\u2019 substantial contributions to facilitating the Restructuring Transactions and implementing the Prepackaged Plan;",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "(v) given and made after reasonable investigation by the Debtors and after due notice and opportunity for a hearing; and (vi) a bar to any of the Debtors, their Estates, the Reorganized Debtors, the Post-Effective Date Debtors, the Post-Effective Date Plan Administrator, or any Person seeking to exercise the rights of the Debtors or their Estates asserting any Claim or Cause of Action released pursuant to the Debtor Release . 3.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Notwithstanding anything to the contrary in the foregoing, the releases set forth above do not release (a) any obligations arising on or after the Effective Date of any party or Entity under the Definitive Documents, or any document, instrument, or agreement (including those set forth in the Plan Supplement) executed to implement the Prepackaged Plan; or (b) any Causes of Action included in the Schedule of Retained Causes of Action.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Entry of the Confirmation Order shall constitute the Bankruptcy Court\u2019s approval, pursuant to Bankruptcy Rule 9019, of the Third-Party Release, which includes by reference each of the related provisions and definitions contained in the Prepackaged Plan, and, further, shall constitute the Bankruptcy Court\u2019s finding that the Third-Party Release is: (i) an integrated and global good faith compromise and settlement that is non-severable from the provisions of the Prepackaged Plan;",
+     "tags": [
+      "fight",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "(iii) essential to the confirmation of the Prepackaged Plan;",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "(v) a good faith settlement and compromise of the Claims or Causes of Action released by the Third-Party Release;",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "(viii) given and made after due notice and opportunity for a hearing; and (ix) a bar to any of the Releasing Parties asserting any Claim or Cause of Action released pursuant to the Third-Party Release. 4.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "No Entity or Person may commence or pursue a Claim or Cause of Action of any kind against any of the Exculpated Parties or the 1125(e) Exculpated Parties that arose or arises from, in whole or in part, a Claim or Cause of Action subject to this paragraph, without the Bankruptcy Court specifically authorizing such Entity or Person to bring such Claim or Cause of Action against such Exculpated Party or 1125(e) Exculpated Party.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Bankruptcy Court will have sole and exclusive jurisdiction to adjudicate the underlying colorable Claim or Cause of Action. 5.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "No Person or Entity may commence, continue, amend or pursue a Claim or Cause of Action, as applicable, of any kind against the Debtors, the Reorganized Debtors, the Post-Effective Date Debtors, the Exculpated Parties, or the Released Parties, as applicable, that relates to or is reasonably likely to relate to any act or omission in connection with, relating to, or arising out of a Claim or Cause of Action, as applicable, subject to Article VIII .",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "F of the Prepackaged Plan, without the Bankruptcy Court (a) first determining, after notice and a hearing, that such Claim or Cause of Action, as applicable, represents a colorable Claim of any kind, and (b) specifically authorizing such Person or Entity to bring such Claim or Cause of Action, as applicable, against any such Debtor, Reorganized Debtor, Post-Effective Date Debtor, Exculpated Party, or Released Party, as applicable.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Bankruptcy Court will have sole and exclusive jurisdiction to adjudicate the underlying colorable Claim or Cause of Action.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Upon entry of the Confirmation Order, all Holders of Claims and Interests and their respective current and former employees, agents, officers, directors, principals, and direct and indirect Affiliates shall be enjoined from taking any actions to interfere with the implementation or Consummation of the Prepackaged Plan.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Each Holder of an Allowed Claim or Allowed Interest, as applicable, by accepting, or being eligible to accept, distributions under or Reinstatement of such Allowed Claim or Allowed Interest, as applicable, pursuant to the Prepackaged Plan, shall be deemed to have consented to the injunction provisions set forth in the Prepackaged Plan. 26 For more detail, see Article VIII of the Prepackaged Plan, entitled \u201cSettlement, Release, Injunction, and Related Provisions,\u201d which is incorporated herein by reference.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "(prevailing Central Time), unless otherwise extended by the Bankruptcy Court or the Debtors.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "How do I vote to accept or reject the Prepackaged Plan?",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Detailed instructions regarding how to vote on the Prepackaged Plan are contained on the ballots distributed to Holders of Claims that are entitled to vote on the Prepackaged Plan (each, a \u201c Ballot \u201d).",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "For your vote to be counted, your Ballot must be properly completed, executed, and delivered as directed, so that it is actually received by the Debtors\u2019 proposed claims, noticing, and solicitation agent, Stretto, Inc.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "In light of the length of the solicitation period, Holders are strongly encouraged to submit their Ballots electronically through the Claims and Balloting Agent\u2019s online portal (the \u201c E-Portal \u201d) at https://cases.stretto.com/KPTI or by electronic mail to the Claims and Balloting Agent in accordance with the instructions set forth on the Ballot .",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "See Article IX of this Disclosure Statement, entitled \u201cSolicitation and Voting,\u201d for more information.",
+     "tags": [
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "Why is the Bankruptcy Court holding a Combined Hearing?",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Section 1128(a) of the Bankruptcy Code requires the Bankruptcy Court to hold a hearing on confirmation of the Prepackaged Plan and recognizes that any party in interest may object to Confirmation of the Prepackaged Plan.",
+     "tags": [
+      "fight",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Section 105(d)(2)(B)(vi) of the Bankruptcy Code, Section P of the Procedures for Complex Cases in the Southern District of Texas, and Bankruptcy Local Rule 3016-2 allow the Bankruptcy Court to combine the hearing on the adequacy of this Disclosure Statement and the hearing to confirm the Prepackaged Plan.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Debtors also intend to file with the Bankruptcy Court, in advance of the first day hearing, a preliminary declaration of the Claims and Balloting Agent setting forth the results of the Solicitation as of the Petition Date and, following the Voting Deadline, a final declaration setting forth the final tabulation of votes.",
+     "tags": [
+      "vote",
+      "distress"
+     ]
+    },
+    {
+     "s": "The confirmation of a plan of reorganization by a bankruptcy court binds the debtor, any issuer of securities under a plan of reorganization, any person acquiring property under a plan of reorganization, any creditor or equity interest holder of a debtor, and any other person or entity as may be ordered by the bankruptcy court in accordance with the applicable provisions of the Bankruptcy Code.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Subject to certain limited exceptions, the order issued by the bankruptcy court confirming a plan of reorganization discharges a debtor from any debt that arose before the confirmation of such plan of reorganization and provides for the treatment of such debt in accordance with the terms of the confirmed plan of reorganization.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "In the event of a Reorganization Transaction, the Debtors are reorganizing under chapter 11 of the Bankruptcy Code, and the occurrence of the Effective Date means that the Debtors will not be liquidated or forced to go out of business; rather, the Company\u2019s business will be combined with Ayrmid\u2019s business under NewCo with a deleveraged balance sheet.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Following Confirmation, the Prepackaged Plan will be consummated on the Effective Date, which is the first Business Day after the Confirmation Date on which (a) no stay of the Confirmation Order is in effect and (b) all conditions to Consummation have been satisfied or waived ( see Article IX of the Prepackaged Plan), including, in the event of a Reorganization Transaction, the consummation of the Merger substantially concurrently with the Effective Date.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "On or after the Effective Date, and unless otherwise provided in the Prepackaged Plan, the Reorganized Debtors may operate their businesses and, except as otherwise provided by the Prepackaged Plan, may use, acquire, or dispose of property and compromise or settle any Claims, Interests, or Causes of Action without supervision or approval by the Bankruptcy Court and free of any restrictions of the Bankruptcy Code or Bankruptcy Rules.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "In either case, the Debtors expect to continue to operate in the ordinary course during the Chapter 11 Cases and to continue to make XPOVIO available to patients without interruption.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Additionally, upon the Effective Date, all actions contemplated by the Prepackaged Plan will be deemed authorized and approved.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Will any party have significant influence over the corporate governance and operations of NewCo and the Reorganized Debtors?",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "In the event of a Reorganization Transaction, as of the Effective Date, the terms of the then-sitting members of the boards of directors of the Debtors shall expire, and the initial boards of directors of the Reorganized Debtors (including NewCo), as well as the officers of each of the Reorganized Debtors (including NewCo), shall be appointed in accordance with the New Corporate Governance Documents.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "To the extent known, the identity and affiliation of any Person proposed to serve on the New Board, the Persons who will serve as officers of the Reorganized Debtors (including NewCo), and the identity and compensation of any insider that will be employed or retained by the Reorganized Debtors (including NewCo) will be disclosed in the Plan Supplement or prior to the Combined Hearing.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Consummation of the Prepackaged Plan may result in a small number of holders, including the former equityholders of Ayrmid and certain members of the Ad Hoc Group, each owning a significant percentage of the New Common Stock, and such holders may be in a position to control or significantly influence matters requiring approval by the holders of New Common Stock, including the election of directors and the approval of a change of control of NewCo.",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "Ayrmid is majority-owned by certain funds managed by Highbridge Capital Management, LLC, which is also a member of the Ad Hoc Group; see Article VI.G of this Disclosure Statement.",
+     "tags": [
+      "group",
+      "plan"
+     ]
+    },
+    {
+     "s": "Who do I contact if I have additional questions with respect to this Disclosure Statement or the Prepackaged Plan?",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "If you have any questions regarding this Disclosure Statement or the Prepackaged Plan, please contact the Claims and Balloting Agent, Stretto, Inc., via one of the following methods: By regular mail, hand delivery, or overnight mail at: Karyopharm Therapeutics Inc.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Debtors believe that the Prepackaged Plan provides for a larger distribution to the Debtors\u2019 creditors and equity holders than would otherwise result from any other available alternative.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "The Debtors believe that the Prepackaged Plan, which contemplates a significant deleveraging of the Debtors\u2019 balance sheet, positions the XPOVIO franchise and myelofibrosis program within a larger, better-capitalized commercial platform, preserves the flexibility to pursue a superior Sale Transaction through the Bidding Procedures, and enables the Debtors to emerge from chapter 11 expeditiously, is in the best interest of all Holders of Claims or Interests, and that any other alternatives (to the extent they exist) fail to realize or recognize the value inherent under the Prepackaged Plan.",
+     "tags": [
+      "sale",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Prepackaged Plan is supported by the Debtors and certain Consenting Stakeholders that have executed the Restructuring Support Agreement, which includes Holders of 100% of the 1L Term Loan Claims, 100% of the 1.5L 2028 Notes Claims, 100% of the 2L 2029 Notes Claims, and 100% of the RIFA Claims; the Consenting Preferred Shareholders, which hold 100% of the Existing Preferred Interests; and Ayrmid.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "THE RESTRUCTURING SUPPORT AGREEMENT AND PREPACKAGED PLAN A.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "As more fully described in Article VI.G hereof, over the past year the Company and its Advisors (as defined herein) evaluated the strategic alternatives available to the Company and built consensus among the Ad Hoc Group, the Royalty Investors, and Ayrmid around the Restructuring Transactions.",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "These efforts culminated in (a) commitments from the 1L Lenders (the \u201c DIP Lenders \u201d) to provide the DIP Facility;",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "(b) agreement on the terms of the Reorganization Transaction, subject to the continued Marketing and Sale Process and the Debtors\u2019 right to pursue a higher or otherwise better Sale Transaction; and (c) the support of the Consenting Stakeholders for the Restructuring Transactions, the Prepackaged Plan, and the commencement of the Chapter 11 Cases.",
+     "tags": [
+      "support",
+      "distress"
+     ]
+    },
+    {
+     "s": "That support is memorialized in the Restructuring Support Agreement, a copy of which is attached hereto as Exhibit B .",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "The Restructuring Support Agreement will allow the Debtors to proceed expeditiously through chapter 11 to a successful emergence or, if a Successful Bid is received, a value-maximizing Sale Transaction.",
+     "tags": [
+      "support",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The milestones under the Restructuring Support Agreement are set forth in Article VII.B hereof.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Together, the Restructuring Support Agreement and the Prepackaged Plan provide a pathway toward a comprehensive restructuring of the Debtors\u2019 prepetition funded debt, preserve the going-concern value of the XPOVIO franchise and the myelofibrosis program, and provide for an equitable distribution to the Debtors\u2019 stakeholders, all while minimizing disruption to day-to-day operations and to the patients who depend on XPOVIO.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Participation in the DIP Facility was offered ratably, on the same terms, to all 1L Lenders.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "On the Petition Date, the Debtors intend to file the DIP Motion seeking approval of the DIP Facility on an interim and final basis.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "The terms of the DIP Facility are summarized in the DIP Motion and set forth in the DIP Facility Documents.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "On the Effective Date, in the event of a Reorganization Transaction, Allowed DIP New Money Claims will be repaid in Cash from up to $50,000,000 of the proceeds of the NewCo Facility and the Debtors\u2019 unrestricted Cash on hand at closing in excess of the reserves provided for in the Prepackaged Plan, and the Holders of any Allowed Equitized DIP New Money Claims and Allowed DIP Roll-Up Claims will receive their Pro Rata shares of the DIP New Money Equity Distribution and the DIP Roll-Up Equity Distribution, respectively (which will be exchanged in the Merger for Merger Consideration).",
+     "tags": [
+      "dip",
+      "plan"
+     ]
+    },
+    {
+     "s": "In the event of a Sale Transaction, the Allowed DIP Claims will be paid in full in Cash from the proceeds of the Sale Transaction on the Effective Date.",
+     "tags": [
+      "dip",
+      "plan"
+     ]
+    },
+    {
+     "s": "See Article III.F of this Disclosure Statement.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The marketing process for the Debtors\u2019 assets, the submission and evaluation of Qualified Bids, any Auction, and the selection of any Successful Bid shall be conducted in accordance with the Restructuring Support Agreement, the Bidding Procedures, and the Bidding Procedures Order, and any Sale Transaction shall be implemented in accordance with the Restructuring Support Agreement, the Bidding Procedures, the Purchase Agreement, and the Confirmation Order or the Sale Order, as applicable.",
+     "tags": [
+      "support",
+      "sale",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Bid Protections shall be earned upon the selection of a Successful Bid submitted by an Entity other than Ayrmid and shall constitute Allowed Administrative Claims pursuant to sections 105(a), 503(b), and 507(a)(2) of the Bankruptcy Code with priority over all other Administrative Claims of the kind specified in sections 503(b)(1) and 507(a) of the Bankruptcy Code, subject and subordinate to the DIP Claims and the Carve-Out, without further order of the Bankruptcy Court.",
+     "tags": [
+      "dip",
+      "distress"
+     ]
+    },
+    {
+     "s": "The foregoing shall occur in each case without further solicitation of votes on the Prepackaged Plan and without the need for further order of the Bankruptcy Court other than the Confirmation Order; provided that the Confirmation Order shall provide that the Bankruptcy Court retains jurisdiction to resolve any dispute arising in connection therewith. 33 3.",
+     "tags": [
+      "fight",
+      "vote",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "These actions to effectuate the Restructuring Transactions may include: (a) the execution and delivery of appropriate agreements or other documents of merger, amalgamation, consolidation, restructuring, conversion, disposition, transfer, arrangement, continuance, dissolution, sale, purchase, or liquidation containing terms that are consistent with the terms of the Prepackaged Plan and the Restructuring Support Agreement and that satisfy the applicable requirements of applicable Law and any other terms to which the applicable Entities may agree;",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "(b) the execution and delivery of appropriate instruments of transfer, assignment, assumption, or delegation of any asset, property, right, liability, debt, or obligation on terms consistent with the terms of the Prepackaged Plan and the Restructuring Support Agreement and having other terms to which the applicable Entities may agree;",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "(d) the issuance of the Reorganized Parent Common Stock and the New Common Stock, including the Omisirge Contingent Equity;",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "(g) the execution and delivery of the New Corporate Governance Documents, and any certificates or articles of incorporation, bylaws, or such applicable formation documents (if any) of each Reorganized Debtor or Post-Effective Date Debtor, as applicable (including all actions to be taken, undertakings to be made, and obligations to be incurred and fees and expenses to be paid by the Debtors or the Reorganized Debtors or Post-Effective Date Debtors, as applicable);",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "If the Reorganization Transaction is to be consummated, on the Effective Date or as soon as reasonably practicable thereafter, the Reorganized Debtors, as applicable, shall issue or enter into all securities, notes, instruments, certificates, and other documents required to be issued or entered into pursuant to the Restructuring Transactions in accordance with the Restructuring Transactions Memorandum.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "On the Effective Date, the New Board shall be established, and the Reorganized Debtors shall adopt their New Corporate Governance Documents.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Reorganized Debtors shall be authorized to adopt any other agreements, documents, and instruments and to take any other actions contemplated under the Prepackaged Plan as necessary to consummate the Prepackaged Plan.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Cash payments to be made pursuant to the Prepackaged Plan will be made by the Debtors or the Reorganized Debtors, as applicable.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Debtors and the Reorganized Debtors will be entitled to transfer funds between and among themselves as they determine to be necessary or appropriate to enable the Debtors or the Reorganized Debtors, as applicable, to satisfy their obligations under the Prepackaged Plan.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "From and after the Effective Date, the Reorganized Debtors, subject to any applicable limitations set forth in any post-Effective Date agreement, shall have the right and authority without further order of the Bankruptcy Court to raise additional capital and obtain additional financing, subject to the New Corporate Governance Documents and the NewCo Facility Documents, as the Governing Bodies of the applicable Reorganized Debtors deem appropriate. b.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "In the event the Sale Transaction occurs, the Sale Transaction will be effectuated either by (a) one or more equity sale(s) under the Prepackaged Plan or (b) one or more asset sale(s) pursuant to section 363 of the Bankruptcy Code or the Prepackaged Plan, in each case, with such Sale Transaction Documents to be set forth in the Plan Supplement or Filed with the Bankruptcy Court. 35 4.",
+     "tags": [
+      "sale",
+      "distress"
+     ]
+    },
+    {
+     "s": "After the Effective Date, the respective certificate(s) of incorporation and bylaws (or other formation documents) of one or more of the Reorganized Debtors or Post-Effective Date Debtors may be amended or modified on the terms therein without supervision or approval by the Bankruptcy Court and free of any restrictions of the Bankruptcy Code or Bankruptcy Rules.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "After the Effective Date, one or more of the Reorganized Debtors or the Post-Effective Date Debtors may be disposed of, dissolved, wound down, or liquidated without supervision or approval by the Bankruptcy Court and free of any restrictions of the Bankruptcy Code or Bankruptcy Rules. 5.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Vesting of Assets in the Reorganized Debtors or Post-Effective Date Debtors .",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "On and after the Effective Date, except as otherwise provided in the Prepackaged Plan, each Reorganized Debtor or Post-Effective Date Debtor, as applicable, may operate its business and may use, acquire, or dispose of property and compromise or settle any Claims, Interests, or Causes of Action without supervision or approval by the Bankruptcy Court and free of any restrictions of the Bankruptcy Code or Bankruptcy Rules. 6.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Upon the satisfaction or discharge in full pursuant to the Prepackaged Plan of an Allowed Secured Claim (including Allowed DIP Claims), or promptly thereafter, all mortgages, deeds of trust, Liens, pledges, or other security interests against any property of the Estates shall be fully released and discharged, and all of the right, title, and interest of any holder of such mortgages, deeds of trust, Liens, pledges, or other security interests shall revert to the Reorganized Debtors or Post-Effective Date Debtors and their successors and assigns.",
+     "tags": [
+      "dip",
+      "plan"
+     ]
+    },
+    {
+     "s": "The presentation or filing of the Confirmation Order to or with any federal, state, provincial, or local agency, records office, or department shall constitute good and sufficient evidence of, but shall not be required to effect, the termination of such Liens.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Debtors, the Reorganized Debtors, or Post-Effective Date Debtors, as applicable, shall fund distributions under the Prepackaged Plan with (a) the Debtors\u2019 Cash on hand, (b) Cash generated from operations, (c) if the Reorganization Transaction is consummated, the Reorganized Parent Common Stock, the DIP Facility, and the NewCo Facility, and (d) if the Sale Transaction is consummated, the proceeds of the Sale Transaction. 37 9.",
+     "tags": [
+      "dip",
+      "plan"
+     ]
+    },
+    {
+     "s": "In connection with the Reorganization Transaction, the issuance of the Reorganized Parent Common Stock (comprising the Reorganized Parent Equity Distribution) pursuant to the Prepackaged Plan and the issuance of the New Common Stock (as part of the Merger Consideration) pursuant to the Merger Agreement shall be hereby authorized without the need for any further corporate or similar action and without any further action by the Holders of Claims or Interests.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Reorganized Parent and NewCo, as applicable, shall be authorized to issue the number of shares, units or equity interests of Reorganized Parent Common Stock and New Common Stock, respectively, required to be issued under the Prepackaged Plan and the Merger Agreement and pursuant to their respective New Corporate Governance Documents.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "On the Effective Date, the Debtors or Reorganized Debtors, as applicable, shall issue or enter into all Securities, notes, instruments, certificates, and other documents required to be issued or entered into pursuant to the Prepackaged Plan.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The New Corporate Governance Documents shall be effective as of the Effective Date and, as of such date, shall be deemed to be valid, binding, and enforceable in accordance with their respective terms.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Subject to the agreement of the Required Consenting Funded Debt Parties and Ayrmid, NewCo may be a newly formed or an existing entity for the purposes of consummating the Merger, in either case to be determined on or prior to the Effective Date.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Solely in the event of the Reorganization Transaction, on the Effective Date and immediately after the issuance of the Reorganized Parent Equity Distribution, the Merger shall be consummated in accordance with the Merger Agreement and the Restructuring Transactions Memorandum as a Restructuring Transaction pursuant to sections 1123(a)(5) and 1123(b)(3) of the Bankruptcy Code.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "For the avoidance of doubt, any New Common Stock or MF CVRs distributed on account of Allowed Equitized DIP New Money Claims and Allowed DIP Roll-Up Claims shall be allocated solely from the Merger Consideration otherwise distributable to the Holders of Allowed Prepetition Funded Debt Claims and shall not reduce or dilute the New Common Stock allocable to the equityholders of Ayrmid or the Omisirge Contingent Equity.",
+     "tags": [
+      "dip",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Merger Agreement, the Merger, and the issuance of the Merger Consideration shall be deemed authorized and approved by the Confirmation Order without the need for any further corporate or similar action or any further action by Holders of Claims or Interests, and the Confirmation Order shall constitute all approvals and consents required under applicable non-bankruptcy Law for the consummation of the Merger.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Solely in the event of a Reorganization Transaction, on the Effective Date substantially concurrently with the consummation of the Merger, NewCo shall enter into the MF CVR Agreement and shall issue the MF CVRs to the Disbursing Agent for distribution as part of the Merger Consideration to the Holders of Allowed Prepetition Funded Debt Claims, Allowed Equitized DIP New Money Claims, and Allowed DIP Roll-Up Claims in accordance with Article II.B, Article III.B, and Article IV.J of the Prepackaged Plan.",
+     "tags": [
+      "dip",
+      "plan"
+     ]
+    },
+    {
+     "s": "The MF CVR Agreement and the MF CVRs shall be effective as of the Effective Date and, as of such date, shall be deemed to be valid, binding, and enforceable obligations of NewCo in accordance with their respective terms. 12.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The obligations under the New Royalty Agreement shall be unsecured obligations of NewCo and its applicable subsidiaries and shall not be secured by any Lien on any assets of NewCo, the Reorganized Debtors, or their respective subsidiaries.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The New Royalty Agreement shall replace and supersede the RIFA in its entirety, and on the Effective Date the RIFA (including any change of control payment, premium, or similar amount thereunder) shall be canceled, released, and discharged in accordance with Article IV.F of the Prepackaged Plan.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Entry into the New Royalty Agreement and the performance of NewCo\u2019s obligations thereunder shall be authorized without the need for any further corporate or similar action and without any further action by the Debtors, the Reorganized Debtors, or the Holders of Claims or Interests. 13.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "In connection with the Reorganization Transaction, on the Effective Date and immediately after the consummation of the Merger, entry into the NewCo Facility Documents by NewCo (or such other borrower identified in the NewCo Facility Documents) and the applicable guarantors, the incurrence of the obligations thereunder, and the granting of the related guarantees, Liens, and security interests shall be authorized without the need for any further corporate or similar action and without any further action by Holders of Claims or Interests.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Confirmation of the Prepackaged Plan shall be deemed authorization for the Debtors or the Reorganized Debtors, as applicable, to, without further notice to or order of the Bankruptcy Court, act or take action under applicable Law, regulation, order, or rule as may be necessary or appropriate to enter into, execute, deliver, and perform the NewCo Facility Documents, including the payment of all fees, indemnities, and expenses provided for therein.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Upon the Effective Date, all actions contemplated under the Prepackaged Plan, the Plan Supplement, and the Restructuring Transactions Memorandum shall be deemed authorized and approved in all respects, including: (a) the issuance and distribution of the Reorganized Parent Common Stock and the New Common Stock (including the Omisirge Contingent Equity, when and if issuable);",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "(g) all other actions contemplated under the Prepackaged Plan (whether to occur before, on, or after the Effective Date);",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "(i) the rejection, assumption, or assumption and assignment, as applicable, of Executory Contracts and Unexpired Leases; and (j) all other acts or actions 42 contemplated or reasonably necessary or appropriate to promptly consummate the Restructuring Transactions contemplated by the Prepackaged Plan (whether to occur before, on, or after the Effective Date).",
+     "tags": [
+      "fight",
+      "plan"
+     ]
+    },
+    {
+     "s": "All matters provided for in the Prepackaged Plan involving the corporate structure of the Debtors or the Reorganized Debtors, and any corporate, partnership, limited liability company, or other governance action required by the Debtors or the Reorganized Debtors, as applicable, in connection with the Prepackaged Plan shall be deemed to have occurred and shall be in effect, without any requirement of further action by the Security holders, members, directors, or officers of the Debtors or the Reorganized Debtors, as applicable.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The authorizations and approvals contemplated by Article IV.M of the Prepackaged Plan shall be effective notwithstanding any requirements under non-bankruptcy Law. 15.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "In the event of a Reorganization Transaction, on or immediately prior to the Effective Date, the New Corporate Governance Documents shall be automatically adopted by the applicable Reorganized Debtors and become effective.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "To the extent required under the Prepackaged Plan or applicable non-bankruptcy Law, each of the Reorganized Debtors will file its New Corporate Governance Documents with the applicable Secretaries of State or other applicable authorities in its respective state or country of organization if and to the extent required in accordance with the applicable Laws of the respective state or country of organization.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The New Corporate Governance Documents will prohibit the issuance of non-voting equity Securities, to the extent required under section 1123(a)(6) of the Bankruptcy Code.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "After the Effective Date, the Reorganized Debtors may amend and restate their respective New Corporate Governance Documents in accordance with the terms thereof, and the Reorganized Debtors may file such amended certificates or articles of incorporation, bylaws, or such other applicable formation documents, and other constituent documents as permitted by the Laws of the respective states, provinces, or countries of incorporation and the New Corporate Governance Documents. a.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Directors and Officers of the Reorganized Debtors.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "As of the Effective Date, the terms of the current members of the board of directors of the Debtors shall expire and the existing officers of the Debtors shall be automatically removed as officers, and the New Board and new officers of each of the Reorganized Debtors (including NewCo) shall be appointed.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "In the event of a Reorganization Transaction, on the Effective Date, except as otherwise provided in Articles V.E and V.F and elsewhere in the Prepackaged Plan, all Executory Contracts or Unexpired Leases not otherwise assumed or rejected will be deemed assumed by the applicable Reorganized Debtor (and shall remain in effect notwithstanding the consummation of the Merger) in accordance with the provisions and requirements of sections 365 and 1123 of the Bankruptcy Code, other than those that: (a) are identified on the Rejected Executory Contracts and Unexpired Leases Schedule;",
+     "tags": [
+      "fight",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "(c) have been previously assumed or rejected by the Debtors pursuant to a Final Order;",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "(d) are the subject of a motion to reject that is pending on the Effective Date; or (e) have an ordered or requested effective date of rejection that is after the Effective Date.",
+     "tags": [
+      "fight",
+      "plan"
+     ]
+    },
+    {
+     "s": "In the event of a Sale Transaction, on the Effective Date, except as otherwise provided in Articles V.E and V.F and elsewhere in the Prepackaged Plan, all Executory Contracts or Unexpired Leases not otherwise assumed or rejected will be deemed rejected by the applicable Debtor or Post-Effective Date Debtor in accordance with the provisions and requirements of sections 365 and 1123 of the Bankruptcy Code, other than those that: (a) are identified on the Assumed Executory Contracts and Unexpired Leases Schedule;",
+     "tags": [
+      "fight",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "(c) are the subject of a motion to assume that was Filed on or before the Confirmation Date;",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "After the Petition Date and no later than twenty-one (21) calendar days before the Combined Hearing, the Debtors will serve notices of proposed assumption and proposed Cure amounts (if any) on the counterparties to the Executory Contracts and Unexpired Leases to be assumed, and the Debtors, the Reorganized Debtors, or the Post-Effective Date Debtors, as applicable, will pay any Cure amounts on the Effective Date or as soon as reasonably practicable thereafter (or, if a dispute is unresolved, as soon as reasonably practicable after resolution).",
+     "tags": [
+      "fight",
+      "plan"
+     ]
+    },
+    {
+     "s": "Any objection by a counterparty to a proposed assumption or Cure amount must be Filed, served, and actually received by counsel to the Debtors no later than the date and time specified in the notice (which shall be not less than fourteen (14) days after such notice is served), and a counterparty that fails to object timely will be deemed to have assented to the assumption and Cure amount.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Unless otherwise provided by a Final Order of the Bankruptcy Court, all Proofs of Claim with respect to Claims arising from the rejection of Executory Contracts or Unexpired Leases must be Filed within thirty (30) days after the later of the date of entry of an order approving such rejection, the effective date of such rejection, and the Effective Date, and any such Claim not timely Filed will be automatically disallowed and forever barred.",
+     "tags": [
+      "fight",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "No Entity (other than the Released Parties) may rely on the absence of a specific reference in the Prepackaged Plan, the Plan Supplement, or this Disclosure Statement to any Cause of Action against it as any indication that the Debtors or the Reorganized Debtors (or Post-Effective Date Debtors), as applicable, will not pursue any and all available Causes of Action of the Debtors against it.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Debtors and Reorganized Debtors (or Post-Effective Date Debtors, as applicable) expressly reserve all rights to prosecute any and all Causes of Action against any Entity, except as otherwise expressly provided in the Prepackaged Plan, including Article VIII of the Prepackaged Plan.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "For the avoidance of doubt, the Debtors and the Reorganized Debtors (or Post-Effective Date Debtors, as applicable) do not reserve any Causes of Action that have been expressly released or exculpated pursuant to the Prepackaged Plan (including, for the avoidance of doubt, Claims and Causes of Action against the Consenting Stakeholders released pursuant to the releases by the Debtors provided in Article VIII.C of the Prepackaged Plan and the exculpation contained in Article VIII.E of the Prepackaged Plan).",
+     "tags": [
+      "support",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Reorganized Debtors and Post-Effective Date Debtors reserve and shall retain such Causes of Action of the Debtors notwithstanding the rejection or repudiation of any Executory Contract or Unexpired Lease during the Chapter 11 Cases or pursuant to the Prepackaged Plan.",
+     "tags": [
+      "fight",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "In accordance with section 1123(b)(3) of the Bankruptcy Code, any Causes of Action that a Debtor may hold against any Entity shall vest in the Reorganized Debtors or Post-Effective Date Debtors, except as otherwise expressly provided in the Prepackaged Plan, including Article VIII of the Prepackaged Plan.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The applicable Reorganized Debtors or Post-Effective Date Debtors, through their authorized agents or representatives, shall retain and may exclusively enforce any and all such Causes of Action.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Reorganized Debtors or Post-Effective Date Debtors shall have the exclusive right, authority, and discretion to determine and to initiate, file, prosecute, enforce, abandon, settle, compromise, release, withdraw, or litigate to judgment any such Causes of Action and to decline to do any of the foregoing without the consent or approval of any third party or further notice to or action, order, or approval of the Bankruptcy Court. 46 19.",
+     "tags": [
+      "fight",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "To the extent issuance under section 1145(a) of the Bankruptcy Code is unavailable, the Merger Consideration (to the extent it consists of securities as defined in and for purposes of the Securities Act) will be issued without registration under the Securities Act in reliance upon the exemption set forth in section 4(a)(2) of the Securities Act or Regulation S under the Securities Act, and similar registration exemptions under state or local securities Laws, in each case to the maximum extent permitted thereunder.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The issuance of the New Common Stock and any and all other Securities entered into or issued pursuant to the Prepackaged Plan shall not constitute an invitation or solicitation of an invitation or offer to sell or buy any securities in contravention of any applicable Law in any jurisdiction.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "No action has been taken, nor will be taken, in any jurisdiction that would permit a public offering of any securities (other than securities issued pursuant to section 1145 of the Bankruptcy Code) in any jurisdiction where such action for that purpose is required.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "DTC and any transfer agent shall be required to accept and conclusively rely upon the Prepackaged Plan and Confirmation Order in lieu of a legal opinion regarding whether the New Common Stock or MF CVRs are exempt from registration or eligible for DTC book-entry delivery, settlement and depository services. 47 20. 1146 Exemption.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "To the fullest extent permitted by section 1146(a) of the Bankruptcy Code, any transfers (whether from a Debtor to a Reorganized Debtor, Post-Effective Date Debtor, or to any other Person) of property under or in connection with the Prepackaged Plan or pursuant to: (a) the issuance, distribution, transfer, or exchange of any debt, equity Security, or other interest in the Debtors, Reorganized Debtors or Post-Effective Date Debtors, including the Reorganized Parent Common Stock, the New Common Stock, and the MF CVRs;",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "EX-99.2",
+   "desc": "9EX-99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526444164/d141618dex992.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "(Nasdaq: KPTI) (\u201cKaryopharm\u201d or the \u201cCompany\u201d), a commercial-stage pharmaceutical company pioneering novel cancer therapies, announced today it has entered into a Restructuring Support Agreement with its existing lenders and noteholders and other key stakeholders, which provides for a merger between Ayrmid Ltd.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "(\u201cAyrmid\u201d) and a reorganized Karyopharm (the \u201cTransaction\u201d).",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "To implement the Transaction, Karyopharm has filed voluntary petitions under Chapter 11 of the U.S.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Bankruptcy Code in the United States Bankruptcy Court for the Southern District of Texas.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Company anticipates completing the Transaction through a Chapter 11 plan, and the Company will seek Court approval of bidding procedures, which will allow other parties to submit competing proposals and bids for the Company\u2019s assets.",
+     "tags": [
+      "fight",
+      "sale",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Transaction is expected to close in the first quarter of 2027, subject to the conditions described in the Chapter 11 plan.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Subject to the successful completion of the transaction, we look forward to working with the Karyopharm team to realize that potential and continue delivering important therapies to patients in need.\u201d In connection with this process, Karyopharm has secured commitments for up to $55 million in debtor-in-possession (\u201cDIP\u201d) financing from its existing secured lenders.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "Once approved by the Court, this DIP financing, combined with cash generated from the Company\u2019s ongoing operations, is expected to support the go-forward business during the Chapter 11 process and to meet its financial obligations arising subsequent to the filing date.",
+     "tags": [
+      "dip",
+      "distress"
+     ]
+    },
+    {
+     "s": "An ad hoc group of term lenders and noteholders is advised in this matter by Latham & Watkins LLP and Haynes and Boone LLP as legal counsel and Houlihan Lokey Capital, Inc. as investment banker and financial advisor.",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "These risks and uncertainties include, but are not limited to: (i) risks related to the consummation of the transactions contemplated by the Restructuring Support Agreement;",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "(ii) potential adverse effects of the Cases on the Company\u2019s liquidity and results of operations;",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "(iii) the Company\u2019s ability to obtain timely approval by the Court of the motions filed in the Cases, including with respect to the DIP Facility and the bidding procedures;",
+     "tags": [
+      "dip",
+      "sale"
+     ]
+    },
+    {
+     "s": "(iv) objections to the transactions contemplated by the Restructuring Support Agreement and/or the Chapter 11 Plan of Reorganization (the \u201cPlan\u201d), the bidding procedures or other pleadings filed that could protract the Cases;",
+     "tags": [
+      "support",
+      "fight",
+      "sale",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "(vi) the Company\u2019s ability to comply with the restrictions imposed by the terms and conditions of the Company\u2019s financing arrangements, including the DIP Facility;",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "(vii) the Company\u2019s ability to maintain relationships with suppliers, vendors, collaboration and license partners, employees and other third parties and regulatory authorities as a result of the Cases;",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "(ix) the Court\u2019s rulings in the Cases, including the approval of the terms and conditions of the transactions contemplated by the Restructuring Support Agreement or the Plan, and the outcome of the Cases generally;",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "(x) the length of time that the Company will operate under Chapter 11 protection and the continued availability of operating capital during the pendency of the Cases;",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "(xi) risks associated with third party motions in the Cases, which may interfere with the Company\u2019s ability to consummate the transactions contemplated by the Restructuring Support Agreement Plan or an alternative transaction;",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "(xii) increased administrative and legal costs related to the Chapter 11 process;",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "(xiii) exposure to potential litigation, including related to the transactions contemplated by the Restructuring Support Agreement or the Plan, and inherent risks involved in a bankruptcy process;",
+     "tags": [
+      "support",
+      "fight",
+      "distress"
+     ]
+    },
+    {
+     "s": "(xiv) the occurrence of any event, change or other circumstances that could give rise to the right of any parties to the Restructuring Support Agreement to terminate the Restructuring Support Agreement;",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "(xv) the possibility that the anticipated benefits of the transactions contemplated by the Restructuring Support Agreement or the Plan are not realized when expected or at all;",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "(xvii) potential adverse reactions or changes to business or employee relationships, including those resulting from the bankruptcy proceedings of the Company or the announcement or completion of the transactions contemplated by the Restructuring Support Agreement or the Plan;",
+     "tags": [
+      "support",
+      "distress"
+     ]
+    }
+   ]
+  }
+ ]
+}

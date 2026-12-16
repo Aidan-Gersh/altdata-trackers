@@ -1,0 +1,55 @@
+{
+ "date": "2026-10-28",
+ "items": [
+  "2.02",
+  "7.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1108109/000119312526436229/cyh-20261028.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108109/000119312526436229/cyh-ex99_1.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "While volume trends and cash flow improved sequentially in the third quarter, payor mix and acuity did not develop as expected due to the challenging macro environment, negatively impacting financial results for the third quarter and our expectations for the remainder of the year.\u201d Three Months Ended September 30, 2026 Net operating revenues for the three months ended September 30, 2026, totaled $2.757 billion, a 10.7 percent decrease compared to $3.087 billion for the same period in 2025.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "The difference in the amount of net loss attributable to Community Health Systems, Inc. stockholders for the three months ended September 30, 2026, compared to the amount of net income for the same period in 2025, was primarily due to a decrease in the benefit from income taxes and the factors that contributed to a decrease in Adjusted EBITDA as noted below, partially offset by a period-over-period change in loss from early extinguishment of debt and lower interest expense.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "The decrease in Adjusted EBITDA for the three months ended September 30, 2026, compared to the same period in 2025, is primarily attributable to divestitures, an unfavorable change in payor mix, a decline in non-patient revenue, resulting primarily from the receipt of $28 million for the settlement of a legal matter during the three months ended September 30, 2025, and higher medical specialist fees and supplemental reimbursement program expense, partially offset by increased volumes and reimbursement rates.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "The difference in the amount of net loss attributable to Community Health Systems, Inc. stockholders for the nine months ended September 30, 2026, compared to the amount of net income for the same period in 2025, was primarily due to a period-over-period change in loss (gain) from early extinguishment of debt, an increase in the provision for (benefit from) income taxes and the factors that contributed to a decrease in Adjusted EBITDA as noted below, partially offset by lower interest expense.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "As of October 28, 2026, the Company\u2019s subsidiaries own or lease 59 affiliated hospitals with more than 8,000 beds and operate more than 800 sites of care, including physician practices, urgent care centers, freestanding emergency departments, occupational medicine clinics, imaging centers, cancer centers and ambulatory surgery centers.",
+     "tags": [
+      "plan"
+     ]
+    }
+   ]
+  }
+ ]
+}

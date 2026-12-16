@@ -1,0 +1,51 @@
+# The weekly PITCH IDEA SCREEN (screen.py). Runs every Monday on GitHub's free computers,
+# so it costs no Claude credits. Output: data/screener/LATEST.md
+name: Weekly pitch idea screen
+
+on:
+  schedule:
+    - cron: "0 12 * * 1"     # every Monday 12:00 UTC = 7 AM Michigan time (after the other watchers)
+  workflow_dispatch:          # "Run workflow" button on the Actions tab for a manual run
+
+permissions:
+  contents: write             # lets the run save the shortlist back into the repo
+
+concurrency:
+  group: pitch-screen
+  cancel-in-progress: false
+
+jobs:
+  screen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Get the code and the saved history
+        uses: actions/checkout@v4
+
+      - name: Install Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install the libraries
+        run: pip install -r requirements.txt
+
+      - name: Run the screen
+        env:
+          ALTDATA_CONTACT: ${{ secrets.ALTDATA_CONTACT }}
+        run: python screen.py
+
+      - name: Save the shortlist into the repo
+        if: always()
+        run: |
+          git config user.name "altdata-watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/screener
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "Weekly pitch idea screen $(date -u +%Y-%m-%d)"
+            git pull --rebase || true
+            git push
+          fi

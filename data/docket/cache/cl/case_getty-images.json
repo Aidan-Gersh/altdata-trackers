@@ -1,0 +1,98 @@
+{
+ "docket": {
+  "id": 74995165,
+  "name": "Getty Images, Inc.",
+  "number": "26-11646",
+  "court": "deb",
+  "filed": "2026-10-21",
+  "url": "https://www.courtlistener.com/docket/74995165/getty-images-inc/",
+  "n_docs": 3
+ },
+ "entries": [
+  {
+   "id": 498324408,
+   "date": "2026-10-22",
+   "entry": 4,
+   "doc": 4,
+   "desc": "Order (I) Directing the Joint Administration of Chapter 11 Cases and (II) Granting Related Relief \"An order has been entered in accordance with Rule 1015(b) of theFederal Rules of Bankruptcy Procedure and Rule 1015-1 of theLocal Rules of the United States Bankruptcy Court for the Districtof Delaware directing joint administration for procedural purposesonly of the chapter 11 cases of Getty Images Holdings, Inc., CaseNo. 26-11643 (JKS); Griffey Midco (DE), LLC, Case No. 26-11644(JKS); Abe Investment Holdings, Inc., Case No. 26-11645 (JKS);Getty Images, Inc., Case No. 26-11646 (JKS);Getty Images NewsServices (PRC), Inc., Case No. 26-11647 (JKS); Getty Images (US),Inc., Case No. 26-11648 (JKS); and Getty Images (Seattle), Inc.,Case No. 26-11649 (JKS). The docket in Case No. 26-11643 (JKS)should be consulted for all matters affecting this case. All furtherpleadings and other papers shall be filed in and all further docketentries shall be made on the docket of Getty Images Holdings, Inc.,Case No. 26-11643 (JKS).\" Signed on 10/22/2026 (AJL) (Entered: 10/22/2026)",
+   "short": "Order-Joint Admin",
+   "url": "https://www.courtlistener.com/docket/74995165/4/getty-images-inc/",
+   "pdf": "",
+   "pages": null,
+   "available": false
+  },
+  {
+   "id": 498213105,
+   "date": "2026-10-21",
+   "entry": null,
+   "doc": null,
+   "desc": "Judge J Kate Stickles added to case (SJS)",
+   "short": "",
+   "url": "https://www.courtlistener.com",
+   "pdf": "",
+   "pages": null,
+   "available": false
+  },
+  {
+   "id": 498213104,
+   "date": "2026-10-21",
+   "entry": 3,
+   "doc": 3,
+   "desc": "Receipt of filing fee for Voluntary Petition (Chapter 11)( 26-11646) [misc,volp11a] (1738.00). Receipt Number A12871308, amount $1738.00. (U.S. Treasury) (Entered: 10/21/2026)",
+   "short": "",
+   "url": "https://www.courtlistener.com/docket/74995165/3/getty-images-inc/",
+   "pdf": "",
+   "pages": null,
+   "available": false
+  },
+  {
+   "id": 498046980,
+   "date": "2026-10-21",
+   "entry": null,
+   "doc": null,
+   "desc": "Case Assigned",
+   "short": "Case Assigned",
+   "url": "https://www.courtlistener.com",
+   "pdf": "",
+   "pages": null,
+   "available": false
+  },
+  {
+   "id": 498030608,
+   "date": "2026-10-21",
+   "entry": null,
+   "doc": null,
+   "desc": "none",
+   "short": "none",
+   "url": "https://www.courtlistener.com",
+   "pdf": "",
+   "pages": null,
+   "available": false
+  },
+  {
+   "id": 498027349,
+   "date": "2026-10-21",
+   "entry": 2,
+   "doc": 2,
+   "desc": "Motion for Joint Administration Filed by Abe Investment Holdings, Inc., Getty Images (Seattle), Inc., Getty Images (US), Inc., Getty Images News Services (PRC), Inc., Getty Images, Inc., Griffey Midco (DE), LLC. (Alberto, Justin) (Entered: 10/21/2026)",
+   "short": "Joint Administration - Motion (Multi)",
+   "url": "https://www.courtlistener.com/docket/74995165/2/getty-images-inc/",
+   "pdf": "",
+   "pages": null,
+   "available": false
+  },
+  {
+   "id": 498024427,
+   "date": "2026-10-21",
+   "entry": 1,
+   "doc": 1,
+   "desc": "Chapter 11 Voluntary Petition . Fee Amount $1738. Filed by Getty Images, Inc.. (Alberto, Justin) (Entered: 10/21/2026)",
+   "short": "RETIRED - Voluntary Petition (Chapter 11)",
+   "url": "https://www.courtlistener.com/docket/74995165/1/getty-images-inc/",
+   "pdf": "https://storage.courtlistener.com/recap/gov.uscourts.deb.203052/gov.uscourts.deb.203052.1.0.pdf",
+   "pages": 22,
+   "available": true
+  }
+ ],
+ "fetched": "2026-12-16"
+}

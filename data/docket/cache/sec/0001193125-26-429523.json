@@ -1,0 +1,23 @@
+{
+ "date": "2026-10-23",
+ "items": [
+  "7.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/849395/000119312526429523/d187492d8k.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/849395/000119312526429523/d187492dex991.htm",
+   "cleansing": false,
+   "sentences": []
+  }
+ ]
+}

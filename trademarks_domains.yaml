@@ -1,0 +1,43 @@
+# trademarks_domains.yaml: who the trademark + domain tracker (trademarks_domains.py) follows.
+# Plain English: new product names show up as trademark filings, new web addresses and new
+# HTTPS certificates months before a launch press release. This file says, per company:
+#   owners:   the name(s) the company files trademarks under (as USPTO writes it; a part of
+#             the name is enough, e.g. "INSULET"). Look one up at tmsearch.uspto.gov.
+#   domains:  its main web domains. Every new subdomain that gets an HTTPS certificate shows up.
+#   keywords: brand words. Any brand-new domain anywhere containing one is reported, and any
+#             trademark filed by SOMEONE ELSE containing one (squatters, rivals, licensees).
+#   peers:    rivals whose new trademark filings you also want (owner names). Optional.
+# Add a company by copying a block. Delete a line you don't need.
+
+companies:
+  - ticker: PODD
+    name: Insulet
+    owners: [INSULET]
+    domains: [insulet.com, omnipod.com]
+    keywords: [omnipod, insulet]
+    peers: [TANDEM DIABETES CARE, BETA BIONICS, SEQUEL MED TECH, DEXCOM, MEDTRONIC MINIMED]
+
+  - ticker: 207940.KS
+    name: Samsung Biologics
+    owners: [SAMSUNG BIOLOGICS, SAMSUNG BIOEPIS, SAMSUNG EPIS]
+    domains: [samsungbiologics.com, samsungbioepis.com]
+    keywords: [samsungbiologics, samsungbio, bioepis]
+    peers: [LONZA, WUXI BIOLOGICS, CELLTRION, FUJIFILM DIOSYNTH]
+
+  - ticker: COCO
+    name: Vita Coco
+    owners: [ALL MARKET INC, VITA COCO]   # Vita Coco's US operating company files as "All Market Inc."
+    domains: [vitacoco.com, thevitacococompany.com]
+    keywords: [vitacoco, vita-coco]
+    peers: [HARMLESS HARVEST, ZICO, CELSIUS HOLDINGS, LIQUID DEATH]
+
+# How far back counts as "new" for a trademark event (filing, abandonment, registration).
+trademark_days: 21
+# How many days of USPTO daily files to read each run (one file per business day).
+trademark_files_days: 8
+# A subdomain counts as new if its first-ever certificate is this recent.
+subdomain_days: 30
+# The report also lists (as context) subdomains first certified in this many days.
+context_days: 120
+# Most look-up calls to the domain registry (RDAP) per run, to stay polite.
+max_rdap: 40

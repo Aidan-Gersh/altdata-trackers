@@ -1,0 +1,171 @@
+# MACRO + MARKET DASHBOARD settings (used by macro.py).
+# Every Monday GitHub pulls these numbers from free sources (no keys, no Claude credits) and writes
+# data/macro/LATEST.md: level, week-over-week change, where it sits vs the last 5 years, and a
+# plain-English line on what the move means for pitches, interviews and restructuring cases.
+#
+# You only edit this file to add/remove a number. Each entry:
+#   id:      short name used in the history files (keep it unique)
+#   label:   what the report calls it
+#   source:  fred (St. Louis Fed, free CSV, no key) or yf (Yahoo Finance, via yfinance)
+#   code:    the series code at that source. FRED codes: search fred.stlouisfed.org, the code is
+#            in the page address (e.g. .../series/DGS10). Yahoo codes: the ticker (^GSPC, XLK).
+#   unit:    how to show it:
+#              pct   = a rate in percent; changes shown in basis points (bp, 1bp = 0.01%)
+#              pts   = a percent where changes read better in points (unemployment 4.1% -> 4.2% = +0.1 pt)
+#              bp    = a spread FRED gives in percent, shown in bp (credit spreads)
+#              level = an index level or price; changes shown in %
+#              yoy   = a monthly index (like CPI); shown as % change vs a year ago
+#              diff  = a monthly count (like payrolls); shown as the change from last month
+#              k     = a count in thousands (weekly jobless claims)
+#   group:   which table it goes in
+#   notable: a weekly move at least this big gets called out at the top (in the unit's change
+#            terms: bp for pct/bp, % for level, points for yoy/diff/k)
+#   up / down: the plain-English "so what" when it rises / falls
+
+lookback_years: 5          # for the "where is it vs the last 5 years" percentile
+
+series:
+  # ---------------- Rates ----------------
+  - {id: ffr, label: "Fed funds (effective)", source: fred, code: DFF, unit: pct, group: Rates, notable: 10,
+     up: "The Fed's overnight rate went up: cash pays more and floating-rate borrowers pay more.",
+     down: "The Fed's overnight rate went down: cheaper floating-rate debt, which helps levered companies."}
+  - {id: t3m, label: "3-month T-bill", source: fred, code: DGS3MO, unit: pct, group: Rates, notable: 10,
+     up: "Short rates rose, so the market sees fewer or later Fed cuts.",
+     down: "Short rates fell, so the market is pricing more or sooner Fed cuts."}
+  - {id: t2y, label: "2-year Treasury", source: fred, code: DGS2, unit: pct, group: Rates, notable: 12,
+     up: "The 2-year tracks expected Fed policy; up means the market expects tighter policy.",
+     down: "The 2-year tracks expected Fed policy; down means the market expects more cuts."}
+  - {id: t10y, label: "10-year Treasury", source: fred, code: DGS10, unit: pct, group: Rates, notable: 12,
+     up: "Higher 10-year = higher discount rate in every DCF; long-duration growth stocks and housing usually suffer.",
+     down: "Lower 10-year = lower discount rate in DCFs; supports growth stocks, REITs, homebuilders."}
+  - {id: t30y, label: "30-year Treasury", source: fred, code: DGS30, unit: pct, group: Rates, notable: 12,
+     up: "Long-end selling: watch for 'term premium' / deficit worries in commentary.",
+     down: "Long-end rally: investors are buying duration (often a growth-scare or flight-to-safety sign)."}
+  - {id: real10, label: "10-year real yield (TIPS)", source: fred, code: DFII10, unit: pct, group: Rates, notable: 12,
+     up: "Real yields up is the true cost of money rising; it tends to pressure gold and high-multiple stocks.",
+     down: "Real yields down eases financial conditions; tends to help gold and long-duration equities."}
+  - {id: be10, label: "10-year breakeven inflation", source: fred, code: T10YIE, unit: pct, group: Rates, notable: 8,
+     up: "Bond market expects more inflation over 10 years.",
+     down: "Bond market expects less inflation over 10 years."}
+  - {id: curve_10_2, label: "Curve: 10y minus 2y", source: fred, code: T10Y2Y, unit: pct, group: Rates, notable: 10,
+     up: "Curve steepened. A steepening after an inversion has often come right before or during recessions (a 'bull steepener' when short rates fall fast).",
+     down: "Curve flattened: short rates rising vs long rates, the classic late-cycle / tight-Fed shape."}
+  - {id: curve_10_3m, label: "Curve: 10y minus 3m", source: fred, code: T10Y3M, unit: pct, group: Rates, notable: 10,
+     up: "The Fed's favourite recession-signal curve steepened.",
+     down: "The Fed's favourite recession-signal curve flattened (negative = inverted = recession warning)."}
+  - {id: mort30, label: "30-year mortgage rate", source: fred, code: MORTGAGE30US, unit: pct, group: Rates, notable: 10,
+     up: "Mortgages got pricier: bad for homebuilders, housing turnover, home-improvement retailers.",
+     down: "Mortgages got cheaper: helps homebuilders, existing-home sales, and housing-linked retailers."}
+
+  # ---------------- Credit ----------------
+  - {id: ig_oas, label: "Investment-grade spread (OAS)", source: fred, code: BAMLC0A0CM, unit: bp, group: Credit, notable: 6,
+     up: "IG spreads widened: safe companies pay more to borrow; usually a risk-off sign.",
+     down: "IG spreads tightened: credit markets are relaxed and open."}
+  - {id: hy_oas, label: "High-yield spread (OAS)", source: fred, code: BAMLH0A0HYM2, unit: bp, group: Credit, notable: 20,
+     up: "Junk spreads widened: refinancing got harder for levered companies. This is the #1 number for restructuring cases.",
+     down: "Junk spreads tightened: the window is open for refis, so distressed names can 'amend and extend' instead of filing."}
+  - {id: ccc_oas, label: "CCC-rated spread (OAS)", source: fred, code: BAMLH0A3HYC, unit: bp, group: Credit, notable: 40,
+     up: "The weakest borrowers got hit hardest: future defaults and LMEs (debt swaps) usually come from here.",
+     down: "Even the weakest borrowers can get money: fewer near-term defaults."}
+  - {id: bbb_oas, label: "BBB spread (lowest IG rung)", source: fred, code: BAMLC0A4CBBB, unit: bp, group: Credit, notable: 8,
+     up: "BBB spreads widened: watch for 'fallen angel' downgrades to junk.",
+     down: "BBB spreads tightened: fallen-angel risk easing."}
+  - {id: hy_yield, label: "High-yield effective yield", source: fred, code: BAMLH0A0HYM2EY, unit: pct, group: Credit, notable: 20,
+     up: "The all-in coupon a junk company would pay to refinance rose. Compare it to a target's current coupon to see the refi cliff.",
+     down: "All-in junk borrowing cost fell; refinancing a maturity wall got easier."}
+
+  # ---------------- Stocks ----------------
+  - {id: spx, label: "S&P 500", source: yf, code: "^GSPC", unit: level, group: Stocks, notable: 2,
+     up: "Large caps up on the week.", down: "Large caps down on the week."}
+  - {id: ndx, label: "Nasdaq 100", source: yf, code: "^NDX", unit: level, group: Stocks, notable: 2.5,
+     up: "Big tech / growth up.", down: "Big tech / growth down."}
+  - {id: rut, label: "Russell 2000 (small caps)", source: yf, code: "^RUT", unit: level, group: Stocks, notable: 2.5,
+     up: "Small caps up: they carry more floating-rate debt, so they love falling rates.",
+     down: "Small caps down: often a sign of rate or credit stress."}
+  - {id: rsp, label: "S&P 500 equal-weight (RSP)", source: yf, code: RSP, unit: level, group: Stocks, notable: 2,
+     up: "The 'average stock' rose.", down: "The 'average stock' fell."}
+  - {id: vix, label: "VIX (fear gauge)", source: fred, code: VIXCLS, unit: level, group: Stocks, notable: 15,
+     up: "Options got pricier: investors are paying up for protection.",
+     down: "Calm market: protection is cheap (good time to buy puts if you're pitching a short)."}
+
+  # ---------------- Commodities, dollar, crypto ----------------
+  - {id: wti, label: "WTI crude oil ($/bbl)", source: yf, code: "CL=F", unit: level, group: "Commodities & FX", notable: 4,
+     up: "Oil up: helps energy producers, hurts airlines, chemicals, consumers' wallets.",
+     down: "Oil down: tailwind for airlines/consumers; pressure on E&Ps (and their bonds) and oil services."}
+  - {id: natgas, label: "Natural gas ($/MMBtu)", source: yf, code: "NG=F", unit: level, group: "Commodities & FX", notable: 8,
+     up: "Gas up: utilities' fuel costs and chemical makers' input costs rise.",
+     down: "Gas down: cheap input for chemicals/fertiliser; pain for gas-weighted producers."}
+  - {id: gold, label: "Gold ($/oz)", source: yf, code: "GC=F", unit: level, group: "Commodities & FX", notable: 2.5,
+     up: "Gold up: fear, falling real yields, or central-bank buying.", down: "Gold down: usually rising real yields or a stronger dollar."}
+  - {id: copper, label: "Copper ($/lb)", source: yf, code: "HG=F", unit: level, group: "Commodities & FX", notable: 3,
+     up: "'Dr. Copper' up: the market sees stronger global growth.", down: "Copper down: global growth worries."}
+  - {id: dxy, label: "US dollar index (DXY)", source: yf, code: "DX-Y.NYB", unit: level, group: "Commodities & FX", notable: 1,
+     up: "Stronger dollar: hurts US multinationals' reported sales (FX headwind) and emerging markets.",
+     down: "Weaker dollar: FX tailwind for US companies with big foreign sales."}
+  - {id: usdkrw, label: "USD / Korean won", source: yf, code: "KRW=X", unit: level, group: "Commodities & FX", notable: 1.5,
+     up: "Won weaker: helps Korean exporters' (e.g. Samsung Biologics) reported margins.",
+     down: "Won stronger: FX headwind for Korean exporters."}
+  - {id: btc, label: "Bitcoin ($)", source: yf, code: "BTC-USD", unit: level, group: "Commodities & FX", notable: 8,
+     up: "Speculative appetite up.", down: "Speculative appetite down."}
+
+  # ---------------- Economy (monthly / weekly releases) ----------------
+  - {id: cpi, label: "CPI inflation (YoY)", source: fred, code: CPIAUCSL, unit: yoy, group: Economy, notable: 0.2,
+     up: "Inflation re-accelerated: makes Fed cuts less likely.", down: "Inflation cooled: gives the Fed room to cut."}
+  - {id: core_cpi, label: "Core CPI (YoY, ex food & energy)", source: fred, code: CPILFESL, unit: yoy, group: Economy, notable: 0.2,
+     up: "Underlying inflation re-accelerated.", down: "Underlying inflation cooled."}
+  - {id: core_pce, label: "Core PCE (YoY, the Fed's target gauge)", source: fred, code: PCEPILFE, unit: yoy, group: Economy, notable: 0.2,
+     up: "The Fed's preferred inflation measure rose: hawkish.", down: "The Fed's preferred inflation measure fell: dovish."}
+  - {id: unrate, label: "Unemployment rate", source: fred, code: UNRATE, unit: pts, group: Economy, notable: 0.15,
+     up: "Unemployment rose. Watch the 'Sahm rule': a 0.5pt rise in the 3-month average vs its 12-month low has marked every recession.",
+     down: "Unemployment fell: labour market tightening."}
+  - {id: payrolls, label: "Nonfarm payrolls (monthly change, thousands)", source: fred, code: PAYEMS, unit: diff, group: Economy, notable: 75,
+     up: "More jobs added than last month.", down: "Fewer jobs added than last month."}
+  - {id: claims, label: "Initial jobless claims (weekly, thousands)", source: fred, code: ICSA, unit: k, group: Economy, notable: 15,
+     up: "More layoffs this week: claims are the fastest-moving recession signal.", down: "Fewer layoffs this week."}
+  - {id: retail, label: "Retail sales (YoY)", source: fred, code: RSAFS, unit: yoy, group: Economy, notable: 0.5,
+     up: "Consumer spending growth picked up.", down: "Consumer spending growth slowed: watch retailers' and restaurants' comps."}
+  - {id: sentiment, label: "UMich consumer sentiment", source: fred, code: UMCSENT, unit: level, group: Economy, notable: 4,
+     up: "Consumers feel better (this is the University of Michigan's survey).", down: "Consumers feel worse."}
+  - {id: sloos, label: "Banks tightening C&I loan standards (net %)", source: fred, code: DRTSCILM, unit: pts, group: Economy, notable: 3,
+     up: "More banks are tightening lending standards (quarterly Fed survey): credit is getting harder to get, a classic default lead indicator.",
+     down: "Fewer banks tightening: credit is loosening."}
+  - {id: cc_delinq, label: "Credit card delinquency rate (banks)", source: fred, code: DRCCLACBS, unit: pts, group: Economy, notable: 0.1,
+     up: "More consumers behind on cards (quarterly): stress for subprime lenders and low-income retail.",
+     down: "Fewer consumers behind on cards."}
+
+# Sector ETFs: weekly, 1-month and year-to-date returns, ranked. Add or remove freely.
+sectors:
+  XLK: Technology
+  XLC: Communication services
+  XLY: Consumer discretionary
+  XLP: Consumer staples
+  XLV: Health care
+  XLF: Financials
+  XLI: Industrials
+  XLE: Energy
+  XLB: Materials
+  XLU: Utilities
+  XLRE: Real estate
+  KRE: Regional banks
+  XHB: Homebuilders
+  XBI: Biotech
+  SMH: Semiconductors
+  HYG: High-yield bonds (ETF)
+  TLT: Long Treasuries (ETF)
+
+# Fed funds futures (CME, via Yahoo). Each month's contract settles at 100 minus that month's
+# average fed funds rate, so 100 - price = what the market expects the Fed rate to be.
+fed_futures_months: 8
+
+# Upcoming-release calendar: show releases in the next N days.
+calendar_days: 14
+# Release names to keep from the BLS / BEA calendars (case-insensitive "contains").
+calendar_keep:
+  - Consumer Price Index
+  - Employment Situation
+  - Producer Price Index
+  - Job Openings
+  - Employment Cost Index
+  - Gross Domestic Product
+  - Personal Income and Outlays
+  - GDP

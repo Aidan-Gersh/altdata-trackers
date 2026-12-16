@@ -1,0 +1,248 @@
+{
+ "events": [
+  {
+   "date": "2026-11-09",
+   "what": "Late quarterly report (NT 10-Q)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026117222/ea0311279-nt10q_getty.htm"
+  },
+  {
+   "date": "2026-10-26",
+   "what": "Bankruptcy filed (8-K item 1.03)",
+   "weight": 5,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026112265/ea0309581-8k_getty.htm"
+  },
+  {
+   "date": "2026-10-26",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026112265/ea0309581-8k_getty.htm"
+  },
+  {
+   "date": "2026-10-21",
+   "what": "Bankruptcy filed (8-K item 1.03)",
+   "weight": 5,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026111193/ea0309225-8k_getty.htm"
+  },
+  {
+   "date": "2026-10-21",
+   "what": "Debt default / acceleration triggered (8-K item 2.04)",
+   "weight": 4,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026111193/ea0309225-8k_getty.htm"
+  },
+  {
+   "date": "2026-10-13",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026108700/ea0308343-8k_getty.htm"
+  },
+  {
+   "date": "2026-10-02",
+   "what": "Stock delisted from the exchange (Form 25)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1898496/000087666126000814/xslF25X02/primary_doc.xml"
+  },
+  {
+   "date": "2026-10-01",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026105790/ea0307245-8k_getty.htm"
+  },
+  {
+   "date": "2026-08-28",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026095091/ea0303383-8k_getty.htm"
+  },
+  {
+   "date": "2026-07-21",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026080021/ea0298703-8k_getty.htm"
+  },
+  {
+   "date": "2026-07-07",
+   "what": "Material contract terminated (8-K item 1.02)",
+   "weight": 2,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026076004/ea0297316-8ka1_getty.htm"
+  },
+  {
+   "date": "2026-04-03",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026039995/ea0285098-8k_getty.htm"
+  },
+  {
+   "date": "2026-03-19",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026031573/ea0282511-8k_getty.htm"
+  },
+  {
+   "date": "2026-03-02",
+   "what": "Company tender / exchange offer (SC TO-I)",
+   "weight": 2,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026021994/ea0279255-01.htm"
+  }
+ ],
+ "profile": {
+  "name": "Getty Images Holdings, Inc.",
+  "sic": "Services-Business Services, NEC",
+  "tickers": [
+   "GETYQ"
+  ],
+  "exchanges": [
+   "OTC"
+  ],
+  "state": "DE",
+  "fiscal_year_end": "1231"
+ },
+ "periodic": {
+  "form": "10-Q",
+  "filed": "2026-11-16",
+  "accession": "0001628280-26-074191",
+  "doc": "gety-20260930.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1898496/000162828026074191/gety-20260930.htm",
+  "period": "2026-09-30"
+ },
+ "totals": {
+  "revenue": 926244000,
+  "revenue_end": "2022-12-31",
+  "op_income": -499931000,
+  "op_income_end": "2026-09-30",
+  "da": 62193000,
+  "da_end": "2026-09-30",
+  "interest": 129111000,
+  "interest_end": "2024-03-31",
+  "cfo": -57129000,
+  "cfo_end": "2026-09-30",
+  "capex": 55764000,
+  "capex_end": "2026-09-30",
+  "net_income": -792292000,
+  "net_income_end": "2026-09-30",
+  "cash": 66175000,
+  "cash_end": "2026-09-30",
+  "debt": 0,
+  "debt_end": "2026-09-30",
+  "debt_nc": 0,
+  "debt_nc_end": "2026-09-30",
+  "debt_c": 1441135000,
+  "debt_c_end": "2026-09-30",
+  "liabilities": 1938131000,
+  "liabilities_end": "2026-09-30",
+  "assets": 1874292000,
+  "assets_end": "2026-09-30",
+  "equity": -112127000,
+  "equity_end": "2026-09-30",
+  "shares": 421644825,
+  "impairments": 0,
+  "ebitda": -437738000,
+  "fcf": -112893000
+ },
+ "tranches": [
+  {
+   "tranche": "Revolving Credit Facility",
+   "member": "",
+   "amount": 150000000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Revolver / ABL",
+   "rank": 1
+  },
+  {
+   "tranche": "10.500 % Senior Secured Notes",
+   "member": "",
+   "amount": 628400000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "rate": 10.5,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "11.250 % Senior Secured Notes",
+   "member": "",
+   "amount": 539944000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "rate": 11.25,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "2025 EUR Term Loans 1",
+   "member": "",
+   "amount": 461629000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "2025 USD Term Loans",
+   "member": "",
+   "amount": 40056000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "2025 Senior Unsecured Notes",
+   "member": "",
+   "amount": 264686000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "2019 Senior Unsecured Notes",
+   "member": "",
+   "amount": 5314000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "Line of Credit / Revolving Credit Facility",
+   "member": "us-gaap:LineOfCreditMember / us-gaap:RevolvingCreditFacilityMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "capacity": 150000000.0,
+   "seniority": "Revolver / ABL",
+   "rank": 1
+  }
+ ],
+ "bs_date": "",
+ "diag": {
+  "GainsLossesOnExtinguishmentOfDebt | (no axis)": 8,
+  "DebtInstrumentInterestRateStatedPercentage | DebtInstrumentAxis": 7,
+  "ShortTermBorrowings | (no axis)": 2,
+  "LongTermDebtNoncurrent | (no axis)": 2,
+  "ProceedsFromIssuanceOfDebt | (no axis)": 2,
+  "PaymentsOfDebtRestructuringCosts | (no axis)": 2,
+  "RepaymentsOfLongTermDebt | (no axis)": 2,
+  "LineOfCreditFacilityMaximumBorrowingCapacity | CreditFacilityAxis + LongtermDebtTypeAxis": 2,
+  "InterestExpenseDebtExcludingAmortization | DebtInstrumentAxis": 1,
+  "LineOfCreditFacilityMaximumBorrowingCapacity | CreditFacilityAxis + LongtermDebtTypeAxis + SubsequentEventTypeAxis": 1
+ },
+ "captable_source": "debt table in the filing (HTML)",
+ "parser": 5
+}

@@ -1,0 +1,126 @@
+{
+ "date": "2026-11-04",
+ "items": [
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/849395/000119312526446496/d141767d8k.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/849395/000119312526446496/d141767dex991.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "EX-99.1 2 d141767dex991.htm EX-99.1 EX-99.1 Exhibit 99.1 1350 Avenue of the Americas New York, NY 10019 Press Release CRH announces Cash Tender Offers, Exchange Offers and Consent Solicitations for Arcosa, Inc.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "In conjunction with the Offers, Arcosa is soliciting consents (the \u201cConsent Solicitations\u201d and each a \u201cConsent Solicitation\u201d) from holders of the Arcosa Notes with respect to certain proposed amendments (the \u201cProposed Amendments\u201d) to the indentures governing the Arcosa Notes (the \u201cExisting Arcosa Indentures\u201d).",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Proposed Amendments, if adopted, would eliminate certain of the covenants, restrictive provisions, events of default and guarantee provisions currently contained in the Existing Arcosa Indentures.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Holders may not deliver a consent in a Consent Solicitation without tendering Arcosa Notes of the applicable series in the applicable Offer.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Tender Offers and related Consent Solicitations are being made pursuant to and are subject to the terms and conditions set forth in the Offer to Purchase, dated November 4, 2026 (the \u201cOffer to Purchase\u201d).",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Tender Offers and related Consent Solicitations will expire at 5:00 p.m., New York City time, on December 4, 2026, unless extended (such date and time with respect to a Tender Offer, as the same may be extended, the \u201cTO Expiration Date\u201d) or earlier terminated.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Any such delay, extension, termination, amendment, modification or waiver with respect to either or both of the Tender Offers will automatically delay, extend, terminate, amend, modify or waive conditions precedent to the corresponding Consent Solicitation, as applicable.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Exchange Offers and related Consent Solicitations are being made pursuant to and are subject to the terms and conditions set forth in the Offering Memorandum, dated November 4, 2026 (the \u201cOffering Memorandum\u201d).",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Exchange Offers and related Consent Solicitations will expire at 5:00 p.m., New York City time, on December 4, 2026, unless extended (such date and time with respect to an Exchange Offer, as the same may be extended, the \u201cEO Expiration Date\u201d and together with the corresponding TO Expiration Date, the \u201cExpiration Date\u201d).",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Any such delay, extension, termination, amendment, modification or waiver with respect to either or both of the Exchange Offers will automatically delay, extend, terminate, amend, modify or waive conditions precedent to the corresponding Consent Solicitation, as applicable.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "TD Securities (USA) LLC is the sole Dealer Manager and Solicitation Agent for each of the Offers.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Tender Offers, Exchange Offers and the Consent Solicitations are being made only to persons to whom such offers may be lawfully made and only pursuant to the Offer to Purchase or the Offering Memorandum, as applicable, and the information in this press release is qualified by reference to the Offer to Purchase or the Offering Memorandum, as applicable.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "This press release does not constitute an offer to sell or purchase, or the solicitation of an offer to sell or purchase, any securities including the Arcosa Notes.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "No offer, solicitation, purchase or sale will be made in any jurisdiction in which such an offer, solicitation, or sale would be unlawful.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "No recommendation is made as to whether holders should tender any Arcosa Notes in response to the Tender Offers and, if they are Eligible Holders, the Exchange Offers (and deliver consents in response to the Consent Solicitations).",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Holders must make their own decision as to whether to participate in the Tender Offers and, if they are Eligible Holders, the Exchange Offers (and the Consent Solicitations) and, if so, the principal amount of Arcosa Notes to tender. **** Contacts Danilo Juvane Lauren Schulz Head of Investor Relations Chief Communications Officer Danilo.Juvane@crh.com Lauren.Schulz@crh.com About CRH CRH is the leading provider of building materials critical to modernizing infrastructure.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "In particular, the following, among other statements, are all forward-looking in nature: potential adoption and effect of the Proposed Amendments and the Offers; expected timing of expiration of the Tender Offers, Exchange Offers and related Consent Solicitations; intended use of the aggregate net proceeds of the Concurrent Notes Offering; expected Early Settlement Date; anticipated maturity, interest rate, payment dates, and registration rights of the New CRH AF Notes; and anticipated execution and effect of any supplemental indentures relating to the Proposed Amendments.",
+     "tags": [
+      "vote"
+     ]
+    }
+   ]
+  }
+ ]
+}

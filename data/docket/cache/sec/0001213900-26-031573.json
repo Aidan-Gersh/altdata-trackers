@@ -1,0 +1,24 @@
+{
+ "date": "2026-03-19",
+ "items": [
+  "3.01",
+  "7.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "CURRENT REPORT",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1898496/000121390026031573/ea0282511-8k_getty.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "PRESS RELEASE ISSUED BY GETTY IMAGES HOLDINGS, INC., DATED MARCH 19, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026031573/ea028251101ex99-1.htm",
+   "cleansing": false,
+   "sentences": []
+  }
+ ]
+}

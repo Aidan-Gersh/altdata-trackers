@@ -1,0 +1,62 @@
+# Daily corporate jet tracker (jets_watch.py). Free on GitHub's computers, no Claude credits, no keys.
+# Reads one day of adsb.lol's open flight archive (~1.6 GB, streamed, nothing big is saved) and keeps
+# only company-owned jets. Feeds the Monday digest email and Pitch HQ. Guide: JETS.md.
+# You never need to edit this file; to change WHAT it tracks, edit jets.yaml.
+name: Corporate jet tracker
+
+on:
+  schedule:
+    - cron: "15 7 * * *"     # every day 07:15 UTC = 2:15 AM Michigan time (yesterday's archive is usually out)
+  workflow_dispatch:          # "Run workflow" button on the Actions tab
+    inputs:
+      days:
+        description: "How many missing days to fetch (each ~2 minutes; 14 = backfill two weeks)"
+        required: false
+        default: "4"
+  push:                       # test run when Claude changes this tool on a claude/ branch
+    branches: ["claude/**"]
+    paths:
+      - "jets_watch.py"
+      - "jets.yaml"
+      - ".github/workflows/jets.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: jets-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  track:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Run the tracker
+        env:
+          ALTDATA_CONTACT: ${{ secrets.ALTDATA_CONTACT }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python jets_watch.py --days "${{ github.event.inputs.days || (github.event_name == 'push' && '3') || '4' }}"
+
+      - name: Save the new data into the repo
+        if: always()
+        run: |
+          git config user.name "altdata-watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/jets || true
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "Corporate jets $(date -u +%Y-%m-%d)"
+            git pull --rebase
+            git push
+          fi

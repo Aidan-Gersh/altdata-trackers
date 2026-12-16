@@ -1,0 +1,52 @@
+# =============================================================================
+# lawsuits.yaml: settings for the lawsuit radar (lawsuit_watch.py). Guide: LAWSUITS.md
+# =============================================================================
+# You only need to edit the "watch" list (your names and their rivals). Everything else has
+# sensible defaults. Indent with 2 spaces, never Tab.
+
+# Your companies. Any suit naming them or a rival goes to the top of the report.
+watch:
+  - ticker: PODD
+    names: [Insulet]
+    peers: {TNDM: Tandem Diabetes, DXCM: Dexcom, MDT: Medtronic, BBNC: Beta Bionics, ABT: Abbott}
+  - ticker: 207940.KS
+    names: [Samsung Biologics, Samsung Bioepis]
+    peers: {LONN.SW: Lonza, "2269.HK": WuXi Biologics, "068270.KS": Celltrion, TMO: Thermo Fisher}
+  - ticker: COCO
+    names: [Vita Coco, All Market Inc]
+    peers: {CELH: Celsius, MNST: Monster Beverage, KDP: Keurig Dr Pepper, ZVIA: Zevia, PEP: PepsiCo, KO: Coca-Cola}
+
+days: 10                 # how far back each run looks for new filings and press releases
+active_days: 75          # a case stays in the tables this long after we first saw it (the
+                         # lead-plaintiff window is 60 days, so this covers the whole pile-on)
+max_price_lookups: 60    # stock moves are looked up for at most this many tickers per run
+pile_on: 4               # this many different law firms advertising one case = "pile-on"
+
+# Big commercial suits (CourtListener, federal district courts). Kinds of suit to scan.
+# A suit is only kept when a listed public company is a party.
+commercial_suits:
+  - {nature: "Antitrust", label: antitrust}
+  - {nature: "Patent", label: patent}
+  - {nature: "RICO", label: racketeering (RICO)}
+  - {nature: "Other Fraud", label: fraud}
+  - {nature: "Trade Secret", label: trade secrets}
+min_market_cap: 1.0e+9   # only keep commercial suits where the public company is worth $1bn+
+
+# News searches (Bing and Google News RSS, free). Law firms put the ticker in the headline.
+news_queries:
+  - '"securities class action" "class period"'
+  - '"lead plaintiff deadline"'
+  - '"class action lawsuit" investors "NASDAQ" OR "NYSE" filed'
+  - '"investigation on behalf of" investors securities'
+  - '"securities fraud lawsuit" filed investors'
+  - '"Investigates Claims On Behalf of Investors"'
+  - '"Inquire About Securities Investigation"'
+  - '"announces investigation" investors losses'
+  - '"securities investigation" investors NASDAQ OR NYSE'
+
+# SEC full-text search: companies telling investors they have been sued (8-K).
+sec_queries:
+  - '"putative class action" "Exchange Act"'
+  - '"securities class action"'
+  - '"10(b)" "20(a)" complaint'
+sec_forms: "8-K"

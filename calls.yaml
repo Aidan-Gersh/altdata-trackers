@@ -1,0 +1,31 @@
+# =============================================================================
+# calls.yaml: knobs for the earnings call lie detector (calls_watch.py). Guide: CALLS.md
+# =============================================================================
+# Same rules as watchlist.yaml: 2 spaces of indentation, never Tab. "#" starts a note.
+
+# Your names are picked up automatically: every US ticker in watchlist.yaml, every name the
+# pitch idea screen flagged in the last `screener_days` days, and earnings.yaml extra_tickers.
+# Add more here (US tickers only; the free source covers ~6,700 US-listed companies).
+extra_tickers: []
+skip_tickers: []
+screener_days: 14
+
+# Market-wide scan: score every call held in the last `lookback_days` days and rank the ones
+# where management sounded most unlike its usual self.
+market_scan: true
+lookback_days: 8
+min_market_cap_musd: 300     # ignore smaller companies (same floor as the idea screen)
+market_top: 15               # rows in the "biggest red flags" table
+deep_dives_from_market: 5    # also write a full company report for the top N market flags
+
+# How many earlier calls to use as each company's "normal". 8 = two years.
+history_calls: 8
+min_history_calls: 3         # fewer than this and the shift score is left blank
+
+# Idea-screen names: only the top N by shift score get a row; a full report only if score >= this
+screen_rows: 12
+deep_dive_min_score: 80
+stale_after_days: 150         # a "latest call" older than this is treated as no recent call
+
+# Most evasive single answers of the week (quoted in full in LATEST.md)
+top_exchanges: 6

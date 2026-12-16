@@ -1,0 +1,70 @@
+# EXIT-SIGN TRACKER (exits_watch.py): every Monday, finds finance chiefs and auditors leaving,
+# restatements, late 10-K/10-Q filings, fiscal year and segment changes in SEC filings, READS each
+# one, grades it, and links each company's signs into "exit chains". Saves data/exits/LATEST.md.
+# Free: GitHub's computers, no Claude credits. You never need to edit this file; settings are in
+# exits.yaml and the guide is EXITS.md.
+name: Weekly exit signs
+
+on:
+  schedule:
+    - cron: "10 13 * * 1"     # Mondays 13:10 UTC = 8:10 AM Michigan time (before the paper fund and the digest)
+  workflow_dispatch:          # "Run workflow" button on the Actions tab
+    inputs:
+      days:
+        description: "How many days back to search (blank = 8). Try 60 to rebuild chains."
+        required: false
+        default: ""
+  push:                       # test run when Claude changes this tool on a claude/ branch
+    branches: ["claude/**"]
+    paths: ["exits_watch.py", "exits.yaml", ".github/workflows/exits.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: exits-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  exits:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Find and grade exit signs
+        env:
+          ALTDATA_CONTACT: ${{ secrets.ALTDATA_CONTACT }}
+          DAYS: ${{ github.event.inputs.days }}
+        run: |
+          if [ -n "$DAYS" ]; then
+            python exits_watch.py --days "$DAYS" --max-reads 300
+          elif [ "${{ github.event_name }}" = "push" ]; then
+            python exits_watch.py --days 120 --max-reads 400   # test runs also seed ~4 months of history for chains
+          else
+            python exits_watch.py
+          fi
+
+      - name: Show the report in the log
+        if: always()
+        run: cat data/exits/LATEST.md || true
+
+      - name: Save the new data into the repo
+        if: always()
+        run: |
+          git config user.name "altdata-watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/exits 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "Weekly exit signs $(date -u +%Y-%m-%d)"
+            for i in 1 2 3; do git pull --rebase --autostash && git push && break; sleep 5; done
+          fi

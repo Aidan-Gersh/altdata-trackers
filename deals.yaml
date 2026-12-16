@@ -1,0 +1,244 @@
+# deals.yaml: what the weekly deal tracker (deals.py) looks for.
+#
+# Every Monday, deals.py searches the full text of every SEC filing from the past week for the
+# deal types below, opens each deal's press release, and pulls out the deal size, a one-line
+# summary and the banks / law firms / restructuring advisors named in it. The result is
+# data/deals/LATEST.md: this week's notable restructuring (RX) and M&A deals, so you can talk
+# about live deals in interviews.
+#
+# How this differs from the distress watcher (distress.py): that one looks for companies
+# STARTING to get into trouble (cases to practice on). This one reports DEALS that actually
+# happened this week and who advised on them (talking points for recruiting).
+#
+# You can edit this file on github.com (pencil icon, then "Commit changes").
+#   group  : "rx" (restructuring) or "ma" (mergers & acquisitions). Decides the report section.
+#   query  : words to search for. "Text in double quotes" must appear exactly.
+#   forms  : which SEC forms to search. 8-K = news event. SC TO-T = someone launched a tender
+#            offer to buy a company's shares. SC TO-I = a company offering to buy back or
+#            exchange its own securities (debt exchange offers show up here). SC 13E3 = going
+#            private (often a private equity buyout with insiders).
+#   items  : (optional, 8-Ks only) keep a hit only if the 8-K lists one of these item numbers.
+#            1.01 = signed a major agreement, 1.03 = bankruptcy, 2.03 = took on new debt.
+#   must_mention : (optional) the press release must contain one of these words too.
+#   include_contracts : (optional) true = also count hits inside contracts attached to the
+#            filing (loan agreements, indentures, merger agreements). Off by default because
+#            contracts are full of boilerplate like "debtor-in-possession" and "exchange offer".
+#   min_value_usd: (optional) drop deals whose stated value is below this. Deals with no value
+#            found are kept but listed lower down.
+
+settings:
+  days_back: 8                 # filings from the last 8 days (a filing is never counted twice)
+  max_hits_per_type: 600       # safety cap per search
+  max_press_releases: 220      # most press releases to open per run (each is one SEC request)
+  big_ma_usd: 1000000000       # M&A deals at least this big ($1B) go in the headline table
+
+deal_types:
+  # ---------------- Restructuring ----------------
+  - id: ch11_filing
+    group: rx
+    label: Chapter 11 filing
+    query: '"Chapter 11"'
+    forms: 8-K
+    items: ["1.03"]
+    must_mention: ["voluntary petition", "commenced", "filed", "chapter 11 cases"]
+    rank: 10
+    meaning: The company filed for bankruptcy. Note the court, the DIP size, whether there is
+      an RSA (a pre-negotiated deal), and who the advisors are. First-day declarations on the
+      claims agent's site have the full story.
+
+  - id: plan_confirmed
+    group: rx
+    label: Bankruptcy plan confirmed / emerged
+    query: '"confirmation order" OR "emerged from chapter 11" OR "order confirming"'
+    forms: 8-K
+    rank: 8
+    meaning: The judge approved the restructuring plan, or the company exited bankruptcy.
+      Good for "walk me through a recent restructuring." Who ended up owning the company?
+
+  - id: dip
+    group: rx
+    label: DIP financing
+    query: '"debtor-in-possession"'
+    forms: 8-K
+    must_mention: ["chapter 11"]
+    rank: 7
+    meaning: A loan to a company in bankruptcy to keep it running. Who provides it (existing
+      lenders vs. new money) tells you who is likely to control the outcome.
+
+  - id: rsa
+    group: rx
+    label: Restructuring / transaction support agreement
+    query: '"restructuring support agreement" OR "transaction support agreement"'
+    forms: 8-K
+    rank: 9
+    meaning: Creditors signed up to a deal before (or instead of) a court fight. TSAs usually
+      mean an out-of-court liability management exercise (LME).
+
+  - id: debt_exchange
+    group: rx
+    label: Debt exchange / LME
+    query: '"exchange offer" "consent solicitation" OR "privately negotiated exchange" OR "exchange offers" "early tender"'
+    forms: 8-K,SC TO-I
+    must_mention: ["exchange offer", "privately negotiated exchange", "exchange agreement"]
+    rank: 6
+    meaning: The company is swapping old debt for new debt (often at a discount, or with new
+      collateral). The building block of liability management exercises like uptiers and
+      drop-downs. Ask who gets primed and who gets left behind?
+
+  - id: lme_terms
+    group: rx
+    label: LME language (uptier / drop-down / non-pro-rata)
+    query: '"uptier" OR "up-tier" OR "drop-down transaction" OR "non-pro rata" OR "liability management transaction" OR "liability management exercise"'
+    forms: 8-K
+    must_mention: ["uptier", "up-tier", "drop-down", "non-pro rata", "liability management"]
+    rank: 7
+    meaning: Filings that use the vocabulary of aggressive liability management. Worth a read
+      even if the deal is small, since these are the cases creditors sue over.
+
+  # ---------------- M&A ----------------
+  - id: merger_agreement
+    group: ma
+    label: Merger agreement signed
+    query: '"Agreement and Plan of Merger"'
+    forms: 8-K
+    items: ["1.01"]
+    must_mention: ["definitive agreement", "merger agreement", "agreement and plan of merger", "to acquire", "to be acquired"]
+    rank: 8
+    meaning: A public company agreed to buy or be bought. Note the price, premium, cash vs.
+      stock, and the strategic logic (synergies? consolidation?).
+
+  - id: tender_offer
+    group: ma
+    label: Tender offer launched
+    query: '"offer to purchase"'
+    forms: SC TO-T
+    rank: 7
+    meaning: A buyer is offering to buy shares directly from shareholders (often the faster
+      way to close an agreed cash deal, sometimes hostile).
+
+  - id: going_private
+    group: ma
+    label: Going-private / take-private
+    query: '"going private" OR "merger"'
+    forms: SC 13E3
+    rank: 7
+    meaning: A buyout where insiders or a private equity firm take the company private. LBO
+      interview material. What's the leverage and the sponsor's return?
+
+# Advisors the tracker recognizes by name (left = how it's shown, right = other spellings).
+# Firms not on this list are still caught when a press release says "X is serving as
+# financial advisor", they just show up spelled exactly as written. Add firms any time.
+advisor_firms:
+  # Banks / advisory boutiques
+  Goldman Sachs: ["Goldman Sachs", "Goldman, Sachs"]
+  Morgan Stanley: ["Morgan Stanley"]
+  J.P. Morgan: ["J.P. Morgan", "JPMorgan", "J. P. Morgan"]
+  BofA Securities: ["BofA Securities", "Bank of America", "BofA"]
+  Citi: ["Citigroup", "Citi"]
+  Barclays: ["Barclays"]
+  Wells Fargo: ["Wells Fargo"]
+  UBS: ["UBS"]
+  Deutsche Bank: ["Deutsche Bank"]
+  Jefferies: ["Jefferies"]
+  RBC Capital Markets: ["RBC Capital Markets", "RBC"]
+  TD Cowen: ["TD Cowen", "TD Securities"]
+  Evercore: ["Evercore"]
+  Lazard: ["Lazard"]
+  Centerview: ["Centerview"]
+  PJT Partners: ["PJT Partners", "PJT"]
+  Moelis: ["Moelis"]
+  Perella Weinberg: ["Perella Weinberg", "PWP"]
+  Houlihan Lokey: ["Houlihan Lokey", "Houlihan"]
+  Guggenheim: ["Guggenheim"]
+  Rothschild: ["Rothschild"]
+  Qatalyst: ["Qatalyst"]
+  Ducera: ["Ducera"]
+  Greenhill: ["Greenhill", "Mizuho Greenhill"]
+  Mizuho: ["Mizuho"]
+  Piper Sandler: ["Piper Sandler"]
+  Raymond James: ["Raymond James"]
+  William Blair: ["William Blair"]
+  Stifel: ["Stifel"]
+  KBW: ["Keefe, Bruyette", "KBW"]
+  Allen & Company: ["Allen & Company"]
+  LionTree: ["LionTree"]
+  Leerink: ["Leerink"]
+  Truist: ["Truist"]
+  Solomon Partners: ["Solomon Partners"]
+  Gordian Group: ["Gordian Group"]
+  Miller Buckfire: ["Miller Buckfire"]
+  Intrepid: ["Intrepid Investment Bankers"]
+  SSG: ["SSG Advisors"]
+  Imperial Capital: ["Imperial Capital"]
+  GLC Advisors: ["GLC Advisors"]
+  Seaport: ["Seaport Global"]
+  B. Riley: ["B. Riley"]
+  Lincoln International: ["Lincoln International"]
+  # Restructuring / operational advisors
+  Alvarez & Marsal: ["Alvarez & Marsal", "Alvarez and Marsal"]
+  AlixPartners: ["AlixPartners"]
+  FTI Consulting: ["FTI Consulting", "FTI"]
+  Berkeley Research Group: ["Berkeley Research Group", "BRG"]
+  Ankura: ["Ankura"]
+  Riveron: ["Riveron"]
+  M3 Partners: ["M3 Partners"]
+  Huron: ["Huron Consulting"]
+  Province: ["Province, LLC", "Province LLC"]
+  CR3 Partners: ["CR3 Partners"]
+  Accordion: ["Accordion Partners"]
+  # Law firms
+  Kirkland & Ellis: ["Kirkland & Ellis", "Kirkland"]
+  Latham & Watkins: ["Latham & Watkins", "Latham"]
+  Weil Gotshal: ["Weil, Gotshal", "Weil Gotshal", "Weil"]
+  Wachtell Lipton: ["Wachtell"]
+  Sullivan & Cromwell: ["Sullivan & Cromwell"]
+  Davis Polk: ["Davis Polk"]
+  Skadden: ["Skadden"]
+  Simpson Thacher: ["Simpson Thacher"]
+  Paul Weiss: ["Paul, Weiss", "Paul Weiss"]
+  Cravath: ["Cravath"]
+  Gibson Dunn: ["Gibson, Dunn", "Gibson Dunn"]
+  Milbank: ["Milbank"]
+  Akin: ["Akin Gump", "Akin"]
+  Paul Hastings: ["Paul Hastings"]
+  Sidley Austin: ["Sidley"]
+  White & Case: ["White & Case"]
+  Ropes & Gray: ["Ropes & Gray"]
+  Debevoise: ["Debevoise"]
+  Cleary Gottlieb: ["Cleary Gottlieb", "Cleary"]
+  Freshfields: ["Freshfields"]
+  Willkie Farr: ["Willkie"]
+  Jones Day: ["Jones Day"]
+  Proskauer: ["Proskauer"]
+  Wilson Sonsini: ["Wilson Sonsini"]
+  Goodwin Procter: ["Goodwin Procter", "Goodwin"]
+  Cooley: ["Cooley"]
+  Fried Frank: ["Fried, Frank", "Fried Frank"]
+  Vinson & Elkins: ["Vinson & Elkins"]
+  Morgan Lewis: ["Morgan, Lewis", "Morgan Lewis"]
+  DLA Piper: ["DLA Piper"]
+  King & Spalding: ["King & Spalding"]
+  Quinn Emanuel: ["Quinn Emanuel"]
+  Pachulski Stang: ["Pachulski"]
+  Young Conaway: ["Young Conaway"]
+  Richards Layton: ["Richards, Layton", "Richards Layton"]
+  Porter Hedges: ["Porter Hedges"]
+  Jackson Walker: ["Jackson Walker"]
+  Haynes and Boone: ["Haynes and Boone", "Haynes Boone"]
+  Cole Schotz: ["Cole Schotz"]
+  Morris Nichols: ["Morris, Nichols", "Morris Nichols"]
+  Glenn Agre: ["Glenn Agre"]
+  Mayer Brown: ["Mayer Brown"]
+  Hogan Lovells: ["Hogan Lovells"]
+  McDermott: ["McDermott Will"]
+  Greenberg Traurig: ["Greenberg Traurig"]
+  Covington: ["Covington & Burling"]
+  Shearman / A&O: ["A&O Shearman", "Allen Overy Shearman", "Shearman"]
+  Clifford Chance: ["Clifford Chance"]
+  Linklaters: ["Linklaters"]
+  # Claims agents (who runs the bankruptcy website)
+  Kroll: ["Kroll Restructuring", "Kroll"]
+  Stretto: ["Stretto"]
+  Epiq: ["Epiq"]
+  Omni Agent Solutions: ["Omni Agent"]
+  Verita: ["Verita"]

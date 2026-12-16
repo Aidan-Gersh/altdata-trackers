@@ -1,0 +1,234 @@
+{
+ "slug": "getty-images",
+ "name": "Getty Images Holdings",
+ "date": "2026-12-16",
+ "docket": {
+  "id": 74995165,
+  "name": "Getty Images, Inc.",
+  "number": "26-11646",
+  "court": "deb",
+  "filed": "2026-10-21",
+  "url": "https://www.courtlistener.com/docket/74995165/getty-images-inc/",
+  "n_docs": 3
+ },
+ "one_look": [
+  "**Company side:** the debtors, backed by Ad Hoc Group, Consenting Creditors.",
+  "**Pushing back (from Restructuring Course Pari Passu):** \"Getty Images and a shareholder are $900mm apart on value, and Getty\u2019s plan wipes out existing equity ahead of the December 16 confirmation hearing.\"",
+  "**Money:** $143m DIP.",
+  "**Docket:** [Getty Images, Inc. (26-11646, deb)](https://www.courtlistener.com/docket/74995165/getty-images-inc/), free on CourtListener."
+ ],
+ "questions": [
+  "The press says: \"Getty Images and a shareholder are $900mm apart on value, and Getty\u2019s plan wipes out existing equity ahead of the December 16 confirmation\u2026\" Who wins that fight, and why? (Hint: it is a valuation fight.)"
+ ],
+ "health": {
+  "court": 7,
+  "rss": 0,
+  "sec": 28,
+  "letters": 9,
+  "news": 8
+ },
+ "why": {
+  "valuation": "Valuation fights decide who is 'in the money': juniors and shareholders argue the company is worth more (so they get something); seniors argue it is worth less (so they take all the new equity).",
+  "plan": "Plan fights are about who gets the value: recoveries by class, third-party releases, and whether a junior class gets something while a senior class is not paid in full (absolute priority)."
+ },
+ "parties": [
+  {
+   "name": "Ad Hoc Group",
+   "side": "with the company",
+   "mentions": 1,
+   "fight": 0,
+   "support": 1,
+   "sources": [
+    "sec"
+   ]
+  },
+  {
+   "name": "Consenting Creditors",
+   "side": "with the company",
+   "mentions": 1,
+   "fight": 0,
+   "support": 1,
+   "sources": [
+    "sec"
+   ]
+  },
+  {
+   "name": "DIP lenders",
+   "side": "watching",
+   "mentions": 1,
+   "fight": 0,
+   "support": 0,
+   "sources": [
+    "sec"
+   ]
+  }
+ ],
+ "fights": [],
+ "milestones": [],
+ "dip": {
+  "Size": {
+   "value": "$143m",
+   "quote": "Koch will also provide up to $143mm in bankruptcy financing.",
+   "url": "newsletters/library/restructuring-course-pari-passu/2026-10-25-jetblue-braskem-getty-images-and-optimum.md",
+   "source": "Restructuring Course Pari Passu"
+  },
+  "Fees": {
+   "value": "",
+   "quote": "\"DIP Exit Fee\" has the meaning set forth in the DIP Term Sheet.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026108700/ea030834301ex10-1.htm",
+   "source": "SEC EX-10.1"
+  },
+  "Lenders": {
+   "value": "",
+   "quote": "Koch will also provide up to $143mm in bankruptcy financing.",
+   "url": "newsletters/library/restructuring-course-pari-passu/2026-10-25-jetblue-braskem-getty-images-and-optimum.md",
+   "source": "Restructuring Course Pari Passu"
+  }
+ },
+ "support": [],
+ "votes": [],
+ "vote_lines": [],
+ "quotes": [
+  {
+   "quote": "Pursuant to the Restructuring Support Agreement, the Debtors have launched solicitation of votes to accept or reject the Joint Prepackaged Chapter 11 Plan of Reorganization of Getty Images Holdings, Inc. and Its Debtor Subsidiaries (as may be amended, modified, or supplemented from time to time, the \"Plan\" and such solicitation, the \"Solicitation\")3 to Holders of Revolving Loan Claims, Secured Funded Debt Claims, and Unsecured Notes Claims.",
+   "date": "2026-10-21",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026111193/ea030922501ex99-1.htm",
+   "tags": [
+    "support",
+    "fight",
+    "vote",
+    "distress",
+    "plan"
+   ]
+  },
+  {
+   "quote": "Excludes any potential payments related to the New York State warrant cases or Lapp & Berner cases \u25aa Stability AI Litigation: costs associated with ongoing Stability AI litigation in US and UK Liquidity Bridge (12/31/2024 \u2013 6/30/2026) $271 $355 ($61) ($258) ($108) ($81) ($25) ($17) $4 $82 Liquidity as of 12/31/2024 Adj.",
+   "date": "2026-10-13",
+   "source": "SEC EX-99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026108700/ea030834301ex99-2.htm",
+   "tags": [
+    "fight",
+    "distress"
+   ]
+  },
+  {
+   "quote": "EBITDA less Capex Income Taxes Paid Debt Service Costs SSTK Merger Warrant Litigation Other Financing Costs Stability AI Litigation Other Liquidity as of 6/30/2026 1 2 3 4 1 2 3 4 5 ($ in millions) Source: Company filings, Company analysis. 1 Liquidity represents cash + undrawn revolver commitments. 2 Includes foreign taxes withheld. 3 Excludes SSTK merger financing costs.",
+   "date": "2026-10-13",
+   "source": "SEC EX-99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026108700/ea030834301ex99-2.htm",
+   "tags": [
+    "fight",
+    "distress"
+   ]
+  },
+  {
+   "quote": "The Debtors determined that, after considering, among other factors, the maturity extension, deleveraging and interest rate reductions in the deals reached with both Ad Hoc Groups, none of the proposals were as favorable as those available under the Restructuring Support Agreement.",
+   "date": "2026-10-21",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026111193/ea030922501ex99-1.htm",
+   "tags": [
+    "support",
+    "group"
+   ]
+  },
+  {
+   "quote": "Getty Images and a shareholder are $900mm apart on value, and Getty\u2019s plan wipes out existing equity ahead of the December 16 confirmation hearing.",
+   "date": "2026-12-13",
+   "source": "Restructuring Course Pari Passu",
+   "url": "newsletters/library/restructuring-course-pari-passu/2026-12-13-getty-images-livewire-volkswagen-and-icahn.md",
+   "tags": [
+    "fight",
+    "plan"
+   ]
+  },
+  {
+   "quote": "US judge approves Getty Images bankruptcy loan over shareholder objections",
+   "date": "2026-11-24",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS3VPOFg2WEh1M0d3NVJSQUxNUzlXNTB3Y3lTRW5Ga1hqOXZnWXdHeDNoWWRNdEFzaFRDRGpNMGdmSzJDa3RfbkdERk1RNWxUcUM5WjMwQmNtak4tNDNYbVVFTk0wYWNLRlNONHNLNjUxb0tXeldBX21hNENOWXlabk1JY2gweG5PWmZNcWctNjdWQWp5UnlmeHBMV1hoV19FN1d3S05Sd3NYTDY5VHNPdEtISlpTWmV3YTNUNndVWkppQlMxNEE?oc=5",
+   "tags": [
+    "dip",
+    "fight",
+    "distress"
+   ]
+  },
+  {
+   "quote": "Holders of Claims in the Voting Classes that wish to opt in to the Third-Party Release provided in the Plan may do so by checking the \"opt in\" box on their Ballots.",
+   "date": "2026-10-21",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026111193/ea030922501ex99-1.htm",
+   "tags": [
+    "fight",
+    "vote"
+   ]
+  },
+  {
+   "quote": "Getty Images Holdings plan heads to Dec. 16\u201317 confirmation hearing over shareholder and warrant-holder objections",
+   "date": "2026-12-15",
+   "source": "ElevenFlo",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11aXdaWnk0aTk4dlpMLVFLUjRSZG5yaEY5UGFmekFCczdIZUJoby11UUR0OXFTa096ckt3dWpoM3BGYTVEVnBXcTl6UEVURC1hc2RmMGtVUktDS0hYZ0RoVGhCa0IxMzBiU05QVnplNTFycTVKc1dj?oc=5",
+   "tags": [
+    "fight",
+    "plan"
+   ]
+  },
+  {
+   "quote": "Getty Images Holdings reaches deal with lenders, shareholders and noteholders to take company private and wipe out warrant litigation claims through Chapter 11 \u2013 Legal Analysis",
+   "date": "2026-10-13",
+   "source": "ION Analytics",
+   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNR0MwLUZKSDFfckdoTlBEbk5oUWRkbGJGcWhPT21RQzNqTGdkRWxMMVBXWUhCdWlweHdBTklqUkVNZHBtLW96aHFPM3FsdXdvU1NmUzdiQ2NoYkF6M1NKUXYxVGNYek9NZjBVX01QQ29yREVqM1dHNldIeGtYelRDaHFUN0x5R29JN1ZybU1uYWNTV2I1RVd1UmdjTVF0Qi1oR1JqdnV5MGJaODY3b0UzRHFVUUlDVXhmNkE4Y0h0RUlfbWNFbjdDWVRTNS1JZGtnRnQ0NnFodGVWVldJemR5M3hvcUdjdkJmQUMwRjRjRER0eVpwRlNOZmJKN0YzaEJSOFU0Zjk5amItUDE2VWxNLUZaZU9hdFMzaHVxblpyeG15V0pSZU0tMl9qODhlN3V0V09uUmhtYjczVFQyaWc?oc=5",
+   "tags": [
+    "fight",
+    "distress"
+   ]
+  },
+  {
+   "quote": "This Presentation does not constitute or form part of, and should not be construed as, an offer to sell or issue or the solicitation of an offer to buy or acquire securities of the Company in the United States or in any other jurisdiction.",
+   "date": "2026-10-13",
+   "source": "SEC EX-99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026108700/ea030834301ex99-2.htm",
+   "tags": [
+    "vote"
+   ]
+  }
+ ],
+ "cause": [],
+ "fight_lines": [
+  {
+   "quote": "Getty Images and a shareholder are $900mm apart on value, and Getty\u2019s plan wipes out existing equity ahead of the December 16 confirmation hearing.",
+   "url": "newsletters/library/restructuring-course-pari-passu/2026-12-13-getty-images-livewire-volkswagen-and-icahn.md",
+   "source": "Restructuring Course Pari Passu",
+   "date": "2026-12-13",
+   "about": "valuation"
+  },
+  {
+   "quote": "Getty Images Holdings plan heads to Dec. 16\u201317 confirmation hearing over shareholder and warrant-holder objections",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11aXdaWnk0aTk4dlpMLVFLUjRSZG5yaEY5UGFmekFCczdIZUJoby11UUR0OXFTa096ckt3dWpoM3BGYTVEVnBXcTl6UEVURC1hc2RmMGtVUktDS0hYZ0RoVGhCa0IxMzBiU05QVnplNTFycTVKc1dj?oc=5",
+   "source": "ElevenFlo",
+   "date": "2026-12-15",
+   "about": "plan"
+  },
+  {
+   "quote": "US judge approves Getty Images bankruptcy loan over shareholder objections",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS3VPOFg2WEh1M0d3NVJSQUxNUzlXNTB3Y3lTRW5Ga1hqOXZnWXdHeDNoWWRNdEFzaFRDRGpNMGdmSzJDa3RfbkdERk1RNWxUcUM5WjMwQmNtak4tNDNYbVVFTk0wYWNLRlNONHNLNjUxb0tXeldBX21hNENOWXlabk1JY2gweG5PWmZNcWctNjdWQWp5UnlmeHBMV1hoV19FN1d3S05Sd3NYTDY5VHNPdEtISlpTWmV3YTNUNndVWkppQlMxNEE?oc=5",
+   "source": "Reuters",
+   "date": "2026-11-24",
+   "about": "other"
+  },
+  {
+   "quote": "Getty Images Holdings reaches deal with lenders, shareholders and noteholders to take company private and wipe out warrant litigation claims through Chapter 11 \u2013 Legal Analysis",
+   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNR0MwLUZKSDFfckdoTlBEbk5oUWRkbGJGcWhPT21RQzNqTGdkRWxMMVBXWUhCdWlweHdBTklqUkVNZHBtLW96aHFPM3FsdXdvU1NmUzdiQ2NoYkF6M1NKUXYxVGNYek9NZjBVX01QQ29yREVqM1dHNldIeGtYelRDaHFUN0x5R29JN1ZybU1uYWNTV2I1RVd1UmdjTVF0Qi1oR1JqdnV5MGJaODY3b0UzRHFVUUlDVXhmNkE4Y0h0RUlfbWNFbjdDWVRTNS1JZGtnRnQ0NnFodGVWVldJemR5M3hvcUdjdkJmQUMwRjRjRER0eVpwRlNOZmJKN0YzaEJSOFU0Zjk5amItUDE2VWxNLUZaZU9hdFMzaHVxblpyeG15V0pSZU0tMl9qODhlN3V0V09uUmhtYjczVFQyaWc?oc=5",
+   "source": "ION Analytics",
+   "date": "2026-10-13",
+   "about": "valuation"
+  }
+ ],
+ "cleansing": [
+  {
+   "date": "2026-10-13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026108700/ea030834301ex99-2.htm",
+   "desc": "CLEANSING MATERIAL"
+  }
+ ]
+}

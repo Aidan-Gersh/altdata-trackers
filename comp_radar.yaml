@@ -1,0 +1,252 @@
+# COMPETITION RADAR settings (used by comp_radar.py).
+# Every Monday, GitHub scans the web for new undergrad stock pitch, investment, credit and
+# restructuring competitions (US, UK, Europe, Canada) and emails you only what's NEW plus
+# deadlines coming up. Free: no Claude credits.
+#
+# You edit this file to:
+#   - add a competition you already know about (it then stops showing up as "new", and the
+#     radar watches its page for changes and new dates)        -> "known:"
+#   - add a deadline you know for sure                          -> "deadline:" on that entry
+#   - mark a competition as not for you, so it never shows again -> "ignore: true"
+#   - watch another student society's Linktree                  -> "linktrees:"
+#   - add or change a search                                    -> "searches:"
+# Edit on github.com: open this file, pencil icon, edit, green "Commit changes".
+
+lookahead_days: 75          # "Deadlines coming up" shows anything due within this many days
+min_score: 4                # lower = more (noisier) new finds; higher = fewer, surer ones
+max_new_in_report: 25       # cap on "New this week" rows
+max_pages_to_open: 35       # how many new finds to open and read for dates each week
+
+# ---------------------------------------------------------------------------------------------
+# Competitions you already know. kind: stock pitch / restructuring / credit / investment.
+# deadline: YYYY-MM-DD (the one that matters: registration or submission). note: anything.
+# ---------------------------------------------------------------------------------------------
+known:
+  # Restructuring / distressed / credit
+  - name: UK & Europe Restructuring Competition 2027 (Warwick Finance Societies, Pari Passu)
+    url: https://linktr.ee/wfsocieties
+    kind: restructuring
+    region: UK
+    deadline: 2027-01-10
+    deadline_what: registration closes 23:59 UK time (form forms.gle/8MG3AYa9MBgrupXNA); comp starts Jan 11
+    note: may be limited to UK/Europe universities; email organizer first
+  - name: National Restructuring Case Competition (UChicago + TMA)
+    url: https://careeradvancement.uchicago.edu/careers-in/finance/finance-competitions/national-restructuring-case-competition/
+    kind: restructuring
+    region: US
+    note: 2026 case out Aug 3, register by Sep 7; 2027 not confirmed
+  - name: Pari Passu Restructuring Case Competition
+    url: https://restructuringnewsletter.com/case-competition
+    kind: restructuring
+    region: Global
+    note: sign-ups around Sept-Oct
+  - name: ABI Corporate Restructuring Competition + Spring ABI case (NYU Stern Altman-Paulson)
+    url: https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/altman-paulson-initiative/events/case-competitions
+    kind: restructuring
+    region: US
+    note: fall one is invite-only by school; spring eligibility unclear
+  - name: Distressed Credit Pitch Competition (UVA Credit RX + McIntire)
+    url: https://events.mcintire.virginia.edu/event/distressed-credit-pitch-competition
+    kind: credit
+    region: US
+    note: April; may be UVA-only
+  - name: UChicago Distressed Bond Pitch + Citadel Intercollegiate Stock Pitch (UChicago finance competitions page)
+    url: https://careeradvancement.uchicago.edu/careers-in/finance/finance-competitions/
+    kind: credit
+    region: US
+    deadline: 2027-03-31
+    deadline_what: Distressed Bond Pitch Competition date
+  - name: Fink Credit Pitch (UCLA Anderson)
+    url: https://www.anderson.ucla.edu/finkcreditpitch
+    kind: credit
+    region: US
+    ignore: true            # MBA only
+  # Stock pitch, open to outside teams
+  - name: Princeton Stock Pitch
+    url: https://princetonstockpitch.vercel.app/
+    kind: stock pitch
+    region: US
+    deadline: 2027-03-05
+    deadline_what: submission due (finals on Zoom Mar 15)
+  - name: McGill Global Stock Pitch
+    url: https://www.mcgillinvestmentclub.ca/global-stock-pitch
+    kind: stock pitch
+    region: Canada
+    deadline: 2027-01-08
+    deadline_what: registration (deck due Mar 11, pitch day Mar 20)
+  - name: McGill Global Stock Pitch (deck)
+    url: https://www.mcgillinvestmentclub.ca/global-stock-pitch#deck
+    kind: stock pitch
+    region: Canada
+    deadline: 2027-03-11
+    deadline_what: deck due
+    watch_page: false
+  - name: Wharton Investment & Trading Group (WITG) stock pitch
+    url: https://groups.wharton.upenn.edu/WITG/
+    kind: stock pitch
+    region: US
+  - name: Harvard FAC Intercollegiate Stock Pitch Competition
+    url: https://www.harvardfac.org/pitch-competition
+    kind: stock pitch
+    region: US
+  - name: UChicago TBC Intercollegiate Pitch Competition
+    url: https://www.tbc.uchicago.edu/pitch-competition
+    kind: stock pitch
+    region: US
+  - name: UChicago Stock Pitch Competition (Career Advancement)
+    url: https://careeradvancement.uchicago.edu/student-opportunities/month-long-programs/uchicago-stock-pitch-competition/
+    kind: stock pitch
+    region: US
+  - name: Cornell Undergraduate Stock Pitch Challenge
+    url: https://business.cornell.edu/article/2025/10/behind-the-curtain
+    kind: stock pitch
+    region: US
+  - name: Georgetown Undergraduate Stock Pitch Competition
+    url: https://finpolicy.georgetown.edu/?p=5245
+    kind: stock pitch
+    region: US
+  - name: Bianca Caragliano Stock Pitch (William & Mary)
+    url: https://mason.wm.edu/boehly-center/events-news/bianca-caragliano-stock-pitch/
+    kind: stock pitch
+    region: US
+  - name: University of Kentucky Stock Pitch Competition
+    url: https://gatton.uky.edu/uk-stock-pitch-competition
+    kind: stock pitch
+    region: US
+  - name: UGA SMIF Stock Pitch Competition
+    url: https://www.terry.uga.edu/current-students/student-orgs/smif/stock-pitch-competition
+    kind: stock pitch
+    region: US
+  - name: Miami University (Ohio) Stock Pitch
+    url: https://miamioh.edu/fsb/departments/finance/stock-pitch/
+    kind: stock pitch
+    region: US
+  - name: Penn State Smeal REIT Stock Pitch
+    url: https://www.smeal.psu.edu/bires/reit-stock-pitch-competition
+    kind: stock pitch
+    region: US
+  - name: Notre Dame Invest Like a Champion
+    url: https://mendoza.nd.edu/news/invest-like-a-champion-stock-pitch/
+    kind: stock pitch
+    region: US
+  - name: Jefferies Stock Pitch Competition
+    url: https://careeredge.bentley.edu/blog/2026/01/05/jefferies-stock-pitch-competition-apply-by-january-11/
+    kind: stock pitch
+    region: US
+    note: 2026 applications were due Jan 11; watch for the 2027 round
+  - name: UMass Isenberg Pitch Conference
+    url: https://www.isenberg.umass.edu/programs/undergraduate/on-campus/majors/finance/pitch-conference
+    kind: stock pitch
+    region: US
+  - name: MIT Sloan Stock Pitch Competition
+    url: https://sloangroups.mit.edu/sloanstockpitch/
+    kind: stock pitch
+    region: US
+  # UK / Europe
+  - name: UBS Stock Pitch Competition (Bright Network)
+    url: https://www.brightnetwork.co.uk/graduate-events/ubs/ubs-stock-pitch-competition
+    kind: stock pitch
+    region: UK
+  - name: York SMIF UK conference / pitch
+    url: https://www.york.ac.uk/business-society/about/events/2026/smifuk26/
+    kind: stock pitch
+    region: UK
+  - name: GAIN University Investment Challenge
+    url: https://gainuk.learnworlds.com/course/gain-university-investment-challenge
+    kind: investment
+    region: UK
+  - name: IE Eden Fund Stock Pitch Competition
+    url: https://www.ie.edu/eden-fund/stock-pitch-competition-2/
+    kind: stock pitch
+    region: Europe
+  - name: BNR Beurs Stock Pitch Competition
+    url: https://bnrbeurs.nl/investment-competition/stock-pitch-competition
+    kind: stock pitch
+    region: Europe
+  - name: EuroPitch (student finance societies)
+    url: https://www.monaco.edu/en/ium-finance-society-secures-first-place-at-europitch-2026/
+    kind: stock pitch
+    region: Europe
+  # Canada
+  - name: HEC Montreal Stock Pitch Competition
+    url: https://www.hec.ca/en/students/campus-life/student-life/university-competitions/competitions-directory/hec-stock-pitch-competition.html
+    kind: stock pitch
+    region: Canada
+  - name: Ivey Ben Graham Centre stock picking competition
+    url: https://www.ivey.uwo.ca/bengrahaminvesting/outreach/stock-picking-competition
+    kind: stock pitch
+    region: Canada
+  - name: UTSC Investments Society Pitch Competition
+    url: https://utsc.utoronto.ca/thebridge/investments-society-pitch-competition
+    kind: stock pitch
+    region: Canada
+
+# ---------------------------------------------------------------------------------------------
+# Student-society Linktrees. Every link ever posted is remembered; a NEW link that looks like a
+# competition (or a Google Form) gets flagged. This is how the Warwick restructuring comp was
+# found. The radar also adds finance-society Linktrees it finds in searches on its own.
+# Just the part after linktr.ee/
+# ---------------------------------------------------------------------------------------------
+linktrees:
+  - wfsocieties       # Warwick Finance Societies
+  - cufisoc           # Cambridge University Finance & Investment Society
+  - icfinsoc          # Imperial College Finance Society
+  - dufs25            # Durham University Finance Society
+  - exim              # (found via search: finance/investment society)
+
+# RSS feeds to read for competition posts (newsletters, society blogs).
+feeds:
+  - https://restructuringnewsletter.com/feed         # Pari Passu newsletter (Substack)
+
+# ---------------------------------------------------------------------------------------------
+# Searches. {y} = this season's year, {y1} = next year. Each runs on several free search
+# engines (Bing, DuckDuckGo, Mojeek) and Google News (US, UK, Canada editions).
+# ---------------------------------------------------------------------------------------------
+searches:
+  - stock pitch competition {y1}
+  - intercollegiate stock pitch competition {y1}
+  - undergraduate stock pitch competition registration
+  - restructuring case competition {y1}
+  - restructuring competition students {y1}
+  - distressed debt pitch competition students
+  - credit pitch competition undergraduate
+  - '"Pari Passu" competition students'
+  - investment society stock pitch competition {y1}
+  - finance society stock pitch competition UK {y1}
+  - equity research challenge students {y1} registration
+  - stock pitch competition Canada {y1}
+  - stock pitch competition Europe students {y1}
+  - hedge fund pitch competition students {y1}
+  - private equity case competition undergraduate {y1}
+  - M&A case competition undergraduate {y1}
+  - valuation competition university {y1}
+  - site:linktr.ee finance society competition
+  - site:linktr.ee investment society stock pitch
+  - site:instagram.com stock pitch competition {y1}
+  - site:instagram.com restructuring competition
+  - site:docs.google.com/forms stock pitch competition
+  - site:eventbrite.co.uk stock pitch competition
+  - site:ac.uk stock pitch competition {y1}
+
+# Words that mean "this is not for you" (startup pitch nights, high-school contests...).
+exclude_words:
+  - startup
+  - start-up
+  - entrepreneur
+  - venture capital
+  - elevator pitch
+  - business plan
+  - shark tank
+  - hackathon
+  - high school
+  - secondary school
+  - sixth form
+  - pupils
+  - founders
+  - accelerator
+  - pitch deck for investors
+  - poetry
+  - football
+  - soccer
+  - basketball
+  - "for sale"

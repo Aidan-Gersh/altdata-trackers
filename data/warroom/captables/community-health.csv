@@ -1,0 +1,14 @@
+tranche,amount,amount_concept,maturity,seniority,rank,price,cum_debt,turns,capacity,rate
+Asset Based Loan Facility,32000000.0,LineOfCredit,,Revolver / ABL,1,,32000000.0,0.0,,
+Amended And Restated A B L Credit Agreement,,,,Revolver / ABL,1,,32000000.0,0.0,1000000000.0,
+Senior Secured Notes At Nine Point Seven Five Zero Due 2034,1790000000.0,DebtAndCapitalLeaseObligations,2034,1st lien / secured,2,,1822000000.0,0.9,,9.75
+Senior Secured Notes At525 Due2030,1535000000.0,DebtAndCapitalLeaseObligations,2030,1st lien / secured,2,,3357000000.0,1.7,,5.25
+Senior Secured Notes At 10.75 Due 2033,700000000.0,DebtAndCapitalLeaseObligations,2033,1st lien / secured,2,,4057000000.0,2.0,,10.75
+Senior Secured Notes At Four Point Seven Five Due2031,689000000.0,DebtAndCapitalLeaseObligations,2031,1st lien / secured,2,,4746000000.0,2.4,,4.75
+Senior Secured Notes At6 Due2029,644000000.0,DebtAndCapitalLeaseObligations,2029,1st lien / secured,2,,5390000000.0,2.7,,6.0
+Finance Lease And Financing Obligations,300000000.0,DebtAndCapitalLeaseObligations,,Leases / other secured,2,,5690000000.0,2.9,,
+Six Point Eight Seven Five Percentage Junior Priority Secured Notes Due2029,1244000000.0,DebtAndCapitalLeaseObligations,2029,2nd lien,3,,6934000000.0,3.5,,6.875
+Junior Priority Secured Notes At6125 Percent Due2030,1227000000.0,DebtAndCapitalLeaseObligations,2030,2nd lien,3,,8161000000.0,4.1,,6.125
+Senior Notes At 10875 Percent Due 2032,1549000000.0,DebtAndCapitalLeaseObligations,2032,Senior unsecured,4,,9710000000.0,4.9,,10.875
+Other,46000000.0,DebtAndCapitalLeaseObligations,,Other debt,4,,9756000000.0,4.9,,
+Senior Notes At6875 Percent Due2028,42000000.0,DebtAndCapitalLeaseObligations,2028,Senior unsecured,4,,9798000000.0,4.9,,6.875

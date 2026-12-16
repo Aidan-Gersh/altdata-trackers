@@ -1,0 +1,243 @@
+{
+ "slug": "livewire",
+ "name": "LiveWire Group",
+ "date": "2026-12-16",
+ "docket": {
+  "id": 75489294,
+  "name": "LiveWire Group, Inc.",
+  "number": "26-90222",
+  "court": "txnb",
+  "filed": "2026-12-09",
+  "url": "https://www.courtlistener.com/docket/75489294/livewire-group-inc/",
+  "n_docs": 3
+ },
+ "one_look": [
+  "**Company side:** the debtors, backed by DIP lenders.",
+  "**Pushing back:** no formal objections found in the free records yet. In a pre-pack with a big RSA that is normal; the fight, if any, is with the classes left out of the deal.",
+  "**Money:** $9m DIP, no roll-up.",
+  "**Docket:** [LiveWire Group, Inc. (26-90222, txnb)](https://www.courtlistener.com/docket/75489294/livewire-group-inc/), free on CourtListener."
+ ],
+ "questions": [
+  "Read the first-day declaration for LiveWire Group: what went wrong, and who is lending the DIP?"
+ ],
+ "health": {
+  "court": 60,
+  "rss": 1,
+  "sec": 9,
+  "letters": 5,
+  "news": 11
+ },
+ "why": {},
+ "parties": [
+  {
+   "name": "DIP lenders",
+   "side": "with the company",
+   "mentions": 46,
+   "fight": 9,
+   "support": 23,
+   "sources": [
+    "court"
+   ]
+  }
+ ],
+ "fights": [],
+ "milestones": [
+  {
+   "date": "2026-12-10",
+   "kind": "Sale process",
+   "text": "Notice of hearing filed by Debtor LiveWire Group, Inc. (RE: related document(s)21 Motion to sell property free and clear of liens under Section 363(f) Debtors' Emergency Motion for Entry of (I) an Order (A) Approving Bi\u2026",
+   "url": "https://www.courtlistener.com/docket/75489294/23/livewire-group-inc/",
+   "free_pdf": false
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "First-day declaration",
+   "text": "Declaration re: Declaration of Roy Gallagher, Chief Restructuring Officer, in Support of Chapter 11 Petitions and First Day Motions filed by Debtor LiveWire Group, Inc. (RE: related document(s)2 of cases, 3 Notice of de\u2026",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.20.0.pdf",
+   "free_pdf": true
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "Sale process",
+   "text": "Motion to sell property free and clear of liens under Section 363(f) Debtors' Emergency Motion for Entry of (I) an Order (A) Approving Bidding Procedures and Designating a Stalking Horse Bidder, (B) Authorizing Procedur\u2026",
+   "url": "https://www.courtlistener.com/docket/75489294/21/livewire-group-inc/",
+   "free_pdf": false
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "Sale process",
+   "text": "Declaration re: Declaration of John DAmico in Support of Debtors' Emergency Motion for Entry of (I) an Order (A) Approving Bidding Procedures and Designating a Stalking Horse Bidder, (B) Authorizing Procedures for the D\u2026",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.22.0.pdf",
+   "free_pdf": true
+  }
+ ],
+ "dip": {
+  "Size": {
+   "value": "$9m",
+   "quote": "(\u201cHarley-Davidson\u201d) has committed to provide up to $9 million in debtor-in-possession financing (the \u201cDIP Financing\u201d) and agreed to serve as the \u201cstalking horse\u201d bidder for certain of LiveWire\u2019s assets, pursuant to an asset purchase agreement entered into between Harley-Davidson and the Company.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/lvwrexhibit99112-09x2026.htm",
+   "source": "SEC EX-99.1"
+  },
+  "New money": {
+   "value": "",
+   "quote": "A superpriority senior secured \u201cnew money\u201d multi- draw term loan facility in an aggregate principal amount of $9.0 million (the \u201cDIP Commitment Amount\u201d), with no roll-up of any Prepetition Secured Indebtedness (as defined below); ii.",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.16.0.pdf",
+   "source": "DIP financing"
+  },
+  "Roll-up": {
+   "value": "none",
+   "quote": "A superpriority senior secured \u201cnew money\u201d multi- draw term loan facility in an aggregate principal amount of $9.0 million (the \u201cDIP Commitment Amount\u201d), with no roll-up of any Prepetition Secured Indebtedness (as defined below); ii.",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.16.0.pdf",
+   "source": "DIP financing"
+  },
+  "Pricing": {
+   "value": "",
+   "quote": "DIP Term Sheet, \u201cConditions Precedent to Each Draw.\u201d Interest Rate Bankruptcy Rule 4001(c)(1)(B) 10% per annum, payable (i) in kind and to be credit bid under the Asset Purchase Agreement or (ii) in cash (a) with respect to any portion of the DIP Loans that is prepaid, on the date of such prepayment and (b) otherwise, on the Termination Date.",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.16.0.pdf",
+   "source": "DIP financing"
+  },
+  "Fees": {
+   "value": "",
+   "quote": "DIP Term Sheet, \u201cCarve Out.\u201d Fees and Expenses Bankruptcy Rule 4001(c)(1)(B) Upfront Fee: 3% of the $9.0 million DIP Commitment Amount (i.e., $270,000), payable in kind upon entry of the Interim Order (the \u201cUpfront Fee\u201d).",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.16.0.pdf",
+   "source": "DIP financing"
+  },
+  "Lenders": {
+   "value": "",
+   "quote": "The Milestones were required by the DIP Lender and track the period funded by the Approved Budget, and I believe they are reasonable and achievable given the Debtors\u2019 prepetition marketing efforts and intended sale process.",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.20.0.pdf",
+   "source": "First-day declaration"
+  },
+  "Court approval": {
+   "value": "",
+   "quote": "Scheduling a final hearing (the \u201cFinal Hearing\u201d) to consider final approval of the DIP Facility such that the Final Order is entered on or before the date that is thirty (30) days after the Petition Date (i.e., January 8, 2027); and q.",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.16.0.pdf",
+   "source": "DIP financing"
+  }
+ },
+ "support": [],
+ "votes": [],
+ "vote_lines": [],
+ "quotes": [
+  {
+   "quote": "DIP Lender Liens and Superpriority Claims Bankruptcy Rule 4001(c)(1)(B) DIP Liens: Subject and subordinate to the Carve Out, automatically perfected (a) first- priority senior liens under section 364(c)(2) on all Previously Unencumbered Property and (b) first-priority senior priming liens under section 364(d)(1) on all DIP Collateral subject to the Prepetition Liens or other liens, junior only to the Permitted Prior Liens.",
+   "date": "2026-12-10",
+   "source": "DIP financing",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.16.0.pdf",
+   "tags": [
+    "dip",
+    "fight",
+    "distress"
+   ]
+  },
+  {
+   "quote": "No DIP proceeds, DIP Collateral (including, without limitation, Cash Collateral and other Prepetition Collateral), or Carve Out may be used to investigate or prosecute claims against, or impair the rights of, the DIP Lender or the Prepetition Secured Party, except that up to $100,000 of Cash Collateral may be used by any Committee to investigate potential Challenges.",
+   "date": "2026-12-10",
+   "source": "DIP financing",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.16.0.pdf",
+   "tags": [
+    "dip",
+    "fight"
+   ]
+  },
+  {
+   "quote": "Approving the Debtors\u2019 Stipulations and, subject to entry of the Final Order and the Challenge Period (as defined below), the Debtors\u2019 release of the DIP Lender, the Prepetition Secured Party, and their respective related parties (the \u201cRelease\u201d);",
+   "date": "2026-12-10",
+   "source": "DIP financing",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.16.0.pdf",
+   "tags": [
+    "dip",
+    "fight"
+   ]
+  },
+  {
+   "quote": "No party was willing to extend unsecured credit, credit allowable only as an administrative expense, or credit secured by a junior or pari passu lien on any assets, and no party other than H-D provided a priming DIP proposal.",
+   "date": "2026-12-10",
+   "source": "First-day declaration",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.20.0.pdf",
+   "tags": [
+    "dip",
+    "fight"
+   ]
+  },
+  {
+   "quote": "The Special Restructuring Committee\u2019s investigation of the claims being sold to H-D under the Stalking Horse APA has substantially progressed, but is not completed, and is expected to conclude on or around the end of 2026, well in advance of the January 26, 2027 expiration of the Challenge Period (as defined in the Interim DIP Order).",
+   "date": "2026-12-10",
+   "source": "First-day declaration",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.20.0.pdf",
+   "tags": [
+    "dip",
+    "fight",
+    "sale"
+   ]
+  },
+  {
+   "quote": "No request for the appointment of a trustee or examiner has been made in these Chapter 11 Cases, and no committee has been appointed.",
+   "date": "2026-12-10",
+   "source": "First-day declaration",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.20.0.pdf",
+   "tags": [
+    "fight",
+    "distress"
+   ]
+  },
+  {
+   "quote": "LiveWire\u2019s proposed sale timeline, which is subject to court approval, contemplates that bids are due January 25, 2027, with an auction to be held on January 28, 2027, if qualified competing bids are received.",
+   "date": "2026-12-10",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/lvwrexhibit99112-09x2026.htm",
+   "tags": [
+    "fight",
+    "sale"
+   ]
+  },
+  {
+   "quote": "LiveWire Group Commences Voluntary Chapter 11 Cases, Secures $9MM DIP Financing",
+   "date": "2026-12-11",
+   "source": "ABF Journal",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcjJkckNDTllkRi1PelB4VmJpSzJkTUdSay1HRG9DVEFZTE92UUJqc0RSNHl0ODd2bXJ5VVVWcDdKMko0R3RlbUZTQ1lYOXhobWR0VGpPMGRkak1lR2w2SXVqWjJNeDUzMmZSckoyUjFRQkR6VXljbHJOOTJOb1RRcE5lbW9OMjdza3FiX2dibGx5OW1GVGw3Qk9RdXdCU18wbnY5cGpDUjk?oc=5",
+   "tags": [
+    "dip",
+    "distress"
+   ]
+  },
+  {
+   "quote": "Harley-Davidson, which owns 88% of the company, has committed to $9mm in debtor-in-possession financing.",
+   "date": "2026-12-13",
+   "source": "Restructuring Course Pari Passu",
+   "url": "newsletters/library/restructuring-course-pari-passu/2026-12-13-getty-images-livewire-volkswagen-and-icahn.md",
+   "tags": [
+    "dip"
+   ]
+  },
+  {
+   "quote": "LiveWire and American Healthcare Systems filed for Chapter 11, while Icahn Enterprises turned to White & Case with a $1.4bn bond due in May.",
+   "date": "2026-12-13",
+   "source": "Restructuring Course Pari Passu",
+   "url": "newsletters/library/restructuring-course-pari-passu/2026-12-13-getty-images-livewire-volkswagen-and-icahn.md",
+   "tags": [
+    "distress"
+   ]
+  }
+ ],
+ "cause": [
+  {
+   "quote": "In its Quarterly Report on Form 10-Q for the quarter ended September 30, 2026 (the \u201cThird Quarter 2026 Report\u201d), the Company disclosed substantial doubt about its ability to continue as a going concern.",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.20.0.pdf"
+  },
+  {
+   "quote": "On September 26, 2022, LiveWire consummated a business combination with AEA-Bridges Impact Corp., H-D, and LiveWire EV, LLC (the \u201cBusiness Combination\u201d), as a result of which LiveWire became a separate, publicly traded company.",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.20.0.pdf"
+  },
+  {
+   "quote": "The Third Quarter 2026 Report was the first periodic report in which the Company reported that substantial doubt exists about its ability to continue as a going concern.",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.20.0.pdf"
+  },
+  {
+   "quote": "StaCyc will continue to operate as a going concern and sell bikes in the ordinary course of business.",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.20.0.pdf"
+  }
+ ],
+ "fight_lines": [],
+ "cleansing": []
+}

@@ -1,0 +1,306 @@
+{
+ "events": [
+  {
+   "date": "2026-12-14",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1108109/000119312526496043/d151414d8k.htm"
+  },
+  {
+   "date": "2026-02-11",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1108109/000119312526046661/cyh-20260211.htm"
+  },
+  {
+   "date": "2025-12-10",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1108109/000119312525314292/cyh-20251210.htm"
+  },
+  {
+   "date": "2025-09-30",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1108109/000119312525225272/cyh-20250930.htm"
+  },
+  {
+   "date": "2025-09-10",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1108109/000095017025114028/cyh-20250910.htm"
+  },
+  {
+   "date": "2025-07-23",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1108109/000095017025097895/cyh-20250723.htm"
+  },
+  {
+   "date": "2025-05-14",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1108109/000095017025071500/cyh-20250514.htm"
+  },
+  {
+   "date": "2025-02-14",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1108109/000095017025021297/cyh-20250214.htm"
+  },
+  {
+   "date": "2024-12-31",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1108109/000095017024141627/cyh-20241231.htm"
+  }
+ ],
+ "profile": {
+  "name": "COMMUNITY HEALTH SYSTEMS INC",
+  "sic": "Services-General Medical & Surgical Hospitals, NEC",
+  "tickers": [
+   "CYH"
+  ],
+  "exchanges": [
+   "NYSE"
+  ],
+  "state": "DE",
+  "fiscal_year_end": "1231"
+ },
+ "periodic": {
+  "form": "10-Q",
+  "filed": "2026-10-29",
+  "accession": "0001193125-26-437869",
+  "doc": "cyh-20260930.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1108109/000119312526437869/cyh-20260930.htm",
+  "period": "2026-09-30"
+ },
+ "totals": {
+  "revenue": 12155000000,
+  "revenue_end": "2026-09-30",
+  "op_income": 1391000000,
+  "op_income_end": "2026-09-30",
+  "da": 599000000,
+  "da_end": "2020-03-31",
+  "interest": 711147000,
+  "interest_end": "2014-09-30",
+  "cfo": 211000000,
+  "cfo_end": "2026-09-30",
+  "capex": 333000000,
+  "capex_end": "2026-09-30",
+  "net_income": 293000000,
+  "net_income_end": "2026-09-30",
+  "impair_all": -413000000,
+  "impair_all_end": "2026-09-30",
+  "impair_gw": 0,
+  "impair_gw_end": "2025-12-31",
+  "cash": 155000000,
+  "cash_end": "2026-09-30",
+  "debt": 10396000000,
+  "debt_end": "2025-12-31",
+  "debt_nc": 9568000000,
+  "debt_nc_end": "2026-09-30",
+  "debt_c": 318000000,
+  "debt_c_end": "2019-09-30",
+  "liabilities": 13045000000,
+  "liabilities_end": "2026-09-30",
+  "assets": 12108000000,
+  "assets_end": "2026-09-30",
+  "equity": -1492000000,
+  "equity_end": "2026-09-30",
+  "shares": 141026656,
+  "impairments": 0,
+  "ebitda": 1990000000,
+  "fcf": -122000000
+ },
+ "tranches": [
+  {
+   "tranche": "Asset Based Loan Facility",
+   "member": "us-gaap:LetterOfCreditMember / cyh:AssetBasedLoanFacilityMember",
+   "amount": 32000000.0,
+   "amount_concept": "LineOfCredit",
+   "maturity": "",
+   "seniority": "Revolver / ABL",
+   "rank": 1
+  },
+  {
+   "tranche": "Asset Based Loan Facility",
+   "member": "cyh:AssetBasedLoanFacilityMember",
+   "amount": 0.0,
+   "amount_concept": "DebtAndCapitalLeaseObligations",
+   "maturity": "",
+   "available": 745000000.0,
+   "seniority": "Revolver / ABL",
+   "rank": 1
+  },
+  {
+   "tranche": "Amended And Restated A B L Credit Agreement",
+   "member": "cyh:AmendedAndRestatedABLCreditAgreementMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "capacity": 1000000000.0,
+   "seniority": "Revolver / ABL",
+   "rank": 1
+  },
+  {
+   "tranche": "Amended And Restated A B L Credit Agreement",
+   "member": "us-gaap:LetterOfCreditMember / cyh:AmendedAndRestatedABLCreditAgreementMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "capacity": 200000000.0,
+   "seniority": "Revolver / ABL",
+   "rank": 1
+  },
+  {
+   "tranche": "Senior Secured Notes At Nine Point Seven Five Zero Due 2034",
+   "member": "cyh:SeniorSecuredNotesAtNinePointSevenFiveZeroDue2034Member / cyh:SeniorSecuredNotesMember",
+   "amount": 1790000000.0,
+   "amount_concept": "DebtAndCapitalLeaseObligations",
+   "maturity": "2034",
+   "rate": 9.75,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Senior Secured Notes At525 Due2030",
+   "member": "cyh:SeniorSecuredNotesMember / cyh:SeniorSecuredNotesAt525Due2030Member",
+   "amount": 1535000000.0,
+   "amount_concept": "DebtAndCapitalLeaseObligations",
+   "maturity": "2030",
+   "rate": 5.25,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Senior Secured Notes At 10.75 Due 2033",
+   "member": "cyh:SeniorSecuredNotesMember / cyh:SeniorSecuredNotesAt1075Due2033Member",
+   "amount": 700000000.0,
+   "amount_concept": "DebtAndCapitalLeaseObligations",
+   "maturity": "2033",
+   "rate": 10.75,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Senior Secured Notes At Four Point Seven Five Due2031",
+   "member": "cyh:SeniorSecuredNotesMember / cyh:SeniorSecuredNotesAtFourPointSevenFiveDue2031Member",
+   "amount": 689000000.0,
+   "amount_concept": "DebtAndCapitalLeaseObligations",
+   "maturity": "2031",
+   "rate": 4.75,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Senior Secured Notes At6 Due2029",
+   "member": "cyh:SeniorSecuredNotesMember / cyh:SeniorSecuredNotesAt6Due2029Member",
+   "amount": 644000000.0,
+   "amount_concept": "DebtAndCapitalLeaseObligations",
+   "maturity": "2029",
+   "rate": 6.0,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Finance Lease And Financing Obligations",
+   "member": "cyh:FinanceLeaseAndFinancingObligationsMember",
+   "amount": 300000000.0,
+   "amount_concept": "DebtAndCapitalLeaseObligations",
+   "maturity": "",
+   "seniority": "Leases / other secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Six Point Eight Seven Five Percentage Junior Priority Secured Notes Due2029",
+   "member": "cyh:JuniorPrioritySecuredNotesMember / cyh:SixPointEightSevenFivePercentageJuniorPrioritySecuredNotesDue2029Member",
+   "amount": 1244000000.0,
+   "amount_concept": "DebtAndCapitalLeaseObligations",
+   "maturity": "2029",
+   "rate": 6.875,
+   "seniority": "2nd lien",
+   "rank": 3
+  },
+  {
+   "tranche": "Junior Priority Secured Notes At6125 Percent Due2030",
+   "member": "cyh:JuniorPrioritySecuredNotesMember / cyh:JuniorPrioritySecuredNotesAt6125PercentDue2030Member",
+   "amount": 1227000000.0,
+   "amount_concept": "DebtAndCapitalLeaseObligations",
+   "maturity": "2030",
+   "rate": 6.125,
+   "seniority": "2nd lien",
+   "rank": 3
+  },
+  {
+   "tranche": "Senior Notes At 10875 Percent Due 2032",
+   "member": "cyh:SeniorSecuredNotesMember / cyh:SeniorNotesAt10875PercentDue2032Member",
+   "amount": 1549000000.0,
+   "amount_concept": "DebtAndCapitalLeaseObligations",
+   "maturity": "2032",
+   "rate": 10.875,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "Other",
+   "member": "cyh:OtherMember",
+   "amount": 46000000.0,
+   "amount_concept": "DebtAndCapitalLeaseObligations",
+   "maturity": "",
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "Senior Notes At6875 Percent Due2028",
+   "member": "us-gaap:SeniorNotesMember / cyh:SeniorNotesAt6875PercentDue2028Member",
+   "amount": 42000000.0,
+   "amount_concept": "DebtAndCapitalLeaseObligations",
+   "maturity": "2028",
+   "rate": 6.875,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  }
+ ],
+ "bs_date": "2026-09-30",
+ "diag": {
+  "DebtInstrumentInterestRateStatedPercentage | DebtInstrumentAxis + LongtermDebtTypeAxis": 22,
+  "DebtAndCapitalLeaseObligations | DebtInstrumentAxis + LongtermDebtTypeAxis": 20,
+  "GainsLossesOnExtinguishmentOfDebt | (no axis)": 7,
+  "LongTermDebtAndCapitalLeaseObligationsCurrent | (no axis)": 4,
+  "LongTermDebtNoncurrent | (no axis)": 4,
+  "DebtAndCapitalLeaseObligations | LongtermDebtTypeAxis": 4,
+  "GainsLossesOnExtinguishmentOfDebt | StatementBusinessSegmentsAxis": 4,
+  "ExtinguishmentOfDebtAmount | DebtInstrumentAxis + LongtermDebtTypeAxis": 3,
+  "ProceedsFromIssuanceOfOtherLongTermDebt | (no axis)": 2,
+  "ProceedsFromIssuanceOfSubordinatedLongTermDebt | (no axis)": 2,
+  "RepaymentsOfLongTermDebt | (no axis)": 2,
+  "DebtAndCapitalLeaseObligations | DebtInstrumentAxis": 2,
+  "DebtInstrumentUnamortizedDiscountPremiumAndDebtIssuanceCostsNet | (no axis)": 2,
+  "DebtAndCapitalLeaseObligations | (no axis)": 2,
+  "DebtInstrumentRedemptionPricePercentage | DebtInstrumentAxis + LongtermDebtTypeAxis": 2,
+  "LineOfCreditFacilityMaximumBorrowingCapacity | DebtInstrumentAxis + StatementScenarioAxis": 2,
+  "DebtInstrumentInterestRateStatedPercentage | DebtInstrumentAxis + DebtInstrumentRedemptionPeriodAxis + LongtermDebtTypeAxis": 1,
+  "GainsLossesOnExtinguishmentOfDebt | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentRedemptionPricePercentageOfPrincipalAmountRedeemed | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "ExtinguishmentOfDebtGainLossNetOfTax | (no axis)": 1,
+  "LineOfCreditFacilityMaximumBorrowingCapacity | DebtInstrumentAxis": 1,
+  "LineOfCreditFacilityMaximumBorrowingCapacity | CreditFacilityAxis + DebtInstrumentAxis": 1,
+  "LineOfCredit | DebtInstrumentAxis": 1,
+  "LineOfCreditFacilityRemainingBorrowingCapacity | DebtInstrumentAxis": 1,
+  "LineOfCredit | CreditFacilityAxis + DebtInstrumentAxis": 1,
+  "LineOfCreditFacilityIncreaseDecreaseForPeriodNet | CreditFacilityAxis + DebtInstrumentAxis": 1,
+  "DebtInstrumentBasisSpreadOnVariableRate1 | DebtInstrumentAxis + StatementScenarioAxis": 1
+ },
+ "captable_source": "XBRL tags",
+ "parser": 5
+}

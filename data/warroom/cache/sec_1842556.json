@@ -1,0 +1,328 @@
+{
+ "events": [
+  {
+   "date": "2026-11-17",
+   "what": "Late quarterly report (NT 10-Q)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1842556/000143774926037296/eonr20261116_nt10q.htm"
+  },
+  {
+   "date": "2026-10-13",
+   "what": "Past financials can't be relied on (8-K item 4.02)",
+   "weight": 4,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1842556/000121390026108614/ea0308292-8k_eonresources.htm"
+  },
+  {
+   "date": "2026-08-17",
+   "what": "Late quarterly report (NT 10-Q)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1842556/000121390026090788/ea0302319-nt10q_eonresource.htm"
+  },
+  {
+   "date": "2026-05-18",
+   "what": "Late quarterly report (NT 10-Q)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1842556/000121390026058480/ea0291343-nt10q_eonresource.htm"
+  },
+  {
+   "date": "2026-04-22",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1842556/000121390026046688/ea0287285-8k_eonresources.htm"
+  },
+  {
+   "date": "2026-04-01",
+   "what": "Late annual report (NT 10-K)",
+   "weight": 4,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1842556/000121390026038008/ea0284473-nt10k_eonresource.htm"
+  },
+  {
+   "date": "2026-02-27",
+   "what": "Past financials can't be relied on (8-K item 4.02)",
+   "weight": 4,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1842556/000121390026021741/f8k022426_eonresorces.htm"
+  },
+  {
+   "date": "2026-01-27",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1842556/000121390026007933/ea0274195-8k_eonresour.htm"
+  },
+  {
+   "date": "2026-01-07",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1842556/000121390026002201/ea027213501-8k_eonresour.htm"
+  },
+  {
+   "date": "2025-11-17",
+   "what": "Late quarterly report (NT 10-Q)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1842556/000121390025111159/ea0265912-nt10q_eonresource.htm"
+  },
+  {
+   "date": "2025-09-12",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1842556/000121390025087039/ea0257019-8k_eon.htm"
+  },
+  {
+   "date": "2025-05-19",
+   "what": "Auditor changed (8-K item 4.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1842556/000121390025045428/ea024259601-8k_eonresour.htm"
+  },
+  {
+   "date": "2025-04-15",
+   "what": "Past financials can't be relied on (8-K item 4.02)",
+   "weight": 4,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1842556/000121390025032130/ea0238037-8k_eonresour.htm"
+  },
+  {
+   "date": "2025-04-01",
+   "what": "Late annual report (NT 10-K)",
+   "weight": 4,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1842556/000121390025026880/ea0236555-nt10k_eonresource.htm"
+  }
+ ],
+ "profile": {
+  "name": "EON Resources Inc.",
+  "sic": "Crude Petroleum & Natural Gas",
+  "tickers": [
+   "EONR",
+   "EONR-WT"
+  ],
+  "exchanges": [
+   "NYSE",
+   "NYSE"
+  ],
+  "state": "DE",
+  "fiscal_year_end": "1231"
+ },
+ "periodic": {
+  "form": "10-Q",
+  "filed": "2026-11-23",
+  "accession": "0001437749-26-038029",
+  "doc": "eonr20260930_10q.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1842556/000143774926038029/eonr20260930_10q.htm",
+  "period": "2026-09-30"
+ },
+ "totals": {
+  "revenue": 13809498,
+  "revenue_end": "2026-09-30",
+  "op_income": -14316910,
+  "op_income_end": "2026-09-30",
+  "da": 4598262,
+  "da_end": "2026-09-30",
+  "interest": 2621550,
+  "interest_end": "2024-03-31",
+  "cfo": 4429770,
+  "cfo_end": "2026-09-30",
+  "net_income": -17086166,
+  "net_income_end": "2026-09-30",
+  "cash": 1141248,
+  "cash_end": "2026-09-30",
+  "debt": 11066049,
+  "debt_end": "2026-09-30",
+  "debt_nc": 4996454,
+  "debt_nc_end": "2026-09-30",
+  "debt_c": 2703338,
+  "debt_c_end": "2026-06-30",
+  "liabilities": 46123230,
+  "liabilities_end": "2026-09-30",
+  "assets": 90282914,
+  "assets_end": "2026-09-30",
+  "equity": 52987299,
+  "equity_end": "2025-12-31",
+  "shares": 55813654,
+  "impairments": 0,
+  "ebitda": -9718648,
+  "fcf": 4429770
+ },
+ "tranches": [
+  {
+   "tranche": "The 2025 Exchange Agreement Notes",
+   "member": "eonr:The2025ExchangeAgreementNotesMember",
+   "amount": 4250000.0,
+   "amount_concept": "DebtInstrumentCarryingAmount",
+   "maturity": "",
+   "rate": 7.5,
+   "conv_price": 0.25,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "Note Purchase Agreement Notes",
+   "member": "eonr:NotePurchaseAgreementNotesMember",
+   "amount": 3000000.0,
+   "amount_concept": "DebtInstrumentCarryingAmount",
+   "maturity": "",
+   "face_issued": 1200000.0,
+   "rate": 5.0,
+   "conv_price": 0.15,
+   "unamortized": 547669.0,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "July 9, 2026 Merchant Cash Advance",
+   "member": "eonr:July92026MerchantCashAdvanceMember / eonr:MerchantCashAdvancesMember",
+   "amount": 752917.0,
+   "amount_concept": "DebtInstrumentCarryingAmount",
+   "maturity": "",
+   "face_issued": 1042500.0,
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "September 15, 2026 Merchant Cash Advance",
+   "member": "eonr:September152026MerchantCashAdvanceMember / eonr:MerchantCashAdvancesMember",
+   "amount": 688750.0,
+   "amount_concept": "DebtInstrumentCarryingAmount",
+   "maturity": "",
+   "face_issued": 725000.0,
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "June 8, 2026 Merchant Cash Advance",
+   "member": "eonr:June82026MerchantCashAdvanceMember / eonr:MerchantCashAdvancesMember",
+   "amount": 600000.0,
+   "amount_concept": "DebtInstrumentCarryingAmount",
+   "maturity": "",
+   "face_issued": 1080000.0,
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "May 5, 2026 Merchant Cash Advance",
+   "member": "eonr:May52026MerchantCashAdvanceMember / eonr:MerchantCashAdvancesMember",
+   "amount": 428125.0,
+   "amount_concept": "DebtInstrumentCarryingAmount",
+   "maturity": "",
+   "face_issued": 1027500.0,
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "August 10, 2026 Merchant Cash Advance",
+   "member": "eonr:August102026MerchantCashAdvanceMember / eonr:MerchantCashAdvancesMember",
+   "amount": 365494.0,
+   "amount_concept": "DebtInstrumentCarryingAmount",
+   "maturity": "",
+   "face_issued": 500150.0,
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "December 19, 2025 Merchant Cash Advance",
+   "member": "eonr:December192025MerchantCashAdvanceMember / eonr:MerchantCashAdvancesMember",
+   "amount": 234309.0,
+   "amount_concept": "DebtInstrumentCarryingAmount",
+   "maturity": "",
+   "face_issued": 1206000.0,
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "Promissory Notes Payable for Deferred Salary and Bonuses",
+   "member": "eonr:PromissoryNotesPayableForDeferredSalaryAndBonusesMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "face_issued": 3446454.0,
+   "rate": 15.0,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "November 18, 2025 Merchant Cash Advance",
+   "member": "eonr:November182025MerchantCashAdvanceMember / eonr:MerchantCashAdvancesMember",
+   "amount": 0.0,
+   "amount_concept": "DebtInstrumentCarryingAmount",
+   "maturity": "",
+   "face_issued": 1038500.0,
+   "seniority": "Other debt",
+   "rank": 4
+  }
+ ],
+ "bs_date": "2026-09-30",
+ "diag": {
+  "StockIssuedDuringPeriodValueConversionOfConvertibleSecurities | DebtConversionByUniqueDescriptionAxis + StatementEquityComponentsAxis": 28,
+  "StockIssuedDuringPeriodValueEquityLineOfCredit | StatementEquityComponentsAxis": 24,
+  "StockIssuedDuringPeriodValueConversionOfConvertibleSecurities | DebtConversionByUniqueDescriptionAxis + StatementClassOfStockAxis + StatementEquityComponentsAxis": 14,
+  "StockIssuedDuringPeriodSharesEquityLineOfCredit | StatementClassOfStockAxis + StatementEquityComponentsAxis": 12,
+  "StockIssuedDuringPeriodValueEquityLineOfCredit | StatementClassOfStockAxis + StatementEquityComponentsAxis": 12,
+  "StockIssuedDuringPeriodValueEquityLineOfCredit | RestatementAxis + StatementEquityComponentsAxis": 12,
+  "StockIssuedDuringPeriodValueConversionOfConvertibleSecurities | DebtConversionByUniqueDescriptionAxis + RestatementAxis + StatementEquityComponentsAxis": 12,
+  "StockIssuedDuringPeriodSharesConversionOfConvertibleSecurities | DebtConversionByUniqueDescriptionAxis + StatementClassOfStockAxis + StatementEquityComponentsAxis": 10,
+  "DebtInstrumentCarryingAmount | DebtInstrumentAxis + ShortTermDebtTypeAxis": 9,
+  "StockIssuedDuringPeriodValueConversionOfConvertibleSecurities | DebtConversionByUniqueDescriptionAxis": 7,
+  "ProceedsFromNotesPayable | DebtInstrumentAxis": 7,
+  "ProceedsFromIssuanceOfDebt | DebtInstrumentAxis + ShortTermDebtTypeAxis": 7,
+  "DebtInstrumentFaceAmount | DebtInstrumentAxis + ShortTermDebtTypeAxis": 7,
+  "DebtInstrumentCarryingAmount | DebtInstrumentAxis": 6,
+  "StockIssuedDuringPeriodValueEquityLineOfCredit | (no axis)": 6,
+  "StockIssuedDuringPeriodValueConversionOfConvertibleSecurities | ConversionOfStockByUniqueDescriptionAxis + StatementEquityComponentsAxis": 6,
+  "DebtInstrumentFaceAmount | DebtInstrumentAxis": 6,
+  "DebtInstrumentConvertibleConversionPrice1 | DebtInstrumentAxis": 6,
+  "DebtInstrumentConvertibleThresholdPercentageOfVwap | DebtInstrumentAxis": 6,
+  "StockIssuedDuringPeriodSharesEquityLineOfCredit | RestatementAxis + StatementClassOfStockAxis + StatementEquityComponentsAxis": 6,
+  "StockIssuedDuringPeriodValueEquityLineOfCredit | RestatementAxis + StatementClassOfStockAxis + StatementEquityComponentsAxis": 6,
+  "StockIssuedDuringPeriodSharesConversionOfConvertibleSecurities | DebtConversionByUniqueDescriptionAxis + RestatementAxis + StatementClassOfStockAxis + StatementEquityComponentsAxis": 6,
+  "StockIssuedDuringPeriodValueConversionOfConvertibleSecurities | DebtConversionByUniqueDescriptionAxis + RestatementAxis + StatementClassOfStockAxis + StatementEquityComponentsAxis": 6,
+  "AmortizationOfDebtDiscountPremium | (no axis)": 5,
+  "DebtInstrumentInterestRateStatedPercentage | DebtInstrumentAxis": 5,
+  "DebtInstrumentMeasurementInput | DebtInstrumentAxis + MeasurementInputTypeAxis": 5,
+  "StockIssuedDuringPeriodValueConversionOfConvertibleSecurities | ConversionOfStockByUniqueDescriptionAxis + StatementClassOfStockAxis + StatementEquityComponentsAxis": 4,
+  "ConvertibleLongTermNotesPayable | RelatedPartyTransactionsByRelatedPartyAxis": 4,
+  "DebtInstrumentMaximumBeneficialConversionPercentage | DebtInstrumentAxis + RangeAxis": 4,
+  "AmortizationOfDebtDiscountPremium | ShortTermDebtTypeAxis": 4,
+  "DebtInstrumentConvertibleConversionPrice1 | DebtInstrumentAxis + RangeAxis": 3,
+  "StockIssuedDuringPeriodValueEquityLineOfCredit | RestatementAxis": 3,
+  "StockIssuedDuringPeriodValueConversionOfConvertibleSecurities | DebtConversionByUniqueDescriptionAxis + RestatementAxis": 3,
+  "StockIssuedDuringPeriodValueConversionOfConvertibleSecurities | ConversionOfStockByUniqueDescriptionAxis + RestatementAxis + StatementEquityComponentsAxis": 3,
+  "LongTermDebtCurrent | RelatedPartyTransactionsByRelatedPartyAxis": 2,
+  "LongTermNotesPayable | RelatedPartyTransactionsByRelatedPartyAxis": 2,
+  "StockIssuedDuringPeriodSharesConversionOfConvertibleSecurities | ConversionOfStockByUniqueDescriptionAxis + StatementClassOfStockAxis + StatementEquityComponentsAxis": 2,
+  "StockIssuedDuringPeriodValueConversionOfConvertibleSecurities | ConversionOfStockByUniqueDescriptionAxis": 2,
+  "RepaymentsOfLongTermDebt | (no axis)": 2,
+  "ProceedsOfLongtermLoansFromVendors | (no axis)": 2,
+  "RepaymentsOfNotesPayable | RelatedPartyTransactionsByRelatedPartyAxis": 2,
+  "ProceedsFromConvertibleDebt | LongtermDebtTypeAxis": 2,
+  "ProceedsFromIssuanceOfDebt | RelatedPartyTransactionsByRelatedPartyAxis": 2,
+  "DebtDiscountRelatedToEmbeddedDerivativeInstruments | (no axis)": 2,
+  "NotesAssumed1 | (no axis)": 2,
+  "DebtConversionConvertedInstrumentAmount1 | DebtConversionByUniqueDescriptionAxis": 2,
+  "CapitalContributionForRelatedPartyDebtExtinguishment | (no axis)": 2,
+  "DebtInstrumentConvertibleFixedConversionPrice | DebtInstrumentAxis + RangeAxis": 2,
+  "DebtInstrumentUnamortizedDiscount | DebtInstrumentAxis": 2,
+  "AmortizationOfDebtDiscountPremium | DebtInstrumentAxis": 2,
+  "DebtConversionOriginalDebtAmount1 | DebtConversionByUniqueDescriptionAxis": 2,
+  "DebtInstrumentUnamortizedDiscount | ShortTermDebtTypeAxis": 2,
+  "AmortizationOfDebtDiscountPremium | RestatementAxis": 2,
+  "ConvertibleLongTermNotesPayable | RestatementAxis": 2,
+  "StockIssuedDuringPeriodValueConversionOfConvertibleSecurities | ConversionOfStockByUniqueDescriptionAxis + RestatementAxis + StatementClassOfStockAxis + StatementEquityComponentsAxis": 2,
+  "DebtInstrumentCarryingAmount | DebtInstrumentAxis + RelatedPartyTransactionsByRelatedPartyAxis": 1,
+  "DebtInstrumentOriginalIssuanceDiscount | DebtInstrumentAxis": 1,
+  "DebtInstrumentMeasurementInput | DebtInstrumentAxis + MeasurementInputTypeAxis + RangeAxis": 1,
+  "DebtConversionConvertedInstrumentSharesIssued1 | DebtConversionByUniqueDescriptionAxis": 1,
+  "DebtInstrumentAdjustmentToOriginalIssueDiscountPercentage | DebtInstrumentAxis": 1
+ },
+ "captable_source": "XBRL tags",
+ "parser": 5
+}

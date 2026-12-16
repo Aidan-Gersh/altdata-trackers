@@ -1,0 +1,206 @@
+# =============================================================================
+# mood.yaml: what the employee mood tracker (mood_watch.py) follows.
+# =============================================================================
+# Plain English: every Monday GitHub's free computers measure how a company's own WORKERS
+# feel, from three legal, free sources:
+#   1. reddit:  subreddits where the company's employees (or gig workers / hosts) talk shop,
+#               e.g. r/AmazonFC, r/starbucksbaristas. Read from the Arctic Shift archive of
+#               Reddit (free, no key). Each week: how many posts, how many mention stress
+#               topics (layoffs, hours cut, understaffed, quitting, pay, union, bad managers),
+#               and the average tone of the posts (VADER, a standard free tone scorer).
+#   2. ratings: Glassdoor and Indeed star ratings, read ONLY from the Internet Archive's
+#               public saved copies (web.archive.org). Glassdoor's and Indeed's own terms forbid
+#               bots, so this tracker never visits them directly. Gives years of rating history.
+#   3. apps:    App Store reviews of the apps employees and gig workers must use for shifts and
+#               pay (Amazon A to Z, Me@Walmart, Uber Driver...). Apple's official review feed.
+#
+# To add a company: copy a block. Everything is optional.
+#   reddit:   subreddit names (no r/). Check the sub really is mostly employees.
+#   mentions: {subs: [...], terms: [...]}: count posts naming the company in career subs
+#             (for companies too small to have their own employee subreddit).
+#   glassdoor / indeed: the start of the company's page address on that site, as saved in the
+#             Wayback Machine (the tracker finds every saved copy that starts with it).
+#   apps:     App Store search name + part of the developer name.
+#   peer_of:  marks a control group (is it the company, or the whole industry?).
+# =============================================================================
+
+# Words that mark a "stress" post. Each group is counted separately; a post can hit several.
+# Lower case; a word matches at the start of a word ("layoff" also catches "layoffs").
+stress_groups:
+  layoffs: [layoff, laid off, lay off, rif, job cuts, let go, terminated, position eliminated, severance, closing down, store closing, plant closing, shutting down]
+  hours_cut: [hours cut, cut hours, cutting hours, hours got cut, no hours, vto, reduced hours, fewer hours]
+  understaffed: [understaffed, short staffed, short-staffed, skeleton crew, nobody to cover, no coverage, overworked, mandatory overtime]
+  quitting: [quit, quitting, two weeks notice, 2 weeks notice, resign, turnover, everyone is leaving, walked out, mass exodus]
+  pay: [pay cut, no raise, raises frozen, bonus, bonuses cut, wage, underpaid, pto, benefits cut, 401k]
+  union: [union, unionize, strike, walkout, nlrb, collective bargaining]
+  management: [new ceo, reorg, restructuring, toxic, micromanag, quota, write up, written up, pip, coached out]
+  rto: [return to office, rto, back to office]
+  quality: [recall, defect, quality control, qc, fda, audit, contamination, backorder, shortage, out of stock]
+
+# A company's mood "sours" when, over the latest 4 weeks vs its own prior 26 weeks:
+signal:
+  recent_weeks: 4
+  baseline_weeks: 26
+  min_posts: 40            # fewer posts than this in the 4 weeks = too thin to call
+  stress_jump_pts: 5       # stress share up at least this many percentage points
+  tone_drop: 0.05          # and/or average tone down at least this much (tone runs -1..+1)
+  topic_jump_pts: 4        # one topic's share up this many points = "topic spike"
+  volume_jump_pct: 50      # posts per week up this much = something happened (good or bad)
+  rating_drop: 0.2         # Glassdoor/Indeed star rating down this much in 12 months
+
+# Arctic Shift politeness: about one request every 2 seconds, and a cap per run.
+arctic:
+  backfill_weeks: 60       # how far back the post-level history goes (built up over a few runs; >52 so December can be compared with last December)
+  first_pull_weeks: 12     # what the first run fetches before backfilling older weeks
+  max_requests_per_run: 900
+  max_posts_per_sub_per_run: 6000
+
+wayback:
+  start_year: 2019
+  per_run: 60              # saved pages read per run (the rest are read on later Mondays)
+
+companies:
+  # ---------------------------------------------------------------- your watchlist
+  - ticker: PODD
+    name: Insulet
+    mentions: {subs: [medicaldevices, biotech, sales, MedicalDevice], terms: [insulet, omnipod]}
+    glassdoor: glassdoor.com/Overview/Working-at-Insulet
+    indeed: indeed.com/cmp/Insulet
+  - ticker: TNDM
+    name: Tandem Diabetes Care
+    peer_of: PODD
+    mentions: {subs: [medicaldevices, biotech, sales, MedicalDevice], terms: [tandem diabetes]}
+    glassdoor: glassdoor.com/Overview/Working-at-Tandem-Diabetes-Care
+    indeed: indeed.com/cmp/Tandem-Diabetes-Care
+  - ticker: COCO
+    name: Vita Coco
+    glassdoor: glassdoor.com/Overview/Working-at-Vita-Coco
+    indeed: indeed.com/cmp/Vita-Coco
+  - ticker: 207940.KS
+    name: Samsung Biologics
+    mentions: {subs: [biotech, korea, Biochemistry], terms: [samsung biologics, samsung bio]}
+    glassdoor: glassdoor.com/Overview/Working-at-Samsung-Biologics
+    indeed: indeed.com/cmp/Samsung-Biologics
+  - ticker: LONN.SW
+    name: Lonza
+    peer_of: 207940.KS
+    mentions: {subs: [biotech, Biochemistry], terms: [lonza]}
+    glassdoor: glassdoor.com/Overview/Working-at-Lonza
+    indeed: indeed.com/cmp/Lonza
+
+  # ---------------------------------------------------------------- your pitch library names
+  - ticker: SBUX
+    name: Starbucks
+    reddit: [starbucksbaristas, starbucks]
+    glassdoor: glassdoor.com/Overview/Working-at-Starbucks
+    indeed: indeed.com/cmp/Starbucks
+  - ticker: BROS
+    name: Dutch Bros
+    peer_of: SBUX
+    reddit: [dutchbros]
+    glassdoor: glassdoor.com/Overview/Working-at-Dutch-Bros
+    indeed: indeed.com/cmp/Dutch-Bros
+  - ticker: ABNB
+    name: Airbnb (hosts = its supply side)
+    reddit: [AirBnBHosts, airbnb_hosts]
+    glassdoor: glassdoor.com/Overview/Working-at-Airbnb
+  - ticker: SIG
+    name: Signet Jewelers (Kay, Zales, Jared)
+    reddit: [KayJewelers]
+    glassdoor: glassdoor.com/Overview/Working-at-Signet-Jewelers
+    indeed: indeed.com/cmp/Signet-Jewelers
+  - ticker: ONON
+    name: On Holding
+    glassdoor: glassdoor.com/Overview/Working-at-On
+  - ticker: BOOT
+    name: Boot Barn
+    glassdoor: glassdoor.com/Overview/Working-at-Boot-Barn
+    indeed: indeed.com/cmp/Boot-Barn
+  - ticker: CPRT
+    name: Copart
+    glassdoor: glassdoor.com/Overview/Working-at-Copart
+    indeed: indeed.com/cmp/Copart
+  - ticker: DRVN
+    name: Driven Brands (Take 5)
+    reddit: [Take5]
+    indeed: indeed.com/cmp/Driven-Brands
+
+  # ---------------------------------------------------------------- big employers with busy worker subreddits
+  - ticker: AMZN
+    name: Amazon (warehouses + drivers)
+    reddit: [AmazonFC, AmazonDSPDrivers, AmazonFlexDrivers]
+    apps: [{apple: "Amazon A to Z", developer: Amazon}, {apple: "Amazon Flex", developer: Amazon}]
+  - ticker: WMT
+    name: Walmart
+    reddit: [walmart]
+    apps: [{apple: "Me@Walmart", developer: Walmart}, {apple: "Spark Driver", developer: Walmart}]
+  - ticker: TGT
+    name: Target
+    reddit: [Target]
+    apps: [{apple: "myTime for Target", developer: Target}]
+  - ticker: COST
+    name: Costco
+    reddit: [Costco]
+  - ticker: CMG
+    name: Chipotle
+    reddit: [Chipotle]
+  - ticker: MCD
+    name: McDonald's
+    reddit: [McLounge]
+  - ticker: DG
+    name: Dollar General
+    reddit: [DollarGeneral]
+  - ticker: DLTR
+    name: Dollar Tree / Family Dollar
+    reddit: [DollarTree, familydollar]
+  - ticker: KR
+    name: Kroger
+    reddit: [kroger]
+  - ticker: CVS
+    name: CVS
+    reddit: [CVS]
+  - ticker: WBA
+    name: Walgreens
+    reddit: [Walgreens]
+  - ticker: HD
+    name: Home Depot
+    reddit: [HomeDepot]
+  - ticker: LOW
+    name: Lowe's
+    peer_of: HD
+    reddit: [Lowes]
+  - ticker: BBY
+    name: Best Buy
+    reddit: [BestBuyWorkers]
+  - ticker: ULTA
+    name: Ulta Beauty
+    reddit: [Ulta]
+  - ticker: UPS
+    name: UPS
+    reddit: [UPS]
+  - ticker: FDX
+    name: FedEx
+    peer_of: UPS
+    reddit: [FedEx]
+  - ticker: TJX
+    name: TJX (TJ Maxx, Marshalls)
+    reddit: [TjMaxx]
+
+  # ---------------------------------------------------------------- gig workers (marketplace supply side)
+  - ticker: UBER
+    name: Uber (drivers)
+    reddit: [uberdrivers]
+    apps: [{apple: "Uber - Driver", developer: Uber}]
+  - ticker: LYFT
+    name: Lyft (drivers)
+    peer_of: UBER
+    reddit: [lyftdrivers]
+    apps: [{apple: "Lyft Driver", developer: Lyft}]
+  - ticker: DASH
+    name: DoorDash (dashers)
+    reddit: [doordash_drivers]
+    apps: [{apple: "DoorDash - Dasher", developer: DoorDash}]
+  - ticker: CART
+    name: Instacart (shoppers)
+    reddit: [InstacartShoppers]
+    apps: [{apple: "Instacart Shopper", developer: Instacart}]

@@ -1,0 +1,58 @@
+# The EARNINGS CALL LIE DETECTOR (calls_watch.py). Free on GitHub's computers, no Claude credits.
+# Output: data/calls/LATEST.md (also in the Monday digest email). Guide: CALLS.md
+# You never need to edit this file. To run it now: Actions tab > Earnings call lie detector > Run workflow.
+name: Earnings call lie detector
+
+on:
+  schedule:
+    - cron: "15 12 * * 1"    # Monday 12:15 UTC = 7:15 AM Michigan time (before the 14:00 UTC digest)
+    - cron: "15 12 * * 4"    # Thursday too, so a call from Monday-Wednesday is scored the same week
+  workflow_dispatch:
+  push:                      # also runs when Claude pushes changes to this tool on a test branch
+    branches: ["claude/**"]
+    paths: ["calls_watch.py", "altdata/calls.py", "calls.yaml", ".github/workflows/calls.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: calls
+  cancel-in-progress: false
+
+jobs:
+  calls:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Offline self-test
+        run: python examples/test_calls.py > /dev/null && echo "self-test passed"
+
+      - name: Score earnings calls
+        env:
+          ALTDATA_CONTACT: ${{ secrets.ALTDATA_CONTACT }}
+        run: python calls_watch.py
+
+      - name: Save the reports into the repo
+        if: always()
+        run: |
+          git config user.name "altdata-watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/calls
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "Earnings call lie detector $(date -u +%Y-%m-%d) [skip ci]"
+            for i in 1 2 3; do
+              git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin HEAD:"${GITHUB_REF_NAME}" && break
+              sleep 10
+            done
+          fi

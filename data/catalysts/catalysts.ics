@@ -1,0 +1,183 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//altdata-watchers//catalyst calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Pitch catalysts
+BEGIN:VEVENT
+UID:854d4a99125266361b46735b53d2d037@altdata-watchers
+DTSTAMP:20261214T215000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:MARKET: S&P quarterly rebalance + quad witching (after close)
+DESCRIPTION:exact. Index adds/drops announced ~1-2 weeks before take effec
+ t now\; heavy volume.\nSource: computed (third Friday of Mar/Jun/Sep/Dec)
+  
+END:VEVENT
+BEGIN:VEVENT
+UID:929036a14f6bc2d48345cce373b2cc0b@altdata-watchers
+DTSTAMP:20261214T215000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:PODD: Device/other primary completion: Evaluating Glucose Control 
+ Using a Next-Generation AID Algorithm in Individuals With T1D
+DESCRIPTION:exact. NCT07593625\, active not recruiting\, enrollment 80. Re
+ sults usually 1-6 months after primary completion.\nSource: ClinicalTrial
+ s.gov https://clinicaltrials.gov/study/NCT07593625
+URL:https://clinicaltrials.gov/study/NCT07593625
+END:VEVENT
+BEGIN:VEVENT
+UID:5af7e6753a190b459524a3586675e97c@altdata-watchers
+DTSTAMP:20261214T215000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:207940.KS: Next earnings report
+DESCRIPTION:estimated. Yahoo's date: may be Yahoo's own estimate until the
+  company announces it\, so confirm on the investor relations page. Street
+  EPS est. 10195.26\; revenue est. 1\,530\,086M (local currency)\nSource: 
+ Yahoo Finance https://finance.yahoo.com/quote/207940.KS
+URL:https://finance.yahoo.com/quote/207940.KS
+END:VEVENT
+BEGIN:VEVENT
+UID:3330fbd47d48b36c1c2d8238a1ff61b2@altdata-watchers
+DTSTAMP:20261214T215000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:COCO: Next earnings report
+DESCRIPTION:estimated. Yahoo's date: may be Yahoo's own estimate until the
+  company announces it\, so confirm on the investor relations page. Street
+  EPS est. 0.20\; revenue est. $178M\nSource: Yahoo Finance https://financ
+ e.yahoo.com/quote/COCO
+URL:https://finance.yahoo.com/quote/COCO
+END:VEVENT
+BEGIN:VEVENT
+UID:efd9b197b75cf2b1bf093ed8b9b31047@altdata-watchers
+DTSTAMP:20261214T215000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:PODD: Next earnings report
+DESCRIPTION:estimated. Yahoo's date: may be Yahoo's own estimate until the
+  company announces it\, so confirm on the investor relations page. Street
+  EPS est. 1.76\; revenue est. $900M\nSource: Yahoo Finance https://financ
+ e.yahoo.com/quote/PODD
+URL:https://finance.yahoo.com/quote/PODD
+END:VEVENT
+BEGIN:VEVENT
+UID:bab0400cedead89e64fdcbfee211fed6@altdata-watchers
+DTSTAMP:20261214T215000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:PODD: Device/other primary completion: Efficacy of the Omnipod® 6
+  System Compared With the Omnipod® 5 System
+DESCRIPTION:exact. NCT07579702\, recruiting\, enrollment 200. Results usua
+ lly 1-6 months after primary completion.\nSource: ClinicalTrials.gov http
+ s://clinicaltrials.gov/study/NCT07579702
+URL:https://clinicaltrials.gov/study/NCT07579702
+END:VEVENT
+BEGIN:VEVENT
+UID:5f46ef568c78f17c59722a9b5315e862@altdata-watchers
+DTSTAMP:20261214T215000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:PODD: Device/other primary completion: Evaluation of the Fully Clo
+ sed Loop Omnipod® System in Type 2 Diabetes
+DESCRIPTION:exact. NCT07521475\, active not recruiting\, enrollment 350. R
+ esults usually 1-6 months after primary completion.\nSource: ClinicalTria
+ ls.gov https://clinicaltrials.gov/study/NCT07521475
+URL:https://clinicaltrials.gov/study/NCT07521475
+END:VEVENT
+BEGIN:VEVENT
+UID:854d4a99125266361b46735b53d2d037@altdata-watchers
+DTSTAMP:20261214T215000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:MARKET: S&P quarterly rebalance + quad witching (after close)
+DESCRIPTION:exact. Index adds/drops announced ~1-2 weeks before take effec
+ t now\; heavy volume.\nSource: computed (third Friday of Mar/Jun/Sep/Dec)
+  
+END:VEVENT
+BEGIN:VEVENT
+UID:955f58f8eee56fd07843bc91ad89cd4d@altdata-watchers
+DTSTAMP:20261214T215000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:PODD: Annual shareholder meeting (estimated from last year)
+DESCRIPTION:estimated. Last one was May 20\, 2026. Nomination deadlines fo
+ r activists are usually 90-120 days before.\nSource: SEC DEF 14A https://
+ www.sec.gov/Archives/edgar/data/1145197/000114036126013333/ny20060552x1_d
+ ef14a.htm
+URL:https://www.sec.gov/Archives/edgar/data/1145197/000114036126013333/ny2
+ 0060552x1_def14a.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:aa82810885b5bb58349fea0d4ab54b46@altdata-watchers
+DTSTAMP:20261214T215000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:COCO: Annual shareholder meeting (estimated from last year)
+DESCRIPTION:estimated. Last one was Jun 03\, 2026. Nomination deadlines fo
+ r activists are usually 90-120 days before.\nSource: SEC DEF 14A https://
+ www.sec.gov/Archives/edgar/data/1482981/000148298126000107/coco-20260422.
+ htm
+URL:https://www.sec.gov/Archives/edgar/data/1482981/000148298126000107/coc
+ o-20260422.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:854d4a99125266361b46735b53d2d037@altdata-watchers
+DTSTAMP:20261214T215000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:MARKET: S&P quarterly rebalance + quad witching (after close)
+DESCRIPTION:exact. Index adds/drops announced ~1-2 weeks before take effec
+ t now\; heavy volume.\nSource: computed (third Friday of Mar/Jun/Sep/Dec)
+  
+END:VEVENT
+BEGIN:VEVENT
+UID:b9bca932c97f9214e5ee113e7ed9e0bd@altdata-watchers
+DTSTAMP:20261214T215000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:PODD: Study primary completion: French Prospective Multicentric St
+ udy in Real World
+DESCRIPTION:exact. NCT07039942\, active not recruiting\, enrollment 304. R
+ esults usually 1-6 months after primary completion.\nSource: ClinicalTria
+ ls.gov https://clinicaltrials.gov/study/NCT07039942
+URL:https://clinicaltrials.gov/study/NCT07039942
+END:VEVENT
+BEGIN:VEVENT
+UID:7f0ad30def3accaa42b5328194a1aea4@altdata-watchers
+DTSTAMP:20261214T215000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:~PODD: Study primary completion: Omnipod-5 A French Prospective Mu
+ lticentric Study in Real World (Optimal-B) (window to Oct 31)
+DESCRIPTION:guided window. NCT07317102\, active not recruiting\, enrollmen
+ t 152. Results usually 1-6 months after primary completion.\nSource: Clin
+ icalTrials.gov https://clinicaltrials.gov/study/NCT07317102
+URL:https://clinicaltrials.gov/study/NCT07317102
+END:VEVENT
+BEGIN:VEVENT
+UID:2cac51465f3008664707513cbe215c87@altdata-watchers
+DTSTAMP:20261214T215000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:~PODD: Study primary completion: Post Market Registry for the Omni
+ pod 5 System in Children and Adults With Type 1 Diabetes (window to Dec 3
+ 1)
+DESCRIPTION:guided window. NCT06144554\, recruiting\, enrollment 2200. Res
+ ults usually 1-6 months after primary completion.\nSource: ClinicalTrials
+ .gov https://clinicaltrials.gov/study/NCT06144554
+URL:https://clinicaltrials.gov/study/NCT06144554
+END:VEVENT
+BEGIN:VEVENT
+UID:8a0bfddc8cb9a290f318da4662e17269@altdata-watchers
+DTSTAMP:20261214T215000Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:PODD: Device/other primary completion: The Impact of Early Automat
+ ed Insulin Delivery (AID) Therapy on Diabetes Control and Comor
+DESCRIPTION:exact. NCT07423637\, recruiting\, enrollment 100. Results usua
+ lly 1-6 months after primary completion.\nSource: ClinicalTrials.gov http
+ s://clinicaltrials.gov/study/NCT07423637
+URL:https://clinicaltrials.gov/study/NCT07423637
+END:VEVENT
+END:VCALENDAR

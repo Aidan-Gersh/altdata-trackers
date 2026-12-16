@@ -1,0 +1,98 @@
+# =============================================================================
+# watchlist.yaml: WHO to watch and WHAT to collect for each one, every week.
+# =============================================================================
+# This is the only file you need to edit. Rules of the format (it's called YAML):
+#   * Indentation (spaces at the start of a line) matters. Use 2 spaces, never Tab.
+#   * A line starting with "- " starts a new item in a list (here: a new company).
+#   * Anything after a "#" is a comment for humans; the computer ignores it.
+#   * Delete any line you don't need. A company only gets the checks you list for it.
+#
+# To add a company: copy one whole block (from "- ticker:" down to just before the next
+# "- ticker:"), paste it at the bottom, and change the values.
+#
+# WHAT EACH CHECK DOES (and the history it builds in data/<TICKER>/):
+#   jobs       Open jobs on Greenhouse/Lever/Ashby. Board name = the word in their careers
+#              URL, e.g. boards.greenhouse.io/airbnb -> airbnb. Tracks total openings, new and
+#              removed postings, by department and city. For Workday companies use
+#              workday: <careers page url> instead of board.
+#   app        Apple App Store rating, rating count, category rank; saves every review so you
+#              keep them after Apple stops showing them.
+#   play       Google Play package id (from the Play Store URL ...details?id=XXXX). Adds
+#              install counts, which Apple doesn't show.
+#   wikipedia  Daily Wikipedia page views (exact article titles). Reliable consumer-interest proxy.
+#   trends     Google Trends, up to 5 terms. Google often blocks cloud servers, so this one
+#              may FAIL on GitHub; that's expected and the other checks still run.
+#   reddit     New posts in these subreddits (Arctic Shift archive, no key) and how many
+#              mention each keyword.
+#   edgar      filings: new 8-Ks, Form 4 insider trades, 13D/G stakes, share sales.
+#              mentions: OTHER companies' filings (last 30 days) containing a phrase.
+#              items: XBRL line items by quarter (changes only after earnings).
+#   fda        Monthly adverse-event reports per drug brand name (openFDA).
+#   dart       Korean filings (DART): contract wins, new plants, earnings, stake changes, translated
+#              to English. Quarterly line items too if the DART_API_KEY secret is set.
+#   fda_devices  Same for medical devices (FDA MAUDE), by device brand name, e.g. OMNIPOD.
+#   fda_recalls  FDA recalls by company name, kind = drug / device / food.
+#   trials     Every ClinicalTrials.gov study for a sponsor; flags status changes, delays,
+#              enrollment changes and new trials week over week.
+#   federal    Federal contract $ by quarter and the largest recent awards (USAspending).
+#              Use the name as the government writes it, usually ALL CAPS.
+#   pages      Any web page (pricing page, menu, careers page). Records prices, keyword
+#              counts and whether the page changed; keeps a copy of the text when it does.
+# =============================================================================
+
+
+companies:
+
+  # Insulet: Omnipod insulin pumps
+  - ticker: PODD
+    jobs:
+      workday: https://insulet.wd5.myworkdayjobs.com/insuletcareers
+    app:
+      name: Omnipod 5
+    wikipedia: [Insulet, Tandem Diabetes Care]
+    trends: [Omnipod, Tandem t:slim, Medtronic MiniMed]
+    reddit:
+      subreddits: [Omnipod, diabetes_t1, Type1Diabetes]
+      keywords: [omnipod, tandem, mobi, occlusion, pod failure, insurance, pharmacy, switch]
+    edgar:
+      filings: true
+      mentions: ['"Omnipod"', '"Insulet"']
+      items: [Revenues, AccountsReceivableNetCurrent, InventoryNet, DeferredRevenueCurrent]
+    fda_devices: [OMNIPOD 5, OMNIPOD DASH]
+    fda_recalls:
+      company: Insulet
+      kind: device
+    trials:
+      sponsor: Insulet Corporation
+
+  # Samsung Biologics (Korea, 207940.KS). Not an SEC filer, so no "filings"/"items";
+  # instead we watch US companies that name it in THEIR filings (customers, partners).
+  - ticker: 207940.KS
+    dart:
+      corp_name: 삼성바이오로직스      # Korean company name on DART
+      corp_code: "00877059"           # DART's 8-digit company number (keep the quotes)
+    wikipedia: [Samsung Biologics]
+    trends: [Samsung Biologics, Lonza, WuXi Biologics]
+    edgar:
+      filings: false
+      mentions: ['"Samsung Biologics"', '"BIOSECURE Act"']
+    pages:
+      - url: https://samsungbiologics.com/media/company-news
+        keywords: [contract, agreement, Plant, ADC, Bio Campus]
+
+  # The Vita Coco Company: coconut water
+  - ticker: COCO
+    jobs:
+      board: thevitacococompany
+    wikipedia: [Vita Coco, Coconut water]
+    trends: [Vita Coco, coconut water, Harmless Harvest]
+    reddit:
+      subreddits: [Costco]
+      keywords: [vita coco, coconut water]
+    edgar:
+      filings: true
+      mentions: ['"Vita Coco"']
+      items: [Revenues, CostOfRevenue, InventoryNet]
+    fda_recalls:
+      company: Vita Coco
+      kind: food

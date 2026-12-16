@@ -1,0 +1,79 @@
+# =============================================================================
+# smartmoney.yaml: the knobs for the three "smart money" trackers.
+#   insider_clusters.py   several insiders buying the same stock in the same week
+#   activists_13f.py      new activist stakes (13D) + what famous funds bought/sold (13F)
+#   short_interest.py     how many shares are sold short, and who is getting crowded
+# Change a number, save, and next Monday's run uses it. Anything after "#" is a note.
+# Same format rules as watchlist.yaml: 2 spaces of indentation, never Tab.
+# =============================================================================
+
+# Ignore companies smaller than this ($ millions). Applies to all three trackers.
+min_market_cap_musd: 300
+
+insiders:
+  lookback_days: 8          # buys FILED in the last 8 days count as "this week"
+  cluster_window_days: 10   # the buys in a cluster must have TRADE dates within this many days
+  min_insiders: 3           # a "cluster" = at least this many different insiders buying...
+  min_insiders_with_ceo_cfo: 2   # ...or this many if the CEO or CFO is one of them
+  min_trade_usd: 25000      # ignore token purchases smaller than this
+  min_total_usd: 200000     # the cluster must add up to at least this much
+  big_stake_increase_pct: 20     # also flag a single insider growing their holding by 20%+
+  scoreboard_weeks: 26      # track how past clusters did vs the S&P 500 for this many weeks
+
+activists:
+  lookback_days: 8          # 13D filings from the last 8 days
+  max_other_13ds: 25        # list at most this many 13Ds from investors NOT on the list below
+  # Investors known for pushing companies to change. A 13D from one of these goes to the top,
+  # and their 13D/A amendments (often the moment a fight escalates) are shown too.
+  # Matching is by words in the filer's name, so "Elliott" catches every Elliott entity.
+  known_activists: [Elliott, Starboard, Trian, Icahn, Jana Partners, ValueAct, Pershing Square,
+                    Third Point, Engine Capital, Ancora, Land & Buildings, Legion Partners,
+                    Irenic, Politan, Mantle Ridge, Cevian, Sachem Head, Corvex, Engaged Capital,
+                    Impactive, Barington, Blackwells, Saba Capital, Carronade, Palliser,
+                    Anson Funds, Inclusive Capital, D. E. Shaw, Browning West, Ortelius,
+                    Kerrisdale, Bluebell, Macellum, Voss Capital, Trillium, Cannell]
+
+# Funds whose quarterly 13F holdings get compared quarter over quarter. 13Fs come out up to
+# 45 days after each quarter ends (mid Feb, May, Aug, Nov), so most weeks nothing changes;
+# the report always shows the latest quarter and says which funds filed something new.
+# cik = the fund's SEC number. To add a fund: find it on https://www.sec.gov/edgar/search
+# (type the fund name, pick the one whose filings include "13F-HR") and copy its CIK.
+# If a CIK is wrong, the report shows the name the SEC has on file for it, so you'll notice.
+funds:
+  - {name: Berkshire Hathaway, cik: 1067983}
+  - {name: Pershing Square (Ackman), cik: 2026053}    # files as Pershing Square Inc. since 2026
+  - {name: Appaloosa (Tepper), cik: 1656456}
+  - {name: Baupost (Klarman), cik: 1061768}
+  - {name: Greenlight (Einhorn), cik: 1489933}    # files as DME Capital Management
+  - {name: Third Point (Loeb), cik: 1040273}
+  - {name: Elliott, cik: 1791786}
+  - {name: Starboard Value, cik: 1517137}
+  - {name: Trian (Peltz), cik: 1345471}
+  - {name: ValueAct, cik: 1418814}
+  - {name: Icahn, cik: 921669}
+  - {name: Jana Partners, cik: 1998597}       # JANA Partners Management, LP
+  - {name: Lone Pine, cik: 1061165}
+  - {name: Tiger Global, cik: 1167483}
+  - {name: Coatue, cik: 1135730}
+  - {name: Viking Global, cik: 1103804}
+  - {name: Duquesne (Druckenmiller), cik: 1536411}
+  - {name: Akre Capital, cik: 1112520}
+  - {name: Himalaya (Li Lu), cik: 1709323}
+  - {name: Altimeter, cik: 1541617}
+
+thirteen_f:
+  min_position_musd: 25     # ignore positions worth less than this (noise in big funds)
+  big_change_pct: 50        # "big add" / "big trim" = shares changed by at least this much
+
+short_interest:
+  # Who gets the detailed table: every US ticker in watchlist.yaml, plus the names on this
+  # week's pitch idea screen and red-flag scanner, plus any tickers you list here.
+  extra_tickers: []
+  include_screener: true
+  include_redflags: true
+  # Market-wide lists (every listed US stock):
+  min_avg_volume: 200000    # ignore thinly traded stocks (shares per day)
+  crowded_min_pct: 15       # "crowded" = short interest at least 15% of shares outstanding
+  piling_in_min_change_pct: 25   # short interest up at least 25% since the last report...
+  piling_in_min_pct: 5           # ...and at least 5% of shares outstanding
+  top_n: 15                 # rows per market-wide list

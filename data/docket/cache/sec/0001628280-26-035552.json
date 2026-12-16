@@ -1,0 +1,24 @@
+{
+ "date": "2026-05-15",
+ "items": [
+  "5.02",
+  "7.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/849395/000162828026035552/crh-20260511.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/849395/000162828026035552/formxex991xaylwynbryanappo.htm",
+   "cleansing": false,
+   "sentences": []
+  }
+ ]
+}

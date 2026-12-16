@@ -1,0 +1,16 @@
+# SUPPLY CHAIN MAP settings (used by supply_chain_watch.py, every Monday).
+# Every company in watchlist.yaml is mapped automatically. You only edit this file to add
+# MORE companies, or to tell it other names a company goes by.
+
+# Extra US-listed tickers to map every week (on top of watchlist.yaml), e.g. [CELH, MNST, DXCM]
+extra_tickers: []
+
+# Other names to search for in OTHER companies' filings ("who names this company?").
+# The company's own short name is searched automatically. Add brands or old names here.
+# Example:
+#   PODD: ["Omnipod"]
+names:
+  PODD: ["Omnipod"]
+
+# One-off: to map any company once without adding it here, go to the Actions tab >
+# Supply chain map > Run workflow, and type the tickers (e.g. CELH,MNST).

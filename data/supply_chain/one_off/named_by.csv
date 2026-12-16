@@ -1,0 +1,393 @@
+cik,company,filings,last_filed,forms,in_exhibit,url,ticker,phrase,run_date,ticker_of
+1604778,"Qorvo, Inc.",18,2026-10-05,"10-K, 10-Q, 8-K",True,https://www.sec.gov/Archives/edgar/data/1604778/000095010326015180/dp254466_8k.htm,,Skyworks,2026-12-15,SWKS
+56978,KULICKE & SOFFA INDUSTRIES INC,5,2026-11-19,10-K,True,https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/a3ex1014formofceopsurelati.htm,KLIC,Skyworks,2026-12-15,SWKS
+1051627,AXT INC,5,2026-11-12,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm,AXTI,Skyworks,2026-12-15,SWKS
+1451809,SITIME Corp,4,2026-11-05,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1451809/000145180926000077/sitm-20260930.htm,SITM,Skyworks,2026-12-15,SWKS
+804328,QUALCOMM INC/DE,3,2026-07-29,10-Q,False,https://www.sec.gov/Archives/edgar/data/804328/000080432826000086/qcom-20260628.htm,QCOM,Skyworks,2026-12-15,SWKS
+1288469,"MAXLINEAR, INC",3,2026-04-23,"10-K, 10-Q, 8-K",True,https://www.sec.gov/Archives/edgar/data/1288469/000128846926000029/mxl-20260331.htm,MXL,Skyworks,2026-12-15,SWKS
+1493594,"MACOM Technology Solutions Holdings, Inc.",2,2026-11-12,10-K,False,https://www.sec.gov/Archives/edgar/data/1493594/000149359426000044/mtsi-20261002.htm,MTSI,Skyworks,2026-12-15,SWKS
+1835632,"Marvell Technology, Inc.",2,2026-11-02,"10-Q, 8-K",True,https://www.sec.gov/Archives/edgar/data/1835632/000119312526442714/d81187dex992.htm,MRVL,Skyworks,2026-12-15,SWKS
+1803696,Adeia Inc.,2,2026-09-28,8-K,True,https://www.sec.gov/Archives/edgar/data/1803696/000119312526405315/adea-20260928.htm,ADEA,Skyworks,2026-12-15,SWKS
+887936,"FTI CONSULTING, INC",2,2026-07-31,8-K,True,https://www.sec.gov/Archives/edgar/data/887936/000119312526328715/fcn-ex99_2.htm,FCN,Skyworks,2026-12-15,SWKS
+1841925,"indie Semiconductor, Inc.",2,2026-06-22,"10-K, 8-K",True,https://www.sec.gov/Archives/edgar/data/1841925/000119312526277534/indi-ex99_1.htm,INDI,Skyworks,2026-12-15,SWKS
+1987240,SCHMID Group N.V.,2,2026-05-15,20-F,False,https://www.sec.gov/Archives/edgar/data/1987240/000110465926062643/shmd-20251231x20f.htm,SHMD,Skyworks,2026-12-15,SWKS
+1498710,"Spirit Aviation Holdings, Inc.",2,2026-03-16,8-K,True,https://www.sec.gov/Archives/edgar/data/1498710/000095010326003790/dp243147_ex1001.htm,,Skyworks,2026-12-15,SWKS
+1282631,NETLIST INC,1,2026-11-17,8-K,True,https://www.sec.gov/Archives/edgar/data/1282631/000110465926128843/tm2629963d1_ex99-1.htm,NLST,Skyworks,2026-12-15,SWKS
+1633978,Lumentum Holdings Inc.,1,2026-11-02,8-K,True,https://www.sec.gov/Archives/edgar/data/1633978/000119312526442758/d163169dex992.htm,LITE,Skyworks,2026-12-15,SWKS
+772406,"CIRRUS LOGIC, INC.",1,2026-05-21,10-K,False,https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm,CRUS,Skyworks,2026-12-15,SWKS
+1383395,SEQUANS COMMUNICATIONS,1,2026-05-11,20-F,False,https://www.sec.gov/Archives/edgar/data/1383395/000138339526000082/sqns-20251231.htm,SQNS,Skyworks,2026-12-15,SWKS
+1352010,"EPAM Systems, Inc.",1,2026-05-07,10-Q,True,https://www.sec.gov/Archives/edgar/data/1352010/000135201026000029/exhibit101-epamxglobalpsua.htm,EPAM,Skyworks,2026-12-15,SWKS
+1097864,ON SEMICONDUCTOR CORP,1,2026-05-04,10-Q,True,https://www.sec.gov/Archives/edgar/data/1097864/000109786426000014/ex1022026formpbrsuawardagr.htm,ON,Skyworks,2026-12-15,SWKS
+1590418,FOCUS UNIVERSAL INC.,1,2026-03-31,10-K,False,https://www.sec.gov/Archives/edgar/data/1590418/000168316826002503/focus_i10k-123125.htm,FCUV,Skyworks,2026-12-15,SWKS
+1832487,"Guerrilla RF, Inc.",1,2026-03-26,10-K,False,https://www.sec.gov/Archives/edgar/data/1832487/000143774926009848/guer20251231_10k.htm,GUER,Skyworks,2026-12-15,SWKS
+1855467,"MOBIX LABS, INC",1,2026-01-13,10-K,False,https://www.sec.gov/Archives/edgar/data/1855467/000149315226001921/form10-k.htm,MOBX,Skyworks,2026-12-15,SWKS
+1218683,"Big Digital Energy, Inc.",9,2026-11-13,"10-K, 10-Q, 8-K",True,https://www.sec.gov/Archives/edgar/data/1218683/000121390026119616/ea0310269-10q_bigdigital.htm,BGDE,Celsius,2026-12-15,CELH
+865752,Monster Beverage Corp,7,2026-12-01,"10-K, 8-K",True,https://www.sec.gov/Archives/edgar/data/865752/000110465926133389/tm2630870d1_ex99-1.htm,MNST,Celsius,2026-12-15,CELH
+1753681,Elite Performance Holding Corp,5,2026-11-16,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1753681/000147793226007042/elite_10q.htm,,Celsius,2026-12-15,CELH
+1838028,VanEck Bitcoin ETF,5,2026-11-13,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1838028/000093041326003323/c118068_10q-ixbrl.htm,HODL,Celsius,2026-12-15,CELH
+1860788,VanEck Ethereum ETF,5,2026-11-13,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1860788/000093041326003324/c118069_10q-ixbrl.htm,ETHV,Celsius,2026-12-15,CELH
+2055592,"Gemini Space Station, Inc.",5,2026-11-13,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/2055592/000205559226000074/gemi-20260930.htm,GEMI,Celsius,2026-12-15,CELH
+1506929,"VERDE RESOURCES, INC.",5,2026-11-12,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1506929/000149315226051388/form10-q.htm,VRDR,Celsius,2026-12-15,CELH
+1690384,"BioCrude Technologies USA, Inc.",5,2026-11-12,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1690384/000173112226001431/e8042_10q.htm,,Celsius,2026-12-15,CELH
+1911066,Nuveen Churchill Private Capital Income Fund,5,2026-11-12,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1911066/000191106626000118/ncpif-20260930.htm,,Celsius,2026-12-15,CELH
+1859392,Galaxy Digital Inc.,5,2026-11-09,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1859392/000185939226000112/glxy-20260930.htm,GLXY,Celsius,2026-12-15,CELH
+2028541,VanEck Solana ETF,4,2026-11-13,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/2028541/000093041326003325/c118070_10q-ixbrl.htm,VSOL,Celsius,2026-12-15,CELH
+2060717,VanEck Avalanche ETF,4,2026-11-13,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/2060717/000093041326003326/c118071_10q-ixbrl.htm,VAVX,Celsius,2026-12-15,CELH
+1746466,"Equillium, Inc.",4,2026-11-12,10-Q,False,https://www.sec.gov/Archives/edgar/data/1746466/000119312526458443/eq-20260930.htm,EQ,Celsius,2026-12-15,CELH
+812796,"SOLIGENIX, INC.",4,2026-11-06,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/812796/000110465926123855/sngx-20260930x10q.htm,SNGX,Celsius,2026-12-15,CELH
+1050446,Strategy Inc,4,2026-11-02,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm,MSTR,Celsius,2026-12-15,CELH
+1023514,HARMONY GOLD MINING CO LTD,4,2026-10-30,20-F,True,https://www.sec.gov/Archives/edgar/data/1023514/000162828026068459/doornkop-sxk1300trs2026.htm,HMY,Celsius,2026-12-15,CELH
+1108426,TXNM ENERGY INC,4,2026-10-30,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1108426/000110842626000070/pnm-20260930.htm,TXNM,Celsius,2026-12-15,CELH
+77476,PEPSICO INC,4,2026-10-08,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/77476/000007747626000048/pep-20260905.htm,PEP,Celsius,2026-12-15,CELH
+1601046,"Keysight Technologies, Inc.",4,2026-09-02,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1601046/000160104626000036/keys-20260731.htm,KEYS,Celsius,2026-12-15,CELH
+915913,ALBEMARLE CORP,4,2026-02-11,10-K,True,https://www.sec.gov/Archives/edgar/data/915913/000091591326000018/ex963salardeatacama2025t.htm,ALB,Celsius,2026-12-15,CELH
+1907223,Greenland Mines Ltd,3,2026-11-16,10-Q,True,https://www.sec.gov/Archives/edgar/data/1907223/000162828026074054/ea029860901ex96-1.htm,GRML,Celsius,2026-12-15,CELH
+1849635,Trump Media & Technology Group Corp.,3,2026-11-09,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1849635/000143774926035884/djt20260930_10q.htm,DJT,Celsius,2026-12-15,CELH
+1980994,iShares Bitcoin Trust ETF,3,2026-11-06,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1980994/000143774926035539/ibit20260930_10q.htm,IBIT,Celsius,2026-12-15,CELH
+2000638,iShares Ethereum Trust ETF,3,2026-11-06,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/2000638/000143774926035533/etha20260930_10q.htm,ETHA,Celsius,2026-12-15,CELH
+1693317,"Cheniere Corpus Christi Holdings, LLC",3,2026-10-29,"10-K, 10-Q",True,https://www.sec.gov/Archives/edgar/data/1693317/000169331726000011/exhibit102cchq32026form10q.htm,,Celsius,2026-12-15,CELH
+1389545,Stablecoin Development Corp,3,2026-09-08,"10-K, 8-K",True,https://www.sec.gov/Archives/edgar/data/1389545/000143774926029847/sdev20260903_8k.htm,SDEV,Celsius,2026-12-15,CELH
+1612720,NextDecade Corp,3,2026-07-30,"10-K, 10-Q",True,https://www.sec.gov/Archives/edgar/data/1612720/000161272026000049/ex1010-2q26.htm,NEXT,Celsius,2026-12-15,CELH
+1491419,"LiveOne, Inc.",3,2026-06-29,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1491419/000143774926021987/lvo20260331_10k.htm,LVO,Celsius,2026-12-15,CELH
+1221029,CEMENTOS PACASMAYO SAA,3,2026-04-28,20-F,True,https://www.sec.gov/Archives/edgar/data/1221029/000121390026048232/ea028555901ex96-3.htm,CPAC,Celsius,2026-12-15,CELH
+2026514,Namib Minerals,3,2026-04-02,20-F,True,https://www.sec.gov/Archives/edgar/data/2026514/000121390026038838/ea028062301ex15-3.htm,NAMM,Celsius,2026-12-15,CELH
+1682639,"HYPERION DEFI, INC.",3,2026-03-30,"10-K, 10-Q, 8-K",False,https://www.sec.gov/Archives/edgar/data/1682639/000110465926036286/hypd-20251231x10k.htm,HYPD,Celsius,2026-12-15,CELH
+2039273,Jaguar Uranium Corp.,2,2026-12-10,8-K,True,https://www.sec.gov/Archives/edgar/data/2039273/000121390026128418/ea031494201ex96-1.htm,JAGU,Celsius,2026-12-15,CELH
+795800,NexMetals Mining Corp.,2,2026-11-16,10-Q,True,https://www.sec.gov/Archives/edgar/data/795800/000149315226052545/ex96-1.htm,NEXM,Celsius,2026-12-15,CELH
+1571934,TAO Synergies Inc.,2,2026-11-16,10-Q,False,https://www.sec.gov/Archives/edgar/data/1571934/000110465926128507/taox-20260930x10q.htm,TAOX,Celsius,2026-12-15,CELH
+1749723,New Fortress Energy Inc.,2,2026-11-16,"10-Q, 8-K",True,https://www.sec.gov/Archives/edgar/data/1749723/000174972326000185/nfe-20260930.htm,NFE,Celsius,2026-12-15,CELH
+1533743,"Processa Pharmaceuticals, Inc.",2,2026-11-13,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1533743/000149315226051827/form10-q.htm,PCSA,Celsius,2026-12-15,CELH
+2066824,VanEck BNB ETF,2,2026-11-13,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/2066824/000093041326003327/c118072_10q-ixbrl.htm,VBNB,Celsius,2026-12-15,CELH
+101538,UNITED STATES ANTIMONY CORP,2,2026-11-12,"10-Q, 8-K",True,https://www.sec.gov/Archives/edgar/data/101538/000110465926126202/uamy-ex96d1.htm,UAMY,Celsius,2026-12-15,CELH
+2007691,Ionic Digital Inc.,2,2026-11-12,10-Q,False,https://www.sec.gov/Archives/edgar/data/2007691/000200769126000024/iond-20260930.htm,IOND,Celsius,2026-12-15,CELH
+2089969,iShares Bitcoin Premium Income ETF,2,2026-11-06,10-Q,False,https://www.sec.gov/Archives/edgar/data/2089969/000143774926035540/bita20260930_10q.htm,BITA,Celsius,2026-12-15,CELH
+2099103,iShares Staked Ethereum Trust ETF,2,2026-11-06,10-Q,False,https://www.sec.gov/Archives/edgar/data/2099103/000143774926035531/ethb20260930_10q.htm,ETHB,Celsius,2026-12-15,CELH
+1700844,EvoAir Holdings Inc.,2,2026-10-14,10-K,False,https://www.sec.gov/Archives/edgar/data/1700844/000149315226046942/form10-k.htm,EVOH,Celsius,2026-12-15,CELH
+1023512,DRDGOLD LTD,2,2026-10-02,20-F,True,https://www.sec.gov/Archives/edgar/data/1023512/000162828026064355/exhibit961-fwgr_trsx2xoc.htm,DRD,Celsius,2026-12-15,CELH
+1482541,CEA Industries Inc.,2,2026-09-11,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1482541/000148254126000051/bncww-20260731.htm,BNC,Celsius,2026-12-15,CELH
+764065,CLEVELAND-CLIFFS INC.,2,2026-07-23,10-Q,False,https://www.sec.gov/Archives/edgar/data/764065/000076406526000100/clf-20260630.htm,CLF,Celsius,2026-12-15,CELH
+1992870,Franklin Templeton Digital Holdings Trust,2,2026-06-29,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1992870/000114036126026744/ef20070486_10k.htm,EZBC,Celsius,2026-12-15,CELH
+2011535,Franklin Ethereum Trust,2,2026-06-29,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/2011535/000114036126026753/ef20070483_10k.htm,EZET,Celsius,2026-12-15,CELH
+1921865,ASP Isotopes Inc.,2,2026-05-20,10-Q,True,https://www.sec.gov/Archives/edgar/data/1921865/000119312526232658/aspi-ex10_23.htm,ASPI,Celsius,2026-12-15,CELH
+1084554,LIGHTBRIDGE Corp,2,2026-04-27,"10-K, 8-K",True,https://www.sec.gov/Archives/edgar/data/1084554/000147793226002579/ltbr_ex991.htm,LTBR,Celsius,2026-12-15,CELH
+1566610,TON Strategy Co,2,2026-03-31,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1566610/000149315226013931/form10-k.htm,TONX,Celsius,2026-12-15,CELH
+1610853,Solana Co,2,2026-03-31,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1610853/000110465926037194/hsdt-20251231x10k.htm,HSDT,Celsius,2026-12-15,CELH
+1640384,"LM FUNDING AMERICA, INC.",2,2026-03-31,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1640384/000119312526133333/lmfa-20251231.htm,PWCM,Celsius,2026-12-15,CELH
+2064658,Yorkville Acquisition Corp.,2,2026-03-31,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/2064658/000110465926037697/mcga-20251231x10k.htm,MCGA,Celsius,2026-12-15,CELH
+1946573,Nakamoto Inc.,2,2026-03-30,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1946573/000149315226013601/form10-k.htm,NAKA,Celsius,2026-12-15,CELH
+1074828,"USBC, Inc.",2,2026-03-25,10-K,False,https://www.sec.gov/Archives/edgar/data/1074828/000165495426002725/usbc_10k.htm,USBC,Celsius,2026-12-15,CELH
+1836564,Valneva SE,2,2026-03-17,20-F,True,https://www.sec.gov/Archives/edgar/data/1836564/000162828026018808/exhibit419-seqirusdistri.htm,VALN,Celsius,2026-12-15,CELH
+1865200,"Angel Studios, Inc.",2,2026-03-12,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1865200/000186520026000020/angx-20251231x10k.htm,ANGX,Celsius,2026-12-15,CELH
+1285785,MOSAIC CO,2,2026-02-27,10-K,True,https://www.sec.gov/Archives/edgar/data/1285785/000128578526000017/a2025esterhazysk1300tech.htm,MOS,Celsius,2026-12-15,CELH
+1551152,AbbVie Inc.,2,2026-02-20,10-K,True,https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231.htm,ABBV,Celsius,2026-12-15,CELH
+1621672,"Super League Enterprise, Inc.",1,2026-11-16,10-Q,False,https://www.sec.gov/Archives/edgar/data/1621672/000143774926037254/slgg20260930_10q.htm,SUPA,Celsius,2026-12-15,CELH
+1339688,Lion Copper Corp.,1,2026-11-10,10-Q,True,https://www.sec.gov/Archives/edgar/data/1339688/000149315226050863/ex96-1.htm,LCU,Celsius,2026-12-15,CELH
+1959994,Australian Oilseeds Holdings Ltd,1,2026-11-03,20-F,False,https://www.sec.gov/Archives/edgar/data/1959994/000121390026115169/ea0308219-20f_australian.htm,COOT,Celsius,2026-12-15,CELH
+1023298,alpha-En Corp,1,2026-10-09,10-K,False,https://www.sec.gov/Archives/edgar/data/1023298/000164033426001664/alpe_10k.htm,,Celsius,2026-12-15,CELH
+1830072,iPower Inc.,1,2026-10-02,10-K,False,https://www.sec.gov/Archives/edgar/data/1830072/000168316826007580/ipower_i10k-063026.htm,IPW,Celsius,2026-12-15,CELH
+2090011,21Shares Hyperliquid Staking ETF,1,2026-09-23,10-K,False,https://www.sec.gov/Archives/edgar/data/2090011/000121390026102705/ea0304858-10k_21shares.htm,THYP,Celsius,2026-12-15,CELH
+1735556,SANGRIX INC.,1,2026-09-18,20-F,False,https://www.sec.gov/Archives/edgar/data/1735556/000110465926108989/btog-20260630x20f.htm,SGRX,Celsius,2026-12-15,CELH
+1888654,"5E Advanced Materials, Inc.",1,2026-09-17,10-K,True,https://www.sec.gov/Archives/edgar/data/1888654/000119312526394541/feam-ex96_1.htm,FEAM,Celsius,2026-12-15,CELH
+1591956,Sphere 3D Corp.,1,2026-09-14,8-K,True,https://www.sec.gov/Archives/edgar/data/1591956/000121390026099458/ea030536701ex99-1.htm,DRK,Celsius,2026-12-15,CELH
+1732406,Grayscale Litecoin Trust,1,2026-09-03,10-K,False,https://www.sec.gov/Archives/edgar/data/1732406/000119312526381869/ltcn-20260630.htm,LTCN,Celsius,2026-12-15,CELH
+1732409,Grayscale Bitcoin Cash Trust,1,2026-09-03,10-K,False,https://www.sec.gov/Archives/edgar/data/1732409/000119312526381856/bchg-20260630.htm,BCHG,Celsius,2026-12-15,CELH
+2078856,Hyperliquid Strategies Inc,1,2026-08-27,10-K,False,https://www.sec.gov/Archives/edgar/data/2078856/000119312526370281/purr-20260630.htm,PURR,Celsius,2026-12-15,CELH
+1903595,House of Doge Inc.,1,2026-08-14,10-Q,False,https://www.sec.gov/Archives/edgar/data/1903595/000121390026090312/ea0300475-10q_house.htm,HODO,Celsius,2026-12-15,CELH
+1682241,Metalpha Technology Holding Ltd,1,2026-08-06,20-F,False,https://www.sec.gov/Archives/edgar/data/1682241/000121390026086126/ea0299197-20f_metalpha.htm,MATH,Celsius,2026-12-15,CELH
+1040470,AEHR TEST SYSTEMS,1,2026-07-27,10-K,False,https://www.sec.gov/Archives/edgar/data/1040470/000165495426006919/aehr_10k.htm,AEHR,Celsius,2026-12-15,CELH
+2027160,Vantage Corp,1,2026-07-27,20-F,False,https://www.sec.gov/Archives/edgar/data/2027160/000149315226034794/form20-f.htm,VNTG,Celsius,2026-12-15,CELH
+2054247,21Shares Polkadot ETF,1,2026-06-29,10-K,False,https://www.sec.gov/Archives/edgar/data/2054247/000121390026073214/ea0295781-10k_21shares.htm,,Celsius,2026-12-15,CELH
+2057388,Franklin Solana Trust,1,2026-06-29,10-K,False,https://www.sec.gov/Archives/edgar/data/2057388/000114036126026719/ef20070485_10k.htm,SOEZ,Celsius,2026-12-15,CELH
+2059438,Franklin XRP Trust,1,2026-06-29,10-K,False,https://www.sec.gov/Archives/edgar/data/2059438/000114036126026732/ef20070489_10k.htm,XRPZ,Celsius,2026-12-15,CELH
+1854139,Zevia PBC,1,2026-06-15,8-K,True,https://www.sec.gov/Archives/edgar/data/1854139/000143774926020577/ex_976827.htm,ZVIA,Celsius,2026-12-15,CELH
+1329606,"Clean Energy Technologies, Inc.",1,2026-06-05,10-K,False,https://www.sec.gov/Archives/edgar/data/1329606/000149315226027409/form10-k.htm,CETY,Celsius,2026-12-15,CELH
+753308,NEXTERA ENERGY INC,1,2026-05-27,8-K,False,https://www.sec.gov/Archives/edgar/data/753308/000075330826000041/nee-20260521.htm,NEE,Celsius,2026-12-15,CELH
+866291,"ALLEGRO MICROSYSTEMS, INC.",1,2026-05-21,10-K,False,https://www.sec.gov/Archives/edgar/data/866291/000119312526233537/algm-20260327.htm,ALGM,Celsius,2026-12-15,CELH
+1984124,Luda Technology Group Ltd,1,2026-05-15,20-F,False,https://www.sec.gov/Archives/edgar/data/1984124/000121390026057512/ea0285589-20f_ludatech.htm,LUD,Celsius,2026-12-15,CELH
+1999860,Wing Yip Food Holdings Group Ltd,1,2026-05-14,20-F,False,https://www.sec.gov/Archives/edgar/data/1999860/000121390026056618/ea0290236-20f_wingyip.htm,WYHG,Celsius,2026-12-15,CELH
+1383395,SEQUANS COMMUNICATIONS,1,2026-05-11,20-F,False,https://www.sec.gov/Archives/edgar/data/1383395/000138339526000082/sqns-20251231.htm,SQNS,Celsius,2026-12-15,CELH
+1528356,Genie Energy Ltd.,1,2026-05-01,10-K,False,https://www.sec.gov/Archives/edgar/data/1528356/000143774926014294/gne20251231_10k.htm,GNE,Celsius,2026-12-15,CELH
+932782,MEXICAN PETROLEUM,1,2026-04-30,20-F,True,https://www.sec.gov/Archives/edgar/data/932782/000093278226000006/exhibit154reportsonreser.htm,,Celsius,2026-12-15,CELH
+1444406,ECOPETROL S.A.,1,2026-04-30,20-F,True,https://www.sec.gov/Archives/edgar/data/1444406/000110465926053172/ec-20251231xex99d3.htm,EC,Celsius,2026-12-15,CELH
+1806524,Lion Group Holding Ltd,1,2026-04-30,20-F,False,https://www.sec.gov/Archives/edgar/data/1806524/000121390026050410/ea0288087-20f_lion.htm,LGHL,Celsius,2026-12-15,CELH
+1841675,Argo Blockchain Plc,1,2026-04-30,20-F,False,https://www.sec.gov/Archives/edgar/data/1841675/000110465926051793/arbk-20251231x20f.htm,ARBK,Celsius,2026-12-15,CELH
+1936817,Haoxin Holdings Ltd,1,2026-04-30,20-F,False,https://www.sec.gov/Archives/edgar/data/1936817/000121390026050203/ea0287691-20f_haoxin.htm,HXHX,Celsius,2026-12-15,CELH
+1964664,ORIENTAL RISE HOLDINGS Ltd,1,2026-04-30,20-F,False,https://www.sec.gov/Archives/edgar/data/1964664/000121390026050088/ea0288337-20f_oriental.htm,ORISF,Celsius,2026-12-15,CELH
+1784970,Next Technology Holding Inc.,1,2026-04-29,10-Q,False,https://www.sec.gov/Archives/edgar/data/1784970/000121390026048836/ea0287971-10q_nexttech.htm,NXTT,Celsius,2026-12-15,CELH
+1711375,Loma Negra Compania Industrial Argentina Sociedad Anonima,1,2026-04-28,20-F,False,https://www.sec.gov/Archives/edgar/data/1711375/000171137526000030/loma-20251231.htm,LOMA,Celsius,2026-12-15,CELH
+1921158,Bitfufu Inc.,1,2026-04-28,20-F,False,https://www.sec.gov/Archives/edgar/data/1921158/000121390026048533/ea0286816-20f_bitfufu.htm,FUFU,Celsius,2026-12-15,CELH
+1945565,BGIN BLOCKCHAIN Ltd,1,2026-04-28,20-F,False,https://www.sec.gov/Archives/edgar/data/1945565/000121390026048532/ea0287441-20f_bgin.htm,BGIN,Celsius,2026-12-15,CELH
+1794338,International General Insurance Holdings Ltd.,1,2026-04-21,20-F,False,https://www.sec.gov/Archives/edgar/data/1794338/000179433826000012/igic-20251231.htm,IGIC,Celsius,2026-12-15,CELH
+1808110,DDC Enterprise Ltd,1,2026-04-21,20-F,False,https://www.sec.gov/Archives/edgar/data/1808110/000121390026045881/ea0285722-20f_ddcenter.htm,DDC,Celsius,2026-12-15,CELH
+1438569,Grifols SA,1,2026-04-17,20-F,False,https://www.sec.gov/Archives/edgar/data/1438569/000110465926044901/grfs-20251231x20f.htm,GRFS,Celsius,2026-12-15,CELH
+1787803,Meiwu Technology Co Ltd,1,2026-04-17,20-F,False,https://www.sec.gov/Archives/edgar/data/1787803/000149315226017159/form20-f.htm,WNW,Celsius,2026-12-15,CELH
+1953021,Mega Matrix Inc,1,2026-04-16,20-F,False,https://www.sec.gov/Archives/edgar/data/1953021/000121390026044335/ea0281860-20f_mega.htm,MPU,Celsius,2026-12-15,CELH
+1123134,CHIPMOS TECHNOLOGIES INC,1,2026-04-14,20-F,False,https://www.sec.gov/Archives/edgar/data/1123134/000119312526153743/imos-20251231.htm,IMOS,Celsius,2026-12-15,CELH
+1826660,Wetouch Technology Inc.,1,2026-04-13,10-K,False,https://www.sec.gov/Archives/edgar/data/1826660/000121390026043017/ea0284147-10k_wetouch.htm,WETH,Celsius,2026-12-15,CELH
+1119639,PETROBRAS - PETROLEO BRASILEIRO SA,1,2026-04-09,20-F,True,https://www.sec.gov/Archives/edgar/data/1119639/000129281426002168/ex99-1.htm,PBR,Celsius,2026-12-15,CELH
+1469395,Pampa Energy Inc.,1,2026-04-09,20-F,True,https://www.sec.gov/Archives/edgar/data/1469395/000129281426002185/ex13-2.htm,PAM,Celsius,2026-12-15,CELH
+1166663,TSAKOS ENERGY NAVIGATION LTD,1,2026-04-06,20-F,False,https://www.sec.gov/Archives/edgar/data/1166663/000119312526144027/d49235d20f.htm,TEN,Celsius,2026-12-15,CELH
+1111741,"DYNARESOURCE, INC.",1,2026-04-02,10-K,True,https://www.sec.gov/Archives/edgar/data/1111741/000119312526138286/dynr-ex96_1.htm,DYNR,Celsius,2026-12-15,CELH
+1562733,Synergy CHC Corp.,1,2026-04-01,10-K,False,https://www.sec.gov/Archives/edgar/data/1562733/000121390026037883/ea0283513-10k_synergy.htm,,Celsius,2026-12-15,CELH
+1767057,Osprey Bitcoin Trust,1,2026-04-01,10-K,False,https://www.sec.gov/Archives/edgar/data/1767057/000149315226014439/form10-k.htm,OBTC,Celsius,2026-12-15,CELH
+1349706,"TurnOnGreen, Inc.",1,2026-03-31,10-K,False,https://www.sec.gov/Archives/edgar/data/1349706/000121465926004113/tog32026010k.htm,TOGI,Celsius,2026-12-15,CELH
+1464591,GeoPark Ltd,1,2026-03-31,20-F,True,https://www.sec.gov/Archives/edgar/data/1464591/000110465926037819/gprk-20251231xex99d1.htm,GPRK,Celsius,2026-12-15,CELH
+1526243,PERPETUA RESOURCES CORP.,1,2026-03-31,10-K,True,https://www.sec.gov/Archives/edgar/data/1526243/000110465926037403/ppta-20251231xex96d1.htm,PPTA,Celsius,2026-12-15,CELH
+1653909,"Allbirds, Inc.",1,2026-03-31,10-K,False,https://www.sec.gov/Archives/edgar/data/1653909/000162828026022192/bird-20251231.htm,BIRD,Celsius,2026-12-15,CELH
+1760903,"BONK, INC.",1,2026-03-31,10-K,False,https://www.sec.gov/Archives/edgar/data/1760903/000149315226014015/form10-k.htm,BNKK,Celsius,2026-12-15,CELH
+1883835,ESG Inc.,1,2026-03-31,10-K,False,https://www.sec.gov/Archives/edgar/data/1883835/000152013826000093/esg-20253131_10k.htm,ESGH,Celsius,2026-12-15,CELH
+1892747,Valuence Merger Corp. I,1,2026-03-31,10-K,False,https://www.sec.gov/Archives/edgar/data/1892747/000149315226014211/form10-k.htm,VMCAF,Celsius,2026-12-15,CELH
+1893899,Alaska Silver Corp.,1,2026-03-31,10-K,True,https://www.sec.gov/Archives/edgar/data/1893899/000110465926037627/wamff-20251231xex96d1.htm,WAMFF,Celsius,2026-12-15,CELH
+1951222,SEALSQ Corp,1,2026-03-31,20-F,False,https://www.sec.gov/Archives/edgar/data/1951222/000110465926037706/laes-20251231x20f.htm,LAES,Celsius,2026-12-15,CELH
+1992508,21Shares Ethereum ETF,1,2026-03-31,10-K,False,https://www.sec.gov/Archives/edgar/data/1992508/000121390026036641/ea0281823-10k_21shares.htm,TETH,Celsius,2026-12-15,CELH
+2028835,21Shares XRP ETF,1,2026-03-31,10-K,False,https://www.sec.gov/Archives/edgar/data/2028835/000121390026036689/ea0282690-10k_21shares.htm,TOXR,Celsius,2026-12-15,CELH
+2032545,CALLAN JMB INC.,1,2026-03-31,10-K,False,https://www.sec.gov/Archives/edgar/data/2032545/000149315226014292/form10-k.htm,CJMB,Celsius,2026-12-15,CELH
+2070457,"Twenty One Capital, Inc.",1,2026-03-31,10-K,False,https://www.sec.gov/Archives/edgar/data/2070457/000121390026037460/ea0280065-10k_twenty.htm,XXI,Celsius,2026-12-15,CELH
+766792,CVD EQUIPMENT CORP,1,2026-03-30,10-K,False,https://www.sec.gov/Archives/edgar/data/766792/000149315226013567/form10-k.htm,CVV,Celsius,2026-12-15,CELH
+1650696,"Laird Superfood, Inc.",1,2026-03-30,10-K,False,https://www.sec.gov/Archives/edgar/data/1650696/000143774926010369/lsf20251231_10k.htm,LSF,Celsius,2026-12-15,CELH
+1753162,Fathom Holdings Inc.,1,2026-03-30,10-K,False,https://www.sec.gov/Archives/edgar/data/1753162/000162828026022057/fthm-20251231.htm,FTHM,Celsius,2026-12-15,CELH
+2028834,21Shares Solana ETF,1,2026-03-30,10-K,False,https://www.sec.gov/Archives/edgar/data/2028834/000121390026035800/ea0281519-10k_21shares.htm,TSOL,Celsius,2026-12-15,CELH
+2033535,Costamare Bulkers Holdings Ltd,1,2026-03-30,20-F,False,https://www.sec.gov/Archives/edgar/data/2033535/000114036126011994/ef20066084_20f.htm,CMDB,Celsius,2026-12-15,CELH
+2033807,Franklin Crypto Trust,1,2026-03-30,10-K,False,https://www.sec.gov/Archives/edgar/data/2033807/000114036126011942/ef20060838_10k.htm,EZPZ,Celsius,2026-12-15,CELH
+319654,PERMIAN BASIN ROYALTY TRUST,1,2026-03-27,10-K,False,https://www.sec.gov/Archives/edgar/data/319654/000119312526128561/pbt_10-k_2025-12-31.htm,,Celsius,2026-12-15,CELH
+319655,SAN JUAN BASIN ROYALTY TRUST,1,2026-03-27,10-K,False,https://www.sec.gov/Archives/edgar/data/319655/000119312526128710/sjt_10-k_2025-12-31.htm,SJT,Celsius,2026-12-15,CELH
+1755953,American Bitcoin Corp.,1,2026-03-27,10-K,False,https://www.sec.gov/Archives/edgar/data/1755953/000119312526127278/abtc-20251231.htm,ABTC,Celsius,2026-12-15,CELH
+1829794,Empery Digital Inc.,1,2026-03-27,10-K,False,https://www.sec.gov/Archives/edgar/data/1829794/000168316826002333/empery_i10k-123125.htm,EMPD,Celsius,2026-12-15,CELH
+1850391,WisdomTree Bitcoin Fund,1,2026-03-27,10-K,False,https://www.sec.gov/Archives/edgar/data/1850391/000121465926003899/wtb32026010k.htm,BTCW,Celsius,2026-12-15,CELH
+1992818,ZOOZ Strategy Ltd.,1,2026-03-27,20-F,False,https://www.sec.gov/Archives/edgar/data/1992818/000149315226013109/form20-f.htm,ZOOZ,Celsius,2026-12-15,CELH
+1207179,GOLAR LNG LTD,1,2026-03-26,20-F,True,https://www.sec.gov/Archives/edgar/data/1207179/000162828026021198/a250501bareboatcharterar.htm,GLNG,Celsius,2026-12-15,CELH
+1771885,Quantum Biopharma Ltd.,1,2026-03-26,20-F,False,https://www.sec.gov/Archives/edgar/data/1771885/000118518526001069/qntm20f123125.htm,QNTM,Celsius,2026-12-15,CELH
+1834526,GP-Act III Acquisition Corp.,1,2026-03-26,10-K,False,https://www.sec.gov/Archives/edgar/data/1834526/000121390026034846/ea0281108-10k_gpact3.htm,GPAT,Celsius,2026-12-15,CELH
+1901215,Brenmiller Energy Ltd.,1,2026-03-25,20-F,False,https://www.sec.gov/Archives/edgar/data/1901215/000121390026034046/ea0279203-20f_brenmiller.htm,BRNX,Celsius,2026-12-15,CELH
+1956744,Tron Inc.,1,2026-03-25,10-K,False,https://www.sec.gov/Archives/edgar/data/1956744/000149315226012723/form10-k.htm,TRON,Celsius,2026-12-15,CELH
+827099,Ocean Thermal Energy Corp,1,2026-03-24,10-K,False,https://www.sec.gov/Archives/edgar/data/827099/000165495426002627/cpwr_10k.htm,CPWR,Celsius,2026-12-15,CELH
+215466,"Coeur Mining, Inc.",1,2026-03-23,8-K,True,https://www.sec.gov/Archives/edgar/data/215466/000114036126010650/ef20066748_ex99-3.htm,CDE,Celsius,2026-12-15,CELH
+1002242,ENI SPA,1,2026-03-23,20-F,True,https://www.sec.gov/Archives/edgar/data/1002242/000155485526000390/ex15AIII_10.htm,E,Celsius,2026-12-15,CELH
+1030192,"Idaho Strategic Resources, Inc.",1,2026-03-23,10-K,True,https://www.sec.gov/Archives/edgar/data/1030192/000165495426002560/idr_ex961.htm,IDR,Celsius,2026-12-15,CELH
+1940674,SMX (Security Matters) Public Ltd Co,1,2026-03-20,20-F,False,https://www.sec.gov/Archives/edgar/data/1940674/000149315226011985/form20-f.htm,SMX,Celsius,2026-12-15,CELH
+1140625,EQUINOR ASA,1,2026-03-19,20-F,True,https://www.sec.gov/Archives/edgar/data/1140625/000114062526000013/exhibit153reportofdegoly.htm,EQNR,Celsius,2026-12-15,CELH
+1598655,GasLog Partners LP,1,2026-03-19,20-F,False,https://www.sec.gov/Archives/edgar/data/1598655/000110465926031782/glop-20251231x20f.htm,GLOP-PA,Celsius,2026-12-15,CELH
+1920406,"Strive, Inc.",1,2026-03-19,10-K,False,https://www.sec.gov/Archives/edgar/data/1920406/000162828026019879/asst-20251231.htm,ASST,Celsius,2026-12-15,CELH
+1160791,GOLD RESOURCE CORP,1,2026-03-18,10-K,False,https://www.sec.gov/Archives/edgar/data/1160791/000110465926031121/goro-20251231x10k.htm,,Celsius,2026-12-15,CELH
+1760233,"GIFTIFY, INC.",1,2026-03-18,10-K,False,https://www.sec.gov/Archives/edgar/data/1760233/000149315226010887/form10-k.htm,GIFT,Celsius,2026-12-15,CELH
+1889123,"Fold Holdings, Inc.",1,2026-03-17,10-K,False,https://www.sec.gov/Archives/edgar/data/1889123/000119312526110808/fld-20251231.htm,FLD,Celsius,2026-12-15,CELH
+2073928,M3-Brigade Acquisition VI Corp.,1,2026-03-17,10-K,False,https://www.sec.gov/Archives/edgar/data/2073928/000121390026028501/ea0281578-10k_m3brigade6.htm,MBVI,Celsius,2026-12-15,CELH
+2064314,21Shares Dogecoin ETF,1,2026-03-16,10-K,False,https://www.sec.gov/Archives/edgar/data/2064314/000121390026027789/ea0277585-10k_21shares.htm,TDOG,Celsius,2026-12-15,CELH
+1036262,INTEST CORP,1,2026-03-12,10-K,False,https://www.sec.gov/Archives/edgar/data/1036262/000103626226000012/intt-20251231.htm,INTT,Celsius,2026-12-15,CELH
+2013744,Bitwise Ethereum ETF,1,2026-03-12,10-K,False,https://www.sec.gov/Archives/edgar/data/2013744/000119312526104221/ethw-20251231.htm,ETHW,Celsius,2026-12-15,CELH
+1134115,INTERNATIONAL TOWER HILL MINES LTD,1,2026-03-11,10-K,False,https://www.sec.gov/Archives/edgar/data/1134115/000110465926026416/thm-20251231x10k.htm,THM,Celsius,2026-12-15,CELH
+1567529,KAMADA LTD,1,2026-03-11,20-F,False,https://www.sec.gov/Archives/edgar/data/1567529/000121390026025934/ea0276358-20f_kamada.htm,KMDA,Celsius,2026-12-15,CELH
+1821534,"Exodus Movement, Inc.",1,2026-03-11,10-K,False,https://www.sec.gov/Archives/edgar/data/1821534/000182153426000009/exod-20251231.htm,EXOD,Celsius,2026-12-15,CELH
+1841175,CoinShares Bitcoin ETF,1,2026-03-10,10-K,False,https://www.sec.gov/Archives/edgar/data/1841175/000199937126005527/brrr_10k-123125.htm,BRRR,Celsius,2026-12-15,CELH
+1899287,"Amprius Technologies, Inc.",1,2026-03-06,10-K,False,https://www.sec.gov/Archives/edgar/data/1899287/000189928726000015/ampx-20251231.htm,AMPX,Celsius,2026-12-15,CELH
+2074409,Invesco Galaxy Solana ETF,1,2026-03-06,10-K,False,https://www.sec.gov/Archives/edgar/data/2074409/000119312526096851/qsol-20251231.htm,QSOL,Celsius,2026-12-15,CELH
+1043186,"Stabilis Solutions, Inc.",1,2026-03-05,10-K,True,https://www.sec.gov/Archives/edgar/data/1043186/000143774926007090/ex_915218.htm,SLNG,Celsius,2026-12-15,CELH
+1845097,Ardagh Metal Packaging S.A.,1,2026-03-05,20-F,False,https://www.sec.gov/Archives/edgar/data/1845097/000110465926024068/ambp-20251231x20f.htm,AMBP,Celsius,2026-12-15,CELH
+880242,"BIOLARGO, INC.",1,2026-03-04,10-K,False,https://www.sec.gov/Archives/edgar/data/880242/000143774926006926/blgo20251231_10k.htm,BLGO,Celsius,2026-12-15,CELH
+1503584,Costamare Inc.,1,2026-03-04,20-F,False,https://www.sec.gov/Archives/edgar/data/1503584/000114036126007868/ef20064083_20f.htm,CMRE,Celsius,2026-12-15,CELH
+27430,DAYTON POWER & LIGHT CO,1,2026-03-02,10-K,False,https://www.sec.gov/Archives/edgar/data/27430/000002743026000011/dpl-20251231.htm,,Celsius,2026-12-15,CELH
+61339,MADISON GAS & ELECTRIC CO,1,2026-03-02,10-K,False,https://www.sec.gov/Archives/edgar/data/61339/000119312526083622/ck0000061339-20251231.htm,,Celsius,2026-12-15,CELH
+787250,DPL LLC,1,2026-03-02,10-K,False,https://www.sec.gov/Archives/edgar/data/787250/000078725026000013/dpl-20251231.htm,,Celsius,2026-12-15,CELH
+1067983,BERKSHIRE HATHAWAY INC,1,2026-03-02,10-K,False,https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm,BRK-B,Celsius,2026-12-15,CELH
+1507605,"MARA Holdings, Inc.",1,2026-03-02,10-K,False,https://www.sec.gov/Archives/edgar/data/1507605/000150760526000007/mara-20251231.htm,MARA,Celsius,2026-12-15,CELH
+1763415,Bitwise Bitcoin ETF,1,2026-03-02,10-K,False,https://www.sec.gov/Archives/edgar/data/1763415/000119312526085335/bitb-20251231.htm,BITB,Celsius,2026-12-15,CELH
+1839341,"Core Scientific, Inc./tx",1,2026-03-02,10-K,False,https://www.sec.gov/Archives/edgar/data/1839341/000162828026013305/core-20251231.htm,CORZ,Celsius,2026-12-15,CELH
+1855781,Invesco Galaxy Bitcoin ETF,1,2026-03-02,10-K,False,https://www.sec.gov/Archives/edgar/data/1855781/000119312526083572/btco-20251231.htm,BTCO,Celsius,2026-12-15,CELH
+1869699,Ark 21Shares Bitcoin ETF,1,2026-03-02,10-K,False,https://www.sec.gov/Archives/edgar/data/1869699/000121390026021831/ea0276464-10k_ark21share.htm,TBIT,Celsius,2026-12-15,CELH
+1995569,Invesco Galaxy Ethereum ETF,1,2026-03-02,10-K,False,https://www.sec.gov/Archives/edgar/data/1995569/000119312526083578/qeth-20251231.htm,QETH,Celsius,2026-12-15,CELH
+51434,INTERNATIONAL PAPER CO /NEW/,1,2026-02-27,10-K,False,https://www.sec.gov/Archives/edgar/data/51434/000005143426000055/ip-20251231.htm,IP,Celsius,2026-12-15,CELH
+710752,SABINE ROYALTY TRUST,1,2026-02-27,10-K,False,https://www.sec.gov/Archives/edgar/data/710752/000119312526081251/sbr_10-k_2025-12-31.htm,SBR,Celsius,2026-12-15,CELH
+1425355,SUI Group Holdings Ltd.,1,2026-02-27,10-K,False,https://www.sec.gov/Archives/edgar/data/1425355/000165495426001672/suig_10k.htm,SUIG,Celsius,2026-12-15,CELH
+2042694,Primo Brands Corp,1,2026-02-27,10-K,True,https://www.sec.gov/Archives/edgar/data/2042694/000162828026012779/exhibit1043prmb-equityince.htm,PRMB,Celsius,2026-12-15,CELH
+1385849,ENERGY FUELS INC,1,2026-02-26,8-K,True,https://www.sec.gov/Archives/edgar/data/1385849/000106299326001182/exhibit99-1.htm,UUUU,Celsius,2026-12-15,CELH
+1679049,"International Seaways, Inc.",1,2026-02-26,10-K,False,https://www.sec.gov/Archives/edgar/data/1679049/000110465926020113/insw-20251231x10k.htm,INSW,Celsius,2026-12-15,CELH
+72903,XCEL ENERGY INC,1,2026-02-25,10-K,False,https://www.sec.gov/Archives/edgar/data/72903/000007290326000009/xel-20251231.htm,XEL,Celsius,2026-12-15,CELH
+72909,NORTHERN STATES POWER CO /WI/,1,2026-02-25,10-K,False,https://www.sec.gov/Archives/edgar/data/72909/000007290926000003/nspw-20251231.htm,,Celsius,2026-12-15,CELH
+81018,PUBLIC SERVICE CO OF COLORADO,1,2026-02-25,10-K,False,https://www.sec.gov/Archives/edgar/data/81018/000008101826000003/psco-20251231.htm,,Celsius,2026-12-15,CELH
+92521,SOUTHWESTERN PUBLIC SERVICE CO,1,2026-02-25,10-K,False,https://www.sec.gov/Archives/edgar/data/92521/000009252126000003/sps-20251231.htm,,Celsius,2026-12-15,CELH
+1123852,NORTHERN STATES POWER CO,1,2026-02-25,10-K,False,https://www.sec.gov/Archives/edgar/data/1123852/000112385226000003/nspm-20251231.htm,,Celsius,2026-12-15,CELH
+1852317,Fidelity Wise Origin Bitcoin Fund,1,2026-02-25,10-K,False,https://www.sec.gov/Archives/edgar/data/1852317/000119312526071484/ck0001852317-20251231.htm,FBTC,Celsius,2026-12-15,CELH
+1964789,Hut 8 Corp.,1,2026-02-25,10-K,False,https://www.sec.gov/Archives/edgar/data/1964789/000110465926019392/hut-20251231x10k.htm,HUT,Celsius,2026-12-15,CELH
+2000046,Fidelity Ethereum Fund,1,2026-02-25,10-K,False,https://www.sec.gov/Archives/edgar/data/2000046/000119312526071486/ck0002000046-20251231.htm,FETH,Celsius,2026-12-15,CELH
+844551,WOODSIDE ENERGY GROUP LTD,1,2026-02-24,20-F,False,https://www.sec.gov/Archives/edgar/data/844551/000162828026010858/wds-20251231.htm,WDS,Celsius,2026-12-15,CELH
+1161728,MGE ENERGY INC,1,2026-02-24,10-K,False,https://www.sec.gov/Archives/edgar/data/1161728/000119312526067036/mgee-20251231.htm,MGEE,Celsius,2026-12-15,CELH
+34067,DMC Global Inc.,1,2026-02-23,10-K,False,https://www.sec.gov/Archives/edgar/data/34067/000003406726000009/boom-20251231.htm,BOOM,Celsius,2026-12-15,CELH
+29989,OMNICOM GROUP INC.,1,2026-02-20,10-K,False,https://www.sec.gov/Archives/edgar/data/29989/000002998926000006/omc-20251231.htm,OMC,Celsius,2026-12-15,CELH
+1856485,Sylvamo Corp,1,2026-02-20,10-K,False,https://www.sec.gov/Archives/edgar/data/1856485/000185648526000008/syl-20251231.htm,SLVM,Celsius,2026-12-15,CELH
+813672,CADENCE DESIGN SYSTEMS INC,1,2026-02-19,10-K,False,https://www.sec.gov/Archives/edgar/data/813672/000081367226000016/cdns-20251231.htm,CDNS,Celsius,2026-12-15,CELH
+1064728,PEABODY ENERGY CORP,1,2026-02-19,10-K,True,https://www.sec.gov/Archives/edgar/data/1064728/000106472826000006/btu_20251231xex962.htm,BTU,Celsius,2026-12-15,CELH
+1002910,AMEREN CORP,1,2026-02-18,10-K,False,https://www.sec.gov/Archives/edgar/data/1002910/000100291026000009/aee-20251231.htm,AEE,Celsius,2026-12-15,CELH
+1783879,"Robinhood Markets, Inc.",1,2026-02-18,10-K,False,https://www.sec.gov/Archives/edgar/data/1783879/000178387926000023/hood-20251231.htm,HOOD,Celsius,2026-12-15,CELH
+2076163,"ProCap Financial, Inc.",1,2026-02-18,10-K,False,https://www.sec.gov/Archives/edgar/data/2076163/000149315226007352/form10-k.htm,SVIA,Celsius,2026-12-15,CELH
+1710366,"Core Natural Resources, Inc.",1,2026-02-17,10-K,False,https://www.sec.gov/Archives/edgar/data/1710366/000171036626000007/cnr-20251231.htm,CNR,Celsius,2026-12-15,CELH
+106535,WEYERHAEUSER CO,1,2026-02-13,10-K,False,https://www.sec.gov/Archives/edgar/data/106535/000119312526051422/wy-20251231.htm,WY,Celsius,2026-12-15,CELH
+1020569,IRON MOUNTAIN INC,1,2026-02-12,10-K,False,https://www.sec.gov/Archives/edgar/data/1020569/000102056926000013/irm-20251231.htm,IRM,Celsius,2026-12-15,CELH
+1571283,"Rexford Industrial Realty, Inc.",1,2026-02-11,10-K,False,https://www.sec.gov/Archives/edgar/data/1571283/000157128326000006/rexr-20251231.htm,REXR,Celsius,2026-12-15,CELH
+896622,"APTARGROUP, INC.",1,2026-02-06,10-K,False,https://www.sec.gov/Archives/edgar/data/896622/000089662226000007/atr-20251231.htm,ATR,Celsius,2026-12-15,CELH
+2074850,Spring Valley Acquisition Corp. III,1,2026-01-22,8-K,True,https://www.sec.gov/Archives/edgar/data/2074850/000110465926005601/tm263812d1_ex99-1.htm,GFUZ,Celsius,2026-12-15,CELH
+2001557,"Innventure, Inc.",1,2026-01-20,8-K,True,https://www.sec.gov/Archives/edgar/data/2001557/000114036126001545/ef20063380_ex99-1.htm,INVVQ,Celsius,2026-12-15,CELH
+744452,BNB PLUS CORP.,1,2025-12-22,10-K,False,https://www.sec.gov/Archives/edgar/data/744452/000110465925123342/tmb-20250930x10k.htm,BNBX,Celsius,2026-12-15,CELH
+2026353,"Aether Holdings, Inc.",1,2025-12-17,10-K,False,https://www.sec.gov/Archives/edgar/data/2026353/000149315225028195/form10-k.htm,ATHR,Celsius,2026-12-15,CELH
+2044009,Armada Acquisition Corp. II,1,2025-12-04,10-K,False,https://www.sec.gov/Archives/edgar/data/2044009/000119312525308177/d66244d10k.htm,,Celsius,2026-12-15,CELH
+1859807,"Profusa, Inc.",1,2025-11-19,10-Q,False,https://www.sec.gov/Archives/edgar/data/1859807/000121390025112723/ea0264995-10q_profusa.htm,PFSA,Celsius,2026-12-15,CELH
+1095146,Athena Bitcoin Global,1,2025-11-13,10-Q,False,https://www.sec.gov/Archives/edgar/data/1095146/000168316825008331/athena_i10q-093025.htm,,Celsius,2026-12-15,CELH
+1597846,Greenpro Capital Corp.,1,2025-11-13,10-Q,False,https://www.sec.gov/Archives/edgar/data/1597846/000149315225022086/form10-q.htm,GRNQ,Celsius,2026-12-15,CELH
+1554859,"Semler Scientific, Inc.",1,2025-11-12,10-Q,False,https://www.sec.gov/Archives/edgar/data/1554859/000155485925000061/smlr-20250930x10q.htm,,Celsius,2026-12-15,CELH
+1747661,Zeta Network Group,1,2025-11-12,20-F,False,https://www.sec.gov/Archives/edgar/data/1747661/000121390025109175/ea0264152-20f_zeta.htm,ZNB,Celsius,2026-12-15,CELH
+1837532,Apollo Debt Solutions BDC,1,2025-11-12,10-Q,False,https://www.sec.gov/Archives/edgar/data/1837532/000119312525277723/ck0001837532-20250930.htm,,Celsius,2026-12-15,CELH
+1876042,"Circle Internet Group, Inc.",1,2025-11-12,10-Q,False,https://www.sec.gov/Archives/edgar/data/1876042/000187604225000047/crcl-20250930.htm,CRCL,Celsius,2026-12-15,CELH
+889348,CPI AEROSTRUCTURES INC,10,2026-11-16,"10-K, 10-Q, 8-K",True,https://www.sec.gov/Archives/edgar/data/889348/000199937126025521/ex99-1.htm,CVU,Lockheed,2026-12-15,LMT
+1860160,Firefly Aerospace Inc.,10,2026-11-10,"10-K, 10-Q, 8-K",True,https://www.sec.gov/Archives/edgar/data/1860160/000186016026000031/fly-20260930.htm,FLY,Lockheed,2026-12-15,LMT
+67887,MOOG INC.,6,2026-11-20,"10-K, 10-Q, 8-K",True,https://www.sec.gov/Archives/edgar/data/67887/000162828026075202/mog-20261003.htm,MOG-A,Lockheed,2026-12-15,LMT
+1895249,"ConnectM Technology Solutions, Inc.",6,2026-11-16,"10-K, 10-Q, 8-K",True,https://www.sec.gov/Archives/edgar/data/1895249/000110465926128584/cntm-20260930x10q.htm,CNTM,Lockheed,2026-12-15,LMT
+889971,LIGHTPATH TECHNOLOGIES INC,6,2026-11-10,"10-K, 10-Q, 8-K",True,https://www.sec.gov/Archives/edgar/data/889971/000143774926036178/lpth20260922_10q.htm,LPTH,Lockheed,2026-12-15,LMT
+1947016,"Starfighters Space, Inc.",5,2026-12-04,"10-K, 10-Q, 8-K",True,https://www.sec.gov/Archives/edgar/data/1947016/000106299326006399/form8k.htm,FJET,Lockheed,2026-12-15,LMT
+2088805,Inflection Point Acquisition Corp. VII,5,2026-11-25,8-K,True,https://www.sec.gov/Archives/edgar/data/2088805/000121390026124196/ea031360101ex99-1.htm,ELRY,Lockheed,2026-12-15,LMT
+1009891,AIR INDUSTRIES GROUP,5,2026-11-13,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1009891/000121390026119666/ea0311600-10q_airindus.htm,AIRI,Lockheed,2026-12-15,LMT
+1798562,TMC the metals Co Inc.,5,2026-11-12,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1798562/000162828026073463/tmc-20260930.htm,TMC,Lockheed,2026-12-15,LMT
+1826681,Palladyne AI Corp.,5,2026-11-10,"10-K, 10-Q, 8-K",True,https://www.sec.gov/Archives/edgar/data/1826681/000119312526454426/pdyn-20260930.htm,PDYN,Lockheed,2026-12-15,LMT
+1689796,JBG SMITH Properties,5,2026-11-06,"10-K, 8-K",True,https://www.sec.gov/Archives/edgar/data/1689796/000110465926123565/jbgs-ex99d1.htm,JBGS,Lockheed,2026-12-15,LMT
+819793,ALBANY INTERNATIONAL CORP /DE/,5,2026-10-29,"10-K, 10-Q, 8-K",True,https://www.sec.gov/Archives/edgar/data/819793/000162828026068150/ain-20260930.htm,AIN,Lockheed,2026-12-15,LMT
+860546,COPT DEFENSE PROPERTIES,5,2026-10-29,"10-K, 8-K",True,https://www.sec.gov/Archives/edgar/data/860546/000086054626000044/cdp09302026ex991.htm,CDP,Lockheed,2026-12-15,LMT
+12927,BOEING CO,5,2026-10-27,"10-K, 10-Q",True,https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm,BA,Lockheed,2026-12-15,LMT
+30305,DUCOMMUN INC /DE/,5,2026-08-06,"10-K, 10-Q, 8-K",True,https://www.sec.gov/Archives/edgar/data/30305/000162828026053776/dco-20260704.htm,DCO,Lockheed,2026-12-15,LMT
+2007825,"Infleqtion, Inc.",4,2026-11-16,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/2007825/000162828026074188/infq-20260930.htm,INFQ,Lockheed,2026-12-15,LMT
+1049521,MERCURY SYSTEMS INC,4,2026-11-10,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1049521/000104952126000098/mrcy-20261002.htm,MRCY,Lockheed,2026-12-15,LMT
+2101698,Elmet Group Co.,4,2026-11-09,"10-Q, 8-K",True,https://www.sec.gov/Archives/edgar/data/2101698/000162828026072286/elmt-20261002.htm,ELMT,Lockheed,2026-12-15,LMT
+1430723,"ServisFirst Bancshares, Inc.",4,2026-11-05,8-K,True,https://www.sec.gov/Archives/edgar/data/1430723/000117184326007176/exh_991.htm,SFBS,Lockheed,2026-12-15,LMT
+1590364,FTAI Aviation Ltd.,4,2026-11-02,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1590364/000162828026068648/ftai-20260930.htm,FTAI,Lockheed,2026-12-15,LMT
+2001557,"Innventure, Inc.",4,2026-11-02,8-K,True,https://www.sec.gov/Archives/edgar/data/2001557/000200155726000202/inv-pressreleasefundingstr.htm,INVVQ,Lockheed,2026-12-15,LMT
+1960355,"Exyn Technologies, Inc.",4,2026-08-25,"10-Q, 8-K",True,https://www.sec.gov/Archives/edgar/data/1960355/000110465926100914/tm2623989d2_8k.htm,EXYN,Lockheed,2026-12-15,LMT
+1567683,"Clearway Energy, Inc.",3,2026-11-09,10-Q,False,https://www.sec.gov/Archives/edgar/data/1567683/000162828026072197/cwen-20260930.htm,CWEN,Lockheed,2026-12-15,LMT
+1637757,Clearway Energy LLC,3,2026-11-09,10-Q,False,https://www.sec.gov/Archives/edgar/data/1637757/000162828026072208/cwen-20260930.htm,,Lockheed,2026-12-15,LMT
+2040127,Karman Holdings Inc.,3,2026-11-05,8-K,True,https://www.sec.gov/Archives/edgar/data/2040127/000119312526449899/krmn-ex99_1.htm,KRMN,Lockheed,2026-12-15,LMT
+39020,FREQUENCY ELECTRONICS INC,3,2026-10-21,"10-K, 8-K",True,https://www.sec.gov/Archives/edgar/data/39020/000118518526004889/feimex99-1.htm,FEIM,Lockheed,2026-12-15,LMT
+1512228,NIOCORP DEVELOPMENTS LTD,3,2026-09-25,"10-K, 8-K",True,https://www.sec.gov/Archives/edgar/data/1512228/000119312526402806/nb-ex96_1.htm,NB,Lockheed,2026-12-15,LMT
+1874252,Quantum Cyber N.V.,3,2026-09-25,8-K,True,https://www.sec.gov/Archives/edgar/data/1874252/000121390026103219/ea030662001ex99-2.htm,QUCY,Lockheed,2026-12-15,LMT
+1879726,Sidus Space Inc.,3,2026-08-13,10-Q,False,https://www.sec.gov/Archives/edgar/data/1879726/000149315226037731/form10-q.htm,SIDU,Lockheed,2026-12-15,LMT
+1368622,AeroVironment Inc,3,2026-06-29,"10-K, 8-K",True,https://www.sec.gov/Archives/edgar/data/1368622/000110465926078906/avav-20260430x10k.htm,AVAV,Lockheed,2026-12-15,LMT
+2097163,Xanadu Quantum Technologies Ltd,3,2026-04-09,20-F,True,https://www.sec.gov/Archives/edgar/data/2097163/000121390026042080/ea0285152-20f_xanadu.htm,XNDU,Lockheed,2026-12-15,LMT
+2011286,"Amentum Holdings, Inc.",2,2026-11-24,10-K,False,https://www.sec.gov/Archives/edgar/data/2011286/000162828026075740/amtm-20261002.htm,AMTM,Lockheed,2026-12-15,LMT
+1481504,"XERIANT, INC.",2,2026-11-16,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1481504/000147793226007018/xeri_10q.htm,XERI,Lockheed,2026-12-15,LMT
+1941536,"Bridger Aerospace Group Holdings, Inc.",2,2026-10-27,"10-K, 8-K",True,https://www.sec.gov/Archives/edgar/data/1941536/000194153626000031/pressreleaseoct2726.htm,BAER,Lockheed,2026-12-15,LMT
+899394,"HARBOR DIVERSIFIED, INC.",2,2026-10-09,10-K,False,https://www.sec.gov/Archives/edgar/data/899394/000089939426000033/hrbr-20251231.htm,,Lockheed,2026-12-15,LMT
+1758009,Quantum Computing Inc.,2,2026-10-02,8-K,True,https://www.sec.gov/Archives/edgar/data/1758009/000121390026106409/ea030759401ex99-1.htm,QUBT,Lockheed,2026-12-15,LMT
+1580345,TriplePoint Venture Growth BDC Corp.,2,2026-09-21,8-K,True,https://www.sec.gov/Archives/edgar/data/1580345/000158034526000030/tpvgpressrelease092126.htm,TPVG,Lockheed,2026-12-15,LMT
+1788060,"Voyager Technologies, Inc./TX",2,2026-08-14,"10-K, 8-K",True,https://www.sec.gov/Archives/edgar/data/1788060/000162828026057100/ex991voyagertechnologiesfy.htm,VOYG,Lockheed,2026-12-15,LMT
+1712189,Target Hospitality Corp.,2,2026-08-05,8-K,True,https://www.sec.gov/Archives/edgar/data/1712189/000110465926090700/tm2621747d1_8k.htm,TH,Lockheed,2026-12-15,LMT
+797721,VIASAT INC,2,2026-08-04,"10-K, 8-K",True,https://www.sec.gov/Archives/edgar/data/797721/000119312526332896/d131434dex992.htm,VSAT,Lockheed,2026-12-15,LMT
+16058,CACI INTERNATIONAL INC /DE/,2,2026-06-22,8-K,True,https://www.sec.gov/Archives/edgar/data/16058/000162828026044492/caci-20260622.htm,CACI,Lockheed,2026-12-15,LMT
+1819438,"ESS Tech, Inc.",2,2026-05-07,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1819438/000181943826000034/ghw-20260331.htm,,Lockheed,2026-12-15,LMT
+1738177,Cambium Networks Corp,2,2026-05-01,10-K,False,https://www.sec.gov/Archives/edgar/data/1738177/000119312526201759/cmbmf-20251231.htm,CMBMF,Lockheed,2026-12-15,LMT
+101829,RTX Corp,2,2026-04-21,"10-K, 10-Q",True,https://www.sec.gov/Archives/edgar/data/101829/000010182926000011/exhibit1032026-03x3110xq.htm,RTX,Lockheed,2026-12-15,LMT
+1662684,"KULR Technology Group, Inc.",2,2026-03-31,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1662684/000110465926037918/tmb-20251231x10k.htm,KULR,Lockheed,2026-12-15,LMT
+1927958,"AIRO Group Holdings, Inc.",2,2026-03-31,"10-K, 10-Q",False,https://www.sec.gov/Archives/edgar/data/1927958/000149315226014116/form10-k.htm,AIRO,Lockheed,2026-12-15,LMT
+836690,INNOVATIVE SOLUTIONS & SUPPORT INC,2,2025-12-23,"10-K, 8-K",True,https://www.sec.gov/Archives/edgar/data/836690/000110465925123847/issc-20250930x10k.htm,IA,Lockheed,2026-12-15,LMT
+72903,XCEL ENERGY INC,2,2025-12-17,8-K,True,https://www.sec.gov/Archives/edgar/data/72903/000007290325000273/xel-20251217.htm,XEL,Lockheed,2026-12-15,LMT
+1352010,"EPAM Systems, Inc.",1,2026-12-08,8-K,True,https://www.sec.gov/Archives/edgar/data/1352010/000135201026000060/ex_991xarkresignationpress.htm,EPAM,Lockheed,2026-12-15,LMT
+1888740,LSEB Creative Corp.,1,2026-12-04,8-K,False,https://www.sec.gov/Archives/edgar/data/1888740/000168316826009308/lseb_8k.htm,LSEB,Lockheed,2026-12-15,LMT
+1597672,RAYONIER ADVANCED MATERIALS INC.,1,2026-12-01,8-K,True,https://www.sec.gov/Archives/edgar/data/1597672/000114036126046395/ef20086946_ex99-1.htm,RYAM,Lockheed,2026-12-15,LMT
+2111860,"Xtend AI Robotics, Inc.",1,2026-11-16,8-K,True,https://www.sec.gov/Archives/edgar/data/2111860/000119312526462059/d465900dex991.htm,XTND,Lockheed,2026-12-15,LMT
+1357615,"KBR, INC.",1,2026-11-09,8-K,True,https://www.sec.gov/Archives/edgar/data/1357615/000135761526000201/exhibit99-111092026.htm,KBR,Lockheed,2026-12-15,LMT
+1048911,FEDEX CORP,1,2026-09-29,8-K,True,https://www.sec.gov/Archives/edgar/data/1048911/000110465926111970/tm2626524d1_ex99-1.htm,FDX,Lockheed,2026-12-15,LMT
+1898601,IPERIONX Ltd,1,2026-09-29,20-F,False,https://www.sec.gov/Archives/edgar/data/1898601/000189860126000030/ipx-20260630.htm,IPX,Lockheed,2026-12-15,LMT
+1792509,TriplePoint Private Venture Credit Inc.,1,2026-09-21,8-K,False,https://www.sec.gov/Archives/edgar/data/1792509/000179250926000028/tpvc-20260915.htm,,Lockheed,2026-12-15,LMT
+2080126,"Forgent Power Solutions, Inc.",1,2026-09-15,10-K,False,https://www.sec.gov/Archives/edgar/data/2080126/000208012626000035/fps-20260630.htm,FPS,Lockheed,2026-12-15,LMT
+2128045,Bleichroeder Acquisition Corp. III,1,2026-08-25,8-K,True,https://www.sec.gov/Archives/edgar/data/2128045/000121390026093229/ea030301301ex99-2.htm,BCCQ,Lockheed,2026-12-15,LMT
+1831481,Sable Offshore Corp.,1,2026-08-24,8-K,True,https://www.sec.gov/Archives/edgar/data/1831481/000183148126000108/a2026081986ordergranting.htm,SOC,Lockheed,2026-12-15,LMT
+912093,VIAVI SOLUTIONS INC.,1,2026-08-13,10-K,False,https://www.sec.gov/Archives/edgar/data/912093/000162828026056765/viav-20260627.htm,VIAV,Lockheed,2026-12-15,LMT
+1646188,Ondas Inc.,1,2026-08-13,8-K,True,https://www.sec.gov/Archives/edgar/data/1646188/000119312526347973/onds-ex99_1.htm,ONDS,Lockheed,2026-12-15,LMT
+1750704,"HawkEye 360, Inc.",1,2026-08-13,8-K,True,https://www.sec.gov/Archives/edgar/data/1750704/000175070426000018/exhibit991-earningsrelease.htm,HAWK,Lockheed,2026-12-15,LMT
+785557,DLH Holdings Corp.,1,2026-07-06,8-K,False,https://www.sec.gov/Archives/edgar/data/785557/000162828026047263/dlhc-20260629.htm,DLHC,Lockheed,2026-12-15,LMT
+96885,TEL INSTRUMENT ELECTRONICS CORP,1,2026-06-30,10-K,False,https://www.sec.gov/Archives/edgar/data/96885/000118518526002742/tikk10k033125.htm,,Lockheed,2026-12-15,LMT
+1577526,"C3.ai, Inc.",1,2026-06-24,10-K,False,https://www.sec.gov/Archives/edgar/data/1577526/000157752626000078/ai-20260430.htm,AI,Lockheed,2026-12-15,LMT
+2089271,Honeywell Aerospace Inc.,1,2026-06-15,8-K,True,https://www.sec.gov/Archives/edgar/data/2089271/000162828026043193/exhibit991-informationstat.htm,HONA,Lockheed,2026-12-15,LMT
+716314,GRAHAM CORP,1,2026-06-08,10-K,False,https://www.sec.gov/Archives/edgar/data/716314/000119312526260688/ghm-20260331.htm,GHM,Lockheed,2026-12-15,LMT
+1874315,Satellogic Inc.,1,2026-06-04,8-K,True,https://www.sec.gov/Archives/edgar/data/1874315/000187431526000023/exhibit991-6x4x26.htm,SATL,Lockheed,2026-12-15,LMT
+91668,SOLITRON DEVICES INC,1,2026-05-28,10-K,False,https://www.sec.gov/Archives/edgar/data/91668/000143774926018779/sodi20260225_10k.htm,SODI,Lockheed,2026-12-15,LMT
+1590496,Aerkomm Inc.,1,2026-05-28,10-K,False,https://www.sec.gov/Archives/edgar/data/1590496/000121390026061993/ea0287676-10k_aerkomm.htm,AKOM,Lockheed,2026-12-15,LMT
+1324948,RBC Bearings INC,1,2026-05-15,10-K,False,https://www.sec.gov/Archives/edgar/data/1324948/000121390026057626/ea0288814-10k_rbcbear.htm,RBC,Lockheed,2026-12-15,LMT
+1854445,"Glimpse Group, Inc.",1,2026-05-14,8-K,True,https://www.sec.gov/Archives/edgar/data/1854445/000149315226023052/ex99-1.htm,BTLN,Lockheed,2026-12-15,LMT
+1383395,SEQUANS COMMUNICATIONS,1,2026-05-11,20-F,False,https://www.sec.gov/Archives/edgar/data/1383395/000138339526000082/sqns-20251231.htm,SQNS,Lockheed,2026-12-15,LMT
+1824502,Archer Aviation Inc.,1,2026-05-11,8-K,True,https://www.sec.gov/Archives/edgar/data/1824502/000182450226000035/archerlettertoshareholde.htm,ACHR,Lockheed,2026-12-15,LMT
+1026662,EURO TECH HOLDINGS CO LTD,1,2026-04-30,20-F,False,https://www.sec.gov/Archives/edgar/data/1026662/000165495426004167/clwt_20f.htm,CLWT,Lockheed,2026-12-15,LMT
+2087398,Metals Royalty Co Inc.,1,2026-04-27,20-F,False,https://www.sec.gov/Archives/edgar/data/2087398/000110465926049527/tmcr-20251231x20f.htm,TMCR,Lockheed,2026-12-15,LMT
+1811414,QuantumScape Corp,1,2026-04-22,8-K,True,https://www.sec.gov/Archives/edgar/data/1811414/000119312526170507/qs-ex99_1.htm,QS,Lockheed,2026-12-15,LMT
+8146,"AstroNova, Inc.",1,2026-04-15,10-K,False,https://www.sec.gov/Archives/edgar/data/8146/000119312526156927/alot-20260131.htm,,Lockheed,2026-12-15,LMT
+1668010,"Digital Brands Group, Inc.",1,2026-04-15,10-K,False,https://www.sec.gov/Archives/edgar/data/1668010/000149315226016851/form10-k.htm,DBGI,Lockheed,2026-12-15,LMT
+1854526,DYNAMIC AEROSPACE SYSTEMS Corp,1,2026-04-15,10-K,False,https://www.sec.gov/Archives/edgar/data/1854526/000147793226002263/brql_10k.htm,BRQL,Lockheed,2026-12-15,LMT
+1166708,"Brownie's Marine Group, Inc",1,2026-04-10,10-K,False,https://www.sec.gov/Archives/edgar/data/1166708/000149315226016204/form10-k.htm,BWMG,Lockheed,2026-12-15,LMT
+1787518,T3 Defense Inc.,1,2026-04-09,10-K,False,https://www.sec.gov/Archives/edgar/data/1787518/000121390026041888/ea0282720-10k_t3defense.htm,DFNS,Lockheed,2026-12-15,LMT
+798528,ODYSSEY MARINE EXPLORATION INC,1,2026-04-08,8-K,True,https://www.sec.gov/Archives/edgar/data/798528/000119312526146442/d67670dex992.htm,AOMC,Lockheed,2026-12-15,LMT
+1347408,SES S.A.,1,2026-04-01,20-F,False,https://www.sec.gov/Archives/edgar/data/1347408/000119312526138166/d33769d20f.htm,SGBAF,Lockheed,2026-12-15,LMT
+1464591,GeoPark Ltd,1,2026-03-31,20-F,False,https://www.sec.gov/Archives/edgar/data/1464591/000110465926037819/gprk-20251231x20f.htm,GPRK,Lockheed,2026-12-15,LMT
+1727255,Chilean Cobalt Corp.,1,2026-03-31,10-K,False,https://www.sec.gov/Archives/edgar/data/1727255/000168316826002522/chilean_i10k-123125.htm,COBA,Lockheed,2026-12-15,LMT
+1781162,Momentus Inc.,1,2026-03-31,10-K,False,https://www.sec.gov/Archives/edgar/data/1781162/000162828026022291/mnts-20251231.htm,MNTS,Lockheed,2026-12-15,LMT
+1825079,"Velo3D, Inc.",1,2026-03-31,10-K,False,https://www.sec.gov/Archives/edgar/data/1825079/000119312526134997/velo-20251231.htm,VELO,Lockheed,2026-12-15,LMT
+2012318,Inflection Point Acquisition Corp. III,1,2026-03-31,10-K,False,https://www.sec.gov/Archives/edgar/data/2012318/000121390026036616/ea0280622-10k_inflection3.htm,,Lockheed,2026-12-15,LMT
+2080019,GigCapital8 Corp.,1,2026-03-31,10-K,False,https://www.sec.gov/Archives/edgar/data/2080019/000119312526134564/giwwu-20251231.htm,GIW,Lockheed,2026-12-15,LMT
+879911,"APPLIED ENERGETICS, INC.",1,2026-03-30,10-K,False,https://www.sec.gov/Archives/edgar/data/879911/000121390026036517/ea0282312-10k_applied.htm,AERG,Lockheed,2026-12-15,LMT
+1355444,EMBRAER S.A.,1,2026-03-30,20-F,False,https://www.sec.gov/Archives/edgar/data/1355444/000162828026021824/erj-20251231.htm,EMBJ,Lockheed,2026-12-15,LMT
+1970622,"USA Rare Earth, Inc.",1,2026-03-30,10-K,False,https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm,USAR,Lockheed,2026-12-15,LMT
+2072421,"Seneca Bancorp, Inc.",1,2026-03-30,10-K,False,https://www.sec.gov/Archives/edgar/data/2072421/000110465926036813/snnf-20251231x10k.htm,SNNF,Lockheed,2026-12-15,LMT
+769218,AEGON LTD.,1,2026-03-26,20-F,False,https://www.sec.gov/Archives/edgar/data/769218/000119312526124987/d29563d20f.htm,AEG,Lockheed,2026-12-15,LMT
+864240,SYPRIS SOLUTIONS INC,1,2026-03-26,10-K,False,https://www.sec.gov/Archives/edgar/data/864240/000143774926009882/sypr20251231_10k.htm,SYPR,Lockheed,2026-12-15,LMT
+1518461,"AmpliTech Group, Inc.",1,2026-03-26,10-K,False,https://www.sec.gov/Archives/edgar/data/1518461/000149315226012914/form10-k.htm,AMPG,Lockheed,2026-12-15,LMT
+1851961,"GCT Semiconductor Holding, Inc.",1,2026-03-25,10-K,False,https://www.sec.gov/Archives/edgar/data/1851961/000119312526124183/gcts-20251231.htm,GCTS,Lockheed,2026-12-15,LMT
+91388,SMITHFIELD FOODS INC,1,2026-03-24,10-K,False,https://www.sec.gov/Archives/edgar/data/91388/000009138826000014/smf-20251228.htm,SFD,Lockheed,2026-12-15,LMT
+891532,PERMA FIX ENVIRONMENTAL SERVICES INC,1,2026-03-24,10-K,False,https://www.sec.gov/Archives/edgar/data/891532/000149315226012314/form10-k.htm,PESI,Lockheed,2026-12-15,LMT
+1867102,Vertical Aerospace Ltd.,1,2026-03-24,20-F,False,https://www.sec.gov/Archives/edgar/data/1867102/000110465926033487/evtl-20251231x20f.htm,EVTL,Lockheed,2026-12-15,LMT
+1640967,Rise Companies Corp,1,2026-03-23,10-K,False,https://www.sec.gov/Archives/edgar/data/1640967/000162828026020484/rc-20251231.htm,,Lockheed,2026-12-15,LMT
+2086587,York Space Systems Inc.,1,2026-03-20,10-K,False,https://www.sec.gov/Archives/edgar/data/2086587/000162828026019923/yorkspacesystemsinc10-k.htm,YSS,Lockheed,2026-12-15,LMT
+748268,"Red Cat Holdings, Inc.",1,2026-03-19,10-K,False,https://www.sec.gov/Archives/edgar/data/748268/000162828026019861/rcat-20251231.htm,RCAT,Lockheed,2026-12-15,LMT
+1549145,"BLUE BIOFUELS, INC.",1,2026-03-19,10-K,False,https://www.sec.gov/Archives/edgar/data/1549145/000149315226011555/form10-k.htm,BIOF,Lockheed,2026-12-15,LMT
+1844452,"Intuitive Machines, Inc.",1,2026-03-19,10-K,False,https://www.sec.gov/Archives/edgar/data/1844452/000162828026019865/lunr-20251231.htm,LUNR,Lockheed,2026-12-15,LMT
+808439,TAT TECHNOLOGIES LTD,1,2026-03-18,20-F,False,https://www.sec.gov/Archives/edgar/data/808439/000117891326001363/zk2634525.htm,TATT,Lockheed,2026-12-15,LMT
+1394056,"ONE STOP SYSTEMS, INC.",1,2026-03-18,10-K,False,https://www.sec.gov/Archives/edgar/data/1394056/000119312526114051/oss-20251231.htm,OSS,Lockheed,2026-12-15,LMT
+1818644,"AEye, Inc.",1,2026-03-18,10-K,False,https://www.sec.gov/Archives/edgar/data/1818644/000143774926008858/lidr20251231_10k.htm,LIDR,Lockheed,2026-12-15,LMT
+1027664,ELBIT SYSTEMS LTD,1,2026-03-17,20-F,False,https://www.sec.gov/Archives/edgar/data/1027664/000102766426000005/eslt-20251231.htm,ESLT,Lockheed,2026-12-15,LMT
+1845840,Telesat Corp,1,2026-03-17,20-F,False,https://www.sec.gov/Archives/edgar/data/1845840/000121390026028638/ea0276056-01.htm,TSAT,Lockheed,2026-12-15,LMT
+1571123,Science Applications International Corp,1,2026-03-16,10-K,False,https://www.sec.gov/Archives/edgar/data/1571123/000157112326000029/saic-20260130.htm,SAIC,Lockheed,2026-12-15,LMT
+1017303,TRANSACT TECHNOLOGIES INC,1,2026-03-12,10-K,False,https://www.sec.gov/Archives/edgar/data/1017303/000114036126009238/ef20064326_10k.htm,TACT,Lockheed,2026-12-15,LMT
+2033770,"CID Holdco, Inc.",1,2026-03-11,10-K,False,https://www.sec.gov/Archives/edgar/data/2033770/000121390026026247/ea0280037-10k_cidhold.htm,DAIC,Lockheed,2026-12-15,LMT
+910638,3D SYSTEMS CORP,1,2026-03-09,10-K,False,https://www.sec.gov/Archives/edgar/data/910638/000162828026015997/ddd-20251231.htm,DDD,Lockheed,2026-12-15,LMT
+1846416,Hennessy Capital Investment Corp. VII,1,2026-03-06,10-K,False,https://www.sec.gov/Archives/edgar/data/1846416/000149315226009187/form10-k.htm,ONEN,Lockheed,2026-12-15,LMT
+1861622,Jet.AI Inc.,1,2026-03-06,10-K,False,https://www.sec.gov/Archives/edgar/data/1861622/000149315226009165/form10-k.htm,JTAI,Lockheed,2026-12-15,LMT
+2082844,Safeguard Acquisition Corp.,1,2026-03-04,10-K,False,https://www.sec.gov/Archives/edgar/data/2082844/000121390026023746/ea0277185-10k_safeguard.htm,SAC,Lockheed,2026-12-15,LMT
+769397,"Autodesk, Inc.",1,2026-03-03,10-K,False,https://www.sec.gov/Archives/edgar/data/769397/000076939726000015/adsk-20260131.htm,ADSK,Lockheed,2026-12-15,LMT
+1396536,"DUOS TECHNOLOGIES GROUP, INC.",1,2026-02-27,8-K,True,https://www.sec.gov/Archives/edgar/data/1396536/000107997326000262/ex99x1.htm,DUOT,Lockheed,2026-12-15,LMT
+1510295,Marathon Petroleum Corp,1,2026-02-26,10-K,True,https://www.sec.gov/Archives/edgar/data/1510295/000151029526000009/mpc-20251231xex1062.htm,MPC,Lockheed,2026-12-15,LMT
+1605484,Stellantis N.V.,1,2026-02-26,20-F,False,https://www.sec.gov/Archives/edgar/data/1605484/000160548426000021/stellantis-20251231.htm,STLA,Lockheed,2026-12-15,LMT
+1819994,Rocket Lab Corp,1,2026-02-26,10-K,False,https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm,RKLB,Lockheed,2026-12-15,LMT
+1907982,D-Wave Quantum Inc.,1,2026-02-26,10-K,False,https://www.sec.gov/Archives/edgar/data/1907982/000190798226000026/qbts-20251231.htm,QBTS,Lockheed,2026-12-15,LMT
+2025410,"StandardAero, Inc.",1,2026-02-26,10-K,False,https://www.sec.gov/Archives/edgar/data/2025410/000119312526072618/saro-20251231.htm,SARO,Lockheed,2026-12-15,LMT
+2041385,Ralliant Corp,1,2026-02-26,10-K,False,https://www.sec.gov/Archives/edgar/data/2041385/000204138526000023/ral-20251231.htm,RAL,Lockheed,2026-12-15,LMT
+1045810,NVIDIA CORP,1,2026-02-25,10-K,False,https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm,NVDA,Lockheed,2026-12-15,LMT
+1069183,"AXON ENTERPRISE, INC.",1,2026-02-25,10-K,False,https://www.sec.gov/Archives/edgar/data/1069183/000162828026011360/axon-20251231.htm,AXON,Lockheed,2026-12-15,LMT
+1090009,SOUTHERN FIRST BANCSHARES INC,1,2026-02-24,10-K,False,https://www.sec.gov/Archives/edgar/data/1090009/000120677426000084/sfst4554191-10k.htm,SFST,Lockheed,2026-12-15,LMT
+1069258,"KRATOS DEFENSE & SECURITY SOLUTIONS, INC.",1,2026-02-23,10-K,False,https://www.sec.gov/Archives/edgar/data/1069258/000106925826000013/ktos-20251228.htm,KTOS,Lockheed,2026-12-15,LMT
+911177,CASELLA WASTE SYSTEMS INC,1,2026-02-20,10-K,False,https://www.sec.gov/Archives/edgar/data/911177/000091117726000008/cwst-20251231.htm,CWST,Lockheed,2026-12-15,LMT
+916076,MARTIN MARIETTA MATERIALS INC,1,2026-02-19,10-K,False,https://www.sec.gov/Archives/edgar/data/916076/000119312526059193/mlm-20251231.htm,MLM,Lockheed,2026-12-15,LMT
+1811074,Texas Pacific Land Corp,1,2026-02-18,10-K,False,https://www.sec.gov/Archives/edgar/data/1811074/000181107426000018/tpl-20251231.htm,TPL,Lockheed,2026-12-15,LMT
+1336920,"Leidos Holdings, Inc.",1,2026-02-17,10-K,False,https://www.sec.gov/Archives/edgar/data/1336920/000133692026000030/ldos-20260102.htm,LDOS,Lockheed,2026-12-15,LMT
+4281,Howmet Aerospace Inc.,1,2026-02-12,10-K,False,https://www.sec.gov/Archives/edgar/data/4281/000000428126000012/hwm-20251231.htm,HWM,Lockheed,2026-12-15,LMT
+202058,"L3HARRIS TECHNOLOGIES, INC. /DE/",1,2026-02-12,10-K,False,https://www.sec.gov/Archives/edgar/data/202058/000020205826000015/hrs-20260102.htm,LHX,Lockheed,2026-12-15,LMT
+1026214,FEDERAL HOME LOAN MORTGAGE CORP,1,2026-02-12,10-K,False,https://www.sec.gov/Archives/edgar/data/1026214/000102621426000021/fmcc-20251231.htm,FMCC,Lockheed,2026-12-15,LMT
+717605,HEXCEL CORP /DE/,1,2026-02-11,10-K,False,https://www.sec.gov/Archives/edgar/data/717605/000119312526046377/hxl-20251231.htm,HXL,Lockheed,2026-12-15,LMT
+1037646,METTLER TOLEDO INTERNATIONAL INC/,1,2026-02-06,10-K,False,https://www.sec.gov/Archives/edgar/data/1037646/000103764626000011/mtd-20251231.htm,MTD,Lockheed,2026-12-15,LMT
+1501585,"HUNTINGTON INGALLS INDUSTRIES, INC.",1,2026-02-05,10-K,False,https://www.sec.gov/Archives/edgar/data/1501585/000150158526000006/hii-20251231.htm,HII,Lockheed,2026-12-15,LMT
+1116942,TTM TECHNOLOGIES INC,1,2026-02-02,8-K,True,https://www.sec.gov/Archives/edgar/data/1116942/000119312526032638/d296024dex991.htm,TTMI,Lockheed,2026-12-15,LMT
+40545,GENERAL ELECTRIC CO,1,2026-01-29,10-K,False,https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm,GE,Lockheed,2026-12-15,LMT
+1133421,NORTHROP GRUMMAN CORP /DE/,1,2026-01-27,10-K,False,https://www.sec.gov/Archives/edgar/data/1133421/000113342126000003/noc-20251231.htm,NOC,Lockheed,2026-12-15,LMT
+1824920,"IonQ, Inc.",1,2026-01-26,8-K,True,https://www.sec.gov/Archives/edgar/data/1824920/000119312526021616/d10479dex992.htm,IONQ,Lockheed,2026-12-15,LMT
+8063,ASTRONICS CORP,1,2026-01-14,8-K,True,https://www.sec.gov/Archives/edgar/data/8063/000000806326000010/a01142026exhibit991.htm,ATRO,Lockheed,2026-12-15,LMT
+1601548,"V2X, Inc.",1,2026-01-08,8-K,False,https://www.sec.gov/Archives/edgar/data/1601548/000162828026001359/vec-20260107.htm,VVX,Lockheed,2026-12-15,LMT
+1577445,Odysight.ai Inc.,1,2026-01-05,8-K,True,https://www.sec.gov/Archives/edgar/data/1577445/000149315226000272/ex99-1.htm,ODYS,Lockheed,2026-12-15,LMT
+1437479,ENB Financial Corp,1,2025-12-18,8-K,True,https://www.sec.gov/Archives/edgar/data/1437479/000117494725001454/ex99-1.htm,ENBP,Lockheed,2026-12-15,LMT
+1316944,Federal Home Loan Bank of San Francisco,1,2025-12-16,8-K,True,https://www.sec.gov/Archives/edgar/data/1316944/000131694425000244/membercommunicationdatedde.htm,,Lockheed,2026-12-15,LMT
+2098047,BANK 2025-BNK51,1,2025-12-15,8-K,True,https://www.sec.gov/Archives/edgar/data/2098047/000153949725003301/exh99_1-wfb.htm,,Lockheed,2026-12-15,LMT
+2028935,FACT II Acquisition Corp.,1,2025-12-03,8-K,True,https://www.sec.gov/Archives/edgar/data/2028935/000121390025117572/ea026688701ex99-1_fact2acq.htm,FACT,Lockheed,2026-12-15,LMT
+1001115,GEOSPACE TECHNOLOGIES CORP,1,2025-11-21,10-K,False,https://www.sec.gov/Archives/edgar/data/1001115/000143774925036009/geos20250930_10k.htm,GEOS,Lockheed,2026-12-15,LMT
+1841610,BPGC Acquisition Corp.,1,2025-11-12,8-K,True,https://www.sec.gov/Archives/edgar/data/1841610/000118518525001669/bpgcex99-1.htm,ROSS,Lockheed,2026-12-15,LMT
+23197,COMTECH TELECOMMUNICATIONS CORP /DE/,1,2025-11-10,10-K,False,https://www.sec.gov/Archives/edgar/data/23197/000002319725000080/cmtl-20250731.htm,CMTL,Lockheed,2026-12-15,LMT
+1682149,Datavault AI Inc.,1,2025-11-10,8-K,True,https://www.sec.gov/Archives/edgar/data/1682149/000110465925108696/tm2530707d1_ex99-1.htm,DVLT,Lockheed,2026-12-15,LMT

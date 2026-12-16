@@ -1,0 +1,93 @@
+# GOVERNMENT CONTRACT AWARDS settings (used by gov_awards_watch.py, every Monday).
+# Market-wide: every defense contract the Pentagon announces (all awards of $7.5M+, published
+# each business day at 5 PM ET) plus big new civilian contracts from USAspending.gov, matched
+# to listed stock tickers. You only edit this file to add names you care about or fix matching.
+#
+# (The older contracts_patents tracker only checks YOUR watchlist names on USAspending. This one
+# scans the whole market, so it can find a $300M win at a $2bn defense company you've never heard of.)
+
+lookback_days: 8            # how many days of Pentagon announcements to read each run
+min_civilian_award: 25000000  # USAspending: new civilian awards at least this big ($)
+civilian_pages: 4           # x100 awards per page
+momentum_pages: 10          # top 1,000 federal contractors by obligations for the 12-month trend
+momentum_lag_days: 90       # DoD reports contracts to USAspending with a 90-day delay, so the trend
+                            # window ends 90 days ago to compare like with like
+material_pct: 3.0           # a single award worth at least this % of annual revenue = "material"
+
+# Names you want a row for every week, even if quiet (defense primes, gov IT, space, drones).
+focus:
+  [LMT, RTX, NOC, GD, LHX, HII, BA, LDOS, SAIC, CACI, BAH, PSN, KBR, PLTR, KTOS, AVAV, MRCY,
+   VVX, AMTM, BWXT, CW, TXT, RKLB, LDOS, DRS, HON, GE, OSK, TDG, HEI]
+
+# Government name (regex, upper case) -> ticker, for subsidiaries whose names don't start with the
+# listed company's name. Checked before automatic matching.
+aliases:
+  "^RAYTHEON|PRATT (AND|&) WHITNEY|COLLINS AEROSPACE|ROCKWELL COLLINS": RTX
+  "^SIKORSKY": LMT
+  "ELECTRIC BOAT|BATH IRON WORKS|NATIONAL STEEL (AND|&) SHIPBUILDING|GULFSTREAM|GENERAL DYNAMICS": GD
+  "^NORTHROP": NOC
+  "^L3HARRIS|^L3 TECHNOLOGIES|^HARRIS CORP|AEROJET ROCKETDYNE": LHX
+  "^HUNTINGTON INGALLS|^NEWPORT NEWS SHIPBUILDING|^INGALLS SHIPBUILDING": HII
+  "^THE BOEING|^BOEING|^MCDONNELL DOUGLAS|^INSITU": BA
+  "^LEIDOS|^DYNETICS": LDOS
+  "^SCIENCE APPLICATIONS INTERNATIONAL": SAIC
+  "^CACI": CACI
+  "^BOOZ ALLEN": BAH
+  "^PARSONS": PSN
+  "^KBR|^KELLOGG BROWN": KBR
+  "^PALANTIR": PLTR
+  "^KRATOS": KTOS
+  "^AEROVIRONMENT": AVAV
+  "^MERCURY SYSTEMS|^MERCURY MISSION": MRCY
+  "^VECTRUS|^V2X": VVX
+  "^AMENTUM|^PACIFIC ARCHITECTS|^DYNCORP": AMTM
+  "^BWX": BWXT
+  "^CURTISS[- ]WRIGHT": CW
+  "^TEXTRON|^BELL TEXTRON|^BELL BOEING": TXT
+  "^ROCKET LAB": RKLB
+  "^LEONARDO DRS|^DRS ": DRS
+  "^HONEYWELL|NATIONAL TECHNOLOGY (AND|&) ENGINEERING SOLUTIONS OF SANDIA|^KANSAS CITY NATIONAL SECURITY": HON
+  "^GE AEROSPACE|^GENERAL ELECTRIC": GE
+  "^OSHKOSH": OSK
+  "^OPTUM": UNH
+  "^HUMANA": HUM
+  "^HEALTH NET FEDERAL": CNC
+  "^MAXIMUS": MMS
+  "^ACCENTURE": ACN
+  "^AMAZON WEB SERVICES": AMZN
+  "^MICROSOFT": MSFT
+  "^ORACLE": ORCL
+  "^GOOGLE": GOOGL
+  "^IBM |^INTERNATIONAL BUSINESS MACHINES": IBM
+  "^MCKESSON": MCK
+  "^CARDINAL HEALTH": CAH
+  "^CENCORA|^AMERISOURCEBERGEN": COR
+  "^FLUOR": FLR
+  "^JACOBS": J
+  "^AECOM": ACM
+  "^TELEDYNE": TDY
+  "^ELBIT SYSTEMS": ESLT
+  "^VIASAT": VSAT
+  "^IRIDIUM": IRDM
+  "^MOOG": MOG-A
+  "^DUCOMMUN": DCO
+  "^HEXCEL": HXL
+  "^TRANSDIGM": TDG
+  "^HEICO": HEI
+  "^SPIRIT AEROSYSTEMS": BA
+  "^GENERAL ATOMICS": PRIVATE
+  "^SIERRA NEVADA": PRIVATE
+  "^ANDURIL": PRIVATE
+  "^SPACE EXPLORATION|^SPACEX": PRIVATE
+  "^BECHTEL": PRIVATE
+  "^DELOITTE": PRIVATE
+  "^BAE SYSTEMS": BAESY      # UK-listed; US ADR trades over the counter
+
+# Names that must never be matched to a ticker (common words that look like listed companies).
+not_public:
+  - "UNIVERSITY"
+  - "BATTELLE"
+  - "MITRE"
+  - "LABORATORY"
+  - "LABORATORIES, LLC$"
+  - "JOINT VENTURE|\\bJV\\b"

@@ -1,0 +1,78 @@
+# Weekly restructuring + M&A deal tracker (recruiting talking points).
+# Every Monday, GitHub runs deals.py on a free computer and saves the report to
+# data/deals/LATEST.md (it then shows up in the Monday digest email). Uses no Claude credits.
+# You never need to edit this file; to change WHAT it looks for, edit deals.yaml.
+name: Weekly deal tracker (RX + M&A)
+
+on:
+  schedule:
+    - cron: "45 12 * * 1"    # every Monday 12:45 UTC = 7:45 AM Michigan time (before the 14:00 digest)
+  workflow_dispatch:          # "Run workflow" button on the Actions tab
+    inputs:
+      days:
+        description: "How many days back to search (blank = 8). Try 30 for a first run."
+        required: false
+        default: ""
+  push:                       # test run when Claude changes the tracker on a claude/ branch
+    branches: ["claude/**"]   # (test runs never save anything to the repo)
+    paths: ["deals.py", "deals.yaml", "examples/test_deals.py", ".github/workflows/deals.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deal-tracker-${{ github.event_name }}
+  cancel-in-progress: false
+
+jobs:
+  deals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Offline self-test
+        run: python examples/test_deals.py > /dev/null
+
+      - name: Find this week's deals in SEC filings
+        env:
+          ALTDATA_CONTACT: ${{ secrets.ALTDATA_CONTACT }}
+          DAYS: ${{ github.event.inputs.days || (github.event_name == 'push' && '30' || '') }}
+        run: |
+          if [ -n "$DAYS" ]; then
+            python deals.py --days "$DAYS"
+          else
+            python deals.py
+          fi
+
+      - name: Show the report in the log
+        if: always()
+        run: cat data/deals/LATEST.md || true
+
+      - name: Keep a copy of the report on the run page
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: deal-tracker-report
+          path: data/deals/
+
+      - name: Save the new data into the repo
+        if: always() && github.event_name != 'push'
+        run: |
+          git config user.name "altdata-watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/deals
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "Weekly deal tracker $(date -u +%Y-%m-%d)"
+            git pull --rebase    # in case another watcher pushed in the meantime
+            git push
+          fi

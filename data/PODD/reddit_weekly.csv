@@ -1,0 +1,19 @@
+run_date,subreddit,keyword,posts_7d,mentions_7d
+2026-12-14,Omnipod,(all posts),25,25
+2026-12-14,Omnipod,omnipod,25,12
+2026-12-14,Omnipod,tandem,25,0
+2026-12-14,Omnipod,mobi,25,1
+2026-12-14,Omnipod,occlusion,25,0
+2026-12-14,Omnipod,pod failure,25,1
+2026-12-14,Omnipod,insurance,25,0
+2026-12-14,Omnipod,pharmacy,25,0
+2026-12-14,Omnipod,switch,25,3
+2026-12-14,diabetes_t1,(all posts),192,192
+2026-12-14,diabetes_t1,omnipod,192,12
+2026-12-14,diabetes_t1,tandem,192,2
+2026-12-14,diabetes_t1,mobi,192,2
+2026-12-14,diabetes_t1,occlusion,192,0
+2026-12-14,diabetes_t1,pod failure,192,0
+2026-12-14,diabetes_t1,insurance,192,6
+2026-12-14,diabetes_t1,pharmacy,192,1
+2026-12-14,diabetes_t1,switch,192,10

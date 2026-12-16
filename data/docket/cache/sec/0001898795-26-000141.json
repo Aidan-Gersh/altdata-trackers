@@ -1,0 +1,132 @@
+{
+ "date": "2026-12-10",
+ "items": [
+  "1.01",
+  "1.03",
+  "2.04",
+  "7.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1898795/000189879526000141/lvwr-20261209.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/lvwrexhibit99112-09x2026.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "EX-99.1 3 lvwrexhibit99112-09x2026.htm EX-99.1 Document LiveWire Group Commences Voluntary Chapter 11 Cases to Conduct Court-Supervised Sale Process Harley-Davidson Agrees to Provide DIP Financing and Serve as Stalking Horse Bidder to Support Orderly Sale Process STACYC Continues to Operate as Usual MILWAUKEE, December 10, 2026 \u2014 LiveWire Group, Inc.",
+     "tags": [
+      "dip",
+      "sale",
+      "distress"
+     ]
+    },
+    {
+     "s": "(NYSE: LVWR) (\u201cLiveWire\u201d) today announced that LiveWire and certain of its subsidiaries, including its STACYC electric balance bike business (collectively, the \u201cCompany\u201d), commenced voluntary proceedings under Chapter 11 of the U.S.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Bankruptcy Code (the \u201cCode\u201d) on December 9, 2026 to facilitate a sale process for substantially all of LiveWire\u2019s assets.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "(\u201cHarley-Davidson\u201d) has committed to provide up to $9 million in debtor-in-possession financing (the \u201cDIP Financing\u201d) and agreed to serve as the \u201cstalking horse\u201d bidder for certain of LiveWire\u2019s assets, pursuant to an asset purchase agreement entered into between Harley-Davidson and the Company.",
+     "tags": [
+      "dip",
+      "sale"
+     ]
+    },
+    {
+     "s": "The DIP Financing and stalking horse bid are expected to support a stable, orderly and value-maximizing sale process.",
+     "tags": [
+      "dip",
+      "sale"
+     ]
+    },
+    {
+     "s": "During the Chapter 11 process, STACYC will continue to take and ship orders and support its dealers and riders.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Additional Information About the Court-Supervised Process Through the sale process, which will occur pursuant to section 363 of the Code, LiveWire will solicit competing bids for all of its assets, including assets used in LiveWire\u2019s electric motorcycle business, STACYC and Dust Moto.",
+     "tags": [
+      "fight",
+      "sale"
+     ]
+    },
+    {
+     "s": "LiveWire\u2019s proposed sale timeline, which is subject to court approval, contemplates that bids are due January 25, 2027, with an auction to be held on January 28, 2027, if qualified competing bids are received.",
+     "tags": [
+      "fight",
+      "sale"
+     ]
+    },
+    {
+     "s": "Subject to court approval, the DIP Financing, together with cash from operations, is expected to provide sufficient liquidity to support the Company through the Chapter 11 process.",
+     "tags": [
+      "dip",
+      "distress"
+     ]
+    },
+    {
+     "s": "The Company commenced its Chapter 11 proceedings before the U.S.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Bankruptcy Court for the Northern District of Texas.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Court filings and other information about the Chapter 11 cases are available at www.veritaglobal.net/livewire or by calling (877) 709-4758 (toll-free) or +1 (424) 236-7236 (international).",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Cautionary Note Regarding the Company\u2019s Securities The Company cautions that trading in its securities during the pendency of the Chapter 11 cases is highly speculative and poses substantial risks.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Trading prices for the Company\u2019s securities may bear little or no relationship to the actual recovery, if any, by holders of such securities in the Chapter 11 cases.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Company expects that holders of its common stock could experience a significant or complete loss on their investment, depending on the outcome of the Chapter 11 cases.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "These statements include, but are not limited to, express or implied statements relating to future events, such as the Company\u2019s financial condition, results of operations and business, the Chapter 11 cases, the debtor-in-possession financing, the proposed sale to Harley-Davidson, and any other sale.",
+     "tags": [
+      "dip",
+      "distress"
+     ]
+    }
+   ]
+  }
+ ]
+}

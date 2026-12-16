@@ -1,0 +1,117 @@
+{
+ "date": "2026-11-10",
+ "items": [
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1108109/000119312526454058/d266722d8k.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108109/000119312526454058/d266722dex991.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "EX-99.1 2 d266722dex991.htm EX-99.1 EX-99.1 Exhibit 99.1 COMMUNITY HEALTH SYSTEMS ANNOUNCES PROPOSED EXCHANGE OFFER AND CONSENT SOLICITATION FRANKLIN, Tenn., November 9, 2026 \u2013 Community Health Systems, Inc.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "In addition, the Issuer intends to solicit consents (\u201cConsents\u201d and such solicitation, the \u201cConsent Solicitation\u201d) from eligible holders of the Old Notes to adopt certain proposed amendments (the \u201cProposed Amendments\u201d) to the indenture governing the Old Notes (the \u201cOld Notes Indenture\u201d), to eliminate substantially all restrictive covenants, certain events of default and certain other provisions contained in the Old Notes Indenture.",
+     "tags": [
+      "vote",
+      "distress"
+     ]
+    },
+    {
+     "s": "The Supporting Holders (as defined below) who have entered into the Support Agreement (as defined below) collectively hold a majority of the outstanding principal amount of Old Notes, which means the Issuer expects to have the necessary consents to adopt the Proposed Amendments, assuming the consummation of the Exchange Offer and the Consent Solicitation.",
+     "tags": [
+      "support",
+      "vote"
+     ]
+    },
+    {
+     "s": "Such New Notes will be issued in a private exchange offer with the Supporting Holders and will form a single series with, and have terms identical to, the New Notes issued in the Exchange Offer.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "The Exchange Offer and the Consent Solicitation will be subject to certain conditions as will be set forth in the Offering Memorandum, including (i) in the case of the Consent Solicitation, the receipt of the Requisite Consents (as defined in the Offering Memorandum) and (ii) Supporting Holders validly tendering (and not validly withdrawing) the approximately $643.7 million aggregate principal amount of the Old Notes held by them.",
+     "tags": [
+      "support",
+      "vote"
+     ]
+    },
+    {
+     "s": "The Issuer reserves the right to terminate, withdraw or amend the Exchange Offer and the Consent Solicitation at any time and for any reason, as will be described in the Offering Memorandum.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "If, after the Expiration Date, all conditions to the Exchange Offer and the Consent Solicitation have been or concurrently are or will be satisfied or waived by the Issuer, the Issuer will accept for exchange all Old Notes validly tendered (and not validly withdrawn) in the Exchange Offer at or prior to the Expiration Date.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Prior to November 15, 2027, the New Notes will be redeemable, at the Issuer\u2019s option, subject to a standard make-whole provision.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "In addition, the New Notes and related guarantees are expected to be secured by (i) shared first-priority liens on the collateral that secures the Issuer\u2019s existing secured notes and (ii) shared second-priority liens on the collateral that secures the Issuer\u2019s outstanding ABL facility, in each case subject to permitted liens and certain exceptions as will be described in the Offering Memorandum. -MORE- CYH Announces Proposed Exchange Offer and Consent Solicitation Page 3 November 9, 2026 The Issuer is under no obligation to commence the Exchange Offer or the Consent Solicitation.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "There can be no assurance that the Exchange Offer or the Consent Solicitation will be commenced or consummated on the terms described in this press release or at all.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The complete terms and conditions of the Exchange Offer and the Consent Solicitation will be set forth in an offering memorandum and consent solicitation statement (the \u201cOffering Memorandum\u201d) which will be made available to eligible holders of Old Notes in connection with the proposed Exchange Offer and Consent Solicitation.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "This press release is neither an offer to sell nor a solicitation of an offer to buy any New Notes and is neither an offer to purchase nor a solicitation of an offer to sell any Old Notes or 2030 Junior-Priority Secured Notes and is not a solicitation of consents with respect to the Old Notes.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Exchange Offer and the Consent Solicitation will be made only by, and pursuant to, the terms to be set forth in the Offering Memorandum.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Exchange Offer and the Consent Solicitation will not be made to persons in any jurisdiction in which the making or acceptance thereof would not be in compliance with the securities, blue sky or other laws of such jurisdiction.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Documents relating to the Exchange Offer and the Consent Solicitation, including the Offering Memorandum, will only be distributed to eligible holders who complete and return an eligibility form confirming they are either (i) a \u201cqualified institutional buyer\u201d (as defined in Rule 144A under the Securities Act) or (ii) not a U.S. person, within the meaning of Regulation S under the Securities Act, and a \u201cnon-U.S. qualified offeree\u201d (as will be defined in the eligibility letter).",
+     "tags": [
+      "vote"
+     ]
+    }
+   ]
+  }
+ ]
+}

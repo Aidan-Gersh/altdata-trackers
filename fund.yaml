@@ -1,0 +1,369 @@
+# =============================================================================
+# fund.yaml: the rules of the PAPER hedge fund (fund.py). No real money, ever.
+#
+# Every Monday, after the other trackers finish, fund.py reads their newest findings
+# (insider clusters, activist stakes, distress signs, red flags, SEC comment letters,
+# short interest, lock-up expiries, the idea screen, distressed bond prices, analyst mood on
+# earnings calls) and turns them
+# into a long/short stock portfolio plus a small bond portfolio. Every trade gets a
+# plain-English reason. The track record and the backtest are in data/fund/.
+#
+# Change a number, save (pencil icon > Commit changes), and next Monday's run uses it.
+# Same format rules as watchlist.yaml: 2 spaces of indentation, never Tab.
+# =============================================================================
+
+name: "Wolverine Signals Fund (paper)"
+inception_nav: 1000000         # pretend starting capital in $ (only for readable numbers)
+
+# How the money is split between the two "sleeves" (sub-portfolios). Must add up to 1.
+sleeves:
+  equity: 0.80                 # long/short stocks
+  credit: 0.20                 # corporate bonds (FINRA prices), unused credit money sits in cash
+
+# ---------------------------------------------------------------------------
+# EQUITY SLEEVE: how positions are sized
+# ---------------------------------------------------------------------------
+equity:
+  long_gross: 1.00             # longs add up to 100% of the equity sleeve
+  short_gross: 0.50            # shorts add up to 50% -> "net long 50%", like a classic L/S fund
+  max_longs: 20
+  max_shorts: 15
+  max_long_weight: 0.08        # no single long above 8% of the sleeve
+  max_short_weight: 0.05       # shorts are riskier (losses are unlimited), so smaller
+  min_score: 0.35              # a stock needs at least this much signal to be held
+  # Liquidity rules: a real fund can't trade stocks nobody trades.
+  min_price_long: 3.0
+  min_price_short: 5.0         # sub-$5 stocks are often impossible to borrow
+  # Average $ traded per day over the last 20 days. Set high on purpose: the first backtests were
+  # carried by tiny stocks (+150% weeks) that a real fund couldn't buy or borrow in size.
+  min_dollar_volume_long: 3000000
+  min_dollar_volume_short: 10000000
+  # Risk rules (each one is explained in the trade journal when it fires)
+  stop_loss_long: -0.25        # sell a long that has lost 25% since we bought it...
+  stop_loss_short: 0.30        # ...cover a short that has gone UP 30% against us
+  cooldown_weeks: 4            # after a stop, don't re-enter that name for 4 weeks
+  # Costs, so the paper returns aren't fantasy
+  trading_cost_bps: 10         # 0.10% per $ traded (commissions + bid/ask spread)
+  borrow_cost_bps_per_year: 300   # 3% a year to borrow shares we short...
+  borrow_cost_hard_bps_per_year: 2000   # ...but 20% a year for "hard to borrow" names: shorts with
+                                        # these signals or a price under $10 (distressed and crowded
+                                        # shorts really do cost this much, often more)
+  hard_to_borrow_signals: [distress, crowded_short, bonds_falling, exit_late_10q, exit_late_10k, exit_chain]
+
+# ---------------------------------------------------------------------------
+# THE SIGNALS. side: long or short. weight: how much 1 full-strength signal counts.
+# hold_weeks: how long a signal keeps counting; it fades linearly to zero over that time.
+# weight 0 = "shadow" signal: tracked and scored in the backtest, but not traded.
+# backtest: true = the history of this signal can be rebuilt from free data, so the
+#   backtest measures whether it actually worked.
+# ---------------------------------------------------------------------------
+signals:
+  insider_cluster:
+    label: Insider buying cluster
+    side: long
+    weight: 1.0
+    hold_weeks: 13
+    backtest: true
+    why: >-
+      Several executives bought their own stock with their own money within days of each other.
+      Insiders sell for many reasons but buy for one: they think it's cheap.
+  activist_13d:
+    label: New activist stake (13D)
+    side: long
+    weight: 0.9
+    hold_weeks: 26
+    backtest: true
+    why: >-
+      A known activist crossed 5% and filed a 13D, which means they plan to push for change
+      (sale, buyback, board seats, cost cuts). Activist campaigns tend to unlock value over months.
+  stake_13d:
+    label: New 5%+ stake (13D, not a known activist)
+    side: long
+    weight: 0.3
+    hold_weeks: 13
+    backtest: true
+    why: >-
+      An investor bought more than 5% with intent to influence the company. Weaker than a famous
+      activist, but still someone putting serious money behind a view.
+  spinoff:
+    label: Spinoff
+    side: long
+    weight: 0.4
+    hold_weeks: 26
+    backtest: false
+    why: >-
+      Spinoffs are often dumped by index funds and holders who didn't ask for them, which pushes
+      the price below fair value for a few months (Greenblatt's "special situations").
+  beaten_grower:
+    label: Beaten-down grower
+    side: long
+    weight: 0.3
+    hold_weeks: 13
+    backtest: false
+    why: >-
+      The stock is 40%+ off its high and near its 52-week low, but revenue is still growing 10%+.
+      The market may be pricing a collapse that the numbers don't show yet.
+  earnings_drop:
+    label: Big drop after earnings
+    side: long
+    weight: 0.0
+    hold_weeks: 8
+    backtest: false
+    why: >-
+      Fell 10%+ more than the S&P after earnings. Shadow signal only: it can mean an overreaction
+      (buy) or the first crack (short), so the fund tracks it without trading it.
+  distress:
+    label: Distress warning signs
+    side: short
+    weight: 0.8
+    hold_weeks: 13
+    backtest: true
+    why: >-
+      The company's SEC filings show restructuring warning signs (going-concern doubt, forbearance,
+      skipped coupons, covenant waivers, delisting notices). Equity is last in line in a restructuring.
+  accounting_redflag:
+    label: Accounting red flags
+    side: short
+    weight: 0.7
+    hold_weeks: 13
+    backtest: true
+    why: >-
+      Filings show accounting warning signs (restatement, auditor resigned, CFO left, late filing,
+      internal investigation). These often come before bad news.
+  comment_letter:
+    label: SEC questioning the accounting
+    side: short
+    weight: 0.3
+    hold_weeks: 13
+    backtest: true
+    why: >-
+      The SEC's reviewers pushed the company on its accounting (revenue recognition, non-GAAP,
+      impairments) and the company pushed back or had to change its disclosure.
+  crowded_short:
+    label: Heavily shorted and rising
+    side: short
+    weight: 0.4
+    hold_weeks: 4
+    backtest: false
+    why: >-
+      A big and growing share of the stock is sold short. On average heavily shorted stocks lag,
+      because short sellers are usually well-informed. (Squeezes are the risk: hence the stop-loss.)
+  lockup_expiry:
+    label: IPO lock-up expiring
+    side: short
+    weight: 0.6
+    hold_weeks: 3
+    backtest: true
+    why: >-
+      Insiders and early investors become free to sell when the IPO lock-up ends. Stocks tend to
+      drift down into and right after the expiry, especially when the IPO is below its offer price.
+  analyst_sour:
+    label: Sour analysts on the earnings call
+    side: short
+    weight: 0.5
+    hold_weeks: 13
+    backtest: true
+    why: >-
+      On the latest earnings call, the analysts' own questions were among the most negative of any
+      call (bottom 20% by tone). Analysts talk to customers and rivals all quarter; when their questions
+      turn sour, estimate cuts tend to follow and the stock drifts lower for weeks. In the call
+      scorer's test of 12,197 calls, the sourest fifth lagged the friendliest by 2.3% over 3 months.
+  analyst_warm:
+    label: Friendly analysts on the earnings call
+    side: long
+    weight: 0.0
+    hold_weeks: 13
+    backtest: true
+    why: >-
+      The mirror image: analysts' questions were among the most upbeat of any call (top 20% by tone).
+      Shadow signal only: in the call scorer's test even these stocks lagged the S&P, so the fund
+      tracks it without trading it until the backtest says it beats small caps.
+  bonds_falling:
+    label: Bonds falling hard (credit leads equity)
+    side: short
+    weight: 0.6
+    hold_weeks: 6
+    backtest: false
+    why: >-
+      The company's bonds dropped sharply this week. Bond investors sit higher in the capital
+      structure and often react first; the stock tends to follow.
+  credit_downgrade:
+    label: Credit rating cut
+    side: short
+    weight: 0.3
+    hold_weeks: 8
+    backtest: false
+    why: >-
+      Moody's or S&P lowered the rating on the company's bonds. Downgrades raise borrowing costs
+      and force some bond funds to sell.
+
+  # ---- Exit signs (exits_watch.py, data/exits). Started as SHADOW signals (weight 0): the
+  # backtest scores each one from 2023 on, and only the ones that prove themselves should get a
+  # weight. exit_cfo_retire is a control group: planned retirements SHOULD show no edge.
+  exit_cfo_immediate:
+    label: Finance chief left "effective immediately"
+    side: short
+    weight: 0.3           # turned on Dec 16: backtest +5.4%/3mo vs IWM, t 7.5, 2,250 cases
+    hold_weeks: 13
+    backtest: true
+    why: >-
+      The CFO or chief accounting officer left with no notice. Planned exits come with a transition
+      period; an immediate exit suggests a dispute, a firing or a problem nobody wants to sign.
+  exit_cfo_interim:
+    label: Finance chief replaced by an interim
+    side: short
+    weight: 0.0
+    hold_weeks: 13
+    backtest: true
+    why: >-
+      The finance chief left before a successor was found, so someone is filling in. Unplanned
+      exits are the worrying kind.
+  exit_cfo_retire:
+    label: Finance chief retiring (control group)
+    side: short
+    weight: 0.0
+    hold_weeks: 13
+    backtest: true
+    why: >-
+      Control group. A planned retirement should NOT predict anything; if it does, the other exit
+      signs' edge may just be "any CFO change".
+  exit_auditor_big4_out:
+    label: Big 4 auditor out
+    side: short
+    weight: 0.0
+    hold_weeks: 13
+    backtest: true
+    why: >-
+      A Big 4 audit firm was dismissed or quit. Downgrading to a smaller, cheaper auditor can mean
+      cost pressure or a company shopping for a friendlier opinion.
+  exit_auditor_quit:
+    label: Auditor quit
+    side: short
+    weight: 0.0
+    hold_weeks: 13
+    backtest: true
+    why: >-
+      The audit firm resigned or declined to stand again. Auditors rarely walk away from fees
+      unless they worry about the client.
+  exit_nonreliance:
+    label: Restatement (past numbers can't be trusted)
+    side: short
+    weight: 0.0
+    hold_weeks: 13
+    backtest: true
+    why: >-
+      The company said its past financial statements are wrong (8-K Item 4.02).
+  exit_late_10k:
+    label: Late annual report (NT 10-K)
+    side: short
+    weight: 0.4           # turned on Dec 16: +8.8%/3mo, t 4.7, 763 cases
+    hold_weeks: 13
+    backtest: true
+    why: >-
+      Couldn't file the 10-K on time. The audit is the hard deadline; missing it often means the
+      auditor isn't ready to sign.
+  exit_late_10q:
+    label: Late quarterly report (NT 10-Q)
+    side: short
+    weight: 0.5           # turned on Dec 16: +13.0%/3mo, t 8.6, 1,156 cases
+    hold_weeks: 13
+    backtest: true
+    why: >-
+      Couldn't file the 10-Q on time.
+  exit_late_review:
+    label: Late filing citing a restatement, investigation or weakness
+    side: short
+    weight: 0.0
+    hold_weeks: 13
+    backtest: true
+    why: >-
+      The late-filing notice itself names a restatement, an audit committee investigation or a
+      material weakness as the reason: the worst kind of late filing.
+  exit_fiscal_year:
+    label: Fiscal year change
+    side: short
+    weight: 0.0
+    hold_weeks: 13
+    backtest: true
+    why: >-
+      Moving the fiscal year end breaks year-over-year comparisons and adds a short transition
+      period. Usually harmless (an acquisition, matching a parent); occasionally it buys time.
+  exit_segment_recast:
+    label: Segment recast
+    side: short
+    weight: 0.0
+    hold_weeks: 13
+    backtest: true
+    why: >-
+      The company redrew its reporting segments. A weak unit can disappear inside a bigger one.
+  exit_chain:
+    label: Exit chain (finance exit, then late filing / restatement / auditor exit)
+    side: short
+    weight: 0.5           # turned on Dec 16: +8.9%/3mo, t 4.8, 776 cases
+    hold_weeks: 13
+    backtest: true
+    why: >-
+      The finance chief left and within six months the company filed late, restated or lost its
+      auditor. The classic order in accounting blow-ups.
+
+# Analyst mood (from the earnings call lie detector, data/calls): each call's analyst tone is ranked
+# against every call held BEFORE it, 0 = sourest ever, 100 = friendliest.
+analyst_mood:
+  sour_pct: 20                 # at or below this percentile -> "Sour analysts" short signal
+  warm_pct: 80                 # at or above -> "Friendly analysts" (shadow long)
+  warmup_calls: 1000           # the first 1,000 calls (Jan-Feb 2023) are ranked against each other
+
+# Names the fund will NOT trade, whatever the signals say.
+exclude:
+  merger_targets: true         # a company being acquired just tracks the deal price
+  bankrupt: true               # Chapter 11 filers: the shares are usually worthless and hard to trade
+  tickers: []                  # add tickers here to block them by hand
+
+# ---------------------------------------------------------------------------
+# CREDIT SLEEVE (corporate bonds, prices from FINRA TRACE, the same free source as bond_watch.py)
+# ---------------------------------------------------------------------------
+credit:
+  max_bonds: 12                # each bond gets 1/12 of the credit sleeve (cash fills any empty slots)
+  max_bond_weight: 0.15        # of the credit sleeve
+  hold_weeks: 26
+  min_price: 40                # below this the bond is a bet on recovery value, not income
+  max_price: 97
+  min_coupon: 3.0
+  max_years: 10                # skip very long bonds: their price mostly moves with interest rates
+  trading_cost_bps: 50         # bonds are expensive to trade for small buyers (0.5%)
+  stop_loss: -0.20
+  strategies:
+    fallen_angel:
+      weight: 1.0
+      why: >-
+        The bond was just cut from investment grade to junk. Many funds are only allowed to own
+        investment-grade bonds, so they have to sell at the same time. Research (e.g. Ambrose et al.)
+        finds fallen angels are oversold around the downgrade and recover over the following months.
+    insider_backed_credit:
+      weight: 0.8
+      why: >-
+        Insiders are buying the company's stock (an insider cluster) while its bonds trade at a
+        discount. If management is confident enough to buy equity, which sits BELOW the bonds,
+        the bonds should be safe: a cross-asset confirmation.
+    activist_backed_credit:
+      weight: 0.4
+      why: >-
+        An activist took a stake. Activists usually push for asset sales or a sale of the company,
+        which tends to help discounted bonds (a buyer often repays them at 100 or 101).
+
+# ---------------------------------------------------------------------------
+# BACKTEST: rebuild each signal's history from free sources and test it.
+# ---------------------------------------------------------------------------
+backtest:
+  start: "2023-01-01"          # how far back to rebuild signals
+  refresh_days: 28             # rebuild a past month again only if it was saved more than this
+                               # many days after the month ended (normally never: the past
+                               # doesn't change, so each month is downloaded once and kept)
+  horizons: [5, 21, 63, 126]   # trading days: ~1 week, 1 month, 3 months, 6 months
+  min_events_for_tilt: 30
+  # Use the backtest to tilt LIVE signal weights: a signal that really earned money gets more
+  # weight (up to max_tilt x), one that lost money is cut to min_tilt x. Never applied to the
+  # simulated backtest itself (that would be cheating with hindsight).
+  tilt_live_weights: true
+  min_tilt: 0.25
+  max_tilt: 1.5

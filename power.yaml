@@ -1,0 +1,134 @@
+# power.yaml: what the power tracker (power_watch.py) follows.
+# Plain English: before any power plant, battery or big data center can plug into the US grid
+# it must join a public waiting line ("interconnection queue") run by the grid operator, and
+# every utility reports the plants it is building to the government (EIA) each month. Both are
+# free and public, and they move months or years before company earnings show it.
+# Guide: POWER.md. You only edit this file to change WHO or WHAT is called out.
+
+# Grid operators whose queues are read (via the free open-source gridstatus library).
+# ERCOT = Texas, PJM = mid-Atlantic + Ohio + Virginia (data center alley), MISO = Midwest,
+# SPP = plains, CAISO = California, NYISO = New York, ISONE = New England.
+isos: [ERCOT, PJM, MISO, SPP, CAISO, NYISO, ISONE]
+
+# Which listed companies to read across when a fuel type moves (the "who benefits" column).
+read_across:
+  Gas: "GEV, Siemens Energy (ENR.DE), Mitsubishi Heavy (7011.T), CAT (turbines/engines); pipelines WMB, KMI, ET; gas EQT, AR"
+  Battery: "FLNC, TSLA (Megapack), EOSE"
+  Solar: "FSLR, NXT, ARRY, SHLS"
+  Solar + battery: "FSLR, NXT, FLNC, TSLA"
+  Wind: "GEV, Vestas (VWS.CO), TPI"
+  Nuclear: "CEG, VST, TLN, OKLO, SMR, BWXT, CCJ"
+  Coal: "coal miners HNRG, BTU, CNR (old plants kept running)"
+  Load: "data center landlords + suppliers: VRT, ETN, PWR, MYRG, DLR, EQIX"
+  Other: ""
+  Not disclosed: "fuel not public yet (new MISO/PJM study cycles)"
+
+# Words in a project or company name that suggest a data center (or other giant load) is behind it.
+# Matched as whole words, case-insensitive.
+datacenter_words:
+  - data center
+  - datacenter
+  - data centre
+  - hyperscale
+  - hyperscaler
+  - AI campus
+  - compute
+  - Stargate
+  - Crusoe
+  - CoreWeave
+  - Applied Digital
+  - IREN
+  - TeraWulf
+  - Cipher Mining
+  - Core Scientific
+  - Galaxy Digital
+  - Lancium
+  - QTS
+  - Vantage Data
+  - Aligned Data
+  - CyrusOne
+  - EdgeCore
+  - Compass Datacenters
+  - Tract
+  - Microsoft
+  - Google
+  - Meta Platforms
+  - Amazon
+  - AWS
+  - Oracle
+  - OpenAI
+  - xAI
+
+# Listed companies to call out when their name (or a subsidiary's) shows up as the queue's
+# "interconnecting entity", the EIA "entity name", or the SEC filer. Names are matched as
+# whole words, case-insensitive, so "Duke Energy" also catches "Duke Energy Carolinas".
+companies:
+  NEE: [NextEra, Florida Power & Light, FPL]
+  CEG: [Constellation, Calpine]
+  VST: [Vistra, Luminant, Dynegy, Energy Harbor]
+  TLN: [Talen]
+  NRG: [NRG]
+  AES: [AES]
+  D: [Dominion, Virginia Electric]
+  DUK: [Duke Energy]
+  SO: [Georgia Power, Alabama Power, Mississippi Power, Southern Power, Southern Company]
+  AEP: [Appalachian Power, Indiana Michigan Power, Public Service Co of Oklahoma, Southwestern Electric Power, AEP]
+  ETR: [Entergy]
+  XEL: [Xcel, Northern States Power, Public Service Co of Colorado, Southwestern Public Service]
+  EVRG: [Evergy]
+  AEE: [Ameren, Union Electric]
+  DTE: [DTE]
+  CMS: [Consumers Energy]
+  PNW: [Arizona Public Service]
+  CNP: [CenterPoint]
+  WEC: [Wisconsin Electric, WEC]
+  LNT: [Interstate Power, Wisconsin Power and Light, Alliant]
+  PPL: [Louisville Gas, Kentucky Utilities, PPL]
+  FE: [FirstEnergy, Monongahela Power]
+  BKH: [Black Hills]
+  IDA: [Idaho Power]
+  POR: [Portland General]
+  NWE: [NorthWestern]
+  OTTR: [Otter Tail]
+  BEP: [Brookfield Renewable]
+  CWEN: [Clearway]
+  ORA: [Ormat]
+  OKLO: [Oklo]
+  SMR: [NuScale]
+  GOOGL: [Google]
+  META: [Meta Platforms]
+  AMZN: [Amazon]
+  MSFT: [Microsoft]
+  ORCL: [Oracle]
+  CRWV: [CoreWeave]
+  APLD: [Applied Digital]
+  IREN: [IREN]
+  WULF: [TeraWulf]
+  CIFR: [Cipher Mining]
+  CORZ: [Core Scientific]
+  GLXY: [Galaxy Digital]
+  DLR: [Digital Realty]
+  TRP: [TC Energy, Columbia Gas Transmission, ANR Pipeline]
+  KMI: [Kinder Morgan, Natural Gas Pipeline Company of America, Tennessee Gas Pipeline, El Paso Natural Gas]
+  WMB: [Williams Companies, Transcontinental Gas Pipe Line, Northwest Pipeline]
+  ET: [Energy Transfer, Panhandle Eastern, Florida Gas Transmission]
+  GEV: [GE Vernova]
+  EQIX: [Equinix]
+
+# SEC full-text search (8-Ks and 6-Ks, last 8 days): power deals that name data centers.
+sec_queries:
+  - '"power purchase agreement" "data center"'
+  - '"electric service agreement" "data center"'
+  - '"energy supply agreement" "data center"'
+  - '"behind-the-meter" "data center"'
+  - '"interconnection agreement" "data center"'
+  - '"large load" "data center"'
+  - '"gas turbine" "reservation agreement"'
+  - '"turbine" "slot reservation"'
+
+# FERC searches (filings to the federal power regulator, last 8 days, read from FERC's daily
+# "Combined Notice of Filings" in the Federal Register).
+ferc_queries:
+  - "data center"
+  - "large load"
+  - "co-located load"

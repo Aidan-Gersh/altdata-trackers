@@ -1,0 +1,314 @@
+{
+ "events": [
+  {
+   "date": "2026-12-04",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/2001557/000200155726000211/innv-20261204.htm"
+  },
+  {
+   "date": "2026-12-03",
+   "what": "Bankruptcy filed (8-K item 1.03)",
+   "weight": 5,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/2001557/000200155726000209/innv-20261202.htm"
+  },
+  {
+   "date": "2026-12-03",
+   "what": "Debt default / acceleration triggered (8-K item 2.04)",
+   "weight": 4,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/2001557/000200155726000209/innv-20261202.htm"
+  },
+  {
+   "date": "2026-10-23",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/2001557/000200155726000198/innv-20261023.htm"
+  },
+  {
+   "date": "2026-10-06",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/2001557/000114036126038822/ef20083287_8k.htm"
+  },
+  {
+   "date": "2026-10-05",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/2001557/000200155726000190/innv-20260920.htm"
+  },
+  {
+   "date": "2026-09-21",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/2001557/000200155726000175/innv-20260918.htm"
+  },
+  {
+   "date": "2026-08-31",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/2001557/000200155726000160/innv-20260828.htm"
+  },
+  {
+   "date": "2026-06-30",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/2001557/000200155726000144/innv-20260626.htm"
+  },
+  {
+   "date": "2026-05-20",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/2001557/000200155726000118/innv-20260515.htm"
+  },
+  {
+   "date": "2026-04-30",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/2001557/000200155726000097/innv-20260429.htm"
+  },
+  {
+   "date": "2026-04-30",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/2001557/000200155726000097/innv-20260429.htm"
+  },
+  {
+   "date": "2026-02-20",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/2001557/000200155726000026/innv-20260216.htm"
+  },
+  {
+   "date": "2026-02-18",
+   "what": "Someone filed a 13D (5%+ stake with intent)",
+   "weight": 2,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/2001557/000204177726000001/xslSCHEDULE_13D_X01/primary_doc.xml"
+  },
+  {
+   "date": "2026-02-17",
+   "what": "Someone filed a 13D (5%+ stake with intent)",
+   "weight": 2,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/2001557/000092189526000445/xslSCHEDULE_13D_X01/primary_doc.xml"
+  },
+  {
+   "date": "2025-08-20",
+   "what": "Auditor changed (8-K item 4.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/2001557/000162828025040919/innv-20250818.htm"
+  },
+  {
+   "date": "2025-08-18",
+   "what": "Someone filed a 13D (5%+ stake with intent)",
+   "weight": 2,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/2001557/000184708225000002/xslSCHEDULE_13D_X01/primary_doc.xml"
+  },
+  {
+   "date": "2025-07-01",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/2001557/000162828025033614/inv-20250625.htm"
+  },
+  {
+   "date": "2025-03-31",
+   "what": "Late annual report (NT 10-K)",
+   "weight": 4,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/2001557/000114036125011419/ef20046472_nt10k.htm"
+  },
+  {
+   "date": "2025-03-25",
+   "what": "Material contract terminated (8-K item 1.02)",
+   "weight": 2,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/2001557/000114036125010165/ef20045914_8k.htm"
+  },
+  {
+   "date": "2025-01-14",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/2001557/000162828025001465/inv-20250108.htm"
+  }
+ ],
+ "profile": {
+  "name": "Innventure, Inc.",
+  "sic": "Blank Checks",
+  "tickers": [
+   "INV",
+   "INVLQ"
+  ],
+  "exchanges": [
+   "Nasdaq",
+   "OTC"
+  ],
+  "state": "DE",
+  "fiscal_year_end": "1231"
+ },
+ "periodic": {
+  "form": "10-Q",
+  "filed": "2026-11-12",
+  "accession": "0002001557-26-000207",
+  "doc": "innv-20260930.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/2001557/000200155726000207/innv-20260930.htm",
+  "period": "2026-09-30"
+ },
+ "totals": {
+  "revenue": 3003000,
+  "revenue_end": "2026-09-30",
+  "op_income": -786872000,
+  "op_income_end": "2026-09-30",
+  "da": 22471000,
+  "da_end": "2026-09-30",
+  "interest": 8044000,
+  "interest_end": "2026-09-30",
+  "cfo": -98880000,
+  "cfo_end": "2026-09-30",
+  "capex": 4386000,
+  "capex_end": "2026-09-30",
+  "net_income": -467357000,
+  "net_income_end": "2026-09-30",
+  "impair_gw": 670020000,
+  "impair_gw_end": "2026-09-30",
+  "cash": 21952000,
+  "cash_end": "2026-09-30",
+  "debt": 14907000,
+  "debt_end": "2024-09-30",
+  "debt_nc": 4405000,
+  "debt_nc_end": "2026-09-30",
+  "liabilities": 74442000,
+  "liabilities_end": "2026-09-30",
+  "assets": 230711000,
+  "assets_end": "2026-09-30",
+  "equity": 36355000,
+  "equity_end": "2026-09-30",
+  "shares": 104700186,
+  "impairments": 670020000,
+  "ebitda": -94381000,
+  "fcf": -103266000
+ },
+ "tranches": [
+  {
+   "tranche": "WTI Facility",
+   "member": "",
+   "amount": 2028000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "Series 1 Promissory Notes",
+   "member": "",
+   "amount": 2026000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "Related party convertible notes",
+   "member": "",
+   "amount": 2026000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Convertible",
+   "rank": 5
+  },
+  {
+   "tranche": "Convertible debentures",
+   "member": "",
+   "amount": 2026000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Convertible",
+   "rank": 5
+  },
+  {
+   "tranche": "Term convertible notes",
+   "member": "",
+   "amount": 2026000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Convertible",
+   "rank": 5
+  }
+ ],
+ "bs_date": "",
+ "diag": {
+  "InterestExpenseDebt | DebtInstrumentAxis + LongtermDebtTypeAxis": 15,
+  "GainsLossesOnExtinguishmentOfDebt | RelatedPartyTransactionsByRelatedPartyAxis": 12,
+  "InterestExpenseDebtExcludingAmortization | DebtInstrumentAxis + LongtermDebtTypeAxis": 8,
+  "DebtInstrumentFaceAmount | DebtInstrumentAxis + LongtermDebtTypeAxis": 7,
+  "DebtSecuritiesAvailableForSaleRealizedGain | (no axis)": 6,
+  "StockIssuedDuringPeriodSharesConversionOfConvertibleSecurities | ConversionOfStockByUniqueDescriptionAxis + StatementClassOfStockAxis + StatementEquityComponentsAxis": 5,
+  "StockIssuedDuringPeriodValueConversionOfConvertibleSecurities | ConversionOfStockByUniqueDescriptionAxis": 5,
+  "StockIssuedDuringPeriodValueConversionOfConvertibleSecurities | ConversionOfStockByUniqueDescriptionAxis + StatementEquityComponentsAxis": 5,
+  "DebtInstrumentInterestRateStatedPercentage | DebtInstrumentAxis + LongtermDebtTypeAxis": 5,
+  "TemporaryEquitySharesConversionOfConvertibleSecurities | ConversionOfStockByUniqueDescriptionAxis": 4,
+  "TemporaryEquityValueConversionOfConvertibleSecurities | ConversionOfStockByUniqueDescriptionAxis": 4,
+  "ProceedsFromConvertibleDebt | RelatedPartyTransactionsByRelatedPartyAxis": 4,
+  "ProceedsFromIssuanceOfLongTermDebt | DebtInstrumentAxis + LongtermDebtTypeAxis": 4,
+  "GainsLossesOnExtinguishmentOfDebt | DebtInstrumentAxis + LongtermDebtTypeAxis": 4,
+  "DebtInstrumentDiscountPercentage | DebtInstrumentAxis + LongtermDebtTypeAxis": 4,
+  "DebtInstrumentConvertibleConversionPrice1 | DebtInstrumentAxis + LongtermDebtTypeAxis": 4,
+  "StockIssuedDuringPeriodSharesConversionOfConvertibleDebentures | StatementEquityComponentsAxis": 3,
+  "StockIssuedDuringPeriodValueConversionOfConvertibleDebentures | StatementEquityComponentsAxis": 3,
+  "StockIssuedDuringPeriodValueConversionOfConvertibleDebentures | (no axis)": 3,
+  "DebtInstrumentMaximumFaceAmount | DebtInstrumentAxis + LongtermDebtTypeAxis": 3,
+  "DebtInstrumentNumberOfTranches | DebtInstrumentAxis + LongtermDebtTypeAxis": 3,
+  "OtherNotesPayableCurrent | (no axis)": 2,
+  "ConvertibleDebtCurrent | (no axis)": 2,
+  "ConvertibleNotesPayableCurrent | (no axis)": 2,
+  "OtherLongTermNotesPayable | (no axis)": 2,
+  "StockIssuedDuringPeriodSharesConversionOfConvertibleSecurities | ConversionOfStockByUniqueDescriptionAxis + StatementEquityComponentsAxis": 2,
+  "AmortizationOfDebtDiscountPremium | (no axis)": 2,
+  "PaymentsToAcquireAvailableForSaleSecuritiesDebt | (no axis)": 2,
+  "ProceedsFromIssuanceOfOtherLongTermDebt | (no axis)": 2,
+  "RepaymentsOfDebt | (no axis)": 2,
+  "DebtSecuritiesAvailableForSaleUnrealizedGainLoss | (no axis)": 2,
+  "IssuanceOfTemporaryEquityForExtinguishmentOfDebt | (no axis)": 2,
+  "ConversionOfDebtSecuritiesAvailableForSaleToEquityMethodInvestments | (no axis)": 2,
+  "DebtConversionConvertedInstrumentAmount1 | (no axis)": 2,
+  "EmbeddedDerivativeLiabilityIncludedInDebt | (no axis)": 2,
+  "DebtSecuritiesAvailableForSaleMaximumCapacity | ScheduleOfEquityMethodInvestmentEquityMethodInvesteeNameAxis": 2,
+  "ConversionOfDebtSecuritiesAvailableForSaleToEquityMethodInvestments | ScheduleOfEquityMethodInvestmentEquityMethodInvesteeNameAxis": 2,
+  "DebtInstrumentInterestRateStatedPercentage | DebtInstrumentAxis + LongtermDebtTypeAxis + RangeAxis": 2,
+  "DebtInstrumentRequiredCashOnDeposit | DebtInstrumentAxis + LongtermDebtTypeAxis": 2,
+  "DebtInstrumentPeriodicPaymentPaymentPremiumPercentage | DebtInstrumentAxis + LongtermDebtTypeAxis": 2,
+  "RepaymentsOfDebt | DebtInstrumentAxis + LongtermDebtTypeAxis": 2,
+  "TemporaryEquityStockIssuedDuringPeriodSharesConversionOfDebt | (no axis)": 1,
+  "TemporaryEquityStockIssuedDuringPeriodValueConversionOfDebt | (no axis)": 1,
+  "DebtSecuritiesAvailableForSaleConvertibleConversionPricePercentage | ScheduleOfEquityMethodInvestmentEquityMethodInvesteeNameAxis": 1,
+  "DebtSecuritiesAvailableForSaleRealizedGain | ScheduleOfEquityMethodInvestmentEquityMethodInvesteeNameAxis": 1,
+  "DebtSecuritiesAvailableForSaleGrossDrawn | ScheduleOfEquityMethodInvestmentEquityMethodInvesteeNameAxis": 1,
+  "PaymentsToAcquireAvailableForSaleSecuritiesDebt | ScheduleOfEquityMethodInvestmentEquityMethodInvesteeNameAxis": 1,
+  "DebtInstrumentNumberOfExtensionOptions | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentUnusedBorrowingCapacityAmount | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentBasisSpreadOnVariableRate1 | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentFloorPrice | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentPeriodicPayment | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentPeriodicPaymentUnderExchangeCapPercentage | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "ProceedsFromConvertibleDebt | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "StockIssuedDuringPeriodSharesConversionOfConvertibleSecurities | DebtInstrumentAxis + LongtermDebtTypeAxis + SubsidiarySaleOfStockAxis": 1
+ },
+ "captable_source": "debt table in the filing (HTML)",
+ "parser": 5
+}

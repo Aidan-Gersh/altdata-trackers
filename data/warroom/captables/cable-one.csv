@@ -1,0 +1,6 @@
+tranche,amount,amount_concept,maturity,rate,capacity,available,seniority,rank,price,cum_debt,turns,face_issued,eff_rate,spread
+Line of Credit / Revolving Credit Facility,1050000000.0,LineOfCredit,,6.7,1250000000.0,200000000.0,Revolver / ABL,1,,1050000000.0,1.5,,,
+Term Loan B-3,727927000.0,DebtInstrumentCarryingAmount,,,,,1st lien / secured,2,,1777927000.0,2.6,775000000.0,0.0625,2.25
+Term Loan B-4,694262000.0,DebtInstrumentCarryingAmount,,2.0,,,1st lien / secured,2,,2472189000.0,3.6,800000000.0,0.0602,2.0
+Term Loan B-2,231250000.0,DebtInstrumentCarryingAmount,,,,,1st lien / secured,2,,2703439000.0,4.0,250000000.0,0.0625,2.25
+Letter of Credit / MUFG Bank,8400000.0,LineOfCredit,,,,,Other debt,4,,2711839000.0,4.0,,,

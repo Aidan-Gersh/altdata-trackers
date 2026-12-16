@@ -1,0 +1,30 @@
+# =============================================================================
+# screener.yaml: the knobs for the weekly pitch-idea screen (screen.py).
+# =============================================================================
+# Change a number, save, and next Monday's screen uses it. Anything after "#" is a note.
+# Same format rules as watchlist.yaml: 2 spaces of indentation, never Tab.
+
+# Ignore companies smaller than this (in $ millions). Tiny stocks make poor competition
+# pitches: judges worry about liquidity, and data is thin.
+min_market_cap_musd: 300
+
+insider_buying:
+  lookback_days: 8           # Form 4 filings from the last 8 days
+  min_trade_usd: 50000       # ignore buys smaller than this (token purchases)
+  min_total_usd: 250000      # a company needs at least this much total insider buying to show up
+
+earnings_drops:
+  lookback_days: 8           # earnings reports (8-K Item 2.02) filed in the last 8 days
+  max_reaction_pct: -10      # flag if the stock fell at least 10% more than the S&P 500 since
+
+beaten_down_growers:
+  max_off_high_pct: -40      # at least 40% below its 52-week high
+  max_above_low_pct: 10      # and within 10% of its 52-week low
+  min_revenue_growth_pct: 10 # but revenue still growing at least 10% year over year
+  min_quarterly_revenue_musd: 50   # ignore companies with under $50M revenue a quarter
+
+special_situations:
+  lookback_days: 8           # spinoff filings, activist 13Ds, spinoff 8-Ks from the last 8 days
+
+# How many names to show in the top shortlist
+shortlist_size: 25

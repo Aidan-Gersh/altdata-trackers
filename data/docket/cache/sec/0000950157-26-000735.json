@@ -1,0 +1,134 @@
+{
+ "date": "2026-06-22",
+ "items": [
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "CURRENT REPORT",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1632127/000095015726000735/form8-k.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EXCHANGE OFFER NOTICE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1632127/000095015726000735/ex99-1.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "Any such time stamp shall be conclusive and binding absent manifest error, and no Participating Lender shall have any right to challenge, dispute, or otherwise contest the Exchange Agent\u2019s determination or recording of such time stamp.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "To the extent that a Lender Acceptance contains any error, mistake or defect, Cable One may, in its sole and absolute discretion (i) consult with the applicable Participating Lender to correct any such error, mistake or defect or (ii) reject such Lender Acceptance (in which case such Existing MBI Lender shall no longer constitute a Participating Lender).",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Miscellaneous This Offer Notice does not constitute an offer to sell, or a solicitation of an offer to buy, any security within the meaning of the Securities Act of 1933, as amended, or any state securities laws.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Page 12 (f) The execution, delivery, and performance of this Lender Acceptance do not and will not violate, conflict with, or result in a breach of any law, regulation, order, agreement, or instrument to which the Participating Lender is a party or by which it or its assets are bound.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "The Participating Lender acknowledges and agrees that a breach or threatened breach by the Participating Lender of its obligations under this Lender Acceptance would cause Cable One irreparable harm for which monetary damages would not be an adequate remedy.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "The Participating Lender agrees not to oppose the granting of such relief on the basis that Cable One has an adequate remedy at law or that any such relief is unavailable or inappropriate.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "The date on which the CABO Exchange Transactions are consummated, the FLFO Facilities Documentation is entered into and the New Money Financing is incurred is referred to herein as the \u201c CABO Financing Date \u201d. 3.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "The first lien indebtedness, which shall include the FLFO Facilities, the FLSO Term Loan Facility (as defined in Annex C ) and the New Money Financing, shall be secured on a first lien basis by the Collateral, with payment priority to be set forth in the Priority Agreement(s) (as defined below), it being understood that the FLFO Facilities shall be \u201cfirst-out\u201d with respect to the CABO Collateral.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "Events of Default : Substantially consistent with the Existing CABO Credit Agreement (but to be revised with respect to any outstanding indebtedness under the MBI Credit Agreement, if applicable, and the effects of any non-payment thereof).",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Lenders : A syndicate of lenders under the MBI Credit Agreement that have agreed to exchange their loans under the MBI Credit Agreement for FLSO Term Loans under the FLSO Facilities Documentation (as defined below) (collectively, the \u201c Lenders \u201d).",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Financial Covenant : None. 30 Events of Default : Same as the New Money Financing; provided that the FLSO Facilities Documentation shall permit portability to any acquiror to the extent that such acquiror is rated at least BB-/Ba3 by at least two rating agencies (or if rated by three or more rating agencies, rated at least BB-/Ba3 as the mean rating) (a \u201c Permitted Change of Control Transaction \u201d).",
+     "tags": [
+      "dip",
+      "distress"
+     ]
+    },
+    {
+     "s": "In the event of a Permitted Change of Control Transaction, at the acquiror\u2019s option, and to the extent permitted by the acquiror\u2019s underlying indebtedness, the FLSO Facilities Documentation shall be amended to provide that the covenants, events of default, security and guarantees thereunder shall align with the covenants, events of default, security and guarantees applicable under the acquiror\u2019s most recently issued tranche of indebtedness (provided such indebtedness is rated BB-/Ba3 or better).",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Voting : No worse than the Existing CABO Credit Agreement and to (i) include customary \u201cSerta\u201d protection with an exception if offered to all applicable Lenders on a pro rata basis on the same terms (other than with respect to arrangement fees, administrative fees, backstop fees, counsel fees or other similar or related fees) and (ii) require that any amendment to, or waiver of, any provision requiring pro rata sharing and the waterfall provisions shall be subject to an affected Lender vote.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Remove substantially all provisions, including, but not limited to, representations and warranties, affirmative covenants, negative covenants, events of default and any related definitions, to the extent such provisions may be removed with Required Lender consent (but for the avoidance of doubt, not any other provision that requires the consent of any Lender other than the Required Lenders); 3.",
+     "tags": [
+      "group",
+      "distress"
+     ]
+    },
+    {
+     "s": "Waive any Defaults or Events of Default that may have occurred on or prior to the date of effectiveness of the Amendment that may be waived with Required Lender consent; 4.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Permit the FLFO Facilities, FLSO Term Loan Facility, the New Money Financing and the Intercompany Loan, and any other Indebtedness of MBI or Cable One and their respective subsidiaries and direct the Administrative Agent and Collateral Agent to enter into any Priority Agreement in order to subordinate, in payment and/or lien priority, the Secured Obligations (as defined in the MBI Credit Agreement) of Non-Participating Lenders to any or all of the foregoing; 6.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "MOIC: The Intercompany Loan may be subject to a multiple on invested capital of up to 2.5x (the \u201c MOIC \u201d) on the aggregate principal amount of the Intercompany Loan provided on the MBI Exchange Date, which MOIC, if applicable, shall be due and payable upon any payment or prepayment of the Intercompany Loan (including at maturity, upon the acceleration thereof, and in bankruptcy).",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Events of Default : Consistent with, and in any event, no worse than the MBI Credit Agreement as in effect on the date hereof.",
+     "tags": [
+      "distress"
+     ]
+    }
+   ]
+  }
+ ]
+}

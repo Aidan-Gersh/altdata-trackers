@@ -1,0 +1,157 @@
+{
+ "events": [
+  {
+   "date": "2026-11-30",
+   "what": "Deregistered with the SEC (Form 15)",
+   "weight": 2,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1096056/000207709626000369/ea0313423-1512g_luxfer.htm"
+  },
+  {
+   "date": "2026-11-19",
+   "what": "Stock delisted from the exchange (Form 25)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1096056/000087666126000936/xslF25X02/primary_doc.xml"
+  },
+  {
+   "date": "2026-11-19",
+   "what": "Material contract terminated (8-K item 1.02)",
+   "weight": 2,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1096056/000207709626000316/ea0312801-8k_luxfer.htm"
+  },
+  {
+   "date": "2026-11-19",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1096056/000207709626000316/ea0312801-8k_luxfer.htm"
+  },
+  {
+   "date": "2026-11-19",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1096056/000207709626000316/ea0312801-8k_luxfer.htm"
+  },
+  {
+   "date": "2026-05-07",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1096056/000143774926015341/lxfr20260505_8k.htm"
+  },
+  {
+   "date": "2025-08-14",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1096056/000109605625000058/lxfr-20250813.htm"
+  },
+  {
+   "date": "2025-06-09",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1096056/000109605625000034/lxfr-20250605.htm"
+  }
+ ],
+ "profile": {
+  "name": "LUXFER HOLDINGS PLC",
+  "sic": "Industrial Inorganic Chemicals",
+  "tickers": [],
+  "exchanges": [],
+  "state": "X0",
+  "fiscal_year_end": "1231"
+ },
+ "periodic": {
+  "form": "10-Q",
+  "filed": "2026-10-28",
+  "accession": "0001437749-26-033797",
+  "doc": "lxfr20261001_10q.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1096056/000143774926033797/lxfr20261001_10q.htm",
+  "period": "2026-09-27"
+ },
+ "totals": {
+  "revenue": 380700000,
+  "revenue_end": "2026-09-27",
+  "op_income": 21200000,
+  "op_income_end": "2026-09-27",
+  "da": 9900000,
+  "da_end": "2025-12-31",
+  "interest": 6400000,
+  "interest_end": "2024-03-31",
+  "cfo": 30000000,
+  "cfo_end": "2026-09-27",
+  "capex": 11100000,
+  "capex_end": "2026-09-27",
+  "net_income": 5900000,
+  "net_income_end": "2026-09-27",
+  "impair_all": -200000,
+  "impair_all_end": "2026-09-27",
+  "impair_gw": 1300000,
+  "impair_gw_end": "2019-12-31",
+  "cash": 19900000,
+  "cash_end": "2026-09-27",
+  "debt": 57700000,
+  "debt_end": "2026-09-27",
+  "debt_nc": 57700000,
+  "debt_nc_end": "2026-09-27",
+  "debt_c": 0,
+  "debt_c_end": "2026-09-27",
+  "liabilities": 161400000,
+  "liabilities_end": "2026-09-27",
+  "assets": 383300000,
+  "assets_end": "2026-09-27",
+  "equity": 221900000,
+  "equity_end": "2026-09-27",
+  "shares": 26759711,
+  "impairments": 1300000,
+  "ebitda": 32400000,
+  "fcf": 18900000
+ },
+ "tranches": [
+  {
+   "tranche": "Revolving credit facility",
+   "member": "",
+   "amount": 58700000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Revolver / ABL",
+   "rank": 1
+  },
+  {
+   "tranche": "4.94 % Loan Notes paid 2026",
+   "member": "",
+   "amount": 25000000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "rate": 4.94,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  }
+ ],
+ "bs_date": "2026-09-27",
+ "diag": {
+  "DebtCurrent | (no axis)": 2,
+  "LongTermDebtNoncurrent | (no axis)": 2,
+  "RepaymentsOfNotesPayable | (no axis)": 2,
+  "ProceedsFromShortTermDebtMaturingInMoreThanThreeMonths | (no axis)": 2,
+  "RepaymentsOfShortTermDebtMaturingInMoreThanThreeMonths | (no axis)": 2,
+  "ProceedsFromRepaymentsOfShortTermDebtMaturingInThreeMonthsOrLess | (no axis)": 2,
+  "PaymentsForProceedsFromDebtIssuanceCosts | (no axis)": 2,
+  "DebtWeightedAverageInterestRate | CreditFacilityAxis + DebtInstrumentAxis": 2,
+  "DebtInstrumentCarryingAmount | CreditFacilityAxis + DebtInstrumentAxis": 2,
+  "LineOfCreditFacilityRemainingBorrowingCapacity | CreditFacilityAxis + DebtInstrumentAxis": 2,
+  "DebtInstrumentInterestRateStatedPercentage | DebtInstrumentAxis": 1,
+  "LineOfCreditFacilityAccordionFeatureUncommittedFacilities | DebtInstrumentAxis": 1,
+  "DebtInstrumentFaceAmount | DebtInstrumentAxis": 1,
+  "RepaymentsOfDebt | DebtInstrumentAxis": 1,
+  "LineOfCreditFacilityMaximumBorrowingCapacity | CreditFacilityAxis + DebtInstrumentAxis": 1,
+  "LineOfCreditFacilityAccordionFeatureUncommittedFacilities | CreditFacilityAxis + DebtInstrumentAxis": 1,
+  "ProceedsFromIssuanceOfDebt | CreditFacilityAxis + DebtInstrumentAxis": 1
+ },
+ "captable_source": "debt table in the filing (HTML)",
+ "parser": 5
+}
