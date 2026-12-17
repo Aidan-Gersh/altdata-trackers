@@ -284,13 +284,17 @@ def esc(s):
     return str(s or "").replace("|", "/").replace("\n", " ")
 
 
-def write_latest(new, hist, names, moves, bt, window, n_found):
+def write_latest(new, hist, names, moves, bt, window, n_found, blocked=0):
     L = [f"# Conference vs earnings call tone, run {RUN_DATE}", "",
          "_What management said on stage at investor conferences (mid-quarter, filed with the SEC under Reg FD) compared "
          "with its last earnings call or earnings release. Guide: CONFERENCES.md. Full quotes per company: "
          "data/conferences/companies/._", "",
          f"Window: {window}. {n_found} conference filings found on EDGAR; {len(new)} had something to say "
          "(the rest were schedule notices or small companies).", ""]
+    if blocked:
+        L += [f"**Warning: the SEC refused {blocked} of {n_found} downloads (HTTP 403).** The SEC blocks requests that "
+              "don't carry a contact email. Fix: add the repo secret ALTDATA_CONTACT (Settings > Secrets and variables > "
+              "Actions), then re-run. Until then this report is empty for that reason, not because nobody spoke.", ""]
 
     def table(df, title, n):
         if df.empty:
@@ -410,7 +414,7 @@ def main():
     log("after size floor", "OK", f"{len(docs)} exhibits, {docs.ticker.nunique() if len(docs) else 0} companies (${floor:.0f}M+)")
 
     base = Baselines(set(docs.ticker) if len(docs) else set(), args.file)
-    new_rows, t0 = [], time.time()
+    new_rows, t0, blocked = [], time.time(), 0
     for i, row in enumerate(docs.itertuples()):
         try:
             out, r = score_doc(row, base)
@@ -418,6 +422,7 @@ def main():
                 new_rows.append(out)
                 write_company(out, r)
         except Exception as e:  # noqa: BLE001
+            blocked += "403" in str(e)
             log(f"doc {row.ticker} {row.file}", "FAILED", f"{e} {traceback.format_exc()[-200:]}")
         if i % 25 == 0:
             print(f"  {i + 1}/{len(docs)} documents ({time.time() - t0:.0f}s)", flush=True)
@@ -437,7 +442,8 @@ def main():
     moves = calls_watch.moves_since({r.ticker: r.filed for r in show.itertuples()}) if len(show) else {}
     bt = backtest(hist) if len(hist) else None
     write_latest(recent if len(recent) else pd.DataFrame(columns=new.columns if len(new) else []),
-                 hist if len(hist) else pd.DataFrame(columns=["ticker", "filed"]), names, moves, bt, window, len(docs))
+                 hist if len(hist) else pd.DataFrame(columns=["ticker", "filed"]), names, moves, bt, window, len(docs),
+                 blocked)
     pd.DataFrame(LOG).to_csv(os.path.join(OUT, "run_log.csv"), mode="a", index=False,
                              header=not os.path.exists(os.path.join(OUT, "run_log.csv")))
 
