@@ -232,6 +232,18 @@ STOP_TERMS = {
 }
 
 
+STOP_WORDS = set("""january february march april may june july august september october november december
+monday tuesday wednesday thursday friday saturday sunday mon tue tues wed thu thurs fri sat sun
+english spanish french german italian portuguese japanese korean mandarin chinese hindi arabic dutch
+zone tier level grade class series phase step section part hybrid remote onsite require requires required
+requirements within ideally bring friendly perks career benefits english tls http html sql
+clickup jira confluence asana slack zoom notion figma okta snowflake databricks onelake looker
+netsuite oracle sap workday servicenow salesforce hubspot marketo zendesk gong outreach tableau
+newrelic datadog splunk grafana prometheus kubernetes terraform ansible saltstack puppet chef
+macbooks macbook iphone android linkedin youtube instagram tiktok discoverorg zoominfo haloit
+covey librechat opencode copilot chatgpt claude gemini glean openai""".split())
+
+
 def find_terms(text):
     found = set()
     for rx in TERM_RX:
@@ -282,7 +294,7 @@ def analyse(jobs, themes, exec_rx, watch):
     out = {"themes": Counter(), "examples": {}, "watch": Counter(), "watch_ex": {}, "terms": Counter(),
            "term_ex": {}, "exec": [], "pay": []}
     for j in jobs:
-        if exec_rx.search(j["title"]):
+        if exec_rx.search(j["title"]) and not EXEC_EXCLUDE.search(j["title"]):
             out["exec"].append(j)
         old = j.pop("_old", None)
         if old and not j.get("text"):          # Workday posting read in an earlier week: reuse its tags
@@ -323,6 +335,7 @@ def analyse(jobs, themes, exec_rx, watch):
 
 _SEC_MAP = None
 SEC_ERRORS: Counter = Counter()
+EXEC_EXCLUDE = re.compile(r"$^")
 
 
 def sec_text(ticker, cache: dict):
@@ -409,7 +422,9 @@ def main():
         (OUT / sub).mkdir(parents=True, exist_ok=True)
     boards = {r["ticker"]: r for r in read_csv(OUT / "boards.csv")}
     themes = compile_themes(cfg)
-    exec_rx = re.compile("|".join(cfg.get("exec_titles", [])), re.I)
+    exec_rx = re.compile("|".join(f"(?:{p})" for p in cfg.get("exec_titles", [])), re.I)
+    global EXEC_EXCLUDE
+    EXEC_EXCLUDE = re.compile(cfg.get("exec_exclude") or r"$^", re.I)
     watch_cfg = cfg.get("watch_terms") or {}
 
     results, failed = {}, {}
@@ -439,7 +454,20 @@ def main():
     for tk, r in results.items():
         for t in r["a"]["terms"]:
             term_cos[t.lower()] += 1
-    generic = {t for t, n in term_cos.items() if n >= 4}
+    generic = {t for t, n in term_cos.items() if n >= 2}      # a name used at 2+ companies is a tool, not a product
+    # a word that is often written in lower case ("zone", "require", "perks") is ordinary English, not a name
+    lower = Counter()
+    for r in results.values():
+        for j in r["jobs"]:
+            lower.update(w for w in re.findall(r"\b[a-z]{3,}\b", j.get("text") or ""))
+
+    def is_name(t, c, n_jobs):
+        first = re.split(r"[ -]", t)[0]
+        if first.lower() in STOP_WORDS or lower[first.lower()] >= 5:
+            return False
+        if n_jobs >= 20 and c >= 0.25 * n_jobs:              # in a quarter of all ads = benefits/footer text
+            return False
+        return True
 
     # ---- theme shares + "normal" levels
     hist = read_csv(OUT / "themes_history.csv")
@@ -478,7 +506,8 @@ def main():
     for tk, r in results.items():
         seen = load_json(OUT / "terms" / f"{tk}.json", {})
         first_run = not seen
-        cands = [(t, c) for t, c in r["a"]["terms"].most_common() if t.lower() not in generic]
+        cands = [(t, c) for t, c in r["a"]["terms"].most_common()
+                 if t.lower() not in generic and is_name(t, c, len(r["jobs"]))]
         for t, c in cands:
             if t not in seen:
                 seen[t] = TODAY

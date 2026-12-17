@@ -109,7 +109,7 @@ watch_terms:
 themes:
   restructuring:
     label: Restructuring / cost cutting
-    phrases: ['restructuring', 'turnaround', 'transformation office', 'cost[- ]reduction program',
+    phrases: ['restructuring', 'business turnaround', 'turnaround (?:plan|strategy|program|team|office)', 'transformation office', 'cost[- ]reduction program',
               'cost optimi[sz]ation', 'zero[- ]based budget', 'right[- ]?siz', '13[- ]week cash',
               'liquidity forecast', 'lender reporting', 'bank(?:ing)? covenant', 'covenant compliance']
   collections:
@@ -120,7 +120,7 @@ themes:
               'hardship program', 'credit loss', 'fraud losses']
   quality:
     label: Quality / FDA remediation
-    phrases: ['remediation', '\bCAPA\b', '\b483\b', 'warning letter', 'consent decree', '\brecalls?\b',
+    phrases: ['(?:quality|FDA|regulatory|compliance|CAPA|483) remediation', 'remediation of (?:FDA|483|inspection|audit) (?:observations|findings)', '\bCAPA\b', '\b483\b', 'warning letter', 'consent decree', '\brecalls?\b',
               'field (?:safety )?action', 'complaint (?:handling|investigation)', 'post[- ]market surveillance',
               'medical device report', '\bMDR\b', 'nonconformanc']
   controls:
@@ -149,7 +149,7 @@ themes:
   capacity:
     label: New plant / capacity build
     phrases: ['new (?:manufacturing )?facility', 'greenfield (?:site|plant|facility|project)', 'plant start[- ]up', 'capacity expansion',
-              'manufacturing scale[- ]up', 'tech(?:nology)? transfer', 'commissioning', 'new production line',
+              'manufacturing scale[- ]up', 'tech(?:nology)? transfer', '(?<!de)commissioning (?:of )?(?:the |a |new )?(?:plant|facility|line|site|equipment)', 'new production line',
               'new distribution center']
   expansion:
     label: New country / market entry
@@ -174,11 +174,10 @@ themes:
     phrases: ['generative AI', '\bGenAI\b', '\bLLMs?\b', 'large language model', 'AI agents?', 'agentic']
 
 # Job titles that mean a top or finance-chain seat is open (an exit tell; pairs with data/exits/).
-exec_titles: ['chief financial officer', '\bCFO\b', 'chief accounting officer', '\bcontroller\b',
-              '\btreasurer\b', 'general counsel', 'chief legal', 'chief compliance', 'internal audit',
-              'head of investor relations', 'investor relations', 'chief executive', 'chief operating officer',
-              'chief revenue officer', 'chief commercial officer', 'chief medical officer', 'chief scientific',
-              'head of quality', 'vp,? quality', 'chief people', 'interim']
+exec_titles: ['^(?:(?:senior |svp|evp|vp|vice president|interim|acting)[ ,&]*)*(?:chief financial officer|CFO\b|chief accounting officer|(?:corporate |global )?controller\b|treasurer\b|general counsel\b|chief legal officer|chief compliance officer|chief audit executive|head of internal audit|investor relations|chief executive officer|CEO\b|chief operating officer|chief revenue officer|chief commercial officer|chief medical officer|chief scientific officer|head of quality|quality\b)',
+              '\binterim\b', '^CFO of ']
+# Titles that look like a top seat but aren't (interns, deputies, staff to the CFO, auditors).
+exec_exclude: '\b(?:intern|internship|associate|assistant|deputy|analyst|specialist|auditor|coordinator|engineer|technician|inspector|chief of staff|office of)\b'
 
 # A "theme spike" needs at least this many postings AND this share of the company's postings
 # above normal (normal = its own past weeks once there are 3+; before that, the typical company).
