@@ -687,6 +687,117 @@ trackers:
         means: A price change on a pricing or coverage page is the most direct read on pricing power you get.
         check: Open the saved copy and diff it with last week's.
 
+  jobs_teardown:
+    about: >-
+      Job ads are the one place companies describe their plans in detail before they tell investors:
+      to hire, they must say what the person will DO. A wave of "collections" or "loss mitigation"
+      roles is a lender bracing for credit losses; "CAPA" and "warning letter" mean an FDA problem
+      being fixed; "S/4HANA cutover" means an ERP go-live (a classic cause of missed quarters);
+      "transition services agreement" means a spin-off or sale is being prepared; a product name
+      with a version number that the 10-K doesn't mention is often an unannounced launch. Postings
+      are cheap to put up and pull down, so one week is a lead and 3+ weeks is a signal.
+    signals:
+      - title: Collections / credit-loss hiring spike
+        match: {column: theme, contains: Collections, section: Theme spikes}
+        priority: 1
+        why: >-
+          (1) delinquencies are rising and the lender is staffing up to work bad loans (most common
+          for consumer lenders and BNPL); (2) loan growth: more loans need more servicing even at flat
+          loss rates; (3) bringing outsourced collections in-house (a cost move, not a credit one).
+        means: >-
+          Short lead for lenders and fintechs: hiring leads reported charge-offs by roughly 1-2
+          quarters. For a restructuring lens, it is an early stress read on that borrower base.
+        check: Compare with loan growth in the last 10-Q and the monthly master-trust (ABS) delinquency data if it has one.
+      - title: Restructuring / cost-cutting hiring
+        match: {column: theme, contains: Restructuring, section: Theme spikes}
+        priority: 1
+        why: >-
+          (1) a cost program already planned but not yet announced; (2) a turnaround team after a
+          miss; (3) lender reporting / 13-week cash flow roles = liquidity is tight (restructuring tell).
+        means: Mixed for a short (cost cuts can lift margins); a clear lead for restructuring if the ads mention liquidity, covenants or lenders.
+        check: Read the example sentence; liquidity/lender words matter more than generic "transformation".
+      - title: Quality / FDA remediation hiring
+        match: {column: theme, contains: Quality, section: Theme spikes}
+        priority: 1
+        why: >-
+          (1) an FDA inspection (Form 483) or warning letter being fixed; (2) a recall clean-up;
+          (3) normal growth of a quality team at a scaling device maker.
+        means: 'Short lead for medtech: remediation costs margin, slows launches and sometimes halts shipments.'
+        check: Search FDA warning letters and data/device_complaints/ for the company; look for "483" or "warning letter" in the example.
+      - title: Accounting-control fix hiring
+        match: {column: theme, contains: Accounting controls, section: Theme spikes}
+        priority: 1
+        why: (1) a material weakness being remediated; (2) a restatement in progress; (3) a newly public company building SOX controls.
+        means: Short lead and a red flag; pairs with data/redflags/ and data/exits/ (CFO and auditor changes).
+        check: Search the last 10-K/10-Q for "material weakness" and check data/exits/ for a CFO or auditor change.
+      - title: ERP / systems cutover hiring
+        match: {column: theme, contains: ERP, section: Theme spikes}
+        why: (1) a planned ERP go-live (SAP S/4HANA, Oracle); (2) post-acquisition systems merger.
+        means: ERP go-lives often break order taking and shipping for a quarter (Hershey 1999, Nike 2001, many since). A short catalyst if the go-live lands in a big season.
+        check: Find the go-live date in the ads or on LinkedIn; compare with the company's peak quarter.
+      - title: Spin-off / separation prep
+        match: {column: theme, contains: Separation, section: Theme spikes}
+        priority: 1
+        why: (1) a spin-off or carve-out sale being prepared (TSA, stand-alone, Form 10 roles); (2) finishing a past divestiture.
+        means: 'Long lead: spin-offs tend to unlock value, and hiring for one often comes before the announcement.'
+        check: Search 8-Ks and news for "strategic review" or "separation"; check data/events/ for spin-off filings.
+      - title: M&A integration hiring
+        match: {column: theme, contains: M&A integration, section: Theme spikes}
+        why: (1) integrating a closed deal; (2) preparing for a deal not yet closed or announced.
+        means: Integration problems are a common miss driver; a deal not yet announced is a catalyst.
+        check: Does the ad name the acquired business? If not and no deal is public, it is a lead.
+      - title: Launch hiring
+        match: {column: theme, contains: New product launch, section: Theme spikes}
+        why: (1) a launch coming in the next 6-12 months; (2) a relaunch after a failed one.
+        means: Long lead if the product is not in consensus; check against what management has guided.
+        check: Look for the product name in the "names the filings don't mention" table.
+      - title: New plant / capacity hiring
+        match: {column: theme, contains: capacity, section: Theme spikes}
+        why: (1) demand above capacity; (2) a planned plant whose start-up costs hit margins first.
+        means: Start-up costs depress margins for 2-4 quarters; demand-led builds are bullish long-term.
+        check: data/permits/ and data/power/ for the same site.
+      - title: Wind-down hiring
+        match: {column: theme, contains: Wind-down, section: Theme spikes}
+        priority: 2
+        why: (1) exiting a product or market; (2) store or site closures.
+        means: Restructuring/short lead; exits usually come with charges.
+        check: data/warn/ for layoff notices at the same sites.
+      - title: Investigation / regulator hiring
+        match: {column: theme, contains: Investigations, section: Theme spikes}
+        priority: 2
+        why: (1) a live government investigation; (2) a consent order being complied with; (3) normal compliance build-out at a bank or fintech.
+        means: Short lead if not disclosed; check the 10-K legal note.
+        check: data/lawsuits/ and the 10-K "Legal proceedings" note.
+      - title: Product name not in SEC filings
+        match: {column: name, regex: '\w', section: "SEC filings don't mention"}
+        priority: 3
+        why: >-
+          (1) an internal tool or system name (most common, ignore); (2) an ordinary brand too small
+          for the 10-K; (3) an unannounced product, model, market or partner (the lead).
+        means: Only (3) matters. An unannounced product that changes revenue mix is a long catalyst; a quiet replacement of a flagship can be a short.
+        check: Search the name with the company name in news and the USPTO (data/trademarks_domains/).
+      - title: CFO / controller / GC seat open
+        match: {column: seat, regex: 'chief financial|\bCFO\b|chief accounting|controller|treasurer|general counsel|interim', section: Open top seats}
+        priority: 2
+        why: >-
+          (1) normal turnover or growth (a divisional controller is routine); (2) a planned exit not
+          yet announced; (3) someone left in a hurry (an "interim" title is the tell).
+        means: Short lead only for top seats (CFO, CAO, GC) not yet announced; the backtest showed CFO exits matter most with other red flags.
+        check: Check the last 8-K item 5.02 and data/exits/. Group, divisional and plant controllers are noise.
+      - title: Big share of postings pulled
+        match: {column: pulled, regex: '\((?:[4-9]\d|100)%\)', section: Pulled postings}
+        priority: 1
+        why: (1) a hiring freeze (cost pressure, weak demand); (2) a project cancelled (all roles in one theme pulled); (3) roles filled or the board re-posted (check if similar titles reappeared as new).
+        means: A freeze before an earnings report is a short lead; a cancelled launch is a negative catalyst.
+        check: Compare with new postings (re-posting shows up as many new); read which themes were pulled.
+      - title: Your watch word in job ads
+        match: {line: '^"(?P<w>[^"]+)" in '}
+        priority: 4
+        why: The posting describes work on that product, market or problem.
+        means: What they hire for on your thesis variable tells you what management is actually working on.
+        check: Track the count weekly in data/jobs_teardown/ (watch words line).
+    quiet: No theme spikes, unfiled product names, top-seat postings or mass pulls this week.
+
   retail_prices:
     about: >-
       A brand's own store is where it sets the price it WANTS to charge. List price increases show

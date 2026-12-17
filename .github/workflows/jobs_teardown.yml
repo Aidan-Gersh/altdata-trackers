@@ -1,0 +1,63 @@
+# Weekly job posting teardown: what ~120 companies are hiring people to DO (full posting text).
+# Free on GitHub's computers, no Claude credits, feeds the Monday digest email.
+# You never need to edit this file; to change WHAT it tracks, edit jobs_teardown.yaml.
+name: Job posting teardown
+
+on:
+  schedule:
+    - cron: "15 12 * * 1"    # every Monday 12:15 UTC = 7:15 AM Michigan time (before the 14:00 digest)
+  workflow_dispatch:          # "Run workflow" button on the Actions tab
+  push:                       # test run when Claude changes this tool on a claude/ branch
+    branches: ["claude/**"]
+    paths:
+      - "jobs_teardown.py"
+      - "jobs_teardown.yaml"
+      - "JOBS_TEARDOWN.md"
+      - ".github/workflows/jobs_teardown.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: jobs_teardown-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  track:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Run the tracker
+        env:
+          ALTDATA_CONTACT: ${{ secrets.ALTDATA_CONTACT }}
+        run: python jobs_teardown.py
+
+      - name: Keep a copy of the report on the run page
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: jobs_teardown-report
+          path: data/jobs_teardown/
+
+      - name: Save the new data into the repo
+        if: always()
+        run: |
+          git config user.name "altdata-watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/jobs_teardown || true
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "Job teardown $(date -u +%Y-%m-%d)"
+            git pull --rebase
+            git push
+          fi
