@@ -1,0 +1,55 @@
+ticker,site,timestamp,note
+207940.KS,indeed,20260505004357,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+ABNB,glassdoor,20190514233221,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+ABNB,glassdoor,20190702064842,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+ABNB,glassdoor,20200507150145,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+ABNB,glassdoor,20200901061720,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+ABNB,glassdoor,20210121201516,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+ABNB,glassdoor,20210508052943,
+ABNB,glassdoor,20210818203200,
+ABNB,glassdoor,20211102000746,
+ABNB,glassdoor,20220308102516,
+ABNB,glassdoor,20220607125814,
+ABNB,glassdoor,20220930001705,
+ABNB,glassdoor,20221122034811,
+ABNB,glassdoor,20230309053945,
+ABNB,glassdoor,20230924181721,
+ABNB,glassdoor,20240118161413,
+ABNB,glassdoor,20240407015630,
+ABNB,glassdoor,20250324152754,
+ABNB,glassdoor,20250514172824,
+ABNB,glassdoor,20250808130421,
+ABNB,glassdoor,20251208065958,
+ABNB,glassdoor,20260324154420,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+ABNB,glassdoor,20260601221349,no rating on page
+ABNB,glassdoor,20261121122545,no rating on page
+BOOT,glassdoor,20260221031657,no rating on page
+BOOT,glassdoor,20260603014234,no rating on page
+BOOT,indeed,20200920133950,"HTTPSConnectionPool(host='web.archive.org', port=443): Read timed out. (read tim"
+BOOT,indeed,20211207204958,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+BOOT,indeed,20220902151348,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+BOOT,indeed,20221213105457,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+BOOT,indeed,20230915205357,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+BOOT,indeed,20231210073451,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+BOOT,indeed,20240204092738,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+BOOT,indeed,20240601011250,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+BOOT,indeed,20250824054329,no rating on page
+CPRT,glassdoor,20250328110106,
+CPRT,glassdoor,20250531202328,
+CPRT,glassdoor,20250920053018,
+CPRT,glassdoor,20260225193532,no rating on page
+CPRT,glassdoor,20260602193250,no rating on page
+CPRT,glassdoor,20260822220629,no rating on page
+CPRT,glassdoor,20261002214825,no rating on page
+DRVN,indeed,20220326030920,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+DRVN,indeed,20220718181432,no rating on page
+DRVN,indeed,20230615235025,no rating on page
+DRVN,indeed,20230909004454,no rating on page
+DRVN,indeed,20231103224127,no rating on page
+DRVN,indeed,20240204092640,no rating on page
+ONON,glassdoor,20211118053347,
+ONON,glassdoor,20220608084007,
+ONON,glassdoor,20220813120854,
+ONON,glassdoor,20221010100448,
+ONON,glassdoor,20230225213542,
+ONON,glassdoor,20231206012559,
