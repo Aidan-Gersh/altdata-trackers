@@ -1,0 +1,41 @@
+ticker,site,timestamp,note
+207940.KS,indeed,20260505004357,no rating on page
+CPRT,glassdoor,20250328110106,
+CPRT,glassdoor,20250531202328,
+CPRT,glassdoor,20250920053018,
+CPRT,glassdoor,20260225193532,no rating on page
+CPRT,glassdoor,20260602193250,no rating on page
+CPRT,glassdoor,20260822220629,no rating on page
+CPRT,glassdoor,20261002214825,no rating on page
+DRVN,indeed,20220326030920,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+DRVN,indeed,20220718181432,no rating on page
+DRVN,indeed,20230615235025,no rating on page
+DRVN,indeed,20230909004454,no rating on page
+DRVN,indeed,20231103224127,no rating on page
+DRVN,indeed,20240204092640,no rating on page
+SBUX,glassdoor,20190514232604,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+SBUX,glassdoor,20190725025557,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+SBUX,glassdoor,20200928155025,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+SBUX,glassdoor,20201017054106,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+SBUX,glassdoor,20210304170930,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+SBUX,glassdoor,20210929034513,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+SBUX,glassdoor,20211110010128,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+SBUX,glassdoor,20220309031530,
+SBUX,glassdoor,20220609123103,
+SBUX,glassdoor,20220924051330,
+SBUX,glassdoor,20221112000938,
+SBUX,glassdoor,20230221064315,
+SBUX,glassdoor,20230601121935,
+SBUX,glassdoor,20230927062931,
+SBUX,glassdoor,20231008234259,
+SBUX,glassdoor,20240407013309,
+SBUX,glassdoor,20240813065814,
+SBUX,glassdoor,20241007154500,
+SBUX,glassdoor,20250330231129,
+SBUX,glassdoor,20250630114544,
+SBUX,glassdoor,20250909041027,
+SBUX,glassdoor,20251003025110,
+SBUX,glassdoor,20260227085654,no rating on page
+SBUX,glassdoor,20260524105822,no rating on page
+SBUX,glassdoor,20260829053434,no rating on page
+SBUX,glassdoor,20261116225847,no rating on page
