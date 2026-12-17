@@ -14,41 +14,31 @@
 #           TICKER: [word1, word2]        (try several spellings)
 #           TICKER: {workday: <careers page URL>}
 # A name that doesn't load is listed at the bottom of the report; fix or delete it here.
+# Removed Dec 17 (no public Greenhouse/Lever/Ashby board found): ALHC, ASTS, BBNX, BIRD, BLSH, BMBL, BRCC, BROS, CAVA, CELH, CFLT, DLO, DOCN, ETOR, ETSY, FIGS, FRSH, GRND, JOBY, KLAR, LC, LUNR, MQ, OPEN, OTLY, PRVA, QS, RELY, RIVN, ROOT, SPOT, TDOC, TEM, U, WRBY, CHWY.
+# Workday sites (PODD, TNDM, DXCM) answer 429 to GitHub's computers; they are tried and reported.
 companies:
   # --- your names' rivals
   TNDM: {workday: https://tandemdiabetes.wd5.myworkdayjobs.com/External}
   DXCM: {workday: https://dexcom.wd1.myworkdayjobs.com/Dexcom}
-  BBNX: [betabionics, beta-bionics]
-  CELH: [celsius, celsiusholdings]
   ZVIA: zevia
-  OTLY: oatly
   VITL: vitalfarms
-  BRCC: [blackriflecoffee, brcc]
-  BROS: [dutchbros, dutchbroscoffee]
   # --- consumer credit + fintech (collections / credit-risk hiring = credit stress tell)
   AFRM: affirm
   SOFI: sofi
   UPST: upstart
-  LC: lendingclub
   HOOD: robinhood
   COIN: coinbase
   TOST: toast
-  MQ: marqeta
   PAYO: payoneer
-  RELY: remitly
-  DLO: dlocal
   CHYM: chime
   CRCL: [circle, circleinternetgroup]
   NU: nubank
-  KLAR: klarna
   SEZL: sezzle
   DAVE: dave
   PGY: pagaya
   OPRT: oportun
   ENVA: enova
   GEMI: gemini
-  BLSH: bullish
-  ETOR: etoro
   # --- consumer + internet
   ABNB: airbnb
   DASH: [doordashusa, doordash]
@@ -58,24 +48,14 @@ companies:
   CART: instacart
   DUOL: duolingo
   PTON: peloton
-  ETSY: etsy
-  WRBY: warbyparker
-  BIRD: allbirds
-  FIGS: [figs, wearfigs]
   SG: sweetgreen
-  CAVA: cava
   HIMS: [hims, himshers, hims-and-hers]
-  BMBL: bumble
-  GRND: grindr
   KIND: nextdoor
   OSCR: [oscar, oscarhealth]
   LMND: lemonade
-  ROOT: [root, rootinsurance]
-  OPEN: opendoor
   CVNA: carvana
   LIF: life360
   FUBO: [fubo, fubotv]
-  CHWY: {workday: https://chewy.wd5.myworkdayjobs.com/ChewyCareers}
   # --- software + AI infrastructure
   DDOG: datadog
   MDB: mongodb
@@ -94,36 +74,22 @@ companies:
   ASAN: asana
   PD: pagerduty
   AMPL: amplitude
-  CFLT: confluent
   DOCS: doximity
-  U: [unity, unity3d]
   CRWV: coreweave
   NBIS: nebius
   PLTR: palantir
-  SPOT: spotify
   SNOW: snowflake
   S: sentinellabs
   PATH: uipath
-  DOCN: digitalocean
-  FRSH: freshworks
   SPT: sproutsocial
   APP: applovin
   # --- space, EV, hardware
   RKLB: rocketlab
-  JOBY: [jobyaviation, joby]
   ACHR: [archer56, archer]
-  QS: quantumscape
-  RIVN: rivian
-  LUNR: intuitivemachines
-  ASTS: ast-science
   # --- healthcare
   HNGE: [hingehealth, hinge-health]
   OMDA: [omadahealth, omada]
-  TDOC: teladoc
-  ALHC: alignmenthealth
   CLOV: [cloverhealth, clover]
-  PRVA: privia
-  TEM: tempus
   RXRX: recursionpharmaceuticals
 
 # ---------------------------------------------------------------- WATCH WORDS for your names
@@ -164,7 +130,7 @@ themes:
   erp:
     label: ERP / systems cutover
     phrases: ['S/4 ?HANA', 'ERP (?:implementation|migration|transformation|go[- ]live|cutover)',
-              'Oracle (?:Fusion|Cloud) (?:implementation|migration)', 'system conversion', 'go[- ]live',
+              'Oracle (?:Fusion|Cloud) (?:implementation|migration)', 'system conversion', 'ERP go[- ]live',
               'hypercare']
   integration:
     label: M&A integration
@@ -178,12 +144,12 @@ themes:
   launch:
     label: New product launch
     phrases: ['pre[- ]launch', 'launch readiness', 'commercial launch', 'upcoming launch',
-              'new product introduction', '\bNPI\b', 'next[- ]generation (?:platform|product|device)',
+              'new product introduction', '\bNPI\b',
               'first[- ]of[- ]its[- ]kind', 'unreleased', 'stealth', 'code[- ]?name']
   capacity:
     label: New plant / capacity build
-    phrases: ['new (?:manufacturing )?facility', 'greenfield', 'plant start[- ]up', 'capacity expansion',
-              'scale[- ]up', 'tech(?:nology)? transfer', 'commissioning', 'new production line',
+    phrases: ['new (?:manufacturing )?facility', 'greenfield (?:site|plant|facility|project)', 'plant start[- ]up', 'capacity expansion',
+              'manufacturing scale[- ]up', 'tech(?:nology)? transfer', 'commissioning', 'new production line',
               'new distribution center']
   expansion:
     label: New country / market entry
@@ -193,10 +159,10 @@ themes:
   pricing:
     label: Pricing / revenue management
     phrases: ['pricing strategy', 'revenue management', 'price increases?', 'trade spend',
-              'promotional effectiveness', 'price realization', 'pricing analytics', 'monetization']
+              'promotional effectiveness', 'price realization', 'pricing analytics']
   legal:
     label: Investigations / regulators
-    phrases: ['investigations?', 'subpoena', '\bDOJ\b', 'SEC (?:inquiry|investigation|enforcement)',
+    phrases: ['(?:government|internal|regulatory|SEC|DOJ|FTC|CFPB) investigations?', 'subpoena', '\bDOJ\b', 'SEC (?:inquiry|investigation|enforcement)',
               'litigation hold', 'compliance monitor', 'regulatory (?:inquiry|exam findings)',
               'consent order', 'enforcement action']
   winddown:

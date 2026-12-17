@@ -256,8 +256,29 @@ def snippet(text, m, width=110):
     return ("..." if a else "") + s.replace("|", "/") + "..."
 
 
+SENT_SPLIT = re.compile(r"(?<=[.!?•])\s+")
+
+
+def strip_boilerplate(jobs):
+    """Removes sentences repeated across many of a company's postings ("About us", benefits,
+    equal-opportunity text), so a theme word in the boilerplate doesn't tag every posting."""
+    texts = [j for j in jobs if j.get("text")]
+    if len(texts) < 5:
+        return
+    cnt = Counter()
+    for j in texts:
+        cnt.update({s.strip() for s in SENT_SPLIT.split(j["text"]) if len(s.strip()) > 25})
+    limit = max(3, 0.3 * len(texts))
+    common = {s for s, c in cnt.items() if c >= limit}
+    if not common:
+        return
+    for j in texts:
+        j["text"] = " ".join(s for s in SENT_SPLIT.split(j["text"]) if s.strip() not in common)
+
+
 def analyse(jobs, themes, exec_rx, watch):
     """Tags each posting. Returns per-company summary."""
+    strip_boilerplate(jobs)
     out = {"themes": Counter(), "examples": {}, "watch": Counter(), "watch_ex": {}, "terms": Counter(),
            "term_ex": {}, "exec": [], "pay": []}
     for j in jobs:
@@ -301,6 +322,7 @@ def analyse(jobs, themes, exec_rx, watch):
 # ------------------------------------------------------------------ SEC: is the name in the filings?
 
 _SEC_MAP = None
+SEC_ERRORS: Counter = Counter()
 
 
 def sec_text(ticker, cache: dict):
@@ -308,7 +330,7 @@ def sec_text(ticker, cache: dict):
     global _SEC_MAP
     if ticker in cache:
         return cache[ticker]
-    h = {"User-Agent": f"altdata-watchers research {CONTACT}"}
+    h = {"User-Agent": f"altdata-trackers research {os.environ.get('ALTDATA_CONTACT') or 'research-bot admin@example.org'}"}
     try:
         if _SEC_MAP is None:
             d = requests.get("https://www.sec.gov/files/company_tickers.json", headers=h, timeout=40).json()
@@ -331,8 +353,9 @@ def sec_text(ticker, cache: dict):
             if len(got) >= 2 or (got and len(txt) >= 2):
                 break
         cache[ticker] = " ".join(txt) or None
-    except Exception:
+    except Exception as e:
         cache[ticker] = None
+        SEC_ERRORS[type(e).__name__ + ": " + str(e)[:80]] += 1
     return cache[ticker]
 
 
@@ -690,6 +713,10 @@ def write_report(cfg, themes, results, mine, failed, spikes, unfiled, newterms, 
     ok = len(results)
     L.append(f"{ok} companies read, {len(failed)} didn't load. "
              f"SEC filings compared for {sum(1 for v in sec_cache.values() if v)} companies.")
+    if SEC_ERRORS:
+        L.append("SEC problems: " + "; ".join(f"{k} (x{n})" for k, n in SEC_ERRORS.most_common(3))
+                 + ("" if os.environ.get("ALTDATA_CONTACT") else
+                    ". The ALTDATA_CONTACT secret (name + email the SEC asks for) is not set in this repo."))
     if failed:
         L.append("")
         L.append("Didn't load (fix the board word in jobs_teardown.yaml, or delete the line): " +
