@@ -1,0 +1,376 @@
+{
+"gh6504884": {
+"dept": "Finance ",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL",
+"pay": 60000.0,
+"terms": [],
+"themes": [],
+"title": "Capital Markets Analyst (Hybrid)",
+"url": "https://job-boards.greenhouse.io/enova/jobs/6504884"
+},
+"gh7032290": {
+"dept": "Sales",
+"first_seen": "2026-12-17",
+"loc": "New York, NY",
+"pay": 87500.0,
+"terms": [],
+"themes": [],
+"title": "ISO Account Manager (Hybrid)",
+"url": "https://job-boards.greenhouse.io/enova/jobs/7032290"
+},
+"gh7202969": {
+"dept": "Tech",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL",
+"pay": 114000.0,
+"terms": [
+"Engineer I",
+"Engineer II"
+],
+"themes": [],
+"title": "Senior Salesforce Engineer (Hybrid)",
+"url": "https://job-boards.greenhouse.io/enova/jobs/7202969"
+},
+"gh7234627": {
+"dept": "Operations",
+"first_seen": "2026-12-17",
+"loc": "Denver, CO",
+"pay": 54500.0,
+"terms": [],
+"themes": [],
+"title": "Bankruptcy Specialist (Hybrid)",
+"url": "https://job-boards.greenhouse.io/enova/jobs/7234627"
+},
+"gh7519855": {
+"dept": "Sales",
+"first_seen": "2026-12-17",
+"loc": "New York",
+"pay": 130000.0,
+"terms": [],
+"themes": [],
+"title": "Lending Account Executive - OnDeck (Hybrid)",
+"url": "https://job-boards.greenhouse.io/enova/jobs/7519855"
+},
+"gh7526855": {
+"dept": "Tech",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL",
+"pay": 100000.0,
+"terms": [
+"Engineer I",
+"Engineer II"
+],
+"themes": [],
+"title": "Senior Site Reliability Engineer - Incident Management/Resiliency (Hybrid)",
+"url": "https://job-boards.greenhouse.io/enova/jobs/7526855"
+},
+"gh8008775": {
+"dept": "Sales",
+"first_seen": "2026-12-17",
+"loc": "Denver, CO",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Sales Development Representative (Hybrid)",
+"url": "https://job-boards.greenhouse.io/enova/jobs/8008775"
+},
+"gh8013589": {
+"dept": "Sales",
+"first_seen": "2026-12-17",
+"loc": "Denver, CO",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "SDR - Sales Development Representative (Hybrid)",
+"url": "https://job-boards.greenhouse.io/enova/jobs/8013589"
+},
+"gh8221809": {
+"dept": "Operations",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL",
+"pay": 80000.0,
+"terms": [],
+"themes": [],
+"title": "Contact Center Department Manager - Loan Processing (Hybrid)",
+"url": "https://job-boards.greenhouse.io/enova/jobs/8221809"
+},
+"gh8256306": {
+"dept": "Strategy & Operations ",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL",
+"pay": 87500.0,
+"terms": [
+"CashNetUSA"
+],
+"themes": [],
+"title": "Business Compliance Associate - CashNet USA",
+"url": "https://job-boards.greenhouse.io/enova/jobs/8256306"
+},
+"gh8256308": {
+"dept": "Strategy & Operations ",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL",
+"pay": 87500.0,
+"terms": [
+"CashNetUSA"
+],
+"themes": [],
+"title": "Business Operations Associate - CashNet USA",
+"url": "https://job-boards.greenhouse.io/enova/jobs/8256308"
+},
+"gh8256446": {
+"dept": "Corporate Development ",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL ",
+"pay": 145000.0,
+"terms": [],
+"themes": [],
+"title": "Strategy Manager (Hybrid)",
+"url": "https://job-boards.greenhouse.io/enova/jobs/8256446"
+},
+"gh8268286": {
+"dept": "Marketing ",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL",
+"pay": 102500.0,
+"terms": [
+"CashNetUSA",
+"NetCredit",
+"OnDeck"
+],
+"themes": [],
+"title": " Creative Strategy Lead - Copy (Hybrid)",
+"url": "https://job-boards.greenhouse.io/enova/jobs/8268286"
+},
+"gh8289567": {
+"dept": "Operations",
+"first_seen": "2026-12-17",
+"loc": "Denver, CO",
+"pay": null,
+"terms": [],
+"themes": [
+"collections"
+],
+"title": "Small Business Collections Representative (Hybrid)",
+"url": "https://job-boards.greenhouse.io/enova/jobs/8289567"
+},
+"gh8318404": {
+"dept": "Analytics",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Data Scientist - Portfolio Consumer (Hybrid)",
+"url": "https://job-boards.greenhouse.io/enova/jobs/8318404"
+},
+"gh8335333": {
+"dept": "Marketing ",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL",
+"pay": 105000.0,
+"terms": [
+"OnDeck"
+],
+"themes": [],
+"title": "Paid Social Specialist (Hybrid)",
+"url": "https://job-boards.greenhouse.io/enova/jobs/8335333"
+},
+"gh8356020": {
+"dept": "Product Management ",
+"first_seen": "2026-12-17",
+"loc": "Denver, CO",
+"pay": 140000.0,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Lead Product Manager, Salesforce (Hybrid)",
+"url": "https://job-boards.greenhouse.io/enova/jobs/8356020"
+},
+"gh8359985": {
+"dept": "Operations",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL",
+"pay": null,
+"terms": [],
+"themes": [
+"collections"
+],
+"title": "Contact Center Team Lead - Outbound Collections (Hybrid)",
+"url": "https://job-boards.greenhouse.io/enova/jobs/8359985"
+},
+"gh8366036": {
+"dept": "Analytics",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Analytics Internship Summer 2027 (Hybrid) ",
+"url": "https://job-boards.greenhouse.io/enova/jobs/8366036"
+},
+"gh8372084": {
+"dept": "Marketing ",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL",
+"pay": 72500.0,
+"terms": [],
+"themes": [],
+"title": "Senior Analyst, Paid Search (Hybrid)",
+"url": "https://job-boards.greenhouse.io/enova/jobs/8372084"
+},
+"gh8374651": {
+"dept": "Strategy & Operations ",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL",
+"pay": 75200.0,
+"terms": [],
+"themes": [],
+"title": "Business Compliance Sr. Analyst",
+"url": "https://job-boards.greenhouse.io/enova/jobs/8374651"
+},
+"gh8383502": {
+"dept": "Strategy & Operations ",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL ",
+"pay": 95000.0,
+"terms": [],
+"themes": [],
+"title": "Strategy & Operations Associate (Hybrid)",
+"url": "https://job-boards.greenhouse.io/enova/jobs/8383502"
+},
+"gh8414493": {
+"dept": "Contact Center Representatives",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL",
+"pay": null,
+"terms": [],
+"themes": [
+"collections"
+],
+"title": "NetCredit Collections Representative (Remote)",
+"url": "https://job-boards.greenhouse.io/enova/jobs/8414493"
+},
+"gh8417472": {
+"dept": "Sales",
+"first_seen": "2026-12-17",
+"loc": "Denver, CO",
+"pay": 143000.0,
+"terms": [
+"LeanData",
+"MicroStrategy"
+],
+"themes": [],
+"title": "Manager, Revenue Operations (Hybrid)",
+"url": "https://job-boards.greenhouse.io/enova/jobs/8417472"
+},
+"gh8465244": {
+"dept": "Sales",
+"first_seen": "2026-12-17",
+"loc": "New York, NY",
+"pay": 83500.0,
+"terms": [],
+"themes": [],
+"title": "Renewals Team Lead (Hybrid)",
+"url": "https://job-boards.greenhouse.io/enova/jobs/8465244"
+},
+"gh8469643": {
+"dept": "Tech",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL",
+"pay": 79000.0,
+"terms": [
+"Engineer I",
+"Engineer II"
+],
+"themes": [],
+"title": "Software Engineer - Product Consumer (Hybrid)",
+"url": "https://job-boards.greenhouse.io/enova/jobs/8469643"
+},
+"gh8469653": {
+"dept": "Tech",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL",
+"pay": 114000.0,
+"terms": [
+"Engineer I",
+"Engineer II"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Ruby on Rails Engineer (Hybrid)",
+"url": "https://job-boards.greenhouse.io/enova/jobs/8469653"
+},
+"gh8485348": {
+"dept": "Tech",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL ",
+"pay": 67000.0,
+"terms": [
+"Engineer I",
+"Engineer II"
+],
+"themes": [],
+"title": "Site Reliability Engineer - Incident Management/Resiliency (Hybrid)",
+"url": "https://job-boards.greenhouse.io/enova/jobs/8485348"
+},
+"gh8485543": {
+"dept": "Contact Center Representatives",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL",
+"pay": null,
+"terms": [],
+"themes": [
+"collections"
+],
+"title": "NetCredit Outbound Collections Representative (Remote)",
+"url": "https://job-boards.greenhouse.io/enova/jobs/8485543"
+},
+"gh8487607": {
+"dept": "Sales",
+"first_seen": "2026-12-17",
+"loc": "Denver, CO",
+"pay": 76732.0,
+"terms": [],
+"themes": [],
+"title": "Associate Renewals Account Manager",
+"url": "https://job-boards.greenhouse.io/enova/jobs/8487607"
+},
+"gh8494892": {
+"dept": "Credit Operations",
+"first_seen": "2026-12-17",
+"loc": "South Jordan, UT",
+"pay": 125000.0,
+"terms": [
+"OnDeck"
+],
+"themes": [],
+"title": "Underwriting Manager (Hybrid)",
+"url": "https://job-boards.greenhouse.io/enova/jobs/8494892"
+},
+"gh8496937": {
+"dept": "Sales",
+"first_seen": "2026-12-17",
+"loc": "New York, NY",
+"pay": 75092.0,
+"terms": [],
+"themes": [],
+"title": "Associate Renewals Account Manager (Hybrid)",
+"url": "https://job-boards.greenhouse.io/enova/jobs/8496937"
+},
+"gh8496991": {
+"dept": "Product Management ",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL",
+"pay": 140000.0,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Lead Product Manager, Salesforce (Hybrid)",
+"url": "https://job-boards.greenhouse.io/enova/jobs/8496991"
+}
+}

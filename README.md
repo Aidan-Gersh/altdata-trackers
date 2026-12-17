@@ -492,6 +492,17 @@ shelves (promo + in-stock at 10 stores, private-label price gap) and Best Buy tu
 keys you add (steps in the guide).
 Output `data/retail_prices/`. Follows each site's robots.txt; never scrapes Amazon/Walmart/Target.
 
+## 0h2b. Job posting teardown (what companies hire people to DO)
+
+**[JOBS_TEARDOWN.md](JOBS_TEARDOWN.md)**. Every Monday, the full text of every open job posting at ~120
+listed companies (your names, rivals, lenders/fintechs, consumer, software, medtech) from the public
+Greenhouse, Lever, Ashby and Workday feeds. Tags each posting by theme (restructuring, collections and
+credit losses, FDA remediation, accounting-control fixes, ERP cutovers, M&A integration, spin-off prep,
+launches, new plants, new countries, pricing, investigations, wind-downs, AI), flags theme spikes vs
+normal, product names in job ads that the 10-K/10-Q don't mention, open CFO/controller/GC seats, and
+pulled postings by theme. Your names get every theme and watch word with an example sentence.
+Output `data/jobs_teardown/`. Settings `jobs_teardown.yaml`. Keyless.
+
 ## 0h3. Corporate jet tracker (M&A tell)
 
 Every day, free: where S&P 500 companies' own jets (plus your watchlist names) flew, from the open

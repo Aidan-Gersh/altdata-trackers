@@ -1,0 +1,188 @@
+# =============================================================================
+# jobs_teardown.yaml: settings for the job posting teardown (jobs_teardown.py).
+# Read JOBS_TEARDOWN.md for what it does. Edit freely; the next Monday run uses it.
+# =============================================================================
+# The tracker reads the FULL TEXT of every open job posting (not just the count) and asks:
+# what is this company hiring people to DO? Restructure? Chase late payers? Fix an FDA problem?
+# Launch a product nobody has announced? Integrate a deal? Replace its CFO?
+
+# ---------------------------------------------------------------- WHO
+# Your watchlist names with a "jobs:" line are always included (PODD, COCO).
+# Below: rivals + a broad market sample, so a theme can stand out against "normal".
+# Format:   TICKER: board-word            (the word in a Greenhouse / Lever / Ashby careers URL;
+#                                          the tracker tries all three and remembers which works)
+#           TICKER: [word1, word2]        (try several spellings)
+#           TICKER: {workday: <careers page URL>}
+# A name that doesn't load is listed at the bottom of the report; fix or delete it here.
+# Removed Dec 17 (no public Greenhouse/Lever/Ashby board found): ALHC, ASTS, BBNX, BIRD, BLSH, BMBL, BRCC, BROS, CAVA, CELH, CFLT, DLO, DOCN, ETOR, ETSY, FIGS, FRSH, GRND, JOBY, KLAR, LC, LUNR, MQ, OPEN, OTLY, PRVA, QS, RELY, RIVN, ROOT, SPOT, TDOC, TEM, U, WRBY, CHWY.
+# Workday sites (PODD, TNDM, DXCM) answer 429 to GitHub's computers; they are tried and reported.
+companies:
+  # --- your names' rivals
+  TNDM: {workday: https://tandemdiabetes.wd5.myworkdayjobs.com/External}
+  DXCM: {workday: https://dexcom.wd1.myworkdayjobs.com/Dexcom}
+  ZVIA: zevia
+  VITL: vitalfarms
+  # --- consumer credit + fintech (collections / credit-risk hiring = credit stress tell)
+  AFRM: affirm
+  SOFI: sofi
+  UPST: upstart
+  HOOD: robinhood
+  COIN: coinbase
+  TOST: toast
+  PAYO: payoneer
+  CHYM: chime
+  CRCL: [circle, circleinternetgroup]
+  NU: nubank
+  SEZL: sezzle
+  DAVE: dave
+  PGY: pagaya
+  OPRT: oportun
+  ENVA: enova
+  GEMI: gemini
+  # --- consumer + internet
+  ABNB: airbnb
+  DASH: [doordashusa, doordash]
+  LYFT: lyft
+  PINS: pinterest
+  RDDT: reddit
+  CART: instacart
+  DUOL: duolingo
+  PTON: peloton
+  SG: sweetgreen
+  HIMS: [hims, himshers, hims-and-hers]
+  KIND: nextdoor
+  OSCR: [oscar, oscarhealth]
+  LMND: lemonade
+  CVNA: carvana
+  LIF: life360
+  FUBO: [fubo, fubotv]
+  # --- software + AI infrastructure
+  DDOG: datadog
+  MDB: mongodb
+  ESTC: elastic
+  NET: cloudflare
+  OKTA: okta
+  GTLB: gitlab
+  ROKU: roku
+  TWLO: twilio
+  DBX: dropbox
+  BRZE: braze
+  IOT: samsara
+  RBRK: rubrik
+  KVYO: klaviyo
+  FIG: figma
+  ASAN: asana
+  PD: pagerduty
+  AMPL: amplitude
+  DOCS: doximity
+  CRWV: coreweave
+  NBIS: nebius
+  PLTR: palantir
+  SNOW: snowflake
+  S: sentinellabs
+  PATH: uipath
+  SPT: sproutsocial
+  APP: applovin
+  # --- space, EV, hardware
+  RKLB: rocketlab
+  ACHR: [archer56, archer]
+  # --- healthcare
+  HNGE: [hingehealth, hinge-health]
+  OMDA: [omadahealth, omada]
+  CLOV: [cloverhealth, clover]
+  RXRX: recursionpharmaceuticals
+
+# ---------------------------------------------------------------- WATCH WORDS for your names
+# Counted in every posting each week, with an example sentence. Put the words that would
+# make or break your thesis here.
+watch_terms:
+  PODD: ["Omnipod 6", "Omnipod 5", "type 2", "pharmacy", "Medicare", "international",
+         "algorithm", "adhesion", "occlusion", "complaint", "Malaysia", "Acton", "CGM", "Libre", "Dexcom"]
+  COCO: ["coconut", "private label", "Copra", "Philippines", "Indonesia", "Sri Lanka", "Treats",
+         "Walmart", "Costco", "freight", "procurement", "pricing", "margin", "supply"]
+  TNDM: ["Mobi", "tubeless", "type 2", "pharmacy", "Sigi"]
+
+# ---------------------------------------------------------------- WHAT (themes)
+# Each theme = phrases (regular expressions, case is ignored). A posting counts once per theme.
+# Keep phrases specific: "integration" alone matches every software job, "post-merger integration"
+# does not.
+themes:
+  restructuring:
+    label: Restructuring / cost cutting
+    phrases: ['restructuring', 'business turnaround', 'turnaround (?:plan|strategy|program|team|office)', 'transformation office', 'cost[- ]reduction program',
+              'cost optimi[sz]ation', 'zero[- ]based budget', 'right[- ]?siz', '13[- ]week cash',
+              'liquidity forecast', 'lender reporting', 'bank(?:ing)? covenant', 'covenant compliance']
+  collections:
+    label: Collections / credit losses
+    phrases: ['collections? (?:specialist|agent|analyst|manager|strategy|operations|team|representative)',
+              'debt collection', 'delinquen', 'charge[- ]offs?', 'loss mitigation', 'past[- ]due accounts',
+              'recover(?:y|ies) (?:specialist|agent|operations)', 'early[- ]stage collections',
+              'hardship program', 'credit loss', 'fraud losses']
+  quality:
+    label: Quality / FDA remediation
+    phrases: ['(?:quality|FDA|regulatory|compliance|CAPA|483) remediation', 'remediation of (?:FDA|483|inspection|audit) (?:observations|findings)', '\bCAPA\b', '\b483\b', 'warning letter', 'consent decree', '\brecalls?\b',
+              'field (?:safety )?action', 'complaint (?:handling|investigation)', 'post[- ]market surveillance',
+              'medical device report', '\bMDR\b', 'nonconformanc']
+  controls:
+    label: Accounting controls / restatement fixes
+    phrases: ['material weakness', 'restatement', 'internal controls? remediation', 'remediat\w* (?:of )?(?:the )?control',
+              'SOX remediation', 'technical accounting', 'revenue recognition (?:review|remediation)']
+  erp:
+    label: ERP / systems cutover
+    phrases: ['S/4 ?HANA', 'ERP (?:implementation|migration|transformation|go[- ]live|cutover)',
+              'Oracle (?:Fusion|Cloud) (?:implementation|migration)', 'system conversion', 'ERP go[- ]live',
+              'hypercare']
+  integration:
+    label: M&A integration
+    phrases: ['post[- ](?:merger|acquisition|close) integration', 'acquisition integration',
+              'integration management office', '\bIMO\b', 'integrat\w+ (?:of )?(?:the )?acquired',
+              'merger integration', 'recently acquired', 'newly acquired']
+  separation:
+    label: Separation / spin-off prep
+    phrases: ['spin[- ]?off', 'carve[- ]out', 'separation (?:program|office|management|readiness)',
+              'transition services agreement', '\bTSA\b', 'stand[- ]?alone (?:company|public)', 'Form 10']
+  launch:
+    label: New product launch
+    phrases: ['pre[- ]launch', 'launch readiness', 'commercial launch', 'upcoming launch',
+              'new product introduction', '\bNPI\b',
+              'first[- ]of[- ]its[- ]kind', 'unreleased', 'stealth', 'code[- ]?name']
+  capacity:
+    label: New plant / capacity build
+    phrases: ['new (?:manufacturing )?facility', 'greenfield (?:site|plant|facility|project)', 'plant start[- ]up', 'capacity expansion',
+              'manufacturing scale[- ]up', 'tech(?:nology)? transfer', '(?<!de)commissioning (?:of )?(?:the |a |new )?(?:plant|facility|line|site|equipment)', 'new production line',
+              'new distribution center']
+  expansion:
+    label: New country / market entry
+    phrases: ['market entry', 'country manager', 'enter(?:ing)? new markets', 'expansion into',
+              'launch(?:ing)? in (?:the )?(?:UK|Europe|Japan|India|Brazil|Mexico|Canada|Australia|Germany|France|Middle East|LATAM|APAC)',
+              'first (?:hire|employee) in']
+  pricing:
+    label: Pricing / revenue management
+    phrases: ['pricing strategy', 'revenue management', 'price increases?', 'trade spend',
+              'promotional effectiveness', 'price realization', 'pricing analytics']
+  legal:
+    label: Investigations / regulators
+    phrases: ['(?:government|internal|regulatory|SEC|DOJ|FTC|CFPB) investigations?', 'subpoena', '\bDOJ\b', 'SEC (?:inquiry|investigation|enforcement)',
+              'litigation hold', 'compliance monitor', 'regulatory (?:inquiry|exam findings)',
+              'consent order', 'enforcement action']
+  winddown:
+    label: Wind-down / exits
+    phrases: ['wind[- ]down', 'decommission', 'store closures?', 'lease exits?', 'exit(?:ing)? (?:the|a) (?:business|market)',
+              'sunset(?:ting)? (?:of )?(?:legacy|the)', 'transition out']
+  ai:
+    label: AI build-out
+    phrases: ['generative AI', '\bGenAI\b', '\bLLMs?\b', 'large language model', 'AI agents?', 'agentic']
+
+# Job titles that mean a top or finance-chain seat is open (an exit tell; pairs with data/exits/).
+exec_titles: ['^(?:(?:senior |svp|evp|vp|vice president|interim|acting)[ ,&]*)*(?:chief financial officer|CFO\b|chief accounting officer|(?:corporate |global )?controller\b|treasurer\b|general counsel\b|chief legal officer|chief compliance officer|chief audit executive|head of internal audit|investor relations|chief executive officer|CEO\b|chief operating officer|chief revenue officer|chief commercial officer|chief medical officer|chief scientific officer|head of quality)',
+              '\binterim\b', '^CFO of ', '^(?:svp|evp|vp|vice president)[, ]+(?:of )?quality']
+# Titles that look like a top seat but aren't (interns, deputies, staff to the CFO, auditors).
+exec_exclude: '\b(?:intern|internship|associate|assistant|deputy|analyst|specialist|auditor|coordinator|engineer|technician|inspector|chief of staff|office of)\b'
+
+# A "theme spike" needs at least this many postings AND this share of the company's postings
+# above normal (normal = its own past weeks once there are 3+; before that, the typical company).
+spike_min_postings: 3
+spike_min_points: 8
+
+# Postings per Workday company whose full text is read on the first run (later runs read only new ones).
+workday_detail_cap: 250

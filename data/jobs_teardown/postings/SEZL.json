@@ -1,0 +1,2043 @@
+{
+"gh5761145003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Latin America",
+"pay": null,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Junior Software Engineer (LATAM)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/5761145003"
+},
+"gh5761148003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Latin America",
+"pay": null,
+"terms": [
+"NewRelic",
+"RabbitMQ"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer (LATAM)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/5761148003"
+},
+"gh6110211003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Chile, Remote",
+"pay": null,
+"terms": [
+"NewRelic",
+"RabbitMQ"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer (Chile)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/6110211003"
+},
+"gh6110212003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Brazil, Remote",
+"pay": null,
+"terms": [
+"NewRelic",
+"RabbitMQ"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer (Brazil)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/6110212003"
+},
+"gh6110231003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Argentina, Remote",
+"pay": null,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Junior Software Engineer (Argentina)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/6110231003"
+},
+"gh6110233003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Chile, Remote",
+"pay": null,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Junior Software Engineer (Chile)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/6110233003"
+},
+"gh6110238003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Colombia, Remote",
+"pay": null,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Junior Software Engineer (Colombia)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/6110238003"
+},
+"gh6110245003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Colombia, Remote",
+"pay": null,
+"terms": [
+"NewRelic",
+"RabbitMQ"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer (Colombia)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/6110245003"
+},
+"gh6229823003": {
+"dept": "  PO-People Ops",
+"first_seen": "2026-12-17",
+"loc": "Colombia, Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Human Resources Intern (Colombia)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/6229823003"
+},
+"gh6233081003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Colombia, Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Software Engineer Intern ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/6233081003"
+},
+"gh6275706003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "T\u00fcrkiye, Remote",
+"pay": null,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Junior Software Engineer (Turkey)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/6275706003"
+},
+"gh6570434003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Mexico, Remote",
+"pay": null,
+"terms": [
+"NewRelic",
+"RabbitMQ"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer (Mexico)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/6570434003"
+},
+"gh6605413003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Latin America",
+"pay": null,
+"terms": [
+"NewRelic",
+"RabbitMQ"
+],
+"themes": [],
+"title": "Senior Software Engineer Full stack (LATAM) ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/6605413003"
+},
+"gh6608597003": {
+"dept": "  CS-Customer Support ",
+"first_seen": "2026-12-17",
+"loc": "Bogota, Colombia",
+"pay": null,
+"terms": [
+"LiveAgent"
+],
+"themes": [],
+"title": "Colombia Customer Support Team Lead",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/6608597003"
+},
+"gh6668065003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Latin America",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Junior Software Engineer with Accounting Experience (LATAM)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/6668065003"
+},
+"gh6668066003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Argentina, Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Junior Software Engineer with Accounting Experience (Argentina)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/6668066003"
+},
+"gh6668067003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Chile, Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Junior Software Engineer with Accounting Experience (Chile)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/6668067003"
+},
+"gh6668068003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Colombia, Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Junior Software Engineer with Accounting Experience (LATAM)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/6668068003"
+},
+"gh6668069003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "T\u00fcrkiye, Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Junior Software Engineer with Accounting Experience ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/6668069003"
+},
+"gh6685976003": {
+"dept": "DS-Data Science",
+"first_seen": "2026-12-17",
+"loc": "Colombia, Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Product Data Intern ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/6685976003"
+},
+"gh7499878003": {
+"dept": "DS-Risk & Fraud",
+"first_seen": "2026-12-17",
+"loc": "Mexico",
+"pay": null,
+"terms": [
+"Minimum 1"
+],
+"themes": [
+"ai"
+],
+"title": "Fraud Operations Analyst",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7499878003"
+},
+"gh7504352003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Bogota, Colombia",
+"pay": null,
+"terms": [
+"Assistance",
+"CompTIA"
+],
+"themes": [
+"ai"
+],
+"title": "IT Operations Intern",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7504352003"
+},
+"gh7527765003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Latin America",
+"pay": null,
+"terms": [
+"NewRelic"
+],
+"themes": [],
+"title": "Senior Software Engineer with Accounting Experience (LATAM)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7527765003"
+},
+"gh7527782003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Mexico, Remote",
+"pay": null,
+"terms": [
+"NewRelic"
+],
+"themes": [],
+"title": "Senior Software Engineer with Accounting Experience (LATAM)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7527782003"
+},
+"gh7527786003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Brazil, Remote",
+"pay": null,
+"terms": [
+"NewRelic"
+],
+"themes": [],
+"title": "Senior Software Engineer with Accounting Experience (Brazil)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7527786003"
+},
+"gh7527790003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "T\u00fcrkiye, Remote",
+"pay": null,
+"terms": [
+"NewRelic"
+],
+"themes": [],
+"title": "Senior Software Engineer with Accounting Experience ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7527790003"
+},
+"gh7527791003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Latin America",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Software Engineer II with Accounting Experience (LATAM)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7527791003"
+},
+"gh7527801003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Colombia, Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Software Engineer II with Accounting Experience (Colombia)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7527801003"
+},
+"gh7527803003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Argentina, Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Software Engineer II with Accounting Experience (Argentina)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7527803003"
+},
+"gh7527806003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "T\u00fcrkiye, Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Software Engineer II with Accounting Experience ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7527806003"
+},
+"gh7537957003": {
+"dept": "  PR-Product ",
+"first_seen": "2026-12-17",
+"loc": "Colombia, Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Product Management Intern ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7537957003"
+},
+"gh7541127003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Brazil, Remote",
+"pay": null,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Junior Software Engineer (Brazil)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7541127003"
+},
+"gh7541130003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Brazil, Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Junior Software Engineer with Accounting Experience (Brazil)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7541130003"
+},
+"gh7541148003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Argentina, Remote",
+"pay": null,
+"terms": [
+"NewRelic",
+"RabbitMQ"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer (Argentina)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7541148003"
+},
+"gh7542373003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Bogota, Colombia",
+"pay": null,
+"terms": [
+"NewRelic"
+],
+"themes": [],
+"title": "Senior Software Engineer with Accounting Experience (Colombia)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7542373003"
+},
+"gh7542374003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Chile, Remote",
+"pay": null,
+"terms": [
+"NewRelic"
+],
+"themes": [],
+"title": "Senior Software Engineer with Accounting Experience (Chile)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7542374003"
+},
+"gh7542375003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Argentina, Remote",
+"pay": null,
+"terms": [
+"NewRelic"
+],
+"themes": [],
+"title": "Senior Software Engineer with Accounting Experience (Argentina)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7542375003"
+},
+"gh7544015003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Mexico, Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Software Engineer II with Accounting Experience (Mexico)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7544015003"
+},
+"gh7544020003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Brazil, Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Software Engineer II with Accounting Experience (Brazil)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7544020003"
+},
+"gh7544025003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Chile, Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Software Engineer II with Accounting Experience (Chile)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7544025003"
+},
+"gh7560122003": {
+"dept": "  CS-Customer Support ",
+"first_seen": "2026-12-17",
+"loc": "Bogota, Colombia",
+"pay": null,
+"terms": [
+"LiveAgent"
+],
+"themes": [],
+"title": "Customer Service Agent ( English/ French) ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7560122003"
+},
+"gh7598107003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Mexico, Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Junior Software Engineer with Accounting Experience (Mexico)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7598107003"
+},
+"gh7598109003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Mexico, Remote",
+"pay": null,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Junior Software Engineer (Mexico)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7598109003"
+},
+"gh7607565003": {
+"dept": "DS-Risk & Fraud",
+"first_seen": "2026-12-17",
+"loc": "Bogota, Colombia",
+"pay": null,
+"terms": [
+"Minimum 1"
+],
+"themes": [
+"ai"
+],
+"title": "Fraud Operations Analyst",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7607565003"
+},
+"gh7611783003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Bogota, Colombia",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Site Reliability Engineer",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7611783003"
+},
+"gh7612006003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Argentina, Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Site Reliability Engineer",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7612006003"
+},
+"gh7612047003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Chile, Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Site Reliability Engineer",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7612047003"
+},
+"gh7612263003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Mexico, Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Site Reliability Engineer",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7612263003"
+},
+"gh7612267003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Brazil, Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Site Reliability Engineer",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7612267003"
+},
+"gh7612268003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "T\u00fcrkiye, Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Site Reliability Engineer",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7612268003"
+},
+"gh7695762003": {
+"dept": "  PR-Product ",
+"first_seen": "2026-12-17",
+"loc": "Bogota, Colombia",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Product Intern ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7695762003"
+},
+"gh7712139003": {
+"dept": "  PO-People Ops",
+"first_seen": "2026-12-17",
+"loc": "Colombia, Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Talent Acquisition Intern (Practicante de Talento Humano)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7712139003"
+},
+"gh7725279003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Bogota, Colombia",
+"pay": null,
+"terms": [
+"CloudWatch",
+"OpenTelemetry",
+"PgBouncer",
+"ProxySQL"
+],
+"themes": [],
+"title": "Senior Database Reliability Engineer ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7725279003"
+},
+"gh7725280003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Argentina, Remote",
+"pay": null,
+"terms": [
+"CloudWatch",
+"OpenTelemetry",
+"PgBouncer",
+"ProxySQL"
+],
+"themes": [],
+"title": "Senior Database Reliability Engineer ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7725280003"
+},
+"gh7725281003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Latin America",
+"pay": null,
+"terms": [
+"CloudWatch",
+"OpenTelemetry",
+"PgBouncer",
+"ProxySQL"
+],
+"themes": [],
+"title": "Senior Database Reliability Engineer ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7725281003"
+},
+"gh7725282003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Chile, Remote",
+"pay": null,
+"terms": [
+"CloudWatch",
+"OpenTelemetry",
+"PgBouncer",
+"ProxySQL"
+],
+"themes": [],
+"title": "Senior Database Reliability Engineer ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7725282003"
+},
+"gh7725283003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Mexico, Remote",
+"pay": null,
+"terms": [
+"CloudWatch",
+"OpenTelemetry",
+"PgBouncer",
+"ProxySQL"
+],
+"themes": [],
+"title": "Senior Database Reliability Engineer ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7725283003"
+},
+"gh7725284003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Brazil, Remote",
+"pay": null,
+"terms": [
+"CloudWatch",
+"OpenTelemetry",
+"PgBouncer",
+"ProxySQL"
+],
+"themes": [],
+"title": "Senior Database Reliability Engineer ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7725284003"
+},
+"gh7725285003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "T\u00fcrkiye, Remote",
+"pay": null,
+"terms": [
+"CloudWatch",
+"OpenTelemetry",
+"PgBouncer",
+"ProxySQL"
+],
+"themes": [],
+"title": "Senior Database Reliability Engineer ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7725285003"
+},
+"gh7742208003": {
+"dept": "LG-Legal",
+"first_seen": "2026-12-17",
+"loc": "United States, Remote",
+"pay": 157500.0,
+"terms": [
+"FinTech",
+"Law 25",
+"LifeTime",
+"OneTrust",
+"WireWheel"
+],
+"themes": [],
+"title": "Privacy Manager ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7742208003"
+},
+"gh7779204003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Latin America",
+"pay": null,
+"terms": [
+"NewRelic",
+"RabbitMQ"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Payments Engineer \u2014 Acquiring & Payment Processing",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7779204003"
+},
+"gh7779214003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Bogota, Colombia",
+"pay": null,
+"terms": [
+"NewRelic",
+"RabbitMQ"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Payments Engineer \u2014 Acquiring & Payment Processing",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7779214003"
+},
+"gh7779216003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Chile, Remote",
+"pay": null,
+"terms": [
+"NewRelic",
+"RabbitMQ"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Payments Engineer \u2014 Acquiring & Payment Processing",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7779216003"
+},
+"gh7779217003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Mexico, Remote",
+"pay": null,
+"terms": [
+"NewRelic",
+"RabbitMQ"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Payments Engineer \u2014 Acquiring & Payment Processing",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7779217003"
+},
+"gh7779219003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Brazil, Remote",
+"pay": null,
+"terms": [
+"NewRelic",
+"RabbitMQ"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Payments Engineer \u2014 Acquiring & Payment Processing",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7779219003"
+},
+"gh7779220003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Argentina, Remote",
+"pay": null,
+"terms": [
+"NewRelic",
+"RabbitMQ"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Payments Engineer \u2014 Acquiring & Payment Processing",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7779220003"
+},
+"gh7790294003": {
+"dept": "  CS-Customer Support ",
+"first_seen": "2026-12-17",
+"loc": "Colombia, Remote",
+"pay": null,
+"terms": [
+"LiveAgent"
+],
+"themes": [],
+"title": "Customer Service Agent ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7790294003"
+},
+"gh7790299003": {
+"dept": "  CS-Customer Support ",
+"first_seen": "2026-12-17",
+"loc": "Bogota, Colombia",
+"pay": null,
+"terms": [
+"LiveAgent"
+],
+"themes": [],
+"title": "Customer Service Agent ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7790299003"
+},
+"gh7796066003": {
+"dept": "Revenue",
+"first_seen": "2026-12-17",
+"loc": "United States, Remote",
+"pay": 250000.0,
+"terms": [
+"FinTech",
+"First 12",
+"InMarket",
+"LifeTime",
+"NielsenIQ"
+],
+"themes": [],
+"title": "Vice President of Retail Media",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7796066003"
+},
+"gh7797680003": {
+"dept": "Revenue",
+"first_seen": "2026-12-17",
+"loc": "Minneapolis, United States",
+"pay": 182500.0,
+"terms": [
+"FinTech",
+"LifeTime"
+],
+"themes": [],
+"title": "Sales Director, Government Payments",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7797680003"
+},
+"gh7906408003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Peru",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Software Engineer Intern ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7906408003"
+},
+"gh7907182003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Peru",
+"pay": null,
+"terms": [
+"Assistance",
+"CompTIA"
+],
+"themes": [],
+"title": "IT Operations Intern",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7907182003"
+},
+"gh7993237003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Latin America",
+"pay": null,
+"terms": [],
+"themes": [
+"restructuring"
+],
+"title": "Principal Infrastructure Engineer",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7993237003"
+},
+"gh7993257003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Bogota, Colombia",
+"pay": null,
+"terms": [],
+"themes": [
+"restructuring"
+],
+"title": "Principal Infrastructure Engineer",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7993257003"
+},
+"gh7993258003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Brazil, Remote",
+"pay": null,
+"terms": [],
+"themes": [
+"restructuring"
+],
+"title": "Principal Infrastructure Engineer",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7993258003"
+},
+"gh7993260003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "T\u00fcrkiye, Remote",
+"pay": null,
+"terms": [],
+"themes": [
+"restructuring"
+],
+"title": "Principal Infrastructure Engineer",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7993260003"
+},
+"gh7993261003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Argentina, Remote",
+"pay": null,
+"terms": [],
+"themes": [
+"restructuring"
+],
+"title": "Principal Infrastructure Engineer",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7993261003"
+},
+"gh7993262003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Mexico, Remote",
+"pay": null,
+"terms": [],
+"themes": [
+"restructuring"
+],
+"title": "Principal Infrastructure Engineer",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7993262003"
+},
+"gh7993778003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Poland, Remote",
+"pay": null,
+"terms": [],
+"themes": [
+"restructuring"
+],
+"title": "Principal Infrastructure Engineer",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7993778003"
+},
+"gh7994135003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Germany, Remote",
+"pay": null,
+"terms": [],
+"themes": [
+"restructuring"
+],
+"title": "Principal Infrastructure Engineer",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7994135003"
+},
+"gh7994136003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Netherlands, Remote",
+"pay": null,
+"terms": [],
+"themes": [
+"restructuring"
+],
+"title": "Principal Infrastructure Engineer",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7994136003"
+},
+"gh7994196003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Spain",
+"pay": null,
+"terms": [],
+"themes": [
+"restructuring"
+],
+"title": "Principal Infrastructure Engineer",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7994196003"
+},
+"gh7994204003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "France, Remote",
+"pay": null,
+"terms": [],
+"themes": [
+"restructuring"
+],
+"title": "Principal Infrastructure Engineer",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7994204003"
+},
+"gh7996052003": {
+"dept": "LG-Legal",
+"first_seen": "2026-12-17",
+"loc": "Bogota, Colombia",
+"pay": null,
+"terms": [
+"Article 9"
+],
+"themes": [],
+"title": "Legal Intern (Practicante de Derecho)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7996052003"
+},
+"gh7996053003": {
+"dept": "LG-Legal",
+"first_seen": "2026-12-17",
+"loc": "Mexico, Remote",
+"pay": null,
+"terms": [
+"Article 9"
+],
+"themes": [],
+"title": "Legal Intern (Practicante / Becario de Derecho)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7996053003"
+},
+"gh7998737003": {
+"dept": "  PR-Product ",
+"first_seen": "2026-12-17",
+"loc": "Colombia, Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Practicante en Product Management",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7998737003"
+},
+"gh7998740003": {
+"dept": "  PR-Product ",
+"first_seen": "2026-12-17",
+"loc": "Peru",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Product Management Intern ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7998740003"
+},
+"gh8000825003": {
+"dept": "DS-Data Science",
+"first_seen": "2026-12-17",
+"loc": "Peru",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Product Data Intern ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8000825003"
+},
+"gh8001111003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Peru",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Junior Software Engineer with Accounting Experience (Peru)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8001111003"
+},
+"gh8003784003": {
+"dept": "MK-Marketing",
+"first_seen": "2026-12-17",
+"loc": "Bogota, Colombia",
+"pay": null,
+"terms": [
+"InDesign",
+"Management"
+],
+"themes": [],
+"title": "Graphic Design Intern",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8003784003"
+},
+"gh8003948003": {
+"dept": "  PR-Product ",
+"first_seen": "2026-12-17",
+"loc": "Brazil, Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Product Management Intern ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8003948003"
+},
+"gh8003977003": {
+"dept": "  PR-Product ",
+"first_seen": "2026-12-17",
+"loc": "Mexico, Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Product Management Intern ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8003977003"
+},
+"gh8003978003": {
+"dept": "Revenue",
+"first_seen": "2026-12-17",
+"loc": "United States, Remote",
+"pay": 200000.0,
+"terms": [
+"FinTech",
+"First 12",
+"InMarket",
+"LifeTime",
+"NielsenIQ"
+],
+"themes": [],
+"title": "Director of Retail Media",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8003978003"
+},
+"gh8004009003": {
+"dept": "  PR-Product ",
+"first_seen": "2026-12-17",
+"loc": "Argentina, Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Product Management Intern ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8004009003"
+},
+"gh8009608003": {
+"dept": "DS-Risk & Fraud",
+"first_seen": "2026-12-17",
+"loc": "Mexico",
+"pay": null,
+"terms": [
+"Minimum 1"
+],
+"themes": [
+"ai"
+],
+"title": "Fraud Operations Analyst (Mexico)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8009608003"
+},
+"gh8009618003": {
+"dept": "DS-Risk & Fraud",
+"first_seen": "2026-12-17",
+"loc": "Peru",
+"pay": null,
+"terms": [
+"Minimum 1"
+],
+"themes": [
+"ai"
+],
+"title": "Fraud Operations Analyst (Peru)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8009618003"
+},
+"gh8009619003": {
+"dept": "DS-Risk & Fraud",
+"first_seen": "2026-12-17",
+"loc": "Colombia",
+"pay": null,
+"terms": [
+"Minimum 1"
+],
+"themes": [
+"ai"
+],
+"title": "Fraud Operations Analyst (Colombia)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8009619003"
+},
+"gh8010075003": {
+"dept": "DS-Risk & Fraud",
+"first_seen": "2026-12-17",
+"loc": "Brazil",
+"pay": null,
+"terms": [
+"Minimum 1"
+],
+"themes": [
+"ai"
+],
+"title": "Fraud Operations Analyst (Brazil)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8010075003"
+},
+"gh8010076003": {
+"dept": "DS-Risk & Fraud",
+"first_seen": "2026-12-17",
+"loc": "Argentina",
+"pay": null,
+"terms": [
+"Minimum 1"
+],
+"themes": [
+"ai"
+],
+"title": "Fraud Operations Analyst (Argentina)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8010076003"
+},
+"gh8010488003": {
+"dept": "LG-Legal",
+"first_seen": "2026-12-17",
+"loc": "Peru",
+"pay": null,
+"terms": [
+"Article 9"
+],
+"themes": [],
+"title": "Legal Intern (Practicante de Derecho)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8010488003"
+},
+"gh8031217003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Bogota, Colombia",
+"pay": null,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Senior Security Engineer, Detection & Response",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8031217003"
+},
+"gh8031256003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Argentina, Remote",
+"pay": null,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Senior Security Engineer, Detection & Response",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8031256003"
+},
+"gh8031436003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "T\u00fcrkiye, Remote",
+"pay": null,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Senior Security Engineer, Detection & Response",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8031436003"
+},
+"gh8031441003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "India, Remote",
+"pay": null,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Senior Security Engineer, Detection & Response",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8031441003"
+},
+"gh8031444003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Mexico, Remote",
+"pay": null,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Senior Security Engineer, Detection & Response",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8031444003"
+},
+"gh8031467003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Chile, Remote",
+"pay": null,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Senior Security Engineer, Detection & Response",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8031467003"
+},
+"gh8031469003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Brazil, Remote",
+"pay": null,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Senior Security Engineer, Detection & Response",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8031469003"
+},
+"gh8031474003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Latin America",
+"pay": null,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Senior Security Engineer, Detection & Response",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8031474003"
+},
+"gh8031618003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Serbia",
+"pay": null,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Senior Security Engineer, Detection & Response",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8031618003"
+},
+"gh8031628003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Bogota, Colombia",
+"pay": null,
+"terms": [
+"NetworkPolicy",
+"PrivateLink"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Security Engineer, Network & Zero Trust",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8031628003"
+},
+"gh8031663003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Bogota, Colombia",
+"pay": null,
+"terms": [
+"CodeQL",
+"Top 10"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer, Security Platform",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8031663003"
+},
+"gh8031664003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Argentina, Remote",
+"pay": null,
+"terms": [
+"CodeQL",
+"Top 10"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer, Security Platform",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8031664003"
+},
+"gh8031665003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "T\u00fcrkiye, Remote",
+"pay": null,
+"terms": [
+"CodeQL",
+"Top 10"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer, Security Platform",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8031665003"
+},
+"gh8031666003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "India, Remote",
+"pay": null,
+"terms": [
+"CodeQL",
+"Top 10"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer, Security Platform",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8031666003"
+},
+"gh8031667003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Mexico, Remote",
+"pay": null,
+"terms": [
+"CodeQL",
+"Top 10"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer, Security Platform",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8031667003"
+},
+"gh8031668003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Chile, Remote",
+"pay": null,
+"terms": [
+"CodeQL",
+"Top 10"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer, Security Platform",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8031668003"
+},
+"gh8031669003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Brazil, Remote",
+"pay": null,
+"terms": [
+"CodeQL",
+"Top 10"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer, Security Platform",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8031669003"
+},
+"gh8031670003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Latin America",
+"pay": null,
+"terms": [
+"CodeQL",
+"Top 10"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer, Security Platform",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8031670003"
+},
+"gh8031671003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Serbia",
+"pay": null,
+"terms": [
+"CodeQL",
+"Top 10"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer, Security Platform",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8031671003"
+},
+"gh8032193003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Argentina, Remote",
+"pay": null,
+"terms": [
+"NetworkPolicy",
+"PrivateLink"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Security Engineer, Network & Zero Trust",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8032193003"
+},
+"gh8032194003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Brazil, Remote",
+"pay": null,
+"terms": [
+"NetworkPolicy",
+"PrivateLink"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Security Engineer, Network & Zero Trust",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8032194003"
+},
+"gh8032197003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Mexico, Remote",
+"pay": null,
+"terms": [
+"NetworkPolicy",
+"PrivateLink"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Security Engineer, Network & Zero Trust",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8032197003"
+},
+"gh8032198003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "T\u00fcrkiye, Remote",
+"pay": null,
+"terms": [
+"NetworkPolicy",
+"PrivateLink"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Security Engineer, Network & Zero Trust",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8032198003"
+},
+"gh8032215003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "India, Remote",
+"pay": null,
+"terms": [
+"NetworkPolicy",
+"PrivateLink"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Security Engineer, Network & Zero Trust",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8032215003"
+},
+"gh8032216003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Serbia",
+"pay": null,
+"terms": [
+"NetworkPolicy",
+"PrivateLink"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Security Engineer, Network & Zero Trust",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8032216003"
+},
+"gh8032217003": {
+"dept": "DV-Development",
+"first_seen": "2026-12-17",
+"loc": "Latin America",
+"pay": null,
+"terms": [
+"NetworkPolicy",
+"PrivateLink"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Security Engineer, Network & Zero Trust",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8032217003"
+},
+"gh8035054003": {
+"dept": "LG-Legal",
+"first_seen": "2026-12-17",
+"loc": "Brazil",
+"pay": null,
+"terms": [
+"Law 25",
+"OneTrust",
+"WireWheel"
+],
+"themes": [],
+"title": "Privacy Manager ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8035054003"
+},
+"gh8040652003": {
+"dept": "MK-Marketing",
+"first_seen": "2026-12-17",
+"loc": "Peru",
+"pay": null,
+"terms": [
+"InDesign",
+"Management"
+],
+"themes": [],
+"title": "Graphic Design Intern",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8040652003"
+},
+"gh8044470003": {
+"dept": "  PR-Product ",
+"first_seen": "2026-12-17",
+"loc": "Colombia, Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Product Manager Intern, ShopX(Rewards)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8044470003"
+},
+"gh8044473003": {
+"dept": "  PR-Product ",
+"first_seen": "2026-12-17",
+"loc": "Peru",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Product Manager Intern, ShopX(Rewards)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8044473003"
+},
+"gh8044474003": {
+"dept": "  PR-Product ",
+"first_seen": "2026-12-17",
+"loc": "Brazil, Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Product Manager Intern, ShopX(Rewards)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8044474003"
+},
+"gh8044475003": {
+"dept": "  PR-Product ",
+"first_seen": "2026-12-17",
+"loc": "Mexico, Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Product Manager Intern, ShopX(Rewards)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8044475003"
+},
+"gh8044476003": {
+"dept": "  PR-Product ",
+"first_seen": "2026-12-17",
+"loc": "Argentina, Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Product Manager Intern, ShopX(Rewards)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8044476003"
+},
+"gh8053519003": {
+"dept": "DS-Data Science",
+"first_seen": "2026-12-17",
+"loc": "Latin America",
+"pay": null,
+"terms": [
+"Metro 2"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Data Engineer, Credit Reporting",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8053519003"
+},
+"gh8054164003": {
+"dept": "DS-Data Science",
+"first_seen": "2026-12-17",
+"loc": "Latin America",
+"pay": null,
+"terms": [
+"Engineer II",
+"Metro 2"
+],
+"themes": [
+"ai"
+],
+"title": "Data Engineer II, Credit Reporting",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8054164003"
+},
+"gh8054514003": {
+"dept": "  CS-Customer Support ",
+"first_seen": "2026-12-17",
+"loc": "Bogota, Colombia",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": " Manager, Tier 2 Support ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8054514003"
+},
+"gh8055224003": {
+"dept": "DS-Data Science",
+"first_seen": "2026-12-17",
+"loc": "Colombia",
+"pay": null,
+"terms": [
+"Metro 2"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Data Engineer, Credit Reporting",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8055224003"
+},
+"gh8055822003": {
+"dept": "DS-Data Science",
+"first_seen": "2026-12-17",
+"loc": "Mexico",
+"pay": null,
+"terms": [
+"Metro 2"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Data Engineer, Credit Reporting",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8055822003"
+},
+"gh8055887003": {
+"dept": "DS-Data Science",
+"first_seen": "2026-12-17",
+"loc": "Argentina",
+"pay": null,
+"terms": [
+"Metro 2"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Data Engineer, Credit Reporting",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8055887003"
+},
+"gh8055939003": {
+"dept": "DS-Data Science",
+"first_seen": "2026-12-17",
+"loc": "Brazil",
+"pay": null,
+"terms": [
+"Metro 2"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Data Engineer, Credit Reporting",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8055939003"
+},
+"gh8055968003": {
+"dept": "DS-Data Science",
+"first_seen": "2026-12-17",
+"loc": "Peru",
+"pay": null,
+"terms": [
+"Metro 2"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Data Engineer, Credit Reporting",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8055968003"
+},
+"gh8056001003": {
+"dept": "DS-Data Science",
+"first_seen": "2026-12-17",
+"loc": "Chile",
+"pay": null,
+"terms": [
+"Metro 2"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Data Engineer, Credit Reporting",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8056001003"
+},
+"gh8060796003": {
+"dept": "DS-Data Science",
+"first_seen": "2026-12-17",
+"loc": "T\u00fcrkiye",
+"pay": null,
+"terms": [
+"Metro 2"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Data Engineer, Credit Reporting",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8060796003"
+},
+"gh8060838003": {
+"dept": "DS-Data Science",
+"first_seen": "2026-12-17",
+"loc": "Colombia",
+"pay": null,
+"terms": [
+"Engineer II",
+"Metro 2"
+],
+"themes": [
+"ai"
+],
+"title": "Data Engineer II, Credit Reporting",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8060838003"
+},
+"gh8061147003": {
+"dept": "DS-Data Science",
+"first_seen": "2026-12-17",
+"loc": "Mexico",
+"pay": null,
+"terms": [
+"Engineer II",
+"Metro 2"
+],
+"themes": [
+"ai"
+],
+"title": "Data Engineer II, Credit Reporting",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8061147003"
+},
+"gh8061192003": {
+"dept": "DS-Data Science",
+"first_seen": "2026-12-17",
+"loc": "Argentina",
+"pay": null,
+"terms": [
+"Engineer II",
+"Metro 2"
+],
+"themes": [
+"ai"
+],
+"title": "Data Engineer II, Credit Reporting",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8061192003"
+},
+"gh8061234003": {
+"dept": "DS-Data Science",
+"first_seen": "2026-12-17",
+"loc": "Brazil",
+"pay": null,
+"terms": [
+"Engineer II",
+"Metro 2"
+],
+"themes": [
+"ai"
+],
+"title": "Data Engineer II, Credit Reporting",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8061234003"
+},
+"gh8061426003": {
+"dept": "DS-Data Science",
+"first_seen": "2026-12-17",
+"loc": "Peru",
+"pay": null,
+"terms": [
+"Engineer II",
+"Metro 2"
+],
+"themes": [
+"ai"
+],
+"title": "Data Engineer II, Credit Reporting",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8061426003"
+},
+"gh8061487003": {
+"dept": "DS-Data Science",
+"first_seen": "2026-12-17",
+"loc": "Chile",
+"pay": null,
+"terms": [
+"Engineer II",
+"Metro 2"
+],
+"themes": [
+"ai"
+],
+"title": "Data Engineer II, Credit Reporting",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8061487003"
+},
+"gh8061535003": {
+"dept": "DS-Data Science",
+"first_seen": "2026-12-17",
+"loc": "T\u00fcrkiye",
+"pay": null,
+"terms": [
+"Engineer II",
+"Metro 2"
+],
+"themes": [
+"ai"
+],
+"title": "Data Engineer II, Credit Reporting",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8061535003"
+},
+"gh8164447003": {
+"dept": "  CS-Customer Support ",
+"first_seen": "2026-12-17",
+"loc": "Argentina",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Manager, Tier 2 Support ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8164447003"
+},
+"gh8164458003": {
+"dept": "  CS-Customer Support ",
+"first_seen": "2026-12-17",
+"loc": "Mexico",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": " Manager, Tier 2 Support ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8164458003"
+},
+"gh8164464003": {
+"dept": "  CS-Customer Support ",
+"first_seen": "2026-12-17",
+"loc": "Brazil",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Manager, Tier 2 Support ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8164464003"
+},
+"gh8164477003": {
+"dept": "  CS-Customer Support ",
+"first_seen": "2026-12-17",
+"loc": "Peru",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": " Manager, Tier 2 Support ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8164477003"
+},
+"gh8164478003": {
+"dept": "  CS-Customer Support ",
+"first_seen": "2026-12-17",
+"loc": "Chile",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "  Manager, Tier 2 Support ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8164478003"
+},
+"gh8164488003": {
+"dept": "  CS-Customer Support ",
+"first_seen": "2026-12-17",
+"loc": "Latin America",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Manager, Tier 2 Support ",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8164488003"
+},
+"gh8195951003": {
+"dept": "MK-Marketing",
+"first_seen": "2026-12-17",
+"loc": "Brazil",
+"pay": null,
+"terms": [
+"InDesign",
+"Management"
+],
+"themes": [],
+"title": "Graphic Design Intern",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8195951003"
+},
+"gh8195952003": {
+"dept": "MK-Marketing",
+"first_seen": "2026-12-17",
+"loc": "Mexico",
+"pay": null,
+"terms": [
+"InDesign",
+"Management"
+],
+"themes": [],
+"title": "Graphic Design Intern",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8195952003"
+},
+"gh8195954003": {
+"dept": "MK-Marketing",
+"first_seen": "2026-12-17",
+"loc": "Argentina",
+"pay": null,
+"terms": [
+"InDesign",
+"Management"
+],
+"themes": [],
+"title": "Graphic Design Intern",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8195954003"
+},
+"gh8196898003": {
+"dept": "DS-Risk & Fraud",
+"first_seen": "2026-12-17",
+"loc": "Latin America",
+"pay": null,
+"terms": [
+"Minimum 1"
+],
+"themes": [
+"ai"
+],
+"title": "Fraud Operations Analyst",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8196898003"
+},
+"gh8236547003": {
+"dept": "  CS-Customer Support ",
+"first_seen": "2026-12-17",
+"loc": "Bogota, Colombia",
+"pay": null,
+"terms": [
+"LiveAgent"
+],
+"themes": [],
+"title": "Customer Support Manager",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8236547003"
+},
+"gh8237008003": {
+"dept": "DS-Risk & Fraud",
+"first_seen": "2026-12-17",
+"loc": "T\u00fcrkiye",
+"pay": null,
+"terms": [
+"Minimum 1"
+],
+"themes": [],
+"title": "Fraud Operations Analyst (Weekends)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8237008003"
+}
+}

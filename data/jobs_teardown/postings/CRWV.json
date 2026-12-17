@@ -1,0 +1,4533 @@
+{
+"gh4412177006": {
+"dept": "Global Field Organization - T&I",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 192500.0,
+"terms": [
+"CoreWeave",
+"InfiniBand",
+"OpenRLHF",
+"RoCE"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Specialist Field Engineer - AI Training and HPC",
+"url": "https://coreweave.com/careers/job?4412177006&board=coreweave&gh_jid=4412177006"
+},
+"gh4452431006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 197500.0,
+"terms": [
+"CoreWeave",
+"GenAI",
+"OpenBMC"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Firmware Engineer",
+"url": "https://coreweave.com/careers/job?4452431006&board=coreweave&gh_jid=4452431006"
+},
+"gh4553828006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 190500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior Software Engineer, Server Fleet Infrastructure",
+"url": "https://coreweave.com/careers/job?4553828006&board=coreweave&gh_jid=4553828006"
+},
+"gh4568136006": {
+"dept": "Global Field Organization - COR",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / San Francisco, CA / Sunnyvale, CA / Bellevue, WA",
+"pay": 142500.0,
+"terms": [
+"CoreWeave",
+"Engineer III"
+],
+"themes": [],
+"title": "Technical Support Engineer III",
+"url": "https://coreweave.com/careers/job?4568136006&board=coreweave&gh_jid=4568136006"
+},
+"gh4568528006": {
+"dept": "Global Field Organization - T&I",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY",
+"pay": 212000.0,
+"terms": [
+"CoreWeave",
+"InfiniBand",
+"RoCE",
+"WireGuard"
+],
+"themes": [],
+"title": "Senior Specialist Field Engineer - Networking",
+"url": "https://coreweave.com/careers/job?4568528006&board=coreweave&gh_jid=4568528006"
+},
+"gh4568531006": {
+"dept": "Global Field Organization - T&I",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA / Sunnyvale, CA / Bellevue, WA",
+"pay": 212000.0,
+"terms": [
+"CoreWeave",
+"StorageClasses"
+],
+"themes": [],
+"title": "Senior Specialist Field Engineer - Storage",
+"url": "https://coreweave.com/careers/job?4568531006&board=coreweave&gh_jid=4568531006"
+},
+"gh4568555006": {
+"dept": "Global Field Organization - T&I",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / San Francisco, CA/ Sunnyvale, CA / Bellevue, WA ",
+"pay": 212000.0,
+"terms": [
+"CoreWeave",
+"FedRAMP"
+],
+"themes": [],
+"title": "Senior Specialist Field Engineer  - Security",
+"url": "https://coreweave.com/careers/job?4568555006&board=coreweave&gh_jid=4568555006"
+},
+"gh4577361006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY ",
+"pay": 215000.0,
+"terms": [
+"ClickHouse",
+"CoreWeave",
+"VictoriaMetrics"
+],
+"themes": [
+"ai"
+],
+"title": "Staff Machine Learning Engineer, AI Insights",
+"url": "https://coreweave.com/careers/job?4577361006&board=coreweave&gh_jid=4577361006"
+},
+"gh4577764006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 178500.0,
+"terms": [
+"CoreWeave",
+"VictoriaMetrics"
+],
+"themes": [],
+"title": "Software Engineer, Kubernetes",
+"url": "https://coreweave.com/careers/job?4577764006&board=coreweave&gh_jid=4577764006"
+},
+"gh4579319006": {
+"dept": "Data Center - COR",
+"first_seen": "2026-12-17",
+"loc": "Ellendale, ND",
+"pay": 75000.0,
+"terms": [
+"CoreWeave",
+"JunOS"
+],
+"themes": [],
+"title": "Data Center Technician - Ellendale, ND",
+"url": "https://coreweave.com/careers/job?4579319006&board=coreweave&gh_jid=4579319006"
+},
+"gh4603505006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / Livingston, NJ",
+"pay": 156500.0,
+"terms": [
+"CoreWeave",
+"MetalDev",
+"PromQL"
+],
+"themes": [],
+"title": "Senior Operations Engineer, MetalDev",
+"url": "https://coreweave.com/careers/job?4603505006&board=coreweave&gh_jid=4603505006"
+},
+"gh4604832006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / Bellevue, WA",
+"pay": 178000.0,
+"terms": [
+"CoreWeave",
+"OpenTelemetry",
+"TensorRT",
+"TorchServe"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer, Inference",
+"url": "https://coreweave.com/careers/job?4604832006&board=coreweave&gh_jid=4604832006"
+},
+"gh4610890006": {
+"dept": "Global Field Organization - COR",
+"first_seen": "2026-12-17",
+"loc": "London, England",
+"pay": null,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"ai"
+],
+"title": "Technical Support Engineer II - CoreWeave Forge",
+"url": "https://coreweave.com/careers/job?4610890006&board=coreweave&gh_jid=4610890006"
+},
+"gh4612021006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 231500.0,
+"terms": [
+"ArgoCD",
+"CoreWeave",
+"GitOps"
+],
+"themes": [
+"ai"
+],
+"title": "Staff Software Engineer - Build, Test, Deployment",
+"url": "https://coreweave.com/careers/job?4612021006&board=coreweave&gh_jid=4612021006"
+},
+"gh4612047006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": " Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 231500.0,
+"terms": [
+"ClickHouse",
+"CoreWeave"
+],
+"themes": [],
+"title": "Staff Engineer, Storage ",
+"url": "https://coreweave.com/careers/job?4612047006&board=coreweave&gh_jid=4612047006"
+},
+"gh4612429006": {
+"dept": "People",
+"first_seen": "2026-12-17",
+"loc": "San Franciscon, CA / Sunnyvale, CA / Bellevue, WA / New York, NY / Livingston, NJ / Dallas, TX",
+"pay": null,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Recruiter/Talent Partner",
+"url": "https://coreweave.com/careers/job?4612429006&board=coreweave&gh_jid=4612429006"
+},
+"gh4617013006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA / Sunnyvale, CA / Bellevue, WA / Remote - US",
+"pay": 231500.0,
+"terms": [
+"AstraZeneca",
+"CoreWeave",
+"OpenTelemetry"
+],
+"themes": [
+"ai"
+],
+"title": "Staff Software Engineer, Performance- Weights & Biases ",
+"url": "https://coreweave.com/careers/job?4617013006&board=coreweave&gh_jid=4617013006"
+},
+"gh4617112006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / Bellevue, WA",
+"pay": 181000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Hardware Engineer - Liquid Cooling",
+"url": "https://coreweave.com/careers/job?4617112006&board=coreweave&gh_jid=4617112006"
+},
+"gh4617382006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Washington, DC",
+"pay": 96500.0,
+"terms": [
+"CoreWeave",
+"Qualifications 2"
+],
+"themes": [],
+"title": "Operations Engineer, Fleet Reliability ",
+"url": "https://coreweave.com/careers/job?4617382006&board=coreweave&gh_jid=4617382006"
+},
+"gh4625588006": {
+"dept": "Technology - G&A",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / San Francisco, CA / Sunnyvale, CA / Bellevue, WA",
+"pay": 203500.0,
+"terms": [
+"AstraZeneca",
+"CoreWeave"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Data Platform Engineer - Weights & Biases ",
+"url": "https://coreweave.com/careers/job?4625588006&board=coreweave&gh_jid=4625588006"
+},
+"gh4627302006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / Bellevue, WA",
+"pay": 269500.0,
+"terms": [
+"CoreWeave",
+"DeepSpeed",
+"OpenTelemetry",
+"TensorRT",
+"TorchServe"
+],
+"themes": [
+"ai"
+],
+"title": "Principal Engineer - Perf and Benchmarking",
+"url": "https://coreweave.com/careers/job?4627302006&board=coreweave&gh_jid=4627302006"
+},
+"gh4629535006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA",
+"pay": 203500.0,
+"terms": [
+"BizOps",
+"CoreWeave"
+],
+"themes": [],
+"title": "Chief of Staff to the CFO",
+"url": "https://coreweave.com/careers/job?4629535006&board=coreweave&gh_jid=4629535006"
+},
+"gh4642612006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA/  Livingston, NJ /  New York, NY /  San Francisco, CA/   Sunnyvale, CA",
+"pay": 231500.0,
+"terms": [
+"CoreWeave",
+"PoPs",
+"Tier-1"
+],
+"themes": [],
+"title": "Staff Product Manager, Networking",
+"url": "https://coreweave.com/careers/job?4642612006&board=coreweave&gh_jid=4642612006"
+},
+"gh4646569006": {
+"dept": "Global Field Organization - COR",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, New York",
+"pay": 241000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior Manager, Technical Solutions Manager",
+"url": "https://coreweave.com/careers/job?4646569006&board=coreweave&gh_jid=4646569006"
+},
+"gh4647603006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / Bellevue, WA",
+"pay": 171500.0,
+"terms": [
+"CoreWeave",
+"TensorRT"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer I, Inference",
+"url": "https://coreweave.com/careers/job?4647603006&board=coreweave&gh_jid=4647603006"
+},
+"gh4650308006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 203500.0,
+"terms": [
+"CoreWeave",
+"HiveQL"
+],
+"themes": [],
+"title": "Senior Security Engineer, Detection Engineering",
+"url": "https://coreweave.com/careers/job?4650308006&board=coreweave&gh_jid=4650308006"
+},
+"gh4651528006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY ",
+"pay": 231500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"launch"
+],
+"title": "Staff Thermal Engineer",
+"url": "https://coreweave.com/careers/job?4651528006&board=coreweave&gh_jid=4651528006"
+},
+"gh4652799006": {
+"dept": "Strategic Financing",
+"first_seen": "2026-12-17",
+"loc": "New York, NY",
+"pay": 222000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Director, Energy Market Development",
+"url": "https://coreweave.com/careers/job?4652799006&board=coreweave&gh_jid=4652799006"
+},
+"gh4652977006": {
+"dept": "Data Center - COR",
+"first_seen": "2026-12-17",
+"loc": "Multiple U.S. Data Center Locations",
+"pay": 75000.0,
+"terms": [
+"CoreWeave",
+"JunOS"
+],
+"themes": [],
+"title": "Data Center Technician \u2013 Express Your Interest",
+"url": "https://coreweave.com/careers/job?4652977006&board=coreweave&gh_jid=4652977006"
+},
+"gh4653329006": {
+"dept": "Strategic Financing",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX / Austin, TX",
+"pay": 167000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Manager, Energy Market Development",
+"url": "https://coreweave.com/careers/job?4653329006&board=coreweave&gh_jid=4653329006"
+},
+"gh4655467006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX",
+"pay": 192500.0,
+"terms": [
+"Big 4",
+"CoreWeave",
+"Tier-1"
+],
+"themes": [
+"controls",
+"erp"
+],
+"title": "Director, Operations Accounting",
+"url": "https://coreweave.com/careers/job?4655467006&board=coreweave&gh_jid=4655467006"
+},
+"gh4656273006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY ",
+"pay": 134500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": " Software Engineer, Kubernetes Core Interfaces",
+"url": "https://coreweave.com/careers/job?4656273006&board=coreweave&gh_jid=4656273006"
+},
+"gh4658799006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA / Sunnyvale, CA ",
+"pay": 254500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Principal Engineer, Cluster Orchestration",
+"url": "https://coreweave.com/careers/job?4658799006&board=coreweave&gh_jid=4658799006"
+},
+"gh4658801006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA",
+"pay": 212000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer (Post-Training) ",
+"url": "https://coreweave.com/careers/job?4658801006&board=coreweave&gh_jid=4658801006"
+},
+"gh4660868006": {
+"dept": "Corporate Development",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 122000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Corporate Development Associate",
+"url": "https://coreweave.com/careers/job?4660868006&board=coreweave&gh_jid=4660868006"
+},
+"gh4663670006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 176500.0,
+"terms": [
+"ClickHouse",
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior Software Engineer, Storage ",
+"url": "https://coreweave.com/careers/job?4663670006&board=coreweave&gh_jid=4663670006"
+},
+"gh4666800006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX",
+"pay": 134000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Manager, Data Center Operations Accounting",
+"url": "https://coreweave.com/careers/job?4666800006&board=coreweave&gh_jid=4666800006"
+},
+"gh4667333006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / San Francisco, CA / Sunnyvale, CA / Bellevue, WA ",
+"pay": 203500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"integration",
+"ai"
+],
+"title": "Engineering Manager, Launch & Sandboxes",
+"url": "https://coreweave.com/careers/job?4667333006&board=coreweave&gh_jid=4667333006"
+},
+"gh4669836006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 255000.0,
+"terms": [
+"ClickHouse",
+"CoreWeave",
+"InfiniBand",
+"RoCE"
+],
+"themes": [],
+"title": "Staff Engineer, Storage (File)",
+"url": "https://coreweave.com/careers/job?4669836006&board=coreweave&gh_jid=4669836006"
+},
+"gh4671479006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / Bellevue, WA",
+"pay": 203500.0,
+"terms": [
+"CockroachDB",
+"CoreWeave",
+"NewSQL",
+"TiDB"
+],
+"themes": [],
+"title": "Senior Software Engineer - Data Infrastructure Services",
+"url": "https://coreweave.com/careers/job?4671479006&board=coreweave&gh_jid=4671479006"
+},
+"gh4671513006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA / Livingston, NJ / New York, NY / San Francisco, CA / Sunnyvale, CA",
+"pay": 231500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"ai"
+],
+"title": "Staff Product Manager, Data Services",
+"url": "https://coreweave.com/careers/job?4671513006&board=coreweave&gh_jid=4671513006"
+},
+"gh4673956006": {
+"dept": "Information Technology",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX / Livingston, NJ / New York, NY / Sunnyvale, CA / San Francisco, CA / Bellevue, WA",
+"pay": 171500.0,
+"terms": [
+"CoreWeave",
+"GenAI"
+],
+"themes": [
+"ai"
+],
+"title": "Systems Engineer, Legal Systems",
+"url": "https://coreweave.com/careers/job?4673956006&board=coreweave&gh_jid=4673956006"
+},
+"gh4675342006": {
+"dept": "Data Center - COR",
+"first_seen": "2026-12-17",
+"loc": "East Coast ",
+"pay": 183500.0,
+"terms": [
+"CoreWeave",
+"Management",
+"Manager",
+"Oversight",
+"Planning"
+],
+"themes": [],
+"title": "Technical Project Manager - East Region",
+"url": "https://coreweave.com/careers/job?4675342006&board=coreweave&gh_jid=4675342006"
+},
+"gh4676913006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 203500.0,
+"terms": [
+"InSpec"
+],
+"themes": [
+"capacity"
+],
+"title": "Sr. Software Engineer - Source Control And Governance",
+"url": "https://coreweave.com/careers/job?4676913006&board=coreweave&gh_jid=4676913006"
+},
+"gh4678600006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 231500.0,
+"terms": [
+"ArgoCD",
+"CoreWeave",
+"DevEx",
+"GitOps",
+"Senior II"
+],
+"themes": [
+"ai"
+],
+"title": "Staff Software Engineer, Developer Experience",
+"url": "https://coreweave.com/careers/job?4678600006&board=coreweave&gh_jid=4678600006"
+},
+"gh4678602006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 203500.0,
+"terms": [
+"CoreWeave",
+"DevEx"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer, Developer Experience",
+"url": "https://coreweave.com/careers/job?4678602006&board=coreweave&gh_jid=4678602006"
+},
+"gh4679718006": {
+"dept": "Information Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA",
+"pay": 171500.0,
+"terms": [
+"CoreWeave",
+"RevPro"
+],
+"themes": [],
+"title": "Product Manager, Finance",
+"url": "https://coreweave.com/careers/job?4679718006&board=coreweave&gh_jid=4679718006"
+},
+"gh4680206006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "New York, NY",
+"pay": 139000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Strategic Treasury Manager",
+"url": "https://coreweave.com/careers/job?4680206006&board=coreweave&gh_jid=4680206006"
+},
+"gh4680390006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / Sunnyvale, CA",
+"pay": 231500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"ai"
+],
+"title": "Staff Software Engineer, IAM",
+"url": "https://coreweave.com/careers/job?4680390006&board=coreweave&gh_jid=4680390006"
+},
+"gh4680395006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / Sunnyvale, CA",
+"pay": 203500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior Software Engineer, IAM",
+"url": "https://coreweave.com/careers/job?4680395006&board=coreweave&gh_jid=4680395006"
+},
+"gh4681716006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / Bellevue, WA",
+"pay": 212000.0,
+"terms": [
+"CoreWeave",
+"OpenTelemetry",
+"TensorRT"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer II, Inference",
+"url": "https://coreweave.com/careers/job?4681716006&board=coreweave&gh_jid=4681716006"
+},
+"gh4683042006": {
+"dept": "Information Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / San Francisco, CA / Bellevue, WA / Remote",
+"pay": 231500.0,
+"terms": [
+"CoreWeave",
+"MuleSoft"
+],
+"themes": [],
+"title": "Staff Business Systems Engineer \u2013 Tax Technology",
+"url": "https://coreweave.com/careers/job?4683042006&board=coreweave&gh_jid=4683042006"
+},
+"gh4683488006": {
+"dept": "Data Center - G&A",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / San Francisco, CA / Bellevue, WA",
+"pay": 183500.0,
+"terms": [
+"CoreWeave",
+"Leadership",
+"Management",
+"Reporting"
+],
+"themes": [],
+"title": "Senior Technology Design Manager - Data Hall Fit Out",
+"url": "https://coreweave.com/careers/job?4683488006&board=coreweave&gh_jid=4683488006"
+},
+"gh4686509006": {
+"dept": "Global Field Organization",
+"first_seen": "2026-12-17",
+"loc": "Seattle, WA",
+"pay": 236500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Strategic Account Manager",
+"url": "https://coreweave.com/careers/job?4686509006&board=coreweave&gh_jid=4686509006"
+},
+"gh4686665006": {
+"dept": "Global Field Organization",
+"first_seen": "2026-12-17",
+"loc": "London, UK",
+"pay": null,
+"terms": [
+"CoreWeave",
+"InfiniBand",
+"RoCE"
+],
+"themes": [],
+"title": "Account Solution Architect",
+"url": "https://coreweave.com/careers/job?4686665006&board=coreweave&gh_jid=4686665006"
+},
+"gh4686696006": {
+"dept": "Global Field Organization",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA ",
+"pay": 176500.0,
+"terms": [
+"CoreWeave",
+"InfiniBand",
+"LlamaIndex"
+],
+"themes": [
+"ai"
+],
+"title": "Account Solution Architect",
+"url": "https://coreweave.com/careers/job?4686696006&board=coreweave&gh_jid=4686696006"
+},
+"gh4687145006": {
+"dept": "Global Field Organization",
+"first_seen": "2026-12-17",
+"loc": "New York, NY",
+"pay": 176500.0,
+"terms": [
+"CoreWeave",
+"InfiniBand",
+"LlamaIndex"
+],
+"themes": [
+"ai"
+],
+"title": "Account Solution Architect - Financial Services",
+"url": "https://coreweave.com/careers/job?4687145006&board=coreweave&gh_jid=4687145006"
+},
+"gh4687417006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX",
+"pay": 114000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"controls"
+],
+"title": "Senior Associate, SEC Reporting & Technical Accounting",
+"url": "https://coreweave.com/careers/job?4687417006&board=coreweave&gh_jid=4687417006"
+},
+"gh4687824006": {
+"dept": "Data Center - COR",
+"first_seen": "2026-12-17",
+"loc": "Afton, TX",
+"pay": 74000.0,
+"terms": [
+"CoreWeave",
+"JunOS"
+],
+"themes": [],
+"title": "Data Center Technician - Afton, TX",
+"url": "https://coreweave.com/careers/job?4687824006&board=coreweave&gh_jid=4687824006"
+},
+"gh4688540006": {
+"dept": "Global Field Organization",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL / Seattle, WA / Los Angeles, CA / San Francisco, CA / Toronto, ON",
+"pay": 180000.0,
+"terms": [
+"CoreWeave",
+"PoVs"
+],
+"themes": [],
+"title": "Account Executive - Greenfield",
+"url": "https://coreweave.com/careers/job?4688540006&board=coreweave&gh_jid=4688540006"
+},
+"gh4688572006": {
+"dept": "Global Field Organization - T&I",
+"first_seen": "2026-12-17",
+"loc": "London, UK",
+"pay": null,
+"terms": [
+"CoreWeave",
+"InfiniBand",
+"RoCE",
+"WireGuard"
+],
+"themes": [],
+"title": "Senior Specialist Field Engineer - Networking",
+"url": "https://coreweave.com/careers/job?4688572006&board=coreweave&gh_jid=4688572006"
+},
+"gh4688589006": {
+"dept": "Global Field Organization - T&I",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / San Francisco, CA / Bellevue, WA",
+"pay": 231500.0,
+"terms": [
+"CoreWeave",
+"InfiniBand",
+"RoCE"
+],
+"themes": [],
+"title": "Senior Specialist Field Engineer - Compute Infrastructure",
+"url": "https://coreweave.com/careers/job?4688589006&board=coreweave&gh_jid=4688589006"
+},
+"gh4689202006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA",
+"pay": 147500.0,
+"terms": [
+"Big 4",
+"CoreWeave"
+],
+"themes": [
+"launch"
+],
+"title": "Revenue Accounting Manager",
+"url": "https://coreweave.com/careers/job?4689202006&board=coreweave&gh_jid=4689202006"
+},
+"gh4689526006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX",
+"pay": 192500.0,
+"terms": [
+"CoreWeave",
+"Tier-1"
+],
+"themes": [
+"controls",
+"erp"
+],
+"title": "Director, Operations Accounting - Supply Chain",
+"url": "https://coreweave.com/careers/job?4689526006&board=coreweave&gh_jid=4689526006"
+},
+"gh4689787006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ",
+"pay": 183500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Operations Engineering Manager, Fleet Reliability",
+"url": "https://coreweave.com/careers/job?4689787006&board=coreweave&gh_jid=4689787006"
+},
+"gh4689900006": {
+"dept": "People",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX / Livingston, NJ",
+"pay": 141500.0,
+"terms": [
+"CoreWeave",
+"Design"
+],
+"themes": [],
+"title": "Learning Partner, Data Center Operations",
+"url": "https://coreweave.com/careers/job?4689900006&board=coreweave&gh_jid=4689900006"
+},
+"gh4690150006": {
+"dept": "Global Field Organization",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON",
+"pay": null,
+"terms": [
+"CoreWeave",
+"PoVs"
+],
+"themes": [],
+"title": "Account Executive - Greenfield - Toronto",
+"url": "https://coreweave.com/careers/job?4690150006&board=coreweave&gh_jid=4690150006"
+},
+"gh4690321006": {
+"dept": "Marketing",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / Sunnyvale, CA",
+"pay": 231000.0,
+"terms": [
+"CoreWeave",
+"NeurIPS"
+],
+"themes": [
+"ai"
+],
+"title": "Director of Product Marketing, AI Solutions",
+"url": "https://coreweave.com/careers/job?4690321006&board=coreweave&gh_jid=4690321006"
+},
+"gh4690387006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY ",
+"pay": 173500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior Special Projects Manager",
+"url": "https://coreweave.com/careers/job?4690387006&board=coreweave&gh_jid=4690387006"
+},
+"gh4691986006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 231500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Staff Technical Program Manager - Compute & Infrastructure Service",
+"url": "https://coreweave.com/careers/job?4691986006&board=coreweave&gh_jid=4691986006"
+},
+"gh4692003006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / Bellevue, WA",
+"pay": 212000.0,
+"terms": [
+"CoreWeave",
+"OpenTelemetry",
+"TensorRT"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer - Performance Optimization",
+"url": "https://coreweave.com/careers/job?4692003006&board=coreweave&gh_jid=4692003006"
+},
+"gh4692028006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / Bellevue, WA",
+"pay": 212000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer II, Applied Training",
+"url": "https://coreweave.com/careers/job?4692028006&board=coreweave&gh_jid=4692028006"
+},
+"gh4692257006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Chicago, Illinois",
+"pay": 240500.0,
+"terms": [
+"CoreWeave",
+"InfiniBand",
+"RoCE"
+],
+"themes": [],
+"title": "Principal Engineer, IaaS",
+"url": "https://coreweave.com/careers/job?4692257006&board=coreweave&gh_jid=4692257006"
+},
+"gh4692585006": {
+"dept": "Global Field Organization",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / San Francisco, CA / Bellevue, WA",
+"pay": 241000.0,
+"terms": [
+"CoreWeave",
+"TensorRT"
+],
+"themes": [
+"ai"
+],
+"title": "Solution Specialist, AI Runtime Services",
+"url": "https://coreweave.com/careers/job?4692585006&board=coreweave&gh_jid=4692585006"
+},
+"gh4692917006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / San Fransisco, CA / Sunnyvale, CA / Bellevue, WA",
+"pay": 241000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior Manager, Production Engineering",
+"url": "https://coreweave.com/careers/job?4692917006&board=coreweave&gh_jid=4692917006"
+},
+"gh4693203006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX",
+"pay": 114000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior Accountant, Accounts Payable",
+"url": "https://coreweave.com/careers/job?4693203006&board=coreweave&gh_jid=4693203006"
+},
+"gh4693265006": {
+"dept": "People",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY",
+"pay": null,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior Executive Talent Sourcer (Contract) \u2013 Business, Operations & IT",
+"url": "https://coreweave.com/careers/job?4693265006&board=coreweave&gh_jid=4693265006"
+},
+"gh4693446006": {
+"dept": "Global Field Organization",
+"first_seen": "2026-12-17",
+"loc": "Washington, D.C.",
+"pay": 192500.0,
+"terms": [
+"AI Hyperscaler",
+"CoreWeave",
+"FedRAMP",
+"GovCloud",
+"LangChain",
+"LlamaIndex"
+],
+"themes": [
+"ai"
+],
+"title": "Solutions Architect",
+"url": "https://coreweave.com/careers/job?4693446006&board=coreweave&gh_jid=4693446006"
+},
+"gh4694168006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 347500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"ai"
+],
+"title": "Vice President of Compute Services",
+"url": "https://coreweave.com/careers/job?4694168006&board=coreweave&gh_jid=4694168006"
+},
+"gh4695106006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / San Francisco, CA / Sunnyvale, CA / Bellevue, WA",
+"pay": 212000.0,
+"terms": [
+"AstraZeneca",
+"CoreWeave",
+"FastAPI",
+"WebSockets"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer, W&B Agent - W&B",
+"url": "https://coreweave.com/careers/job?4695106006&board=coreweave&gh_jid=4695106006"
+},
+"gh4696256006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / San Francisco, CA / Bellevue, WA",
+"pay": 234500.0,
+"terms": [
+"ClickHouse",
+"CoreWeave",
+"Engineer I",
+"PubSub"
+],
+"themes": [],
+"title": "Senior Engineer I",
+"url": "https://coreweave.com/careers/job?4696256006&board=coreweave&gh_jid=4696256006"
+},
+"gh4696332006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY",
+"pay": 212000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Software Engineer, Gateway & Networking Infrastructure",
+"url": "https://coreweave.com/careers/job?4696332006&board=coreweave&gh_jid=4696332006"
+},
+"gh4697100006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / Bellevue, WA",
+"pay": 212000.0,
+"terms": [
+"CoreWeave",
+"CuTe",
+"TensorRT"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer - GPU Kernel Authoring & Optimization",
+"url": "https://coreweave.com/careers/job?4697100006&board=coreweave&gh_jid=4697100006"
+},
+"gh4699342006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / Bellevue, WA",
+"pay": 212000.0,
+"terms": [
+"CoreWeave",
+"FinOps",
+"RevOps"
+],
+"themes": [],
+"title": "Senior Software Engineer- Billing Product",
+"url": "https://coreweave.com/careers/job?4699342006&board=coreweave&gh_jid=4699342006"
+},
+"gh4699370006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 178500.0,
+"terms": [
+"CoreWeave",
+"GitOps",
+"KubeOps"
+],
+"themes": [],
+"title": "Senior Engineer, Compute Services (Kubernetes, Bare Metal)",
+"url": "https://coreweave.com/careers/job?4699370006&board=coreweave&gh_jid=4699370006"
+},
+"gh4699657006": {
+"dept": "Global Field Organization",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / Sunnyvale, CA / San Francisco, CA / Seattle, WA",
+"pay": 156000.0,
+"terms": [
+"CoreWeave",
+"MuJoCo",
+"OpenUSD"
+],
+"themes": [],
+"title": "Senior Business Development Manager, Physical AI ",
+"url": "https://coreweave.com/careers/job?4699657006&board=coreweave&gh_jid=4699657006"
+},
+"gh4699663006": {
+"dept": "Data Center - COR",
+"first_seen": "2026-12-17",
+"loc": "Dalton, GA",
+"pay": 74000.0,
+"terms": [
+"JunOS"
+],
+"themes": [],
+"title": "Data Center Technician - Dalton, GA ",
+"url": "https://coreweave.com/careers/job?4699663006&board=coreweave&gh_jid=4699663006"
+},
+"gh4700154006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 178500.0,
+"terms": [
+"InfiniBand",
+"RoCE"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Systems Engineer",
+"url": "https://coreweave.com/careers/job?4700154006&board=coreweave&gh_jid=4700154006"
+},
+"gh4701022006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA / San Francisco, CA",
+"pay": 203000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Network Security Engineer, Operational Technology",
+"url": "https://coreweave.com/careers/job?4701022006&board=coreweave&gh_jid=4701022006"
+},
+"gh4701326006": {
+"dept": "Legal & Government Affairs",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / San Francisco, CA / Bellevue, WA",
+"pay": 183500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior Counsel, Global Supply Chain",
+"url": "https://coreweave.com/careers/job?4701326006&board=coreweave&gh_jid=4701326006"
+},
+"gh4701473006": {
+"dept": "Global Field Organization",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA / Boston, MA",
+"pay": 212000.0,
+"terms": [
+"CoreWeave",
+"InfiniBand",
+"LlamaIndex",
+"PoCs"
+],
+"themes": [
+"ai"
+],
+"title": "Account Solutions Architect - Greenfield",
+"url": "https://coreweave.com/careers/job?4701473006&board=coreweave&gh_jid=4701473006"
+},
+"gh4701477006": {
+"dept": "Global Field Organization",
+"first_seen": "2026-12-17",
+"loc": "Seattle, WA",
+"pay": 212000.0,
+"terms": [
+"CoreWeave",
+"InfiniBand",
+"LlamaIndex"
+],
+"themes": [
+"ai"
+],
+"title": "Account Solutions Architect - Engaged",
+"url": "https://coreweave.com/careers/job?4701477006&board=coreweave&gh_jid=4701477006"
+},
+"gh4701490006": {
+"dept": "Global Field Organization",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / San Francisco, CA / Seattle, WA / New York, NY",
+"pay": 172000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior Field Business Development Manager",
+"url": "https://coreweave.com/careers/job?4701490006&board=coreweave&gh_jid=4701490006"
+},
+"gh4701730006": {
+"dept": "Data Center - COR",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / Bellevue, WA / Reno, NV / Phoenix, AZ",
+"pay": 96000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Technical Deployment Lead",
+"url": "https://coreweave.com/careers/job?4701730006&board=coreweave&gh_jid=4701730006"
+},
+"gh4702034006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA",
+"pay": 212000.0,
+"terms": [
+"AstraZeneca",
+"ClickHouse",
+"CoreWeave"
+],
+"themes": [
+"ai"
+],
+"title": "Engineering Manager, Weave - W&B",
+"url": "https://coreweave.com/careers/job?4702034006&board=coreweave&gh_jid=4702034006"
+},
+"gh4702199006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX",
+"pay": 157500.0,
+"terms": [],
+"themes": [
+"controls"
+],
+"title": "Senior Manager, Technical Accounting",
+"url": "https://coreweave.com/careers/job?4702199006&board=coreweave&gh_jid=4702199006"
+},
+"gh4702204006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX / Bellevue, WA / San Francisco, CA / Sunnyvale, CA / Livingston, NJ / New York, NY",
+"pay": 125500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"controls"
+],
+"title": "Senior Accountant, Debt Accounting",
+"url": "https://coreweave.com/careers/job?4702204006&board=coreweave&gh_jid=4702204006"
+},
+"gh4702775006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / Bellevue, WA",
+"pay": 241000.0,
+"terms": [
+"CockroachDB",
+"CoreWeave",
+"NewSQL",
+"TiDB"
+],
+"themes": [],
+"title": "Staff Engineer, Data Infrastructure Services",
+"url": "https://coreweave.com/careers/job?4702775006&board=coreweave&gh_jid=4702775006"
+},
+"gh4702966006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / Bellevue, WA",
+"pay": 212000.0,
+"terms": [
+"CoreWeave",
+"InfiniBand",
+"MetricsQL",
+"OpenTelemetry",
+"PromQL",
+"RoCE"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer - AI Infrastructure Performance Insights & Observability",
+"url": "https://coreweave.com/careers/job?4702966006&board=coreweave&gh_jid=4702966006"
+},
+"gh4703191006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": null,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Staff Product Manager - Core Compute Services",
+"url": "https://coreweave.com/careers/job?4703191006&board=coreweave&gh_jid=4703191006"
+},
+"gh4703194006": {
+"dept": "Global Field Organization - T&I",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / San Francisco, CA",
+"pay": 212000.0,
+"terms": [
+"CoreWeave",
+"GenAI"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Specialist Field Engineer - SaaS",
+"url": "https://coreweave.com/careers/job?4703194006&board=coreweave&gh_jid=4703194006"
+},
+"gh4703200006": {
+"dept": "Global Field Organization - COR",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / San Francisco, CA",
+"pay": 212000.0,
+"terms": [
+"CoreWeave",
+"LangChain",
+"LlamaIndex"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Forward Deployed Engineer, AI Agents",
+"url": "https://coreweave.com/careers/job?4703200006&board=coreweave&gh_jid=4703200006"
+},
+"gh4703221006": {
+"dept": "Global Field Organization - COR",
+"first_seen": "2026-12-17",
+"loc": "Japan",
+"pay": null,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Technical Support Engineer II",
+"url": "https://coreweave.com/careers/job?4703221006&board=coreweave&gh_jid=4703221006"
+},
+"gh4703602006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 203500.0,
+"terms": [
+"CoreWeave",
+"VictoriaMetrics"
+],
+"themes": [],
+"title": "Engineering Manager, Fleet Engineering",
+"url": "https://coreweave.com/careers/job?4703602006&board=coreweave&gh_jid=4703602006"
+},
+"gh4703683006": {
+"dept": "People",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA ",
+"pay": 147500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior People Business Partner - Product & Engineering",
+"url": "https://coreweave.com/careers/job?4703683006&board=coreweave&gh_jid=4703683006"
+},
+"gh4703808006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX",
+"pay": 134000.0,
+"terms": [
+"Big 4",
+"CoreWeave"
+],
+"themes": [
+"controls",
+"separation"
+],
+"title": "Operations Accounting - Inventory Manager",
+"url": "https://coreweave.com/careers/job?4703808006&board=coreweave&gh_jid=4703808006"
+},
+"gh4703844006": {
+"dept": "Monolith T&I",
+"first_seen": "2026-12-17",
+"loc": "London, England",
+"pay": null,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"ai"
+],
+"title": "Staff Software Engineer - Physical AI",
+"url": "https://coreweave.com/careers/job?4703844006&board=coreweave&gh_jid=4703844006"
+},
+"gh4705786006": {
+"dept": "Global Field Organization",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA",
+"pay": 185000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Account Manager, Engaged - Sunnyvale",
+"url": "https://coreweave.com/careers/job?4705786006&board=coreweave&gh_jid=4705786006"
+},
+"gh4705790006": {
+"dept": "Global Field Organization",
+"first_seen": "2026-12-17",
+"loc": "Los Angeles, California",
+"pay": 185000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Account Manager, Engaged - Los Angeles",
+"url": "https://coreweave.com/careers/job?4705790006&board=coreweave&gh_jid=4705790006"
+},
+"gh4706068006": {
+"dept": "Global Field Organization",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / San Francisco, CA",
+"pay": 207000.0,
+"terms": [
+"BioNeMo",
+"CoreWeave",
+"InfiniBand"
+],
+"themes": [
+"ai"
+],
+"title": "GTM Solution Specialist - Healthcare & Life Sciences",
+"url": "https://coreweave.com/careers/job?4706068006&board=coreweave&gh_jid=4706068006"
+},
+"gh4706070006": {
+"dept": "Global Field Organization",
+"first_seen": "2026-12-17",
+"loc": " Bellevue, WA / Dallas, TX / Livingston, NJ / Manhattan, NY / San Francisco, CA / Sunnyvale, CA",
+"pay": 207000.0,
+"terms": [
+"CoreWeave",
+"TensorRT"
+],
+"themes": [
+"ai"
+],
+"title": "Principal Solutions Specialist, Inference",
+"url": "https://coreweave.com/careers/job?4706070006&board=coreweave&gh_jid=4706070006"
+},
+"gh4706072006": {
+"dept": "Global Field Organization",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / San Francisco, CA",
+"pay": 231000.0,
+"terms": [
+"CoreWeave",
+"InfiniBand",
+"RoCE"
+],
+"themes": [],
+"title": "Principal, GTM Solution Specialist",
+"url": "https://coreweave.com/careers/job?4706072006&board=coreweave&gh_jid=4706072006"
+},
+"gh4706074006": {
+"dept": "Global Field Organization",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA / Seattle, WA",
+"pay": 231000.0,
+"terms": [
+"CoreWeave",
+"DeepSpeed",
+"InfiniBand",
+"RoCE"
+],
+"themes": [],
+"title": "Principal Solution Specialist, Core Services",
+"url": "https://coreweave.com/careers/job?4706074006&board=coreweave&gh_jid=4706074006"
+},
+"gh4707446006": {
+"dept": "Legal & Government Affairs",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX",
+"pay": 174000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior Counsel, Commercial - Americas",
+"url": "https://coreweave.com/careers/job?4707446006&board=coreweave&gh_jid=4707446006"
+},
+"gh4708261006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA, Sunnyvale, CA, New York, NY",
+"pay": 212000.0,
+"terms": [
+"CoreWeave",
+"Engineer I",
+"Engineer II",
+"GitOps"
+],
+"themes": [],
+"title": "Senior Engineer, Prime Systems & Services",
+"url": "https://coreweave.com/careers/job?4708261006&board=coreweave&gh_jid=4708261006"
+},
+"gh4708305006": {
+"dept": "Legal & Government Affairs",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ, New York, NY, Washington D.C., Dallas, TX",
+"pay": 201000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior Counsel, Cyber Security and Incident Response",
+"url": "https://coreweave.com/careers/job?4708305006&board=coreweave&gh_jid=4708305006"
+},
+"gh4708357006": {
+"dept": "Legal & Government Affairs",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA / Washington, D.C. / Dallas, TX",
+"pay": 207000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"expansion"
+],
+"title": "Associate General Counsel, Product Regulatory",
+"url": "https://coreweave.com/careers/job?4708357006&board=coreweave&gh_jid=4708357006"
+},
+"gh4709155006": {
+"dept": "Global Field Organization - COR",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA",
+"pay": null,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"ai"
+],
+"title": "AI Engineer",
+"url": "https://coreweave.com/careers/job?4709155006&board=coreweave&gh_jid=4709155006"
+},
+"gh4709301006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA /  San Francisco, CA /  Sunnyvale, CA",
+"pay": 212000.0,
+"terms": [
+"CoreWeave",
+"SageMaker"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Product Manager, W&B Models",
+"url": "https://coreweave.com/careers/job?4709301006&board=coreweave&gh_jid=4709301006"
+},
+"gh4709343006": {
+"dept": "Global Field Organization - COR",
+"first_seen": "2026-12-17",
+"loc": "Washington, D.C.",
+"pay": 192500.0,
+"terms": [
+"CoreWeave",
+"FedRAMP"
+],
+"themes": [],
+"title": "Senior Specialist Field Engineer, Federal Security",
+"url": "https://coreweave.com/careers/job?4709343006&board=coreweave&gh_jid=4709343006"
+},
+"gh4709392006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 212000.0,
+"terms": [
+"CoreWeave",
+"KubeVirt"
+],
+"themes": [],
+"title": "Sr. Software Engineer II, Sandboxes & Virtualization",
+"url": "https://coreweave.com/careers/job?4709392006&board=coreweave&gh_jid=4709392006"
+},
+"gh4709398006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / New York City, NY / Livingston, NJ",
+"pay": 178500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior Software Engineer, Network Datapath Monitoring/Observability",
+"url": "https://coreweave.com/careers/job?4709398006&board=coreweave&gh_jid=4709398006"
+},
+"gh4709751006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA",
+"pay": 212000.0,
+"terms": [
+"CoreWeave",
+"OpenID"
+],
+"themes": [],
+"title": "Senior Engineer, Security Products",
+"url": "https://coreweave.com/careers/job?4709751006&board=coreweave&gh_jid=4709751006"
+},
+"gh4710109006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX / Bellevue, WA",
+"pay": 125500.0,
+"terms": [
+"Big 4",
+"CoreWeave"
+],
+"themes": [],
+"title": "Sr. Accountant, JV & VIE",
+"url": "https://coreweave.com/careers/job?4710109006&board=coreweave&gh_jid=4710109006"
+},
+"gh4710569006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / Bellevue, WA",
+"pay": 147500.0,
+"terms": [
+"Big 4",
+"CoreWeave"
+],
+"themes": [
+"controls"
+],
+"title": "Manager, Technical Revenue Accounting",
+"url": "https://coreweave.com/careers/job?4710569006&board=coreweave&gh_jid=4710569006"
+},
+"gh4710660006": {
+"dept": "People",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX",
+"pay": 119000.0,
+"terms": [
+"Analyst",
+"CoreWeave"
+],
+"themes": [],
+"title": "Global Mobility Program Analyst",
+"url": "https://coreweave.com/careers/job?4710660006&board=coreweave&gh_jid=4710660006"
+},
+"gh4710738006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / Sunnyvale, CA / Bellevue, WA",
+"pay": 178500.0,
+"terms": [
+"CoreWeave",
+"KubeVirt"
+],
+"themes": [],
+"title": "Sr. Software Engineer, Sandboxes & Virtualization",
+"url": "https://coreweave.com/careers/job?4710738006&board=coreweave&gh_jid=4710738006"
+},
+"gh4711013006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX",
+"pay": 114000.0,
+"terms": [
+"Big 4",
+"BlackLine",
+"CoreWeave",
+"FloQast"
+],
+"themes": [
+"controls",
+"ai"
+],
+"title": "Senior Corporate Accountant",
+"url": "https://coreweave.com/careers/job?4711013006&board=coreweave&gh_jid=4711013006"
+},
+"gh4711345006": {
+"dept": "Global Field Organization - COR",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY",
+"pay": 122000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"ai"
+],
+"title": "Technical Support Engineer II -  CoreWeave Forge",
+"url": "https://coreweave.com/careers/job?4711345006&board=coreweave&gh_jid=4711345006"
+},
+"gh4711372006": {
+"dept": "People",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ ",
+"pay": 147500.0,
+"terms": [
+"CoreWeave",
+"Design"
+],
+"themes": [],
+"title": "Compensation Lead",
+"url": "https://coreweave.com/careers/job?4711372006&board=coreweave&gh_jid=4711372006"
+},
+"gh4712126006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / Sunnyvale, CA ",
+"pay": 265000.0,
+"terms": [
+"CoreWeave",
+"OpenID"
+],
+"themes": [],
+"title": "Principal Engineer, Distributed Systems",
+"url": "https://coreweave.com/careers/job?4712126006&board=coreweave&gh_jid=4712126006"
+},
+"gh4712281006": {
+"dept": "Marketing",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA / Livingston, NJ / Manhattan, NY",
+"pay": 207000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Manager, Marketing Research & Intelligence",
+"url": "https://coreweave.com/careers/job?4712281006&board=coreweave&gh_jid=4712281006"
+},
+"gh4712385006": {
+"dept": "Information Technology",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA / Sunnyvale, CA / San Francisco, CA / Livingston, NJ / Manhattan, NY / Philadelphia, PA / Dallas, TX",
+"pay": 178500.0,
+"terms": [
+"CoreWeave",
+"LangGraph",
+"StarRocks"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer I",
+"url": "https://coreweave.com/careers/job?4712385006&board=coreweave&gh_jid=4712385006"
+},
+"gh4712504006": {
+"dept": "Supply Chain & Capacity Operations - G&A",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 183500.0,
+"terms": [
+"CapEx",
+"CoreWeave",
+"Manager",
+"OpEx",
+"Support"
+],
+"themes": [
+"launch"
+],
+"title": "Sr. Infrastructure Capacity Program Manager, NPI",
+"url": "https://coreweave.com/careers/job?4712504006&board=coreweave&gh_jid=4712504006"
+},
+"gh4712531006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 212000.0,
+"terms": [
+"AI Hyperscaler",
+"CoreWeave"
+],
+"themes": [],
+"title": "Technical Program Manager (TPM) \u2013 Global Expansion (Network infrastructure)",
+"url": "https://coreweave.com/careers/job?4712531006&board=coreweave&gh_jid=4712531006"
+},
+"gh4712580006": {
+"dept": "Data Center - G&A",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / San Francisco, CA / Bellevue, WA",
+"pay": 176500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Sr Technical Due Diligence Design Engineer",
+"url": "https://coreweave.com/careers/job?4712580006&board=coreweave&gh_jid=4712580006"
+},
+"gh4712583006": {
+"dept": "Data Center - G&A",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / San Francisco, CA / Bellevue, WA",
+"pay": 207000.0,
+"terms": [
+"AutoCAD",
+"CoreWeave",
+"Management"
+],
+"themes": [],
+"title": "Staff White Space Design Engineer",
+"url": "https://coreweave.com/careers/job?4712583006&board=coreweave&gh_jid=4712583006"
+},
+"gh4712768006": {
+"dept": "Global Field Organization - COR",
+"first_seen": "2026-12-17",
+"loc": "San Francisco. CA / Sunnyvale, CA / Bellevue, WA",
+"pay": 212000.0,
+"terms": [
+"CoreWeave",
+"GitOps",
+"InfiniBand",
+"OpenTelemetry",
+"ServiceAccounts"
+],
+"themes": [],
+"title": "Senior Specialist Field Engineer - Kubernetes",
+"url": "https://coreweave.com/careers/job?4712768006&board=coreweave&gh_jid=4712768006"
+},
+"gh4713239006": {
+"dept": "Data Center - COR",
+"first_seen": "2026-12-17",
+"loc": "Reno, NV",
+"pay": 150500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Facilities Technical Manager",
+"url": "https://coreweave.com/careers/job?4713239006&board=coreweave&gh_jid=4713239006"
+},
+"gh4713540006": {
+"dept": "Data Center - COR",
+"first_seen": "2026-12-17",
+"loc": "Marble, NC",
+"pay": 150500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Facilities Technical Manager",
+"url": "https://coreweave.com/careers/job?4713540006&board=coreweave&gh_jid=4713540006"
+},
+"gh4713581006": {
+"dept": "Supply Chain & Capacity Operations - T&I",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA /  Bellevue, WA",
+"pay": 207000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"launch"
+],
+"title": "Staff Technical Sourcing Manager",
+"url": "https://coreweave.com/careers/job?4713581006&board=coreweave&gh_jid=4713581006"
+},
+"gh4713646006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 362500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "VP, Enterprise Risk & Compliance ",
+"url": "https://coreweave.com/careers/job?4713646006&board=coreweave&gh_jid=4713646006"
+},
+"gh4713653006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 215500.0,
+"terms": [
+"CoreWeave",
+"Manager"
+],
+"themes": [],
+"title": "Senior Technical Program Manager \u2013 Fleet Delivery & Capacity Management",
+"url": "https://coreweave.com/careers/job?4713653006&board=coreweave&gh_jid=4713653006"
+},
+"gh4713940006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, Bellevue, WA, Sunnyvale, CA, New York, Livingston, NJ",
+"pay": 265000.0,
+"terms": [
+"AstraZeneca",
+"CoreWeave"
+],
+"themes": [
+"ai"
+],
+"title": "Principal Software Engineer - Models",
+"url": "https://coreweave.com/careers/job?4713940006&board=coreweave&gh_jid=4713940006"
+},
+"gh4714164006": {
+"dept": "Data Center - G&A",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / San Francisco, CA / Bellevue, WA",
+"pay": 176500.0,
+"terms": [
+"CoreWeave",
+"Leadership",
+"Management",
+"Reporting"
+],
+"themes": [],
+"title": "Sr Data Center Design Manager",
+"url": "https://coreweave.com/careers/job?4714164006&board=coreweave&gh_jid=4714164006"
+},
+"gh4714302006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX",
+"pay": 114000.0,
+"terms": [
+"Accountant",
+"Accounting",
+"CoreWeave",
+"Setup",
+"SiteTracker"
+],
+"themes": [],
+"title": "Sr. Accountant, DC Construction - Project Accounting",
+"url": "https://coreweave.com/careers/job?4714302006&board=coreweave&gh_jid=4714302006"
+},
+"gh4714306006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX",
+"pay": 134000.0,
+"terms": [
+"Big 4",
+"CoreWeave"
+],
+"themes": [],
+"title": "Manager, Property Accounting",
+"url": "https://coreweave.com/careers/job?4714306006&board=coreweave&gh_jid=4714306006"
+},
+"gh4714315006": {
+"dept": "People",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ",
+"pay": 212000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Director, Compensation",
+"url": "https://coreweave.com/careers/job?4714315006&board=coreweave&gh_jid=4714315006"
+},
+"gh4714361006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / Sunnyvale, CA",
+"pay": 188500.0,
+"terms": [
+"CoreWeave",
+"HiveQL"
+],
+"themes": [],
+"title": "Senior Security Engineer, Detection Engineer",
+"url": "https://coreweave.com/careers/job?4714361006&board=coreweave&gh_jid=4714361006"
+},
+"gh4714715006": {
+"dept": "Data Center - COR",
+"first_seen": "2026-12-17",
+"loc": "West Chicago, IL",
+"pay": 176500.0,
+"terms": [
+"CoreWeave",
+"Management",
+"Manager"
+],
+"themes": [],
+"title": "Senior Construction Manager - Data Center Construction",
+"url": "https://coreweave.com/careers/job?4714715006&board=coreweave&gh_jid=4714715006"
+},
+"gh4714818006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA / Sunnyvale, CA / Bellevue, WA",
+"pay": 212000.0,
+"terms": [
+"BeeGFS",
+"ClickHouse",
+"CockroachDB",
+"CoreWeave",
+"InfiniBand",
+"RoCE"
+],
+"themes": [],
+"title": "Senior Engineer II, Storage (File)",
+"url": "https://coreweave.com/careers/job?4714818006&board=coreweave&gh_jid=4714818006"
+},
+"gh4715039006": {
+"dept": "Global Field Organization - COR",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / San Francisco, CA / Bellevue, WA / New York, NY",
+"pay": 115500.0,
+"terms": [
+"CentOS",
+"CoreWeave",
+"SuperMicro"
+],
+"themes": [],
+"title": "Technical Support Engineer (Bare Metal)",
+"url": "https://coreweave.com/careers/job?4715039006&board=coreweave&gh_jid=4715039006"
+},
+"gh4715666006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA/Bellevue, WA",
+"pay": 241000.0,
+"terms": [
+"CockroachDB",
+"CoreWeave",
+"CosmosDB",
+"MongoDB",
+"TiDB"
+],
+"themes": [],
+"title": "Senior Manager, Managed Databases",
+"url": "https://coreweave.com/careers/job?4715666006&board=coreweave&gh_jid=4715666006"
+},
+"gh4715833006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX",
+"pay": 134000.0,
+"terms": [
+"Big 4",
+"CoStar",
+"CoreWeave"
+],
+"themes": [
+"controls"
+],
+"title": "Manager, Lease Operations Accounting",
+"url": "https://coreweave.com/careers/job?4715833006&board=coreweave&gh_jid=4715833006"
+},
+"gh4715838006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX",
+"pay": 114000.0,
+"terms": [
+"Big 4",
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior Accountant, Treasury Accounting",
+"url": "https://coreweave.com/careers/job?4715838006&board=coreweave&gh_jid=4715838006"
+},
+"gh4715844006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX",
+"pay": 114000.0,
+"terms": [
+"CoreWeave",
+"RevOps"
+],
+"themes": [
+"collections",
+"expansion",
+"ai"
+],
+"title": "Senior Credit & Collections Analyst",
+"url": "https://coreweave.com/careers/job?4715844006&board=coreweave&gh_jid=4715844006"
+},
+"gh4716413006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX",
+"pay": 114000.0,
+"terms": [
+"Big 4",
+"BlackLine",
+"CoreWeave",
+"FloQast"
+],
+"themes": [
+"controls",
+"ai"
+],
+"title": "Senior Accountant, Financial Close & Reporting",
+"url": "https://coreweave.com/careers/job?4716413006&board=coreweave&gh_jid=4716413006"
+},
+"gh4716488006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 178500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior Software Engineer, PKI",
+"url": "https://coreweave.com/careers/job?4716488006&board=coreweave&gh_jid=4716488006"
+},
+"gh4716538006": {
+"dept": "Data Center - G&A",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / San Francisco, CA / Bellevue, WA",
+"pay": 231000.0,
+"terms": [
+"Assignment",
+"CoreWeave",
+"Handoffs",
+"Management",
+"Managers"
+],
+"themes": [],
+"title": "Director, Design Management",
+"url": "https://coreweave.com/careers/job?4716538006&board=coreweave&gh_jid=4716538006"
+},
+"gh4717065006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX / Sunnyvale, CA",
+"pay": 147500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"erp"
+],
+"title": "Accounting Enablement Manager",
+"url": "https://coreweave.com/careers/job?4717065006&board=coreweave&gh_jid=4717065006"
+},
+"gh4717262006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY/ Bellevue, WA",
+"pay": null,
+"terms": [
+"Are 4",
+"CoreWeave"
+],
+"themes": [
+"winddown"
+],
+"title": "Senior Hardware Engineer, Server Infrastructure",
+"url": "https://coreweave.com/careers/job?4717262006&board=coreweave&gh_jid=4717262006"
+},
+"gh4717275006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 156500.0,
+"terms": [
+"CoreWeave",
+"DevFROps",
+"PagerDuty"
+],
+"themes": [],
+"title": "Knowledge Architect, Fleet",
+"url": "https://coreweave.com/careers/job?4717275006&board=coreweave&gh_jid=4717275006"
+},
+"gh4717280006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA / Sunnyvale, CA / New York, NY / Livingston, NJ / San Francisco, CA",
+"pay": 212000.0,
+"terms": [
+"CoreWeave",
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Security Engineer, Networking",
+"url": "https://coreweave.com/careers/job?4717280006&board=coreweave&gh_jid=4717280006"
+},
+"gh4717371006": {
+"dept": "Information Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / Bellevue, WA",
+"pay": 212000.0,
+"terms": [
+"CoreWeave",
+"PeopleOps"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Systems Engineer, Enterprise AI Platforms",
+"url": "https://coreweave.com/careers/job?4717371006&board=coreweave&gh_jid=4717371006"
+},
+"gh4717418006": {
+"dept": "People",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA / Sunnyvale, CA / Dallas, TX",
+"pay": 124500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "People Business Partner- Data Center Operations",
+"url": "https://coreweave.com/careers/job?4717418006&board=coreweave&gh_jid=4717418006"
+},
+"gh4717610006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / San Francisco, CA / Sunnyvale, CA / Manhattan, NY ",
+"pay": 156500.0,
+"terms": [],
+"themes": [],
+"title": "Senior Security Operations Engineer ",
+"url": "https://coreweave.com/careers/job?4717610006&board=coreweave&gh_jid=4717610006"
+},
+"gh4717711006": {
+"dept": "Information Technology",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX",
+"pay": 127000.0,
+"terms": [
+"CoreWeave",
+"Developer I",
+"RevOps"
+],
+"themes": [],
+"title": "Business System Engineer",
+"url": "https://coreweave.com/careers/job?4717711006&board=coreweave&gh_jid=4717711006"
+},
+"gh4718129006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA / Bellevue, WA",
+"pay": 140000.0,
+"terms": [
+"AstraZeneca",
+"CoreWeave",
+"GenAI"
+],
+"themes": [
+"ai"
+],
+"title": "Software Engineer, Weave - W&B",
+"url": "https://coreweave.com/careers/job?4718129006&board=coreweave&gh_jid=4718129006"
+},
+"gh4718134006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "New York, NY",
+"pay": 96500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Strategic Finance Analyst",
+"url": "https://coreweave.com/careers/job?4718134006&board=coreweave&gh_jid=4718134006"
+},
+"gh4718149006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX / Bellevue, WA",
+"pay": 96500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Accountant, JV & VIE",
+"url": "https://coreweave.com/careers/job?4718149006&board=coreweave&gh_jid=4718149006"
+},
+"gh4718153006": {
+"dept": "Legal & Government Affairs",
+"first_seen": "2026-12-17",
+"loc": "Remote - Texas",
+"pay": 167000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior State Government Affairs Manager, Texas & Southeast",
+"url": "https://coreweave.com/careers/job?4718153006&board=coreweave&gh_jid=4718153006"
+},
+"gh4718155006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 178500.0,
+"terms": [
+"CoreWeave",
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Security Engineer, Networking",
+"url": "https://coreweave.com/careers/job?4718155006&board=coreweave&gh_jid=4718155006"
+},
+"gh4718445006": {
+"dept": "Legal & Government Affairs",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Philadelphia, PA / Dallas, TX / Washington, D.C.",
+"pay": 156500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Counsel, Credits and Incentives Compliance",
+"url": "https://coreweave.com/careers/job?4718445006&board=coreweave&gh_jid=4718445006"
+},
+"gh4718610006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "New York, NY",
+"pay": 147500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Manager, Strategic Finance",
+"url": "https://coreweave.com/careers/job?4718610006&board=coreweave&gh_jid=4718610006"
+},
+"gh4718612006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA / Livingston, NJ / New York, NY / San Francisco, CA / Sunnyvale, CA / Dallas, TX",
+"pay": 147500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Treasury Accounting Manager",
+"url": "https://coreweave.com/careers/job?4718612006&board=coreweave&gh_jid=4718612006"
+},
+"gh4718615006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX",
+"pay": 114000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior Accountant, Operations Accounting",
+"url": "https://coreweave.com/careers/job?4718615006&board=coreweave&gh_jid=4718615006"
+},
+"gh4718797006": {
+"dept": "Information Technology",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX",
+"pay": 162000.0,
+"terms": [
+"CoreWeave",
+"Developer I"
+],
+"themes": [
+"ai"
+],
+"title": "Business Systems Engineer ",
+"url": "https://coreweave.com/careers/job?4718797006&board=coreweave&gh_jid=4718797006"
+},
+"gh4719120006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA",
+"pay": 212000.0,
+"terms": [
+"ClickHouse",
+"CoreWeave",
+"OpenTelemetry",
+"VictoriaMetrics"
+],
+"themes": [],
+"title": "Senior Software Engineer II, Observability",
+"url": "https://coreweave.com/careers/job?4719120006&board=coreweave&gh_jid=4719120006"
+},
+"gh4719176006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 203500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Security Engineer, Vulnerability Management",
+"url": "https://coreweave.com/careers/job?4719176006&board=coreweave&gh_jid=4719176006"
+},
+"gh4719916006": {
+"dept": "Information Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / Bellevue, WA",
+"pay": 178500.0,
+"terms": [
+"CoreWeave",
+"FastAPI",
+"GenAI",
+"LangChain",
+"LangGraph"
+],
+"themes": [
+"ai"
+],
+"title": "Software and AI Engineer",
+"url": "https://coreweave.com/careers/job?4719916006&board=coreweave&gh_jid=4719916006"
+},
+"gh4719921006": {
+"dept": "Supply Chain & Capacity Operations - G&A",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / San Francisco, CA / Bellevue, WA",
+"pay": 183500.0,
+"terms": [
+"CoreWeave",
+"Manager"
+],
+"themes": [
+"capacity"
+],
+"title": "Sr. Technical Program Manager, Capacity Delivery",
+"url": "https://coreweave.com/careers/job?4719921006&board=coreweave&gh_jid=4719921006"
+},
+"gh4720733006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA / Sunnyvale, CA",
+"pay": 241000.0,
+"terms": [
+"CoreWeave",
+"TensorRT"
+],
+"themes": [
+"ai"
+],
+"title": "Staff Product Manager, AI Inference",
+"url": "https://coreweave.com/careers/job?4720733006&board=coreweave&gh_jid=4720733006"
+},
+"gh4720775006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA ",
+"pay": 203500.0,
+"terms": [],
+"themes": [],
+"title": "Senior Product Manager - Tooling & Experience",
+"url": "https://coreweave.com/careers/job?4720775006&board=coreweave&gh_jid=4720775006"
+},
+"gh4720833006": {
+"dept": "Global Field Organization",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA",
+"pay": 212000.0,
+"terms": [
+"CoreWeave",
+"InfiniBand",
+"LlamaIndex"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Account Solutions Architect",
+"url": "https://coreweave.com/careers/job?4720833006&board=coreweave&gh_jid=4720833006"
+},
+"gh4720835006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA / Livingston, NJ / New York, NY / Sunnyvale, CA / Dallas, TX",
+"pay": 147500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"launch"
+],
+"title": "Finance Manager",
+"url": "https://coreweave.com/careers/job?4720835006&board=coreweave&gh_jid=4720835006"
+},
+"gh4721553006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX",
+"pay": 134000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Manager, Tax Infrastructure",
+"url": "https://coreweave.com/careers/job?4721553006&board=coreweave&gh_jid=4721553006"
+},
+"gh4721740006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA / Sunnyvale, CA",
+"pay": 96500.0,
+"terms": [
+"CoreWeave",
+"Qualifications 2"
+],
+"themes": [],
+"title": "Operations Engineer, Fleet Reliability",
+"url": "https://coreweave.com/careers/job?4721740006&board=coreweave&gh_jid=4721740006"
+},
+"gh4721930006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 241000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior Manager, Cyber Threat Intelligence",
+"url": "https://coreweave.com/careers/job?4721930006&board=coreweave&gh_jid=4721930006"
+},
+"gh4722350006": {
+"dept": "Operations",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / San Francisco, CA / Bellevue, WA",
+"pay": 150500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Development Project Manager, Data Center Development ",
+"url": "https://coreweave.com/careers/job?4722350006&board=coreweave&gh_jid=4722350006"
+},
+"gh4722452006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 156500.0,
+"terms": [
+"CoreWeave",
+"TensorRT"
+],
+"themes": [
+"ai"
+],
+"title": " Knowledge Architect",
+"url": "https://coreweave.com/careers/job?4722452006&board=coreweave&gh_jid=4722452006"
+},
+"gh4722475006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA",
+"pay": 125500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Executive Assistant II",
+"url": "https://coreweave.com/careers/job?4722475006&board=coreweave&gh_jid=4722475006"
+},
+"gh4722819006": {
+"dept": "Data Center - G&A",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / San Francisco, CA / Bellevue, WA",
+"pay": 222000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Director, Data Center Engineering",
+"url": "https://coreweave.com/careers/job?4722819006&board=coreweave&gh_jid=4722819006"
+},
+"gh4722834006": {
+"dept": "Data Center - COR",
+"first_seen": "2026-12-17",
+"loc": "Sandusky, OH",
+"pay": 75000.0,
+"terms": [
+"CoreAct",
+"CoreWeave",
+"EmployeesDeliver",
+"ExperiencesAchieve",
+"JunOSAssociate",
+"OwnerEmpower"
+],
+"themes": [],
+"title": "Data Center Technician - Sandusky, OH",
+"url": "https://coreweave.com/careers/job?4722834006&board=coreweave&gh_jid=4722834006"
+},
+"gh4722836006": {
+"dept": "Information Technology",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX / Bellevue, WA / Sunnyvale, CA",
+"pay": 162000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior Productivity Platforms Developer",
+"url": "https://coreweave.com/careers/job?4722836006&board=coreweave&gh_jid=4722836006"
+},
+"gh4723484006": {
+"dept": "Legal & Government Affairs",
+"first_seen": "2026-12-17",
+"loc": "Washington, D.C.",
+"pay": 115500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Policy Analyst",
+"url": "https://coreweave.com/careers/job?4723484006&board=coreweave&gh_jid=4723484006"
+},
+"gh4723551006": {
+"dept": "Data Center - COR",
+"first_seen": "2026-12-17",
+"loc": "Plano, TX",
+"pay": 100000.0,
+"terms": [
+"CompTIA",
+"CoreWeave",
+"JunOS"
+],
+"themes": [],
+"title": "Data Center Manager - Plano, TX",
+"url": "https://coreweave.com/careers/job?4723551006&board=coreweave&gh_jid=4723551006"
+},
+"gh4723558006": {
+"dept": "Data Center - COR",
+"first_seen": "2026-12-17",
+"loc": "Sandusky, OH",
+"pay": null,
+"terms": [
+"CompTIA",
+"CoreWeave"
+],
+"themes": [],
+"title": "Data Center Technician - Sandusky, OH",
+"url": "https://coreweave.com/careers/job?4723558006&board=coreweave&gh_jid=4723558006"
+},
+"gh4723568006": {
+"dept": "Data Center - COR",
+"first_seen": "2026-12-17",
+"loc": "Caledonia, MI / Cincinnati, OH / Columbus, OH / Hammond, IN / Sandusky, OH",
+"pay": 210000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"restructuring"
+],
+"title": "Regional Director - U.S. Midwest Data Center Operations",
+"url": "https://coreweave.com/careers/job?4723568006&board=coreweave&gh_jid=4723568006"
+},
+"gh4724129006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 178500.0,
+"terms": [
+"CoreWeave",
+"GitOps",
+"KubeOps"
+],
+"themes": [],
+"title": "Senior Engineer, Kubernetes Infrastructure",
+"url": "https://coreweave.com/careers/job?4724129006&board=coreweave&gh_jid=4724129006"
+},
+"gh4724187006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Plano, TX",
+"pay": 96500.0,
+"terms": [
+"CoreWeave",
+"Qualifications 2"
+],
+"themes": [],
+"title": "Operations Engineer, Fleet Reliability",
+"url": "https://coreweave.com/careers/job?4724187006&board=coreweave&gh_jid=4724187006"
+},
+"gh4725069006": {
+"dept": "People",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / San Francisco, CA / Bellevue, WA",
+"pay": 147500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Recruiting Coordination Manager",
+"url": "https://coreweave.com/careers/job?4725069006&board=coreweave&gh_jid=4725069006"
+},
+"gh4725561006": {
+"dept": "Information Technology",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX",
+"pay": 162000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"ai"
+],
+"title": "Salesforce Administrator",
+"url": "https://coreweave.com/careers/job?4725561006&board=coreweave&gh_jid=4725561006"
+},
+"gh4725626006": {
+"dept": "Global Field Organization",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA",
+"pay": 147500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Account Manager-Engaged",
+"url": "https://coreweave.com/careers/job?4725626006&board=coreweave&gh_jid=4725626006"
+},
+"gh4726207006": {
+"dept": "People",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / Manhattan, NY / Bellevue, WA / Sunnyvale, CA / San Francisco, CA /Dallas, TX ",
+"pay": 173500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior Manager, Early Careers Recruiting",
+"url": "https://coreweave.com/careers/job?4726207006&board=coreweave&gh_jid=4726207006"
+},
+"gh4726571006": {
+"dept": "People",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA",
+"pay": null,
+"terms": [
+"AI Hyperscaler",
+"CoreWeave"
+],
+"themes": [],
+"title": "Early Careers Recruiter",
+"url": "https://coreweave.com/careers/job?4726571006&board=coreweave&gh_jid=4726571006"
+},
+"gh4726730006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA / Dallas, TX",
+"pay": 92500.0,
+"terms": [
+"CoreWeave",
+"FinOps"
+],
+"themes": [],
+"title": "Senior BI Analyst",
+"url": "https://coreweave.com/careers/job?4726730006&board=coreweave&gh_jid=4726730006"
+},
+"gh4726732006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / San Francisco, CA / Bellevue, WA",
+"pay": 125500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior Finance Analyst, Go-to-Market (GTM) Finance",
+"url": "https://coreweave.com/careers/job?4726732006&board=coreweave&gh_jid=4726732006"
+},
+"gh4726734006": {
+"dept": "Marketing",
+"first_seen": "2026-12-17",
+"loc": "New York, NY",
+"pay": 125500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Executive Assistant",
+"url": "https://coreweave.com/careers/job?4726734006&board=coreweave&gh_jid=4726734006"
+},
+"gh4726736006": {
+"dept": "Marketing",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA",
+"pay": 96500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Executive Assistant",
+"url": "https://coreweave.com/careers/job?4726736006&board=coreweave&gh_jid=4726736006"
+},
+"gh4726973006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / San Francisco, CA / Bellevue, WA",
+"pay": 231500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"ai"
+],
+"title": "Product Strategy Lead - AI Developer Platform ",
+"url": "https://coreweave.com/careers/job?4726973006&board=coreweave&gh_jid=4726973006"
+},
+"gh4727033006": {
+"dept": "Data Center - COR",
+"first_seen": "2026-12-17",
+"loc": "Miami, FL",
+"pay": 75000.0,
+"terms": [
+"CompTIA",
+"CoreWeave"
+],
+"themes": [],
+"title": "Data Center Technician - Miami, FL",
+"url": "https://coreweave.com/careers/job?4727033006&board=coreweave&gh_jid=4727033006"
+},
+"gh4727324006": {
+"dept": "Operations",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA",
+"pay": 245500.0,
+"terms": [
+"CoreWeave",
+"Managers"
+],
+"themes": [],
+"title": "Senior Director, Acquisitions and Development",
+"url": "https://coreweave.com/careers/job?4727324006&board=coreweave&gh_jid=4727324006"
+},
+"gh4727345006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA / Sunnyvale, CA / New York, NY / Livingston, NJ / San Francisco, CA",
+"pay": 241000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"ai"
+],
+"title": "Staff Security Engineer, Detection Engineering",
+"url": "https://coreweave.com/careers/job?4727345006&board=coreweave&gh_jid=4727345006"
+},
+"gh4727427006": {
+"dept": "Legal & Government Affairs",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / San Francisco, CA / Bellevue, WA",
+"pay": 302500.0,
+"terms": [
+"CoreWeave",
+"LatAm"
+],
+"themes": [],
+"title": "Vice President & Deputy General Counsel, Energy",
+"url": "https://coreweave.com/careers/job?4727427006&board=coreweave&gh_jid=4727427006"
+},
+"gh4727701006": {
+"dept": "People",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ",
+"pay": null,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Recruiter, Data Center Operations",
+"url": "https://coreweave.com/careers/job?4727701006&board=coreweave&gh_jid=4727701006"
+},
+"gh4727743006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York City, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 231500.0,
+"terms": [
+"CoreWeave",
+"Manager"
+],
+"themes": [
+"launch"
+],
+"title": "Staff Technical Program Manager, Inference",
+"url": "https://coreweave.com/careers/job?4727743006&board=coreweave&gh_jid=4727743006"
+},
+"gh4728670006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / Bellevue, WA",
+"pay": 178500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior Production Engineer ",
+"url": "https://coreweave.com/careers/job?4728670006&board=coreweave&gh_jid=4728670006"
+},
+"gh4728693006": {
+"dept": "Legal & Government Affairs",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / San Francisco, CA / Bellevue, WA / Dallas, TX",
+"pay": 183500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior Counsel, Commercial Leasing and Real Estate ",
+"url": "https://coreweave.com/careers/job?4728693006&board=coreweave&gh_jid=4728693006"
+},
+"gh4728777006": {
+"dept": "Data Center - COR",
+"first_seen": "2026-12-17",
+"loc": "West Chicago, IL",
+"pay": 167000.0,
+"terms": [
+"CoreWeave",
+"Management",
+"Manager"
+],
+"themes": [],
+"title": "Construction Manager ",
+"url": "https://coreweave.com/careers/job?4728777006&board=coreweave&gh_jid=4728777006"
+},
+"gh4728781006": {
+"dept": "Supply Chain & Capacity Operations - G&A",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / Sunnyvale, CA / San Francisco, CA / Bellevue, WA",
+"pay": 183500.0,
+"terms": [
+"CoreWeave",
+"NetBox"
+],
+"themes": [],
+"title": "Senior Network Capacity Planner",
+"url": "https://coreweave.com/careers/job?4728781006&board=coreweave&gh_jid=4728781006"
+},
+"gh4729255006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / Sunnyvale, CA / Bellevue,WA / San Francisco, CA",
+"pay": 212000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Engineering Manager, Security Infrastructure",
+"url": "https://coreweave.com/careers/job?4729255006&board=coreweave&gh_jid=4729255006"
+},
+"gh4729315006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 212000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Engineering Manager, Object Storage Control Plane",
+"url": "https://coreweave.com/careers/job?4729315006&board=coreweave&gh_jid=4729315006"
+},
+"gh4729321006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 215500.0,
+"terms": [
+"CoreWeave",
+"Manager"
+],
+"themes": [
+"integration",
+"winddown"
+],
+"title": "Technical Program Manager, Engineering Excellence",
+"url": "https://coreweave.com/careers/job?4729321006&board=coreweave&gh_jid=4729321006"
+},
+"gh4729417006": {
+"dept": "Global Field Organization",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA",
+"pay": 125500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Executive Assistant",
+"url": "https://coreweave.com/careers/job?4729417006&board=coreweave&gh_jid=4729417006"
+},
+"gh4729419006": {
+"dept": "Global Field Organization",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA",
+"pay": 245500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Director, Business Development",
+"url": "https://coreweave.com/careers/job?4729419006&board=coreweave&gh_jid=4729419006"
+},
+"gh4729467006": {
+"dept": "Supply Chain & Capacity Operations - G&A",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / Bellevue, WA",
+"pay": 183500.0,
+"terms": [
+"CoreWeave",
+"RoHS"
+],
+"themes": [],
+"title": "Senior Supply Chain Compliance Lead",
+"url": "https://coreweave.com/careers/job?4729467006&board=coreweave&gh_jid=4729467006"
+},
+"gh4729506006": {
+"dept": "Data Center - COR",
+"first_seen": "2026-12-17",
+"loc": "Kenilworth, NJ",
+"pay": 167000.0,
+"terms": [
+"CoreWeave",
+"Manager"
+],
+"themes": [],
+"title": "Facilities Command Center, Manager",
+"url": "https://coreweave.com/careers/job?4729506006&board=coreweave&gh_jid=4729506006"
+},
+"gh4729509006": {
+"dept": "Data Center - COR",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ",
+"pay": 207000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Staff Engineer - Data Center Operational Excellence ",
+"url": "https://coreweave.com/careers/job?4729509006&board=coreweave&gh_jid=4729509006"
+},
+"gh4729987006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY",
+"pay": 125500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Executive Assistant",
+"url": "https://coreweave.com/careers/job?4729987006&board=coreweave&gh_jid=4729987006"
+},
+"gh4730010006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / Bellevue, WA / New York, NY / Washington, DC / Livingston, NJ / US - Remote",
+"pay": 212000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"legal"
+],
+"title": "Senior Security Engineer, Threat Intelligence (Cyber - Actor Analysis)",
+"url": "https://coreweave.com/careers/job?4730010006&board=coreweave&gh_jid=4730010006"
+},
+"gh4730014006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA/Livingston, NJ/ Manhattan, NY, Washington, DC/ US - Remote",
+"pay": 212000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior Security Engineer, Threat Intelligence (Cyber - Threat Hunting)",
+"url": "https://coreweave.com/careers/job?4730014006&board=coreweave&gh_jid=4730014006"
+},
+"gh4730028006": {
+"dept": "Data Center - COR",
+"first_seen": "2026-12-17",
+"loc": "Elk Grove, IL",
+"pay": 150500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Facilities Technical Manager - Elk Grove, IL",
+"url": "https://coreweave.com/careers/job?4730028006&board=coreweave&gh_jid=4730028006"
+},
+"gh4730047006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA/Bellevue, WA, New York, NY, Washington DC, Livingston, NJ/ US - Remote",
+"pay": 183500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior Threat Intelligence Specialist II (Protective Security)",
+"url": "https://coreweave.com/careers/job?4730047006&board=coreweave&gh_jid=4730047006"
+},
+"gh4730173006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA, Bellevue, WA",
+"pay": 254500.0,
+"terms": [
+"CoreWeave",
+"TensorRT"
+],
+"themes": [
+"ai"
+],
+"title": "Principal Product Manager - AI Platform and Services",
+"url": "https://coreweave.com/careers/job?4730173006&board=coreweave&gh_jid=4730173006"
+},
+"gh4730264006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA",
+"pay": 147500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Executive Assistant",
+"url": "https://coreweave.com/careers/job?4730264006&board=coreweave&gh_jid=4730264006"
+},
+"gh4730362006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": " Bellevue, WA / Livingston, NJ / Manhattan, NY  / San Francisco, CA / Sunnyvale, CA",
+"pay": 215500.0,
+"terms": [
+"CoreWeave",
+"Manager"
+],
+"themes": [
+"launch"
+],
+"title": "Senior Hardware Technical Program Manager (TPM) \u2013 Storage",
+"url": "https://coreweave.com/careers/job?4730362006&board=coreweave&gh_jid=4730362006"
+},
+"gh4730432006": {
+"dept": "Data Center - G&A",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / San Francisco, CA / Bellevue, WA",
+"pay": 156500.0,
+"terms": [
+"Coordinator",
+"CoreWeave"
+],
+"themes": [],
+"title": "Engineering Program Coordinator",
+"url": "https://coreweave.com/careers/job?4730432006&board=coreweave&gh_jid=4730432006"
+},
+"gh4730435006": {
+"dept": "Environmental Health and Safety ",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA",
+"pay": 156500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "US- North West- EHS Manager",
+"url": "https://coreweave.com/careers/job?4730435006&board=coreweave&gh_jid=4730435006"
+},
+"gh4730531006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY, Sunnyvale, CA, Bellevue, WA",
+"pay": 203500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Product Manager, Billing Platform",
+"url": "https://coreweave.com/careers/job?4730531006&board=coreweave&gh_jid=4730531006"
+},
+"gh4730623006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 241000.0,
+"terms": [],
+"themes": [],
+"title": "Staff Electrical Engineer",
+"url": "https://coreweave.com/careers/job?4730623006&board=coreweave&gh_jid=4730623006"
+},
+"gh4730626006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 178500.0,
+"terms": [
+"CoreWeave",
+"KubeVirt"
+],
+"themes": [],
+"title": "Senior Systems Engineer, Virtualization",
+"url": "https://coreweave.com/careers/job?4730626006&board=coreweave&gh_jid=4730626006"
+},
+"gh4730689006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX",
+"pay": 114000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"erp"
+],
+"title": "Senior Analyst, Accounting Enablement",
+"url": "https://coreweave.com/careers/job?4730689006&board=coreweave&gh_jid=4730689006"
+},
+"gh4730695006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 156500.0,
+"terms": [
+"CoreWeave",
+"Management",
+"Manager"
+],
+"themes": [],
+"title": "Technical Program Manager, Cloud Security",
+"url": "https://coreweave.com/careers/job?4730695006&board=coreweave&gh_jid=4730695006"
+},
+"gh4730698006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / San Francisco, CA / Sunnyvale, CA / Washington, DC /Seattle, WA / Bellevue, WA",
+"pay": 183500.0,
+"terms": [
+"CoreWeave",
+"HashiCorp",
+"Management"
+],
+"themes": [],
+"title": "Senior Technical Program Manager, Production IAM",
+"url": "https://coreweave.com/careers/job?4730698006&board=coreweave&gh_jid=4730698006"
+},
+"gh4730704006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 183500.0,
+"terms": [
+"CoreWeave",
+"Operations",
+"TPMs"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Technical Program Manager, Security Program Operations",
+"url": "https://coreweave.com/careers/job?4730704006&board=coreweave&gh_jid=4730704006"
+},
+"gh4730759006": {
+"dept": "Environmental Health and Safety ",
+"first_seen": "2026-12-17",
+"loc": "Columbus, Ohio/Chicago, Illinois/Cincinatti, Ohio ",
+"pay": 150500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "US- Central North- EHS Manager",
+"url": "https://coreweave.com/careers/job?4730759006&board=coreweave&gh_jid=4730759006"
+},
+"gh4730762006": {
+"dept": "Environmental Health and Safety ",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ",
+"pay": 156500.0,
+"terms": [
+"AutoCAD",
+"CoreWeave"
+],
+"themes": [],
+"title": "EHS-by-Design Specialist",
+"url": "https://coreweave.com/careers/job?4730762006&board=coreweave&gh_jid=4730762006"
+},
+"gh4730855006": {
+"dept": "People",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ",
+"pay": 147500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Benefits Lead",
+"url": "https://coreweave.com/careers/job?4730855006&board=coreweave&gh_jid=4730855006"
+},
+"gh4730858006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX",
+"pay": 157500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"controls",
+"integration",
+"separation"
+],
+"title": "Senior Manager, Financial Reporting",
+"url": "https://coreweave.com/careers/job?4730858006&board=coreweave&gh_jid=4730858006"
+},
+"gh4730965006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / San Francisco, CA / Bellevue, WA",
+"pay": 178500.0,
+"terms": [
+"CoreWeave",
+"Layer 3",
+"NetBox",
+"PoPs"
+],
+"themes": [
+"capacity"
+],
+"title": "Senior Network Engineer I",
+"url": "https://coreweave.com/careers/job?4730965006&board=coreweave&gh_jid=4730965006"
+},
+"gh4731042006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / Sunnyvale, CA",
+"pay": 212000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior Firmware Engineer, FPGA",
+"url": "https://coreweave.com/careers/job?4731042006&board=coreweave&gh_jid=4731042006"
+},
+"gh4731092006": {
+"dept": "Data Center - COR",
+"first_seen": "2026-12-17",
+"loc": "Muskogee, OK",
+"pay": null,
+"terms": [
+"CompTIA",
+"CoreWeave"
+],
+"themes": [],
+"title": "Data Center Technician - Muskogee, OK (Mid-day shift)",
+"url": "https://coreweave.com/careers/job?4731092006&board=coreweave&gh_jid=4731092006"
+},
+"gh4731100006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX / Livingston, NJ / New York, NY / Sunnyvale, CA / San Francisco, CA / Bellevue, WA",
+"pay": 141500.0,
+"terms": [
+"Big 4",
+"CoreWeave"
+],
+"themes": [
+"controls"
+],
+"title": "Manager, Treasury Accounting",
+"url": "https://coreweave.com/careers/job?4731100006&board=coreweave&gh_jid=4731100006"
+},
+"gh4731395006": {
+"dept": "Supply Chain & Capacity Operations - COR",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / San Francisco, CA",
+"pay": 167000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"quality"
+],
+"title": "Data Center - Manufacturing Engineering Manager",
+"url": "https://coreweave.com/careers/job?4731395006&board=coreweave&gh_jid=4731395006"
+},
+"gh4731400006": {
+"dept": "Supply Chain & Capacity Operations - COR",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / San Francisco, CA",
+"pay": 167000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Strategic Sourcing Manager - Modular",
+"url": "https://coreweave.com/careers/job?4731400006&board=coreweave&gh_jid=4731400006"
+},
+"gh4731675006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / New York, NY",
+"pay": 212000.0,
+"terms": [
+"CoreWeave",
+"HttpOnly",
+"OpenTelemetry",
+"SameSite",
+"Top 10"
+],
+"themes": [],
+"title": "Staff Software Engineer, Full-Stack (Security Products)",
+"url": "https://coreweave.com/careers/job?4731675006&board=coreweave&gh_jid=4731675006"
+},
+"gh4731749006": {
+"dept": "Data Center - COR",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / San Francisco, CA / Bellevue, WA",
+"pay": 241000.0,
+"terms": [
+"CoreWeave",
+"Managers"
+],
+"themes": [],
+"title": "Staff Data Center Security Design Manager",
+"url": "https://coreweave.com/careers/job?4731749006&board=coreweave&gh_jid=4731749006"
+},
+"gh4731766006": {
+"dept": "Marketing",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / San Francisco, CA / Bellevue, WA",
+"pay": 173500.0,
+"terms": [
+"CoreWeave",
+"First 90",
+"RevOps"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Campaigns Manager",
+"url": "https://coreweave.com/careers/job?4731766006&board=coreweave&gh_jid=4731766006"
+},
+"gh4731881006": {
+"dept": "Supply Chain & Capacity Operations - COR",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / San Francisco, CA",
+"pay": null,
+"terms": [
+"CoreWeave",
+"Management"
+],
+"themes": [
+"expansion"
+],
+"title": "Strategic Sourcing Manager - Global Network Acquisition",
+"url": "https://coreweave.com/careers/job?4731881006&board=coreweave&gh_jid=4731881006"
+},
+"gh4731979006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York ",
+"pay": 212000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Engineering Manager, Object Storage Control Plane",
+"url": "https://coreweave.com/careers/job?4731979006&board=coreweave&gh_jid=4731979006"
+},
+"gh4732097006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 212000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Engineering Manager, Object Storage (Caching)",
+"url": "https://coreweave.com/careers/job?4732097006&board=coreweave&gh_jid=4732097006"
+},
+"gh4732101006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 212000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Security Engineer, Enterprise Security",
+"url": "https://coreweave.com/careers/job?4732101006&board=coreweave&gh_jid=4732101006"
+},
+"gh4732109006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY",
+"pay": 212000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Security Engineer, Vulnerability Management",
+"url": "https://coreweave.com/careers/job?4732109006&board=coreweave&gh_jid=4732109006"
+},
+"gh4732148006": {
+"dept": "Supply Chain & Capacity Operations - T&I",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA",
+"pay": 156500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Global Supply Manager",
+"url": "https://coreweave.com/careers/job?4732148006&board=coreweave&gh_jid=4732148006"
+},
+"gh4732151006": {
+"dept": "Supply Chain & Capacity Operations - COR",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / San Francisco, CA",
+"pay": null,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Datacenter Infrastructure Supply Chain Planning & Enablement",
+"url": "https://coreweave.com/careers/job?4732151006&board=coreweave&gh_jid=4732151006"
+},
+"gh4732156006": {
+"dept": "Supply Chain & Capacity Operations - T&I",
+"first_seen": "2026-12-17",
+"loc": "Miami, FL",
+"pay": 75000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Inventory Control Specialist - Miami, FL",
+"url": "https://coreweave.com/careers/job?4732156006&board=coreweave&gh_jid=4732156006"
+},
+"gh4732159006": {
+"dept": "Data Center - COR",
+"first_seen": "2026-12-17",
+"loc": "Lynnwood, WA",
+"pay": 69500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Data Center Security Specialist - Lynnwood, WA",
+"url": "https://coreweave.com/careers/job?4732159006&board=coreweave&gh_jid=4732159006"
+},
+"gh4732168006": {
+"dept": "Data Center - G&A",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA/Bellevue, WA/Manhattan, NY/Livingston, NJ/Richmond, VA",
+"pay": 207000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Staff Mechanical Engineer",
+"url": "https://coreweave.com/careers/job?4732168006&board=coreweave&gh_jid=4732168006"
+},
+"gh4732316006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA",
+"pay": 173500.0,
+"terms": [
+"Big 4",
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior Manager SOX Business Process ",
+"url": "https://coreweave.com/careers/job?4732316006&board=coreweave&gh_jid=4732316006"
+},
+"gh4732325006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA",
+"pay": 241000.0,
+"terms": [
+"CoreWeave",
+"FedRAMP",
+"HashiCorp",
+"OpenFGA"
+],
+"themes": [],
+"title": "Staff Engineer, Security Products \u2013 Cryptography, RKE & Confidential Computing",
+"url": "https://coreweave.com/careers/job?4732325006&board=coreweave&gh_jid=4732325006"
+},
+"gh4732868006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 183500.0,
+"terms": [
+"CoreWeave",
+"FedRAMP",
+"Management"
+],
+"themes": [],
+"title": "Senior Technical Program Manager, Offensive Security",
+"url": "https://coreweave.com/careers/job?4732868006&board=coreweave&gh_jid=4732868006"
+},
+"gh4733034006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Richmond, VA",
+"pay": 96500.0,
+"terms": [
+"CoreWeave",
+"Qualifications 2"
+],
+"themes": [],
+"title": "Operations Engineer Fleet Reliability",
+"url": "https://coreweave.com/careers/job?4733034006&board=coreweave&gh_jid=4733034006"
+},
+"gh4733055006": {
+"dept": "Supply Chain & Capacity Operations - T&I",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 178500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Market Intelligence Lead",
+"url": "https://coreweave.com/careers/job?4733055006&board=coreweave&gh_jid=4733055006"
+},
+"gh4733063006": {
+"dept": "People",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA / Livingston, NJ / Manhattan, NY / San Francisco, CA / Sunnyvale, CA",
+"pay": 241000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Product Strategy Lead - IaaS",
+"url": "https://coreweave.com/careers/job?4733063006&board=coreweave&gh_jid=4733063006"
+},
+"gh4733140006": {
+"dept": "Data Center - G&A",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA",
+"pay": 183500.0,
+"terms": [
+"AutoCAD",
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior White Space Design Engineer",
+"url": "https://coreweave.com/careers/job?4733140006&board=coreweave&gh_jid=4733140006"
+},
+"gh4733163006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA, Bellevue, WA, New Yok, NY",
+"pay": 254500.0,
+"terms": [
+"CoreWeave",
+"Familiarity",
+"FedRAMP"
+],
+"themes": [],
+"title": "Director of Product Management - Security & Enterprise",
+"url": "https://coreweave.com/careers/job?4733163006&board=coreweave&gh_jid=4733163006"
+},
+"gh4733356006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 212000.0,
+"terms": [
+"CoreWeave",
+"HashiCorp"
+],
+"themes": [],
+"title": "Senior Security Engineer, PKI & Secrets",
+"url": "https://coreweave.com/careers/job?4733356006&board=coreweave&gh_jid=4733356006"
+},
+"gh4733359006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY",
+"pay": 212000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior Security Engineer, Production Engineering",
+"url": "https://coreweave.com/careers/job?4733359006&board=coreweave&gh_jid=4733359006"
+},
+"gh4733366006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY ",
+"pay": 178500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"ai"
+],
+"title": "Network Security Engineer, Operational Technology",
+"url": "https://coreweave.com/careers/job?4733366006&board=coreweave&gh_jid=4733366006"
+},
+"gh4733418006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 183500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior Technical Program Manager, Business Continuity Compliance (ISO 22301)",
+"url": "https://coreweave.com/careers/job?4733418006&board=coreweave&gh_jid=4733418006"
+},
+"gh4733420006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 156500.0,
+"terms": [
+"CoreWeave",
+"FedRAMP",
+"Manager"
+],
+"themes": [
+"ai"
+],
+"title": "Security Technical Program Manager, Customer Trust",
+"url": "https://coreweave.com/careers/job?4733420006&board=coreweave&gh_jid=4733420006"
+},
+"gh4733482006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 212000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Security Engineer, Platform Security",
+"url": "https://coreweave.com/careers/job?4733482006&board=coreweave&gh_jid=4733482006"
+},
+"gh4733484006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 178500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Security Engineer, Platform Security",
+"url": "https://coreweave.com/careers/job?4733484006&board=coreweave&gh_jid=4733484006"
+},
+"gh4733487006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ",
+"pay": 106000.0,
+"terms": [
+"CoreWeave",
+"Qualifications 2"
+],
+"themes": [],
+"title": "Operations Engineer, Fleet Reliability",
+"url": "https://coreweave.com/careers/job?4733487006&board=coreweave&gh_jid=4733487006"
+},
+"gh4733490006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA",
+"pay": 212000.0,
+"terms": [
+"RoCE"
+],
+"themes": [],
+"title": "Senior Network Engineer, Data Center",
+"url": "https://coreweave.com/careers/job?4733490006&board=coreweave&gh_jid=4733490006"
+},
+"gh4733505006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / San Francisco, CA / Bellevue, WA",
+"pay": 212000.0,
+"terms": [
+"AstraZeneca",
+"ClickHouse",
+"CoreWeave",
+"PubSub"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer, ML Workflows - W&B",
+"url": "https://coreweave.com/careers/job?4733505006&board=coreweave&gh_jid=4733505006"
+},
+"gh4733527006": {
+"dept": "Legal & Government Affairs",
+"first_seen": "2026-12-17",
+"loc": "New York, NY",
+"pay": 231000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Director & Managing Associate General Counsel, Capital Markets",
+"url": "https://coreweave.com/careers/job?4733527006&board=coreweave&gh_jid=4733527006"
+},
+"gh4733533006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX",
+"pay": 157500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"controls",
+"erp",
+"integration"
+],
+"title": "Senior Manager, M&A Accounting and Integrations",
+"url": "https://coreweave.com/careers/job?4733533006&board=coreweave&gh_jid=4733533006"
+},
+"gh4733885006": {
+"dept": "Data Center - COR",
+"first_seen": "2026-12-17",
+"loc": "Clarksville, VA",
+"pay": null,
+"terms": [
+"CompTIA",
+"CoreWeave"
+],
+"themes": [],
+"title": "Data Center Technician - Clarksville, VA",
+"url": "https://coreweave.com/careers/job?4733885006&board=coreweave&gh_jid=4733885006"
+},
+"gh4733888006": {
+"dept": "Data Center - COR",
+"first_seen": "2026-12-17",
+"loc": "Marble, NC",
+"pay": null,
+"terms": [
+"CompTIA",
+"CoreWeave"
+],
+"themes": [],
+"title": "Data Center Technician - Marble, NC",
+"url": "https://coreweave.com/careers/job?4733888006&board=coreweave&gh_jid=4733888006"
+},
+"gh4734012006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA",
+"pay": 173500.0,
+"terms": [
+"CoreWeave",
+"RevOps",
+"RevPro"
+],
+"themes": [
+"controls"
+],
+"title": "Revenue Transformation Senior Manager",
+"url": "https://coreweave.com/careers/job?4734012006&board=coreweave&gh_jid=4734012006"
+},
+"gh4734097006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 241000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Manager, Security Engineering, Offensive Security",
+"url": "https://coreweave.com/careers/job?4734097006&board=coreweave&gh_jid=4734097006"
+},
+"gh4734100006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 212000.0,
+"terms": [
+"CoreWeave",
+"Engineer II"
+],
+"themes": [],
+"title": "Senior Security Engineer, OT Incident Response",
+"url": "https://coreweave.com/careers/job?4734100006&board=coreweave&gh_jid=4734100006"
+},
+"gh4734103006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA",
+"pay": 156500.0,
+"terms": [
+"Engineer I"
+],
+"themes": [],
+"title": "Senior Security Engineer, OT Security Operations",
+"url": "https://coreweave.com/careers/job?4734103006&board=coreweave&gh_jid=4734103006"
+},
+"gh4734109006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 207000.0,
+"terms": [
+"CoreWeave",
+"Manager",
+"Type 1",
+"Type 2"
+],
+"themes": [
+"integration",
+"ai"
+],
+"title": "Staff Technical Program Manager, SaaS & AI Product Compliance",
+"url": "https://coreweave.com/careers/job?4734109006&board=coreweave&gh_jid=4734109006"
+},
+"gh4734112006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 212000.0,
+"terms": [
+"CoreWeave",
+"InfiniBand"
+],
+"themes": [],
+"title": "Hardware Engineering Manager",
+"url": "https://coreweave.com/careers/job?4734112006&board=coreweave&gh_jid=4734112006"
+},
+"gh4734118006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / San Francisco, CA / Bellevue, WA",
+"pay": 140000.0,
+"terms": [
+"ArgoCD",
+"AstraZeneca",
+"CircleCI",
+"ClickHouse",
+"CoreWeave"
+],
+"themes": [
+"ai"
+],
+"title": "Software Engineer, Infrastructure Execute",
+"url": "https://coreweave.com/careers/job?4734118006&board=coreweave&gh_jid=4734118006"
+},
+"gh4734457006": {
+"dept": "Data Center - COR",
+"first_seen": "2026-12-17",
+"loc": "Richmond, VA",
+"pay": null,
+"terms": [
+"CompTIA",
+"CoreWeave"
+],
+"themes": [],
+"title": "Data Center Technician - Richmond, VA",
+"url": "https://coreweave.com/careers/job?4734457006&board=coreweave&gh_jid=4734457006"
+},
+"gh4734487006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 212000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior Engineer II, Storage",
+"url": "https://coreweave.com/careers/job?4734487006&board=coreweave&gh_jid=4734487006"
+},
+"gh4734524006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 140000.0,
+"terms": [
+"CoreWeave",
+"OpenBMC"
+],
+"themes": [],
+"title": "Firmware Engineer",
+"url": "https://coreweave.com/careers/job?4734524006&board=coreweave&gh_jid=4734524006"
+},
+"gh4734692006": {
+"dept": "Marketing",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA",
+"pay": 302500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Vice President, Brand & Creative",
+"url": "https://coreweave.com/careers/job?4734692006&board=coreweave&gh_jid=4734692006"
+},
+"gh4734705006": {
+"dept": "Data Center - G&A",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ",
+"pay": 150500.0,
+"terms": [
+"CoreWeave",
+"Manager"
+],
+"themes": [],
+"title": "Program Manager, Global Security ",
+"url": "https://coreweave.com/careers/job?4734705006&board=coreweave&gh_jid=4734705006"
+},
+"gh4734721006": {
+"dept": "Data Center - G&A",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / San Francisco, CA / Bellevue, WA",
+"pay": 231000.0,
+"terms": [
+"AutoCAD",
+"CoreWeave",
+"InfiniBand",
+"Management",
+"RoCE"
+],
+"themes": [],
+"title": "Principal White Space Design Engineer",
+"url": "https://coreweave.com/careers/job?4734721006&board=coreweave&gh_jid=4734721006"
+},
+"gh4734795006": {
+"dept": "Information Technology",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX / Bellevue, WA / Sunnyvale, CA",
+"pay": 162000.0,
+"terms": [
+"CoreWeave",
+"PowerShell"
+],
+"themes": [],
+"title": "Cloud Infrastructure Engineer",
+"url": "https://coreweave.com/careers/job?4734795006&board=coreweave&gh_jid=4734795006"
+},
+"gh4734805006": {
+"dept": "Supply Chain & Capacity Operations - T&I",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA",
+"pay": 183500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Senior Global Supply Manager, NVMe & SSD",
+"url": "https://coreweave.com/careers/job?4734805006&board=coreweave&gh_jid=4734805006"
+},
+"gh4734862006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Washington, D.C.",
+"pay": 167000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Operations Manager, Fleet Reliability",
+"url": "https://coreweave.com/careers/job?4734862006&board=coreweave&gh_jid=4734862006"
+},
+"gh4734870006": {
+"dept": "Supply Chain & Capacity Operations - T&I",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA",
+"pay": 156500.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Global Supply Manager",
+"url": "https://coreweave.com/careers/job?4734870006&board=coreweave&gh_jid=4734870006"
+},
+"gh4735070006": {
+"dept": "Data Center - COR",
+"first_seen": "2026-12-17",
+"loc": "TBD",
+"pay": null,
+"terms": [
+"CompTIA",
+"CoreWeave"
+],
+"themes": [],
+"title": "Data Center Technician - Afton, TX",
+"url": "https://coreweave.com/careers/job?4735070006&board=coreweave&gh_jid=4735070006"
+},
+"gh4735072006": {
+"dept": "Data Center - COR",
+"first_seen": "2026-12-17",
+"loc": "Ellendale, ND",
+"pay": null,
+"terms": [
+"CompTIA",
+"CoreWeave"
+],
+"themes": [],
+"title": "Data Center Technician - Ellendale, ND",
+"url": "https://coreweave.com/careers/job?4735072006&board=coreweave&gh_jid=4735072006"
+},
+"gh4735126006": {
+"dept": "Global Field Organization",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / San Francisco, CA / Bellevue, WA",
+"pay": 173500.0,
+"terms": [
+"CoreWeave",
+"RevOps"
+],
+"themes": [
+"launch",
+"ai"
+],
+"title": "Senior Revenue Operations Analyst",
+"url": "https://coreweave.com/careers/job?4735126006&board=coreweave&gh_jid=4735126006"
+},
+"gh4735128006": {
+"dept": "Global Field Organization",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA",
+"pay": 212000.0,
+"terms": [
+"CoreWeave",
+"RevOps"
+],
+"themes": [
+"expansion"
+],
+"title": "Regional Director, Revenue Operations AMER",
+"url": "https://coreweave.com/careers/job?4735128006&board=coreweave&gh_jid=4735128006"
+},
+"gh4735208006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / Bellevue, WA",
+"pay": 212000.0,
+"terms": [
+"LoRA",
+"TensorRT"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer II, Inference \u2013 Support / FDE",
+"url": "https://coreweave.com/careers/job?4735208006&board=coreweave&gh_jid=4735208006"
+},
+"gh4735211006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA / Bellevue, WA",
+"pay": 178500.0,
+"terms": [
+"LoRA",
+"TensorRT"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer I, Inference \u2013 Support / FDE",
+"url": "https://coreweave.com/careers/job?4735211006&board=coreweave&gh_jid=4735211006"
+},
+"gh4735607006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA",
+"pay": 178500.0,
+"terms": [
+"AstraZeneca",
+"CoreUX",
+"CoreWeave"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer I, CoreUX",
+"url": "https://coreweave.com/careers/job?4735607006&board=coreweave&gh_jid=4735607006"
+},
+"gh4735688006": {
+"dept": "Supply Chain & Capacity Operations - T&I",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 156500.0,
+"terms": [
+"CoreWeave",
+"Experience",
+"Management"
+],
+"themes": [],
+"title": "Technical Project Manager, Machine Infra",
+"url": "https://coreweave.com/careers/job?4735688006&board=coreweave&gh_jid=4735688006"
+},
+"gh4735691006": {
+"dept": "Data Center - COR",
+"first_seen": "2026-12-17",
+"loc": "Centennial, CO / Cheyenne, WY / Las Vegas, NV / Mesa, AZ / Newark, CA",
+"pay": 96000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Technical Deployment Lead - West",
+"url": "https://coreweave.com/careers/job?4735691006&board=coreweave&gh_jid=4735691006"
+},
+"gh4735698006": {
+"dept": "People",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA/San Francisco, CA/Livingston, NJ/Manhattan, NY/ Dallas, TX",
+"pay": null,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Recruiting Coordinator (Contract)",
+"url": "https://coreweave.com/careers/job?4735698006&board=coreweave&gh_jid=4735698006"
+},
+"gh4735716006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA",
+"pay": 212000.0,
+"terms": [
+"Big 4",
+"CoreWeave"
+],
+"themes": [
+"restructuring",
+"controls"
+],
+"title": "Director, Joint Ventures & VIEs",
+"url": "https://coreweave.com/careers/job?4735716006&board=coreweave&gh_jid=4735716006"
+},
+"gh4735802006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 245250.0,
+"terms": [
+"CoreWeave",
+"Manager"
+],
+"themes": [
+"launch",
+"ai"
+],
+"title": "Staff Technical Program Manager \u2013 Inference",
+"url": "https://coreweave.com/careers/job?4735802006&board=coreweave&gh_jid=4735802006"
+},
+"gh4735857006": {
+"dept": "People",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX",
+"pay": 134000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"restructuring"
+],
+"title": "Senior People Business Partner",
+"url": "https://coreweave.com/careers/job?4735857006&board=coreweave&gh_jid=4735857006"
+},
+"gh4735873006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "New York, NY / San Francisco, CA / Sunnyvale, CA / Washington, DC /Seattle, WA / Bellevue, WA",
+"pay": 207000.0,
+"terms": [
+"AppSec",
+"CoreWeave",
+"Management",
+"Top 10"
+],
+"themes": [
+"ai"
+],
+"title": "Staff Technical Program Manager - Product Security",
+"url": "https://coreweave.com/careers/job?4735873006&board=coreweave&gh_jid=4735873006"
+},
+"gh4735927006": {
+"dept": "Data Center - G&A",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA",
+"pay": 183500.0,
+"terms": [
+"CapEx",
+"CoreWeave"
+],
+"themes": [],
+"title": "Portfolio Manager",
+"url": "https://coreweave.com/careers/job?4735927006&board=coreweave&gh_jid=4735927006"
+},
+"gh4736270006": {
+"dept": "Data Center - COR",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY",
+"pay": 122000.0,
+"terms": [
+"CoreWeave",
+"Management",
+"Manager"
+],
+"themes": [],
+"title": "Associate Technical Program Manager, Data Center Security",
+"url": "https://coreweave.com/careers/job?4736270006&board=coreweave&gh_jid=4736270006"
+},
+"gh4736292006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA",
+"pay": 212000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [
+"integration",
+"expansion",
+"pricing"
+],
+"title": "Finance Director, Commercial FP&A",
+"url": "https://coreweave.com/careers/job?4736292006&board=coreweave&gh_jid=4736292006"
+},
+"gh4736294006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / San Francisco, CA / Bellevue, WA",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Manager, FP&A Opex (R&D & Consolidation)",
+"url": "https://coreweave.com/careers/job?4736294006&board=coreweave&gh_jid=4736294006"
+},
+"gh4736314006": {
+"dept": "Data Center - COR",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ",
+"pay": 156500.0,
+"terms": [
+"CoreWeave",
+"Manager"
+],
+"themes": [],
+"title": "Data Center Security Initiatives Project Manager",
+"url": "https://coreweave.com/careers/job?4736314006&board=coreweave&gh_jid=4736314006"
+},
+"gh4736347006": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "Sunnyvale, CA",
+"pay": 125500.0,
+"terms": [
+"CoreWeave",
+"InfiniBand"
+],
+"themes": [
+"restructuring"
+],
+"title": "Senior Financial Analyst, Infrastructure",
+"url": "https://coreweave.com/careers/job?4736347006&board=coreweave&gh_jid=4736347006"
+},
+"gh4736585006": {
+"dept": "Supply Chain & Capacity Operations - T&I",
+"first_seen": "2026-12-17",
+"loc": "Milford, UT",
+"pay": 75000.0,
+"terms": [
+"CoreWeave"
+],
+"themes": [],
+"title": "Inventory Control Specialist - Milford, UT",
+"url": "https://coreweave.com/careers/job?4736585006&board=coreweave&gh_jid=4736585006"
+},
+"gh4736647006": {
+"dept": "Technology",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
+"pay": 183500.0,
+"terms": [
+"CoreWeave",
+"Manager"
+],
+"themes": [
+"launch"
+],
+"title": "Senior Hardware Technical Program Manager - Mechanical/Thermal",
+"url": "https://coreweave.com/careers/job?4736647006&board=coreweave&gh_jid=4736647006"
+},
+"gh4736688006": {
+"dept": "Data Center - COR",
+"first_seen": "2026-12-17",
+"loc": "Livingston, NJ / New York, NY / Bellevue, WA",
+"pay": 183500.0,
+"terms": [
+"Controls",
+"CoreWeave",
+"Manager"
+],
+"themes": [],
+"title": "Program Manager, Preconstruction - DC Provider",
+"url": "https://coreweave.com/careers/job?4736688006&board=coreweave&gh_jid=4736688006"
+}
+}

@@ -1,0 +1,868 @@
+{
+"gh8342899002": {
+"dept": "Product Design",
+"first_seen": "2026-12-17",
+"loc": "New York, NY, USA; San Francisco, CA, USA",
+"pay": 246000.0,
+"terms": [],
+"themes": [],
+"title": "Product Designer, Growth",
+"url": "https://boards.greenhouse.io/chime/jobs/8342899002?gh_jid=8342899002"
+},
+"gh8505462002": {
+"dept": "Data Engineering",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 195500.0,
+"terms": [],
+"themes": [],
+"title": "Senior Software Engineer, Data Engineering",
+"url": "https://boards.greenhouse.io/chime/jobs/8505462002?gh_jid=8505462002"
+},
+"gh8525743002": {
+"dept": "Trust and Safety Engineering",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 237000.0,
+"terms": [],
+"themes": [],
+"title": "Tech Lead Manager, Disputes Automation",
+"url": "https://boards.greenhouse.io/chime/jobs/8525743002?gh_jid=8525743002"
+},
+"gh8526680002": {
+"dept": "Security",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+"pay": 233000.0,
+"terms": [],
+"themes": [],
+"title": "Manager, Product Security",
+"url": "https://boards.greenhouse.io/chime/jobs/8526680002?gh_jid=8526680002"
+},
+"gh8535340002": {
+"dept": "Spending, Saving, & Investing Engineering",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 237000.0,
+"terms": [],
+"themes": [],
+"title": "Tech Lead Manager, Spending, Savings, & Investing",
+"url": "https://boards.greenhouse.io/chime/jobs/8535340002?gh_jid=8535340002"
+},
+"gh8569267002": {
+"dept": "Spending, Saving, & Investing Product",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 346000.0,
+"terms": [],
+"themes": [],
+"title": "Sr. Director, Product Management",
+"url": "https://boards.greenhouse.io/chime/jobs/8569267002?gh_jid=8569267002"
+},
+"gh8569366002": {
+"dept": "Data Science & Machine Learning",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+"pay": 208500.0,
+"terms": [
+"MyPay",
+"PySpark",
+"SageMaker",
+"SpotMe"
+],
+"themes": [],
+"title": "AI/ML Engineer",
+"url": "https://boards.greenhouse.io/chime/jobs/8569366002?gh_jid=8569366002"
+},
+"gh8575541002": {
+"dept": "Security",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+"pay": 254000.0,
+"terms": [],
+"themes": [],
+"title": "Senior Application Security Engineer",
+"url": "https://boards.greenhouse.io/chime/jobs/8575541002?gh_jid=8575541002"
+},
+"gh8594959002": {
+"dept": "Platform Engineering",
+"first_seen": "2026-12-17",
+"loc": "New York, NY, USA; San Francisco, CA, USA",
+"pay": 158500.0,
+"terms": [],
+"themes": [],
+"title": "Software Engineer, Financial Platform",
+"url": "https://boards.greenhouse.io/chime/jobs/8594959002?gh_jid=8594959002"
+},
+"gh8604565002": {
+"dept": "Spending, Saving, & Investing Engineering",
+"first_seen": "2026-12-17",
+"loc": "New York, NY, USA; San Francisco, CA, USA",
+"pay": 195500.0,
+"terms": [
+"AsyncStorage",
+"CircleCI",
+"CodePush"
+],
+"themes": [],
+"title": "Senior Mobile Cross Platform Engineer",
+"url": "https://boards.greenhouse.io/chime/jobs/8604565002?gh_jid=8604565002"
+},
+"gh8609153002": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 206500.0,
+"terms": [],
+"themes": [],
+"title": "Senior Manager, Investor Relations",
+"url": "https://boards.greenhouse.io/chime/jobs/8609153002?gh_jid=8609153002"
+},
+"gh8609159002": {
+"dept": "Spending, Saving, & Investing Engineering",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 170000.0,
+"terms": [],
+"themes": [],
+"title": "Senior Software Engineer, Cards",
+"url": "https://boards.greenhouse.io/chime/jobs/8609159002?gh_jid=8609159002"
+},
+"gh8612037002": {
+"dept": "Data Analytics",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 159000.0,
+"terms": [
+"FinTech",
+"MyPay",
+"SpotMe"
+],
+"themes": [
+"collections"
+],
+"title": "Senior Data Scientist, Lending",
+"url": "https://boards.greenhouse.io/chime/jobs/8612037002?gh_jid=8612037002"
+},
+"gh8612045002": {
+"dept": "Data Analytics",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 159000.0,
+"terms": [],
+"themes": [
+"launch"
+],
+"title": "Senior Data Scientist, Membership",
+"url": "https://boards.greenhouse.io/chime/jobs/8612045002?gh_jid=8612045002"
+},
+"gh8616359002": {
+"dept": "Platform Engineering",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+"pay": 158500.0,
+"terms": [
+"ArgoCD",
+"ProdEng"
+],
+"themes": [
+"ai"
+],
+"title": "Software Engineer, Infrastructure",
+"url": "https://boards.greenhouse.io/chime/jobs/8616359002?gh_jid=8616359002"
+},
+"gh8625622002": {
+"dept": "Member Experience Engineering",
+"first_seen": "2026-12-17",
+"loc": "New York, NY, USA; San Francisco, CA, USA",
+"pay": 223000.0,
+"terms": [
+"LangChain",
+"LangSmith"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer, Jade Awareness - AI Financial Partner",
+"url": "https://boards.greenhouse.io/chime/jobs/8625622002?gh_jid=8625622002"
+},
+"gh8627466002": {
+"dept": "Growth Engineering",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 195500.0,
+"terms": [],
+"themes": [],
+"title": "Senior Software Engineer, Growth",
+"url": "https://boards.greenhouse.io/chime/jobs/8627466002?gh_jid=8627466002"
+},
+"gh8656937002": {
+"dept": "Lending Engineering",
+"first_seen": "2026-12-17",
+"loc": "New York, NY, USA; San Francisco, CA, USA",
+"pay": 211500.0,
+"terms": [
+"MyPay",
+"SpotMe"
+],
+"themes": [],
+"title": "Senior Software Engineer, Lending",
+"url": "https://boards.greenhouse.io/chime/jobs/8656937002?gh_jid=8656937002"
+},
+"gh8657011002": {
+"dept": "Lending Engineering",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 158500.0,
+"terms": [
+"MyPay",
+"SpotMe"
+],
+"themes": [],
+"title": "Software Engineer, Lending",
+"url": "https://boards.greenhouse.io/chime/jobs/8657011002?gh_jid=8657011002"
+},
+"gh8692366002": {
+"dept": "Platform Engineering",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 237000.0,
+"terms": [
+"CircleCI",
+"GitOps"
+],
+"themes": [],
+"title": "Tech Lead Manager, Platform ",
+"url": "https://boards.greenhouse.io/chime/jobs/8692366002?gh_jid=8692366002"
+},
+"gh8724243002": {
+"dept": "Growth Product",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 210000.0,
+"terms": [],
+"themes": [],
+"title": "Product Manager, Growth - MarTech",
+"url": "https://boards.greenhouse.io/chime/jobs/8724243002?gh_jid=8724243002"
+},
+"gh8765680002": {
+"dept": "Data Science & Machine Learning",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 321000.0,
+"terms": [],
+"themes": [],
+"title": "Director, Machine Learning Engineering",
+"url": "https://boards.greenhouse.io/chime/jobs/8765680002?gh_jid=8765680002"
+},
+"gh8765684002": {
+"dept": "Data Engineering",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 223000.0,
+"terms": [
+"SageMaker"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer, Machine Learning Platform",
+"url": "https://boards.greenhouse.io/chime/jobs/8765684002?gh_jid=8765684002"
+},
+"gh8765690002": {
+"dept": "Data Engineering",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 321000.0,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Director, Data Engineering",
+"url": "https://boards.greenhouse.io/chime/jobs/8765690002?gh_jid=8765690002"
+},
+"gh8779819002": {
+"dept": "Risk",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL, USA",
+"pay": 166000.0,
+"terms": [],
+"themes": [],
+"title": "Lead Analyst, Financial Crimes",
+"url": "https://boards.greenhouse.io/chime/jobs/8779819002?gh_jid=8779819002"
+},
+"gh8782503002": {
+"dept": "Growth Engineering",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 158500.0,
+"terms": [],
+"themes": [],
+"title": "Software Engineer, Growth",
+"url": "https://boards.greenhouse.io/chime/jobs/8782503002?gh_jid=8782503002"
+},
+"gh8786182002": {
+"dept": "Corporate Compliance",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+"pay": 120500.0,
+"terms": [],
+"themes": [],
+"title": "Senior Associate, Compliance Advisory",
+"url": "https://boards.greenhouse.io/chime/jobs/8786182002?gh_jid=8786182002"
+},
+"gh8788316002": {
+"dept": "Growth Engineering",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 237000.0,
+"terms": [],
+"themes": [],
+"title": "Tech Lead Manager, Growth",
+"url": "https://boards.greenhouse.io/chime/jobs/8788316002?gh_jid=8788316002"
+},
+"gh8792103002": {
+"dept": "Legal",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": null,
+"terms": [],
+"themes": [
+"legal",
+"ai"
+],
+"title": "Senior Litigation Paralegal",
+"url": "https://boards.greenhouse.io/chime/jobs/8792103002?gh_jid=8792103002"
+},
+"gh8795524002": {
+"dept": "Lending Engineering",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+"pay": 237000.0,
+"terms": [
+"MyPay",
+"SpotMe"
+],
+"themes": [],
+"title": "Tech Lead Manager, Lending",
+"url": "https://boards.greenhouse.io/chime/jobs/8795524002?gh_jid=8795524002"
+},
+"gh8801438002": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 142000.0,
+"terms": [
+"StratFin"
+],
+"themes": [],
+"title": "Senior Associate, Strategic Finance",
+"url": "https://boards.greenhouse.io/chime/jobs/8801438002?gh_jid=8801438002"
+},
+"gh8802615002": {
+"dept": "Lending Product",
+"first_seen": "2026-12-17",
+"loc": "New York, NY, USA; San Francisco, CA, USA",
+"pay": 193000.0,
+"terms": [],
+"themes": [],
+"title": "Product Manager, App Experience and Platform",
+"url": "https://boards.greenhouse.io/chime/jobs/8802615002?gh_jid=8802615002"
+},
+"gh8831472002": {
+"dept": "Trust and Safety Product",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL, USA; San Francisco, CA, USA",
+"pay": 193000.0,
+"terms": [],
+"themes": [
+"collections",
+"ai"
+],
+"title": "Product Manager, Trust and Safety",
+"url": "https://boards.greenhouse.io/chime/jobs/8831472002?gh_jid=8831472002"
+},
+"gh8853166002": {
+"dept": "Corporate Compliance",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 120500.0,
+"terms": [],
+"themes": [],
+"title": "Senior Associate, Business Compliance",
+"url": "https://boards.greenhouse.io/chime/jobs/8853166002?gh_jid=8853166002"
+},
+"gh8859182002": {
+"dept": "Lending Engineering",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+"pay": 158500.0,
+"terms": [
+"ArgoCD",
+"ProdEng"
+],
+"themes": [],
+"title": "Software Engineer, Infrastructure Platform ",
+"url": "https://boards.greenhouse.io/chime/jobs/8859182002?gh_jid=8859182002"
+},
+"gh8864214002": {
+"dept": "Data Engineering",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 237000.0,
+"terms": [],
+"themes": [],
+"title": "Tech Lead Manager, Machine Learning, Growth and Marketing   ",
+"url": "https://boards.greenhouse.io/chime/jobs/8864214002?gh_jid=8864214002"
+},
+"gh8866651002": {
+"dept": "External Communications",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 293000.0,
+"terms": [],
+"themes": [],
+"title": "Senior Director, Product and Brand Communications",
+"url": "https://boards.greenhouse.io/chime/jobs/8866651002?gh_jid=8866651002"
+},
+"gh8868950002": {
+"dept": "Platform Engineering",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+"pay": 146500.0,
+"terms": [
+"PagerDuty"
+],
+"themes": [],
+"title": "Incident Operations Manager",
+"url": "https://boards.greenhouse.io/chime/jobs/8868950002?gh_jid=8868950002"
+},
+"gh8869139002": {
+"dept": "Growth Marketing",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 233000.0,
+"terms": [],
+"themes": [],
+"title": "Director of Growth and Acquisition Marketing",
+"url": "https://boards.greenhouse.io/chime/jobs/8869139002?gh_jid=8869139002"
+},
+"gh8875663002": {
+"dept": "Trust and Safety Engineering",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL, USA; San Francisco, CA, USA",
+"pay": 150500.0,
+"terms": [],
+"themes": [],
+"title": "Software Engineer, Trust & Safety",
+"url": "https://boards.greenhouse.io/chime/jobs/8875663002?gh_jid=8875663002"
+},
+"gh8875820002": {
+"dept": "Trust and Safety Engineering",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL, USA; San Francisco, CA, USA",
+"pay": 211500.0,
+"terms": [],
+"themes": [],
+"title": "Senior Software Engineer, Trust & Safety",
+"url": "https://boards.greenhouse.io/chime/jobs/8875820002?gh_jid=8875820002"
+},
+"gh8875914002": {
+"dept": "Trust and Safety Engineering",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL, USA; San Francisco, CA, USA",
+"pay": 298000.0,
+"terms": [
+"Ensure"
+],
+"themes": [
+"collections"
+],
+"title": "Senior Staff / Staff Software Engineer, Trust & Safety",
+"url": "https://boards.greenhouse.io/chime/jobs/8875914002?gh_jid=8875914002"
+},
+"gh8879740002": {
+"dept": "Enterprise GTM",
+"first_seen": "2026-12-17",
+"loc": "New York, NY, USA",
+"pay": 241000.0,
+"terms": [],
+"themes": [],
+"title": "Director of Communications & Content, Chime Enterprise",
+"url": "https://boards.greenhouse.io/chime/jobs/8879740002?gh_jid=8879740002"
+},
+"gh8881989002": {
+"dept": "External Communications",
+"first_seen": "2026-12-17",
+"loc": "New York, NY, USA; San Francisco, CA, USA",
+"pay": 159000.0,
+"terms": [],
+"themes": [],
+"title": "Manager, Corporate Communications",
+"url": "https://boards.greenhouse.io/chime/jobs/8881989002?gh_jid=8881989002"
+},
+"gh8882465002": {
+"dept": "Data Analytics",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 181000.0,
+"terms": [],
+"themes": [],
+"title": "Staff Data Scientist, Marketing Analytics",
+"url": "https://boards.greenhouse.io/chime/jobs/8882465002?gh_jid=8882465002"
+},
+"gh8895833002": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 142000.0,
+"terms": [],
+"themes": [],
+"title": "Senior Associate, Strategic Finance (Growth)",
+"url": "https://boards.greenhouse.io/chime/jobs/8895833002?gh_jid=8895833002"
+},
+"gh8904561002": {
+"dept": "Corporate Compliance",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+"pay": 99000.0,
+"terms": [],
+"themes": [],
+"title": "Associate, Assurance & Testing",
+"url": "https://boards.greenhouse.io/chime/jobs/8904561002?gh_jid=8904561002"
+},
+"gh8922004002": {
+"dept": "Brand Marketing",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 159000.0,
+"terms": [],
+"themes": [],
+"title": "Sr. Brand Manager",
+"url": "https://boards.greenhouse.io/chime/jobs/8922004002?gh_jid=8922004002"
+},
+"gh8928783002": {
+"dept": "Operations",
+"first_seen": "2026-12-17",
+"loc": "Remote, USA",
+"pay": 155000.0,
+"terms": [],
+"themes": [],
+"title": "Senior Training Lead",
+"url": "https://boards.greenhouse.io/chime/jobs/8928783002?gh_jid=8928783002"
+},
+"gh8929303002": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 258500.0,
+"terms": [],
+"themes": [],
+"title": "Director, Strategic Forecasting",
+"url": "https://boards.greenhouse.io/chime/jobs/8929303002?gh_jid=8929303002"
+},
+"gh8929305002": {
+"dept": "Legal",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 211000.0,
+"terms": [
+"Reg V"
+],
+"themes": [],
+"title": "Lead Product Counsel",
+"url": "https://boards.greenhouse.io/chime/jobs/8929305002?gh_jid=8929305002"
+},
+"gh8932327002": {
+"dept": "Trust and Safety Engineering",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 237000.0,
+"terms": [],
+"themes": [],
+"title": "Tech Lead Manager, Human Agent Tooling",
+"url": "https://boards.greenhouse.io/chime/jobs/8932327002?gh_jid=8932327002"
+},
+"gh8933682002": {
+"dept": "People",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 146500.0,
+"terms": [],
+"themes": [],
+"title": "People Programs Lead, People Operations",
+"url": "https://boards.greenhouse.io/chime/jobs/8933682002?gh_jid=8933682002"
+},
+"gh8939592002": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 168000.0,
+"terms": [
+"StratFin"
+],
+"themes": [],
+"title": "Strategic Finance Manager",
+"url": "https://boards.greenhouse.io/chime/jobs/8939592002?gh_jid=8939592002"
+},
+"gh8940707002": {
+"dept": "Product Marketing",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 179000.0,
+"terms": [],
+"themes": [],
+"title": "Sr. Product Marketing Manager, Lending",
+"url": "https://boards.greenhouse.io/chime/jobs/8940707002?gh_jid=8940707002"
+},
+"gh8943054002": {
+"dept": "Growth Marketing",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 179000.0,
+"terms": [],
+"themes": [],
+"title": "Sr. Growth Product Marketing Manager",
+"url": "https://boards.greenhouse.io/chime/jobs/8943054002?gh_jid=8943054002"
+},
+"gh8944925002": {
+"dept": "Spending, Saving, & Investing Engineering",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 170000.0,
+"terms": [],
+"themes": [],
+"title": "Software Engineer, Deposits & Insights",
+"url": "https://boards.greenhouse.io/chime/jobs/8944925002?gh_jid=8944925002"
+},
+"gh8948694002": {
+"dept": "Operations",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 141000.0,
+"terms": [
+"Management",
+"Manager"
+],
+"themes": [
+"restructuring"
+],
+"title": "Program Manager, OMX SOTO",
+"url": "https://boards.greenhouse.io/chime/jobs/8948694002?gh_jid=8948694002"
+},
+"gh8950849002": {
+"dept": "Product Design",
+"first_seen": "2026-12-17",
+"loc": "New York, NY, USA; San Francisco, CA, USA",
+"pay": 246000.0,
+"terms": [],
+"themes": [],
+"title": "Principal Product Designer",
+"url": "https://boards.greenhouse.io/chime/jobs/8950849002?gh_jid=8950849002"
+},
+"gh8950917002": {
+"dept": "Security",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+"pay": 215500.0,
+"terms": [
+"Engineer II"
+],
+"themes": [],
+"title": "Senior Infrastructure Security Engineer",
+"url": "https://boards.greenhouse.io/chime/jobs/8950917002?gh_jid=8950917002"
+},
+"gh8952334002": {
+"dept": "Talent",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+"pay": 198500.0,
+"terms": [],
+"themes": [],
+"title": "Principal Technical Recruiter",
+"url": "https://boards.greenhouse.io/chime/jobs/8952334002?gh_jid=8952334002"
+},
+"gh8954542002": {
+"dept": "Platform Engineering",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+"pay": 195500.0,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer, Developer Foundations",
+"url": "https://boards.greenhouse.io/chime/jobs/8954542002?gh_jid=8954542002"
+},
+"gh8958817002": {
+"dept": "Operations",
+"first_seen": "2026-12-17",
+"loc": "New York, NY, USA",
+"pay": 141000.0,
+"terms": [
+"Management",
+"Manager"
+],
+"themes": [
+"restructuring"
+],
+"title": "Program Manager, OMX SOTO",
+"url": "https://boards.greenhouse.io/chime/jobs/8958817002?gh_jid=8958817002"
+},
+"gh8958818002": {
+"dept": "Operations",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL, USA",
+"pay": 141000.0,
+"terms": [
+"Management",
+"Manager"
+],
+"themes": [
+"restructuring"
+],
+"title": "Program Manager, OMX SOTO",
+"url": "https://boards.greenhouse.io/chime/jobs/8958818002?gh_jid=8958818002"
+},
+"gh8958885002": {
+"dept": "Talent",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 155000.0,
+"terms": [],
+"themes": [],
+"title": "Lead Technical Recruiter",
+"url": "https://boards.greenhouse.io/chime/jobs/8958885002?gh_jid=8958885002"
+},
+"gh8958888002": {
+"dept": "Talent",
+"first_seen": "2026-12-17",
+"loc": "New York, NY, USA",
+"pay": 155000.0,
+"terms": [],
+"themes": [],
+"title": "Lead Technical Recruiter",
+"url": "https://boards.greenhouse.io/chime/jobs/8958888002?gh_jid=8958888002"
+},
+"gh8958893002": {
+"dept": "Talent",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL, USA",
+"pay": 155000.0,
+"terms": [],
+"themes": [],
+"title": "Lead Technical Recruiter",
+"url": "https://boards.greenhouse.io/chime/jobs/8958893002?gh_jid=8958893002"
+},
+"gh8964829002": {
+"dept": "Data Analytics",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 164000.0,
+"terms": [],
+"themes": [],
+"title": "Senior Data Solutions Analyst, People Analytics",
+"url": "https://boards.greenhouse.io/chime/jobs/8964829002?gh_jid=8964829002"
+},
+"gh8967435002": {
+"dept": "Member Experience",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+"pay": 138000.0,
+"terms": [
+"Manager"
+],
+"themes": [],
+"title": "Program Manager, Dispute Experience",
+"url": "https://boards.greenhouse.io/chime/jobs/8967435002?gh_jid=8967435002"
+},
+"gh8967437002": {
+"dept": "Operations",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+"pay": 107500.0,
+"terms": [],
+"themes": [],
+"title": "Technical Implementation Specialist, Systems Engagements Team",
+"url": "https://boards.greenhouse.io/chime/jobs/8967437002?gh_jid=8967437002"
+},
+"gh8967439002": {
+"dept": "People",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 206500.0,
+"terms": [
+"GoodTime"
+],
+"themes": [],
+"title": "Senior Manager, People Technology",
+"url": "https://boards.greenhouse.io/chime/jobs/8967439002?gh_jid=8967439002"
+},
+"gh8968641002": {
+"dept": "User Research",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, USA",
+"pay": 228000.0,
+"terms": [],
+"themes": [],
+"title": "Principal User Researcher, Member Trust",
+"url": "https://boards.greenhouse.io/chime/jobs/8968641002?gh_jid=8968641002"
+},
+"gh8972273002": {
+"dept": "Enterprise Sales",
+"first_seen": "2026-12-17",
+"loc": "New York, NY, USA",
+"pay": 88000.0,
+"terms": [
+"Financial Progress",
+"SalesLoft"
+],
+"themes": [],
+"title": "Sales Development Representative",
+"url": "https://boards.greenhouse.io/chime/jobs/8972273002?gh_jid=8972273002"
+},
+"gh8975326002": {
+"dept": "Risk",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+"pay": 246500.0,
+"terms": [],
+"themes": [],
+"title": "Director, Operational & Technology Risk",
+"url": "https://boards.greenhouse.io/chime/jobs/8975326002?gh_jid=8975326002"
+},
+"gh8975337002": {
+"dept": "Operations",
+"first_seen": "2026-12-17",
+"loc": "Remote, USA",
+"pay": 202500.0,
+"terms": [],
+"themes": [],
+"title": "Senior Manager, Learning Programs & Training Delivery",
+"url": "https://boards.greenhouse.io/chime/jobs/8975337002?gh_jid=8975337002"
+},
+"gh8984282002": {
+"dept": "Lending Product",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL, USA; San Francisco, CA, USA",
+"pay": 272500.0,
+"terms": [
+"PowerCurve"
+],
+"themes": [
+"collections"
+],
+"title": "Principal Product Manager, Underwriting & Credit Decisioning",
+"url": "https://boards.greenhouse.io/chime/jobs/8984282002?gh_jid=8984282002"
+},
+"gh8985589002": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "New York, NY, USA; San Francisco, CA, USA",
+"pay": 142000.0,
+"terms": [],
+"themes": [],
+"title": "Senior Capital Markets Associate",
+"url": "https://boards.greenhouse.io/chime/jobs/8985589002?gh_jid=8985589002"
+}
+}

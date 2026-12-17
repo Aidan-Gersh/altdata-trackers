@@ -1,0 +1,419 @@
+{
+"gh4738076": {
+"dept": "Channel Partner Sales & Consultant Relations",
+"first_seen": "2026-12-17",
+"loc": "Remote, USA",
+"pay": 373210.0,
+"terms": [
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [
+"pricing"
+],
+"title": "Regional Vice President, Payer Growth",
+"url": "https://job-boards.greenhouse.io/omadahealth/jobs/4738076"
+},
+"gh7816243": {
+"dept": "Key Accounts",
+"first_seen": "2026-12-17",
+"loc": "Remote, USA",
+"pay": 422500.0,
+"terms": [],
+"themes": [],
+"title": "Chief Revenue Officer",
+"url": "https://job-boards.greenhouse.io/omadahealth/jobs/7816243"
+},
+"gh7818871": {
+"dept": "Employer Sales",
+"first_seen": "2026-12-17",
+"loc": "Remote, USA",
+"pay": 373210.0,
+"terms": [
+"RevOps",
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [],
+"title": "Director, Employer Sales - National Accounts",
+"url": "https://job-boards.greenhouse.io/omadahealth/jobs/7818871"
+},
+"gh8055515": {
+"dept": "AI, Data Infrastructure & Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, USA",
+"pay": 201850.0,
+"terms": [
+"CloudFormation",
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer, Data Platform",
+"url": "https://job-boards.greenhouse.io/omadahealth/jobs/8055515"
+},
+"gh8114215": {
+"dept": "Commercial & Sales Ops",
+"first_seen": "2026-12-17",
+"loc": "Remote, USA",
+"pay": 175950.0,
+"terms": [
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [],
+"title": "Senior Manager, Revenue Operations",
+"url": "https://job-boards.greenhouse.io/omadahealth/jobs/8114215"
+},
+"gh8139433": {
+"dept": "Employer Sales",
+"first_seen": "2026-12-17",
+"loc": "Remote, USA",
+"pay": 448400.0,
+"terms": [
+"RevOps"
+],
+"themes": [],
+"title": "Vice President Employer Sales",
+"url": "https://job-boards.greenhouse.io/omadahealth/jobs/8139433"
+},
+"gh8202172": {
+"dept": "Enterprise Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, USA",
+"pay": 201825.0,
+"terms": [
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [],
+"title": "Senior Software Engineer, Solutions Engineering",
+"url": "https://job-boards.greenhouse.io/omadahealth/jobs/8202172"
+},
+"gh8211130": {
+"dept": "Member Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, USA",
+"pay": 227700.0,
+"terms": [
+"FastAPI",
+"PagerDuty",
+"SwiftUI",
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Engineering Manager, Member Experience",
+"url": "https://job-boards.greenhouse.io/omadahealth/jobs/8211130"
+},
+"gh8211273": {
+"dept": "Product Design",
+"first_seen": "2026-12-17",
+"loc": "Remote, USA",
+"pay": 216315.0,
+"terms": [
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [],
+"title": "Senior Product and Design Strategist",
+"url": "https://job-boards.greenhouse.io/omadahealth/jobs/8211273"
+},
+"gh8259191": {
+"dept": "Product Management",
+"first_seen": "2026-12-17",
+"loc": "Remote, USA",
+"pay": 134550.0,
+"terms": [
+"OpenMetadata",
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [],
+"title": "Associate Product Manager, Data Governance",
+"url": "https://job-boards.greenhouse.io/omadahealth/jobs/8259191"
+},
+"gh8287687": {
+"dept": "Strategy",
+"first_seen": "2026-12-17",
+"loc": "Remote, USA",
+"pay": 218385.0,
+"terms": [
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [
+"launch"
+],
+"title": "Director, GLP-1 & Cardiometabolic Product Marketing",
+"url": "https://job-boards.greenhouse.io/omadahealth/jobs/8287687"
+},
+"gh8318929": {
+"dept": "Architecture & Infrastructure",
+"first_seen": "2026-12-17",
+"loc": "Remote, USA",
+"pay": 227700.0,
+"terms": [
+"FastAPI",
+"PagerDuty",
+"SwiftUI",
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Engineering Manager, Co-Intelligent Coaching",
+"url": "https://job-boards.greenhouse.io/omadahealth/jobs/8318929"
+},
+"gh8346685": {
+"dept": "Clinical",
+"first_seen": "2026-12-17",
+"loc": "Remote, USA",
+"pay": 150075.0,
+"terms": [
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [],
+"title": "Clinical Research Scientist",
+"url": "https://job-boards.greenhouse.io/omadahealth/jobs/8346685"
+},
+"gh8346869": {
+"dept": "Central Operations Management",
+"first_seen": "2026-12-17",
+"loc": "Remote, USA",
+"pay": 145935.0,
+"terms": [
+"Manager",
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [],
+"title": "Program Manager, Performance Improvement",
+"url": "https://job-boards.greenhouse.io/omadahealth/jobs/8346869"
+},
+"gh8355741": {
+"dept": "Enterprise Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, USA",
+"pay": 256680.0,
+"terms": [
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [],
+"title": "Director of Engineering, Eligibility & Revenue Systems",
+"url": "https://job-boards.greenhouse.io/omadahealth/jobs/8355741"
+},
+"gh8356273": {
+"dept": "Employer Sales",
+"first_seen": "2026-12-17",
+"loc": "Remote, USA",
+"pay": 281460.0,
+"terms": [
+"With 29",
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [],
+"title": "Regional Vice President, Mid Market Sales",
+"url": "https://job-boards.greenhouse.io/omadahealth/jobs/8356273"
+},
+"gh8367730": {
+"dept": "Employer Sales",
+"first_seen": "2026-12-17",
+"loc": "Remote, USA",
+"pay": 325265.0,
+"terms": [
+"With 29",
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [],
+"title": "Regional Vice President, Enterprise Sales",
+"url": "https://job-boards.greenhouse.io/omadahealth/jobs/8367730"
+},
+"gh8367732": {
+"dept": "Strategy",
+"first_seen": "2026-12-17",
+"loc": "Remote, USA",
+"pay": 218385.0,
+"terms": [
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [
+"pricing"
+],
+"title": "Director, Value Strategy & ROI",
+"url": "https://job-boards.greenhouse.io/omadahealth/jobs/8367732"
+},
+"gh8383833": {
+"dept": "Employer Sales",
+"first_seen": "2026-12-17",
+"loc": "Remote, USA",
+"pay": 343791.5,
+"terms": [
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [],
+"title": "Regional Vice President, GLP-1 Sales",
+"url": "https://job-boards.greenhouse.io/omadahealth/jobs/8383833"
+},
+"gh8396279": {
+"dept": "Legal & Compliance",
+"first_seen": "2026-12-17",
+"loc": "Remote, USA",
+"pay": 273240.0,
+"terms": [
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [],
+"title": "Director, Legal - Customer Contracting & Business Development",
+"url": "https://job-boards.greenhouse.io/omadahealth/jobs/8396279"
+},
+"gh8397944": {
+"dept": "Alliance Delivery",
+"first_seen": "2026-12-17",
+"loc": "Remote, USA",
+"pay": 373210.0,
+"terms": [
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [],
+"title": "Head of Medicare Advantage Sales",
+"url": "https://job-boards.greenhouse.io/omadahealth/jobs/8397944"
+},
+"gh8397946": {
+"dept": "Alliance Delivery",
+"first_seen": "2026-12-17",
+"loc": "Remote, USA",
+"pay": 201305.0,
+"terms": [
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [],
+"title": "Consultant Relations, PBM/Pharmacy Business Development Rep (BDR) ",
+"url": "https://job-boards.greenhouse.io/omadahealth/jobs/8397946"
+},
+"gh8397950": {
+"dept": "Alliance Delivery",
+"first_seen": "2026-12-17",
+"loc": "Remote, USA",
+"pay": 203805.0,
+"terms": [
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [],
+"title": "Consultant Relations, Business Development Rep (BDR)",
+"url": "https://job-boards.greenhouse.io/omadahealth/jobs/8397950"
+},
+"gh8414566": {
+"dept": "B2B Marketing",
+"first_seen": "2026-12-17",
+"loc": "Remote, USA",
+"pay": 218385.0,
+"terms": [
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [],
+"title": "Director of Brand Management",
+"url": "https://job-boards.greenhouse.io/omadahealth/jobs/8414566"
+},
+"gh8435153": {
+"dept": "Mid-Market & SMB Customer Success",
+"first_seen": "2026-12-17",
+"loc": "Remote, USA",
+"pay": 134710.0,
+"terms": [
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [],
+"title": "Customer Success Manager - Mid Market",
+"url": "https://job-boards.greenhouse.io/omadahealth/jobs/8435153"
+},
+"gh8439482": {
+"dept": "Operations",
+"first_seen": "2026-12-17",
+"loc": "Remote, USA",
+"pay": 145935.0,
+"terms": [
+"InfoSec",
+"Management",
+"ScrumMaster",
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [],
+"title": "Supply Chain Program Management, Program Manager II",
+"url": "https://job-boards.greenhouse.io/omadahealth/jobs/8439482"
+},
+"gh8464626": {
+"dept": "AI, Data Infrastructure & Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, USA",
+"pay": 227700.0,
+"terms": [
+"GitLabCI",
+"OpenMetadata",
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [],
+"title": "Senior Engineering Manager, Data Engineering",
+"url": "https://job-boards.greenhouse.io/omadahealth/jobs/8464626"
+},
+"gh8464628": {
+"dept": "Applied AI & Data Science",
+"first_seen": "2026-12-17",
+"loc": "Remote, USA",
+"pay": 175950.0,
+"terms": [
+"Manager",
+"ScrumMaster",
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [],
+"title": "Technical Program Manager, Data",
+"url": "https://job-boards.greenhouse.io/omadahealth/jobs/8464628"
+}
+}
