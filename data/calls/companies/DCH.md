@@ -1,6 +1,6 @@
 # DCH: earnings call lie detector, FY2026 Q3 call (2026-11-06)
 
-_DCH. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-17._
+_Dauch Corp. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-17._
 
 
 Shift score **99/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analysts re-asking up (3.7 vs usual 0.0); analyst skepticism up (3.74 vs usual 1.2); management tone in Q&A down (-0.44 vs usual 3.5).
@@ -17,7 +17,7 @@ Executives: Chris May (CFO). 27 questions from 10 analysts.
 | FY2025 Q2 | 2025-08-08 | 25 | 11.71 | 6.7 | 0.0 | 0.0 | -2.99 | extreme-positive words in the script up (0.78 vs usual 0.2); hedging in answers up (11.71 vs usual 8.8) |
 | FY2025 Q3 | 2025-11-07 | 82 | 12.35 | 6.7 | 0.0 | 2.95 | -1.03 | analyst skepticism up (2.95 vs usual 0.9); "as you know / obviously" phrases up (9.47 vs usual 5.7); hedging in answers up (12.35 vs usual 9.5) |
 | FY2026 Q1 | 2026-05-08 | 63 | 8.26 | 10.0 | 0.0 | 0.62 | -2.26 | non-answers up (10 vs usual 5.9); "as you know / obviously" phrases up (9.32 vs usual 6.4) |
-| FY2026 Q2 | 2026-08-07 | 55 | 8.05 | 6.2 | 0.0 | 1.11 | -1.79 | extreme-positive words in the script up (1.48 vs usual 0.5); "as you know / obviously" phrases up (9.61 vs usual 6.9) |
+| FY2026 Q2 | 2026-08-07 | 56 | 8.05 | 6.2 | 0.0 | 1.11 | -1.79 | extreme-positive words in the script up (1.48 vs usual 0.5); "as you know / obviously" phrases up (9.61 vs usual 6.9) |
 | FY2026 Q3 | 2026-11-06 | 99 | 9.27 | 7.4 | 3.7 | 3.74 | -4.59 | analysts re-asking up (3.7 vs usual 0.0); analyst skepticism up (3.74 vs usual 1.2); management tone in Q&A down (-0.44 vs usual 3.5) |
 
 ## Most evasive answers on this call

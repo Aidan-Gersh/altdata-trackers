@@ -1,6 +1,6 @@
 # MITK: earnings call lie detector, FY2026 Q4 call (2026-12-10)
 
-_MITK. Why it's here: top market-wide flag this week. Updated 2026-12-17._
+_MITEK SYSTEMS INC. Why it's here: top market-wide flag this week. Updated 2026-12-17._
 
 
 Shift score **99/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: non-answers up (22.2 vs usual 7.0); analyst skepticism up (9.28 vs usual 1.4); management tone in Q&A down (-3.55 vs usual 4.7).

@@ -1,6 +1,6 @@
 # PODD: earnings call lie detector, FY2026 Q3 call (2026-11-04)
 
-_PODD. Why it's here: watchlist. Updated 2026-12-17._
+_INSULET CORP. Why it's here: watchlist. Updated 2026-12-17._
 
 
 Shift score **95/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analysts re-asking up (7.7 vs usual 1.2); analyst skepticism up (6.29 vs usual 3.7); hedging in answers up (11.05 vs usual 7.5).
@@ -16,7 +16,7 @@ Executives: Flavia Pease (CFO), Ashley McEvoy (CEO). 13 questions from 9 analyst
 | FY2025 Q3 | 2025-11-06 |  | 8.0 | 7.7 | 0.0 | 4.2 | 11.05 |  |
 | FY2025 Q4 | 2026-02-18 | 68 | 7.53 | 18.2 | 0.0 | 5.76 | 6.91 | analyst skepticism up (5.76 vs usual 2.9); analyst tone down (1.15 vs usual 8.8); negations in answers up (6.66 vs usual 4.2) |
 | FY2026 Q1 | 2026-05-06 | 74 | 5.87 | 0.0 | 7.1 | 3.29 | 8.03 | analysts re-asking up (7.1 vs usual 0.0); analyst tone down (-1.64 vs usual 6.9); negations in answers up (7.93 vs usual 4.8) |
-| FY2026 Q2 | 2026-08-05 | 48 | 9.35 | 0.0 | 0.0 | 4.46 | 10.14 | hedging in the script up (9.13 vs usual 5.4); hedging in answers up (9.35 vs usual 7.2) |
+| FY2026 Q2 | 2026-08-05 | 47 | 9.35 | 0.0 | 0.0 | 4.46 | 10.14 | hedging in the script up (9.13 vs usual 5.4); hedging in answers up (9.35 vs usual 7.2) |
 | FY2026 Q3 | 2026-11-04 | 95 | 11.05 | 7.7 | 7.7 | 6.29 | 6.2 | analysts re-asking up (7.7 vs usual 1.2); analyst skepticism up (6.29 vs usual 3.7); hedging in answers up (11.05 vs usual 7.5) |
 
 ## Most evasive answers on this call

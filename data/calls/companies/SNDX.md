@@ -1,9 +1,9 @@
 # SNDX: earnings call lie detector, FY2026 Q3 call (2026-11-02)
 
-_SNDX. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-17._
+_Syndax Pharmaceuticals Inc. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-17._
 
 
-Shift score **83/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analysts re-asking up (5.6 vs usual 0.0); answers that miss the question up (50 vs usual 20.1); hedging in the script up (4.67 vs usual 3.5).
+Shift score **84/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analysts re-asking up (5.6 vs usual 0.0); answers that miss the question up (50 vs usual 20.1); hedging in the script up (4.67 vs usual 3.5).
 
 Executives: Keith Goldan (CFO), Michael Metzger (CEO). 18 questions from 11 analysts.
 
@@ -18,7 +18,7 @@ Executives: Keith Goldan (CFO), Michael Metzger (CEO). 18 questions from 11 anal
 | FY2025 Q4 | 2026-02-26 | 94 | 17.25 | 25.0 | 0.0 | 3.71 | 6.69 | analyst skepticism up (3.71 vs usual 0.2); analyst tone down (-0.93 vs usual 2.4); extreme-positive words in the script up (2.4 vs usual 1.7) |
 | FY2026 Q1 | 2026-04-30 | 55 | 19.7 | 22.2 | 0.0 | 2.1 | 8.54 | script much rosier than Q&A up (8.54 vs usual 5.6); analyst tone down (-1.05 vs usual 1.9) |
 | FY2026 Q2 | 2026-08-04 | 2 | 18.48 | 12.5 | 0.0 | 0.0 | 1.64 | hedging in the script up (5.44 vs usual 3.3) |
-| FY2026 Q3 | 2026-11-02 | 83 | 23.08 | 27.8 | 5.6 | 1.65 | 4.17 | analysts re-asking up (5.6 vs usual 0.0); answers that miss the question up (50 vs usual 20.1); hedging in the script up (4.67 vs usual 3.5) |
+| FY2026 Q3 | 2026-11-02 | 84 | 23.08 | 27.8 | 5.6 | 1.65 | 4.17 | analysts re-asking up (5.6 vs usual 0.0); answers that miss the question up (50 vs usual 20.1); hedging in the script up (4.67 vs usual 3.5) |
 
 ## Most evasive answers on this call
 

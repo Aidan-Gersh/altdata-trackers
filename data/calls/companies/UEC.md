@@ -1,6 +1,6 @@
 # UEC: earnings call lie detector, FY2027 Q1 call (2026-12-10)
 
-_UEC. Why it's here: idea screen: Insider buying. Updated 2026-12-17._
+_URANIUM ENERGY CORP. Why it's here: idea screen: Insider buying. Updated 2026-12-17._
 
 
 Shift score **86/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analysts re-asking up (6.7 vs usual 0.0); non-answers up (13.3 vs usual 3.2).
@@ -14,7 +14,7 @@ Executives: not identified. 15 questions from 6 analysts.
 | FY2025 Q4 | 2025-09-24 |  | 9.79 | 6.7 | 0.0 | 0.0 | 4.85 |  |
 | FY2026 Q1 | 2025-12-10 |  | 9.85 | 0.0 | 0.0 | 0.0 | 2.16 |  |
 | FY2026 Q2 | 2026-03-10 |  | 5.23 | 9.1 | 0.0 | 0.0 | 10.98 |  |
-| FY2026 Q3 | 2026-06-09 | 83 | 11.1 | 0.0 | 0.0 | 1.19 | 6.1 | analyst skepticism up (1.19 vs usual 0.0); analyst tone down (-7.13 vs usual 2.4); "as you know / obviously" phrases up (5.55 vs usual 4.1) |
+| FY2026 Q3 | 2026-06-09 | 84 | 11.1 | 0.0 | 0.0 | 1.19 | 6.1 | analyst skepticism up (1.19 vs usual 0.0); analyst tone down (-7.13 vs usual 2.4); "as you know / obviously" phrases up (5.55 vs usual 4.1) |
 | FY2026 Q4 | 2026-09-29 | 66 | 13.68 | 0.0 | 0.0 | 2.76 | -0.82 | analyst skepticism up (2.76 vs usual 0.3); hedging in answers up (13.68 vs usual 9.0); negations in answers up (11 vs usual 5.0) |
 | FY2027 Q1 | 2026-12-10 | 86 | 8.09 | 13.3 | 6.7 | 0.92 | 3.01 | analysts re-asking up (6.7 vs usual 0.0); non-answers up (13.3 vs usual 3.2) |
 

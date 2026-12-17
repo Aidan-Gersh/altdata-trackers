@@ -1,6 +1,6 @@
 # GLXY: earnings call lie detector, FY2026 Q3 call (2026-10-27)
 
-_GLXY. Why it's here: idea screen: Insider buying. Updated 2026-12-17._
+_Galaxy Digital Inc.. Why it's here: idea screen: Insider buying. Updated 2026-12-17._
 
 
 Shift score **90/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analyst skepticism up (3.57 vs usual 1.5); extreme-positive words in the script up (1.54 vs usual 0.8); "as you know / obviously" phrases up (2.68 vs usual 1.5).

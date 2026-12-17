@@ -1,6 +1,6 @@
 # ABTC: earnings call lie detector, FY2026 Q3 call (2026-11-04)
 
-_ABTC. Why it's here: idea screen: Insider buying. Updated 2026-12-17._
+_American Bitcoin Corp.. Why it's here: idea screen: Insider buying. Updated 2026-12-17._
 
 
 Shift score **98/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analysts re-asking up (7.7 vs usual 0.0); analyst skepticism up (6.74 vs usual 1.9); "as you know / obviously" phrases up (5.96 vs usual 3.1).
@@ -14,7 +14,7 @@ Executives: not identified. 13 questions from 5 analysts.
 | FY2024 Q3 | 2024-11-13 |  | 13.95 | 0.0 | 0.0 | 3.17 | 5.34 |  |
 | FY2024 Q4 | 2025-03-31 |  | 12.79 | 11.1 | 0.0 | 0.0 | 1.15 |  |
 | FY2025 Q4 | 2026-02-26 |  | 11.68 | 0.0 | 0.0 | 4.31 | 0.14 |  |
-| FY2026 Q2 | 2026-08-03 | 27 | 16.34 | 0.0 | 0.0 | 0.0 | -5.21 | analyst tone down (-2.94 vs usual -0.5); hedging in answers up (16.34 vs usual 12.8); hedging in the script up (23.55 vs usual 12.3) |
+| FY2026 Q2 | 2026-08-03 | 28 | 16.34 | 0.0 | 0.0 | 0.0 | -5.21 | analyst tone down (-2.94 vs usual -0.5); hedging in answers up (16.34 vs usual 12.8); hedging in the script up (23.55 vs usual 12.3) |
 | FY2026 Q3 | 2026-11-04 | 98 | 17.87 | 0.0 | 7.7 | 6.74 | -5.51 | analysts re-asking up (7.7 vs usual 0.0); analyst skepticism up (6.74 vs usual 1.9); "as you know / obviously" phrases up (5.96 vs usual 3.1) |
 
 ## Most evasive answers on this call

@@ -1,11 +1,11 @@
 # OLED: earnings call lie detector, FY2026 Q3 call (2026-10-28)
 
-_OLED. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-17._
+_UNIVERSAL DISPLAY CORP PA. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-17._
 
 
-Shift score **94/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analyst skepticism up (14.22 vs usual 3.8); non-answers up (12.5 vs usual 3.9); answers that miss the question up (62.5 vs usual 43.5).
+Shift score **95/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analyst skepticism up (14.22 vs usual 3.8); non-answers up (12.5 vs usual 3.9); answers that miss the question up (62.5 vs usual 43.5).
 
-Executives: Steve Abramson (CEO), Brian Millard (CFO). 8 questions from 3 analysts.
+Executives: Brian Millard (CFO), Steve Abramson (CEO). 8 questions from 3 analysts.
 
 ## Score history (oldest to newest)
 
@@ -14,9 +14,9 @@ Executives: Steve Abramson (CEO), Brian Millard (CFO). 8 questions from 3 analys
 | FY2025 Q1 | 2025-05-01 |  | 10.43 | 0.0 | 0.0 | 0.8 | 4.95 |  |
 | FY2025 Q2 | 2025-07-31 |  | 18.47 | 11.1 | 0.0 | 3.19 | 4.17 |  |
 | FY2025 Q4 | 2026-02-19 |  | 6.57 | 0.0 | 0.0 | 4.17 | 11.62 |  |
-| FY2026 Q1 | 2026-04-30 | 69 | 6.64 | 0.0 | 13.3 | 2.43 | -3.19 | analysts re-asking up (13.3 vs usual 0.0); hedging in the script up (10.3 vs usual 5.7) |
+| FY2026 Q1 | 2026-04-30 | 70 | 6.64 | 0.0 | 13.3 | 2.43 | -3.19 | analysts re-asking up (13.3 vs usual 0.0); hedging in the script up (10.3 vs usual 5.7) |
 | FY2026 Q2 | 2026-07-30 | 75 | 5.36 | 8.3 | 8.3 | 8.36 | -3.4 | analyst skepticism up (8.36 vs usual 2.6); analyst tone down (-8.36 vs usual 0.2); hedging in the script up (9.71 vs usual 6.9) |
-| FY2026 Q3 | 2026-10-28 | 94 | 6.24 | 12.5 | 0.0 | 14.22 | 4.68 | analyst skepticism up (14.22 vs usual 3.8); non-answers up (12.5 vs usual 3.9); answers that miss the question up (62.5 vs usual 43.5) |
+| FY2026 Q3 | 2026-10-28 | 95 | 6.24 | 12.5 | 0.0 | 14.22 | 4.68 | analyst skepticism up (14.22 vs usual 3.8); non-answers up (12.5 vs usual 3.9); answers that miss the question up (62.5 vs usual 43.5) |
 
 ## Most evasive answers on this call
 

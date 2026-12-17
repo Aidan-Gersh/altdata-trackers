@@ -1,6 +1,6 @@
 # NX: earnings call lie detector, FY2026 Q4 call (2026-12-11)
 
-_NX. Why it's here: idea screen: Earnings drop. Updated 2026-12-17._
+_Quanex Building Products CORP. Why it's here: idea screen: Earnings drop. Updated 2026-12-17._
 
 
 Shift score **94/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analysts re-asking up (7.1 vs usual 0.0); hedging in the script up (9.8 vs usual 7.9); negations in answers up (9.9 vs usual 8.2).
@@ -16,7 +16,7 @@ Executives: George Wilson (CEO). 14 questions from 4 analysts.
 | FY2025 Q3 | 2025-09-05 |  | 26.29 | 25.0 | 0.0 | 7.95 | -3.37 |  |
 | FY2025 Q4 | 2025-12-12 | 23 | 25.02 | 0.0 | 0.0 | 2.66 | -14.05 | "as you know / obviously" phrases up (3.31 vs usual 1.9) |
 | FY2026 Q1 | 2026-03-06 | 8 | 14.7 | 0.0 | 0.0 | 0.0 | -6.82 | "as you know / obviously" phrases up (4.2 vs usual 2.3); hedging in the script up (8.91 vs usual 7.5) |
-| FY2026 Q2 | 2026-06-05 | 51 | 22.22 | 7.7 | 0.0 | 0.0 | -10.29 | "as you know / obviously" phrases up (4.86 vs usual 2.7); management tone in Q&A down (-0.69 vs usual 2.4); hedging in the script up (9.34 vs usual 7.8) |
+| FY2026 Q2 | 2026-06-05 | 52 | 22.22 | 7.7 | 0.0 | 0.0 | -10.29 | "as you know / obviously" phrases up (4.86 vs usual 2.7); management tone in Q&A down (-0.69 vs usual 2.4); hedging in the script up (9.34 vs usual 7.8) |
 | FY2026 Q3 | 2026-09-04 | 26 | 17.51 | 6.2 | 0.0 | 0.0 | -5.86 |  |
 | FY2026 Q4 | 2026-12-11 | 94 | 26.21 | 14.3 | 7.1 | 1.61 | -7.57 | analysts re-asking up (7.1 vs usual 0.0); hedging in the script up (9.8 vs usual 7.9); negations in answers up (9.9 vs usual 8.2) |
 

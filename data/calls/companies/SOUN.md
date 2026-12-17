@@ -1,6 +1,6 @@
 # SOUN: earnings call lie detector, FY2026 Q3 call (2026-11-05)
 
-_SOUN. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-17._
+_SOUNDHOUND AI, INC.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-17._
 
 
 Shift score **85/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: answers that miss the question up (85.7 vs usual 35.7); management tone in Q&A down (-2.66 vs usual 3.3); analyst skepticism up (7.25 vs usual 3.1).
