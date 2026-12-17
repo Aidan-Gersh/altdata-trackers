@@ -1,4 +1,4 @@
-# BYND: footnote changes, 2026-12-16
+# BYND: footnote changes, 2026-12-17
 
 Comparing **10-Q for period 2026-09-26 (filed 2026-11-10)** with **10-Q for period 2026-06-27 (filed 2026-08-06)** (same form, so like for like). [Open the filing](https://www.sec.gov/Archives/edgar/data/1655210/000165521026000079/bynd-20260926.htm). 25 tagged footnotes/policies read; 25 changed at all; 14 scored 12+.
 

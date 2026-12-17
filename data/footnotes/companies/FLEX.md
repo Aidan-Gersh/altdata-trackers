@@ -1,4 +1,4 @@
-# FLEX: footnote changes, 2026-12-16
+# FLEX: footnote changes, 2026-12-17
 
 Comparing **10-Q for period 2026-09-25 (filed 2026-10-30)** with **10-Q for period 2026-06-26 (filed 2026-07-31)** (same form, so like for like). [Open the filing](https://www.sec.gov/Archives/edgar/data/866374/000086637426000042/flex-20260925.htm). 23 tagged footnotes/policies read; 20 changed at all; 3 scored 12+.
 

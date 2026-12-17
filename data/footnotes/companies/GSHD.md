@@ -1,4 +1,4 @@
-# GSHD: footnote changes, 2026-12-16
+# GSHD: footnote changes, 2026-12-17
 
 Comparing **10-Q for period 2026-06-30 (filed 2026-07-23)** with **10-Q for period 2026-03-31 (filed 2026-04-23)** (same form, so like for like). [Open the filing](https://www.sec.gov/Archives/edgar/data/1726978/000172697826000060/gshd-20260630.htm). 22 tagged footnotes/policies read; 15 changed at all; 4 scored 12+.
 

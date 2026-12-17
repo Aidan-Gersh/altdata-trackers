@@ -1,4 +1,4 @@
-# COCO: footnote changes, 2026-12-16
+# COCO: footnote changes, 2026-12-17
 
 Comparing **10-Q for period 2026-09-30 (filed 2026-10-22)** with **10-Q for period 2026-06-30 (filed 2026-07-23)** (same form, so like for like). [Open the filing](https://www.sec.gov/Archives/edgar/data/1482981/000148298126000185/coco-20260930.htm). 21 tagged footnotes/policies read; 14 changed at all; 3 scored 12+.
 

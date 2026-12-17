@@ -1,4 +1,4 @@
-# CYRX: footnote changes, 2026-12-16
+# CYRX: footnote changes, 2026-12-17
 
 Comparing **10-Q for period 2026-09-30 (filed 2026-11-05)** with **10-Q for period 2026-06-30 (filed 2026-08-06)** (same form, so like for like). [Open the filing](https://www.sec.gov/Archives/edgar/data/1124524/000110465926123439/cyrx-20260930x10q.htm). 19 tagged footnotes/policies read; 10 changed at all; 2 scored 12+.
 

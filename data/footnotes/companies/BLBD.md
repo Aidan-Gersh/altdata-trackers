@@ -1,4 +1,4 @@
-# BLBD: footnote changes, 2026-12-16
+# BLBD: footnote changes, 2026-12-17
 
 Comparing **10-K for period 2026-10-03 (filed 2026-12-02)** with **10-K for period 2025-09-27 (filed 2025-11-24)** (same form, so like for like). [Open the filing](https://www.sec.gov/Archives/edgar/data/1589526/000158952626000070/blbd-20261003.htm). 41 tagged footnotes/policies read; 27 changed at all; 14 scored 12+.
 
