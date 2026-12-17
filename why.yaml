@@ -2750,3 +2750,87 @@ trackers:
           for expert calls, not as proof.
         means: A falling rating or a run of stress posts is a question to ask former employees, not a thesis by itself.
         check: Use expert-call-prep to plan a former-employee call on what changed.
+
+  trials:
+    about: >-
+      US law (FDAAA 801) makes sponsors update a trial's ClinicalTrials.gov record within 30 days of a
+      change in status, and within 21 days of enrolling the first patient, and the registry keeps every
+      past version. Companies almost never press-release a protocol edit, so the version history shows
+      a changed primary endpoint, a slipped readout or a shrinking trial weeks or months before the
+      earnings call explains it. Academic work backs this up: trials that switch their primary
+      endpoint report positive results more often (outcome switching, Goldacre et al., COMPare 2019),
+      and terminations for slow enrollment or "business reasons" cluster at sponsors short of cash.
+      One edit is often housekeeping; the signal is a material edit on a trial that drives the stock.
+    signals:
+      - title: Trial stopped for safety or futility
+        match: {column: Signs, regex: "(Terminated|Suspended)"}
+        priority: 1
+        why: >-
+          Read the reason in the table: (1) safety: a data monitoring committee saw harm (worst, often
+          hits the whole drug class); (2) efficacy/futility: an interim look said it can't win;
+          (3) funding: the company can't pay for it (a distress tell, not a drug tell); (4) slow
+          enrollment: patients are hard to find, the market may be smaller than modelled;
+          (5) business/strategy: deprioritized after a merger or portfolio review, often a polite
+          version of (2).
+        means: >-
+          Safety/futility at a one- or two-asset biotech is a short or avoid until the call. Funding
+          stops are a restructuring lead (check cash runway in the last 10-Q). Business stops at big
+          pharma rarely move the stock but can hurt a small partner whose milestones depended on it.
+        check: "Compare the stop date with the last earnings call: did management still describe the trial as on track? If yes, the market likely hasn't priced it."
+      - title: Primary endpoint changed mid-trial
+        match: {column: Signs, contains: "Primary endpoint changed"}
+        priority: 1
+        why: >-
+          (1) the original endpoint looked unlikely to hit (blinded pooled data or a competitor's
+          readout), so it is swapped for an easier one; (2) FDA asked for a different endpoint (look for
+          an end-of-phase meeting in recent filings, which makes it a positive); (3) adding a co-primary
+          to widen the label; (4) cleanup with no real change in the measure.
+        means: >-
+          (1) is a short setup: the trial may "succeed" on a weaker endpoint the market won't pay for,
+          or fail. (2) de-risks approval. Tell them apart with the company's recent statements.
+        check: Open the trial's History tab (the link), compare the old and new primary measure, then search the last 10-Q/8-K for "FDA" + the trial name.
+      - title: Readout pushed back
+        match: {column: Signs, regex: "Delay (6\\+|3-6) months"}
+        priority: 2
+        why: >-
+          (1) slow enrollment (the most common: sites or patients harder to find); (2) more patients
+          added after an interim look (often a weak effect); (3) manufacturing or supply problems;
+          (4) cash conservation: the company is slowing spend.
+        means: >-
+          A delay moves the catalyst out of the window most holders own the stock for, and for a cash-poor
+          biotech pushes the readout past the cash runway, which means dilution. Long thesis built on that
+          readout date: the timing just broke.
+        check: Compare the new date with the guidance in the last earnings release and with the cash runway in the 10-Q.
+      - title: Enrollment target raised (sample-size re-estimate)
+        match: {column: Signs, contains: "Enrollment target raised"}
+        priority: 2
+        why: >-
+          (1) an interim look showed a smaller effect than planned, so more patients are needed to hit
+          significance (the "promising zone" design); (2) adding a sub-population or region for the label;
+          (3) a higher dropout rate than expected.
+        means: Usually a sign the drug works but less well than the company's base case. Bad for peak-sales assumptions; also delays the readout and costs cash.
+        check: See if the primary completion date moved too, and whether the company mentioned an interim analysis.
+      - title: Enrollment target cut or trial closed short
+        match: {column: Signs, regex: "(Enrollment target cut|closed short|under-enrolled)"}
+        priority: 2
+        why: "(1) patients too hard to find (smaller market than modelled); (2) cash: cutting the trial to fit the budget; (3) a competing drug approved in the meantime, so patients go elsewhere; (4) a change in statistical plan."
+        means: A smaller trial has less power, so a higher chance of a miss. If (2), look at the balance sheet for a distress angle.
+        check: Look for a matching cut in R&D guidance or a financing in the last 8-Ks.
+      - title: Dose arm dropped
+        match: {column: Signs, contains: "Arm dropped"}
+        priority: 3
+        why: (1) an interim look dropped a dose for safety or lack of effect (planned adaptive design); (2) simplifying the trial to save money.
+        means: Which arm went matters. Dropping the high dose often means safety; dropping the low dose often means it didn't work, which shrinks the usable range.
+        check: Read the removed arm's name in the History tab.
+      - title: Quiet change at a small company
+        match: {column: Signs, contains: "Pipeline-concentrated", also: {column: Signs, contains: "Quiet"}}
+        priority: 1
+        why: A small biotech (8 or fewer active trials) changed a key trial and no SEC filing names it yet. Either the company considers it immaterial or hasn't disclosed it yet.
+        means: This is the most likely kind of unpriced news in the tracker. Long or short depends on the change; size matters because one trial can be most of the company's value.
+        check: Read the last 10-Q's pipeline section and the latest investor deck for the trial's stated timeline.
+      - title: Change on one of your names or peers
+        match: {column: Signs, regex: "(Your name|Peer of)"}
+        priority: 1
+        why: A registry edit at your company or a direct competitor.
+        means: At a peer, ask whether it helps your company (a rival's pump trial delayed = more time for yours) or hurts it.
+        check: Open the History tab and the peer's last call.

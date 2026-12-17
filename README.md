@@ -57,6 +57,7 @@ folder of this repo. Your Mac can be off.
 | `data/traffic/LATEST.md` | Web traffic + app ranks: App Store new ratings (download proxy), exact Google Play installs, Apple chart ranks, a screen of public-company apps climbing/falling, website traffic rank, and years of ratings vs revenue. Daily (`TRAFFIC.md`). |
 | `data/buzz/LATEST.md` | Social product buzz: Reddit share of voice for consumer brands vs their rivals in the same subreddits (pumps, coconut water, coffee, running shoes, western wear, rentals, dating apps, bowls), tone of the mentions, the most-discussed posts, and optional YouTube video buzz. Mondays (`BUZZ.md`). |
 | `data/contagion/LATEST.md` | Distress contagion map: for every distressed company, the public suppliers, landlords, lenders (BDCs) and rivals that name it in their own 10-K/10-Q, with the % exposure and what it means in a Chapter 11. Mondays; guide in `CONTAGION.md`. |
+| `data/trials/LATEST.md` | Clinical trial registry changes: every listed drug/device company's ClinicalTrials.gov edits vs the previous version (endpoint swaps, delays, enrollment changes, dropped arms, stopped trials), scored, with the stock move vs XBI and a 'quiet' check. Mondays (`TRIALS.md`). |
 
 **Add or change a company:** on github.com open `watchlist.yaml`, click the pencil icon
 (top right of the file), edit, then click the green **Commit changes** button. That's it; the
@@ -443,6 +444,10 @@ All free, every Monday morning, all in the Monday email. Each has its own plain-
   talked about on Reddit vs its rivals in the same subreddits (share of voice), the tone of those
   mentions (bought / love / switched to vs cancel / returned / switched from), the posts to read,
   and new-video views on YouTube once the free key is added. Groups and brands are in `buzz.yaml`.
+- **Clinical trial registry changes** ([TRIALS.md](TRIALS.md)): compares every changed
+  ClinicalTrials.gov record of a listed company with its previous version. Flags swapped primary
+  endpoints, delayed readouts, raised/cut enrollment targets, dropped dose arms and stopped trials
+  (reason sorted into safety, futility, funding, enrollment, business), small-pipeline and 'quiet' changes.
 - **WARN layoff notices** ([WARN.md](WARN.md)): every state's WARN Act layoff and plant-closing
   notices (~40 states), matched to listed tickers. Flags big layoffs the company hasn't put in an
   SEC filing yet, site closures, first notices in a year, your names and peers, and a labor-market read.
