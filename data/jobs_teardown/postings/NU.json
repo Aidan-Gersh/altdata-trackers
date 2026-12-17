@@ -331,9 +331,7 @@
 "NuLanguage"
 ],
 "themes": [
-"quality",
-"erp",
-"legal"
+"quality"
 ],
 "title": "Head of Financial Crime Risk, US",
 "url": "https://jobs.ashbyhq.com/nubank/3abc51bd-b8ff-4e84-8085-19acaee92d69"
@@ -348,9 +346,7 @@
 "NuCare",
 "NuLanguage"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Internal Audit Senior Specialist",
 "url": "https://jobs.ashbyhq.com/nubank/3cd09792-96e2-4769-997e-ec0687565f9a"
 },
@@ -513,8 +509,7 @@
 "NuLanguage"
 ],
 "themes": [
-"expansion",
-"legal"
+"expansion"
 ],
 "title": "Principal HR Business Partner",
 "url": "https://jobs.ashbyhq.com/nubank/61c3b05a-bea6-4707-a780-e3d790c7fc22"
@@ -655,9 +650,7 @@
 "NuCare",
 "NuLanguage"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "AML Ops Analyst",
 "url": "https://jobs.ashbyhq.com/nubank/6e6c71a8-122e-4b9f-ae9f-1d59ad8878ef"
 },
@@ -1063,9 +1056,7 @@
 "NuCare",
 "NuLanguage"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Senior Manager - Insider Threat Defense",
 "url": "https://jobs.ashbyhq.com/nubank/c004572e-3438-4200-a86d-1c3b64acb6ac"
 },
@@ -1123,7 +1114,6 @@
 "pay": null,
 "terms": [],
 "themes": [
-"capacity",
 "ai"
 ],
 "title": "Staff Software Engineer, Product Workflow Reinvention",

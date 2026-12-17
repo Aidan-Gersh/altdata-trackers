@@ -5,14 +5,10 @@
 "loc": "Remote (USA)",
 "pay": null,
 "terms": [
-"HibernationDuty",
 "PagerDuty",
-"QUALIFICATIONS 7",
-"TrustRadius"
+"QUALIFICATIONS 7"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Territory Executive (US)",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/5707881004"
 },
@@ -22,14 +18,10 @@
 "loc": "Remote (USA)",
 "pay": null,
 "terms": [
-"HibernationDuty",
 "PagerDuty",
-"QUALIFICATIONS 7",
-"TrustRadius"
+"QUALIFICATIONS 7"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Account Manager (US)",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/5818237004"
 },
@@ -39,13 +31,9 @@
 "loc": "San Francisco",
 "pay": null,
 "terms": [
-"HibernationDuty",
-"PagerDuty",
-"TrustRadius"
+"PagerDuty"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Business Development Representative - SF",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/5831506004"
 },
@@ -55,13 +43,9 @@
 "loc": "Atlanta",
 "pay": null,
 "terms": [
-"HibernationDuty",
-"PagerDuty",
-"TrustRadius"
+"PagerDuty"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Business Development Representative - ATL",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/5831509004"
 },
@@ -73,14 +57,10 @@
 "terms": [
 "CaptivateIQ",
 "Experience 4",
-"HibernationDuty",
 "PagerDuty",
-"PowerBI",
-"TrustRadius"
+"PowerBI"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Sales Strategy and Operations Manager",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/5835317004"
 },
@@ -91,13 +71,9 @@
 "pay": 192000.0,
 "terms": [
 "Coordinate",
-"HibernationDuty",
-"PagerDuty",
-"TrustRadius"
+"PagerDuty"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Principal Industry Analyst Relations",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6030721004"
 },
@@ -107,13 +83,9 @@
 "loc": "San Francisco",
 "pay": null,
 "terms": [
-"HibernationDuty",
-"PagerDuty",
-"TrustRadius"
+"PagerDuty"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior FP&A Manager, Go To Market (GTM) ",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6131057004"
 },
@@ -123,14 +95,10 @@
 "loc": "Atlanta; San Francisco",
 "pay": null,
 "terms": [
-"HibernationDuty",
 "PagerDuty",
-"TrustRadius",
 "Workday Pro"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior HRIS Analyst",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6131137004"
 },
@@ -140,11 +108,9 @@
 "loc": "Lisbon",
 "pay": null,
 "terms": [
-"HibernationDuty",
 "LangChain",
 "LlamaIndex",
-"PagerDuty",
-"TrustRadius"
+"PagerDuty"
 ],
 "themes": [
 "ai"
@@ -158,14 +124,11 @@
 "loc": "Santiago",
 "pay": null,
 "terms": [
-"HibernationDuty",
 "PagerDuty",
-"Qualifications 10",
-"TrustRadius"
+"Qualifications 10"
 ],
 "themes": [
-"expansion",
-"ai"
+"expansion"
 ],
 "title": "Director, Customer Success and Country Manager",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6151874004"
@@ -176,15 +139,10 @@
 "loc": "San Francisco",
 "pay": 138050.0,
 "terms": [
-"HibernationDuty",
 "PagerDuty",
-"Partner II",
-"TrustRadius"
+"Partner II"
 ],
-"themes": [
-"legal",
-"ai"
-],
+"themes": [],
 "title": "Senior HR Business Partner",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6152266004"
 },
@@ -194,13 +152,9 @@
 "loc": "Remote (USA - Boston, MA)",
 "pay": null,
 "terms": [
-"HibernationDuty",
-"PagerDuty",
-"TrustRadius"
+"PagerDuty"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Solutions Consultant ",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6162220004"
 },
@@ -210,13 +164,9 @@
 "loc": "Toronto",
 "pay": null,
 "terms": [
-"HibernationDuty",
-"PagerDuty",
-"TrustRadius"
+"PagerDuty"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Solutions Consultant ",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6163290004"
 },
@@ -230,14 +180,11 @@
 "CloudTrail",
 "FedRAMP",
 "GuardDuty",
-"HibernationDuty",
 "PagerDuty",
-"SOC 2",
-"TrustRadius"
+"SOC 2"
 ],
 "themes": [
 "quality",
-"legal",
 "ai"
 ],
 "title": "Senior Security Engineer - Cloud Security ",
@@ -249,14 +196,11 @@
 "loc": "Atlanta",
 "pay": null,
 "terms": [
-"HibernationDuty",
 "PagerDuty",
-"Qualifications 3",
-"TrustRadius"
+"Qualifications 3"
 ],
 "themes": [
-"restructuring",
-"ai"
+"restructuring"
 ],
 "title": "Procurement Manager",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6178866004"
@@ -267,14 +211,10 @@
 "loc": "San Francisco",
 "pay": 150750.0,
 "terms": [
-"HibernationDuty",
 "PagerDuty",
-"QUALIFICATIONS 8",
-"TrustRadius"
+"QUALIFICATIONS 8"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Enterprise Account Executive (San Francisco)",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6186221004"
 },
@@ -284,14 +224,10 @@
 "loc": "Remote (USA - Boston, MA)",
 "pay": 115750.0,
 "terms": [
-"HibernationDuty",
 "PagerDuty",
-"QUALIFICATIONS 7",
-"TrustRadius"
+"QUALIFICATIONS 7"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Account Manager - Boston",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6186857004"
 },
@@ -301,14 +237,10 @@
 "loc": "Atlanta",
 "pay": null,
 "terms": [
-"HibernationDuty",
 "PagerDuty",
-"Qualifications 10",
-"TrustRadius"
+"Qualifications 10"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior FP&A Manager ",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6199424004"
 },
@@ -318,14 +250,10 @@
 "loc": "San Francisco",
 "pay": null,
 "terms": [
-"HibernationDuty",
 "PagerDuty",
-"TrustRadius",
 "Workday Pro"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior HRIS Analyst",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6207154004"
 },
@@ -335,15 +263,11 @@
 "loc": "Remote (USA - San Francisco, CA)",
 "pay": null,
 "terms": [
-"HibernationDuty",
 "MindTickle",
 "PagerDuty",
-"Seismic 3",
-"TrustRadius"
+"Seismic 3"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Director, Field Enablement",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6207718004"
 },
@@ -355,13 +279,9 @@
 "terms": [
 "First 12",
 "First 90",
-"HibernationDuty",
-"PagerDuty",
-"TrustRadius"
+"PagerDuty"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Channel Account Manager, East role",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6209023004"
 },
@@ -375,14 +295,11 @@
 "CloudTrail",
 "FedRAMP",
 "GuardDuty",
-"HibernationDuty",
 "PagerDuty",
-"SOC 2",
-"TrustRadius"
+"SOC 2"
 ],
 "themes": [
 "quality",
-"legal",
 "ai"
 ],
 "title": "Senior Security Engineer - Cloud Security ",
@@ -397,11 +314,9 @@
 "ArgoCD",
 "Define 3",
 "GitOps",
-"HibernationDuty",
 "PagerDuty",
 "QUALIFICATIONS 8",
-"SDE V",
-"TrustRadius"
+"SDE V"
 ],
 "themes": [
 "ai"
@@ -418,11 +333,9 @@
 "ArgoCD",
 "Define 3",
 "GitOps",
-"HibernationDuty",
 "PagerDuty",
 "QUALIFICATIONS 8",
-"SDE V",
-"TrustRadius"
+"SDE V"
 ],
 "themes": [
 "ai"
@@ -439,11 +352,9 @@
 "ArgoCD",
 "Define 3",
 "GitOps",
-"HibernationDuty",
 "PagerDuty",
 "QUALIFICATIONS 8",
-"SDE V",
-"TrustRadius"
+"SDE V"
 ],
 "themes": [
 "ai"
@@ -458,10 +369,8 @@
 "pay": 138050.0,
 "terms": [
 "Design",
-"HibernationDuty",
 "PagerDuty",
-"Qualifications 5",
-"TrustRadius"
+"Qualifications 5"
 ],
 "themes": [
 "ai"
@@ -477,13 +386,9 @@
 "terms": [
 "Design",
 "DevRel",
-"HibernationDuty",
-"PagerDuty",
-"TrustRadius"
+"PagerDuty"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Developer Marketing Specialist \u00a0",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6217195004"
 },
@@ -495,9 +400,7 @@
 "terms": [
 "CircleCI",
 "GitOps",
-"HibernationDuty",
-"PagerDuty",
-"TrustRadius"
+"PagerDuty"
 ],
 "themes": [
 "ai"
@@ -511,9 +414,7 @@
 "loc": "London",
 "pay": null,
 "terms": [
-"HibernationDuty",
-"PagerDuty",
-"TrustRadius"
+"PagerDuty"
 ],
 "themes": [
 "ai"
@@ -528,13 +429,9 @@
 "pay": null,
 "terms": [
 "Coordinate",
-"HibernationDuty",
-"PagerDuty",
-"TrustRadius"
+"PagerDuty"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Principal Industry Analyst Relations",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6226644004"
 },
@@ -545,13 +442,9 @@
 "pay": null,
 "terms": [
 "Coordinate",
-"HibernationDuty",
-"PagerDuty",
-"TrustRadius"
+"PagerDuty"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Principal Industry Analyst Relations",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6226649004"
 },
@@ -561,14 +454,10 @@
 "loc": "Santiago",
 "pay": null,
 "terms": [
-"HibernationDuty",
 "PagerDuty",
-"QUALIFICATIONS 5",
-"TrustRadius"
+"QUALIFICATIONS 5"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Customer Success Manager",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6231165004"
 },
@@ -578,9 +467,7 @@
 "loc": "Lisbon",
 "pay": null,
 "terms": [
-"HibernationDuty",
 "PagerDuty",
-"TrustRadius",
 "WinRM"
 ],
 "themes": [
@@ -595,14 +482,11 @@
 "loc": "San Francisco",
 "pay": null,
 "terms": [
-"HibernationDuty",
 "PagerDuty",
-"Qualifications 3",
-"TrustRadius"
+"Qualifications 3"
 ],
 "themes": [
-"restructuring",
-"ai"
+"restructuring"
 ],
 "title": "Procurement Manager",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6240563004"
@@ -613,14 +497,11 @@
 "loc": "Toronto",
 "pay": null,
 "terms": [
-"HibernationDuty",
 "PagerDuty",
-"Qualifications 3",
-"TrustRadius"
+"Qualifications 3"
 ],
 "themes": [
-"restructuring",
-"ai"
+"restructuring"
 ],
 "title": "Procurement Manager",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6240564004"
@@ -631,9 +512,7 @@
 "loc": "London",
 "pay": null,
 "terms": [
-"HibernationDuty",
 "PagerDuty",
-"TrustRadius",
 "WinRM"
 ],
 "themes": [
@@ -648,15 +527,11 @@
 "loc": "San Francisco",
 "pay": null,
 "terms": [
-"HibernationDuty",
 "PagerDuty",
 "Partner II",
-"Qualifications 8",
-"TrustRadius"
+"Qualifications 8"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Talent Partner II",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6252145004"
 },
@@ -666,13 +541,9 @@
 "loc": "Remote (USA - Washington DC-Baltimore Area)",
 "pay": 142000.0,
 "terms": [
-"HibernationDuty",
-"PagerDuty",
-"TrustRadius"
+"PagerDuty"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Enterprise Account Executive - US Federal ",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6253535004"
 },
@@ -682,13 +553,9 @@
 "loc": "Atlanta; San Francisco",
 "pay": 159200.0,
 "terms": [
-"HibernationDuty",
-"PagerDuty",
-"TrustRadius"
+"PagerDuty"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": " Senior Manager, Performance Marketing",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6253607004"
 },
@@ -698,14 +565,10 @@
 "loc": "Toronto",
 "pay": null,
 "terms": [
-"HibernationDuty",
 "PagerDuty",
-"TrustRadius",
 "Workday Pro"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior HRIS Analyst",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6254225004"
 },
@@ -715,9 +578,7 @@
 "loc": "Lisbon",
 "pay": null,
 "terms": [
-"HibernationDuty",
-"PagerDuty",
-"TrustRadius"
+"PagerDuty"
 ],
 "themes": [
 "ai"
@@ -731,14 +592,10 @@
 "loc": "San Francisco",
 "pay": 150750.0,
 "terms": [
-"HibernationDuty",
 "PagerDuty",
-"QUALIFICATIONS 8",
-"TrustRadius"
+"QUALIFICATIONS 8"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Future Openings - Enterprise Account Executive ",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6265911004"
 },
@@ -748,14 +605,10 @@
 "loc": "Remote (USA - New York City, NY)",
 "pay": 150250.0,
 "terms": [
-"HibernationDuty",
 "PagerDuty",
-"QUALIFICATIONS 8",
-"TrustRadius"
+"QUALIFICATIONS 8"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Future Openings -  Enterprise Account Executive ",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6265913004"
 },
@@ -765,14 +618,10 @@
 "loc": "Remote (USA - Washington DC-Baltimore Area)",
 "pay": 170600.0,
 "terms": [
-"HibernationDuty",
 "PagerDuty",
-"PubSec",
-"TrustRadius"
+"PubSec"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Solution Consultant - PubSec",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6266689004"
 },
@@ -782,14 +631,10 @@
 "loc": "Remote (USA)",
 "pay": 142000.0,
 "terms": [
-"HibernationDuty",
 "PagerDuty",
-"QUALIFICATIONS 8",
-"TrustRadius"
+"QUALIFICATIONS 8"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Enterprise Account Executive (Denver)",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6266950004"
 },
@@ -799,10 +644,8 @@
 "loc": "Atlanta",
 "pay": null,
 "terms": [
-"HibernationDuty",
 "PagerDuty",
-"Qualifications 5",
-"TrustRadius"
+"Qualifications 5"
 ],
 "themes": [
 "ai"
@@ -816,14 +659,10 @@
 "loc": "Lisbon",
 "pay": null,
 "terms": [
-"HibernationDuty",
 "OpenSearch",
-"PagerDuty",
-"TrustRadius"
+"PagerDuty"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Staff Software Engineer - Incident Management Pillar ",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6267055004"
 },
@@ -833,14 +672,10 @@
 "loc": "Lisbon",
 "pay": null,
 "terms": [
-"HibernationDuty",
 "PagerDuty",
-"TrustRadius",
 "With 10"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Software Engineer - Incident Communications & Status Page Team",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6267056004"
 },
@@ -850,13 +685,9 @@
 "loc": "Atlanta",
 "pay": 143350.0,
 "terms": [
-"HibernationDuty",
-"PagerDuty",
-"TrustRadius"
+"PagerDuty"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Manager, Performance Marketing",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6268191004"
 },
@@ -866,16 +697,12 @@
 "loc": "Toronto",
 "pay": null,
 "terms": [
-"HibernationDuty",
 "PagerDuty",
 "SDE I",
 "Tier-1",
-"TrustRadius",
 "VoIP"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Software Engineer - Notifications Experience Team ",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6268690004"
 },
@@ -885,13 +712,9 @@
 "loc": "San Francisco",
 "pay": 170600.0,
 "terms": [
-"HibernationDuty",
-"PagerDuty",
-"TrustRadius"
+"PagerDuty"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Solutions Consultant I",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6270792004"
 },
@@ -901,16 +724,11 @@
 "loc": "San Francisco",
 "pay": 60125.0,
 "terms": [
-"HibernationDuty",
 "PagerDuty",
 "Qualifications 1",
-"TrustRadius",
 "ZoomInfo"
 ],
-"themes": [
-"capacity",
-"ai"
-],
+"themes": [],
 "title": "Future Openings - Business Development Representative",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6283156004"
 },
@@ -920,13 +738,9 @@
 "loc": "Lisbon",
 "pay": null,
 "terms": [
-"HibernationDuty",
-"PagerDuty",
-"TrustRadius"
+"PagerDuty"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Principal Customer Success Manager",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6288920004"
 },
@@ -936,13 +750,9 @@
 "loc": "London",
 "pay": null,
 "terms": [
-"HibernationDuty",
-"PagerDuty",
-"TrustRadius"
+"PagerDuty"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Principal Customer Success Manager ",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6292129004"
 }

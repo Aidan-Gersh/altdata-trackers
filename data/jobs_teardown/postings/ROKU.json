@@ -5,9 +5,7 @@
 "loc": "Boston, Massachusetts",
 "pay": 273800.0,
 "terms": [
-"EmployeeRelations",
-"Have 10",
-"WorkforcePrivacy"
+"Have 10"
 ],
 "themes": [
 "ai"
@@ -21,9 +19,7 @@
 "loc": "New York, New York",
 "pay": 301500.0,
 "terms": [
-"EmployeeRelations",
-"Have 10",
-"WorkforcePrivacy"
+"Have 10"
 ],
 "themes": [
 "ai"
@@ -37,9 +33,7 @@
 "loc": "San Jose, California",
 "pay": 301500.0,
 "terms": [
-"EmployeeRelations",
-"Have 10",
-"WorkforcePrivacy"
+"Have 10"
 ],
 "themes": [
 "ai"
@@ -52,10 +46,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Jose, California",
 "pay": 230000.0,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
+"terms": [],
 "themes": [
 "launch",
 "ai"
@@ -68,10 +59,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hsinchu, Taiwan",
 "pay": null,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -85,9 +73,7 @@
 "pay": null,
 "terms": [
 "CloudFront",
-"EmployeeRelations",
-"MicroServices",
-"WorkforcePrivacy"
+"MicroServices"
 ],
 "themes": [],
 "title": "Senior Software Engineer, Java ",
@@ -99,12 +85,9 @@
 "loc": "Cambridge, United Kingdom",
 "pay": null,
 "terms": [
-"BrightScript",
-"EmployeeRelations",
-"WorkforcePrivacy"
+"BrightScript"
 ],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Senior Software Engineer, Roku UI",
@@ -117,12 +100,9 @@
 "pay": null,
 "terms": [
 "BrightScript",
-"EmployeeRelations",
-"OpenGL",
-"WorkforcePrivacy"
+"OpenGL"
 ],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Senior Software Engineer",
@@ -135,12 +115,9 @@
 "pay": null,
 "terms": [
 "BrightScript",
-"EmployeeRelations",
-"OpenGL",
-"WorkforcePrivacy"
+"OpenGL"
 ],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Senior Software Engineer, Roku UI",
@@ -151,10 +128,7 @@
 "first_seen": "2026-12-17",
 "loc": "Cambridge, United Kingdom",
 "pay": null,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -168,9 +142,7 @@
 "pay": null,
 "terms": [
 "CloudFront",
-"EmployeeRelations",
-"MicroServices",
-"WorkforcePrivacy"
+"MicroServices"
 ],
 "themes": [],
 "title": "Senior Software Engineer, Java ",
@@ -183,12 +155,9 @@
 "pay": null,
 "terms": [
 "BrightScript",
-"EmployeeRelations",
-"OpenGL",
-"WorkforcePrivacy"
+"OpenGL"
 ],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Senior Software Engineer, C++ UI",
@@ -199,10 +168,7 @@
 "first_seen": "2026-12-17",
 "loc": "Bengaluru, India",
 "pay": null,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -214,12 +180,8 @@
 "first_seen": "2026-12-17",
 "loc": "Toronto, Canada",
 "pay": null,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
+"terms": [],
 "themes": [
-"pricing",
 "ai"
 ],
 "title": "Senior Product Manager - Canada",
@@ -231,12 +193,9 @@
 "loc": "Cambridge, United Kingdom",
 "pay": null,
 "terms": [
-"BrightScript",
-"EmployeeRelations",
-"WorkforcePrivacy"
+"BrightScript"
 ],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Senior Software Engineer, Roku UI",
@@ -249,9 +208,7 @@
 "pay": null,
 "terms": [
 "BitBake",
-"EmployeeRelations",
-"TestRail",
-"WorkforcePrivacy"
+"TestRail"
 ],
 "themes": [
 "launch",
@@ -267,9 +224,7 @@
 "pay": null,
 "terms": [
 "BitBake",
-"EmployeeRelations",
-"TestRail",
-"WorkforcePrivacy"
+"TestRail"
 ],
 "themes": [
 "launch",
@@ -285,11 +240,9 @@
 "pay": 390050.0,
 "terms": [
 "CockroachDB",
-"EmployeeRelations",
 "GenAI",
 "Have 10",
-"Scala 3",
-"WorkforcePrivacy"
+"Scala 3"
 ],
 "themes": [
 "ai"
@@ -303,12 +256,9 @@
 "loc": "San Jose, California",
 "pay": 301500.0,
 "terms": [
-"EmployeeRelations",
-"Have 10",
-"WorkforcePrivacy"
+"Have 10"
 ],
 "themes": [
-"pricing",
 "ai"
 ],
 "title": "Staff Software Engineer, Demand Bidder, Ad Serving Platform",
@@ -319,10 +269,7 @@
 "first_seen": "2026-12-17",
 "loc": "Cambridge, United Kingdom",
 "pay": null,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -335,9 +282,7 @@
 "loc": "Bengaluru, India",
 "pay": null,
 "terms": [
-"EmployeeRelations",
-"ScyllaDB",
-"WorkforcePrivacy"
+"ScyllaDB"
 ],
 "themes": [
 "ai"
@@ -351,9 +296,7 @@
 "loc": "San Jose, California",
 "pay": null,
 "terms": [
-"EmployeeRelations",
-"Manager",
-"WorkforcePrivacy"
+"Manager"
 ],
 "themes": [
 "ai"
@@ -366,13 +309,9 @@
 "first_seen": "2026-12-17",
 "loc": "San Jose, California",
 "pay": 175000.0,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
+"terms": [],
 "themes": [
-"erp",
-"ai"
+"erp"
 ],
 "title": "Supply Chain Excellence Manager",
 "url": "https://www.weareroku.com/jobs/7991425?gh_jid=7991425"
@@ -383,9 +322,7 @@
 "loc": "Hsinchu, Taiwan",
 "pay": null,
 "terms": [
-"EmployeeRelations",
-"RokuOS",
-"WorkforcePrivacy"
+"RokuOS"
 ],
 "themes": [
 "ai"
@@ -399,10 +336,8 @@
 "loc": "Austin, Texas",
 "pay": null,
 "terms": [
-"EmployeeRelations",
 "TestFlight",
-"WiFi",
-"WorkforcePrivacy"
+"WiFi"
 ],
 "themes": [
 "ai"
@@ -415,10 +350,7 @@
 "first_seen": "2026-12-17",
 "loc": "Bengaluru, India",
 "pay": null,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -432,10 +364,8 @@
 "pay": null,
 "terms": [
 "AutoGen",
-"EmployeeRelations",
 "GenAI",
-"LangChain",
-"WorkforcePrivacy"
+"LangChain"
 ],
 "themes": [
 "ai"
@@ -448,13 +378,8 @@
 "first_seen": "2026-12-17",
 "loc": "Mexico City, Mexico",
 "pay": null,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
-"themes": [
-"ai"
-],
+"terms": [],
+"themes": [],
 "title": "Executive Administrative Assistant",
 "url": "https://www.weareroku.com/jobs/8096134?gh_jid=8096134"
 },
@@ -464,9 +389,7 @@
 "loc": "San Jose, California",
 "pay": 364100.0,
 "terms": [
-"EmployeeRelations",
-"Have 5",
-"WorkforcePrivacy"
+"Have 5"
 ],
 "themes": [
 "ai"
@@ -479,13 +402,8 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York",
 "pay": 192250.0,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
-"themes": [
-"ai"
-],
+"terms": [],
+"themes": [],
 "title": "Senior Product Manager, Advertising \u2013 Exchange Optimization",
 "url": "https://www.weareroku.com/jobs/8145007?gh_jid=8145007"
 },
@@ -494,13 +412,8 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts",
 "pay": 197900.0,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
-"themes": [
-"ai"
-],
+"terms": [],
+"themes": [],
 "title": "Senior Product Manager, Advertising \u2013 Exchange Optimization",
 "url": "https://www.weareroku.com/jobs/8146077?gh_jid=8146077"
 },
@@ -510,9 +423,7 @@
 "loc": "Cambridge, United Kingdom",
 "pay": null,
 "terms": [
-"BrightScript",
-"EmployeeRelations",
-"WorkforcePrivacy"
+"BrightScript"
 ],
 "themes": [
 "ai"
@@ -527,9 +438,7 @@
 "pay": null,
 "terms": [
 "Ahsoka",
-"EmployeeRelations",
-"Minimum 2",
-"WorkforcePrivacy"
+"Minimum 2"
 ],
 "themes": [
 "ai"
@@ -542,10 +451,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Jose, California",
 "pay": 471750.0,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -557,10 +463,7 @@
 "first_seen": "2026-12-17",
 "loc": "Austin, Texas",
 "pay": null,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -572,10 +475,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Jose, California",
 "pay": 481100.0,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer ",
 "url": "https://www.weareroku.com/jobs/8221707?gh_jid=8221707"
@@ -585,10 +485,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Jose, California",
 "pay": 257450.0,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
+"terms": [],
 "themes": [],
 "title": "Software Engineer ",
 "url": "https://www.weareroku.com/jobs/8221787?gh_jid=8221787"
@@ -598,10 +495,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Jose, California",
 "pay": 283850.0,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
+"terms": [],
 "themes": [],
 "title": "Software Engineer ",
 "url": "https://www.weareroku.com/jobs/8223823?gh_jid=8223823"
@@ -613,9 +507,7 @@
 "pay": 391000.0,
 "terms": [
 "CloudFront",
-"EmployeeRelations",
-"NodeJS",
-"WorkforcePrivacy"
+"NodeJS"
 ],
 "themes": [],
 "title": "Senior Software Engineer ",
@@ -626,10 +518,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York",
 "pay": 192250.0,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -642,15 +531,12 @@
 "loc": "San Jose, California",
 "pay": 154850.0,
 "terms": [
-"EmployeeRelations",
 "Leadership",
 "Management",
-"Manager",
-"WorkforcePrivacy"
+"Manager"
 ],
 "themes": [
-"restructuring",
-"ai"
+"restructuring"
 ],
 "title": "Program Manager, Sales & Retail Operations",
 "url": "https://www.weareroku.com/jobs/8274843?gh_jid=8274843"
@@ -661,10 +547,8 @@
 "loc": "San Jose, California",
 "pay": 223500.0,
 "terms": [
-"EmployeeRelations",
 "TestFlight",
-"WiFi",
-"WorkforcePrivacy"
+"WiFi"
 ],
 "themes": [
 "ai"
@@ -677,12 +561,8 @@
 "first_seen": "2026-12-17",
 "loc": "Bengaluru, India",
 "pay": null,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
+"terms": [],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Manager Financial Operations ",
@@ -695,12 +575,10 @@
 "pay": null,
 "terms": [
 "BrightScript",
-"EmployeeRelations",
 "HbbTV",
 "OpenCode",
 "Required 7",
-"SceneGraph",
-"WorkforcePrivacy"
+"SceneGraph"
 ],
 "themes": [
 "launch"
@@ -713,13 +591,8 @@
 "first_seen": "2026-12-17",
 "loc": "London, United Kingdom",
 "pay": null,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
-"themes": [
-"pricing"
-],
+"terms": [],
+"themes": [],
 "title": "Senior Partner Engagement Manager",
 "url": "https://www.weareroku.com/jobs/8312107?gh_jid=8312107"
 },
@@ -729,10 +602,8 @@
 "loc": "San Jose, California",
 "pay": 327375.0,
 "terms": [
-"EmployeeRelations",
 "OpenMetrics",
-"OpenTelemetry",
-"WorkforcePrivacy"
+"OpenTelemetry"
 ],
 "themes": [
 "ai"
@@ -746,10 +617,8 @@
 "loc": "Chicago, Illinois",
 "pay": 327375.0,
 "terms": [
-"EmployeeRelations",
 "OpenMetrics",
-"OpenTelemetry",
-"WorkforcePrivacy"
+"OpenTelemetry"
 ],
 "themes": [
 "ai"
@@ -763,10 +632,8 @@
 "loc": "New York, New York",
 "pay": 327375.0,
 "terms": [
-"EmployeeRelations",
 "OpenMetrics",
-"OpenTelemetry",
-"WorkforcePrivacy"
+"OpenTelemetry"
 ],
 "themes": [
 "ai"
@@ -779,10 +646,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Jose, California",
 "pay": 237450.0,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -794,13 +658,8 @@
 "first_seen": "2026-12-17",
 "loc": "San Jose, California",
 "pay": 237450.0,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
-"themes": [
-"ai"
-],
+"terms": [],
+"themes": [],
 "title": "Senior Product Manager, Advertising \u2013 Exchange Optimization",
 "url": "https://www.weareroku.com/jobs/8328129?gh_jid=8328129"
 },
@@ -811,10 +670,8 @@
 "pay": null,
 "terms": [
 "AutoGen",
-"EmployeeRelations",
 "GenAI",
-"LangChain",
-"WorkforcePrivacy"
+"LangChain"
 ],
 "themes": [
 "ai"
@@ -827,10 +684,7 @@
 "first_seen": "2026-12-17",
 "loc": "Cambridge, United Kingdom",
 "pay": null,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -842,10 +696,7 @@
 "first_seen": "2026-12-17",
 "loc": "Manchester, United Kingdom",
 "pay": null,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -858,9 +709,7 @@
 "loc": "Cambridge, United Kingdom",
 "pay": null,
 "terms": [
-"EmployeeRelations",
-"GenAI",
-"WorkforcePrivacy"
+"GenAI"
 ],
 "themes": [
 "ai"
@@ -874,9 +723,7 @@
 "loc": "Manchester, United Kingdom",
 "pay": null,
 "terms": [
-"EmployeeRelations",
-"GenAI",
-"WorkforcePrivacy"
+"GenAI"
 ],
 "themes": [
 "ai"
@@ -889,14 +736,8 @@
 "first_seen": "2026-12-17",
 "loc": "Santa Monica, California",
 "pay": null,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
-"themes": [
-"pricing",
-"ai"
-],
+"terms": [],
+"themes": [],
 "title": "Assistant General Counsel, Business & Legal Affairs - Content Distribution and Acquisition",
 "url": "https://www.weareroku.com/jobs/8352981?gh_jid=8352981"
 },
@@ -905,14 +746,8 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York",
 "pay": null,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
-"themes": [
-"pricing",
-"ai"
-],
+"terms": [],
+"themes": [],
 "title": "Assistant General Counsel, Business & Legal Affairs - Content Distribution and Acquisition",
 "url": "https://www.weareroku.com/jobs/8353024?gh_jid=8353024"
 },
@@ -922,13 +757,9 @@
 "loc": "San Jose, California",
 "pay": 237450.0,
 "terms": [
-"EmployeeRelations",
-"Have 15",
-"WorkforcePrivacy"
+"Have 15"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Lead Product Manager, Experimentation Platform",
 "url": "https://www.weareroku.com/jobs/8353826?gh_jid=8353826"
 },
@@ -938,14 +769,11 @@
 "loc": "Shenzhen, China",
 "pay": null,
 "terms": [
-"EmployeeRelations",
 "Management",
-"Manager",
-"WorkforcePrivacy"
+"Manager"
 ],
 "themes": [
 "launch",
-"legal",
 "ai"
 ],
 "title": "Operations Program Manager",
@@ -956,13 +784,8 @@
 "first_seen": "2026-12-17",
 "loc": "San Jose, California",
 "pay": 268800.0,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
-"themes": [
-"ai"
-],
+"terms": [],
+"themes": [],
 "title": "Senior Manager, Marketing Analytics",
 "url": "https://www.weareroku.com/jobs/8355452?gh_jid=8355452"
 },
@@ -972,13 +795,10 @@
 "loc": "London, United Kingdom",
 "pay": null,
 "terms": [
-"Channel 4",
-"EmployeeRelations",
-"WorkforcePrivacy"
+"Channel 4"
 ],
 "themes": [
-"pricing",
-"ai"
+"pricing"
 ],
 "title": "Director, Content Distribution, United Kingdom",
 "url": "https://www.weareroku.com/jobs/8355490?gh_jid=8355490"
@@ -988,13 +808,8 @@
 "first_seen": "2026-12-17",
 "loc": "Santa Monica, California",
 "pay": null,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
-"themes": [
-"ai"
-],
+"terms": [],
+"themes": [],
 "title": "Partner Growth Manager",
 "url": "https://www.weareroku.com/jobs/8355944?gh_jid=8355944"
 },
@@ -1003,14 +818,8 @@
 "first_seen": "2026-12-17",
 "loc": "San Jose, California",
 "pay": 305000.0,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
-"themes": [
-"pricing",
-"ai"
-],
+"terms": [],
+"themes": [],
 "title": "Senior Product Manager - Content Discovery",
 "url": "https://www.weareroku.com/jobs/8356708?gh_jid=8356708"
 },
@@ -1020,12 +829,9 @@
 "loc": "New York, New York",
 "pay": 301500.0,
 "terms": [
-"EmployeeRelations",
-"Have 10",
-"WorkforcePrivacy"
+"Have 10"
 ],
 "themes": [
-"pricing",
 "ai"
 ],
 "title": "Staff Software Engineer, Demand Bidder, Ad Serving Platform",
@@ -1037,12 +843,9 @@
 "loc": "Boston, Massachusetts",
 "pay": 273800.0,
 "terms": [
-"EmployeeRelations",
-"Have 10",
-"WorkforcePrivacy"
+"Have 10"
 ],
 "themes": [
-"pricing",
 "ai"
 ],
 "title": "Staff Software Engineer, Demand Bidder, Ad Serving Platform",
@@ -1053,13 +856,8 @@
 "first_seen": "2026-12-17",
 "loc": "Santa Monica, California",
 "pay": 191750.0,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
-"themes": [
-"ai"
-],
+"terms": [],
+"themes": [],
 "title": "Senior Manager, Marketing Analytics",
 "url": "https://www.weareroku.com/jobs/8366869?gh_jid=8366869"
 },
@@ -1068,14 +866,8 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York",
 "pay": 305000.0,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
-"themes": [
-"pricing",
-"ai"
-],
+"terms": [],
+"themes": [],
 "title": "Senior Product Manager - Content Discovery",
 "url": "https://www.weareroku.com/jobs/8367866?gh_jid=8367866"
 },
@@ -1085,9 +877,7 @@
 "loc": "Austin, Texas",
 "pay": 364100.0,
 "terms": [
-"EmployeeRelations",
-"Have 5",
-"WorkforcePrivacy"
+"Have 5"
 ],
 "themes": [
 "ai"
@@ -1101,9 +891,7 @@
 "loc": "Boston, Massachusetts",
 "pay": null,
 "terms": [
-"EmployeeRelations",
-"Have 5",
-"WorkforcePrivacy"
+"Have 5"
 ],
 "themes": [
 "ai"
@@ -1117,9 +905,7 @@
 "loc": "New York, New York",
 "pay": null,
 "terms": [
-"EmployeeRelations",
-"Have 5",
-"WorkforcePrivacy"
+"Have 5"
 ],
 "themes": [
 "ai"
@@ -1133,9 +919,7 @@
 "loc": "Santa Monica, California",
 "pay": 364100.0,
 "terms": [
-"EmployeeRelations",
-"Have 5",
-"WorkforcePrivacy"
+"Have 5"
 ],
 "themes": [
 "ai"
@@ -1150,9 +934,7 @@
 "pay": null,
 "terms": [
 "ComScore",
-"EmployeeRelations",
-"VideoAmp",
-"WorkforcePrivacy"
+"VideoAmp"
 ],
 "themes": [],
 "title": "Sr. Lead, Audience Insights & Analytics ",
@@ -1163,10 +945,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Jose, California",
 "pay": 409875.0,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
+"terms": [],
 "themes": [
 "launch"
 ],
@@ -1178,10 +957,7 @@
 "first_seen": "2026-12-17",
 "loc": "Santa Monica, California",
 "pay": 178500.0,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Data Scientist ",
 "url": "https://www.weareroku.com/jobs/8404549?gh_jid=8404549"
@@ -1192,9 +968,7 @@
 "loc": "San Jose, California",
 "pay": 228500.0,
 "terms": [
-"EmployeeRelations",
-"Manager",
-"WorkforcePrivacy"
+"Manager"
 ],
 "themes": [
 "ai"
@@ -1208,11 +982,9 @@
 "loc": "San Jose, California",
 "pay": 268350.0,
 "terms": [
-"EmployeeRelations",
 "Management",
 "OrCAD",
-"WiFi",
-"WorkforcePrivacy"
+"WiFi"
 ],
 "themes": [
 "ai"
@@ -1226,9 +998,7 @@
 "loc": "New York, New York",
 "pay": null,
 "terms": [
-"DocuSign",
-"EmployeeRelations",
-"WorkforcePrivacy"
+"DocuSign"
 ],
 "themes": [],
 "title": "Senior Paralegal",
@@ -1241,9 +1011,7 @@
 "pay": null,
 "terms": [
 "DKK 1",
-"EmployeeRelations",
-"OpenTelemetry",
-"WorkforcePrivacy"
+"OpenTelemetry"
 ],
 "themes": [
 "ai"
@@ -1257,10 +1025,8 @@
 "loc": "San Jose, California",
 "pay": 251000.0,
 "terms": [
-"EmployeeRelations",
 "ExoPlayer",
-"GenAI",
-"WorkforcePrivacy"
+"GenAI"
 ],
 "themes": [
 "ai"
@@ -1275,9 +1041,7 @@
 "pay": null,
 "terms": [
 "AdTech",
-"EmployeeRelations",
-"MarTech",
-"WorkforcePrivacy"
+"MarTech"
 ],
 "themes": [
 "ai"
@@ -1292,12 +1056,9 @@
 "pay": null,
 "terms": [
 "AutoML",
-"EmployeeRelations",
-"GenAI",
-"WorkforcePrivacy"
+"GenAI"
 ],
 "themes": [
-"pricing",
 "ai"
 ],
 "title": "Senior Software Engineer, Roku Entertainment Assistant AI/ML Platform",
@@ -1308,13 +1069,8 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago, Illinois",
 "pay": 167600.0,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
-"themes": [
-"ai"
-],
+"terms": [],
+"themes": [],
 "title": "Account Executive",
 "url": "https://www.weareroku.com/jobs/8464336?gh_jid=8464336"
 },
@@ -1323,13 +1079,8 @@
 "first_seen": "2026-12-17",
 "loc": "Santa Monica, California",
 "pay": 167600.0,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
-"themes": [
-"ai"
-],
+"terms": [],
+"themes": [],
 "title": "Account Executive",
 "url": "https://www.weareroku.com/jobs/8474050?gh_jid=8474050"
 },
@@ -1338,13 +1089,8 @@
 "first_seen": "2026-12-17",
 "loc": "Austin, Texas",
 "pay": 167600.0,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
-"themes": [
-"ai"
-],
+"terms": [],
+"themes": [],
 "title": "Account Executive",
 "url": "https://www.weareroku.com/jobs/8474060?gh_jid=8474060"
 },
@@ -1355,9 +1101,7 @@
 "pay": 209750.0,
 "terms": [
 "Ahsoka",
-"EmployeeRelations",
-"Minimum 2",
-"WorkforcePrivacy"
+"Minimum 2"
 ],
 "themes": [
 "ai"
@@ -1370,14 +1114,9 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York",
 "pay": 73700.0,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
+"terms": [],
 "themes": [
-"erp",
-"launch",
-"ai"
+"launch"
 ],
 "title": "Client Associate",
 "url": "https://www.weareroku.com/jobs/8477571?gh_jid=8477571"
@@ -1388,11 +1127,9 @@
 "loc": "Hsinchu, Taiwan",
 "pay": null,
 "terms": [
-"EmployeeRelations",
 "Management",
 "OrCAD",
-"WiFi",
-"WorkforcePrivacy"
+"WiFi"
 ],
 "themes": [
 "launch",
@@ -1407,13 +1144,9 @@
 "loc": "Toronto, Canada",
 "pay": null,
 "terms": [
-"CAD 85",
-"EmployeeRelations",
-"WorkforcePrivacy"
+"CAD 85"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Account Manager",
 "url": "https://www.weareroku.com/jobs/8484853?gh_jid=8484853"
 },
@@ -1422,14 +1155,8 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York",
 "pay": null,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
-"themes": [
-"pricing",
-"ai"
-],
+"terms": [],
+"themes": [],
 "title": "Analyst, Inventory Enablement and Optimization",
 "url": "https://www.weareroku.com/jobs/8485190?gh_jid=8485190"
 },
@@ -1438,14 +1165,9 @@
 "first_seen": "2026-12-17",
 "loc": "Santa Monica, California",
 "pay": 78900.0,
-"terms": [
-"EmployeeRelations",
-"WorkforcePrivacy"
-],
+"terms": [],
 "themes": [
-"erp",
-"launch",
-"ai"
+"launch"
 ],
 "title": "Client Associate",
 "url": "https://www.weareroku.com/jobs/8488847?gh_jid=8488847"

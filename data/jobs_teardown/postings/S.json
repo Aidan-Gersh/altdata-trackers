@@ -236,7 +236,6 @@
 "loc": "Illinois; Mountain View, California, United States; New York; Texas, United States",
 "pay": 180500.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -249,7 +248,6 @@
 "loc": "United States - Remote",
 "pay": 157000.0,
 "terms": [
-"Global",
 "OpenTelemetry",
 "SentinelOne"
 ],
@@ -305,7 +303,6 @@
 "pay": 171000.0,
 "terms": [
 "EventDB",
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -333,7 +330,6 @@
 "loc": "United States",
 "pay": 150200.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -377,7 +373,6 @@
 "SentinelOne"
 ],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Staff Software Engineer - Marketplace",
@@ -389,7 +384,6 @@
 "loc": "United States - Remote",
 "pay": 244300.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -404,7 +398,6 @@
 "terms": [
 "ArgoCD",
 "ClickHouse",
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -432,7 +425,6 @@
 "ArgoCD",
 "DevEx",
 "GitOps",
-"Global",
 "LoRA",
 "SentinelOne"
 ],
@@ -464,7 +456,6 @@
 "loc": "Texas, United States",
 "pay": 161500.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -498,8 +489,7 @@
 "Workout"
 ],
 "themes": [
-"quality",
-"legal"
+"quality"
 ],
 "title": "Staff Product Manager \u2013 EDR",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=7959696003"
@@ -512,7 +502,6 @@
 "terms": [
 "FedRAMP",
 "GitOps",
-"Global",
 "OpenTelemetry",
 "SecOps",
 "SentinelOne"
@@ -542,9 +531,7 @@
 "terms": [
 "SentinelOne"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "DFIR Analyst",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=7990032003"
 },
@@ -556,9 +543,7 @@
 "terms": [
 "SentinelOne"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "DFIR Analyst",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=7990076003"
 },
@@ -570,9 +555,7 @@
 "terms": [
 "SentinelOne"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "DFIR Analyst",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=7990081003"
 },
@@ -594,7 +577,6 @@
 "loc": "United States - Remote",
 "pay": 294500.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -644,7 +626,6 @@
 "pay": 294500.0,
 "terms": [
 "FedRAMP",
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -657,7 +638,6 @@
 "loc": "United States - Remote",
 "pay": 119900.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -670,7 +650,6 @@
 "loc": "United States - Remote",
 "pay": 209900.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -683,7 +662,6 @@
 "loc": "United States - Remote",
 "pay": 209900.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -696,7 +674,6 @@
 "loc": "United States - Remote",
 "pay": 209900.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -709,7 +686,6 @@
 "loc": "Florida; Georgia; Texas, United States",
 "pay": 266500.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -736,7 +712,6 @@
 "loc": "United States - Remote",
 "pay": 157000.0,
 "terms": [
-"Global",
 "SentinelOne",
 "ZoomInfo"
 ],
@@ -752,7 +727,6 @@
 "loc": "United States - Remote",
 "pay": 157000.0,
 "terms": [
-"Global",
 "SentinelOne",
 "ZoomInfo"
 ],
@@ -768,7 +742,6 @@
 "loc": "United States - Remote",
 "pay": 171000.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -793,7 +766,6 @@
 "loc": "United States - Remote",
 "pay": 218500.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -834,9 +806,7 @@
 "PowerShell",
 "SentinelOne"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Staff Technical Support Engineer, Backline",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=8005541003"
 },
@@ -894,7 +864,6 @@
 "Workout"
 ],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Senior Threat researcher ",
@@ -906,7 +875,6 @@
 "loc": "Maryland",
 "pay": 294500.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -968,7 +936,6 @@
 "loc": "United States - Remote",
 "pay": 248375.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -981,7 +948,6 @@
 "loc": "Boston, Massachusetts, United States",
 "pay": 294500.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -994,7 +960,6 @@
 "loc": "United States - Remote",
 "pay": 157000.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -1007,7 +972,6 @@
 "loc": "United States - Remote",
 "pay": 261500.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [
@@ -1062,7 +1026,6 @@
 "loc": "California",
 "pay": 261500.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -1087,7 +1050,6 @@
 "loc": "United States - Remote",
 "pay": 185500.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -1100,7 +1062,6 @@
 "loc": "United States - Remote",
 "pay": 294500.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -1182,12 +1143,10 @@
 "loc": "United States - Remote",
 "pay": 257625.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [
 "quality",
-"legal",
 "ai"
 ],
 "title": "Director, Product Management",
@@ -1212,7 +1171,6 @@
 "pay": 218500.0,
 "terms": [
 "GenAI",
-"Global",
 "SentinelOne"
 ],
 "themes": [
@@ -1228,7 +1186,6 @@
 "loc": "Florida",
 "pay": 294500.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -1255,9 +1212,7 @@
 "terms": [
 "SentinelOne"
 ],
-"themes": [
-"erp"
-],
+"themes": [],
 "title": "Staff Professional Services Architect, Endpoint & AI Security",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=8175939003"
 },
@@ -1352,7 +1307,6 @@
 "pay": 172000.0,
 "terms": [
 "CyberSafe",
-"Global",
 "OneSentinel",
 "SentinelOne"
 ],
@@ -1383,7 +1337,6 @@
 "loc": "Georgia",
 "pay": 294500.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -1396,7 +1349,6 @@
 "loc": "Mountain View, California, United States",
 "pay": 172500.0,
 "terms": [
-"Global",
 "RevOps",
 "SentinelOne"
 ],
@@ -1477,7 +1429,6 @@
 "pay": 190000.0,
 "terms": [
 "ConnectWise",
-"Global",
 "NinjaOne",
 "SentinelOne"
 ],
@@ -1597,7 +1548,6 @@
 "loc": "United States - Remote",
 "pay": 214000.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [
@@ -1612,7 +1562,6 @@
 "loc": "United States - Remote",
 "pay": 225000.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [
@@ -1627,7 +1576,6 @@
 "loc": "United States - Remote",
 "pay": 128500.0,
 "terms": [
-"Global",
 "SentinelOne",
 "VoIP"
 ],
@@ -1641,7 +1589,6 @@
 "loc": "United States - Remote",
 "pay": 157000.0,
 "terms": [
-"Global",
 "Manager",
 "SentinelOne"
 ],
@@ -1655,7 +1602,6 @@
 "loc": "United States - Remote",
 "pay": 119000.0,
 "terms": [
-"Global",
 "InfoSec",
 "Manager",
 "SentinelOne"
@@ -1672,9 +1618,7 @@
 "terms": [
 "SentinelOne"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Professional Services Architect, AI SIEM & Hyperautomation",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=8204517003"
 },
@@ -1725,7 +1669,6 @@
 "loc": "United States - Remote",
 "pay": 157000.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -1738,12 +1681,10 @@
 "loc": "United States - Remote",
 "pay": 157000.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [
-"quality",
-"legal"
+"quality"
 ],
 "title": "Technical Success Manager, Threat Services",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=8204549003"
@@ -1754,12 +1695,10 @@
 "loc": "United States - Remote",
 "pay": 157000.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [
-"quality",
-"legal"
+"quality"
 ],
 "title": "Service Manager, Threat Services",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=8204555003"
@@ -1782,7 +1721,6 @@
 "loc": "United States - Remote",
 "pay": 128500.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -1822,7 +1760,6 @@
 "loc": "United States - Remote",
 "pay": 225000.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -1863,7 +1800,6 @@
 "loc": "United States - Remote",
 "pay": 157000.0,
 "terms": [
-"Global",
 "Manager",
 "SentinelOne"
 ],
@@ -1943,7 +1879,6 @@
 "loc": "United States - Remote",
 "pay": 161500.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -1969,12 +1904,10 @@
 "loc": "United States - Remote",
 "pay": 157000.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [
-"quality",
-"legal"
+"quality"
 ],
 "title": "Technical Success Manager, Threat Services",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=8209275003"
@@ -1990,8 +1923,7 @@
 "Wellness"
 ],
 "themes": [
-"quality",
-"legal"
+"quality"
 ],
 "title": "Technical Success Manager, Threat Services",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=8209445003"
@@ -2115,7 +2047,6 @@
 "pay": 171000.0,
 "terms": [
 "DomainTools",
-"Global",
 "SentinelOne",
 "VirusTotal"
 ],
@@ -2129,12 +2060,9 @@
 "loc": "United States - Remote",
 "pay": 97800.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Technical Partner Trainer",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=8216721003"
 },
@@ -2146,9 +2074,7 @@
 "terms": [
 "SentinelOne"
 ],
-"themes": [
-"capacity"
-],
+"themes": [],
 "title": "Segment Marketing Manager - APJ (Sydney / Melbourne based)",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=8216940003"
 },
@@ -2196,7 +2122,6 @@
 "loc": "United States - Remote",
 "pay": 240875.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [
@@ -2212,7 +2137,6 @@
 "pay": 171000.0,
 "terms": [
 "CodeQL",
-"Global",
 "SentinelOne"
 ],
 "themes": [
@@ -2229,7 +2153,6 @@
 "pay": 191000.0,
 "terms": [
 "CodeQL",
-"Global",
 "SentinelOne"
 ],
 "themes": [
@@ -2258,7 +2181,6 @@
 "loc": "United States - Remote",
 "pay": 104525.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [
@@ -2273,7 +2195,6 @@
 "loc": "Phoenix, Arizona, United States",
 "pay": 269600.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -2329,7 +2250,6 @@
 "loc": "United States - Remote",
 "pay": 266000.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -2391,7 +2311,6 @@
 "loc": "Florida; Georgia; Nashville, Tennessee, United States",
 "pay": 354250.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -2404,7 +2323,6 @@
 "loc": "United States - Remote",
 "pay": 210875.0,
 "terms": [
-"Global",
 "SentinelOne"
 ],
 "themes": [],
@@ -2420,8 +2338,7 @@
 "SentinelOne"
 ],
 "themes": [
-"quality",
-"legal"
+"quality"
 ],
 "title": "Technical Success Manager, Threat Services",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=8236750003"

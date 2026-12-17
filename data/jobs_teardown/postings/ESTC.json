@@ -452,7 +452,6 @@
 "OpenTelemetry"
 ],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Senior Java Developer - Core/Infra - Elasticsearch",
@@ -519,9 +518,7 @@
 "OAuth 2.0",
 "SOC 2"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Principal Software Engineer (Java) - Security - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8082612&gh_jid=8082612"
 },
@@ -536,9 +533,7 @@
 "OAuth 2.0",
 "SOC 2"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Principal Software Developer (Java) - Security - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8082617&gh_jid=8082617"
 },
@@ -607,7 +602,6 @@
 "OpenTelemetry"
 ],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Senior Go/Kubernetes Engineer - Core/Infra -  Elasticsearch",
@@ -662,8 +656,6 @@
 "Tier-3"
 ],
 "themes": [
-"capacity",
-"legal",
 "ai"
 ],
 "title": "Consulting Architect - Security (EMEA / Public Sector eligible ) ",
@@ -1060,7 +1052,6 @@
 "OpenTelemetry"
 ],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Senior Software Engineer (Java, Gradle, CI/CD) - Elasticsearch",
@@ -1391,9 +1382,7 @@
 "OAuth 2.0",
 "SOC 2"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Principal Software Engineer (Java) - Security - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8260870&gh_jid=8260870"
 },
@@ -1714,7 +1703,6 @@
 "OpenTelemetry"
 ],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Customer Architect Observability ",
@@ -1748,9 +1736,7 @@
 "loc": "Switzerland",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8315564&gh_jid=8315564"
 },
@@ -1775,9 +1761,7 @@
 "OAuth 2.0",
 "SOC 2"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Senior Java Engineer - Security - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8318197&gh_jid=8318197"
 },
@@ -1872,7 +1856,6 @@
 "terms": [],
 "themes": [
 "quality",
-"legal",
 "ai"
 ],
 "title": "Software Engineer II - AI Observability ",
@@ -1961,7 +1944,6 @@
 "OpenTelemetry"
 ],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Senior Java Engineer - Core/Infra - Elasticsearch",
@@ -1977,7 +1959,6 @@
 "OpenTelemetry"
 ],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Senior Software Engineer (Java, Gradle, CI/CD) - Elasticsearch",
@@ -1993,7 +1974,6 @@
 "OpenTelemetry"
 ],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Senior Go/Kubernetes Engineer - Core/Infra -  Elasticsearch",
@@ -2005,9 +1985,7 @@
 "loc": "Switzerland",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8352578&gh_jid=8352578"
 },
@@ -2017,9 +1995,7 @@
 "loc": "United Kingdom",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8352581&gh_jid=8352581"
 },
@@ -2029,9 +2005,7 @@
 "loc": "Poland",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8352585&gh_jid=8352585"
 },
@@ -2060,9 +2034,7 @@
 "OAuth 2.0",
 "SOC 2"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Senior Java Engineer - Security - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8355143&gh_jid=8355143"
 },
@@ -2077,9 +2049,7 @@
 "OAuth 2.0",
 "SOC 2"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Senior Java Engineer - Security - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8355152&gh_jid=8355152"
 },
@@ -2094,9 +2064,7 @@
 "OAuth 2.0",
 "SOC 2"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Senior Java Engineer - Security - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8355157&gh_jid=8355157"
 },
@@ -2126,9 +2094,7 @@
 "loc": "The Netherlands",
 "pay": null,
 "terms": [],
-"themes": [
-"capacity"
-],
+"themes": [],
 "title": "RVP Enterprise",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8371794&gh_jid=8371794"
 },
@@ -2209,9 +2175,7 @@
 "loc": "United States",
 "pay": 171850.0,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8378070&gh_jid=8378070"
 },
@@ -2221,9 +2185,7 @@
 "loc": "Canada",
 "pay": 165650.0,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Senior Java Developer - Distributed Systems, Serverless - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8378072&gh_jid=8378072"
 },
@@ -2233,9 +2195,7 @@
 "loc": "Spain",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8378074&gh_jid=8378074"
 },
@@ -2245,9 +2205,7 @@
 "loc": "Greece",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8378076&gh_jid=8378076"
 },
@@ -2257,9 +2215,7 @@
 "loc": "Ireland",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8378079&gh_jid=8378079"
 },
@@ -2269,9 +2225,7 @@
 "loc": "Norway",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8378080&gh_jid=8378080"
 },
@@ -2281,9 +2235,7 @@
 "loc": "Portugal",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8378081&gh_jid=8378081"
 },
@@ -2293,9 +2245,7 @@
 "loc": "Romania",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8378082&gh_jid=8378082"
 },
@@ -2305,9 +2255,7 @@
 "loc": "United Kingdom",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8378126&gh_jid=8378126"
 },
@@ -2317,9 +2265,7 @@
 "loc": "Canada",
 "pay": 165650.0,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Principal Java Developer - Distributed Systems, Serverless - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8378130&gh_jid=8378130"
 },
@@ -2329,9 +2275,7 @@
 "loc": "United States",
 "pay": 206300.0,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8378131&gh_jid=8378131"
 },
@@ -2341,9 +2285,7 @@
 "loc": "Greece",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8378132&gh_jid=8378132"
 },
@@ -2353,9 +2295,7 @@
 "loc": "Ireland",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8378135&gh_jid=8378135"
 },
@@ -2365,9 +2305,7 @@
 "loc": "Norway",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8378138&gh_jid=8378138"
 },
@@ -2377,9 +2315,7 @@
 "loc": "Portugal",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8378139&gh_jid=8378139"
 },
@@ -2389,9 +2325,7 @@
 "loc": "Romania",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8378140&gh_jid=8378140"
 },
@@ -2401,9 +2335,7 @@
 "loc": "Spain",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8378143&gh_jid=8378143"
 },
@@ -3324,9 +3256,7 @@
 "OAuth 2.0",
 "SOC 2"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Principal Software Engineer (Java) - Security - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8438482&gh_jid=8438482"
 },
@@ -3341,9 +3271,7 @@
 "OAuth 2.0",
 "SOC 2"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Principal Software Engineer (Java) - Security - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8438485&gh_jid=8438485"
 },
@@ -3358,9 +3286,7 @@
 "OAuth 2.0",
 "SOC 2"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Principal Software Engineer (Java) - Security - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8438486&gh_jid=8438486"
 },
@@ -3375,9 +3301,7 @@
 "OAuth 2.0",
 "SOC 2"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Principal Software Engineer (Java) - Security - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8438487&gh_jid=8438487"
 },
@@ -3443,7 +3367,6 @@
 "terms": [],
 "themes": [
 "quality",
-"legal",
 "ai"
 ],
 "title": "Software Engineer II - AI Observability ",
@@ -3457,7 +3380,6 @@
 "terms": [],
 "themes": [
 "quality",
-"legal",
 "ai"
 ],
 "title": "Software Engineer II - AI Observability ",
@@ -3650,7 +3572,6 @@
 "terms": [],
 "themes": [
 "quality",
-"legal",
 "ai"
 ],
 "title": "Senior Software Engineer, AI Observability",
@@ -3822,7 +3743,6 @@
 "terms": [],
 "themes": [
 "quality",
-"legal",
 "ai"
 ],
 "title": "Senior Software Engineer, AI Observability",

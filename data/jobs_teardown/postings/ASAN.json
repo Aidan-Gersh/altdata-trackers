@@ -5,7 +5,6 @@
 "loc": "Chicago",
 "pay": 173500.0,
 "terms": [
-"With 13",
 "ZoomInfo"
 ],
 "themes": [
@@ -22,8 +21,7 @@
 "terms": [
 "MacBooks",
 "PyPI",
-"SentinelOne",
-"With 13"
+"SentinelOne"
 ],
 "themes": [
 "restructuring"
@@ -38,8 +36,7 @@
 "pay": 208000.0,
 "terms": [
 "PyPI",
-"SentinelOne",
-"With 13"
+"SentinelOne"
 ],
 "themes": [
 "quality"
@@ -55,8 +52,7 @@
 "terms": [
 "MacBooks",
 "MultiSport",
-"MultiSport Plus",
-"With 13"
+"MultiSport Plus"
 ],
 "themes": [],
 "title": "Engineering Group Lead, Mobile",
@@ -68,8 +64,7 @@
 "loc": "Warsaw",
 "pay": null,
 "terms": [
-"MacBooks",
-"With 13"
+"MacBooks"
 ],
 "themes": [
 "ai"
@@ -83,8 +78,7 @@
 "loc": "Warsaw",
 "pay": null,
 "terms": [
-"MacBooks",
-"With 13"
+"MacBooks"
 ],
 "themes": [],
 "title": "Product Designer, Coordinate",
@@ -95,9 +89,7 @@
 "first_seen": "2026-12-17",
 "loc": "Vancouver, BC",
 "pay": 225500.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -110,8 +102,7 @@
 "loc": "Vancouver, BC",
 "pay": 131500.0,
 "terms": [
-"SOC 2",
-"With 13"
+"SOC 2"
 ],
 "themes": [
 "quality"
@@ -125,8 +116,7 @@
 "loc": "Vancouver, BC",
 "pay": 154000.0,
 "terms": [
-"AoRs",
-"With 13"
+"AoRs"
 ],
 "themes": [
 "quality",
@@ -141,8 +131,7 @@
 "loc": "San Francisco",
 "pay": 180500.0,
 "terms": [
-"LunaDb",
-"With 13"
+"LunaDb"
 ],
 "themes": [],
 "title": "Software Engineer, Real-Time Sync Infrastructure",
@@ -154,8 +143,7 @@
 "loc": "Warsaw",
 "pay": 44250.0,
 "terms": [
-"MacBooks",
-"With 13"
+"MacBooks"
 ],
 "themes": [],
 "title": "Tech Lead, Client Management",
@@ -166,9 +154,7 @@
 "first_seen": "2026-12-17",
 "loc": "Reykjav\u00edk",
 "pay": null,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "Backend Software Engineer",
 "url": "https://www.asana.com/jobs/apply/7964297?gh_jid=7964297"
@@ -178,9 +164,7 @@
 "first_seen": "2026-12-17",
 "loc": "Reykjav\u00edk",
 "pay": null,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Backend Software Engineer",
 "url": "https://www.asana.com/jobs/apply/7964361?gh_jid=7964361"
@@ -190,9 +174,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York City",
 "pay": 265000.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "Staff Software Engineer, AI Developer Tooling",
 "url": "https://www.asana.com/jobs/apply/7964388?gh_jid=7964388"
@@ -202,9 +184,7 @@
 "first_seen": "2026-12-17",
 "loc": "Reykjav\u00edk",
 "pay": null,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -216,9 +196,7 @@
 "first_seen": "2026-12-17",
 "loc": "Vancouver, BC",
 "pay": 188000.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -231,8 +209,7 @@
 "loc": "Warsaw",
 "pay": null,
 "terms": [
-"MacBooks",
-"With 13"
+"MacBooks"
 ],
 "themes": [
 "ai"
@@ -245,9 +222,7 @@
 "first_seen": "2026-12-17",
 "loc": "Warsaw",
 "pay": null,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "Product Manager, Adapt",
 "url": "https://www.asana.com/jobs/apply/8017552?gh_jid=8017552"
@@ -257,9 +232,7 @@
 "first_seen": "2026-12-17",
 "loc": "Dublin",
 "pay": null,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -273,8 +246,7 @@
 "pay": null,
 "terms": [
 "LookML",
-"MacBooks",
-"With 13"
+"MacBooks"
 ],
 "themes": [
 "launch"
@@ -289,8 +261,7 @@
 "pay": null,
 "terms": [
 "LookML",
-"MacBooks",
-"With 13"
+"MacBooks"
 ],
 "themes": [
 "launch"
@@ -305,8 +276,7 @@
 "pay": 225500.0,
 "terms": [
 "Top 10",
-"With 11",
-"With 13"
+"With 11"
 ],
 "themes": [
 "restructuring",
@@ -320,9 +290,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco",
 "pay": 323500.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -334,9 +302,7 @@
 "first_seen": "2026-12-17",
 "loc": "Reykjav\u00edk",
 "pay": null,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer, Development Infrastructure",
 "url": "https://www.asana.com/jobs/apply/8121619?gh_jid=8121619"
@@ -347,8 +313,7 @@
 "loc": "San Francisco",
 "pay": 175000.0,
 "terms": [
-"Outcomes",
-"With 13"
+"Outcomes"
 ],
 "themes": [],
 "title": "Benefits Manager, NAMER",
@@ -360,8 +325,7 @@
 "loc": "Vancouver, BC",
 "pay": null,
 "terms": [
-"Top 10",
-"With 13"
+"Top 10"
 ],
 "themes": [
 "quality",
@@ -375,9 +339,7 @@
 "first_seen": "2026-12-17",
 "loc": "Reykjav\u00edk",
 "pay": null,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "Software Engineer, Development Infrastructure",
 "url": "https://www.asana.com/jobs/apply/8140029?gh_jid=8140029"
@@ -387,9 +349,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco",
 "pay": 362500.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Director of Design, Emerging Products",
 "url": "https://www.asana.com/jobs/apply/8154796?gh_jid=8154796"
@@ -399,9 +359,7 @@
 "first_seen": "2026-12-17",
 "loc": "Munich",
 "pay": null,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -414,8 +372,7 @@
 "loc": "Vancouver, BC",
 "pay": null,
 "terms": [
-"LookML",
-"With 13"
+"LookML"
 ],
 "themes": [
 "launch"
@@ -428,9 +385,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo",
 "pay": null,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "Renewals Manager",
 "url": "https://www.asana.com/jobs/apply/8189734?gh_jid=8189734"
@@ -440,9 +395,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco",
 "pay": 310000.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [
 "launch",
 "pricing",
@@ -456,9 +409,7 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago",
 "pay": 128000.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "Technical Consultant",
 "url": "https://www.asana.com/jobs/apply/8194410?gh_jid=8194410"
@@ -468,9 +419,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York City",
 "pay": 330125.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -483,8 +432,7 @@
 "loc": "Vancouver, BC",
 "pay": 225500.0,
 "terms": [
-"Strong 0",
-"With 13"
+"Strong 0"
 ],
 "themes": [
 "ai"
@@ -497,9 +445,7 @@
 "first_seen": "2026-12-17",
 "loc": "Vancouver, BC",
 "pay": null,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "Workday Integration Developer",
 "url": "https://www.asana.com/jobs/apply/8214792?gh_jid=8214792"
@@ -509,9 +455,7 @@
 "first_seen": "2026-12-17",
 "loc": "Vancouver, BC",
 "pay": 180000.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [
 "pricing"
 ],
@@ -525,8 +469,7 @@
 "pay": null,
 "terms": [
 "MacBooks",
-"PowerBI",
-"With 13"
+"PowerBI"
 ],
 "themes": [],
 "title": "API Support Engineer",
@@ -538,12 +481,9 @@
 "loc": "San Francisco",
 "pay": 265000.0,
 "terms": [
-"LunaDb",
-"With 13"
+"LunaDb"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Staff Software Engineer, Real-Time Sync Infrastructure ",
 "url": "https://www.asana.com/jobs/apply/8226969?gh_jid=8226969"
 },
@@ -552,9 +492,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco",
 "pay": 367000.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "Head of Revenue Marketing",
 "url": "https://www.asana.com/jobs/apply/8227264?gh_jid=8227264"
@@ -567,8 +505,7 @@
 "terms": [
 "BizOps",
 "Horizon 2",
-"Horizon 3",
-"With 13"
+"Horizon 3"
 ],
 "themes": [
 "launch"
@@ -583,8 +520,7 @@
 "pay": null,
 "terms": [
 "MacBooks",
-"Top 10",
-"With 13"
+"Top 10"
 ],
 "themes": [
 "quality",
@@ -599,8 +535,7 @@
 "loc": "Warsaw",
 "pay": null,
 "terms": [
-"MacBooks",
-"With 13"
+"MacBooks"
 ],
 "themes": [],
 "title": "Fullstack Engineer",
@@ -612,8 +547,7 @@
 "loc": "Warsaw",
 "pay": null,
 "terms": [
-"MacBooks",
-"With 13"
+"MacBooks"
 ],
 "themes": [],
 "title": "Senior Software Engineer",
@@ -624,9 +558,7 @@
 "first_seen": "2026-12-17",
 "loc": "Singapore",
 "pay": null,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "Enterprise Account Executive (Korean Market)",
 "url": "https://www.asana.com/jobs/apply/8279050?gh_jid=8279050"
@@ -636,9 +568,7 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago",
 "pay": 122500.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "Sales Engineer",
 "url": "https://www.asana.com/jobs/apply/8282422?gh_jid=8282422"
@@ -649,8 +579,7 @@
 "loc": "Chicago",
 "pay": 133500.0,
 "terms": [
-"DocuSign",
-"With 13"
+"DocuSign"
 ],
 "themes": [
 "restructuring"
@@ -663,9 +592,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco",
 "pay": 175000.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "Corporate and Strategic Finance, FP&A",
 "url": "https://www.asana.com/jobs/apply/8282522?gh_jid=8282522"
@@ -677,8 +604,7 @@
 "pay": null,
 "terms": [
 "MacBooks",
-"Overview",
-"With 13"
+"Overview"
 ],
 "themes": [
 "ai"
@@ -693,8 +619,7 @@
 "pay": 113000.0,
 "terms": [
 "LookML",
-"MacBo",
-"With 13"
+"MacBo"
 ],
 "themes": [
 "launch"
@@ -707,9 +632,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco",
 "pay": 215500.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "Commercial Counsel",
 "url": "https://www.asana.com/jobs/apply/8293698?gh_jid=8293698"
@@ -720,8 +643,7 @@
 "loc": "Vancouver, BC",
 "pay": 160000.0,
 "terms": [
-"Manager",
-"With 13"
+"Manager"
 ],
 "themes": [],
 "title": "Senior Technical Program Manager, Security",
@@ -733,8 +655,7 @@
 "loc": "San Francisco",
 "pay": 247500.0,
 "terms": [
-"RevOps",
-"With 13"
+"RevOps"
 ],
 "themes": [
 "ai"
@@ -748,8 +669,7 @@
 "loc": "London",
 "pay": null,
 "terms": [
-"Experience",
-"With 13"
+"Experience"
 ],
 "themes": [
 "ai"
@@ -763,8 +683,7 @@
 "loc": "Chicago",
 "pay": 157000.0,
 "terms": [
-"Management",
-"With 13"
+"Management"
 ],
 "themes": [
 "ai"
@@ -777,9 +696,7 @@
 "first_seen": "2026-12-17",
 "loc": "Sydney",
 "pay": null,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "Customer Enablement Manager",
 "url": "https://www.asana.com/jobs/apply/8304597?gh_jid=8304597"
@@ -789,9 +706,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco",
 "pay": 103000.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "Designated Support Engineer NAMER",
 "url": "https://www.asana.com/jobs/apply/8304617?gh_jid=8304617"
@@ -802,8 +717,7 @@
 "loc": "Warsaw",
 "pay": null,
 "terms": [
-"MacBooks",
-"With 13"
+"MacBooks"
 ],
 "themes": [],
 "title": "Engineering Manager, Client Management",
@@ -814,9 +728,7 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago",
 "pay": 167000.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "CX Technical Enablement Partner",
 "url": "https://www.asana.com/jobs/apply/8315830?gh_jid=8315830"
@@ -826,9 +738,7 @@
 "first_seen": "2026-12-17",
 "loc": "Vancouver, BC",
 "pay": null,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -843,8 +753,7 @@
 "terms": [
 "FinServ",
 "FinTech",
-"SOC 2",
-"With 13"
+"SOC 2"
 ],
 "themes": [],
 "title": "Enterprise Account Executive, Healthcare",
@@ -855,9 +764,7 @@
 "first_seen": "2026-12-17",
 "loc": "Warsaw",
 "pay": null,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "Product Manager",
 "url": "https://www.asana.com/jobs/apply/8318702?gh_jid=8318702"
@@ -868,8 +775,7 @@
 "loc": "Warsaw",
 "pay": null,
 "terms": [
-"MacBooks",
-"With 13"
+"MacBooks"
 ],
 "themes": [
 "ai"
@@ -883,8 +789,7 @@
 "loc": "Warsaw",
 "pay": null,
 "terms": [
-"MacBooks",
-"With 13"
+"MacBooks"
 ],
 "themes": [],
 "title": "Product Manager",
@@ -896,8 +801,7 @@
 "loc": "San Francisco",
 "pay": 237000.0,
 "terms": [
-"PowerShell",
-"With 13"
+"PowerShell"
 ],
 "themes": [
 "ai"
@@ -910,9 +814,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco",
 "pay": 156000.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "People Partner, R&D Engineering",
 "url": "https://www.asana.com/jobs/apply/8326314?gh_jid=8326314"
@@ -922,9 +824,7 @@
 "first_seen": "2026-12-17",
 "loc": "Dublin",
 "pay": null,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "CX Technical Enablement Partner",
 "url": "https://www.asana.com/jobs/apply/8326988?gh_jid=8326988"
@@ -939,8 +839,7 @@
 "SuiteBuilder",
 "SuiteFlow",
 "SuiteFoundation",
-"SuiteScript",
-"With 13"
+"SuiteScript"
 ],
 "themes": [
 "ai"
@@ -954,8 +853,7 @@
 "loc": "San Francisco",
 "pay": 157500.0,
 "terms": [
-"Operations",
-"With 13"
+"Operations"
 ],
 "themes": [],
 "title": "Partner Program Operations Manager",
@@ -967,8 +865,7 @@
 "loc": "Munich",
 "pay": null,
 "terms": [
-"Experience",
-"With 13"
+"Experience"
 ],
 "themes": [
 "ai"
@@ -981,9 +878,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo",
 "pay": null,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "Technical Account Manager",
 "url": "https://www.asana.com/jobs/apply/8338198?gh_jid=8338198"
@@ -993,9 +888,7 @@
 "first_seen": "2026-12-17",
 "loc": "Vancouver, BC",
 "pay": 225500.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1007,9 +900,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York City",
 "pay": 265000.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1022,8 +913,7 @@
 "loc": "Warsaw",
 "pay": null,
 "terms": [
-"MacBooks",
-"With 13"
+"MacBooks"
 ],
 "themes": [],
 "title": "Experience Researcher",
@@ -1035,8 +925,7 @@
 "loc": "Paris",
 "pay": null,
 "terms": [
-"English 5",
-"With 13"
+"English 5"
 ],
 "themes": [
 "quality",
@@ -1051,8 +940,7 @@
 "loc": "Singapore",
 "pay": null,
 "terms": [
-"Korea 5",
-"With 13"
+"Korea 5"
 ],
 "themes": [
 "restructuring",
@@ -1068,8 +956,7 @@
 "pay": 169000.0,
 "terms": [
 "FedRAMP",
-"SOC 2",
-"With 13"
+"SOC 2"
 ],
 "themes": [
 "quality"
@@ -1082,9 +969,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco",
 "pay": 175000.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "Contract Negotiator",
 "url": "https://www.asana.com/jobs/apply/8356289?gh_jid=8356289"
@@ -1094,9 +979,7 @@
 "first_seen": "2026-12-17",
 "loc": "Vancouver, BC",
 "pay": 89500.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "Workplace Lead",
 "url": "https://www.asana.com/jobs/apply/8357119?gh_jid=8357119"
@@ -1106,9 +989,7 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago",
 "pay": 148000.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "SMB Account Executive",
 "url": "https://www.asana.com/jobs/apply/8357334?gh_jid=8357334"
@@ -1118,12 +999,8 @@
 "first_seen": "2026-12-17",
 "loc": "Vancouver, BC",
 "pay": 225500.0,
-"terms": [
-"With 13"
-],
-"themes": [
-"legal"
-],
+"terms": [],
+"themes": [],
 "title": "Technical Lead, Performance & Scalability",
 "url": "https://www.asana.com/jobs/apply/8367463?gh_jid=8367463"
 },
@@ -1132,9 +1009,7 @@
 "first_seen": "2026-12-17",
 "loc": "Vancouver, BC",
 "pay": 201000.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1146,9 +1021,7 @@
 "first_seen": "2026-12-17",
 "loc": "Vancouver, BC",
 "pay": 167500.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1160,9 +1033,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco",
 "pay": 238000.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1174,9 +1045,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York City",
 "pay": 241750.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1188,9 +1057,7 @@
 "first_seen": "2026-12-17",
 "loc": "Vancouver, BC",
 "pay": 201000.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Manager, Product Design",
 "url": "https://www.asana.com/jobs/apply/8369142?gh_jid=8369142"
@@ -1200,9 +1067,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo",
 "pay": null,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "Enterprise New Business Account Executive",
 "url": "https://www.asana.com/jobs/apply/8375265?gh_jid=8375265"
@@ -1216,8 +1081,7 @@
 "BizOps",
 "MacBooks",
 "Management",
-"Manager",
-"With 13"
+"Manager"
 ],
 "themes": [
 "launch"
@@ -1232,8 +1096,7 @@
 "pay": 102500.0,
 "terms": [
 "Management",
-"Manager",
-"With 13"
+"Manager"
 ],
 "themes": [
 "launch"
@@ -1247,8 +1110,7 @@
 "loc": "Chicago",
 "pay": 157500.0,
 "terms": [
-"Operations",
-"With 13"
+"Operations"
 ],
 "themes": [],
 "title": "Partner Program Operations Manager",
@@ -1260,8 +1122,7 @@
 "loc": "New York City",
 "pay": 157500.0,
 "terms": [
-"Operations",
-"With 13"
+"Operations"
 ],
 "themes": [],
 "title": "Partner Program Operations Manager",
@@ -1272,9 +1133,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo",
 "pay": null,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "People Partner",
 "url": "https://www.asana.com/jobs/apply/8386657?gh_jid=8386657"
@@ -1285,8 +1144,7 @@
 "loc": "San Francisco",
 "pay": 175000.0,
 "terms": [
-"Forms 10",
-"With 13"
+"Forms 10"
 ],
 "themes": [
 "controls"
@@ -1300,8 +1158,7 @@
 "loc": "Warsaw",
 "pay": null,
 "terms": [
-"MacBooks",
-"With 13"
+"MacBooks"
 ],
 "themes": [],
 "title": "Workplace Lead",
@@ -1312,9 +1169,7 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago",
 "pay": 225000.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "Nonprofit Account Executive",
 "url": "https://www.asana.com/jobs/apply/8414935?gh_jid=8414935"
@@ -1324,9 +1179,7 @@
 "first_seen": "2026-12-17",
 "loc": "Vancouver, BC",
 "pay": null,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1338,9 +1191,7 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago",
 "pay": null,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "Manager, Technical Services & Support",
 "url": "https://www.asana.com/jobs/apply/8418131?gh_jid=8418131"
@@ -1350,9 +1201,7 @@
 "first_seen": "2026-12-17",
 "loc": "Vancouver, BC",
 "pay": 62000.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "Part Time Workplace Coordinator - Vancouver",
 "url": "https://www.asana.com/jobs/apply/8418172?gh_jid=8418172"
@@ -1362,9 +1211,7 @@
 "first_seen": "2026-12-17",
 "loc": "US CA - Remote",
 "pay": 310000.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "Enterprise Account Executive",
 "url": "https://www.asana.com/jobs/apply/8418174?gh_jid=8418174"
@@ -1375,8 +1222,7 @@
 "loc": "Sydney",
 "pay": null,
 "terms": [
-"StackAI",
-"With 13"
+"StackAI"
 ],
 "themes": [
 "ai"
@@ -1389,9 +1235,7 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago",
 "pay": 263500.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "Emerging Enterprise Account Executive, SLED",
 "url": "https://www.asana.com/jobs/apply/8439638?gh_jid=8439638"
@@ -1402,8 +1246,7 @@
 "loc": "Vancouver, BC",
 "pay": 160000.0,
 "terms": [
-"Manager",
-"With 13"
+"Manager"
 ],
 "themes": [],
 "title": "Senior Security Technical Program Manager",
@@ -1416,8 +1259,7 @@
 "pay": null,
 "terms": [
 "Top 10",
-"With 11",
-"With 13"
+"With 11"
 ],
 "themes": [],
 "title": "Software Engineer Intern",
@@ -1430,8 +1272,7 @@
 "pay": null,
 "terms": [
 "Top 10",
-"With 11",
-"With 13"
+"With 11"
 ],
 "themes": [],
 "title": "Software Engineer Intern",
@@ -1444,8 +1285,7 @@
 "pay": null,
 "terms": [
 "Top 10",
-"With 11",
-"With 13"
+"With 11"
 ],
 "themes": [],
 "title": "Software Engineer Intern",
@@ -1458,8 +1298,7 @@
 "pay": 99000.0,
 "terms": [
 "Top 10",
-"With 11",
-"With 13"
+"With 11"
 ],
 "themes": [],
 "title": "Inside Sales Representative",
@@ -1471,8 +1310,7 @@
 "loc": "Dublin",
 "pay": null,
 "terms": [
-"StratOps",
-"With 13"
+"StratOps"
 ],
 "themes": [],
 "title": "Senior People Partner \u2013 EMEA, APAC & Japan",
@@ -1484,8 +1322,7 @@
 "loc": "Remote",
 "pay": 247500.0,
 "terms": [
-"RevOps",
-"With 13"
+"RevOps"
 ],
 "themes": [
 "ai"
@@ -1499,8 +1336,7 @@
 "loc": "Warsaw",
 "pay": null,
 "terms": [
-"MacBooks",
-"With 13"
+"MacBooks"
 ],
 "themes": [],
 "title": "Talent Acquisition Partner",
@@ -1512,7 +1348,6 @@
 "loc": "San Francisco",
 "pay": 193500.0,
 "terms": [
-"With 13",
 "ZoomInfo"
 ],
 "themes": [
@@ -1527,8 +1362,7 @@
 "loc": "San Francisco",
 "pay": 175000.0,
 "terms": [
-"Big 4",
-"With 13"
+"Big 4"
 ],
 "themes": [
 "quality",
@@ -1543,8 +1377,7 @@
 "loc": "US - Remote",
 "pay": 200000.0,
 "terms": [
-"TikTok",
-"With 13"
+"TikTok"
 ],
 "themes": [
 "ai"
@@ -1557,9 +1390,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco",
 "pay": 165000.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1571,9 +1402,7 @@
 "first_seen": "2026-12-17",
 "loc": "Munich",
 "pay": null,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "Corporate Sales Manager - DACH",
 "url": "https://www.asana.com/jobs/apply/8470512?gh_jid=8470512"
@@ -1583,9 +1412,7 @@
 "first_seen": "2026-12-17",
 "loc": "Vancouver, BC",
 "pay": 188000.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer, Performance & Scalability",
 "url": "https://www.asana.com/jobs/apply/8471258?gh_jid=8471258"
@@ -1597,8 +1424,7 @@
 "pay": null,
 "terms": [
 "MacBooks",
-"OpenSearch",
-"With 13"
+"OpenSearch"
 ],
 "themes": [],
 "title": "Senior Software Engineer, Search Infrastructure",
@@ -1609,9 +1435,7 @@
 "first_seen": "2026-12-17",
 "loc": "Vancouver, BC",
 "pay": 188000.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [
 "restructuring",
 "ai"
@@ -1624,9 +1448,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco",
 "pay": 228500.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [
 "pricing"
 ],
@@ -1638,9 +1460,7 @@
 "first_seen": "2026-12-17",
 "loc": "Vancouver, BC",
 "pay": 188000.0,
-"terms": [
-"With 13"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer, Product",
 "url": "https://www.asana.com/jobs/apply/8496458?gh_jid=8496458"

@@ -51,7 +51,6 @@
 "pay": 201850.0,
 "terms": [
 "CloudFormation",
-"GLP-1",
 "Zone 1",
 "Zone 2",
 "Zone 3"
@@ -68,7 +67,6 @@
 "loc": "Remote, USA",
 "pay": 175950.0,
 "terms": [
-"GLP-1",
 "Zone 1",
 "Zone 2",
 "Zone 3"
@@ -96,14 +94,11 @@
 "loc": "Remote, USA",
 "pay": 201825.0,
 "terms": [
-"GLP-1",
 "Zone 1",
 "Zone 2",
 "Zone 3"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Senior Software Engineer, Solutions Engineering",
 "url": "https://job-boards.greenhouse.io/omadahealth/jobs/8202172"
 },
@@ -114,7 +109,6 @@
 "pay": 227700.0,
 "terms": [
 "FastAPI",
-"GLP-1",
 "PagerDuty",
 "SwiftUI",
 "Zone 1",
@@ -133,7 +127,6 @@
 "loc": "Remote, USA",
 "pay": 216315.0,
 "terms": [
-"GLP-1",
 "Zone 1",
 "Zone 2",
 "Zone 3"
@@ -148,7 +141,6 @@
 "loc": "Remote, USA",
 "pay": 134550.0,
 "terms": [
-"GLP-1",
 "OpenMetadata",
 "Zone 1",
 "Zone 2",
@@ -182,7 +174,6 @@
 "pay": 227700.0,
 "terms": [
 "FastAPI",
-"GLP-1",
 "PagerDuty",
 "SwiftUI",
 "Zone 1",
@@ -201,7 +192,6 @@
 "loc": "Remote, USA",
 "pay": 150075.0,
 "terms": [
-"GLP-1",
 "Zone 1",
 "Zone 2",
 "Zone 3"
@@ -216,7 +206,6 @@
 "loc": "Remote, USA",
 "pay": 145935.0,
 "terms": [
-"GLP-1",
 "Manager",
 "Zone 1",
 "Zone 2",
@@ -232,7 +221,6 @@
 "loc": "Remote, USA",
 "pay": 256680.0,
 "terms": [
-"GLP-1",
 "SOC-2",
 "Zone 1",
 "Zone 2",
@@ -248,7 +236,6 @@
 "loc": "Remote, USA",
 "pay": 281460.0,
 "terms": [
-"GLP-1",
 "With 29",
 "Zone 1",
 "Zone 2",
@@ -264,7 +251,6 @@
 "loc": "Remote, USA",
 "pay": 325265.0,
 "terms": [
-"GLP-1",
 "With 29",
 "Zone 1",
 "Zone 2",
@@ -312,7 +298,6 @@
 "loc": "Remote, USA",
 "pay": 273240.0,
 "terms": [
-"GLP-1",
 "Zone 1",
 "Zone 2",
 "Zone 3"
@@ -357,7 +342,6 @@
 "loc": "Remote, USA",
 "pay": 203805.0,
 "terms": [
-"GLP-1",
 "Zone 1",
 "Zone 2",
 "Zone 3"
@@ -372,7 +356,6 @@
 "loc": "Remote, USA",
 "pay": 218385.0,
 "terms": [
-"GLP-1",
 "Zone 1",
 "Zone 2",
 "Zone 3"
@@ -387,7 +370,6 @@
 "loc": "Remote, USA",
 "pay": 134710.0,
 "terms": [
-"GLP-1",
 "Zone 1",
 "Zone 2",
 "Zone 3"
@@ -402,7 +384,6 @@
 "loc": "Remote, USA",
 "pay": 145935.0,
 "terms": [
-"GLP-1",
 "InfoSec",
 "Management",
 "ScrumMaster",
@@ -421,7 +402,6 @@
 "pay": 227700.0,
 "terms": [
 "Experience 8",
-"GLP-1",
 "GitLabCI",
 "OpenMetadata",
 "Zone 1",
@@ -438,7 +418,6 @@
 "loc": "Remote, USA",
 "pay": 175950.0,
 "terms": [
-"GLP-1",
 "Manager",
 "ScrumMaster",
 "Zone 1",

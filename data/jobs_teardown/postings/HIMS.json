@@ -8,9 +8,7 @@
 "CSPT",
 "Preparation Technician"
 ],
-"themes": [
-"capacity"
-],
+"themes": [],
 "title": "Manager, Sterile Operations (Night Shift)",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/01fadcd5-0d66-463e-9bb8-eb19ff7c971b"
 },
@@ -134,8 +132,7 @@
 "terms": [],
 "themes": [
 "quality",
-"capacity",
-"legal"
+"capacity"
 ],
 "title": "Engineer, Technical Services",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/0d2794dd-7926-430e-9ae3-f2a296df6a9d"
@@ -171,9 +168,7 @@
 "ISO 7",
 "Management"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Facilites HVAC Technician",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/13679d36-7e3a-40ef-82dd-2d79e6a4acd1"
 },
@@ -219,8 +214,7 @@
 ],
 "themes": [
 "quality",
-"capacity",
-"legal"
+"capacity"
 ],
 "title": "Manager, Analytical Chemist, Sterile",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/1a7cce58-7be4-4069-93e6-e9cbfe57e0a3"
@@ -232,8 +226,7 @@
 "pay": null,
 "terms": [],
 "themes": [
-"quality",
-"legal"
+"quality"
 ],
 "title": "Quality Control Specialist, Sterile (Nights)",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/1d155b91-f16a-4f05-a5a0-a32906a0905b"
@@ -246,8 +239,7 @@
 "terms": [],
 "themes": [
 "quality",
-"capacity",
-"legal"
+"capacity"
 ],
 "title": "Manager, Technical Services",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/202f80c1-b5e2-49af-9f18-e37f4ac9a608"
@@ -260,9 +252,7 @@
 "terms": [
 "FDA 21"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Quality Systems Specialist",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/226964e1-8f68-4eb8-b5be-6c6ba11d6e4a"
 },
@@ -309,9 +299,7 @@
 "loc": "Mesa, Arizona",
 "pay": null,
 "terms": [],
-"themes": [
-"capacity"
-],
+"themes": [],
 "title": "Lead Pharmacist, Sterile Compounding | $15K Signing Bonus + Equity",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/2c7d04db-cf18-476c-8e19-2d51c61c6862"
 },
@@ -336,12 +324,22 @@
 "Saturday 6"
 ],
 "themes": [
-"quality",
-"erp",
-"legal"
+"quality"
 ],
 "title": "Lead Pharmacist, Non-Sterile Compounding , $15k Signing Bonus + equity",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/31d5ef1c-ac2b-4627-9288-351de1ff9110"
+},
+"ab32179bfb-3119-4613-81b1-ef72f624e748": {
+"dept": "CARE OPERATIONS",
+"first_seen": "2026-12-17",
+"loc": "US - Remote",
+"pay": 145000.0,
+"terms": [
+"ClinOps"
+],
+"themes": [],
+"title": "Lead Strategist, Care Operations",
+"url": "https://jobs.ashbyhq.com/hims-and-hers/32179bfb-3119-4613-81b1-ef72f624e748"
 },
 "ab32add488-8ac7-4dc0-b47d-9c0d0dd4d733": {
 "dept": "ANALYTICS & DATA SCIENCE",
@@ -377,8 +375,7 @@
 ],
 "themes": [
 "quality",
-"capacity",
-"legal"
+"capacity"
 ],
 "title": "Manager, R&D Formulation Scientist, Sterile",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/37f220ce-6076-4515-ad48-930950d6ea4a"
@@ -389,9 +386,7 @@
 "loc": "New Albany, Ohio",
 "pay": null,
 "terms": [],
-"themes": [
-"capacity"
-],
+"themes": [],
 "title": "Compounding Lab Manager",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/3a00b336-545b-4bc7-ad18-def4a2479dba"
 },
@@ -414,9 +409,7 @@
 "CSPT",
 "Preparation Technician"
 ],
-"themes": [
-"capacity"
-],
+"themes": [],
 "title": "Manager, Sterile Operations",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/3b96f2f6-e9f2-49c1-a71c-a0fe86dcbeef"
 },
@@ -460,9 +453,7 @@
 "loc": "New Albany, Ohio",
 "pay": null,
 "terms": [],
-"themes": [
-"capacity"
-],
+"themes": [],
 "title": "R&D Formulation Technician",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/43697d94-0d27-4fd5-ab69-5b35bc443421"
 },
@@ -499,9 +490,7 @@
 "loc": "New Albany, Ohio",
 "pay": null,
 "terms": [],
-"themes": [
-"capacity"
-],
+"themes": [],
 "title": "Pharmacist, Compounding (Days) | $15K Signing Bonus + Equity",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/46cee150-0804-47dc-8878-20fd7dc49bd2"
 },
@@ -533,9 +522,7 @@
 "loc": "New Albany, Ohio",
 "pay": null,
 "terms": [],
-"themes": [
-"capacity"
-],
+"themes": [],
 "title": "Compounding Lab Manager",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/4ec3e23d-7fa3-4f13-a50f-97c3a8c81171"
 },
@@ -545,9 +532,7 @@
 "loc": "US - Remote",
 "pay": 212500.0,
 "terms": [],
-"themes": [
-"pricing"
-],
+"themes": [],
 "title": "Product Manager, Platform",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/5059c6a4-0c1b-4937-bc7e-cf2f91d9990a"
 },
@@ -638,8 +623,7 @@
 "ISO 5"
 ],
 "themes": [
-"quality",
-"legal"
+"quality"
 ],
 "title": "Pharmaceutical Manufacturing Operator",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/617bdc68-04e7-4855-9f6c-2a1c7c937bf3"
@@ -710,15 +694,25 @@
 "title": "Staff Pharmacist | $15K Signing Bonus + Equity",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/6c6a5258-f799-483e-ab87-f98a1d0a75f5"
 },
+"ab6f36b83d-5941-46ec-8eb4-67dc0cf42ffc": {
+"dept": "OPERATIONS",
+"first_seen": "2026-12-17",
+"loc": "US - Remote",
+"pay": 92500.0,
+"terms": [
+"PivotTables"
+],
+"themes": [],
+"title": "Operations Planner, Demand Planning",
+"url": "https://jobs.ashbyhq.com/hims-and-hers/6f36b83d-5941-46ec-8eb4-67dc0cf42ffc"
+},
 "ab71b1fd37-9955-474d-8971-382339f7755f": {
 "dept": "PHARMACY",
 "first_seen": "2026-12-17",
 "loc": "New Albany, Ohio",
 "pay": null,
 "terms": [],
-"themes": [
-"capacity"
-],
+"themes": [],
 "title": "Pharmacist, Compounding (Nights) | $15K Signing Bonus + Equity",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/71b1fd37-9955-474d-8971-382339f7755f"
 },
@@ -759,9 +753,7 @@
 "Class 5",
 "Minimum 1"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Environmental Monitoring (EM) Specialist",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/736a59d2-d583-4bea-8729-ee507e28a1af"
 },
@@ -911,9 +903,7 @@
 "loc": "New Albany, Ohio",
 "pay": null,
 "terms": [],
-"themes": [
-"capacity"
-],
+"themes": [],
 "title": "Pharmacist, Sterile Compounding (Days) | $15K Signing Bonus + Equity",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/8662f4b1-68d5-409c-a2a0-d69371f7a2b9"
 },
@@ -950,8 +940,7 @@
 "GLP-1"
 ],
 "themes": [
-"capacity",
-"legal"
+"capacity"
 ],
 "title": "Senior Process Scientist, R&D Technology Transfer (Sterile Injectables)",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/8a80bb45-7b9e-4ec5-ab4e-003f7cf373c0"
@@ -963,8 +952,7 @@
 "pay": null,
 "terms": [],
 "themes": [
-"quality",
-"legal"
+"quality"
 ],
 "title": "Compliance Pharmacist, Non-Sterile Compounding",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/8ed13b7c-9bcc-4d02-9281-4021aac38530"
@@ -986,8 +974,7 @@
 "pay": null,
 "terms": [],
 "themes": [
-"quality",
-"legal"
+"quality"
 ],
 "title": "Quality Control Specialist (Night Shift) ",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/900d4a34-1d22-43d1-9487-b247d492d572"
@@ -1036,9 +1023,7 @@
 "loc": "New Albany, Ohio",
 "pay": null,
 "terms": [],
-"themes": [
-"capacity"
-],
+"themes": [],
 "title": "R&D Junior Formulation Developer",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/9bc256fa-6ca6-4dbf-b954-60d5b77467d5"
 },
@@ -1050,8 +1035,7 @@
 "terms": [],
 "themes": [
 "quality",
-"capacity",
-"legal"
+"capacity"
 ],
 "title": "Manager, Technical Services",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/a216b5fa-6341-4d0b-b24c-094feaf545e1"
@@ -1196,8 +1180,7 @@
 "pay": null,
 "terms": [],
 "themes": [
-"quality",
-"legal"
+"quality"
 ],
 "title": "Quality Control Specialist, Sterile (Nights)",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/b54746ed-581b-4509-92ed-8f911a035f0b"
@@ -1209,8 +1192,7 @@
 "pay": null,
 "terms": [],
 "themes": [
-"quality",
-"legal"
+"quality"
 ],
 "title": "Compliance Pharmacist, Sterile Compounding",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/b8ed4040-e94e-4b67-bc5c-d8a222f33a90"
@@ -1244,9 +1226,7 @@
 "loc": "New Albany, Ohio",
 "pay": null,
 "terms": [],
-"themes": [
-"capacity"
-],
+"themes": [],
 "title": "Pharmacist, Sterile Compounding (Nights) | $15K Signing Bonus + Equity",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/bc280bc3-0e08-44ba-b714-0d5184ec7141"
 },
@@ -1279,8 +1259,7 @@
 "pay": 150000.0,
 "terms": [],
 "themes": [
-"quality",
-"legal"
+"quality"
 ],
 "title": "Sr. Process & Operations Engineer \u2014 Menlo Park, CA",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/bf0f2e0d-2139-406c-87e2-ee595bb233dd"
@@ -1326,8 +1305,7 @@
 "pay": 140000.0,
 "terms": [],
 "themes": [
-"capacity",
-"legal"
+"capacity"
 ],
 "title": "Operations Manager, CGMP Manufacturing (Upstream / Downstream)",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/c3752245-1a57-46e8-a052-80228f690b72"
@@ -1487,8 +1465,7 @@
 "terms": [],
 "themes": [
 "quality",
-"capacity",
-"legal"
+"capacity"
 ],
 "title": "Quality Director Peptide API & Development",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/d2cfc29a-6c6e-4cff-a350-dfcdfac0b289"
@@ -1525,8 +1502,7 @@
 "terms": [],
 "themes": [
 "quality",
-"capacity",
-"legal"
+"capacity"
 ],
 "title": "Engineer, Technical Services",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/dba88559-bfc2-419f-944b-cf9aa45e1caa"
@@ -1564,8 +1540,7 @@
 "pay": null,
 "terms": [],
 "themes": [
-"quality",
-"legal"
+"quality"
 ],
 "title": "Quality Control Specialist, Incoming",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/e1461f43-9d51-475e-a6b0-c0d35dc4f0d6"
@@ -1706,8 +1681,7 @@
 "TrackWise"
 ],
 "themes": [
-"quality",
-"legal"
+"quality"
 ],
 "title": "Quality Assurance Investigations Specialist",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/f7d2c5af-2d66-4da8-b6ac-ef98c708ba1c"

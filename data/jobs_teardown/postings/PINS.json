@@ -4,9 +4,7 @@
 "first_seen": "2026-12-17",
 "loc": "Toronto, ON, CA",
 "pay": null,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [],
 "title": "Sr. Machine Learning Engineer, Growth Science ",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=5691478"
@@ -16,9 +14,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; Remote, US",
 "pay": 212443.5,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -30,9 +26,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US",
 "pay": 260866.5,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -44,9 +38,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US",
 "pay": 224700.0,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -58,9 +50,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US",
 "pay": 260866.5,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -75,9 +65,7 @@
 "terms": [
 "PinFlex"
 ],
-"themes": [
-"pricing"
-],
+"themes": [],
 "title": "Sr. Software Engineer - Full Stack",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=6510646"
 },
@@ -86,9 +74,7 @@
 "first_seen": "2026-12-17",
 "loc": "Palo Alto, CA, US; Remote, US",
 "pay": 270990.0,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [],
 "title": "Staff Software Engineer, Big Data Storage",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7437356"
@@ -98,9 +84,7 @@
 "first_seen": "2026-12-17",
 "loc": "Toronto, ON, CA",
 "pay": 195840.0,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -115,8 +99,7 @@
 "terms": [
 "GenAI",
 "Management",
-"Manager",
-"PinFlex"
+"Manager"
 ],
 "themes": [
 "ai"
@@ -130,8 +113,7 @@
 "loc": "San Francisco, CA, US; Remote, US",
 "pay": 222907.0,
 "terms": [
-"Management",
-"PinFlex"
+"Management"
 ],
 "themes": [
 "launch",
@@ -149,7 +131,6 @@
 "AutoEvals",
 "GenAI",
 "OpenEvals",
-"PinFlex",
 "RecSys"
 ],
 "themes": [
@@ -163,9 +144,7 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago, IL, US",
 "pay": 126449.0,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [],
 "title": "Sr. Client Account Manager, Financial Services",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7656243"
@@ -177,8 +156,7 @@
 "pay": null,
 "terms": [
 "Minimum 3",
-"Minimum 6",
-"PinFlex"
+"Minimum 6"
 ],
 "themes": [],
 "title": "Lead Industry Manager",
@@ -189,9 +167,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, US; Remote, US",
 "pay": 371087.5,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -203,9 +179,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, US; Remote, US",
 "pay": 371087.5,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [],
 "title": "Principal Engineer, Big Data Platform",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7683981"
@@ -216,8 +190,7 @@
 "loc": "Palo Alto, CA; US;  San Francisco, CA, US",
 "pay": 367496.5,
 "terms": [
-"GenAI",
-"PinFlex"
+"GenAI"
 ],
 "themes": [
 "ai"
@@ -230,9 +203,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, US; Remote, US",
 "pay": 212443.5,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -244,12 +215,9 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, US; Seattle, WA, US; Remote, CA, US",
 "pay": 213756.5,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [
 "quality",
-"pricing",
 "legal"
 ],
 "title": "Senior Product Manager, Deceptive Content",
@@ -261,12 +229,9 @@
 "loc": "San Francisco, CA, US; Remote, US",
 "pay": 319023.0,
 "terms": [
-"DataHub",
-"PinFlex"
+"DataHub"
 ],
-"themes": [
-"pricing"
-],
+"themes": [],
 "title": "Sr. Staff Software Engineer, Data Product Platform",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7746946"
 },
@@ -276,8 +241,7 @@
 "loc": "San Francisco, CA, US; Remote, US",
 "pay": 319023.0,
 "terms": [
-"GenAI",
-"PinFlex"
+"GenAI"
 ],
 "themes": [
 "ai"
@@ -303,8 +267,7 @@
 "loc": "Seattle, WA, US; Remote, US",
 "pay": 270990.0,
 "terms": [
-"Minimum 6",
-"PinFlex"
+"Minimum 6"
 ],
 "themes": [],
 "title": "Staff Software Engineer, Batch Processing Platform",
@@ -315,9 +278,7 @@
 "first_seen": "2026-12-17",
 "loc": "Palo Alto, CA, US; Seattle, WA, US",
 "pay": 266418.5,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [],
 "title": "Staff Product Manager, Ads Quality Ranking",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7985302"
@@ -340,8 +301,7 @@
 "loc": "San Francisco, CA, US; Remote, US",
 "pay": 251886.5,
 "terms": [
-"Minimum 10",
-"PinFlex"
+"Minimum 10"
 ],
 "themes": [],
 "title": "Staff Data Scientist, Trust and Safety",
@@ -352,9 +312,7 @@
 "first_seen": "2026-12-17",
 "loc": "Palo Alto, CA, US; Remote, US",
 "pay": 270990.0,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [],
 "title": "Staff Software Engineer, Edge",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7990090"
@@ -364,12 +322,8 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, US; Remote, US",
 "pay": 270990.0,
-"terms": [
-"PinFlex"
-],
-"themes": [
-"legal"
-],
+"terms": [],
+"themes": [],
 "title": " Staff Software, Engineering \u2013 Analytics Engineering, Core Data Science",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8015346"
 },
@@ -379,8 +333,7 @@
 "loc": "San Francisco, CA, USA; Remote, US",
 "pay": 237952.0,
 "terms": [
-"Minimum 5",
-"PinFlex"
+"Minimum 5"
 ],
 "themes": [],
 "title": "Sr. UX Engineer",
@@ -395,7 +348,6 @@
 "GenRec",
 "GenRecSys",
 "NeurIPS",
-"PinFlex",
 "RecSys"
 ],
 "themes": [
@@ -427,9 +379,7 @@
 "first_seen": "2026-12-17",
 "loc": "Singapore, SG",
 "pay": null,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [],
 "title": "Sr. Client Account Manager (Growth) - Greater China Region",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8016642"
@@ -452,9 +402,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY, US; Remote, US",
 "pay": 295067.5,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [],
 "title": "Director Corporate Strategy, Ads",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8027430"
@@ -465,8 +413,7 @@
 "loc": "San Francisco, CA, US; Remote, US",
 "pay": 270990.0,
 "terms": [
-"Minimum 10",
-"PinFlex"
+"Minimum 10"
 ],
 "themes": [],
 "title": "Staff Software Engineer, Service Configuration Deployments",
@@ -477,9 +424,7 @@
 "first_seen": "2026-12-17",
 "loc": "Palo Alto, CA, US; San Francisco, CA, US",
 "pay": 286624.5,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [],
 "title": "Staff Software Engineer, Serving Infrastructure",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8055266"
@@ -489,9 +434,7 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago, IL, US",
 "pay": 157436.5,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -504,7 +447,6 @@
 "loc": "San Francisco, CA, US; New York, NY, US",
 "pay": 159435.5,
 "terms": [
-"PinFlex",
 "RevOps"
 ],
 "themes": [],
@@ -518,8 +460,7 @@
 "pay": 202337.5,
 "terms": [
 "Management",
-"Minimum 8",
-"PinFlex"
+"Minimum 8"
 ],
 "themes": [],
 "title": "Sales Strategy & Operations Lead (tvScientific)",
@@ -530,9 +471,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, US; Seattle, WA, US; Remote, CA, WA, US",
 "pay": 289530.5,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [],
 "title": "Staff Software Engineer, App Promotion ",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8131793"
@@ -542,11 +481,8 @@
 "first_seen": "2026-12-17",
 "loc": "Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
 "pay": 350098.5,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [
-"pricing",
 "ai"
 ],
 "title": "Director, Engineering",
@@ -559,8 +495,7 @@
 "pay": null,
 "terms": [
 "August 27",
-"May 10",
-"PinFlex"
+"May 10"
 ],
 "themes": [],
 "title": "Software Engineering Intern 2027 (Dublin)",
@@ -571,9 +506,7 @@
 "first_seen": "2026-12-17",
 "loc": "Toronto, ON, CA",
 "pay": null,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [],
 "title": "Software Engineering Intern 2027 (Toronto)",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138039"
@@ -615,12 +548,9 @@
 "pay": 270990.0,
 "terms": [
 "Manager II",
-"Minimum 3",
-"PinFlex"
+"Minimum 3"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Manager II, Engineering - Kubernetes Platform",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8139439"
 },
@@ -674,12 +604,8 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY, US; Remote, US",
 "pay": 270990.0,
-"terms": [
-"PinFlex"
-],
-"themes": [
-"legal"
-],
+"terms": [],
+"themes": [],
 "title": "Staff Software Engineer, Infrastructure Data Engineering   ",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8162539"
 },
@@ -702,11 +628,9 @@
 "loc": "San Francisco, CA, US; Remote, US",
 "pay": 189164.0,
 "terms": [
-"GenAI",
-"PinFlex"
+"GenAI"
 ],
 "themes": [
-"pricing",
 "ai"
 ],
 "title": "Sr. Technical Program Manager, Ads Delivery Infrastructure",
@@ -719,8 +643,7 @@
 "pay": 189164.0,
 "terms": [
 "GenAI",
-"InfraGov",
-"PinFlex"
+"InfraGov"
 ],
 "themes": [
 "ai"
@@ -733,9 +656,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, US; Palo Alto, CA, US; New York, NY, US",
 "pay": 266418.5,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [],
 "title": "Staff Product Manager, Retail Media & Audiences",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8209814"
@@ -746,12 +667,9 @@
 "loc": "San Francisco, CA, US; Remote, US",
 "pay": 189181.5,
 "terms": [
-"Engineer II",
-"PinFlex"
+"Engineer II"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": " Data Analytics Engineer II",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8213988"
 },
@@ -760,9 +678,7 @@
 "first_seen": "2026-12-17",
 "loc": "Zurich, CH",
 "pay": null,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [],
 "title": "Software Engineering Intern 2027 (Zurich)",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214745"
@@ -772,9 +688,7 @@
 "first_seen": "2026-12-17",
 "loc": "Zurich, CH",
 "pay": null,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [],
 "title": "Machine Learning Intern 2027 (Zurich)",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214757"
@@ -788,7 +702,6 @@
 "August 6",
 "June 14",
 "May 17",
-"PinFlex",
 "September 3"
 ],
 "themes": [],
@@ -817,12 +730,9 @@
 "loc": "San Francisco, CA, US; Remote, US",
 "pay": 222907.0,
 "terms": [
-"Minimum 7",
-"PinFlex"
+"Minimum 7"
 ],
-"themes": [
-"pricing"
-],
+"themes": [],
 "title": "Lead Ads Product Marketing Manager, RMNs & CPG",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8219728"
 },
@@ -833,8 +743,7 @@
 "pay": 204344.0,
 "terms": [
 "Minimum 10",
-"Minimum 3",
-"PinFlex"
+"Minimum 3"
 ],
 "themes": [],
 "title": "Sr. Industry Manager, Fashion",
@@ -846,12 +755,9 @@
 "loc": "San Francisco, CA; Palo Alto, CA; Seattle, WA; New York, NY; Remote, US",
 "pay": 189181.5,
 "terms": [
-"Minimum 2",
-"PinFlex"
+"Minimum 2"
 ],
-"themes": [
-"pricing"
-],
+"themes": [],
 "title": "Software Engineer II, EPD Ads",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8227344"
 },
@@ -860,12 +766,8 @@
 "first_seen": "2026-12-17",
 "loc": "Seattle, WA, US; Remote, US",
 "pay": 270990.0,
-"terms": [
-"PinFlex"
-],
-"themes": [
-"legal"
-],
+"terms": [],
+"themes": [],
 "title": "Staff Security Software Engineer, Detection & Response",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8230775"
 },
@@ -875,12 +777,9 @@
 "loc": "San Francisco, CA; Palo Alto, CA; Seattle, WA; New York, NY; Remote, US",
 "pay": 237952.0,
 "terms": [
-"Minimum 4",
-"PinFlex"
+"Minimum 4"
 ],
-"themes": [
-"pricing"
-],
+"themes": [],
 "title": "Sr Software Engineer, EPD Ads",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8231071"
 },
@@ -899,12 +798,8 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA; Remote, US",
 "pay": 272625.5,
-"terms": [
-"PinFlex"
-],
-"themes": [
-"legal"
-],
+"terms": [],
+"themes": [],
 "title": "Sr. Lead Counsel, Labor & Employment  ",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8234110"
 },
@@ -937,9 +832,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US",
 "pay": 306234.5,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -952,8 +845,7 @@
 "loc": "Singapore, SG",
 "pay": null,
 "terms": [
-"Minimum 10",
-"PinFlex"
+"Minimum 10"
 ],
 "themes": [],
 "title": "Lead Industry Manager",
@@ -964,9 +856,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, US; Remote, US",
 "pay": 289530.5,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -978,9 +868,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, US; Palo Alto, CA, US",
 "pay": 335928.0,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [],
 "title": "Sr. Staff Software Engineer - Delivery Retrieval Infrastructure",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8244282"
@@ -992,8 +880,7 @@
 "pay": null,
 "terms": [
 "August 27",
-"May 10",
-"PinFlex"
+"May 10"
 ],
 "themes": [],
 "title": "Machine Learning Intern 2027 (Dublin)",
@@ -1017,8 +904,7 @@
 "loc": "San Francisco, CA, US; Remote, US",
 "pay": 202517.0,
 "terms": [
-"Minimum 5",
-"PinFlex"
+"Minimum 5"
 ],
 "themes": [],
 "title": "Sr. Product Designer - Measurement, Data, & AI",
@@ -1030,8 +916,7 @@
 "loc": "Palo Alto, CA, US; San Francisco, CA, US",
 "pay": 432547.5,
 "terms": [
-"Minimum 12",
-"PinFlex"
+"Minimum 12"
 ],
 "themes": [
 "ai"
@@ -1044,9 +929,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, US; Los Angeles, CA, US; Seattle, WA, US; New York, NY, US",
 "pay": 286624.5,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [],
 "title": "Staff Software Engineer",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8262940"
@@ -1057,12 +940,9 @@
 "loc": "Toronto, ON, CA",
 "pay": null,
 "terms": [
-"Manager II",
-"PinFlex"
+"Manager II"
 ],
-"themes": [
-"pricing"
-],
+"themes": [],
 "title": "Engineering Manager II, Performance Ad Formats",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8267725"
 },
@@ -1071,9 +951,7 @@
 "first_seen": "2026-12-17",
 "loc": "London, UK",
 "pay": null,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1085,9 +963,7 @@
 "first_seen": "2026-12-17",
 "loc": "London, UK",
 "pay": null,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [],
 "title": "Lead Copywriter",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8268344"
@@ -1101,7 +977,6 @@
 "MapReduce",
 "Minimum 7",
 "NeurIPS",
-"PinFlex",
 "RecSys"
 ],
 "themes": [
@@ -1128,9 +1003,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, US; Palo Alto, CA, US",
 "pay": 286624.5,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1143,8 +1016,7 @@
 "loc": "San Francisco, CA, US; Remote, US",
 "pay": 289530.5,
 "terms": [
-"Minimum 8",
-"PinFlex"
+"Minimum 8"
 ],
 "themes": [
 "ai"
@@ -1158,8 +1030,7 @@
 "loc": "San Francisco, CA, US; Remote, US",
 "pay": 213756.5,
 "terms": [
-"Minimum 5",
-"PinFlex"
+"Minimum 5"
 ],
 "themes": [],
 "title": "Sr. Data Scientist, Performance Marketing",
@@ -1170,9 +1041,7 @@
 "first_seen": "2026-12-17",
 "loc": "Los Angeles, CA, US; Remote, US",
 "pay": 224152.5,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [],
 "title": "Sr. Communications Lead, Product & Consumer Communications",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8280215"
@@ -1183,8 +1052,7 @@
 "loc": "San Francisco, CA, US; Remote, US",
 "pay": 242817.5,
 "terms": [
-"Minimum 8",
-"PinFlex"
+"Minimum 8"
 ],
 "themes": [],
 "title": "Staff Motion Designer, Design Innovation",
@@ -1196,8 +1064,7 @@
 "loc": "New York, NY, US",
 "pay": 185219.5,
 "terms": [
-"Minimum 8",
-"PinFlex"
+"Minimum 8"
 ],
 "themes": [
 "ai"
@@ -1210,9 +1077,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, US; Remote, US",
 "pay": 202000.0,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [],
 "title": "Business Development, AI Product Partnerships",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8319154"
@@ -1228,8 +1093,7 @@
 "Management",
 "Manager",
 "Minimum 8",
-"Ownership",
-"PinFlex"
+"Ownership"
 ],
 "themes": [
 "launch",
@@ -1243,9 +1107,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY, US",
 "pay": 148764.0,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [],
 "title": "Sr. Client Account Manager, Financial Services",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8331469"
@@ -1255,9 +1117,7 @@
 "first_seen": "2026-12-17",
 "loc": "Dublin, IE",
 "pay": null,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [],
 "title": "Sr. Client Account Manager, Home Retail - Nordics (English Speaking)",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8334144"
@@ -1291,9 +1151,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US",
 "pay": 286624.5,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [],
 "title": "Staff Software Engineer, Delivery Infrastructure",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8336944"
@@ -1304,8 +1162,7 @@
 "loc": "San Francisco, CA, US; Remote, US",
 "pay": 289530.5,
 "terms": [
-"Minimum 7",
-"PinFlex"
+"Minimum 7"
 ],
 "themes": [
 "ai"
@@ -1318,9 +1175,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY, US",
 "pay": 148764.0,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [],
 "title": "Sr. Client Account Manager, Walmart",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8347744"
@@ -1331,8 +1186,7 @@
 "loc": "San Francisco, CA, US; Remote, US",
 "pay": 289530.5,
 "terms": [
-"Minimum 7",
-"PinFlex"
+"Minimum 7"
 ],
 "themes": [],
 "title": "Staff Machine Learning Engineer, Ads Lightweight Ranking ",
@@ -1356,8 +1210,7 @@
 "loc": "San Francisco, CA, US; Remote, US",
 "pay": 242817.5,
 "terms": [
-"Minimum 8",
-"PinFlex"
+"Minimum 8"
 ],
 "themes": [],
 "title": "Staff Systems Engineer, People Data",
@@ -1369,8 +1222,7 @@
 "loc": "San Francisco, CA, US; Remote, US",
 "pay": 189164.0,
 "terms": [
-"GenAI",
-"PinFlex"
+"GenAI"
 ],
 "themes": [
 "ai"
@@ -1386,7 +1238,6 @@
 "terms": [
 "FinOps",
 "GenAI",
-"PinFlex",
 "SuperSet"
 ],
 "themes": [
@@ -1404,8 +1255,7 @@
 "loc": "Tokyo, Japan",
 "pay": null,
 "terms": [
-"Minimum 5",
-"PinFlex"
+"Minimum 5"
 ],
 "themes": [],
 "title": "Sr. Client Partner",
@@ -1416,9 +1266,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, US; Remote, US",
 "pay": 251886.5,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [],
 "title": "Data Science Manager II, Search Quality & Intelligence",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8384746"
@@ -1428,9 +1276,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, US; Palo Alto, CA, US",
 "pay": 392496.5,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1443,8 +1289,7 @@
 "loc": "San Francisco, CA, US; Seattle, WA, US",
 "pay": 121715.5,
 "terms": [
-"Manager II",
-"PinFlex"
+"Manager II"
 ],
 "themes": [],
 "title": "Client Account Manager II, Travel",
@@ -1458,12 +1303,9 @@
 "terms": [
 "Manager II",
 "Minimum 3",
-"OpenTelemetry",
-"PinFlex"
+"OpenTelemetry"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Engineering Manager II, Observability",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8399949"
 },
@@ -1472,9 +1314,7 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago, IL, US",
 "pay": 260298.5,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [],
 "title": "Staff Software Engineer, Content Team",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8400917"
@@ -1485,8 +1325,7 @@
 "loc": "San Francisco, CA, US; Remote, US",
 "pay": 251680.0,
 "terms": [
-"Minimum 3",
-"PinFlex"
+"Minimum 3"
 ],
 "themes": [],
 "title": "Sr. Software Engineer, Big Data, tvScientific",
@@ -1497,9 +1336,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY, US; Remote, US",
 "pay": 242817.5,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [],
 "title": "Sr. Counsel - Product, Engineering & AI ",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8402791"
@@ -1511,8 +1348,7 @@
 "pay": null,
 "terms": [
 "Minimum 3",
-"Minimum 7",
-"PinFlex"
+"Minimum 7"
 ],
 "themes": [],
 "title": "Sr. Client Partner",
@@ -1536,8 +1372,7 @@
 "loc": "San Francisco, CA, US; Remote, US",
 "pay": 251886.5,
 "terms": [
-"Minimum 6",
-"PinFlex"
+"Minimum 6"
 ],
 "themes": [],
 "title": "Data Science Manager II, Content",
@@ -1548,9 +1383,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, US; Remote, US",
 "pay": 150739.5,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [],
 "title": "Sr. People Tech Specialist, Knowledge & Employee Self-Service ",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8427652"
@@ -1561,8 +1394,7 @@
 "loc": "Dublin, IE",
 "pay": null,
 "terms": [
-"Minimum 10",
-"PinFlex"
+"Minimum 10"
 ],
 "themes": [],
 "title": "Director, SMB Sales - Europe ",
@@ -1574,8 +1406,7 @@
 "loc": "San Francisco, CA, US; Seattle, WA, US; Remote, US",
 "pay": 350098.5,
 "terms": [
-"GenAI",
-"PinFlex"
+"GenAI"
 ],
 "themes": [
 "ai"
@@ -1588,9 +1419,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, US; Remote, US",
 "pay": 150739.5,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [],
 "title": "Sr. People Tech Specialist",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8434999"
@@ -1600,9 +1429,7 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago, IL, US",
 "pay": 108897.5,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [],
 "title": "Sr. Client Partner, Restaurant",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8438893"
@@ -1614,8 +1441,7 @@
 "pay": 204344.0,
 "terms": [
 "Minimum 10",
-"Minimum 3",
-"PinFlex"
+"Minimum 3"
 ],
 "themes": [],
 "title": "Sr. Industry Manager, Food",
@@ -1630,7 +1456,6 @@
 "August 6",
 "June 14",
 "May 17",
-"PinFlex",
 "September 3"
 ],
 "themes": [],
@@ -1646,7 +1471,6 @@
 "August 12",
 "June 14",
 "May 17",
-"PinFlex",
 "September 3"
 ],
 "themes": [],
@@ -1662,8 +1486,7 @@
 "Big 4",
 "FinSys",
 "Management",
-"Manager",
-"PinFlex"
+"Manager"
 ],
 "themes": [
 "ai"
@@ -1677,8 +1500,7 @@
 "loc": "Singapore, SG",
 "pay": null,
 "terms": [
-"Minimum 5",
-"PinFlex"
+"Minimum 5"
 ],
 "themes": [],
 "title": "Senior Client Account Manager  (eCommerce) - Greater China Region",
@@ -1690,8 +1512,7 @@
 "loc": "Singapore, SG",
 "pay": null,
 "terms": [
-"Minimum 6",
-"PinFlex"
+"Minimum 6"
 ],
 "themes": [],
 "title": "Sr  Client Account Manager (Entertainment App) - Greater China Region",
@@ -1703,8 +1524,7 @@
 "loc": "San Francisco, CA, US; New York, NY, US; Remote, US",
 "pay": 224152.5,
 "terms": [
-"Management",
-"PinFlex"
+"Management"
 ],
 "themes": [],
 "title": "Sr. Lead Project & Program Manager",
@@ -1716,8 +1536,7 @@
 "loc": "Dublin, IE",
 "pay": null,
 "terms": [
-"Minimum 2",
-"PinFlex"
+"Minimum 2"
 ],
 "themes": [],
 "title": "Client Partner, UK Mid-Market ",
@@ -1728,9 +1547,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, US; Los Angeles, CA, US",
 "pay": 194635.5,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [],
 "title": "Manager, Protective Services & Crisis Management",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8457529"
@@ -1744,8 +1561,7 @@
 "Manager",
 "Managers",
 "Minimum 10",
-"Outcomes",
-"PinFlex"
+"Outcomes"
 ],
 "themes": [],
 "title": "Sr. Staff Technical Program Manager, Infrastructure",
@@ -1756,12 +1572,8 @@
 "first_seen": "2026-12-17",
 "loc": "Singapore, SG",
 "pay": null,
-"terms": [
-"PinFlex"
-],
-"themes": [
-"pricing"
-],
+"terms": [],
+"themes": [],
 "title": "Manager II, Engineering",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8458115"
 },
@@ -1773,7 +1585,6 @@
 "terms": [
 "Minimum 7",
 "NeurIPS",
-"PinFlex",
 "RecSys"
 ],
 "themes": [
@@ -1787,9 +1598,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, US; Seattle, WA, US; Palo Alto, CA, US",
 "pay": 286624.5,
-"terms": [
-"PinFlex"
-],
+"terms": [],
 "themes": [],
 "title": "Manager II, Engineering \u2013 Conversion Ingestion ",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8470797"
@@ -1800,7 +1609,6 @@
 "loc": "Toronto, ON, CA",
 "pay": null,
 "terms": [
-"PinFlex",
 "TikTok"
 ],
 "themes": [],
@@ -1814,8 +1622,7 @@
 "pay": null,
 "terms": [
 "CloudPay",
-"Minimum 6",
-"PinFlex"
+"Minimum 6"
 ],
 "themes": [],
 "title": "Sr. Payroll Analyst",

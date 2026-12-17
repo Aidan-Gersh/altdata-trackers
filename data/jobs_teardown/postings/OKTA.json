@@ -237,7 +237,6 @@
 "Coordination"
 ],
 "themes": [
-"erp",
 "ai"
 ],
 "title": "AP & Expenses Projects Analyst",
@@ -768,8 +767,7 @@
 "Bring 6"
 ],
 "themes": [
-"quality",
-"legal"
+"quality"
 ],
 "title": "Staff Product Security Engineer, PSIRT",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8087739"
@@ -1069,10 +1067,7 @@
 "Critical 0",
 "Qualifications 10"
 ],
-"themes": [
-"erp",
-"pricing"
-],
+"themes": [],
 "title": "Staff Product Manager, Product Platform",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8164066"
 },
@@ -1094,9 +1089,7 @@
 "terms": [
 "Leverage 12"
 ],
-"themes": [
-"pricing"
-],
+"themes": [],
 "title": "Vice President, Vertical Strategy & Commercialization",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8175690"
 },
@@ -1181,9 +1174,7 @@
 "loc": "San Francisco, California",
 "pay": 313500.0,
 "terms": [],
-"themes": [
-"capacity"
-],
+"themes": [],
 "title": "Senior Director, GTM Recruiting",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8196226"
 },
@@ -1318,8 +1309,7 @@
 "Responsibilities 1"
 ],
 "themes": [
-"quality",
-"legal"
+"quality"
 ],
 "title": "Health & Safety Program Manager",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8220226"
@@ -1342,9 +1332,7 @@
 "terms": [
 "Top 5"
 ],
-"themes": [
-"pricing"
-],
+"themes": [],
 "title": "Head of APJ Deal Desk",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8222505"
 },
@@ -1615,7 +1603,6 @@
 "Top 10"
 ],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Senior Software Engineer - Advanced Threat Protection",
@@ -1852,9 +1839,7 @@
 "terms": [
 "ElasticSearch"
 ],
-"themes": [
-"capacity"
-],
+"themes": [],
 "title": "Staff Software Engineer",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8266577"
 },
@@ -2209,7 +2194,6 @@
 ],
 "themes": [
 "quality",
-"legal",
 "ai"
 ],
 "title": "Manager, Customer Identity, Security Engineering",
@@ -2297,7 +2281,6 @@
 ],
 "themes": [
 "restructuring",
-"legal",
 "ai"
 ],
 "title": "Senior Software Engineer, Platform Scalability ( Toronto) ",
@@ -2854,9 +2837,7 @@
 "ElasticSearch",
 "GoLang"
 ],
-"themes": [
-"capacity"
-],
+"themes": [],
 "title": "Senior Software Engineer, Data Platform",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8384001"
 },
@@ -3329,7 +3310,6 @@
 "SuiteSuccess"
 ],
 "themes": [
-"launch",
 "ai"
 ],
 "title": "Principal Engineer, Finance Technology",
@@ -3427,7 +3407,6 @@
 "Tier-1"
 ],
 "themes": [
-"pricing",
 "ai"
 ],
 "title": "VC Partner Manager, Startups (Auth0)",

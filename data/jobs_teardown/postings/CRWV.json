@@ -244,7 +244,6 @@
 "OpenTelemetry"
 ],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Staff Software Engineer, Performance- Weights & Biases ",
@@ -624,7 +623,6 @@
 "loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
 "pay": 203500.0,
 "terms": [
-"CoreWeave",
 "InSpec",
 "SOC 2"
 ],
@@ -804,7 +802,6 @@
 "LlamaIndex"
 ],
 "themes": [
-"capacity",
 "ai"
 ],
 "title": "Account Solution Architect",
@@ -821,7 +818,6 @@
 "LlamaIndex"
 ],
 "themes": [
-"capacity",
 "ai"
 ],
 "title": "Account Solution Architect - Financial Services",
@@ -863,9 +859,7 @@
 "CoreWeave",
 "PoVs"
 ],
-"themes": [
-"capacity"
-],
+"themes": [],
 "title": "Account Executive - Greenfield",
 "url": "https://coreweave.com/careers/job?4688540006&board=coreweave&gh_jid=4688540006"
 },
@@ -895,8 +889,7 @@
 "RoCE"
 ],
 "themes": [
-"quality",
-"erp"
+"quality"
 ],
 "title": "Senior Specialist Field Engineer - Compute Infrastructure",
 "url": "https://coreweave.com/careers/job?4688589006&board=coreweave&gh_jid=4688589006"
@@ -969,9 +962,7 @@
 "CoreWeave",
 "PoVs"
 ],
-"themes": [
-"capacity"
-],
+"themes": [],
 "title": "Account Executive - Greenfield - Toronto",
 "url": "https://coreweave.com/careers/job?4690150006&board=coreweave&gh_jid=4690150006"
 },
@@ -1250,7 +1241,6 @@
 "loc": "Dalton, GA",
 "pay": 74000.0,
 "terms": [
-"CoreWeave",
 "JunOS"
 ],
 "themes": [],
@@ -1263,7 +1253,6 @@
 "loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
 "pay": 178500.0,
 "terms": [
-"CoreWeave",
 "InfiniBand",
 "RoCE"
 ],
@@ -1313,7 +1302,6 @@
 "PoCs"
 ],
 "themes": [
-"capacity",
 "ai"
 ],
 "title": "Account Solutions Architect - Greenfield",
@@ -1330,7 +1318,6 @@
 "LlamaIndex"
 ],
 "themes": [
-"capacity",
 "ai"
 ],
 "title": "Account Solutions Architect - Engaged",
@@ -1383,9 +1370,7 @@
 "first_seen": "2026-12-17",
 "loc": "Dallas, TX",
 "pay": 157500.0,
-"terms": [
-"CoreWeave"
-],
+"terms": [],
 "themes": [
 "controls"
 ],
@@ -1680,8 +1665,7 @@
 "CoreWeave"
 ],
 "themes": [
-"quality",
-"legal"
+"quality"
 ],
 "title": "Senior Counsel, Cyber Security and Incident Response",
 "url": "https://coreweave.com/careers/job?4708305006&board=coreweave&gh_jid=4708305006"
@@ -1696,8 +1680,7 @@
 ],
 "themes": [
 "quality",
-"expansion",
-"legal"
+"expansion"
 ],
 "title": "Associate General Counsel, Product Regulatory",
 "url": "https://coreweave.com/careers/job?4708357006&board=coreweave&gh_jid=4708357006"
@@ -1711,7 +1694,6 @@
 "CoreWeave"
 ],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "AI Engineer",
@@ -1866,7 +1848,6 @@
 "CoreWeave"
 ],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Technical Support Engineer II -  CoreWeave Forge",
@@ -2403,9 +2384,7 @@
 "terms": [
 "CoreWeave"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "People Business Partner- Data Center Operations",
 "url": "https://coreweave.com/careers/job?4717418006&board=coreweave&gh_jid=4717418006"
 },
@@ -2416,12 +2395,10 @@
 "pay": 156500.0,
 "terms": [
 "Are 3",
-"CoreWeave",
 "Engineer I"
 ],
 "themes": [
-"quality",
-"legal"
+"quality"
 ],
 "title": "Senior Security Operations Engineer ",
 "url": "https://coreweave.com/careers/job?4717610006&board=coreweave&gh_jid=4717610006"
@@ -2596,7 +2573,6 @@
 ],
 "themes": [
 "quality",
-"legal",
 "ai"
 ],
 "title": "Senior Security Engineer, Vulnerability Management",
@@ -2655,9 +2631,7 @@
 "first_seen": "2026-12-17",
 "loc": "Sunnyvale, CA ",
 "pay": 203500.0,
-"terms": [
-"CoreWeave"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Product Manager - Tooling & Experience",
 "url": "https://coreweave.com/careers/job?4720775006&board=coreweave&gh_jid=4720775006"
@@ -2673,7 +2647,6 @@
 "LlamaIndex"
 ],
 "themes": [
-"capacity",
 "ai"
 ],
 "title": "Senior Account Solutions Architect",
@@ -2730,8 +2703,7 @@
 "CoreWeave"
 ],
 "themes": [
-"quality",
-"legal"
+"quality"
 ],
 "title": "Senior Manager, Cyber Threat Intelligence",
 "url": "https://coreweave.com/careers/job?4721930006&board=coreweave&gh_jid=4721930006"
@@ -2745,9 +2717,7 @@
 "Are 5",
 "CoreWeave"
 ],
-"themes": [
-"capacity"
-],
+"themes": [],
 "title": "Development Project Manager, Data Center Development ",
 "url": "https://coreweave.com/careers/job?4722350006&board=coreweave&gh_jid=4722350006"
 },
@@ -3340,9 +3310,7 @@
 "terms": [
 "CoreWeave"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Senior Threat Intelligence Specialist II (Protective Security)",
 "url": "https://coreweave.com/careers/job?4730047006&board=coreweave&gh_jid=4730047006"
 },
@@ -3409,9 +3377,7 @@
 "terms": [
 "CoreWeave"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "US- North West- EHS Manager",
 "url": "https://coreweave.com/careers/job?4730435006&board=coreweave&gh_jid=4730435006"
 },
@@ -3424,7 +3390,6 @@
 "CoreWeave"
 ],
 "themes": [
-"pricing",
 "ai"
 ],
 "title": "Senior Product Manager, Billing Platform",
@@ -3435,9 +3400,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY / Sunnyvale, CA / Bellevue, WA",
 "pay": 241000.0,
-"terms": [
-"CoreWeave"
-],
+"terms": [],
 "themes": [],
 "title": "Staff Electrical Engineer",
 "url": "https://coreweave.com/careers/job?4730623006&board=coreweave&gh_jid=4730623006"
@@ -3522,9 +3485,7 @@
 "terms": [
 "CoreWeave"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "US- Central North- EHS Manager",
 "url": "https://coreweave.com/careers/job?4730759006&board=coreweave&gh_jid=4730759006"
 },
@@ -3644,8 +3605,7 @@
 ],
 "themes": [
 "quality",
-"capacity",
-"legal"
+"capacity"
 ],
 "title": "Data Center - Manufacturing Engineering Manager",
 "url": "https://coreweave.com/careers/job?4731395006&board=coreweave&gh_jid=4731395006"
@@ -3760,7 +3720,6 @@
 "CoreWeave"
 ],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Senior Security Engineer, Enterprise Security",
@@ -3776,7 +3735,6 @@
 ],
 "themes": [
 "quality",
-"legal",
 "ai"
 ],
 "title": "Senior Security Engineer, Vulnerability Management",
@@ -3829,8 +3787,7 @@
 "CoreWeave"
 ],
 "themes": [
-"quality",
-"legal"
+"quality"
 ],
 "title": "Data Center Security Specialist - Lynnwood, WA",
 "url": "https://coreweave.com/careers/job?4732159006&board=coreweave&gh_jid=4732159006"
@@ -4092,7 +4049,6 @@
 "loc": "Sunnyvale, CA",
 "pay": 212000.0,
 "terms": [
-"CoreWeave",
 "Qualifications 7",
 "RoCE"
 ],
@@ -4211,9 +4167,7 @@
 "CoreWeave",
 "Engineer II"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Senior Security Engineer, OT Incident Response",
 "url": "https://coreweave.com/careers/job?4734100006&board=coreweave&gh_jid=4734100006"
 },
@@ -4223,13 +4177,11 @@
 "loc": "Sunnyvale, CA",
 "pay": 156500.0,
 "terms": [
-"CoreWeave",
 "Engineer I",
 "Qualifications 3"
 ],
 "themes": [
-"quality",
-"legal"
+"quality"
 ],
 "title": "Senior Security Engineer, OT Security Operations",
 "url": "https://coreweave.com/careers/job?4734103006&board=coreweave&gh_jid=4734103006"
@@ -4265,9 +4217,7 @@
 "InfiniBand",
 "Requirements 3"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Hardware Engineering Manager",
 "url": "https://coreweave.com/careers/job?4734112006&board=coreweave&gh_jid=4734112006"
 },
@@ -4350,8 +4300,7 @@
 "Manager"
 ],
 "themes": [
-"capacity",
-"legal"
+"capacity"
 ],
 "title": "Program Manager, Global Security ",
 "url": "https://coreweave.com/careers/job?4734705006&board=coreweave&gh_jid=4734705006"
@@ -4492,7 +4441,6 @@
 "loc": "Sunnyvale, CA / Bellevue, WA",
 "pay": 212000.0,
 "terms": [
-"CoreWeave",
 "LoRA",
 "TensorRT"
 ],
@@ -4508,7 +4456,6 @@
 "loc": "Sunnyvale, CA / Bellevue, WA",
 "pay": 178500.0,
 "terms": [
-"CoreWeave",
 "LoRA",
 "TensorRT"
 ],
@@ -4614,8 +4561,7 @@
 "CoreWeave"
 ],
 "themes": [
-"restructuring",
-"legal"
+"restructuring"
 ],
 "title": "Senior People Business Partner",
 "url": "https://coreweave.com/careers/job?4735857006&board=coreweave&gh_jid=4735857006"
@@ -4647,9 +4593,7 @@
 "CapEx",
 "CoreWeave"
 ],
-"themes": [
-"erp"
-],
+"themes": [],
 "title": "Portfolio Manager",
 "url": "https://coreweave.com/careers/job?4735927006&board=coreweave&gh_jid=4735927006"
 },
@@ -4691,9 +4635,7 @@
 "first_seen": "2026-12-17",
 "loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / San Francisco, CA / Bellevue, WA",
 "pay": null,
-"terms": [
-"CoreWeave"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Manager, FP&A Opex (R&D & Consolidation)",
 "url": "https://coreweave.com/careers/job?4736294006&board=coreweave&gh_jid=4736294006"

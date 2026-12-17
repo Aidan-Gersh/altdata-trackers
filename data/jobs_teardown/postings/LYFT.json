@@ -6,7 +6,6 @@
 "pay": 183150.0,
 "terms": [],
 "themes": [
-"launch",
 "ai"
 ],
 "title": "Senior Machine Learning Engineer, Recommendations",
@@ -39,7 +38,6 @@
 "pay": 168300.0,
 "terms": [],
 "themes": [
-"launch",
 "ai"
 ],
 "title": "Senior Machine Learning Engineer, Recommendations",
@@ -315,9 +313,7 @@
 "loc": "Mexico City, Mexico",
 "pay": null,
 "terms": [],
-"themes": [
-"erp"
-],
+"themes": [],
 "title": "Software Engineer Intern, Frontend (Summer 2027)",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8797819002?gh_jid=8797819002"
 },
@@ -329,9 +325,7 @@
 "terms": [
 "WebDriver"
 ],
-"themes": [
-"erp"
-],
+"themes": [],
 "title": "Software Engineer Intern, Fullstack (Summer 2027 - Toronto)",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002"
 },
@@ -533,9 +527,7 @@
 "terms": [
 "Experience 6"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Senior Software Engineer, Foundational Infrastructure & Networking",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8857056002?gh_jid=8857056002"
 },
@@ -555,9 +547,7 @@
 "loc": "Longueuil, Canada",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Hardware Field Quality Engineer Intern (Summer 2027)",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8862215002?gh_jid=8862215002"
 },
@@ -568,8 +558,7 @@
 "pay": null,
 "terms": [],
 "themes": [
-"restructuring",
-"legal"
+"restructuring"
 ],
 "title": "People Business Partner, Lyft Urban Solutions",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8872142002?gh_jid=8872142002"
@@ -618,9 +607,7 @@
 "Manager"
 ],
 "themes": [
-"quality",
-"erp",
-"legal"
+"quality"
 ],
 "title": "Program Manager, AV Safety Policy & Programs",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8900191002?gh_jid=8900191002"
@@ -635,9 +622,7 @@
 "Manager"
 ],
 "themes": [
-"quality",
-"erp",
-"legal"
+"quality"
 ],
 "title": "Program Manager, AV Safety Policy & Programs",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8900349002?gh_jid=8900349002"
@@ -806,9 +791,7 @@
 "loc": "Nashville, TN",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Fleet Operations Associate",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8925465002?gh_jid=8925465002"
 },
@@ -818,9 +801,7 @@
 "loc": "Nashville, TN",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Fleet Operations Associate (Day Shift)",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8925486002?gh_jid=8925486002"
 },
@@ -830,9 +811,7 @@
 "loc": "Nashville, TN",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Fleet Operations Associate (Overnight Shift)",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8925493002?gh_jid=8925493002"
 },
@@ -842,9 +821,7 @@
 "loc": "Nashville, TN",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Fleet Operations Associate (Swing Shift)",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8925496002?gh_jid=8925496002"
 },
@@ -876,9 +853,7 @@
 "loc": "San Francisco, CA",
 "pay": 166500.0,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Senior Software Engineer, Forecasting & Real-Time Optimization",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8927263002?gh_jid=8927263002"
 },
@@ -888,9 +863,7 @@
 "loc": "Seattle, WA",
 "pay": 153180.0,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Senior Software Engineer, Forecasting & Real-Time Optimization",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8927340002?gh_jid=8927340002"
 },
@@ -1079,8 +1052,7 @@
 "Ownership"
 ],
 "themes": [
-"quality",
-"legal"
+"quality"
 ],
 "title": "Training Lead, Autonomous Vehicle Technician Operations",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8948514002?gh_jid=8948514002"
@@ -1414,7 +1386,6 @@
 "pay": 99630.0,
 "terms": [],
 "themes": [
-"erp",
 "launch"
 ],
 "title": "Program Manager, AV Operations Launch",
@@ -1591,7 +1562,6 @@
 "pay": null,
 "terms": [],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Senior Software Engineer, iOS",
@@ -1604,7 +1574,6 @@
 "pay": null,
 "terms": [],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Software Engineer, Risk - Accident Reporting",

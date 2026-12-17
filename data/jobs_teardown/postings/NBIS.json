@@ -520,9 +520,7 @@
 "loc": "M\u00e4nts\u00e4l\u00e4, Finland",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "L3 Support Engineer",
 "url": "https://careers.nebius.com/?gh_jid=4794430101"
 },
@@ -532,9 +530,7 @@
 "loc": "B\u00e9thune, Pas-de-Calais, France",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "L3 Support Engineer",
 "url": "https://careers.nebius.com/?gh_jid=4794437101"
 },
@@ -642,8 +638,7 @@
 "Tier IV"
 ],
 "themes": [
-"capacity",
-"legal"
+"capacity"
 ],
 "title": "Chief Power Engineer (Data Centers) ",
 "url": "https://careers.nebius.com/?gh_jid=4833631101"
@@ -791,9 +786,7 @@
 "loc": "Amsterdam, Netherlands; Remote - Europe",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Site Reliability Engineer in Network Infrastructure",
 "url": "https://careers.nebius.com/?gh_jid=4871704101"
 },
@@ -947,9 +940,7 @@
 "loc": "Amsterdam, Netherlands; Remote - Europe",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Software Engineer in Network Infrastructure",
 "url": "https://careers.nebius.com/?gh_jid=4901706101"
 },
@@ -1000,9 +991,7 @@
 "terms": [
 "NetSWE"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Staff Network Software Engineer ",
 "url": "https://careers.nebius.com/?gh_jid=4906458101"
 },
@@ -1014,9 +1003,7 @@
 "terms": [
 "NetSRE"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Staff Network Site Reliability Engineer ",
 "url": "https://careers.nebius.com/?gh_jid=4906462101"
 },
@@ -1029,7 +1016,6 @@
 "Have 6"
 ],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Senior/Lead Site Reliability Engineer - Kubernetes, Terraform",
@@ -1069,8 +1055,7 @@
 "Experience 2"
 ],
 "themes": [
-"capacity",
-"legal"
+"capacity"
 ],
 "title": "Mechanical Data Center Operations Technician ",
 "url": "https://careers.nebius.com/?gh_jid=4911001101"
@@ -1082,8 +1067,7 @@
 "pay": null,
 "terms": [],
 "themes": [
-"restructuring",
-"erp"
+"restructuring"
 ],
 "title": "Supply Chain Manager",
 "url": "https://careers.nebius.com/?gh_jid=4911725101"
@@ -1223,9 +1207,7 @@
 "loc": "Taiwan",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Data Center - QA Engineer",
 "url": "https://careers.nebius.com/?gh_jid=4927589101"
 },
@@ -1270,9 +1252,7 @@
 "PowerShell",
 "SOC 2"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "DFIR Lead",
 "url": "https://careers.nebius.com/?gh_jid=4930968101"
 },
@@ -1326,9 +1306,7 @@
 "Development",
 "Standards"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Due Diligence & Project Development Manager, Singapore",
 "url": "https://careers.nebius.com/?gh_jid=4937231101"
 },
@@ -1586,9 +1564,7 @@
 "Around 8",
 "Tier 3"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Security Analyst - Tier 3",
 "url": "https://careers.nebius.com/?gh_jid=4942986101"
 },
@@ -1629,7 +1605,6 @@
 "Have 6"
 ],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Senior SRE (Search)",
@@ -1669,9 +1644,7 @@
 "loc": "Amsterdam, Netherlands; Berlin, Germany; United Kingdom",
 "pay": null,
 "terms": [],
-"themes": [
-"pricing"
-],
+"themes": [],
 "title": "Senior Backend Software Engineer (Cloud Monetization Platform)",
 "url": "https://careers.nebius.com/?gh_jid=4950630101"
 },
@@ -1684,8 +1657,7 @@
 "Experience 2"
 ],
 "themes": [
-"capacity",
-"legal"
+"capacity"
 ],
 "title": "Data Center Operations Technician",
 "url": "https://careers.nebius.com/?gh_jid=4951062101"
@@ -1737,8 +1709,7 @@
 "pay": null,
 "terms": [],
 "themes": [
-"restructuring",
-"erp"
+"restructuring"
 ],
 "title": "Data Center - Supply Chain Manager (EMEA) ",
 "url": "https://careers.nebius.com/?gh_jid=4953622101"
@@ -1839,9 +1810,7 @@
 "SOC II",
 "SecOps"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Security Analyst (compliance and controls)",
 "url": "https://careers.nebius.com/?gh_jid=4960536101"
 },
@@ -2150,9 +2119,7 @@
 "loc": "Chennai, Tamil Nadu, India",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "L3 Support Engineer",
 "url": "https://careers.nebius.com/?gh_jid=4977014101"
 },
@@ -2162,9 +2129,7 @@
 "loc": "Singapore",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Data Center - L3 Support Engineer",
 "url": "https://careers.nebius.com/?gh_jid=4977022101"
 },
@@ -2413,9 +2378,7 @@
 "loc": "New Jersey, United States",
 "pay": 165550.0,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "L3 Support Engineer, Data Center Infrastructure",
 "url": "https://careers.nebius.com/?gh_jid=4990044101"
 },
@@ -2425,9 +2388,7 @@
 "loc": "Independence, Missouri, United States",
 "pay": 165550.0,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "L3 Support Engineer, Data Center Infrastructure",
 "url": "https://careers.nebius.com/?gh_jid=4990045101"
 },
@@ -2437,9 +2398,7 @@
 "loc": "Birmingham, Alabama, United States",
 "pay": 165550.0,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "L3 Support Engineer, Data Center Infrastructure",
 "url": "https://careers.nebius.com/?gh_jid=4990046101"
 },
@@ -2794,7 +2753,6 @@
 "WebGL"
 ],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Senior Software Engineer (Agentic Search) - Web Access Engineer",
@@ -2806,9 +2764,7 @@
 "loc": "Israel",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Deputy SOC Manager",
 "url": "https://careers.nebius.com/?gh_jid=5008588101"
 },
@@ -2835,7 +2791,6 @@
 "WebGL"
 ],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Senior Software Engineer (Agentic Search) - Web Access Engineer",
@@ -2902,9 +2857,7 @@
 "EnCase",
 "PowerShell"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "DFIR Expert",
 "url": "https://careers.nebius.com/?gh_jid=5010269101"
 },
@@ -2995,8 +2948,7 @@
 "pay": null,
 "terms": [],
 "themes": [
-"capacity",
-"legal"
+"capacity"
 ],
 "title": "Head of Electrical Engineering EMEA",
 "url": "https://careers.nebius.com/?gh_jid=5014789101"
@@ -3010,8 +2962,7 @@
 "Oversee 24"
 ],
 "themes": [
-"capacity",
-"legal"
+"capacity"
 ],
 "title": "Head of DC Facility Operations North Europe",
 "url": "https://careers.nebius.com/?gh_jid=5015042101"
@@ -3025,8 +2976,7 @@
 "Oversee 24"
 ],
 "themes": [
-"capacity",
-"legal"
+"capacity"
 ],
 "title": "Country Lead, DC Facility Operations (Israel)",
 "url": "https://careers.nebius.com/?gh_jid=5015048101"
@@ -3056,8 +3006,7 @@
 "pay": 120450.0,
 "terms": [],
 "themes": [
-"quality",
-"legal"
+"quality"
 ],
 "title": "SFO Office Site Security Manager",
 "url": "https://careers.nebius.com/?gh_jid=5016650101"
@@ -3069,7 +3018,6 @@
 "pay": null,
 "terms": [],
 "themes": [
-"pricing",
 "ai"
 ],
 "title": "Senior Product Analyst / Data Scientist ",
@@ -3082,7 +3030,6 @@
 "pay": 118500.0,
 "terms": [],
 "themes": [
-"erp",
 "capacity",
 "winddown"
 ],
@@ -3095,9 +3042,7 @@
 "loc": "United States",
 "pay": 201900.0,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Support Engineering Team Lead ",
 "url": "https://careers.nebius.com/?gh_jid=5017733101"
 },
@@ -3244,9 +3189,7 @@
 "Experience",
 "RiskCenter"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Compliance Due Diligence Specialist ",
 "url": "https://careers.nebius.com/?gh_jid=5025600101"
 },
@@ -3369,9 +3312,7 @@
 "terms": [
 "Minimum 5"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Senior AI Infrastructure Systems Engineer (R&D / GPU / AI)",
 "url": "https://careers.nebius.com/?gh_jid=5028371101"
 },
@@ -3384,9 +3325,7 @@
 "Around 5",
 "Tier 3"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Security Analyst - Tier 2",
 "url": "https://careers.nebius.com/?gh_jid=5028951101"
 },
@@ -3452,9 +3391,7 @@
 "terms": [
 "Standards"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Due Diligence & Project Development Manager, EMEA",
 "url": "https://careers.nebius.com/?gh_jid=5031920101"
 },
@@ -3503,9 +3440,7 @@
 "loc": "Taiwan",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "L3 Support Engineer",
 "url": "https://careers.nebius.com/?gh_jid=5036129101"
 },
@@ -3544,7 +3479,6 @@
 "ClickHouse"
 ],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Senior Site Reliability Engineer (Data Platform)",
@@ -3586,8 +3520,7 @@
 "terms": [],
 "themes": [
 "restructuring",
-"quality",
-"erp"
+"quality"
 ],
 "title": "Head of Treasury Mid Office ",
 "url": "https://careers.nebius.com/?gh_jid=5041408101"
@@ -3664,9 +3597,7 @@
 "loc": "Amsterdam, Netherlands",
 "pay": null,
 "terms": [],
-"themes": [
-"erp"
-],
+"themes": [],
 "title": "Delivery Director",
 "url": "https://careers.nebius.com/?gh_jid=5047585101"
 },
@@ -3756,9 +3687,7 @@
 "loc": "Remote",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "P2P Systems Administrator",
 "url": "https://careers.nebius.com/?gh_jid=5055929101"
 },
@@ -3832,7 +3761,6 @@
 "Have 6"
 ],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Site Reliability Engineer SRE - Agentic Search",
@@ -3895,9 +3823,7 @@
 "loc": "Chennai, Tamil Nadu, India; Hyderabad, India; India",
 "pay": null,
 "terms": [],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Data Centre Security Manager  ",
 "url": "https://careers.nebius.com/?gh_jid=5060062101"
 },
@@ -3998,8 +3924,7 @@
 ],
 "themes": [
 "quality",
-"capacity",
-"legal"
+"capacity"
 ],
 "title": "Data Centre Security Site Manager",
 "url": "https://careers.nebius.com/?gh_jid=5072743101"
@@ -4082,7 +4007,6 @@
 "TokenFactory"
 ],
 "themes": [
-"launch",
 "ai"
 ],
 "title": "Senior Software Developer: Inference Infrastructure\u00a0(Token Factory)\u00a0",
@@ -4162,9 +4086,7 @@
 "Development",
 "Standards"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Due Diligence & Project Development Manager, Indian",
 "url": "https://careers.nebius.com/?gh_jid=5079457101"
 }

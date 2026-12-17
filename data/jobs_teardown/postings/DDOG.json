@@ -4,9 +4,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts, USA",
 "pay": 67500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Commercial Account Executive",
 "url": "https://careers.datadoghq.com/detail/1497543/?gh_jid=1497543"
@@ -16,9 +14,7 @@
 "first_seen": "2026-12-17",
 "loc": "Denver, Colorado, USA",
 "pay": 67500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Commercial Account Executive",
 "url": "https://careers.datadoghq.com/detail/1694375/?gh_jid=1694375"
@@ -28,9 +24,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts, USA; New York, New York, USA",
 "pay": 216000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer - Distributed Systems",
 "url": "https://careers.datadoghq.com/detail/3851927/?gh_jid=3851927"
@@ -40,12 +34,8 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts, USA; New York, New York, USA",
 "pay": 216000.0,
-"terms": [
-"DatadogLife"
-],
-"themes": [
-"capacity"
-],
+"terms": [],
+"themes": [],
 "title": "Senior Software Engineer ",
 "url": "https://careers.datadoghq.com/detail/3851935/?gh_jid=3851935"
 },
@@ -54,9 +44,7 @@
 "first_seen": "2026-12-17",
 "loc": "Paris, France",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer - Distributed Systems",
 "url": "https://careers.datadoghq.com/detail/4599111/?gh_jid=4599111"
@@ -67,7 +55,6 @@
 "loc": "Amsterdam, The Netherlands; Dublin, Ireland",
 "pay": null,
 "terms": [
-"DatadogLife",
 "ZoomInfo"
 ],
 "themes": [],
@@ -79,9 +66,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Customer Success Associate",
 "url": "https://careers.datadoghq.com/detail/5486716/?gh_jid=5486716"
@@ -92,8 +77,7 @@
 "loc": "Austria, Remote ; Germany, Remote; Poland, Remote",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive (DACH)",
@@ -105,8 +89,7 @@
 "loc": "London, United Kingdom",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive (UKI)",
@@ -118,8 +101,7 @@
 "loc": "Italy, Remote",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive (Italy)",
@@ -130,9 +112,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Commercial Account Executive",
 "url": "https://careers.datadoghq.com/detail/5798241/?gh_jid=5798241"
@@ -143,8 +123,7 @@
 "loc": "Stockholm, Sweden",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Enterprise Sales Executive (Sweden) ",
@@ -155,9 +134,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Commercial Account Executive",
 "url": "https://careers.datadoghq.com/detail/6009777/?gh_jid=6009777"
@@ -167,9 +144,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Customer Success Associate",
 "url": "https://careers.datadoghq.com/detail/6009779/?gh_jid=6009779"
@@ -180,7 +155,6 @@
 "loc": "Denver, Colorado, USA",
 "pay": 92500.0,
 "terms": [
-"DatadogLife",
 "DiscoverOrg"
 ],
 "themes": [],
@@ -193,8 +167,7 @@
 "loc": "Washington, USA, Remote",
 "pay": 115000.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Enterprise Sales Executive (SLED)",
@@ -205,9 +178,7 @@
 "first_seen": "2026-12-17",
 "loc": "Dublin, Ireland",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Commercial Account Executive UKI/Nordics",
 "url": "https://careers.datadoghq.com/detail/6427176/?gh_jid=6427176"
@@ -217,9 +188,7 @@
 "first_seen": "2026-12-17",
 "loc": "Osaka, Japan",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Enterprise Sales Engineer",
 "url": "https://careers.datadoghq.com/detail/6430289/?gh_jid=6430289"
@@ -230,8 +199,7 @@
 "loc": "California, USA, Remote",
 "pay": 144500.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive (SLED)",
@@ -243,7 +211,6 @@
 "loc": "Bangalore, India",
 "pay": null,
 "terms": [
-"DatadogLife",
 "Minimum 2"
 ],
 "themes": [],
@@ -255,9 +222,7 @@
 "first_seen": "2026-12-17",
 "loc": "Seoul, South Korea",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Commercial Account Executive",
 "url": "https://careers.datadoghq.com/detail/6512326/?gh_jid=6512326"
@@ -267,9 +232,7 @@
 "first_seen": "2026-12-17",
 "loc": "Seoul, South Korea",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Commercial Account Executive",
 "url": "https://careers.datadoghq.com/detail/6512586/?gh_jid=6512586"
@@ -280,7 +243,6 @@
 "loc": "Tokyo, Japan",
 "pay": null,
 "terms": [
-"DatadogLife",
 "DevSecOps"
 ],
 "themes": [],
@@ -293,8 +255,7 @@
 "loc": "Georgia, USA, Remote; Tennessee, USA, Remote",
 "pay": 153000.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive",
@@ -306,8 +267,7 @@
 "loc": "Michigan, USA, Remote; Ohio, USA, Remote; Pennsylvania, USA, Remote",
 "pay": 153000.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive",
@@ -318,9 +278,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Mid Market Account Executive",
 "url": "https://careers.datadoghq.com/detail/6523631/?gh_jid=6523631"
@@ -331,13 +289,11 @@
 "loc": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
 "pay": 360000.0,
 "terms": [
-"DatadogLife",
 "DeepSpeed",
 "NeurIPS",
 "Toto 2.0"
 ],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "AI Research Scientist \u2013 Datadog AI Research",
@@ -349,13 +305,11 @@
 "loc": "Paris, France",
 "pay": null,
 "terms": [
-"DatadogLife",
 "DeepSpeed",
 "NeurIPS",
 "Toto 2.0"
 ],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "AI Research Scientist - Datadog AI Research",
@@ -367,7 +321,6 @@
 "loc": "New York, New York, USA",
 "pay": 92500.0,
 "terms": [
-"DatadogLife",
 "DiscoverOrg"
 ],
 "themes": [],
@@ -380,8 +333,7 @@
 "loc": "Copenhagen, Denmark",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Enterprise Sales Executive - Denmark",
@@ -392,9 +344,7 @@
 "first_seen": "2026-12-17",
 "loc": "Denver, Colorado, USA",
 "pay": 50000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Sales Development Representative (LATAM - Portuguese Speaking)",
 "url": "https://careers.datadoghq.com/detail/6685931/?gh_jid=6685931"
@@ -404,9 +354,7 @@
 "first_seen": "2026-12-17",
 "loc": "Osaka, Japan",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Enterprise Sales Engineer",
 "url": "https://careers.datadoghq.com/detail/6703351/?gh_jid=6703351"
@@ -416,9 +364,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts, USA",
 "pay": 50000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Sales Development Representative - Boston",
 "url": "https://careers.datadoghq.com/detail/6741571/?gh_jid=6741571"
@@ -429,7 +375,6 @@
 "loc": "Boston, Massachusetts, USA",
 "pay": 92500.0,
 "terms": [
-"DatadogLife",
 "DevSecOps",
 "DiscoverOrg"
 ],
@@ -443,8 +388,7 @@
 "loc": "London, United Kingdom",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Enterprise Account Executive - UKI",
@@ -456,8 +400,7 @@
 "loc": "Denver, Colorado, USA",
 "pay": 142500.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive",
@@ -469,8 +412,7 @@
 "loc": "Texas, USA, Remote",
 "pay": 114000.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Enterprise Sales Executive",
@@ -481,9 +423,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts, USA",
 "pay": 50000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Sales Development Representative (LATAM - Spanish Speaking)",
 "url": "https://careers.datadoghq.com/detail/7003239/?gh_jid=7003239"
@@ -493,9 +433,7 @@
 "first_seen": "2026-12-17",
 "loc": "Dublin, Ireland",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Sales Development Representative (UKI)",
 "url": "https://careers.datadoghq.com/detail/7016097/?gh_jid=7016097"
@@ -506,8 +444,7 @@
 "loc": "Sao Paulo, Brazil",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive",
@@ -519,8 +456,7 @@
 "loc": "District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote",
 "pay": 144500.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive",
@@ -532,8 +468,7 @@
 "loc": "Paris, France",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive - Paris",
@@ -545,8 +480,7 @@
 "loc": "Boston, Massachusetts, USA",
 "pay": 131500.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive",
@@ -557,9 +491,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts, USA",
 "pay": 103500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Commercial Customer Success Manager (Key Accounts)",
 "url": "https://careers.datadoghq.com/detail/7128703/?gh_jid=7128703"
@@ -571,7 +503,6 @@
 "pay": 144500.0,
 "terms": [
 "Benefits",
-"DatadogLife",
 "SecOps"
 ],
 "themes": [],
@@ -584,8 +515,7 @@
 "loc": "North Carolina, USA, Remote; South Carolina, USA, Remote",
 "pay": 153000.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive",
@@ -597,8 +527,7 @@
 "loc": "New York, New York, USA",
 "pay": 114000.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive",
@@ -610,8 +539,7 @@
 "loc": "Mexico City, Mexico",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive",
@@ -623,8 +551,7 @@
 "loc": "Chile, Remote",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive",
@@ -636,8 +563,7 @@
 "loc": "San Francisco, California, USA",
 "pay": 142500.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive",
@@ -649,8 +575,7 @@
 "loc": "Washington, USA, Remote",
 "pay": 144500.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive",
@@ -662,8 +587,7 @@
 "loc": "Jakarta, Indonesia",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive",
@@ -676,7 +600,6 @@
 "pay": 144500.0,
 "terms": [
 "Benefits",
-"DatadogLife",
 "SecOps"
 ],
 "themes": [],
@@ -689,8 +612,7 @@
 "loc": "Texas, USA, Remote",
 "pay": 144500.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive",
@@ -702,8 +624,7 @@
 "loc": "Seoul, South Korea",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive",
@@ -715,8 +636,7 @@
 "loc": "California, USA, Remote",
 "pay": 144500.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive",
@@ -727,9 +647,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts, USA",
 "pay": 63000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Customer Success Associate - Boston",
 "url": "https://careers.datadoghq.com/detail/7172466/?gh_jid=7172466"
@@ -740,7 +658,6 @@
 "loc": "Paris, France",
 "pay": null,
 "terms": [
-"DatadogLife",
 "DeepSpeed",
 "SkyRL",
 "TorchTitan",
@@ -748,7 +665,6 @@
 "VeRL"
 ],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "AI Research Engineer - Datadog AI Research",
@@ -759,9 +675,7 @@
 "first_seen": "2026-12-17",
 "loc": "Denver, Colorado, USA",
 "pay": 103500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Commercial Customer Success Manager (Key Accounts) - Denver or San Francisco",
 "url": "https://careers.datadoghq.com/detail/7232590/?gh_jid=7232590"
@@ -771,9 +685,7 @@
 "first_seen": "2026-12-17",
 "loc": "United Kingdom, Remote",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Major Account Manager (UK)",
 "url": "https://careers.datadoghq.com/detail/7244867/?gh_jid=7244867"
@@ -784,8 +696,7 @@
 "loc": "Israel, Remote",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive - Israel",
@@ -797,8 +708,7 @@
 "loc": "Boston, Massachusetts, USA; New York, New York, USA",
 "pay": 142500.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive (SLED)",
@@ -809,9 +719,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts, USA",
 "pay": 67500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Commercial Account Executive - LATAM (Spanish-Speaking)",
 "url": "https://careers.datadoghq.com/detail/7329207/?gh_jid=7329207"
@@ -822,8 +730,7 @@
 "loc": "Riyadh, Saudi Arabia",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive (Saudi Arabia)",
@@ -835,8 +742,7 @@
 "loc": "Georgia, USA, Remote",
 "pay": 131500.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Enterprise Sales Executive",
@@ -848,8 +754,7 @@
 "loc": "New York, New York, USA",
 "pay": 114000.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Enterprise Sales Executive",
@@ -861,8 +766,7 @@
 "loc": "Colombia, Remote",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Enterprise Sales Executive",
@@ -873,9 +777,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts, USA; New York, New York, USA",
 "pay": 149000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Major Account Manager",
 "url": "https://careers.datadoghq.com/detail/7409198/?gh_jid=7409198"
@@ -885,9 +787,7 @@
 "first_seen": "2026-12-17",
 "loc": "Atlanta, Georgia, USA; Boston, Massachusetts, USA; New York, New York, USA",
 "pay": 144500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Key Accounts Executive",
 "url": "https://careers.datadoghq.com/detail/7409236/?gh_jid=7409236"
@@ -897,9 +797,7 @@
 "first_seen": "2026-12-17",
 "loc": "California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote",
 "pay": 149000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Key Accounts Executive",
 "url": "https://careers.datadoghq.com/detail/7409247/?gh_jid=7409247"
@@ -910,8 +808,7 @@
 "loc": "Boston, Massachusetts, USA",
 "pay": 114000.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Enterprise Sales Executive",
@@ -923,8 +820,7 @@
 "loc": "Atlanta, Georgia, USA; Boston, Massachusetts, USA",
 "pay": 115000.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Enterprise Sales Executive (SLED)",
@@ -936,8 +832,7 @@
 "loc": "Maryland, USA, Remote; Virginia, USA, Remote",
 "pay": 105000.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Enterprise Sales Executive (FED)",
@@ -949,8 +844,7 @@
 "loc": "Washington, District of Columbia, USA",
 "pay": 105000.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Enterprise Sales Executive (FED)",
@@ -962,8 +856,7 @@
 "loc": "Washington, District of Columbia, USA",
 "pay": 115000.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Enterprise Sales Executive",
@@ -975,8 +868,7 @@
 "loc": "San Francisco, California, USA",
 "pay": 114000.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Enterprise Sales Executive (SLED)",
@@ -987,9 +879,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Enterprise Customer Success Manager",
 "url": "https://careers.datadoghq.com/detail/7435209/?gh_jid=7435209"
@@ -999,9 +889,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Enterprise Customer Success Manager",
 "url": "https://careers.datadoghq.com/detail/7436312/?gh_jid=7436312"
@@ -1012,8 +900,7 @@
 "loc": "Singapore, Singapore",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive",
@@ -1025,8 +912,7 @@
 "loc": "Tokyo, Japan",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive, Public Sector Japan, FED",
@@ -1037,9 +923,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Strategic Account Executive, Public Sector Japan, FED",
 "url": "https://careers.datadoghq.com/detail/7439569/?gh_jid=7439569"
@@ -1050,8 +934,7 @@
 "loc": "Singapore, Singapore",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive (Hong Kong Market)",
@@ -1063,8 +946,7 @@
 "loc": "Illinois, USA, Remote; Texas, USA, Remote; Utah, USA, Remote",
 "pay": 131500.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive (SLED)",
@@ -1076,8 +958,7 @@
 "loc": "Illinois, USA, Remote; Michigan, USA, Remote; Texas, USA, Remote",
 "pay": 115000.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Enterprise Sales Executive (SLED)",
@@ -1089,8 +970,7 @@
 "loc": "Michigan, USA, Remote; Ohio, USA, Remote; Pennsylvania, USA, Remote",
 "pay": 105000.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Enterprise Sales Executive",
@@ -1101,9 +981,7 @@
 "first_seen": "2026-12-17",
 "loc": "Sydney, Australia",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Commercial Account Executive",
 "url": "https://careers.datadoghq.com/detail/7463765/?gh_jid=7463765"
@@ -1114,8 +992,7 @@
 "loc": "North Carolina, USA, Remote; Tennessee, USA, Remote",
 "pay": 115000.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Enterprise Sales Executive",
@@ -1127,8 +1004,7 @@
 "loc": "Florida, USA, Remote",
 "pay": 144500.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Enterprise Sales Executive",
@@ -1140,7 +1016,6 @@
 "loc": "Amsterdam, The Netherlands; Dublin, Ireland",
 "pay": null,
 "terms": [
-"DatadogLife",
 "DevSecOps",
 "DiscoverOrg"
 ],
@@ -1153,9 +1028,7 @@
 "first_seen": "2026-12-17",
 "loc": "Dublin, Ireland; London, United Kingdom",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Enterprise Sales Engineer - UK/Ireland",
 "url": "https://careers.datadoghq.com/detail/7487353/?gh_jid=7487353"
@@ -1165,9 +1038,7 @@
 "first_seen": "2026-12-17",
 "loc": "Florida, USA, Remote; North Carolina, USA, Remote",
 "pay": 149000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Major Account Manager",
 "url": "https://careers.datadoghq.com/detail/7492312/?gh_jid=7492312"
@@ -1177,9 +1048,7 @@
 "first_seen": "2026-12-17",
 "loc": "Arizona, USA, Remote; California, USA, Remote; Nevada, USA, Remote; Oregon, USA, Remote; Washington, USA, Remote",
 "pay": 173500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Sales Engineer - Key Accounts",
 "url": "https://careers.datadoghq.com/detail/7516279/?gh_jid=7516279"
@@ -1189,9 +1058,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Field CTO (Japan)",
 "url": "https://careers.datadoghq.com/detail/7526356/?gh_jid=7526356"
@@ -1202,7 +1069,6 @@
 "loc": "Amsterdam, The Netherlands",
 "pay": null,
 "terms": [
-"DatadogLife",
 "DevSecOps",
 "DiscoverOrg"
 ],
@@ -1215,9 +1081,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, California, USA",
 "pay": 225000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1229,9 +1093,7 @@
 "first_seen": "2026-12-17",
 "loc": "Illinois, USA, Remote; Texas, USA, Remote",
 "pay": 173500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Security Sales Engineer",
 "url": "https://careers.datadoghq.com/detail/7554877/?gh_jid=7554877"
@@ -1241,9 +1103,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, California, USA",
 "pay": 248500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Product Strategy and Corporate Development Lead, AI",
 "url": "https://careers.datadoghq.com/detail/7555575/?gh_jid=7555575"
@@ -1254,7 +1114,6 @@
 "loc": "New York, New York, USA",
 "pay": 216000.0,
 "terms": [
-"DatadogLife",
 "Manager I"
 ],
 "themes": [
@@ -1268,9 +1127,7 @@
 "first_seen": "2026-12-17",
 "loc": "Illinois, USA, Remote; Michigan, USA, Remote; Minnesota, USA, Remote; Ohio, USA, Remote; Texas, USA, Remote",
 "pay": 149000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Key Accounts Executive",
 "url": "https://careers.datadoghq.com/detail/7579684/?gh_jid=7579684"
@@ -1280,9 +1137,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 315000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Director, Product Management - Platforms",
 "url": "https://careers.datadoghq.com/detail/7583609/?gh_jid=7583609"
@@ -1293,8 +1148,7 @@
 "loc": "London, United Kingdom",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive (UKI) - Public Sector",
@@ -1306,8 +1160,7 @@
 "loc": "London, United Kingdom",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Enterprise Account Executive (UKI) - Public Sector",
@@ -1318,9 +1171,7 @@
 "first_seen": "2026-12-17",
 "loc": "California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote",
 "pay": 149000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Major Account Manager",
 "url": "https://careers.datadoghq.com/detail/7630041/?gh_jid=7630041"
@@ -1330,9 +1181,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Recruiter II, Business Recruiting",
 "url": "https://careers.datadoghq.com/detail/7650367/?gh_jid=7650367"
@@ -1343,8 +1192,7 @@
 "loc": "Seoul, South Korea",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Enterprise Sales Executive",
@@ -1355,9 +1203,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Field CTO (Japan)",
 "url": "https://careers.datadoghq.com/detail/7703553/?gh_jid=7703553"
@@ -1368,8 +1214,7 @@
 "loc": "Tokyo, Japan",
 "pay": null,
 "terms": [
-"Are 10",
-"DatadogLife"
+"Are 10"
 ],
 "themes": [],
 "title": "Head of Enterprise Sales, Japan",
@@ -1380,9 +1225,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Head of Enterprise Sales, Japan",
 "url": "https://careers.datadoghq.com/detail/7730200/?gh_jid=7730200"
@@ -1393,7 +1236,6 @@
 "loc": "New York, New York, USA",
 "pay": 143500.0,
 "terms": [
-"DatadogLife",
 "Friendly"
 ],
 "themes": [],
@@ -1405,9 +1247,7 @@
 "first_seen": "2026-12-17",
 "loc": "Sao Paulo, Brazil",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Manager, Mid-Market Sales",
 "url": "https://careers.datadoghq.com/detail/7800409/?gh_jid=7800409"
@@ -1417,9 +1257,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Sales Development Representative",
 "url": "https://careers.datadoghq.com/detail/7806043/?gh_jid=7806043"
@@ -1429,9 +1267,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Sales Development Representative",
 "url": "https://careers.datadoghq.com/detail/7806117/?gh_jid=7806117"
@@ -1441,9 +1277,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Sales Engineer",
 "url": "https://careers.datadoghq.com/detail/7811662/?gh_jid=7811662"
@@ -1453,9 +1287,7 @@
 "first_seen": "2026-12-17",
 "loc": "Colorado, USA, Remote",
 "pay": 137500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Enterprise Sales Engineer - Rockies",
 "url": "https://careers.datadoghq.com/detail/7857714/?gh_jid=7857714"
@@ -1465,9 +1297,7 @@
 "first_seen": "2026-12-17",
 "loc": "Denmark, Remote; Sweden, Remote; The Netherlands, Remote; United Kingdom, Remote",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Sales Engineer - Majors (UK/Nordics/Netherlands)",
 "url": "https://careers.datadoghq.com/detail/7904634/?gh_jid=7904634"
@@ -1477,9 +1307,7 @@
 "first_seen": "2026-12-17",
 "loc": "Singapore, Singapore",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Commercial Counsel",
 "url": "https://careers.datadoghq.com/detail/7905276/?gh_jid=7905276"
@@ -1489,9 +1317,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, USA, Remote",
 "pay": 173500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Sales Engineer - Majors (East)",
 "url": "https://careers.datadoghq.com/detail/7917340/?gh_jid=7917340"
@@ -1501,9 +1327,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts, USA; Denver, Colorado, USA; New York, New York, USA",
 "pay": 114000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Recruiter, GTM",
 "url": "https://careers.datadoghq.com/detail/7927485/?gh_jid=7927485"
@@ -1514,8 +1338,7 @@
 "loc": "Mexico City, Mexico",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Enterprise Sales Executive",
@@ -1526,9 +1349,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 216000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1540,9 +1361,7 @@
 "first_seen": "2026-12-17",
 "loc": "Paris, France",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [
 "quality"
 ],
@@ -1554,9 +1373,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA; San Francisco, California, USA",
 "pay": 385000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1569,7 +1386,6 @@
 "loc": "New York, New York, USA; San Francisco, California, USA",
 "pay": 225000.0,
 "terms": [
-"DatadogLife",
 "Have 2",
 "Have 8"
 ],
@@ -1585,9 +1401,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Regional Manager, Sales Engineering - Public Sector",
 "url": "https://careers.datadoghq.com/detail/8003531/?gh_jid=8003531"
@@ -1599,7 +1413,6 @@
 "pay": 252000.0,
 "terms": [
 "Are 10",
-"DatadogLife",
 "Management",
 "Managers"
 ],
@@ -1612,9 +1425,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 198500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Product Strategy and Corporate Development Lead, AI",
 "url": "https://careers.datadoghq.com/detail/8011158/?gh_jid=8011158"
@@ -1625,8 +1436,7 @@
 "loc": "District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote",
 "pay": 153000.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive (FED)",
@@ -1637,9 +1447,7 @@
 "first_seen": "2026-12-17",
 "loc": "Denver, Colorado, USA",
 "pay": 117500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Technical Account Manager 2 - West",
 "url": "https://careers.datadoghq.com/detail/8026831/?gh_jid=8026831"
@@ -1649,9 +1457,7 @@
 "first_seen": "2026-12-17",
 "loc": "Paris, France",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1663,9 +1469,7 @@
 "first_seen": "2026-12-17",
 "loc": "London, United Kingdom",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Sales Engineer - Public Sector (UK)",
 "url": "https://careers.datadoghq.com/detail/8030214/?gh_jid=8030214"
@@ -1675,9 +1479,7 @@
 "first_seen": "2026-12-17",
 "loc": "Singapore, Singapore",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Recruiter II, Business Recruiting",
 "url": "https://careers.datadoghq.com/detail/8041182/?gh_jid=8041182"
@@ -1687,9 +1489,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts, USA; New York, New York, USA",
 "pay": 117500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Technical Account Manager 3 - East",
 "url": "https://careers.datadoghq.com/detail/8046392/?gh_jid=8046392"
@@ -1699,9 +1499,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts, USA; New York, New York, USA",
 "pay": 166500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Engineering Compensation Partner",
 "url": "https://careers.datadoghq.com/detail/8051616/?gh_jid=8051616"
@@ -1712,7 +1510,6 @@
 "loc": "Denver, Colorado, USA",
 "pay": 107000.0,
 "terms": [
-"DatadogLife",
 "Engineer 2",
 "Ideally 1.5"
 ],
@@ -1726,8 +1523,7 @@
 "loc": "New York, New York, USA; San Francisco, California, USA",
 "pay": 245000.0,
 "terms": [
-"CompIntel",
-"DatadogLife"
+"CompIntel"
 ],
 "themes": [],
 "title": "Head of Competitive Intelligence",
@@ -1738,9 +1534,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Director, Commercial Sales",
 "url": "https://careers.datadoghq.com/detail/8059382/?gh_jid=8059382"
@@ -1750,9 +1544,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Sales Engineer - Enterprise",
 "url": "https://careers.datadoghq.com/detail/8088095/?gh_jid=8088095"
@@ -1762,9 +1554,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Sales Engineer - Enterprise",
 "url": "https://careers.datadoghq.com/detail/8090275/?gh_jid=8090275"
@@ -1774,9 +1564,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 140000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Indirect Tax Manager",
 "url": "https://careers.datadoghq.com/detail/8091967/?gh_jid=8091967"
@@ -1786,12 +1574,8 @@
 "first_seen": "2026-12-17",
 "loc": "Seoul, South Korea; Sydney, Australia; Tokyo, Japan",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
-"themes": [
-"legal"
-],
+"terms": [],
+"themes": [],
 "title": "Technical Escalations Engineer II (Revenue and Cost Management) - APJ",
 "url": "https://careers.datadoghq.com/detail/8095826/?gh_jid=8095826"
 },
@@ -1801,7 +1585,6 @@
 "loc": "Amsterdam, The Netherlands",
 "pay": null,
 "terms": [
-"DatadogLife",
 "DevSecOps",
 "DiscoverOrg"
 ],
@@ -1814,9 +1597,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tel Aviv, Israel",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1829,7 +1610,6 @@
 "loc": "New York, New York, USA",
 "pay": 216000.0,
 "terms": [
-"DatadogLife",
 "FedRAMP"
 ],
 "themes": [],
@@ -1841,9 +1621,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 229500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Staff Product Designer, Design Lab",
 "url": "https://careers.datadoghq.com/detail/8100001/?gh_jid=8100001"
@@ -1853,9 +1631,7 @@
 "first_seen": "2026-12-17",
 "loc": "Paris, France",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Manager I, Engineering - Sensitive Data Scanner",
 "url": "https://careers.datadoghq.com/detail/8102794/?gh_jid=8102794"
@@ -1866,7 +1642,6 @@
 "loc": "New York, New York, USA",
 "pay": 151500.0,
 "terms": [
-"DatadogLife",
 "DevRel"
 ],
 "themes": [],
@@ -1878,9 +1653,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Regional Manager, Sales Engineering - Public Sector",
 "url": "https://careers.datadoghq.com/detail/8113562/?gh_jid=8113562"
@@ -1891,7 +1664,6 @@
 "loc": "New York, New York, USA",
 "pay": 179500.0,
 "terms": [
-"DatadogLife",
 "Friendly"
 ],
 "themes": [],
@@ -1904,8 +1676,7 @@
 "loc": "Madrid, Spain",
 "pay": null,
 "terms": [
-"Datadog Pro",
-"DatadogLife"
+"Datadog Pro"
 ],
 "themes": [],
 "title": "Software Engineering Intern",
@@ -1917,8 +1688,7 @@
 "loc": "Paris, France",
 "pay": null,
 "terms": [
-"Datadog Pro",
-"DatadogLife"
+"Datadog Pro"
 ],
 "themes": [],
 "title": "Software Engineering Intern",
@@ -1930,7 +1700,6 @@
 "loc": "New York, New York, USA; San Francisco, California, USA",
 "pay": 179500.0,
 "terms": [
-"DatadogLife",
 "Friendly"
 ],
 "themes": [],
@@ -1942,9 +1711,7 @@
 "first_seen": "2026-12-17",
 "loc": "Michigan, USA, Remote; Ohio, USA, Remote; Texas, USA, Remote",
 "pay": 149000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Major Account Manager",
 "url": "https://careers.datadoghq.com/detail/8125958/?gh_jid=8125958"
@@ -1954,9 +1721,7 @@
 "first_seen": "2026-12-17",
 "loc": "California, USA, Remote",
 "pay": 173500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Sales Engineer - Majors (West)",
 "url": "https://careers.datadoghq.com/detail/8126596/?gh_jid=8126596"
@@ -1966,9 +1731,7 @@
 "first_seen": "2026-12-17",
 "loc": "London, United Kingdom; Paris, France",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Services Architect 3 - Paris/London",
 "url": "https://careers.datadoghq.com/detail/8128182/?gh_jid=8128182"
@@ -1979,12 +1742,9 @@
 "loc": "Boston, Massachusetts, USA; Denver, Colorado, USA; New York, New York, USA",
 "pay": 274500.0,
 "terms": [
-"DatadogLife",
 "Friendly"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Staff Engineer - Cloud Networks",
 "url": "https://careers.datadoghq.com/detail/8128450/?gh_jid=8128450"
 },
@@ -1993,9 +1753,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 180000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -2007,9 +1765,7 @@
 "first_seen": "2026-12-17",
 "loc": "Bangalore, India",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Partner Marketing Manager",
 "url": "https://careers.datadoghq.com/detail/8139190/?gh_jid=8139190"
@@ -2019,9 +1775,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts, USA",
 "pay": 50000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Sales Development Representative (LATAM - Portuguese Speaking)",
 "url": "https://careers.datadoghq.com/detail/8139396/?gh_jid=8139396"
@@ -2034,7 +1788,6 @@
 "terms": [
 "Approximately 2",
 "Approximately 5",
-"DatadogLife",
 "DevOpsDays",
 "PagerDuty"
 ],
@@ -2047,9 +1800,7 @@
 "first_seen": "2026-12-17",
 "loc": "Florida, USA, Remote; Georgia, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote",
 "pay": 173500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Security Sales Engineer",
 "url": "https://careers.datadoghq.com/detail/8141240/?gh_jid=8141240"
@@ -2059,9 +1810,7 @@
 "first_seen": "2026-12-17",
 "loc": "California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote",
 "pay": 173500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Security Sales Engineer",
 "url": "https://careers.datadoghq.com/detail/8141243/?gh_jid=8141243"
@@ -2072,7 +1821,6 @@
 "loc": "New York, New York, USA",
 "pay": 207000.0,
 "terms": [
-"DatadogLife",
 "Management",
 "Required 5"
 ],
@@ -2085,9 +1833,7 @@
 "first_seen": "2026-12-17",
 "loc": "Paris, France",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Sales Engineer - Paris",
 "url": "https://careers.datadoghq.com/detail/8142150/?gh_jid=8142150"
@@ -2098,7 +1844,6 @@
 "loc": "New York, New York, USA",
 "pay": 163800.0,
 "terms": [
-"DatadogLife",
 "Management",
 "Required 3"
 ],
@@ -2111,9 +1856,7 @@
 "first_seen": "2026-12-17",
 "loc": "District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote",
 "pay": 173500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Sales Engineer - FED",
 "url": "https://careers.datadoghq.com/detail/8144628/?gh_jid=8144628"
@@ -2123,9 +1866,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts, USA",
 "pay": 126000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Manager, Commercial Customer Success (Key Accounts)",
 "url": "https://careers.datadoghq.com/detail/8146986/?gh_jid=8146986"
@@ -2135,9 +1876,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts, USA",
 "pay": 67500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Commercial Account Executive - LATAM (Portuguese-Speaking)",
 "url": "https://careers.datadoghq.com/detail/8147489/?gh_jid=8147489"
@@ -2147,9 +1886,7 @@
 "first_seen": "2026-12-17",
 "loc": "Dublin, Ireland",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Enterprise Customer Success Manager - Dublin",
 "url": "https://careers.datadoghq.com/detail/8147740/?gh_jid=8147740"
@@ -2159,9 +1896,7 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago, Illinois, USA; Denver, Colorado, USA",
 "pay": 105000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Enterprise Customer Success Manager",
 "url": "https://careers.datadoghq.com/detail/8147903/?gh_jid=8147903"
@@ -2172,8 +1907,7 @@
 "loc": "Melbourne, Australia; Sydney, Australia",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive (Higher Education)",
@@ -2185,8 +1919,7 @@
 "loc": "Florida, USA, Remote",
 "pay": 142500.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive",
@@ -2200,7 +1933,6 @@
 "terms": [
 "Approximately 2",
 "Approximately 5",
-"DatadogLife",
 "DevOpsDays",
 "PagerDuty"
 ],
@@ -2213,9 +1945,7 @@
 "first_seen": "2026-12-17",
 "loc": "Singapore, Singapore",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Partner Manager - Channels (Security)",
 "url": "https://careers.datadoghq.com/detail/8164588/?gh_jid=8164588"
@@ -2225,9 +1955,7 @@
 "first_seen": "2026-12-17",
 "loc": "Sydney, Australia",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Partner Manager - Channels (Security)",
 "url": "https://careers.datadoghq.com/detail/8166231/?gh_jid=8166231"
@@ -2237,9 +1965,7 @@
 "first_seen": "2026-12-17",
 "loc": "Denver, Colorado, USA",
 "pay": 107500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Manager, Commercial Sales",
 "url": "https://careers.datadoghq.com/detail/8172091/?gh_jid=8172091"
@@ -2249,9 +1975,7 @@
 "first_seen": "2026-12-17",
 "loc": "Singapore, Singapore",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -2264,7 +1988,6 @@
 "loc": "New York, New York, USA",
 "pay": 274500.0,
 "terms": [
-"DatadogLife",
 "FinOps"
 ],
 "themes": [
@@ -2279,8 +2002,7 @@
 "loc": "Paris, France",
 "pay": null,
 "terms": [
-"Datadog Pro",
-"DatadogLife"
+"Datadog Pro"
 ],
 "themes": [
 "ai"
@@ -2294,8 +2016,7 @@
 "loc": "Bangalore, India",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive",
@@ -2307,7 +2028,6 @@
 "loc": "Denver, Colorado, USA",
 "pay": 107000.0,
 "terms": [
-"DatadogLife",
 "Engineer 2",
 "Ideally 1.5"
 ],
@@ -2320,9 +2040,7 @@
 "first_seen": "2026-12-17",
 "loc": "Denver, Colorado, USA",
 "pay": 135500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Manager, Mid-Market Sales",
 "url": "https://careers.datadoghq.com/detail/8191288/?gh_jid=8191288"
@@ -2333,8 +2051,7 @@
 "loc": "Denver, Colorado, USA; San Francisco, California, USA",
 "pay": 109500.0,
 "terms": [
-"Continuous",
-"DatadogLife"
+"Continuous"
 ],
 "themes": [],
 "title": "Senior Deal Desk Analyst",
@@ -2346,8 +2063,7 @@
 "loc": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
 "pay": 125000.0,
 "terms": [
-"Datadog Pro",
-"DatadogLife"
+"Datadog Pro"
 ],
 "themes": [
 "ai"
@@ -2360,9 +2076,7 @@
 "first_seen": "2026-12-17",
 "loc": "United Kingdom, Remote",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Principal GSI Partner Manager - Accenture (EMEA)",
 "url": "https://careers.datadoghq.com/detail/8203733/?gh_jid=8203733"
@@ -2372,9 +2086,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 115500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "FP&A Analyst R&D",
 "url": "https://careers.datadoghq.com/detail/8204554/?gh_jid=8204554"
@@ -2384,9 +2096,7 @@
 "first_seen": "2026-12-17",
 "loc": "Seoul, South Korea",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Customer Success Manager",
 "url": "https://careers.datadoghq.com/detail/8206747/?gh_jid=8206747"
@@ -2396,9 +2106,7 @@
 "first_seen": "2026-12-17",
 "loc": "Seoul, South Korea",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Customer Success Manager",
 "url": "https://careers.datadoghq.com/detail/8206923/?gh_jid=8206923"
@@ -2409,8 +2117,7 @@
 "loc": "Tokyo, Japan",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Regional Director - Enterprise Sales",
@@ -2421,9 +2128,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Regional Director - Enterprise Sales",
 "url": "https://careers.datadoghq.com/detail/8210323/?gh_jid=8210323"
@@ -2433,9 +2138,7 @@
 "first_seen": "2026-12-17",
 "loc": "Sao Paulo, Brazil",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Commercial Sales Engineer (Sao Paulo)",
 "url": "https://careers.datadoghq.com/detail/8211090/?gh_jid=8211090"
@@ -2445,9 +2148,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 274500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -2459,9 +2160,7 @@
 "first_seen": "2026-12-17",
 "loc": "London, United Kingdom",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Principal GSI Partner Manager - Accenture (EMEA)",
 "url": "https://careers.datadoghq.com/detail/8219989/?gh_jid=8219989"
@@ -2472,7 +2171,6 @@
 "loc": "New York, New York, USA",
 "pay": 157500.0,
 "terms": [
-"DatadogLife",
 "Friendly"
 ],
 "themes": [],
@@ -2484,9 +2182,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts, USA; New York, New York, USA",
 "pay": 140000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Executive Recruiter",
 "url": "https://careers.datadoghq.com/detail/8223733/?gh_jid=8223733"
@@ -2496,9 +2192,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 229500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Design Manager - Design Systems",
 "url": "https://careers.datadoghq.com/detail/8223855/?gh_jid=8223855"
@@ -2508,9 +2202,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts, USA; New York, New York, USA",
 "pay": 166500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Manager, Business Recruiting - Enterprise Sales",
 "url": "https://careers.datadoghq.com/detail/8223858/?gh_jid=8223858"
@@ -2521,8 +2213,7 @@
 "loc": "Boston, Massachusetts, USA; Denver, Colorado, USA; New York, New York, USA; San Francisco, California, USA",
 "pay": 109500.0,
 "terms": [
-"Bring 7",
-"DatadogLife"
+"Bring 7"
 ],
 "themes": [],
 "title": "Manager, Accounts Payable",
@@ -2533,9 +2224,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 158400.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -2548,7 +2237,6 @@
 "loc": "New York, New York, USA",
 "pay": 167000.0,
 "terms": [
-"DatadogLife",
 "Friendly",
 "Ideally 3"
 ],
@@ -2563,7 +2251,6 @@
 "pay": 184000.0,
 "terms": [
 "Benefits",
-"DatadogLife",
 "SecOps"
 ],
 "themes": [],
@@ -2577,7 +2264,6 @@
 "pay": 144500.0,
 "terms": [
 "Benefits",
-"DatadogLife",
 "SecOps"
 ],
 "themes": [],
@@ -2589,9 +2275,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts, USA; Denver, Colorado, USA; New York, New York, USA",
 "pay": 114000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Recruiter II, Technical Solutions",
 "url": "https://careers.datadoghq.com/detail/8237641/?gh_jid=8237641"
@@ -2602,8 +2286,7 @@
 "loc": "California, USA, Remote",
 "pay": 173500.0,
 "terms": [
-"Are 7",
-"DatadogLife"
+"Are 7"
 ],
 "themes": [
 "ai"
@@ -2616,9 +2299,7 @@
 "first_seen": "2026-12-17",
 "loc": "Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Tennessee, USA, Remote; Texas, USA, Remote; Wisconsin, USA, Remote",
 "pay": 173500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Sales Engineer - Majors (Central)",
 "url": "https://careers.datadoghq.com/detail/8238457/?gh_jid=8238457"
@@ -2629,7 +2310,6 @@
 "loc": "Boston, Massachusetts, USA; New York, New York, USA; San Francisco, California, USA",
 "pay": 166500.0,
 "terms": [
-"DatadogLife",
 "Manager"
 ],
 "themes": [],
@@ -2641,9 +2321,7 @@
 "first_seen": "2026-12-17",
 "loc": "Paris, France",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -2656,7 +2334,6 @@
 "loc": "New York, New York, USA",
 "pay": 106000.0,
 "terms": [
-"DatadogLife",
 "Friendly"
 ],
 "themes": [],
@@ -2668,9 +2345,7 @@
 "first_seen": "2026-12-17",
 "loc": "Amsterdam, The Netherlands; Dublin, Ireland",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Customer Success Manager (Key Accounts) - DACH",
 "url": "https://careers.datadoghq.com/detail/8243071/?gh_jid=8243071"
@@ -2681,7 +2356,6 @@
 "loc": "Mexico City, Mexico",
 "pay": null,
 "terms": [
-"DatadogLife",
 "DevSecOps",
 "DiscoverOrg"
 ],
@@ -2696,7 +2370,6 @@
 "pay": 144500.0,
 "terms": [
 "Benefits",
-"DatadogLife",
 "SecOps"
 ],
 "themes": [],
@@ -2709,7 +2382,6 @@
 "loc": "New York, New York, USA",
 "pay": 337500.0,
 "terms": [
-"DatadogLife",
 "Friendly"
 ],
 "themes": [],
@@ -2721,9 +2393,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tel Aviv, Israel",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Commercial Account Executive - Israel",
 "url": "https://careers.datadoghq.com/detail/8245889/?gh_jid=8245889"
@@ -2733,9 +2403,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 126000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -2747,9 +2415,7 @@
 "first_seen": "2026-12-17",
 "loc": "Dublin, Ireland",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Recruiting Coordinator (12-Month Fixed Term Contract)",
 "url": "https://careers.datadoghq.com/detail/8247329/?gh_jid=8247329"
@@ -2759,9 +2425,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts, USA; New York, New York, USA",
 "pay": 57000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Recruiting Coordinator",
 "url": "https://careers.datadoghq.com/detail/8247346/?gh_jid=8247346"
@@ -2771,9 +2435,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 135000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Contracts Manager",
 "url": "https://careers.datadoghq.com/detail/8247435/?gh_jid=8247435"
@@ -2784,8 +2446,7 @@
 "loc": "Singapore, Singapore",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive (Malaysia Market)",
@@ -2797,8 +2458,7 @@
 "loc": "Mumbai, India",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive",
@@ -2810,7 +2470,6 @@
 "loc": "New York, New York, USA",
 "pay": 220000.0,
 "terms": [
-"DatadogLife",
 "OpenTelemetry"
 ],
 "themes": [],
@@ -2822,11 +2481,8 @@
 "first_seen": "2026-12-17",
 "loc": "Paris, France",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [
-"capacity",
 "ai"
 ],
 "title": "Senior Software Engineer - Autonomous Ops & Maintenance (ATOM)",
@@ -2837,9 +2493,7 @@
 "first_seen": "2026-12-17",
 "loc": "Denver, Colorado, USA; San Francisco, California, USA",
 "pay": 126000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Manager, Customer Success (San Francisco or Denver)",
 "url": "https://careers.datadoghq.com/detail/8250109/?gh_jid=8250109"
@@ -2850,8 +2504,7 @@
 "loc": "Singapore, Singapore",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive (Philippines Market)",
@@ -2864,7 +2517,6 @@
 "pay": 144500.0,
 "terms": [
 "Benefits",
-"DatadogLife",
 "SecOps"
 ],
 "themes": [],
@@ -2877,7 +2529,6 @@
 "loc": "Tokyo, Japan",
 "pay": null,
 "terms": [
-"DatadogLife",
 "Minimum 2"
 ],
 "themes": [],
@@ -2891,7 +2542,6 @@
 "pay": 177000.0,
 "terms": [
 "CloudHealth",
-"DatadogLife",
 "FinOps"
 ],
 "themes": [
@@ -2905,9 +2555,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 216000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -2919,9 +2567,7 @@
 "first_seen": "2026-12-17",
 "loc": "Madrid, Spain; Paris, France",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Manager I, Engineering - Language Platform",
 "url": "https://careers.datadoghq.com/detail/8260933/?gh_jid=8260933"
@@ -2931,9 +2577,7 @@
 "first_seen": "2026-12-17",
 "loc": "Lisbon, Portugal",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Manager I, Engineering - Language Platform",
 "url": "https://careers.datadoghq.com/detail/8261223/?gh_jid=8261223"
@@ -2944,7 +2588,6 @@
 "loc": "Boston, Massachusetts, USA; New York, New York, USA",
 "pay": 274500.0,
 "terms": [
-"DatadogLife",
 "Manager II"
 ],
 "themes": [],
@@ -2956,9 +2599,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
 "pay": 360000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -2970,9 +2611,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
 "pay": 360000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -2997,9 +2636,7 @@
 "first_seen": "2026-12-17",
 "loc": "Denver, Colorado, USA; San Francisco, California, USA",
 "pay": 121000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Incident and Escalations Manager 3 - US-West",
 "url": "https://careers.datadoghq.com/detail/8263146/?gh_jid=8263146"
@@ -3009,9 +2646,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts, USA; New York, New York, USA",
 "pay": 213000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -3023,9 +2658,7 @@
 "first_seen": "2026-12-17",
 "loc": "Sydney, Australia",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Incident and Escalations Manager",
 "url": "https://careers.datadoghq.com/detail/8263526/?gh_jid=8263526"
@@ -3036,7 +2669,6 @@
 "loc": "New York, New York, USA",
 "pay": 115500.0,
 "terms": [
-"DatadogLife",
 "FinOps"
 ],
 "themes": [],
@@ -3049,8 +2681,7 @@
 "loc": "New York, New York, USA",
 "pay": 216000.0,
 "terms": [
-"Are 5",
-"DatadogLife"
+"Are 5"
 ],
 "themes": [
 "ai"
@@ -3063,12 +2694,8 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 170000.0,
-"terms": [
-"DatadogLife"
-],
-"themes": [
-"legal"
-],
+"terms": [],
+"themes": [],
 "title": "Senior Network Engineer, Office Technology",
 "url": "https://careers.datadoghq.com/detail/8267561/?gh_jid=8267561"
 },
@@ -3078,7 +2705,6 @@
 "loc": "Boston, Massachusetts, USA; New York, New York, USA; San Francisco, California, USA",
 "pay": 132000.0,
 "terms": [
-"DatadogLife",
 "Management",
 "Manager"
 ],
@@ -3092,8 +2718,7 @@
 "loc": "Amsterdam, The Netherlands; Dublin, Ireland",
 "pay": null,
 "terms": [
-"Continuous",
-"DatadogLife"
+"Continuous"
 ],
 "themes": [],
 "title": "Senior Deal Desk Analyst - Dublin",
@@ -3104,9 +2729,7 @@
 "first_seen": "2026-12-17",
 "loc": "Madrid, Spain; Paris, France",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Manager, Product Design - Security",
 "url": "https://careers.datadoghq.com/detail/8279650/?gh_jid=8279650"
@@ -3118,7 +2741,6 @@
 "pay": 85000.0,
 "terms": [
 "Associate",
-"DatadogLife",
 "Friendly",
 "Manager",
 "Managers",
@@ -3134,9 +2756,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 229500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Manager, Product Design - Security",
 "url": "https://careers.datadoghq.com/detail/8281102/?gh_jid=8281102"
@@ -3147,7 +2767,6 @@
 "loc": "California, USA, Remote; New York, USA, Remote; Washington, USA, Remote",
 "pay": 238500.0,
 "terms": [
-"DatadogLife",
 "Manager II"
 ],
 "themes": [],
@@ -3159,9 +2778,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts, USA; New York, New York, USA",
 "pay": 105000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Enterprise Customer Success Manager - Boston/New York",
 "url": "https://careers.datadoghq.com/detail/8282212/?gh_jid=8282212"
@@ -3172,7 +2789,6 @@
 "loc": "New York, New York, USA",
 "pay": 118000.0,
 "terms": [
-"DatadogLife",
 "Tier 3"
 ],
 "themes": [],
@@ -3184,9 +2800,7 @@
 "first_seen": "2026-12-17",
 "loc": "Denver, Colorado, USA",
 "pay": 50000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Sales Development Representative - Summer 2027 Graduates (Denver)",
 "url": "https://careers.datadoghq.com/detail/8285486/?gh_jid=8285486"
@@ -3196,9 +2810,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts, USA",
 "pay": 50000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Sales Development Representative - Summer 2027 Graduates (Boston)",
 "url": "https://careers.datadoghq.com/detail/8287316/?gh_jid=8287316"
@@ -3208,12 +2820,8 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 122500.0,
-"terms": [
-"DatadogLife"
-],
-"themes": [
-"legal"
-],
+"terms": [],
+"themes": [],
 "title": "Research Science Intern (PhD)",
 "url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916"
 },
@@ -3223,7 +2831,6 @@
 "loc": "Sao Paulo, Brazil",
 "pay": null,
 "terms": [
-"DatadogLife",
 "DevSecOps",
 "DiscoverOrg"
 ],
@@ -3236,9 +2843,7 @@
 "first_seen": "2026-12-17",
 "loc": "Amsterdam, The Netherlands; Dublin, Ireland",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Manager, Mid-Market Sales (South EMEA)",
 "url": "https://careers.datadoghq.com/detail/8305959/?gh_jid=8305959"
@@ -3248,9 +2853,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts, USA; New York, New York, USA",
 "pay": 166500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Manager, Business Recruiting - GTM",
 "url": "https://careers.datadoghq.com/detail/8306557/?gh_jid=8306557"
@@ -3260,9 +2863,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 115500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "FP&A Analyst GTM",
 "url": "https://careers.datadoghq.com/detail/8312438/?gh_jid=8312438"
@@ -3272,9 +2873,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 274500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [
 "quality"
 ],
@@ -3287,8 +2886,7 @@
 "loc": "District of Columbia, USA, Remote; Georgia, USA, Remote; North Carolina, USA, Remote",
 "pay": 192500.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Director, Enterprise Sales (SLED)",
@@ -3300,7 +2898,6 @@
 "loc": "New York, New York, USA",
 "pay": 109500.0,
 "terms": [
-"DatadogLife",
 "Friendly"
 ],
 "themes": [],
@@ -3312,9 +2909,7 @@
 "first_seen": "2026-12-17",
 "loc": "Mexico City, Mexico",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Technical Account Manager 2 - Mexico City",
 "url": "https://careers.datadoghq.com/detail/8315971/?gh_jid=8315971"
@@ -3324,9 +2919,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, California, USA",
 "pay": 117500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Technical Account Manager 2 - San Francisco",
 "url": "https://careers.datadoghq.com/detail/8318034/?gh_jid=8318034"
@@ -3336,9 +2929,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Sales Engineer",
 "url": "https://careers.datadoghq.com/detail/8323909/?gh_jid=8323909"
@@ -3348,9 +2939,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 162000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Immigration and Mobility Program Lead",
 "url": "https://careers.datadoghq.com/detail/8328266/?gh_jid=8328266"
@@ -3360,9 +2949,7 @@
 "first_seen": "2026-12-17",
 "loc": "Sydney, Australia",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Recruiter II",
 "url": "https://careers.datadoghq.com/detail/8329276/?gh_jid=8329276"
@@ -3373,7 +2960,6 @@
 "loc": "Sydney, Australia",
 "pay": null,
 "terms": [
-"DatadogLife",
 "Google X"
 ],
 "themes": [],
@@ -3385,9 +2971,7 @@
 "first_seen": "2026-12-17",
 "loc": "Dublin, Ireland; London, United Kingdom",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Executive Recruiter",
 "url": "https://careers.datadoghq.com/detail/8331059/?gh_jid=8331059"
@@ -3398,7 +2982,6 @@
 "loc": "Dubai, United Arab Emirates; Riyadh, Saudi Arabia",
 "pay": null,
 "terms": [
-"DatadogLife",
 "DevSecOps",
 "DiscoverOrg"
 ],
@@ -3412,7 +2995,6 @@
 "loc": "Amsterdam, The Netherlands; Dublin, Ireland",
 "pay": null,
 "terms": [
-"DatadogLife",
 "DevSecOps",
 "DiscoverOrg"
 ],
@@ -3426,7 +3008,6 @@
 "loc": "Paris, France",
 "pay": null,
 "terms": [
-"DatadogLife",
 "DevSecOps",
 "DiscoverOrg"
 ],
@@ -3439,9 +3020,7 @@
 "first_seen": "2026-12-17",
 "loc": "Melbourne, Australia",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Sales Engineer",
 "url": "https://careers.datadoghq.com/detail/8334640/?gh_jid=8334640"
@@ -3452,8 +3031,7 @@
 "loc": "New York, New York, USA",
 "pay": 216000.0,
 "terms": [
-"Bring 5",
-"DatadogLife"
+"Bring 5"
 ],
 "themes": [
 "ai"
@@ -3466,9 +3044,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 181800.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -3480,9 +3056,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 290000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Vice President, People Business Partner",
 "url": "https://careers.datadoghq.com/detail/8335703/?gh_jid=8335703"
@@ -3492,9 +3066,7 @@
 "first_seen": "2026-12-17",
 "loc": "Dublin, Ireland",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Commercial Account Executive (UKI)",
 "url": "https://careers.datadoghq.com/detail/8336757/?gh_jid=8336757"
@@ -3506,11 +3078,9 @@
 "pay": 274500.0,
 "terms": [
 "CloudZero",
-"DatadogLife",
 "FinOps"
 ],
 "themes": [
-"pricing",
 "ai"
 ],
 "title": "Staff Product Manager, Metering and Attribution",
@@ -3522,7 +3092,6 @@
 "loc": "New York, New York, USA",
 "pay": 261000.0,
 "terms": [
-"DatadogLife",
 "Friendly"
 ],
 "themes": [],
@@ -3534,9 +3103,7 @@
 "first_seen": "2026-12-17",
 "loc": "Denver, Colorado, USA; New York, New York, USA; San Francisco, California, USA",
 "pay": 179500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Forward Deployed Engineer",
 "url": "https://careers.datadoghq.com/detail/8346224/?gh_jid=8346224"
@@ -3548,8 +3115,7 @@
 "pay": 118800.0,
 "terms": [
 "AfterEffects",
-"Cut Pro",
-"DatadogLife"
+"Cut Pro"
 ],
 "themes": [],
 "title": "Video Script Writer",
@@ -3561,7 +3127,6 @@
 "loc": "New York, New York, USA",
 "pay": 146000.0,
 "terms": [
-"DatadogLife",
 "Friendly",
 "PowerBI",
 "UserGems"
@@ -3579,7 +3144,6 @@
 "pay": 109500.0,
 "terms": [
 "DaVinci",
-"DatadogLife",
 "Friendly",
 "Premiere Pro"
 ],
@@ -3594,9 +3158,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 216000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Manager I, Engineering - Zero Trust Networking",
 "url": "https://careers.datadoghq.com/detail/8350419/?gh_jid=8350419"
@@ -3606,9 +3168,7 @@
 "first_seen": "2026-12-17",
 "loc": "Denver, Colorado, USA",
 "pay": 144500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Technical Account Manager 3 - Denver",
 "url": "https://careers.datadoghq.com/detail/8350824/?gh_jid=8350824"
@@ -3618,12 +3178,8 @@
 "first_seen": "2026-12-17",
 "loc": "Seoul, South Korea; Sydney, Australia; Tokyo, Japan",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
-"themes": [
-"legal"
-],
+"terms": [],
+"themes": [],
 "title": "Technical Escalations Engineer 2 (Web Platform)",
 "url": "https://careers.datadoghq.com/detail/8351509/?gh_jid=8351509"
 },
@@ -3632,9 +3188,7 @@
 "first_seen": "2026-12-17",
 "loc": "Dublin, Ireland; London, United Kingdom",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Technical Account Manager 2 - Dublin/London",
 "url": "https://careers.datadoghq.com/detail/8352757/?gh_jid=8352757"
@@ -3645,8 +3199,7 @@
 "loc": "Colombia, Remote",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive ",
@@ -3657,9 +3210,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 117500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Technical Account Manager 2 - New York",
 "url": "https://careers.datadoghq.com/detail/8357178/?gh_jid=8357178"
@@ -3669,9 +3220,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 333000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -3683,9 +3232,7 @@
 "first_seen": "2026-12-17",
 "loc": "Dublin, Ireland; London, United Kingdom",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Technical Account Manager 3 - Dublin/London",
 "url": "https://careers.datadoghq.com/detail/8359575/?gh_jid=8359575"
@@ -3695,9 +3242,7 @@
 "first_seen": "2026-12-17",
 "loc": "Dublin, Ireland; Paris, France",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [
 "restructuring",
 "ai"
@@ -3727,7 +3272,6 @@
 "loc": "Paris, France",
 "pay": null,
 "terms": [
-"DatadogLife",
 "DeepSpeed",
 "TorchTitan"
 ],
@@ -3742,9 +3286,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 199500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Commercial Counsel, Enterprise",
 "url": "https://careers.datadoghq.com/detail/8366583/?gh_jid=8366583"
@@ -3755,8 +3297,7 @@
 "loc": "Texas, USA, Remote",
 "pay": 184000.0,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Director, Enterprise Sales",
@@ -3768,8 +3309,7 @@
 "loc": "Colombia, Remote",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Director, Enterprise Sales",
@@ -3780,9 +3320,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Sales Engineer - Public Sector",
 "url": "https://careers.datadoghq.com/detail/8377133/?gh_jid=8377133"
@@ -3792,9 +3330,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Sales Engineer - Public Sector",
 "url": "https://careers.datadoghq.com/detail/8377430/?gh_jid=8377430"
@@ -3804,9 +3340,7 @@
 "first_seen": "2026-12-17",
 "loc": "Amsterdam, The Netherlands; Dublin, Ireland",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Commercial Account Executive (DACH)",
 "url": "https://careers.datadoghq.com/detail/8378413/?gh_jid=8378413"
@@ -3816,9 +3350,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 216000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Manager I, Engineering - Observability Pipelines",
 "url": "https://careers.datadoghq.com/detail/8378768/?gh_jid=8378768"
@@ -3828,9 +3360,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 210000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Manager 2, Forward Deployed Engineering - Implementation Services",
 "url": "https://careers.datadoghq.com/detail/8380309/?gh_jid=8380309"
@@ -3840,9 +3370,7 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago, Illinois, USA",
 "pay": 152500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Manager, Mid-Market Sales Engineering",
 "url": "https://careers.datadoghq.com/detail/8383509/?gh_jid=8383509"
@@ -3852,9 +3380,7 @@
 "first_seen": "2026-12-17",
 "loc": "Dubai, United Arab Emirates",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Mid-Market Sales Engineer (Arabic Speaking) - Dubai ",
 "url": "https://careers.datadoghq.com/detail/8383542/?gh_jid=8383542"
@@ -3864,9 +3390,7 @@
 "first_seen": "2026-12-17",
 "loc": "Atlanta, Georgia, USA; Boston, Massachusetts, USA; Chicago, Illinois, USA; Denver, Colorado, USA; New York, New York, USA; San Francisco, California, USA",
 "pay": 131500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "National Partner Manager",
 "url": "https://careers.datadoghq.com/detail/8384194/?gh_jid=8384194"
@@ -3876,9 +3400,7 @@
 "first_seen": "2026-12-17",
 "loc": "Paris, France",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -3890,9 +3412,7 @@
 "first_seen": "2026-12-17",
 "loc": "Paris, France",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -3904,9 +3424,7 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago, Illinois, USA",
 "pay": 137500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Mid-Market Sales Engineer",
 "url": "https://careers.datadoghq.com/detail/8385561/?gh_jid=8385561"
@@ -3916,9 +3434,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts, USA",
 "pay": 50000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Sales Development Representative - Summer 2027 Graduates - LATAM Spanish Speaking",
 "url": "https://careers.datadoghq.com/detail/8386199/?gh_jid=8386199"
@@ -3942,9 +3458,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts, USA",
 "pay": 50000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Sales Development Representative - Summer 2027 Graduates - LATAM Portuguese Speaking",
 "url": "https://careers.datadoghq.com/detail/8386590/?gh_jid=8386590"
@@ -3954,9 +3468,7 @@
 "first_seen": "2026-12-17",
 "loc": "Dublin, Ireland; Paris, France",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [
 "launch"
 ],
@@ -3969,7 +3481,6 @@
 "loc": "Singapore, Singapore",
 "pay": null,
 "terms": [
-"DatadogLife",
 "DevSecOps",
 "DiscoverOrg"
 ],
@@ -3982,9 +3493,7 @@
 "first_seen": "2026-12-17",
 "loc": "Melbourne, Australia",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Commercial Counsel",
 "url": "https://careers.datadoghq.com/detail/8398016/?gh_jid=8398016"
@@ -3995,7 +3504,6 @@
 "loc": "Singapore, Singapore",
 "pay": null,
 "terms": [
-"DatadogLife",
 "Google X"
 ],
 "themes": [],
@@ -4007,9 +3515,7 @@
 "first_seen": "2026-12-17",
 "loc": "Amsterdam, The Netherlands; Dublin, Ireland",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Commercial Sales Engineer (Italian Speaking)",
 "url": "https://careers.datadoghq.com/detail/8398963/?gh_jid=8398963"
@@ -4020,7 +3526,6 @@
 "loc": "New York, New York, USA",
 "pay": 139000.0,
 "terms": [
-"DatadogLife",
 "Friendly"
 ],
 "themes": [],
@@ -4032,12 +3537,8 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 144500.0,
-"terms": [
-"DatadogLife"
-],
-"themes": [
-"legal"
-],
+"terms": [],
+"themes": [],
 "title": "Manager, Corporate Security",
 "url": "https://careers.datadoghq.com/detail/8400860/?gh_jid=8400860"
 },
@@ -4046,9 +3547,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Sales Engineer",
 "url": "https://careers.datadoghq.com/detail/8401334/?gh_jid=8401334"
@@ -4058,9 +3557,7 @@
 "first_seen": "2026-12-17",
 "loc": "Texas, USA, Remote",
 "pay": 131500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "National Partner Manager",
 "url": "https://careers.datadoghq.com/detail/8402937/?gh_jid=8402937"
@@ -4070,9 +3567,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts, USA",
 "pay": 152500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Manager, Commercial Sales Engineering",
 "url": "https://careers.datadoghq.com/detail/8403219/?gh_jid=8403219"
@@ -4083,7 +3578,6 @@
 "loc": "New York, New York, USA",
 "pay": 170500.0,
 "terms": [
-"DatadogLife",
 "Engineer 5",
 "FedRAMP",
 "SOC 2",
@@ -4100,9 +3594,7 @@
 "first_seen": "2026-12-17",
 "loc": "Sydney, Australia",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Principal Partner Manager - Channels (GSI)",
 "url": "https://careers.datadoghq.com/detail/8404440/?gh_jid=8404440"
@@ -4113,8 +3605,7 @@
 "loc": "Germany, Remote",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Director, Enterprise Sales (Germany)",
@@ -4125,9 +3616,7 @@
 "first_seen": "2026-12-17",
 "loc": "Paris, France",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [
 "quality"
 ],
@@ -4139,9 +3628,7 @@
 "first_seen": "2026-12-17",
 "loc": "Dubai, United Arab Emirates; Riyadh, Saudi Arabia",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Commercial Account Executive (Middle East)",
 "url": "https://careers.datadoghq.com/detail/8411119/?gh_jid=8411119"
@@ -4151,9 +3638,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Strategic Account Executive",
 "url": "https://careers.datadoghq.com/detail/8413335/?gh_jid=8413335"
@@ -4163,9 +3648,7 @@
 "first_seen": "2026-12-17",
 "loc": "California, USA, Remote; Colorado, USA, Remote; Oregon, USA, Remote; Texas, USA, Remote; Washington, USA, Remote",
 "pay": 137500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Enterprise Sales Engineer - SLED",
 "url": "https://careers.datadoghq.com/detail/8413903/?gh_jid=8413903"
@@ -4176,7 +3659,6 @@
 "loc": "Singapore, Singapore",
 "pay": null,
 "terms": [
-"DatadogLife",
 "DevSecOps",
 "DiscoverOrg"
 ],
@@ -4189,9 +3671,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts, USA; Denver, Colorado, USA; New York, New York, USA",
 "pay": 140000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Sourcer",
 "url": "https://careers.datadoghq.com/detail/8414214/?gh_jid=8414214"
@@ -4202,7 +3682,6 @@
 "loc": "New York, New York, USA",
 "pay": 216000.0,
 "terms": [
-"DatadogLife",
 "FinOps"
 ],
 "themes": [],
@@ -4214,9 +3693,7 @@
 "first_seen": "2026-12-17",
 "loc": "Germany, Remote",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Enterprise Sales Engineer - Germany",
 "url": "https://careers.datadoghq.com/detail/8414434/?gh_jid=8414434"
@@ -4227,7 +3704,6 @@
 "loc": "New York, New York, USA; San Francisco, California, USA",
 "pay": 312500.0,
 "terms": [
-"DatadogLife",
 "July 9",
 "Management"
 ],
@@ -4243,7 +3719,6 @@
 "loc": "New York, New York, USA; San Francisco, California, USA",
 "pay": 249500.0,
 "terms": [
-"DatadogLife",
 "Friendly",
 "SalesBuild"
 ],
@@ -4259,7 +3734,6 @@
 "loc": "New York, New York, USA",
 "pay": 207000.0,
 "terms": [
-"DatadogLife",
 "Lead"
 ],
 "themes": [],
@@ -4272,7 +3746,6 @@
 "loc": "California, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote; Washington, USA, Remote",
 "pay": 207000.0,
 "terms": [
-"DatadogLife",
 "Lead"
 ],
 "themes": [],
@@ -4284,9 +3757,7 @@
 "first_seen": "2026-12-17",
 "loc": "California, USA, Remote",
 "pay": 173500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Sales Engineer - SoCal",
 "url": "https://careers.datadoghq.com/detail/8417709/?gh_jid=8417709"
@@ -4297,7 +3768,6 @@
 "loc": "California, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote; Washington, USA, Remote",
 "pay": 193500.0,
 "terms": [
-"DatadogLife",
 "OpenTelemetry"
 ],
 "themes": [
@@ -4312,8 +3782,7 @@
 "loc": "United Kingdom, Remote",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Director, Enterprise Sales (Public Sector)",
@@ -4324,9 +3793,7 @@
 "first_seen": "2026-12-17",
 "loc": "Amsterdam, The Netherlands; Dublin, Ireland",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Commercial Account Executive - France",
 "url": "https://careers.datadoghq.com/detail/8418996/?gh_jid=8418996"
@@ -4337,8 +3804,7 @@
 "loc": "Osaka, Japan",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive",
@@ -4350,8 +3816,7 @@
 "loc": "Tokyo, Japan",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive",
@@ -4363,8 +3828,7 @@
 "loc": "Paris, France",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Director, Enterprise Sales (France)",
@@ -4375,9 +3839,7 @@
 "first_seen": "2026-12-17",
 "loc": "London, United Kingdom",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Regional Vice President, Enterprise Sales (UKI)",
 "url": "https://careers.datadoghq.com/detail/8429081/?gh_jid=8429081"
@@ -4388,8 +3850,7 @@
 "loc": "Dubai, United Arab Emirates",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Director, Enterprise Sales (GCC)",
@@ -4401,8 +3862,7 @@
 "loc": "London, United Kingdom",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Director, Enterprise Sales (UKI)",
@@ -4413,9 +3873,7 @@
 "first_seen": "2026-12-17",
 "loc": "London, United Kingdom",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Director, Enterprise Sales (UKI Public Sector)",
 "url": "https://careers.datadoghq.com/detail/8429089/?gh_jid=8429089"
@@ -4426,8 +3884,7 @@
 "loc": "Boston, Massachusetts, USA; Chicago, Illinois, USA; Denver, Colorado, USA; New York, New York, USA; San Francisco, California, USA",
 "pay": 215500.0,
 "terms": [
-"AppDynamics",
-"DatadogLife"
+"AppDynamics"
 ],
 "themes": [],
 "title": "Senior Product Solutions Architect, APM",
@@ -4438,9 +3895,7 @@
 "first_seen": "2026-12-17",
 "loc": "Paris, France",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Manager, Mid-Market Sales, France",
 "url": "https://careers.datadoghq.com/detail/8429584/?gh_jid=8429584"
@@ -4450,9 +3905,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Director, Mid-Market Sales",
 "url": "https://careers.datadoghq.com/detail/8429590/?gh_jid=8429590"
@@ -4463,8 +3916,7 @@
 "loc": "Rome, Italy",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Director, Enterprise Sales (Italy)",
@@ -4476,7 +3928,6 @@
 "loc": "New York, New York, USA",
 "pay": 111000.0,
 "terms": [
-"DatadogLife",
 "Friendly",
 "Managers"
 ],
@@ -4492,8 +3943,7 @@
 "loc": "Seoul, South Korea",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Regional Director, Enterprise Sales",
@@ -4504,9 +3954,7 @@
 "first_seen": "2026-12-17",
 "loc": "Mexico, Remote",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Sales Engineer - Majors",
 "url": "https://careers.datadoghq.com/detail/8433689/?gh_jid=8433689"
@@ -4517,8 +3965,7 @@
 "loc": "California, USA, Remote; Colorado, USA, Remote; Massachusetts, USA, Remote",
 "pay": 109500.0,
 "terms": [
-"Bring 7",
-"DatadogLife"
+"Bring 7"
 ],
 "themes": [],
 "title": "Manager, Accounts Payable",
@@ -4529,9 +3976,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 115500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [
 "restructuring",
 "ai"
@@ -4544,9 +3989,7 @@
 "first_seen": "2026-12-17",
 "loc": "Mexico City, Mexico",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Partner Manager - Alliances",
 "url": "https://careers.datadoghq.com/detail/8435295/?gh_jid=8435295"
@@ -4556,9 +3999,7 @@
 "first_seen": "2026-12-17",
 "loc": "Singapore, Singapore",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Partner Manager - Channels (Vietnam Market)",
 "url": "https://careers.datadoghq.com/detail/8435668/?gh_jid=8435668"
@@ -4569,8 +4010,7 @@
 "loc": "Bangalore, India",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Senior Partner Manager - Channels (Global/India GSI)",
@@ -4595,7 +4035,6 @@
 "loc": "Amsterdam, The Netherlands; Dublin, Ireland",
 "pay": null,
 "terms": [
-"DatadogLife",
 "English 2"
 ],
 "themes": [],
@@ -4608,8 +4047,7 @@
 "loc": "District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote",
 "pay": 131500.0,
 "terms": [
-"Are 10",
-"DatadogLife"
+"Are 10"
 ],
 "themes": [],
 "title": "Senior Partner Manager - Channels (PubSec Resellers)",
@@ -4621,7 +4059,6 @@
 "loc": "New York, New York, USA",
 "pay": 178000.0,
 "terms": [
-"DatadogLife",
 "Manager II",
 "OpenTelemetry"
 ],
@@ -4634,9 +4071,7 @@
 "first_seen": "2026-12-17",
 "loc": "California, USA, Remote; Nevada, USA, Remote; Oregon, USA, Remote; Washington, USA, Remote",
 "pay": 161000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Principal Partner Manager - Channels (AMER GSI)",
 "url": "https://careers.datadoghq.com/detail/8438577/?gh_jid=8438577"
@@ -4646,9 +4081,7 @@
 "first_seen": "2026-12-17",
 "loc": "Seoul, South Korea",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Manager I, Technical Support Engineering",
 "url": "https://careers.datadoghq.com/detail/8440033/?gh_jid=8440033"
@@ -4659,8 +4092,7 @@
 "loc": "Singapore, Singapore",
 "pay": null,
 "terms": [
-"Benefits",
-"DatadogLife"
+"Benefits"
 ],
 "themes": [],
 "title": "Strategic Account Executive",
@@ -4671,9 +4103,7 @@
 "first_seen": "2026-12-17",
 "loc": "Singapore, Singapore",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Sales Development Representative (Indonesia Market)",
 "url": "https://careers.datadoghq.com/detail/8440361/?gh_jid=8440361"
@@ -4683,9 +4113,7 @@
 "first_seen": "2026-12-17",
 "loc": "Amsterdam, The Netherlands; Germany, Remote; London, United Kingdom; Paris, France; United Kingdom, Remote",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Director, Channels - Global Systems Integrators (EMEA)",
 "url": "https://careers.datadoghq.com/detail/8441585/?gh_jid=8441585"
@@ -4696,7 +4124,6 @@
 "loc": "Madrid, Spain",
 "pay": null,
 "terms": [
-"DatadogLife",
 "PostgresSQL"
 ],
 "themes": [],
@@ -4712,7 +4139,6 @@
 "AppDynamics",
 "ArgoCD",
 "CloudFormation",
-"DatadogLife",
 "OpenShift",
 "OpenTelemetry"
 ],
@@ -4727,12 +4153,8 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 274500.0,
-"terms": [
-"DatadogLife"
-],
-"themes": [
-"legal"
-],
+"terms": [],
+"themes": [],
 "title": "Staff Product Manager, Developer Products",
 "url": "https://careers.datadoghq.com/detail/8442831/?gh_jid=8442831"
 },
@@ -4741,9 +4163,7 @@
 "first_seen": "2026-12-17",
 "loc": "Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Tennessee, USA, Remote; Texas, USA, Remote; Wisconsin, USA, Remote",
 "pay": 173500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Sales Engineer - Key Accounts",
 "url": "https://careers.datadoghq.com/detail/8443242/?gh_jid=8443242"
@@ -4753,9 +4173,7 @@
 "first_seen": "2026-12-17",
 "loc": "Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Tennessee, USA, Remote; Texas, USA, Remote; Wisconsin, USA, Remote",
 "pay": 175000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Regional Manager, Sales Engineering - Major Accounts (Central)",
 "url": "https://careers.datadoghq.com/detail/8443249/?gh_jid=8443249"
@@ -4767,7 +4185,6 @@
 "pay": 131500.0,
 "terms": [
 "Are 10",
-"DatadogLife",
 "ValuePoint"
 ],
 "themes": [],
@@ -4779,9 +4196,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 261000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Director, Product Design - Cloud Security",
 "url": "https://careers.datadoghq.com/detail/8443296/?gh_jid=8443296"
@@ -4791,9 +4206,7 @@
 "first_seen": "2026-12-17",
 "loc": "The Netherlands, Remote",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Enterprise Sales Engineer - Benelux",
 "url": "https://careers.datadoghq.com/detail/8443478/?gh_jid=8443478"
@@ -4803,9 +4216,7 @@
 "first_seen": "2026-12-17",
 "loc": "Dublin, Ireland; London, United Kingdom",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Managing Counsel",
 "url": "https://careers.datadoghq.com/detail/8445859/?gh_jid=8445859"
@@ -4815,9 +4226,7 @@
 "first_seen": "2026-12-17",
 "loc": "Ontario, Canada, Remote",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Sales Engineer - Key Accounts (Canada)",
 "url": "https://careers.datadoghq.com/detail/8448180/?gh_jid=8448180"
@@ -4828,7 +4237,6 @@
 "loc": "New York, New York, USA",
 "pay": 103500.0,
 "terms": [
-"DatadogLife",
 "Friendly",
 "Manager",
 "StratOps"
@@ -4844,9 +4252,7 @@
 "first_seen": "2026-12-17",
 "loc": "Singapore, Singapore",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Sales Development Representative (ASEAN Market)",
 "url": "https://careers.datadoghq.com/detail/8456955/?gh_jid=8456955"
@@ -4856,9 +4262,7 @@
 "first_seen": "2026-12-17",
 "loc": "Thailand, Remote",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Enterprise Sales Engineer",
 "url": "https://careers.datadoghq.com/detail/8458692/?gh_jid=8458692"
@@ -4868,9 +4272,7 @@
 "first_seen": "2026-12-17",
 "loc": "Singapore, Singapore",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Enterprise Sales Engineer",
 "url": "https://careers.datadoghq.com/detail/8458694/?gh_jid=8458694"
@@ -4880,9 +4282,7 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago, Illinois, USA; Denver, Colorado, USA",
 "pay": 120000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Enterprise Customer Success Manager",
 "url": "https://careers.datadoghq.com/detail/8460526/?gh_jid=8460526"
@@ -4892,9 +4292,7 @@
 "first_seen": "2026-12-17",
 "loc": "Seoul, South Korea",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Sales Development Representative",
 "url": "https://careers.datadoghq.com/detail/8460719/?gh_jid=8460719"
@@ -4904,9 +4302,7 @@
 "first_seen": "2026-12-17",
 "loc": "Paris, France",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Staff Software Engineer - SRE",
 "url": "https://careers.datadoghq.com/detail/8462830/?gh_jid=8462830"
@@ -4916,9 +4312,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York, USA",
 "pay": 137500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Enterprise Sales Engineer - NYC",
 "url": "https://careers.datadoghq.com/detail/8463973/?gh_jid=8463973"
@@ -4928,9 +4322,7 @@
 "first_seen": "2026-12-17",
 "loc": "Amsterdam, The Netherlands; Dublin, Ireland; London, United Kingdom",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Director, Mid Market Sales",
 "url": "https://careers.datadoghq.com/detail/8469403/?gh_jid=8469403"
@@ -4940,9 +4332,7 @@
 "first_seen": "2026-12-17",
 "loc": "Indiana, USA, Remote; Kentucky, USA, Remote; Michigan, USA, Remote; Ohio, USA, Remote",
 "pay": 93000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Enterprise Sales Engineer",
 "url": "https://careers.datadoghq.com/detail/8469588/?gh_jid=8469588"
@@ -4952,9 +4342,7 @@
 "first_seen": "2026-12-17",
 "loc": "Denver, Colorado, USA",
 "pay": 51000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Front Desk Associate",
 "url": "https://careers.datadoghq.com/detail/8471144/?gh_jid=8471144"
@@ -4965,7 +4353,6 @@
 "loc": "New York, New York, USA",
 "pay": 112000.0,
 "terms": [
-"DatadogLife",
 "Friendly"
 ],
 "themes": [],
@@ -4978,8 +4365,7 @@
 "loc": "Singapore, Singapore",
 "pay": null,
 "terms": [
-"Are 8",
-"DatadogLife"
+"Are 8"
 ],
 "themes": [],
 "title": "Director, Technical Account Management",
@@ -4990,9 +4376,7 @@
 "first_seen": "2026-12-17",
 "loc": "Germany, Remote",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Partner Manager - Alliances (DACH)",
 "url": "https://careers.datadoghq.com/detail/8472801/?gh_jid=8472801"
@@ -5003,7 +4387,6 @@
 "loc": "New York, New York, USA",
 "pay": 225000.0,
 "terms": [
-"DatadogLife",
 "FedRAMP",
 "ZooKeeper"
 ],
@@ -5020,9 +4403,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts, USA",
 "pay": 93000.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Commercial Sales Engineer",
 "url": "https://careers.datadoghq.com/detail/8473393/?gh_jid=8473393"
@@ -5033,12 +4414,9 @@
 "loc": "Paris, France",
 "pay": null,
 "terms": [
-"Are 10",
-"DatadogLife"
+"Are 10"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Senior Manager, Systems & Technology - Global Safety & Security",
 "url": "https://careers.datadoghq.com/detail/8473449/?gh_jid=8473449"
 },
@@ -5048,7 +4426,6 @@
 "loc": "London, United Kingdom",
 "pay": null,
 "terms": [
-"DatadogLife",
 "Friendly",
 "Marketing"
 ],
@@ -5061,9 +4438,7 @@
 "first_seen": "2026-12-17",
 "loc": "Jakarta, Indonesia",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Technical Account Manager III",
 "url": "https://careers.datadoghq.com/detail/8473578/?gh_jid=8473578"
@@ -5073,9 +4448,7 @@
 "first_seen": "2026-12-17",
 "loc": "Denver, Colorado, USA; Sao Paulo, Brazil",
 "pay": 135500.0,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Director, Commercial Sales - LATAM (Portuguese-Speaking)",
 "url": "https://careers.datadoghq.com/detail/8474295/?gh_jid=8474295"
@@ -5085,9 +4458,7 @@
 "first_seen": "2026-12-17",
 "loc": "Bangalore, India",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Partner Manager - Channels",
 "url": "https://careers.datadoghq.com/detail/8474694/?gh_jid=8474694"
@@ -5097,9 +4468,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tel Aviv, Israel",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Enterprise Sales Engineer - Israel",
 "url": "https://careers.datadoghq.com/detail/8484543/?gh_jid=8484543"
@@ -5109,9 +4478,7 @@
 "first_seen": "2026-12-17",
 "loc": "Dublin, Ireland",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Sales Development Representative (Africa)",
 "url": "https://careers.datadoghq.com/detail/8484550/?gh_jid=8484550"
@@ -5121,9 +4488,7 @@
 "first_seen": "2026-12-17",
 "loc": "Dublin, Ireland",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Commercial Sales Engineer",
 "url": "https://careers.datadoghq.com/detail/8484994/?gh_jid=8484994"
@@ -5133,9 +4498,7 @@
 "first_seen": "2026-12-17",
 "loc": "Italy, Remote",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Enterprise Sales Engineer - Italy",
 "url": "https://careers.datadoghq.com/detail/8485455/?gh_jid=8485455"
@@ -5146,7 +4509,6 @@
 "loc": "New York, New York, USA",
 "pay": 225000.0,
 "terms": [
-"DatadogLife",
 "Friendly"
 ],
 "themes": [],
@@ -5159,7 +4521,6 @@
 "loc": "Madrid, Spain",
 "pay": null,
 "terms": [
-"DatadogLife",
 "Friendly"
 ],
 "themes": [],
@@ -5171,9 +4532,7 @@
 "first_seen": "2026-12-17",
 "loc": "Germany, Remote",
 "pay": null,
-"terms": [
-"DatadogLife"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Sales Engineer - Majors (Germany)",
 "url": "https://careers.datadoghq.com/detail/8487835/?gh_jid=8487835"

@@ -4,9 +4,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY, USA; San Francisco, CA, USA",
 "pay": 246000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Product Designer, Growth",
 "url": "https://boards.greenhouse.io/chime/jobs/8342899002?gh_jid=8342899002"
@@ -16,9 +14,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, USA",
 "pay": 195500.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer, Data Engineering",
 "url": "https://boards.greenhouse.io/chime/jobs/8505462002?gh_jid=8505462002"
@@ -28,12 +24,8 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, USA",
 "pay": 237000.0,
-"terms": [
-"FinTech"
-],
-"themes": [
-"legal"
-],
+"terms": [],
+"themes": [],
 "title": "Tech Lead Manager, Disputes Automation",
 "url": "https://boards.greenhouse.io/chime/jobs/8525743002?gh_jid=8525743002"
 },
@@ -42,9 +34,7 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
 "pay": 233000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Manager, Product Security",
 "url": "https://boards.greenhouse.io/chime/jobs/8526680002?gh_jid=8526680002"
@@ -54,9 +44,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, USA",
 "pay": 237000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Tech Lead Manager, Spending, Savings, & Investing",
 "url": "https://boards.greenhouse.io/chime/jobs/8535340002?gh_jid=8535340002"
@@ -66,9 +54,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, USA",
 "pay": 346000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Sr. Director, Product Management",
 "url": "https://boards.greenhouse.io/chime/jobs/8569267002?gh_jid=8569267002"
@@ -79,7 +65,6 @@
 "loc": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
 "pay": 208500.0,
 "terms": [
-"FinTech",
 "MyPay",
 "PySpark",
 "SageMaker",
@@ -94,9 +79,7 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
 "pay": 254000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [
 "quality"
 ],
@@ -109,7 +92,6 @@
 "loc": "New York, NY, USA; San Francisco, CA, USA",
 "pay": 158500.0,
 "terms": [
-"FinTech",
 "Have 4"
 ],
 "themes": [],
@@ -124,8 +106,7 @@
 "terms": [
 "AsyncStorage",
 "CircleCI",
-"CodePush",
-"FinTech"
+"CodePush"
 ],
 "themes": [],
 "title": "Senior Mobile Cross Platform Engineer",
@@ -136,9 +117,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, USA",
 "pay": 206500.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Manager, Investor Relations",
 "url": "https://boards.greenhouse.io/chime/jobs/8609153002?gh_jid=8609153002"
@@ -148,9 +127,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, USA",
 "pay": 170000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer, Cards",
 "url": "https://boards.greenhouse.io/chime/jobs/8609159002?gh_jid=8609159002"
@@ -176,9 +153,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, USA",
 "pay": 159000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [
 "launch"
 ],
@@ -192,7 +167,6 @@
 "pay": 158500.0,
 "terms": [
 "ArgoCD",
-"FinTech",
 "ProdEng"
 ],
 "themes": [
@@ -207,7 +181,6 @@
 "loc": "New York, NY, USA; San Francisco, CA, USA",
 "pay": 223000.0,
 "terms": [
-"FinTech",
 "LangChain",
 "LangSmith"
 ],
@@ -222,9 +195,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, USA",
 "pay": 195500.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer, Growth",
 "url": "https://boards.greenhouse.io/chime/jobs/8627466002?gh_jid=8627466002"
@@ -235,7 +206,6 @@
 "loc": "New York, NY, USA; San Francisco, CA, USA",
 "pay": 211500.0,
 "terms": [
-"FinTech",
 "MyPay",
 "SpotMe"
 ],
@@ -249,7 +219,6 @@
 "loc": "San Francisco, CA, USA",
 "pay": 158500.0,
 "terms": [
-"FinTech",
 "MyPay",
 "SpotMe"
 ],
@@ -264,7 +233,6 @@
 "pay": 237000.0,
 "terms": [
 "CircleCI",
-"FinTech",
 "GitOps"
 ],
 "themes": [
@@ -278,9 +246,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, USA",
 "pay": 210000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Product Manager, Growth - MarTech",
 "url": "https://boards.greenhouse.io/chime/jobs/8724243002?gh_jid=8724243002"
@@ -290,9 +256,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, USA",
 "pay": 321000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Director, Machine Learning Engineering",
 "url": "https://boards.greenhouse.io/chime/jobs/8765680002?gh_jid=8765680002"
@@ -303,7 +267,6 @@
 "loc": "San Francisco, CA, USA",
 "pay": 223000.0,
 "terms": [
-"FinTech",
 "SageMaker"
 ],
 "themes": [
@@ -317,9 +280,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, USA",
 "pay": 321000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -331,12 +292,9 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago, IL, USA",
 "pay": 166000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [
-"quality",
-"legal"
+"quality"
 ],
 "title": "Lead Analyst, Financial Crimes",
 "url": "https://boards.greenhouse.io/chime/jobs/8779819002?gh_jid=8779819002"
@@ -346,9 +304,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, USA",
 "pay": 158500.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Software Engineer, Growth",
 "url": "https://boards.greenhouse.io/chime/jobs/8782503002?gh_jid=8782503002"
@@ -358,9 +314,7 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
 "pay": 120500.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [
 "quality"
 ],
@@ -372,9 +326,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, USA",
 "pay": 237000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Tech Lead Manager, Growth",
 "url": "https://boards.greenhouse.io/chime/jobs/8788316002?gh_jid=8788316002"
@@ -384,9 +336,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, USA",
 "pay": null,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [
 "legal",
 "ai"
@@ -400,7 +350,6 @@
 "loc": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
 "pay": 237000.0,
 "terms": [
-"FinTech",
 "MyPay",
 "SpotMe"
 ],
@@ -414,7 +363,6 @@
 "loc": "San Francisco, CA, USA",
 "pay": 142000.0,
 "terms": [
-"FinTech",
 "Minimum 4",
 "StratFin"
 ],
@@ -429,9 +377,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY, USA; San Francisco, CA, USA",
 "pay": 193000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Product Manager, App Experience and Platform",
 "url": "https://boards.greenhouse.io/chime/jobs/8802615002?gh_jid=8802615002"
@@ -441,12 +387,9 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago, IL, USA; San Francisco, CA, USA",
 "pay": 193000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [
 "collections",
-"legal",
 "ai"
 ],
 "title": "Product Manager, Trust and Safety",
@@ -457,9 +400,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, USA",
 "pay": 120500.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Associate, Business Compliance",
 "url": "https://boards.greenhouse.io/chime/jobs/8853166002?gh_jid=8853166002"
@@ -471,7 +412,6 @@
 "pay": 158500.0,
 "terms": [
 "ArgoCD",
-"FinTech",
 "ProdEng"
 ],
 "themes": [],
@@ -483,9 +423,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, USA",
 "pay": 237000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Tech Lead Manager, Machine Learning, Growth and Marketing   ",
 "url": "https://boards.greenhouse.io/chime/jobs/8864214002?gh_jid=8864214002"
@@ -495,9 +433,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, USA",
 "pay": 293000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Director, Product and Brand Communications",
 "url": "https://boards.greenhouse.io/chime/jobs/8866651002?gh_jid=8866651002"
@@ -508,12 +444,10 @@
 "loc": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
 "pay": 146500.0,
 "terms": [
-"FinTech",
 "PagerDuty"
 ],
 "themes": [
-"quality",
-"legal"
+"quality"
 ],
 "title": "Incident Operations Manager",
 "url": "https://boards.greenhouse.io/chime/jobs/8868950002?gh_jid=8868950002"
@@ -523,9 +457,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, USA",
 "pay": 233000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Director of Growth and Acquisition Marketing",
 "url": "https://boards.greenhouse.io/chime/jobs/8869139002?gh_jid=8869139002"
@@ -535,9 +467,7 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago, IL, USA; San Francisco, CA, USA",
 "pay": 150500.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Software Engineer, Trust & Safety",
 "url": "https://boards.greenhouse.io/chime/jobs/8875663002?gh_jid=8875663002"
@@ -547,9 +477,7 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago, IL, USA; San Francisco, CA, USA",
 "pay": 211500.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer, Trust & Safety",
 "url": "https://boards.greenhouse.io/chime/jobs/8875820002?gh_jid=8875820002"
@@ -560,8 +488,7 @@
 "loc": "Chicago, IL, USA; San Francisco, CA, USA",
 "pay": 298000.0,
 "terms": [
-"Ensure",
-"FinTech"
+"Ensure"
 ],
 "themes": [
 "collections"
@@ -574,9 +501,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY, USA",
 "pay": 241000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Director of Communications & Content, Chime Enterprise",
 "url": "https://boards.greenhouse.io/chime/jobs/8879740002?gh_jid=8879740002"
@@ -586,9 +511,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY, USA; San Francisco, CA, USA",
 "pay": 159000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Manager, Corporate Communications",
 "url": "https://boards.greenhouse.io/chime/jobs/8881989002?gh_jid=8881989002"
@@ -598,9 +521,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, USA",
 "pay": 181000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Staff Data Scientist, Marketing Analytics",
 "url": "https://boards.greenhouse.io/chime/jobs/8882465002?gh_jid=8882465002"
@@ -610,9 +531,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, USA",
 "pay": 142000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Associate, Strategic Finance (Growth)",
 "url": "https://boards.greenhouse.io/chime/jobs/8895833002?gh_jid=8895833002"
@@ -622,9 +541,7 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
 "pay": 99000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [
 "quality"
 ],
@@ -636,9 +553,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, USA",
 "pay": 159000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Sr. Brand Manager",
 "url": "https://boards.greenhouse.io/chime/jobs/8922004002?gh_jid=8922004002"
@@ -648,9 +563,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote, USA",
 "pay": 155000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Training Lead",
 "url": "https://boards.greenhouse.io/chime/jobs/8928783002?gh_jid=8928783002"
@@ -660,9 +573,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, USA",
 "pay": 258500.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Director, Strategic Forecasting",
 "url": "https://boards.greenhouse.io/chime/jobs/8929303002?gh_jid=8929303002"
@@ -673,7 +584,6 @@
 "loc": "San Francisco, CA, USA",
 "pay": 211000.0,
 "terms": [
-"FinTech",
 "Reg V"
 ],
 "themes": [],
@@ -685,9 +595,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, USA",
 "pay": 237000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Tech Lead Manager, Human Agent Tooling",
 "url": "https://boards.greenhouse.io/chime/jobs/8932327002?gh_jid=8932327002"
@@ -697,9 +605,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, USA",
 "pay": 146500.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "People Programs Lead, People Operations",
 "url": "https://boards.greenhouse.io/chime/jobs/8933682002?gh_jid=8933682002"
@@ -710,7 +616,6 @@
 "loc": "San Francisco, CA, USA",
 "pay": 168000.0,
 "terms": [
-"FinTech",
 "StratFin"
 ],
 "themes": [],
@@ -722,9 +627,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, USA",
 "pay": 179000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Sr. Product Marketing Manager, Lending",
 "url": "https://boards.greenhouse.io/chime/jobs/8940707002?gh_jid=8940707002"
@@ -734,9 +637,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, USA",
 "pay": 179000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Sr. Growth Product Marketing Manager",
 "url": "https://boards.greenhouse.io/chime/jobs/8943054002?gh_jid=8943054002"
@@ -746,9 +647,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, USA",
 "pay": 170000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Software Engineer, Deposits & Insights",
 "url": "https://boards.greenhouse.io/chime/jobs/8944925002?gh_jid=8944925002"
@@ -759,7 +658,6 @@
 "loc": "San Francisco, CA, USA",
 "pay": 141000.0,
 "terms": [
-"FinTech",
 "Management",
 "Manager"
 ],
@@ -774,9 +672,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY, USA; San Francisco, CA, USA",
 "pay": 246000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Principal Product Designer",
 "url": "https://boards.greenhouse.io/chime/jobs/8950849002?gh_jid=8950849002"
@@ -787,8 +683,7 @@
 "loc": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
 "pay": 215500.0,
 "terms": [
-"Engineer II",
-"FinTech"
+"Engineer II"
 ],
 "themes": [
 "quality"
@@ -801,9 +696,7 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
 "pay": 198500.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Principal Technical Recruiter",
 "url": "https://boards.greenhouse.io/chime/jobs/8952334002?gh_jid=8952334002"
@@ -813,9 +706,7 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
 "pay": 195500.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -828,7 +719,6 @@
 "loc": "New York, NY, USA",
 "pay": 141000.0,
 "terms": [
-"FinTech",
 "Management",
 "Manager"
 ],
@@ -844,7 +734,6 @@
 "loc": "Chicago, IL, USA",
 "pay": 141000.0,
 "terms": [
-"FinTech",
 "Management",
 "Manager"
 ],
@@ -859,9 +748,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, USA",
 "pay": 155000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Lead Technical Recruiter",
 "url": "https://boards.greenhouse.io/chime/jobs/8958885002?gh_jid=8958885002"
@@ -871,9 +758,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY, USA",
 "pay": 155000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Lead Technical Recruiter",
 "url": "https://boards.greenhouse.io/chime/jobs/8958888002?gh_jid=8958888002"
@@ -883,9 +768,7 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago, IL, USA",
 "pay": 155000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Lead Technical Recruiter",
 "url": "https://boards.greenhouse.io/chime/jobs/8958893002?gh_jid=8958893002"
@@ -895,9 +778,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, USA",
 "pay": 164000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Data Solutions Analyst, People Analytics",
 "url": "https://boards.greenhouse.io/chime/jobs/8964829002?gh_jid=8964829002"
@@ -908,12 +789,9 @@
 "loc": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
 "pay": 138000.0,
 "terms": [
-"FinTech",
 "Manager"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "Program Manager, Dispute Experience",
 "url": "https://boards.greenhouse.io/chime/jobs/8967435002?gh_jid=8967435002"
 },
@@ -922,12 +800,8 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
 "pay": 107500.0,
-"terms": [
-"FinTech"
-],
-"themes": [
-"erp"
-],
+"terms": [],
+"themes": [],
 "title": "Technical Implementation Specialist, Systems Engagements Team",
 "url": "https://boards.greenhouse.io/chime/jobs/8967437002?gh_jid=8967437002"
 },
@@ -937,7 +811,6 @@
 "loc": "San Francisco, CA, USA",
 "pay": 206500.0,
 "terms": [
-"FinTech",
 "GoodTime"
 ],
 "themes": [],
@@ -949,9 +822,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, USA",
 "pay": 228000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Principal User Researcher, Member Trust",
 "url": "https://boards.greenhouse.io/chime/jobs/8968641002?gh_jid=8968641002"
@@ -962,7 +833,6 @@
 "loc": "New York, NY, USA",
 "pay": 88000.0,
 "terms": [
-"FinTech",
 "Financial Progress",
 "SalesLoft"
 ],
@@ -975,9 +845,7 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
 "pay": 246500.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Director, Operational & Technology Risk",
 "url": "https://boards.greenhouse.io/chime/jobs/8975326002?gh_jid=8975326002"
@@ -987,9 +855,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote, USA",
 "pay": 202500.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Manager, Learning Programs & Training Delivery",
 "url": "https://boards.greenhouse.io/chime/jobs/8975337002?gh_jid=8975337002"
@@ -1000,7 +866,6 @@
 "loc": "Chicago, IL, USA; San Francisco, CA, USA",
 "pay": 272500.0,
 "terms": [
-"FinTech",
 "PowerCurve"
 ],
 "themes": [
@@ -1014,9 +879,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY, USA; San Francisco, CA, USA",
 "pay": 142000.0,
-"terms": [
-"FinTech"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Capital Markets Associate",
 "url": "https://boards.greenhouse.io/chime/jobs/8985589002?gh_jid=8985589002"

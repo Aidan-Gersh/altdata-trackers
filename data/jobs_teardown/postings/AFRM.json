@@ -261,7 +261,6 @@
 "USA 13"
 ],
 "themes": [
-"capacity",
 "ai"
 ],
 "title": "Staff Software Engineer, Affirm Bank",
@@ -845,9 +844,7 @@
 "loc": "Remote US",
 "pay": 215000.0,
 "terms": [],
-"themes": [
-"pricing"
-],
+"themes": [],
 "title": "Analytics Lead, Full Stack",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/8011130003"
 },
@@ -857,9 +854,7 @@
 "loc": "Remote Canada",
 "pay": 175000.0,
 "terms": [],
-"themes": [
-"pricing"
-],
+"themes": [],
 "title": "Analytics Lead, Full Stack",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/8011132003"
 },
@@ -1077,9 +1072,7 @@
 "loc": "Remote Canada",
 "pay": 183000.0,
 "terms": [],
-"themes": [
-"capacity"
-],
+"themes": [],
 "title": "Senior Software Engineer, Backend (Capacity Modeling)",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/8033589003"
 },
@@ -1140,7 +1133,6 @@
 "SOC 2"
 ],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Senior Security Engineer - Insider Threat",
@@ -1474,7 +1466,6 @@
 ],
 "themes": [
 "quality",
-"legal",
 "ai"
 ],
 "title": "Senior Manager, Security Incident Response",
@@ -1490,7 +1481,6 @@
 ],
 "themes": [
 "quality",
-"legal",
 "ai"
 ],
 "title": "Senior Manager, Security Incident Response",
@@ -2256,9 +2246,7 @@
 "terms": [
 "USA 5"
 ],
-"themes": [
-"legal"
-],
+"themes": [],
 "title": "BSA Compliance Manager - Affirm Bank",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/8219408003"
 },
@@ -2530,9 +2518,7 @@
 "loc": "Remote US",
 "pay": 180000.0,
 "terms": [],
-"themes": [
-"erp"
-],
+"themes": [],
 "title": "Small Business Account Executive II",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/8233602003"
 },

@@ -8,7 +8,6 @@
 "Tier-1"
 ],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Staff Software Engineer",
@@ -21,8 +20,7 @@
 "pay": 276297.5,
 "terms": [],
 "themes": [
-"quality",
-"ai"
+"quality"
 ],
 "title": "Senior Staff Software Engineer - Blockchain Platform",
 "url": "https://www.coinbase.com/careers/positions/7366208?gh_jid=7366208"
@@ -36,9 +34,7 @@
 "BuildKite",
 "Tier-1"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Software Engineer (EAA)",
 "url": "https://www.coinbase.com/careers/positions/7483221?gh_jid=7483221"
 },
@@ -48,9 +44,7 @@
 "loc": "Remote - USA",
 "pay": 152440.0,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Product Marketing Manager, Prime & Markets",
 "url": "https://www.coinbase.com/careers/positions/7572514?gh_jid=7572514"
 },
@@ -66,8 +60,7 @@
 ],
 "themes": [
 "quality",
-"legal",
-"ai"
+"legal"
 ],
 "title": "Senior Compliance Associate",
 "url": "https://www.coinbase.com/careers/positions/7611263?gh_jid=7611263"
@@ -121,8 +114,7 @@
 "ArgoCD"
 ],
 "themes": [
-"restructuring",
-"ai"
+"restructuring"
 ],
 "title": "Senior Software Engineer, Compute Platform",
 "url": "https://www.coinbase.com/careers/positions/7701645?gh_jid=7701645"
@@ -133,9 +125,7 @@
 "loc": "Remote - USA",
 "pay": 185832.5,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Communications Manager, Policy & Public Affairs",
 "url": "https://www.coinbase.com/careers/positions/7746572?gh_jid=7746572"
 },
@@ -145,9 +135,7 @@
 "loc": "Remote - Canada",
 "pay": 170000.0,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": " Corporate Accounting Manager ",
 "url": "https://www.coinbase.com/careers/positions/7822885?gh_jid=7822885"
 },
@@ -181,9 +169,7 @@
 "loc": "Remote - USA",
 "pay": 202482.5,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Software Engineer, Developer Infrastructure",
 "url": "https://www.coinbase.com/careers/positions/7964398?gh_jid=7964398"
 },
@@ -193,9 +179,7 @@
 "loc": "Remote - USA",
 "pay": 237262.5,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Staff Software Engineer, Developer Infrastructure (Test Infrastructure)",
 "url": "https://www.coinbase.com/careers/positions/7964410?gh_jid=7964410"
 },
@@ -205,9 +189,7 @@
 "loc": "Remote - USA",
 "pay": 161967.5,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Business Operations, Senior Associate",
 "url": "https://www.coinbase.com/careers/positions/7980600?gh_jid=7980600"
 },
@@ -217,9 +199,7 @@
 "loc": "Remote - USA",
 "pay": 237262.5,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Staff Software Engineer, Core AI Infrastructure",
 "url": "https://www.coinbase.com/careers/positions/7991691?gh_jid=7991691"
 },
@@ -231,9 +211,7 @@
 "terms": [
 "OpEx"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Strategic Senior Finance Analyst, Consumer",
 "url": "https://www.coinbase.com/careers/positions/7993006?gh_jid=7993006"
 },
@@ -245,10 +223,7 @@
 "terms": [
 "Manager"
 ],
-"themes": [
-"legal",
-"ai"
-],
+"themes": [],
 "title": "Group Technical Program Manager, CX Product Experience",
 "url": "https://www.coinbase.com/careers/positions/8013948?gh_jid=8013948"
 },
@@ -272,9 +247,7 @@
 "loc": "Remote - UAE",
 "pay": null,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Manager, Markets Sales",
 "url": "https://www.coinbase.com/careers/positions/8023815?gh_jid=8023815"
 },
@@ -285,7 +258,6 @@
 "pay": 202482.5,
 "terms": [],
 "themes": [
-"capacity",
 "ai"
 ],
 "title": "Senior Software Engineer, Native Mobile (iOS/Android) ",
@@ -299,10 +271,7 @@
 "terms": [
 "Analyst IV"
 ],
-"themes": [
-"legal",
-"ai"
-],
+"themes": [],
 "title": "Risk & Monitoring Analyst IV",
 "url": "https://www.coinbase.com/careers/positions/8030686?gh_jid=8030686"
 },
@@ -341,9 +310,7 @@
 "terms": [
 "Specialist IV"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Concierge Specialist IV",
 "url": "https://www.coinbase.com/careers/positions/8031308?gh_jid=8031308"
 },
@@ -355,10 +322,7 @@
 "terms": [
 "Analyst IV"
 ],
-"themes": [
-"legal",
-"ai"
-],
+"themes": [],
 "title": "Risk & Monitoring Analyst IV",
 "url": "https://www.coinbase.com/careers/positions/8049976?gh_jid=8049976"
 },
@@ -369,7 +333,6 @@
 "pay": 196285.0,
 "terms": [],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Senior Onchain Investigator",
@@ -396,8 +359,6 @@
 "pay": 142450.0,
 "terms": [],
 "themes": [
-"erp",
-"legal",
 "ai"
 ],
 "title": "Senior Associate, FCM",
@@ -421,10 +382,7 @@
 "loc": "Remote - USA",
 "pay": 174020.0,
 "terms": [],
-"themes": [
-"erp",
-"ai"
-],
+"themes": [],
 "title": "Senior Associate, Business Development",
 "url": "https://www.coinbase.com/careers/positions/8070386?gh_jid=8070386"
 },
@@ -439,8 +397,7 @@
 ],
 "themes": [
 "controls",
-"integration",
-"ai"
+"integration"
 ],
 "title": "Technical Accounting Policy Manager",
 "url": "https://www.coinbase.com/careers/positions/8072054?gh_jid=8072054"
@@ -452,7 +409,6 @@
 "pay": 237262.5,
 "terms": [],
 "themes": [
-"capacity",
 "ai"
 ],
 "title": "Forward Deployed Engineer, Finance [Office of the CTO]",
@@ -464,9 +420,7 @@
 "loc": "Remote - USA",
 "pay": 202482.5,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Software Engineer, Data Engineering Platform",
 "url": "https://www.coinbase.com/careers/positions/8082199?gh_jid=8082199"
 },
@@ -491,9 +445,7 @@
 "terms": [
 "SwiftUI"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Mobile Engineer, (iOS/Android)",
 "url": "https://www.coinbase.com/careers/positions/8088201?gh_jid=8088201"
 },
@@ -531,9 +483,7 @@
 "loc": "Remote - USA",
 "pay": 181022.5,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Corporate Accounting Manager",
 "url": "https://www.coinbase.com/careers/positions/8093264?gh_jid=8093264"
 },
@@ -543,9 +493,7 @@
 "loc": "Remote - USA",
 "pay": 191537.5,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Software Engineer, Core Reliability",
 "url": "https://www.coinbase.com/careers/positions/8097944?gh_jid=8097944"
 },
@@ -558,7 +506,6 @@
 "RegTech"
 ],
 "themes": [
-"capacity",
 "ai"
 ],
 "title": "Embedded Engineer [Office of the CTO]",
@@ -573,7 +520,6 @@
 "MongoDB"
 ],
 "themes": [
-"launch",
 "ai"
 ],
 "title": "Senior Software Engineer, Simple Trade Experience",
@@ -625,7 +571,6 @@
 "pay": 103415.0,
 "terms": [],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Clearing Risk Analyst",
@@ -661,9 +606,7 @@
 "loc": "Remote - USA",
 "pay": 225792.5,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Staff Data Engineer, Market Data",
 "url": "https://www.coinbase.com/careers/positions/8144836?gh_jid=8144836"
 },
@@ -675,10 +618,7 @@
 "terms": [
 "Analyst III"
 ],
-"themes": [
-"legal",
-"ai"
-],
+"themes": [],
 "title": "Risk & Monitoring Analyst III",
 "url": "https://www.coinbase.com/careers/positions/8147696?gh_jid=8147696"
 },
@@ -690,10 +630,7 @@
 "terms": [
 "Analyst III"
 ],
-"themes": [
-"legal",
-"ai"
-],
+"themes": [],
 "title": "Risk & Monitoring Analyst III",
 "url": "https://www.coinbase.com/careers/positions/8147699?gh_jid=8147699"
 },
@@ -721,8 +658,7 @@
 "Skills 10"
 ],
 "themes": [
-"quality",
-"ai"
+"quality"
 ],
 "title": "Regulatory Compliance Manager ",
 "url": "https://www.coinbase.com/careers/positions/8152576?gh_jid=8152576"
@@ -733,9 +669,7 @@
 "loc": "Remote - USA",
 "pay": 237262.5,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Staff Software Engineer (Institutional, FCM)",
 "url": "https://www.coinbase.com/careers/positions/8154342?gh_jid=8154342"
 },
@@ -764,10 +698,7 @@
 "terms": [
 "Specialist II"
 ],
-"themes": [
-"legal",
-"ai"
-],
+"themes": [],
 "title": "Customer Support Specialist II",
 "url": "https://www.coinbase.com/careers/positions/8160097?gh_jid=8160097"
 },
@@ -806,9 +737,7 @@
 "loc": "Remote - India",
 "pay": null,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Software Engineer, Security Platform",
 "url": "https://www.coinbase.com/careers/positions/8165441?gh_jid=8165441"
 },
@@ -832,9 +761,7 @@
 "loc": "Remote - India",
 "pay": null,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Staff Software Engineer, Security Platform",
 "url": "https://www.coinbase.com/careers/positions/8167571?gh_jid=8167571"
 },
@@ -845,8 +772,7 @@
 "pay": 211085.0,
 "terms": [],
 "themes": [
-"quality",
-"ai"
+"quality"
 ],
 "title": "Manager, GRC",
 "url": "https://www.coinbase.com/careers/positions/8167666?gh_jid=8167666"
@@ -876,9 +802,7 @@
 "FinHub",
 "Layer 2"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Associate Product Manager Intern",
 "url": "https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322"
 },
@@ -888,10 +812,7 @@
 "loc": "Remote - USA",
 "pay": 202482.5,
 "terms": [],
-"themes": [
-"legal",
-"ai"
-],
+"themes": [],
 "title": "Senior Software Engineer, Core Infra Systems",
 "url": "https://www.coinbase.com/careers/positions/8172100?gh_jid=8172100"
 },
@@ -1038,9 +959,7 @@
 "loc": "Remote - USA",
 "pay": null,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Software Engineer- Money Movement ",
 "url": "https://www.coinbase.com/careers/positions/8177946?gh_jid=8177946"
 },
@@ -1050,9 +969,7 @@
 "loc": "Remote - USA",
 "pay": 202482.5,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Network Engineer",
 "url": "https://www.coinbase.com/careers/positions/8179311?gh_jid=8179311"
 },
@@ -1062,9 +979,7 @@
 "loc": "Remote - USA",
 "pay": 208125.0,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Market Data Engineer",
 "url": "https://www.coinbase.com/careers/positions/8180833?gh_jid=8180833"
 },
@@ -1106,10 +1021,7 @@
 "Management",
 "Manager"
 ],
-"themes": [
-"legal",
-"ai"
-],
+"themes": [],
 "title": "Senior Technical Program Manager, Base & Wallet",
 "url": "https://www.coinbase.com/careers/positions/8198065?gh_jid=8198065"
 },
@@ -1134,8 +1046,7 @@
 "pay": null,
 "terms": [],
 "themes": [
-"quality",
-"ai"
+"quality"
 ],
 "title": "Money Laundering Reporting Officer, ADGM",
 "url": "https://www.coinbase.com/careers/positions/8207236?gh_jid=8207236"
@@ -1147,7 +1058,6 @@
 "pay": 196285.0,
 "terms": [],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Senior Threat Intelligence Engineer",
@@ -1173,7 +1083,6 @@
 "pay": null,
 "terms": [],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Compliance, International Investigations Associate",
@@ -1189,8 +1098,7 @@
 ],
 "themes": [
 "quality",
-"launch",
-"ai"
+"launch"
 ],
 "title": "Senior Accountant ",
 "url": "https://www.coinbase.com/careers/positions/8224979?gh_jid=8224979"
@@ -1216,9 +1124,7 @@
 "loc": "Remote - Canada",
 "pay": 122100.0,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Compliance, Senior Associate",
 "url": "https://www.coinbase.com/careers/positions/8232451?gh_jid=8232451"
 },
@@ -1228,9 +1134,7 @@
 "loc": "Remote - USA",
 "pay": 237262.5,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Staff Software Engineer, Developer Infrastructure",
 "url": "https://www.coinbase.com/careers/positions/8233500?gh_jid=8233500"
 },
@@ -1240,9 +1144,7 @@
 "loc": "Remote - Luxembourg",
 "pay": null,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Enterprise Risk Management Analyst",
 "url": "https://www.coinbase.com/careers/positions/8233945?gh_jid=8233945"
 },
@@ -1267,9 +1169,7 @@
 "loc": "Remote - USA",
 "pay": 202482.5,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Software Engineer, Core Reliability",
 "url": "https://www.coinbase.com/careers/positions/8237493?gh_jid=8237493"
 },
@@ -1305,9 +1205,7 @@
 "loc": "Remote - USA",
 "pay": 213427.5,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Software Engineer (Institutional, Foundations)",
 "url": "https://www.coinbase.com/careers/positions/8238716?gh_jid=8238716"
 },
@@ -1344,7 +1242,6 @@
 "pay": 237262.5,
 "terms": [],
 "themes": [
-"capacity",
 "ai"
 ],
 "title": "Staff Software Engineer, Native Mobile",
@@ -1357,7 +1254,6 @@
 "pay": 202482.5,
 "terms": [],
 "themes": [
-"capacity",
 "ai"
 ],
 "title": "Senior Software Engineer, Native Mobile",
@@ -1372,7 +1268,6 @@
 "CircleCI"
 ],
 "themes": [
-"capacity",
 "ai"
 ],
 "title": "Senior Software Engineer, Mobile QA",
@@ -1385,7 +1280,6 @@
 "pay": 252262.5,
 "terms": [],
 "themes": [
-"capacity",
 "ai"
 ],
 "title": "Staff Software Engineer, Mobile QA",
@@ -1412,9 +1306,7 @@
 "loc": "Remote - USA",
 "pay": 237262.5,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Staff Software Engineer, Data Platform",
 "url": "https://www.coinbase.com/careers/positions/8243697?gh_jid=8243697"
 },
@@ -1438,9 +1330,7 @@
 "terms": [],
 "themes": [
 "quality",
-"launch",
-"legal",
-"ai"
+"launch"
 ],
 "title": "Broker Dealer Operations, Senior Associate",
 "url": "https://www.coinbase.com/careers/positions/8249920?gh_jid=8249920"
@@ -1451,9 +1341,7 @@
 "loc": "Remote - Argentina",
 "pay": null,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Prime Operations Assistant",
 "url": "https://www.coinbase.com/careers/positions/8250934?gh_jid=8250934"
 },
@@ -1465,9 +1353,7 @@
 "terms": [
 "Manager II"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Product Manager II, Advanced Trading ",
 "url": "https://www.coinbase.com/careers/positions/8258909?gh_jid=8258909"
 },
@@ -1480,9 +1366,7 @@
 "DeFi",
 "Manager"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Staff Technical Program Manager, Consumer ",
 "url": "https://www.coinbase.com/careers/positions/8259801?gh_jid=8259801"
 },
@@ -1494,9 +1378,7 @@
 "terms": [
 "DeFi"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Product Manager II, DeFi Borrow ",
 "url": "https://www.coinbase.com/careers/positions/8259870?gh_jid=8259870"
 },
@@ -1506,9 +1388,7 @@
 "loc": "Remote - USA",
 "pay": 182040.0,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Identity Risk & Scam Analyst ",
 "url": "https://www.coinbase.com/careers/positions/8260052?gh_jid=8260052"
 },
@@ -1530,9 +1410,7 @@
 "loc": "Remote - USA",
 "pay": 274910.0,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Manager, Digital Securities & Market Structure Policy",
 "url": "https://www.coinbase.com/careers/positions/8262841?gh_jid=8262841"
 },
@@ -1542,9 +1420,7 @@
 "loc": "Remote - India",
 "pay": null,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Engineering Manager",
 "url": "https://www.coinbase.com/careers/positions/8265918?gh_jid=8265918"
 },
@@ -1566,9 +1442,7 @@
 "loc": "Remote - USA",
 "pay": 109612.5,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Brand Partnership Associate, Sports",
 "url": "https://www.coinbase.com/careers/positions/8268156?gh_jid=8268156"
 },
@@ -1581,8 +1455,7 @@
 "Forms 10"
 ],
 "themes": [
-"controls",
-"ai"
+"controls"
 ],
 "title": "Manager, SEC Reporting",
 "url": "https://www.coinbase.com/careers/positions/8269049?gh_jid=8269049"
@@ -1610,8 +1483,7 @@
 "EEO-1"
 ],
 "themes": [
-"legal",
-"ai"
+"legal"
 ],
 "title": "Counsel, Employment",
 "url": "https://www.coinbase.com/careers/positions/8275465?gh_jid=8275465"
@@ -1622,9 +1494,7 @@
 "loc": "Remote - USA",
 "pay": 196285.0,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Product Designer, Platform",
 "url": "https://www.coinbase.com/careers/positions/8280149?gh_jid=8280149"
 },
@@ -1635,8 +1505,7 @@
 "pay": 147260.0,
 "terms": [],
 "themes": [
-"quality",
-"ai"
+"quality"
 ],
 "title": "Analyst, Privacy (Privacy Assessments)",
 "url": "https://www.coinbase.com/careers/positions/8281622?gh_jid=8281622"
@@ -1652,9 +1521,7 @@
 "Experience 8",
 "MongoDB"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Staff Software Engineer, Infrastructure (Datastores)",
 "url": "https://www.coinbase.com/careers/positions/8286487?gh_jid=8286487"
 },
@@ -1665,7 +1532,6 @@
 "pay": null,
 "terms": [],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Complaints Analyst III",
@@ -1678,7 +1544,6 @@
 "pay": null,
 "terms": [],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Senior Complaints Analyst",
@@ -1706,9 +1571,7 @@
 "loc": "Remote - USA",
 "pay": 196285.0,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Product Designer, Developer Foundations",
 "url": "https://www.coinbase.com/careers/positions/8301285?gh_jid=8301285"
 },
@@ -1718,9 +1581,7 @@
 "loc": "Remote - USA",
 "pay": 202482.5,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Software Engineer",
 "url": "https://www.coinbase.com/careers/positions/8304034?gh_jid=8304034"
 },
@@ -1730,9 +1591,7 @@
 "loc": "Remote - USA",
 "pay": 276297.5,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Institutional Sales Manager, Hedge Funds",
 "url": "https://www.coinbase.com/careers/positions/8311332?gh_jid=8311332"
 },
@@ -1756,9 +1615,7 @@
 "terms": [
 "DeFi"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Product Manager II, Wallets and DeFi ",
 "url": "https://www.coinbase.com/careers/positions/8311341?gh_jid=8311341"
 },
@@ -1769,8 +1626,7 @@
 "pay": 250582.5,
 "terms": [],
 "themes": [
-"quality",
-"ai"
+"quality"
 ],
 "title": "Senior Staff, Compliance Technology",
 "url": "https://www.coinbase.com/careers/positions/8314298?gh_jid=8314298"
@@ -1782,7 +1638,6 @@
 "pay": 237262.5,
 "terms": [],
 "themes": [
-"capacity",
 "ai"
 ],
 "title": "Staff Software Engineer, Native Mobile (iOS/Android)",
@@ -1794,9 +1649,7 @@
 "loc": "Remote - USA",
 "pay": 222495.0,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Staff Design Researcher",
 "url": "https://www.coinbase.com/careers/positions/8318555?gh_jid=8318555"
 },
@@ -1887,9 +1740,7 @@
 "loc": "Manila, Philippines",
 "pay": null,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Customer Support Specialist ll",
 "url": "https://www.coinbase.com/careers/positions/8337029?gh_jid=8337029"
 },
@@ -1902,9 +1753,7 @@
 "FinTech",
 "Specialst II"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Customer Support Specialist ll",
 "url": "https://www.coinbase.com/careers/positions/8337209?gh_jid=8337209"
 },
@@ -1928,9 +1777,7 @@
 "terms": [
 "Big 4"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Manager, Tax Information Reporting and Withholding Advisory",
 "url": "https://www.coinbase.com/careers/positions/8338076?gh_jid=8338076"
 },
@@ -2007,9 +1854,7 @@
 "terms": [
 "Specialist II"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Inbound Specialist II, Premium & Wealth",
 "url": "https://www.coinbase.com/careers/positions/8348533?gh_jid=8348533"
 },
@@ -2020,7 +1865,6 @@
 "pay": 191100.0,
 "terms": [],
 "themes": [
-"capacity",
 "ai"
 ],
 "title": "Senior Software Engineer, Native Mobile - International",
@@ -2046,9 +1890,7 @@
 "terms": [
 "Experience 5"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Product Marketing Manager - EMEA",
 "url": "https://www.coinbase.com/careers/positions/8350767?gh_jid=8350767"
 },
@@ -2084,9 +1926,7 @@
 "terms": [
 "Experience 5"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Payments Infrastructure Product Manager",
 "url": "https://www.coinbase.com/careers/positions/8356838?gh_jid=8356838"
 },
@@ -2099,9 +1939,7 @@
 "DeFi",
 "LatAm"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Product Manager II, Payment Experiences",
 "url": "https://www.coinbase.com/careers/positions/8356842?gh_jid=8356842"
 },
@@ -2173,9 +2011,7 @@
 "terms": [
 "Analyst II"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Analyst II, Treasury Operations",
 "url": "https://www.coinbase.com/careers/positions/8360494?gh_jid=8360494"
 },
@@ -2185,9 +2021,7 @@
 "loc": "Remote - USA",
 "pay": 281190.0,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Director, Credit Risk",
 "url": "https://www.coinbase.com/careers/positions/8360760?gh_jid=8360760"
 },
@@ -2226,9 +2060,7 @@
 "loc": "Remote - USA",
 "pay": 202482.5,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Software Engineer, TRUST Network",
 "url": "https://www.coinbase.com/careers/positions/8368463?gh_jid=8368463"
 },
@@ -2238,9 +2070,7 @@
 "loc": "Remote - USA",
 "pay": 237012.5,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Staff Software Engineer, TRUST Network ",
 "url": "https://www.coinbase.com/careers/positions/8368472?gh_jid=8368472"
 },
@@ -2250,9 +2080,7 @@
 "loc": "Remote - USA",
 "pay": 237262.5,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Product Manager, Simple Trading",
 "url": "https://www.coinbase.com/careers/positions/8374607?gh_jid=8374607"
 },
@@ -2263,9 +2091,7 @@
 "pay": null,
 "terms": [],
 "themes": [
-"launch",
-"legal",
-"ai"
+"launch"
 ],
 "title": "Senior SAM Analyst",
 "url": "https://www.coinbase.com/careers/positions/8375692?gh_jid=8375692"
@@ -2277,9 +2103,7 @@
 "pay": null,
 "terms": [],
 "themes": [
-"launch",
-"legal",
-"ai"
+"launch"
 ],
 "title": "Senior SAM Analyst",
 "url": "https://www.coinbase.com/careers/positions/8375696?gh_jid=8375696"
@@ -2304,7 +2128,6 @@
 "pay": null,
 "terms": [],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Compliance, International Investigations Associate",
@@ -2317,7 +2140,6 @@
 "pay": null,
 "terms": [],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Compliance, International Investigations Associate",
@@ -2343,9 +2165,7 @@
 "loc": "Remote - USA",
 "pay": 152440.0,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Communications Generalist",
 "url": "https://www.coinbase.com/careers/positions/8386363?gh_jid=8386363"
 },
@@ -2356,7 +2176,6 @@
 "pay": 108132.5,
 "terms": [],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Compliance Investigations Associate",
@@ -2385,8 +2204,7 @@
 "SOC 1"
 ],
 "themes": [
-"quality",
-"ai"
+"quality"
 ],
 "title": "Associate Manager, SOX and Internal Controls",
 "url": "https://www.coinbase.com/careers/positions/8394348?gh_jid=8394348"
@@ -2454,9 +2272,7 @@
 "loc": "Remote - USA",
 "pay": 165852.5,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Software Engineer (Prime Spot)",
 "url": "https://www.coinbase.com/careers/positions/8401028?gh_jid=8401028"
 },
@@ -2508,9 +2324,7 @@
 "loc": "Remote - USA",
 "pay": 196285.0,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Product Designer, Prediction Markets",
 "url": "https://www.coinbase.com/careers/positions/8407169?gh_jid=8407169"
 },
@@ -2520,9 +2334,7 @@
 "loc": "Remote - USA",
 "pay": 202482.5,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": " Senior Software Engineer (Institutional, Financing)",
 "url": "https://www.coinbase.com/careers/positions/8414791?gh_jid=8414791"
 },
@@ -2534,9 +2346,7 @@
 "terms": [
 "Analyst III"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Risk & Monitoring Analyst III",
 "url": "https://www.coinbase.com/careers/positions/8415594?gh_jid=8415594"
 },
@@ -2565,8 +2375,7 @@
 "Form 31"
 ],
 "themes": [
-"quality",
-"ai"
+"quality"
 ],
 "title": "Head of Finance, Canada",
 "url": "https://www.coinbase.com/careers/positions/8415764?gh_jid=8415764"
@@ -2595,8 +2404,7 @@
 "terms": [],
 "themes": [
 "quality",
-"legal",
-"ai"
+"legal"
 ],
 "title": "Senior Compliance Asssociate",
 "url": "https://www.coinbase.com/careers/positions/8417743?gh_jid=8417743"
@@ -2609,9 +2417,7 @@
 "terms": [
 "Analyst III"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Risk & Monitoring Analyst III",
 "url": "https://www.coinbase.com/careers/positions/8418037?gh_jid=8418037"
 },
@@ -2621,9 +2427,7 @@
 "loc": "Remote - USA",
 "pay": null,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Software Engineer",
 "url": "https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792"
 },
@@ -2633,10 +2437,7 @@
 "loc": "Remote - USA",
 "pay": 276297.5,
 "terms": [],
-"themes": [
-"legal",
-"ai"
-],
+"themes": [],
 "title": "Sr. Manager, Platform and Detection Engineering",
 "url": "https://www.coinbase.com/careers/positions/8431808?gh_jid=8431808"
 },
@@ -2648,9 +2449,7 @@
 "terms": [
 "Tier-0"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Staff Software Engineer, Security Platform",
 "url": "https://www.coinbase.com/careers/positions/8431811?gh_jid=8431811"
 },
@@ -2674,9 +2473,7 @@
 "loc": "Remote - USA",
 "pay": 134647.5,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Legal Operations Associate",
 "url": "https://www.coinbase.com/careers/positions/8432019?gh_jid=8432019"
 },
@@ -2724,9 +2521,7 @@
 "loc": "Remote - India",
 "pay": null,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Product Manager - International",
 "url": "https://www.coinbase.com/careers/positions/8437953?gh_jid=8437953"
 },
@@ -2737,7 +2532,6 @@
 "pay": 157250.0,
 "terms": [],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Cyber Defense & Response Engineer",
@@ -2750,9 +2544,7 @@
 "pay": 211085.0,
 "terms": [],
 "themes": [
-"quality",
-"legal",
-"ai"
+"quality"
 ],
 "title": "Lead Analyst, Insider Threat",
 "url": "https://www.coinbase.com/careers/positions/8439393?gh_jid=8439393"
@@ -2777,9 +2569,7 @@
 "terms": [
 "MongoDB"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Software Engineer",
 "url": "https://www.coinbase.com/careers/positions/8443257?gh_jid=8443257"
 },
@@ -2805,9 +2595,7 @@
 "loc": "Remote - USA",
 "pay": 127742.5,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Data Analytics Engineer",
 "url": "https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396"
 },
@@ -2818,7 +2606,6 @@
 "pay": 244847.5,
 "terms": [],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Senior Counsel, Privacy ",
@@ -2832,9 +2619,7 @@
 "terms": [
 "Experience 8"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Staff Blockchain Security Engineer",
 "url": "https://www.coinbase.com/careers/positions/8448640?gh_jid=8448640"
 },
@@ -2846,9 +2631,7 @@
 "terms": [
 "Series 7"
 ],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Compliance Officer \u2013 Equities Broker-Dealer",
 "url": "https://www.coinbase.com/careers/positions/8460670?gh_jid=8460670"
 },
@@ -2859,8 +2642,7 @@
 "pay": null,
 "terms": [],
 "themes": [
-"quality",
-"ai"
+"quality"
 ],
 "title": "Compliance Senior Associate",
 "url": "https://www.coinbase.com/careers/positions/8460673?gh_jid=8460673"
@@ -2874,8 +2656,7 @@
 "FinCEN"
 ],
 "themes": [
-"quality",
-"ai"
+"quality"
 ],
 "title": "Manager, Global Screening Strategy & Optimization",
 "url": "https://www.coinbase.com/careers/positions/8460723?gh_jid=8460723"
@@ -2901,9 +2682,7 @@
 "loc": "Remote - USA",
 "pay": 219132.5,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Head of First Line Risk",
 "url": "https://www.coinbase.com/careers/positions/8461003?gh_jid=8461003"
 },
@@ -2914,8 +2693,7 @@
 "pay": 147260.0,
 "terms": [],
 "themes": [
-"quality",
-"ai"
+"quality"
 ],
 "title": "Technology Controls Analyst",
 "url": "https://www.coinbase.com/careers/positions/8464288?gh_jid=8464288"
@@ -2938,9 +2716,7 @@
 "loc": "Remote - Singapore",
 "pay": 191100.0,
 "terms": [],
-"themes": [
-"ai"
-],
+"themes": [],
 "title": "Senior Software Engineer, Consumer - Onboarding",
 "url": "https://www.coinbase.com/careers/positions/8475722?gh_jid=8475722"
 },
@@ -2954,9 +2730,7 @@
 "Manager"
 ],
 "themes": [
-"launch",
-"legal",
-"ai"
+"launch"
 ],
 "title": "Senior Technical Program Manager, Onboarding, Growth & Yield",
 "url": "https://www.coinbase.com/careers/positions/8477646?gh_jid=8477646"
@@ -2967,10 +2741,7 @@
 "loc": "Remote - USA",
 "pay": 103415.0,
 "terms": [],
-"themes": [
-"erp",
-"ai"
-],
+"themes": [],
 "title": "Specialist, Custody Product Operations",
 "url": "https://www.coinbase.com/careers/positions/8477722?gh_jid=8477722"
 },
@@ -2984,9 +2755,7 @@
 "Manager"
 ],
 "themes": [
-"launch",
-"legal",
-"ai"
+"launch"
 ],
 "title": "Senior Technical Program Manager, CDP & Coinbase for Agents",
 "url": "https://www.coinbase.com/careers/positions/8480111?gh_jid=8480111"
@@ -3000,10 +2769,7 @@
 "Management",
 "Manager"
 ],
-"themes": [
-"legal",
-"ai"
-],
+"themes": [],
 "title": "Staff Technical Program Manager",
 "url": "https://www.coinbase.com/careers/positions/8497265?gh_jid=8497265"
 }

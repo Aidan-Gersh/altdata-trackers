@@ -4,9 +4,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote, USA ; Remote, Canada",
 "pay": 243750.0,
-"terms": [
-"September 30"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -20,12 +18,9 @@
 "pay": 205750.0,
 "terms": [
 "Designer II",
-"September 30",
 "Tier 3"
 ],
-"themes": [
-"pricing"
-],
+"themes": [],
 "title": "Senior Product Designer II, Revenue Experimentation",
 "url": "https://job-boards.greenhouse.io/life360/jobs/8790900002"
 },
@@ -35,8 +30,6 @@
 "loc": "Remote, USA",
 "pay": 265250.0,
 "terms": [
-"Mental",
-"September 30",
 "Tier 3"
 ],
 "themes": [],
@@ -49,9 +42,7 @@
 "loc": "Remote, USA",
 "pay": 188250.0,
 "terms": [
-"Mental",
 "Roughly 3",
-"September 30",
 "Tier 3"
 ],
 "themes": [
@@ -67,7 +58,6 @@
 "pay": 249000.0,
 "terms": [
 "Mental",
-"September 30",
 "Tier 3",
 "WebAuthn"
 ],
@@ -84,8 +74,7 @@
 "pay": 186500.0,
 "terms": [
 "PyMC",
-"Qualifications 8",
-"September 30"
+"Qualifications 8"
 ],
 "themes": [
 "ai"
@@ -99,8 +88,6 @@
 "loc": "Remote, USA",
 "pay": 140000.0,
 "terms": [
-"Mental",
-"September 30",
 "Tier 3"
 ],
 "themes": [],
@@ -115,7 +102,6 @@
 "terms": [
 "Mental",
 "Qualifications 5",
-"September 30",
 "Tier 3"
 ],
 "themes": [],
@@ -137,12 +123,10 @@
 "LevelPlay",
 "MetricKit",
 "OpenRTB",
-"September 30",
 "SwiftUI",
 "Tier 3"
 ],
 "themes": [
-"pricing",
 "ai"
 ],
 "title": "Senior Software Engineer II, Mobile - On App Ads (AI Native)",
@@ -153,10 +137,7 @@
 "first_seen": "2026-12-17",
 "loc": "Fremont, California",
 "pay": 125000.0,
-"terms": [
-"Mental",
-"September 30"
-],
+"terms": [],
 "themes": [],
 "title": "Hardware Test Technician - Lab Manager",
 "url": "https://job-boards.greenhouse.io/life360/jobs/8929542002"
@@ -168,7 +149,6 @@
 "pay": 182000.0,
 "terms": [
 "PySpark",
-"September 30",
 "Tier 3"
 ],
 "themes": [
@@ -183,9 +163,7 @@
 "loc": "Remote, USA",
 "pay": 261750.0,
 "terms": [
-"Mental",
 "SOC 2",
-"September 30",
 "Tier 3"
 ],
 "themes": [
@@ -200,13 +178,10 @@
 "loc": "Remote, USA",
 "pay": 323000.0,
 "terms": [
-"Mental",
 "OpenAPI",
-"September 30",
 "Tier 3"
 ],
 "themes": [
-"legal",
 "ai"
 ],
 "title": "Principal Agentic Engineer, AI Ecosystem",
@@ -219,12 +194,9 @@
 "pay": 204250.0,
 "terms": [
 "Qualifications 8",
-"September 30",
 "Tier 3"
 ],
-"themes": [
-"pricing"
-],
+"themes": [],
 "title": "Staff Decision Scientist, Direct Revenue (AI Native)",
 "url": "https://job-boards.greenhouse.io/life360/jobs/8936997002"
 },
@@ -234,8 +206,7 @@
 "loc": "Remote, USA",
 "pay": null,
 "terms": [
-"Like 30",
-"September 30"
+"Like 30"
 ],
 "themes": [],
 "title": "VP, Product, Growth Experimentation",
@@ -248,7 +219,6 @@
 "pay": 157000.0,
 "terms": [
 "Mental",
-"September 30",
 "Tier 3",
 "Top 25"
 ],
@@ -266,7 +236,6 @@
 "Engineer II",
 "FreeRTOS",
 "Senior II",
-"September 30",
 "Tier 3"
 ],
 "themes": [],
@@ -278,13 +247,8 @@
 "first_seen": "2026-12-17",
 "loc": "Fremont, CA",
 "pay": 166500.0,
-"terms": [
-"Mental",
-"September 30"
-],
-"themes": [
-"legal"
-],
+"terms": [],
+"themes": [],
 "title": "Senior Device Reliability Engineer (AI Native)",
 "url": "https://job-boards.greenhouse.io/life360/jobs/8949348002"
 },
@@ -297,8 +261,6 @@
 "AutoGen",
 "CrewAI",
 "LangGraph",
-"Mental",
-"September 30",
 "Tier 3",
 "Top 10"
 ],
@@ -315,7 +277,6 @@
 "pay": 238000.0,
 "terms": [
 "AppsFlyer",
-"Mental",
 "Tier 3",
 "TikTok"
 ],
@@ -333,7 +294,6 @@
 "terms": [
 "MarTech",
 "Operations 12",
-"September 30",
 "Tier 3"
 ],
 "themes": [
@@ -348,8 +308,6 @@
 "loc": "Remote, USA",
 "pay": 134250.0,
 "terms": [
-"Mental",
-"September 30",
 "Tier 3"
 ],
 "themes": [
@@ -366,7 +324,6 @@
 "terms": [
 "DataDog",
 "OpenTelemetry",
-"September 30",
 "Tier 3"
 ],
 "themes": [
@@ -380,9 +337,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote, USA",
 "pay": null,
-"terms": [
-"September 30"
-],
+"terms": [],
 "themes": [],
 "title": "Sr. People Workflows Engineer (Contractor)",
 "url": "https://job-boards.greenhouse.io/life360/jobs/8969803002"
@@ -393,8 +348,6 @@
 "loc": "Remote, USA",
 "pay": 233750.0,
 "terms": [
-"Mental",
-"September 30",
 "Tier 3"
 ],
 "themes": [
@@ -414,12 +367,10 @@
 "Engineer II",
 "GrowthBook",
 "LaunchDarkly",
-"September 30",
 "StoreKit",
 "ViewModel"
 ],
 "themes": [
-"pricing",
 "ai"
 ],
 "title": "Senior Software Engineer II, Mobile - Revenue Experiences (AI Native)",
@@ -431,7 +382,6 @@
 "loc": "Remote, USA; Remote, Canada",
 "pay": 206250.0,
 "terms": [
-"September 30",
 "Tier 3"
 ],
 "themes": [],
@@ -447,7 +397,6 @@
 "ArgoCD",
 "ElastiCache",
 "Engineer II",
-"September 30",
 "Tier 3"
 ],
 "themes": [
@@ -465,7 +414,6 @@
 "terms": [
 "Management",
 "Manager",
-"September 30",
 "Standards",
 "Tier 3"
 ],
@@ -481,11 +429,9 @@
 "loc": "Remote, USA; Remote, Canada",
 "pay": 140000.0,
 "terms": [
-"September 30",
 "Tier 3"
 ],
 "themes": [
-"capacity",
 "expansion"
 ],
 "title": "Retail Channel Marketing Manager, Pets",
@@ -497,8 +443,6 @@
 "loc": "Remote, USA",
 "pay": 165500.0,
 "terms": [
-"Mental",
-"September 30",
 "Tier 3"
 ],
 "themes": [],
@@ -510,9 +454,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote, USA",
 "pay": null,
-"terms": [
-"Mental"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -527,12 +469,9 @@
 "terms": [
 "CloudFormation",
 "MySql",
-"September 30",
 "Tier 3"
 ],
-"themes": [
-"pricing"
-],
+"themes": [],
 "title": "Staff Software Engineer, Cloud, Direct Revenue (AI Native)",
 "url": "https://job-boards.greenhouse.io/life360/jobs/8986971002"
 },
@@ -541,12 +480,8 @@
 "first_seen": "2026-12-17",
 "loc": "Remote, USA",
 "pay": null,
-"terms": [
-"Mental",
-"September 30"
-],
+"terms": [],
 "themes": [
-"pricing",
 "ai"
 ],
 "title": "Senior Director, Product, Ads",
@@ -558,8 +493,7 @@
 "loc": "Remote, USA",
 "pay": null,
 "terms": [
-"Mental",
-"September 30"
+"Mental"
 ],
 "themes": [],
 "title": "VP, Ad Sales",
@@ -570,9 +504,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote, UK",
 "pay": null,
-"terms": [
-"September 30"
-],
+"terms": [],
 "themes": [],
 "title": "Director, Integrated Marketing - Germany",
 "url": "https://job-boards.greenhouse.io/life360/jobs/8987670002"
@@ -584,7 +516,6 @@
 "pay": 189250.0,
 "terms": [
 "AdTech",
-"September 30",
 "Tier 3"
 ],
 "themes": [
@@ -600,7 +531,6 @@
 "pay": 95000.0,
 "terms": [
 "Mental",
-"September 30",
 "Tier 3"
 ],
 "themes": [],
