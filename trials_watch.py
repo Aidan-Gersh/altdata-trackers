@@ -296,6 +296,9 @@ def stop_reason(text):
     t = clean(text)
     if not t:
         return "no reason given"
+    # "no safety concerns" / "not related to efficacy" must not count as safety / efficacy
+    t = re.sub(r"\b(?:no|not|without|unrelated to|not related to|not due to|not based on)\s+(?:any\s+)?"
+               r"(?:\w+\s+){0,2}?(?:safety|efficacy)\b[^.;,]*", " ", t, flags=re.I)
     for label, pat in STOP_REASONS:
         if re.search(pat, t, re.I):
             return label

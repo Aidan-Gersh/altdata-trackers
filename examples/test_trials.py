@@ -59,7 +59,8 @@ stop = T.fields(study(status="TERMINATED", why="Futility at the planned interim 
 fl = T.diff(old, stop, cfg)
 check("termination + futility reason", fl and fl[0][1] == "Terminated" and "efficacy/futility" in fl[0][3])
 check("stop reasons", T.stop_reason("Company decided to stop funding the program") == "funding"
-      and T.stop_reason("slow enrollment") == "slow enrollment" and T.stop_reason("") == "no reason given")
+      and T.stop_reason("slow enrollment") == "slow enrollment" and T.stop_reason("") == "no reason given"
+      and T.stop_reason("Business decision; no safety concerns.") == "business/strategy")
 
 short = T.fields(study(status="ACTIVE_NOT_RECRUITING", enroll=150, etype="ACTUAL"))
 check("closed short of target", "Recruitment closed short of target" in [f[1] for f in T.diff(old, short, cfg)])
