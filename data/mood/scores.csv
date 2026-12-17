@@ -1,0 +1,23 @@
+ticker,company,source,posts_4w,posts_per_wk_4w,posts_per_wk_before,stress_4w,stress_before,tone_4w,tone_before,baseline_weeks,peer_of,stress_last_year,stress_change,tone_change,volume_change_pct,top_topic
+SBUX,Starbucks,"r/starbucksbaristas, r/starbucks",1965,491.2,535.5,15.5,13.2,0.101,0.151,17,,,2.3,-0.05,-8.0,union +1.1 pts
+BROS,Dutch Bros,r/dutchbros,281,70.2,71.7,4.3,4.2,0.339,0.312,20,SBUX,,0.1,0.027,-2.0,management +0.6 pts
+ABNB,Airbnb (hosts = its supply side),"r/AirBnBHosts, r/airbnb_hosts",827,206.8,250.8,8.0,6.3,0.189,0.181,26,,,1.7,0.008,-18.0,quitting +1.8 pts
+AMZN,Amazon (warehouses + drivers),"r/AmazonFC, r/AmazonDSPDrivers, r/AmazonFlexDrivers",2910,727.5,442.3,9.9,8.3,0.042,0.054,24,,,1.6,-0.012,64.0,pay +0.6 pts
+WMT,Walmart,r/walmart,367,91.8,346.1,11.7,11.3,0.067,0.024,6,,,0.4,0.043,-73.0,hours_cut +1.5 pts
+TGT,Target,r/Target,362,90.5,556.3,15.5,10.4,-0.031,0.04,2,,,5.1,-0.071,-84.0,quality +2.3 pts
+COST,Costco,r/Costco,92,23.0,291.6,3.3,1.8,0.233,0.17,9,,,1.5,0.063,-92.0,quality +1.3 pts
+CMG,Chipotle,r/Chipotle,998,249.5,165.0,7.1,8.1,0.173,0.159,8,,,-1.0,0.014,51.0,pay +0.6 pts
+MCD,McDonald's,r/McLounge,62,15.5,19.3,9.7,15.5,-0.01,0.059,17,,,-5.8,-0.069,-20.0,
+DG,Dollar General,r/DollarGeneral,54,13.5,28.9,3.7,12.5,0.01,0.036,26,,,-8.8,-0.026,-53.0,
+DLTR,Dollar Tree / Family Dollar,"r/DollarTree, r/familydollar",266,66.5,79.9,11.7,15.9,0.154,0.048,11,,,-4.2,0.106,-17.0,quitting +0.1 pts
+KR,Kroger,r/kroger,99,24.8,137.3,15.2,18.9,-0.005,0.001,22,,,-3.7,-0.006,-82.0,layoffs +3.9 pts
+CVS,CVS,r/CVS,739,184.8,99.9,11.4,11.3,0.039,0.076,12,,,0.1,-0.037,85.0,quitting +0.7 pts
+HD,Home Depot,r/HomeDepot,533,133.2,166.5,8.4,12.3,0.135,0.108,13,,,-3.9,0.027,-20.0,quality +0.2 pts
+LOW,Lowe's,r/Lowes,497,124.2,100.0,13.5,8.0,0.084,0.133,1,HD,,5.5,-0.049,24.0,quitting +4.0 pts
+ULTA,Ulta Beauty,r/Ulta,817,204.2,155.5,5.0,3.7,0.402,0.426,4,,,1.3,-0.024,31.0,quality +1.8 pts
+UPS,UPS,r/UPS,827,206.8,199.2,3.6,2.5,-0.07,-0.043,4,,,1.1,-0.027,4.0,quality +0.9 pts
+FDX,FedEx,r/FedEx,593,148.2,,2.7,,-0.047,,0,UPS,,,,,
+TJX,"TJX (TJ Maxx, Marshalls)",r/TjMaxx,96,24.0,,12.5,,0.096,,0,,,,,,
+UBER,Uber (drivers),r/uberdrivers,151,37.8,,6.6,,0.045,,0,,,,,,
+LYFT,Lyft (drivers),r/lyftdrivers,472,118.0,183.8,8.5,6.2,0.112,0.059,1,UBER,,2.3,0.053,-36.0,pay +2.4 pts
+CART,Instacart (shoppers),r/InstacartShoppers,454,113.5,,5.1,,0.091,,0,,,,,,
