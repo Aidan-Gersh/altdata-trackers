@@ -29,10 +29,10 @@ check("layoffs" in mw.tag_post("Layoffs announced at our FC", groups), "stress w
 check(mw.tag_post("I love my store manager", groups) == [], "no false hit on a happy post")
 check("union" not in mw.tag_post("reunion party this weekend", groups), "word-start match: 'reunion' is not 'union'")
 
-r, rec, ceo, note = mw.parse_rating_page('<script>{"ratingValue": "3.4"}</script> 72% Recommend to a friend 81% Approve of CEO')
+r, rec, ceo, note = mw.parse_rating_page('<script>{"@type": "EmployerAggregateRating", "ratingValue": "3.4"}</script> 72% Recommend to a friend 81% Approve of CEO')
 check((r, rec, ceo) == (3.4, 72, 81), "rating page: JSON rating, recommend, CEO approval")
 check(mw.parse_rating_page("<title>Help Us Protect Glassdoor</title>")[0] is None, "bot-check page is skipped")
-check(mw.parse_rating_page("<div>3.6 out of 5 stars</div>")[0] == 3.6, "Indeed style '3.6 out of 5'")
+check(mw.parse_rating_page('{"reviewRating": {"ratingValue": 5}}')[0] is None, "a single review's 5 stars is not the company rating")
 check(mw.page_ok("glassdoor", "glassdoor.com/Overview/Working-at-On", "https://www.glassdoor.com/Overview/Working-at-On-EI_IE1234.11,13.htm"),
       "Glassdoor page match")
 check(not mw.page_ok("glassdoor", "glassdoor.com/Overview/Working-at-On", "https://www.glassdoor.com/Overview/Working-at-Oneida-EI_IE99.11,17.htm"),

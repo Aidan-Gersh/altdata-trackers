@@ -206,7 +206,7 @@ def pull_reddit(cfg, groups, log):
     cap = int(ac.get("max_posts_per_sub_per_run", 6000))
     target_start = TODAY - pd.Timedelta(weeks=int(ac.get("backfill_weeks", 52)))
     first = TODAY - pd.Timedelta(weeks=int(ac.get("first_pull_weeks", 12)))
-    state = read("arctic_state.csv", dtype=str)
+    state = read("arctic_state.csv", dtype=str, keep_default_na=False)   # blanks stay "" (not NaN)
     st = {r["sub"]: r for _, r in state.iterrows()} if len(state) else {}
     subs = [(c["ticker"], s) for c in cfg["companies"] for s in (c.get("reddit") or [])]
     new_state, examples = [], []
@@ -282,7 +282,7 @@ def pull_reddit(cfg, groups, log):
         new_state.append(row)
         upsert("arctic_state.csv", pd.DataFrame([row]), ["sub"])   # saved after every subreddit
     # second pass: older history for every subreddit, newest-first, with whatever budget is left
-    cur = read("arctic_state.csv", dtype=str)
+    cur = read("arctic_state.csv", dtype=str, keep_default_na=False)
     cur = {r["sub"]: r for _, r in cur.iterrows()} if len(cur) else {}
     for t, sub in later:
         if budget.left <= 20 or time.time() > budget.deadline:
@@ -325,7 +325,7 @@ def pull_mentions(cfg, groups, budget, log):
         m = c.get("mentions") or {}
         for sub in m.get("subs") or []:
             terms.setdefault(sub, []).append((c["ticker"], [w.lower() for w in m.get("terms") or []]))
-    state = read("mentions_state.csv", dtype=str)
+    state = read("mentions_state.csv", dtype=str, keep_default_na=False)
     st = dict(zip(state.get("sub", []), state.get("newest_day", [])))
     rows, ex, new_state, notes = [], [], [], []
     for sub, wanted in terms.items():
@@ -374,11 +374,13 @@ def pull_mentions(cfg, groups, budget, log):
 
 
 # ----------------------------------------------------------------------------- 3. ratings via the Wayback Machine
+# Only the COMPANY-WIDE rating counts. Individual reviews on the same page carry their own
+# "ratingValue" (often 1 or 5), so a bare "ratingValue" is never trusted.
 RATING_PATTERNS = [
-    r'"ratingValue"\s*:\s*"?(\d(?:\.\d+)?)',
-    r'"overallRating"\s*:\s*"?(\d(?:\.\d+)?)',
-    r"(\d\.\d)\s*(?:out of 5|★)",
-    r"[Rr]ated\s+(\d\.\d)",
+    r'"@type"\s*:\s*"(?:Employer)?AggregateRating"[^}]{0,300}?"ratingValue"\s*:\s*"?(\d(?:\.\d+)?)',
+    r'"aggregateRating"\s*:\s*\{[^}]{0,300}?"ratingValue"\s*:\s*"?(\d(?:\.\d+)?)',
+    r'"ratingValue"\s*:\s*"?(\d(?:\.\d+)?)"?[^}]{0,200}?"@type"\s*:\s*"(?:Employer)?AggregateRating"',
+    r'"overallRating"\s*:\s*"?(\d\.\d+)',
 ]
 BLOCKED = ("Help Us Protect Glassdoor", "Just a moment", "hCaptcha", "Security Check", "Access Denied", "verify you are a human")
 
@@ -566,9 +568,12 @@ def company_scores(cfg):
         if g.empty:
             continue
         cur, base = g[g["day"] > cur_from], g[(g["day"] > base_from) & (g["day"] <= cur_from)]
-        if cur.empty:
+        # need nearly every day of the last 4 weeks; history arrives over several runs
+        if cur["day"].nunique() < rw * 7 - 3:
             continue
-        base_weeks = max((base["day"].max() - base["day"].min()).days / 7, 0) if len(base) else 0
+        base_weeks = base["day"].nunique() / 7 if len(base) else 0
+        if base_weeks < 4:
+            base = base.iloc[0:0]
 
         def share(x, col):
             return round(x[col].sum() / x["posts"].sum() * 100, 1) if x["posts"].sum() else None
@@ -578,7 +583,7 @@ def company_scores(cfg):
 
         r = {"ticker": c["ticker"], "company": c.get("name", c["ticker"]), "source": ", ".join(f"r/{s}" for s in subs),
              "posts_4w": int(cur["posts"].sum()), "posts_per_wk_4w": round(cur["posts"].sum() / rw, 1),
-             "posts_per_wk_before": round(base["posts"].sum() / max(base_weeks, 1), 1) if len(base) else None,
+             "posts_per_wk_before": round(base["posts"].sum() / base_weeks, 1) if len(base) else None,
              "stress_4w": share(cur, "stress_posts"), "stress_before": share(base, "stress_posts") if len(base) else None,
              "tone_4w": tn(cur), "tone_before": tn(base) if len(base) else None,
              "baseline_weeks": round(base_weeks), "peer_of": c.get("peer_of", "")}
