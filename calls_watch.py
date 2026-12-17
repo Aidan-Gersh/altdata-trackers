@@ -128,6 +128,26 @@ def moves_since(pairs):
     return out
 
 
+def conference_note(symbol, days=120):
+    """What the same management said at investor conferences since (from conf_watch.py's history)."""
+    path = os.path.join(ROOT, "data", "conferences", "history.csv")
+    if not os.path.exists(path):
+        return ""
+    try:
+        h = pd.read_csv(path)
+        h = h[(h.ticker == symbol) & (pd.to_datetime(h.filed) >= pd.Timestamp(TODAY - dt.timedelta(days=days)))]
+    except Exception:  # noqa: BLE001
+        return ""
+    if h.empty:
+        return ""
+    out = ["", "", "## At investor conferences since (vs this call)", "",
+           "_From the conference tracker (data/conferences/companies/" + symbol + ".md has every quote)._", ""]
+    for r in h.sort_values("filed", ascending=False).head(5).itertuples():
+        q = f' "{r.quote}"' if isinstance(r.quote, str) and r.quote else ""
+        out.append(f"- {r.filed}, {r.conference} ({r.kind}): **{r.verdict}**.{q}")
+    return "\n".join(out) + "\n"
+
+
 def usable(idx):
     return idx[idx.n_paras >= calls.MIN_PARAS]
 
@@ -262,7 +282,7 @@ def main():
                 head = f"_{cnames.get(s, s)}. Why it's here: {names.get(s, 'top market-wide flag this week')}. Updated {RUN_DATE}._\n\n"
                 lines = md.split("\n", 1)
                 with open(os.path.join(OUT, "companies", f"{s}.md"), "w") as f:
-                    f.write(lines[0] + "\n\n" + head + lines[1])
+                    f.write(lines[0] + "\n\n" + head + lines[1] + conference_note(s))
                 dd[s] = info
         except Exception as e:  # noqa: BLE001
             log(f"deep dive {s}", "FAILED", f"{e} {traceback.format_exc()[-300:]}")

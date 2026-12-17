@@ -1204,6 +1204,70 @@ trackers:
         means: Supports a short or a pass on a long. The stock often keeps drifting because the market under-reacts.
         check: Look at estimate revisions in the following weeks.
 
+  conferences:
+    about: >-
+      Between earnings calls, management speaks on the record only at investor conferences and
+      investor days, and Reg FD forces anything material said there into an SEC filing (8-K Item
+      7.01). Companies hate surprising the market at the next earnings call, so when a quarter is
+      going off plan they often pre-signal it on stage: a reaffirmation that quietly disappears,
+      "the low end of the range", "softer October trends". Comparing the stage remarks with the last
+      earnings call (or release) removes each CEO's personal style, so a change is information.
+    signals:
+      - title: Guidance walked down mid-quarter
+        match: {column: Verdict, contains: "below plan"}
+        priority: 1
+        why: >-
+          (1) the quarter really is tracking below plan (demand, pricing, a customer, a delay) and
+          management is pre-announcing so the earnings call is not a shock; (2) a one-off (weather,
+          a cyberattack, a timing shift of orders into next quarter) they want on the record early;
+          (3) wording only: "low end" of a range they always hit at the low end, or "softer than we
+          expected" about a single month that already rebounded.
+        means: >-
+          Short / avoid: estimates usually lag the warning, so the stock tends to drift lower into
+          the print as analysts cut numbers. For a long, it can be the entry if the cause is a
+          one-off and the stock already fell more than the earnings cut justifies.
+        check: >-
+          Read the full quote in data/conferences/companies/<TICKER>.md, then compare the implied
+          number with consensus (data/earnings/) and see whether analysts have cut yet.
+      - title: Guidance walked up mid-quarter
+        match: {column: Verdict, contains: "above plan"}
+        priority: 2
+        why: >-
+          (1) the quarter is running ahead (demand, pricing, a big order) and management wants credit
+          now, often before a capital raise or a deal; (2) an easy comparison or a pull-forward of
+          orders that reverses next quarter; (3) PR habit: some companies always guide to the "high
+          end" on stage.
+        means: >-
+          Long-supportive if consensus hasn't moved; check whether it is a pull-forward before you
+          lean on it. If you are short, it is the moment to re-test your thesis.
+        check: Look for the same company's prior conference quotes; if they always say "high end", it is habit, not news.
+      - title: Reaffirmed, but with softer words
+        match: {column: Verdict, contains: "reaffirmed, but softer"}
+        priority: 3
+        why: >-
+          (1) they still expect to hit guidance but with less cushion (it now needs a strong last
+          month); (2) a known headwind they flagged on the call is playing out as expected; (3) the
+          host asked about a risk and management simply acknowledged it.
+        means: The classic setup before a "meet, then guide down" quarter. Watch the next data points (your trackers) for that headwind.
+        check: Which word changed? Compare "confident in" on the call with "comfortable with" / "on track" on stage.
+      - title: Sounded worse than on the earnings call
+        match: {line: 'Tone drop vs last time: (?P<who>[A-Z.]+) net tone (?P<n>[+-][\d.]+)'}
+        priority: 4
+        what: '{who}: net tone {n} per 1,000 words vs its last call or release.'
+        why: >-
+          (1) the business got worse since the call; (2) a different speaker (CFO on stage instead of
+          the CEO) or a Q&A format that is naturally less scripted; (3) the host's questions were
+          about a risk topic (tariffs, a competitor), pulling the language negative.
+        means: A hint, not a signal on its own. Matters when it lines up with a guidance word change or with your alt data.
+        check: Read the quotes; if the negative words are about the host's topic rather than the business, ignore it.
+      - title: One of your names spoke at a conference
+        match: {line: 'Your name spoke at a conference: (?P<who>[A-Z.]+) \((?P<v>[^)]+)\)'}
+        priority: 1
+        what: '{who} filed conference remarks ({v}).'
+        why: Mid-quarter conferences are the only on-the-record update between earnings calls.
+        means: Read every quote; anything about the variable your thesis hinges on is the most current official data point you will get before the print.
+        check: Open data/conferences/companies/<TICKER>.md and the matching earnings call report in data/calls/companies/.
+
   language:
     about: >-
       Companies reuse 80-90% of the wording in each filing. When a section suddenly gets rewritten,

@@ -49,6 +49,7 @@ folder of this repo. Your Mac can be off.
 | `data/bonds/LATEST.md` | Distressed bond prices from FINRA: live restructuring candidates with each company's bond ladder (section 0h). |
 | `data/fund/LATEST.md` | Paper hedge fund: scoreboard vs the S&P, this week's trades with reasons, holdings, which signals work (section 0m, `FUND.md`). |
 | `data/calls/LATEST.md` | Earnings call lie detector: executives who hedged, dodged questions or dropped talking points vs their own past calls (section 0l, `CALLS.md`). |
+| `data/conferences/LATEST.md` | Conference vs earnings call tone: mid-quarter investor-conference remarks (Reg FD 8-Ks) vs the last call: guidance walked up/down, "reaffirmed but softer", quarter-to-date quotes (section 0l2, `CONFERENCES.md`). |
 | `data/best_lead/LATEST.md` | **Daily best-lead email**: the ONE company flagged by the most independent trackers today, with what each saw, why (ranked reasons), so what (long / short / restructuring), "is it priced in?" and what to check. Every morning (`BEST_LEAD.md`). |
 | `data/alerts/LATEST.md` | Big-event email alerts: Chapter 11s on your list, insider clusters, sour calls, activists, downgrades, broken trackers. Emailed within minutes, not Mondays (`ALERTS.md`). |
 | `data/lme/LATEST.md` | LME tracker: uptiers, drop-downs, double-dips and distressed exchanges as they happen, each with a plain-English "what it is" and "interview angle". Weekdays; primer with the landmark cases in `LME.md`. |
@@ -278,6 +279,17 @@ Start with **`data/calls/LATEST.md`** (also in the Monday digest), then
 `data/calls/companies/<TICKER>.md` for the quoted answers. Knobs: `calls.yaml`. Full guide,
 research basis and caveats: **`CALLS.md`**. Does it predict returns? Run the backtest
 (Actions > "Earnings call lie detector backtest") and read `data/calls/BACKTEST.md`.
+
+## 0l2. Conference vs earnings call tone (mid-quarter tells)
+
+Every Monday and Thursday, GitHub searches SEC EDGAR for 8-Ks filed under Reg FD (Item 7.01)
+around investor conferences, fireside chats and investor days: mid-quarter update press
+releases, conference slide decks and the occasional full transcript. Each is compared with the
+same company's last earnings call (free transcript dataset) or last earnings release: guidance
+"high end / low end / reaffirmed", quarter-to-date comments, guidance numbers, tone gap, and
+talking points dropped on stage. Start with **`data/conferences/LATEST.md`**, then
+`data/conferences/companies/<TICKER>.md`. The call lie detector's company reports also show
+"At investor conferences since". Guide: **`CONFERENCES.md`**. Knobs: `conferences.yaml`.
 
 ## 0g. Smart money trackers (insiders, activists + top funds, short interest)
 

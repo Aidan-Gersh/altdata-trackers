@@ -1,0 +1,14 @@
+# =============================================================================
+# conferences.yaml: knobs for the conference vs earnings call tone tracker (conf_watch.py).
+# Guide: CONFERENCES.md. Same rules as watchlist.yaml: 2 spaces of indentation, never Tab.
+# =============================================================================
+
+# Your names come automatically from the earnings call lie detector's list (watchlist.yaml US
+# tickers, recent idea-screen names, earnings.yaml + calls.yaml extras). Add more here:
+extra_tickers: []
+
+lookback_days: 8          # each run looks at conference filings from the last N days
+report_days: 14           # if a run finds nothing new in lookback_days, show this many days instead
+first_run_days: 45        # the very first run (empty history) looks back this far
+min_market_cap_musd: 300  # skip companies smaller than this (your names always pass)
+search_chunk_days: 2      # EDGAR search returns at most 10,000 hits, so search 2 days at a time
