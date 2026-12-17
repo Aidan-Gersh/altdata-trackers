@@ -252,9 +252,7 @@
 "ClickHouse",
 "OpenTelemetry"
 ],
-"themes": [
-"quality"
-],
+"themes": [],
 "title": "Staff SRE, Site Experience",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8018555"
 },
@@ -1124,9 +1122,7 @@
 "NIS 2",
 "SOC 2"
 ],
-"themes": [
-"quality"
-],
+"themes": [],
 "title": "Senior Software Engineer, GRC ",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8350749"
 },
@@ -1214,9 +1210,7 @@
 "ClickHouse",
 "OpenTelemetry"
 ],
-"themes": [
-"quality"
-],
+"themes": [],
 "title": "Senior SRE, Site Experience",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8369767"
 },
@@ -1273,7 +1267,6 @@
 "pay": 185650.0,
 "terms": [],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Manager, Business Risk and AI Automation",
@@ -1766,7 +1759,6 @@
 "pay": 228950.0,
 "terms": [],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Product Security Engineer",

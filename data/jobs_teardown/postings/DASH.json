@@ -979,7 +979,6 @@
 "SOC 2"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Director, Internal Audit",
@@ -2097,9 +2096,7 @@
 "loc": "United States - Remote",
 "pay": 197400.0,
 "terms": [],
-"themes": [
-"quality"
-],
+"themes": [],
 "title": "Staff Security Engineer, Proactive Security - Dasher",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8152861"
 },
@@ -2110,7 +2107,6 @@
 "pay": 239400.0,
 "terms": [],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Staff Security Engineer, Proactive Security - AI",
@@ -2736,7 +2732,6 @@
 "pay": 155400.0,
 "terms": [],
 "themes": [
-"capacity",
 "winddown"
 ],
 "title": "Manager, Sales Strategy & Operations",
@@ -2989,9 +2984,7 @@
 "loc": "Bay Point, CA; Concord, CA ",
 "pay": null,
 "terms": [],
-"themes": [
-"restructuring"
-],
+"themes": [],
 "title": "UAS Operations Specialist - Ground Support",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8263786"
 },
@@ -3018,7 +3011,6 @@
 "Type II"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Manager, Third-Party Risk Management (TPRM)",
@@ -3439,7 +3431,6 @@
 "HashiCorp"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Security Engineer, Proactive Security - Platform",
@@ -3451,9 +3442,7 @@
 "loc": "United States - Remote",
 "pay": 176400.0,
 "terms": [],
-"themes": [
-"capacity"
-],
+"themes": [],
 "title": "Manager, Consumer Performance, Affiliates",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8334997"
 },
@@ -4529,9 +4518,7 @@
 "terms": [
 "DashMart"
 ],
-"themes": [
-"restructuring"
-],
+"themes": [],
 "title": "Area Manager, DashMart - Southwest",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8473322"
 },
@@ -4556,9 +4543,7 @@
 "terms": [
 "DashMart"
 ],
-"themes": [
-"restructuring"
-],
+"themes": [],
 "title": "Area Manager, DashMart - Atlanta",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8474647"
 },
@@ -4686,7 +4671,6 @@
 "TestStand"
 ],
 "themes": [
-"capacity",
 "ai"
 ],
 "title": "Manufacturing Test Engineer - Dot",
@@ -4886,9 +4870,7 @@
 "terms": [
 "CloudFormation"
 ],
-"themes": [
-"restructuring"
-],
+"themes": [],
 "title": "Corporate Infrastructure Engineer lll",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8494049"
 },

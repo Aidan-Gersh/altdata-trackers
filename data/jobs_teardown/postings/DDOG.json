@@ -1362,9 +1362,7 @@
 "loc": "Paris, France",
 "pay": null,
 "terms": [],
-"themes": [
-"quality"
-],
+"themes": [],
 "title": "Manager I, Engineering - Husky",
 "url": "https://careers.datadoghq.com/detail/7959705/?gh_jid=7959705"
 },
@@ -2874,9 +2872,7 @@
 "loc": "New York, New York, USA",
 "pay": 274500.0,
 "terms": [],
-"themes": [
-"quality"
-],
+"themes": [],
 "title": "Group Product Manager - Code Security",
 "url": "https://careers.datadoghq.com/detail/8314006/?gh_jid=8314006"
 },
@@ -3147,9 +3143,7 @@
 "Friendly",
 "Premiere Pro"
 ],
-"themes": [
-"restructuring"
-],
+"themes": [],
 "title": "Senior Video Editor",
 "url": "https://careers.datadoghq.com/detail/8350101/?gh_jid=8350101"
 },
@@ -3244,7 +3238,6 @@
 "pay": null,
 "terms": [],
 "themes": [
-"restructuring",
 "ai"
 ],
 "title": "Talent Engagement Marketing Manager",
@@ -3617,9 +3610,7 @@
 "loc": "Paris, France",
 "pay": null,
 "terms": [],
-"themes": [
-"quality"
-],
+"themes": [],
 "title": "Group Product Manager, Shared Security Platform Capabilities",
 "url": "https://careers.datadoghq.com/detail/8405975/?gh_jid=8405975"
 },
@@ -3978,7 +3969,6 @@
 "pay": 115500.0,
 "terms": [],
 "themes": [
-"restructuring",
 "ai"
 ],
 "title": "Talent Engagement Marketing Manager",
@@ -4391,7 +4381,6 @@
 "ZooKeeper"
 ],
 "themes": [
-"capacity",
 "winddown",
 "ai"
 ],

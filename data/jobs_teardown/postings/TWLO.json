@@ -90,7 +90,6 @@
 "pay": 197010.0,
 "terms": [],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Software Engineer, Identity",
@@ -118,7 +117,6 @@
 "GenAI"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Security Engineer, Incident Response",
@@ -185,7 +183,6 @@
 "pay": 134550.0,
 "terms": [],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Software Engineer, (P2)",
@@ -269,9 +266,7 @@
 "Big 4",
 "December 31"
 ],
-"themes": [
-"quality"
-],
+"themes": [],
 "title": "Senior Internal Auditor",
 "url": "https://job-boards.greenhouse.io/twilio/jobs/8256427"
 },
@@ -285,9 +280,7 @@
 "Big 4",
 "Percentage 12.5"
 ],
-"themes": [
-"quality"
-],
+"themes": [],
 "title": "Senior Internal Auditor",
 "url": "https://job-boards.greenhouse.io/twilio/jobs/8256912"
 },
@@ -361,9 +354,7 @@
 "loc": "Remote - Mexico",
 "pay": null,
 "terms": [],
-"themes": [
-"restructuring"
-],
+"themes": [],
 "title": "Billing Operations Analyst 1",
 "url": "https://job-boards.greenhouse.io/twilio/jobs/8261245"
 },
@@ -530,9 +521,7 @@
 "December 30",
 "Manager"
 ],
-"themes": [
-"restructuring"
-],
+"themes": [],
 "title": "Partner Program Manager",
 "url": "https://job-boards.greenhouse.io/twilio/jobs/8370335"
 },
@@ -644,7 +633,6 @@
 "pay": 197010.0,
 "terms": [],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Staff, Fullstack Software Engineer (P4)",
@@ -766,7 +754,6 @@
 "CloudFormation"
 ],
 "themes": [
-"quality",
 "legal",
 "ai"
 ],
@@ -1028,7 +1015,6 @@
 "pay": 197010.0,
 "terms": [],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Staff Software Engineer, Backend",

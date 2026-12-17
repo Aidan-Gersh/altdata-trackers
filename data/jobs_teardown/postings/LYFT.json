@@ -480,7 +480,6 @@
 "themes": [
 "integration",
 "separation",
-"capacity",
 "winddown",
 "ai"
 ],
@@ -1051,9 +1050,7 @@
 "Manager",
 "Ownership"
 ],
-"themes": [
-"quality"
-],
+"themes": [],
 "title": "Training Lead, Autonomous Vehicle Technician Operations",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8948514002?gh_jid=8948514002"
 },
@@ -1611,7 +1608,6 @@
 "Preferred"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Director, Indirect Tax",

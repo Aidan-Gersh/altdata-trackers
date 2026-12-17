@@ -156,7 +156,6 @@
 "PostgresSQL"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Software Engineer (Threat Intelligence), Cloudforce One",
@@ -292,7 +291,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Named Customer Engineer, UKI",
@@ -420,7 +418,6 @@
 "SOC-2"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Vulnerability Management Engineer",
@@ -439,7 +436,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer",
@@ -454,7 +450,6 @@
 "SaltStack"
 ],
 "themes": [
-"capacity",
 "winddown"
 ],
 "title": "Senior Infrastructure Engineer, Storage Platform",
@@ -484,7 +479,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer, Sub-Saharan Africa",
@@ -510,7 +504,6 @@
 "November 23"
 ],
 "themes": [
-"capacity",
 "winddown"
 ],
 "title": "Data Center Infrastructure Management (DCIM) Administrator - Infrastructure Operations",
@@ -578,7 +571,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer - Calgary, AB",
@@ -650,7 +642,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer, Majors, Raleigh, NC",
@@ -701,7 +692,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer, Named - Cincinnati, OH",
@@ -718,7 +708,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Presales Customer Engineer (based in Canberra)",
@@ -735,7 +724,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Principal Customer Engineer, Majors",
@@ -767,7 +755,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer, Majors - NYC",
@@ -925,9 +912,7 @@
 "Minimum 8",
 "WireShark"
 ],
-"themes": [
-"quality"
-],
+"themes": [],
 "title": "Senior Technical Account Manager (Austin, Seattle, Denver)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8030327?gh_jid=8030327"
 },
@@ -942,9 +927,7 @@
 "Layers 3",
 "PhishGuard"
 ],
-"themes": [
-"quality"
-],
+"themes": [],
 "title": "Response Engineer (Application & Network Security)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8037628?gh_jid=8037628"
 },
@@ -1097,7 +1080,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer - Digital Natives ",
@@ -1160,7 +1142,6 @@
 "Management"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Product Security Engineer",
@@ -1372,7 +1353,6 @@
 "Management"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Product Security Engineer",
@@ -1899,7 +1879,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer, Named - LA",
@@ -1916,7 +1895,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer, Named - Seattle",
@@ -1933,7 +1911,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer, Majors - Southwest",
@@ -2095,7 +2072,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer, Start Up AI",
@@ -2174,9 +2150,7 @@
 "terms": [
 "Manager"
 ],
-"themes": [
-"capacity"
-],
+"themes": [],
 "title": "Senior Program Manager, Data Center Delivery & Site Readiness",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8187634?gh_jid=8187634"
 },
@@ -2515,7 +2489,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Principal Customer Engineer - Toronto Canada",
@@ -2532,7 +2505,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer - Toronto Canada",
@@ -2608,7 +2580,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer - Toronto, Canada",
@@ -2648,9 +2619,7 @@
 "NFPA 70",
 "PowerTools"
 ],
-"themes": [
-"capacity"
-],
+"themes": [],
 "title": "Data Center Design Engineer",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8227832?gh_jid=8227832"
 },
@@ -2720,9 +2689,7 @@
 "terms": [
 "OpEx"
 ],
-"themes": [
-"capacity"
-],
+"themes": [],
 "title": "Data Center Site Selection - Hyperscale",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8234130?gh_jid=8234130"
 },
@@ -2773,7 +2740,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Digital Presales Customer Engineer",
@@ -2945,7 +2911,6 @@
 "pay": 178000.0,
 "terms": [],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Vulnerability Defense Software Engineer, Cloudforce One",
@@ -2962,7 +2927,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer, Strategic - San Francisco",
@@ -2979,7 +2943,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer, Named - New York City",
@@ -3278,7 +3241,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer, Named - Portland, OR",
@@ -3295,7 +3257,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer, Majors - TOLA",
@@ -3535,9 +3496,7 @@
 "Jamf Pro",
 "Specialist II"
 ],
-"themes": [
-"restructuring"
-],
+"themes": [],
 "title": "IT Operations Specialist II",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8281074?gh_jid=8281074"
 },
@@ -3597,7 +3556,6 @@
 "Tier III"
 ],
 "themes": [
-"capacity",
 "winddown"
 ],
 "title": "Engineering Manager, Data Center Operations",
@@ -3627,7 +3585,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer, Majors - NE",
@@ -3751,7 +3708,6 @@
 "pay": null,
 "terms": [],
 "themes": [
-"capacity",
 "winddown"
 ],
 "title": "Network Operations Engineer",
@@ -3764,7 +3720,6 @@
 "pay": null,
 "terms": [],
 "themes": [
-"capacity",
 "winddown"
 ],
 "title": "Network Operations Engineer",
@@ -3792,7 +3747,6 @@
 "pay": null,
 "terms": [],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Software Engineer, Agentic Commerce",
@@ -3821,7 +3775,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer, Central & Eastern Europe - Russian Speaking",
@@ -4002,7 +3955,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer - Saskatchewan / Manitoba",
@@ -4058,7 +4010,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Customer Engineer, Commercial Enterprise - Austin/Dallas,TX or Raleigh, NC",
@@ -4125,7 +4076,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer, Enterprise - San Francisco",
@@ -4188,7 +4138,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Presales Customer Engineer",
@@ -4205,7 +4154,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer, Strategic - Seattle, WA",
@@ -4234,7 +4182,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer - Montreal, QC",
@@ -4285,10 +4232,7 @@
 "loc": "Hybrid",
 "pay": 185000.0,
 "terms": [],
-"themes": [
-"quality",
-"capacity"
-],
+"themes": [],
 "title": "Data Center Architect",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8344893?gh_jid=8344893"
 },
@@ -4325,9 +4269,7 @@
 "loc": "Distributed",
 "pay": 186000.0,
 "terms": [],
-"themes": [
-"quality"
-],
+"themes": [],
 "title": "Senior Product Manager - Zero-Day Protection",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8346327?gh_jid=8346327"
 },
@@ -4470,7 +4412,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer, Majors - NE",
@@ -4521,9 +4462,7 @@
 "terms": [
 "Requirements 6"
 ],
-"themes": [
-"quality"
-],
+"themes": [],
 "title": "Internal Audit Manager",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8359926?gh_jid=8359926"
 },
@@ -4584,7 +4523,6 @@
 "NetBox"
 ],
 "themes": [
-"capacity",
 "winddown"
 ],
 "title": "Data Center Operations Engineer",
@@ -4842,7 +4780,6 @@
 "GitOps"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Software Engineer",
@@ -4889,9 +4826,7 @@
 "Manager",
 "NetBox"
 ],
-"themes": [
-"restructuring"
-],
+"themes": [],
 "title": "Technical Program Manager, Data Center Spares and RMA",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8384330?gh_jid=8384330"
 },
@@ -4961,7 +4896,6 @@
 "Strategy"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Director, Security Engineering (PSIRT)",
@@ -5032,7 +4966,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer, Digital Natives",
@@ -5102,9 +5035,7 @@
 "Layer 7",
 "Minimum 5"
 ],
-"themes": [
-"quality"
-],
+"themes": [],
 "title": "Technical Account Manager",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8395178?gh_jid=8395178"
 },
@@ -5148,7 +5079,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer - Austin or Houston,TX",
@@ -5183,7 +5113,6 @@
 "PostgresSQL"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Software Engineer (Threat Intelligence), Cloudforce One",
@@ -5374,7 +5303,6 @@
 "pay": null,
 "terms": [],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Engineering Manager",
@@ -5616,9 +5544,7 @@
 "loc": "In-Office",
 "pay": null,
 "terms": [],
-"themes": [
-"quality"
-],
+"themes": [],
 "title": "Senior Platform Engineer, Replicate",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8406944?gh_jid=8406944"
 },
@@ -5642,7 +5568,6 @@
 "PoPs"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Network Engineer",
@@ -5684,7 +5609,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer - Named, France",
@@ -5977,7 +5901,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer, Central & Eastern Europe - Lithuanian speaking ",
@@ -6278,7 +6201,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer, Digital Native Enterprise",
@@ -6349,7 +6271,6 @@
 "Top 10"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Manager, Vulnerability Management",
@@ -6364,9 +6285,7 @@
 "CycloneDX",
 "February 20"
 ],
-"themes": [
-"quality"
-],
+"themes": [],
 "title": "Zero Day Engineer",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8435199?gh_jid=8435199"
 },
@@ -6427,7 +6346,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer, Enterprise - North Central",
@@ -6444,7 +6362,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer, Singapore",
@@ -6471,7 +6388,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer, Digital Natives",
@@ -6540,7 +6456,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer, Denver/Las Vegas/Utah",
@@ -6558,7 +6473,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer, Enterprise - NYC Metro",
@@ -6576,7 +6490,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer, Enterprise - Pittsburgh",
@@ -6594,7 +6507,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Customer Engineer, Enterprise - Philadelphia  ",
@@ -6616,9 +6528,7 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [],
-"themes": [
-"quality"
-],
+"themes": [],
 "title": "Cloudforce One REACT Analyst",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8448304?gh_jid=8448304"
 },
@@ -6815,7 +6725,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Presales Customer Engineer (based in New Zealand)",
@@ -6832,7 +6741,6 @@
 "TLS 1.3"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Presales Customer Engineer (based in Brisbane)",
@@ -7109,9 +7017,7 @@
 "SOC 2",
 "WebTrust"
 ],
-"themes": [
-"quality"
-],
+"themes": [],
 "title": "Senior Certificate Authority Process Engineer",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8489170?gh_jid=8489170"
 },

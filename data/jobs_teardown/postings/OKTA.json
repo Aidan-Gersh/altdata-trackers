@@ -8,9 +8,7 @@
 "DevSecOps",
 "Minimum 3"
 ],
-"themes": [
-"quality"
-],
+"themes": [],
 "title": "Staff Site Reliability Engineer, Security- GCP",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=6671260"
 },
@@ -442,9 +440,7 @@
 "terms": [
 "Qualifications 4"
 ],
-"themes": [
-"restructuring"
-],
+"themes": [],
 "title": "People Operations Specialist",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7960157"
 },
@@ -688,9 +684,7 @@
 "CloudWatch",
 "FedRAMP"
 ],
-"themes": [
-"quality"
-],
+"themes": [],
 "title": "Staff TDI Site Reliability Engineer, Okta Federal",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8073062"
 },
@@ -702,9 +696,7 @@
 "terms": [
 "CloudWatch"
 ],
-"themes": [
-"quality"
-],
+"themes": [],
 "title": "Staff TDI Site Reliability Engineer, Okta Federal",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8073066"
 },
@@ -766,9 +758,7 @@
 "terms": [
 "Bring 6"
 ],
-"themes": [
-"quality"
-],
+"themes": [],
 "title": "Staff Product Security Engineer, PSIRT",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8087739"
 },
@@ -1027,7 +1017,6 @@
 "Top 25"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Staff Product Security Engineer, Reviews",
@@ -1257,8 +1246,7 @@
 "RabbitMQ"
 ],
 "themes": [
-"restructuring",
-"quality"
+"restructuring"
 ],
 "title": "Senior Software Engineer (TS/SCI)",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8210915"
@@ -1419,7 +1407,6 @@
 "FedRAMP"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Staff Software Engineer - Full Stack",
@@ -2157,9 +2144,7 @@
 "loc": "Dublin, Ireland",
 "pay": null,
 "terms": [],
-"themes": [
-"quality"
-],
+"themes": [],
 "title": "Senior People Consultant EMEA",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8303054"
 },
@@ -2193,7 +2178,6 @@
 "Top 10"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Manager, Customer Identity, Security Engineering",
@@ -2351,7 +2335,6 @@
 "Have 3"
 ],
 "themes": [
-"capacity",
 "winddown"
 ],
 "title": "Software Engineer II, Platform Infrastructure - Control",
@@ -2517,7 +2500,6 @@
 "GitOps"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Manager, Site Reliability Engineering",
@@ -2566,7 +2548,6 @@
 "OAuth 2.0"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Staff Software Engineer, Integration Network (OIN)",
@@ -2675,8 +2656,7 @@
 "RabbitMQ"
 ],
 "themes": [
-"restructuring",
-"quality"
+"restructuring"
 ],
 "title": "Staff Software Engineer ",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359871"
@@ -2794,7 +2774,6 @@
 "OAuth 2.0"
 ],
 "themes": [
-"restructuring",
 "ai"
 ],
 "title": "Demo Engineering Developer",
@@ -3437,7 +3416,6 @@
 ],
 "themes": [
 "restructuring",
-"quality",
 "ai"
 ],
 "title": "Staff Technical Program Manager, Security",
@@ -3608,7 +3586,6 @@
 "OAuth 2.0"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Senior Software Engineer, OIN",
@@ -3923,7 +3900,6 @@
 "Type II"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Principal Security Software Engineer, AI",
@@ -4019,7 +3995,6 @@
 ],
 "themes": [
 "restructuring",
-"quality",
 "ai"
 ],
 "title": "Internal Audit Manager",

@@ -913,7 +913,6 @@
 "SOC 1"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Manager, IT SOX",
@@ -930,9 +929,7 @@
 "Big 4",
 "SOC 1"
 ],
-"themes": [
-"quality"
-],
+"themes": [],
 "title": "Senior Internal IT Auditor",
 "url": "https://www.klaviyo.com/careers/jobs/8037133003?gh_jid=8037133003"
 },
@@ -948,7 +945,6 @@
 "SOC 1"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Manager, IT SOX",
@@ -965,9 +961,7 @@
 "Big 4",
 "SOC 1"
 ],
-"themes": [
-"quality"
-],
+"themes": [],
 "title": "Senior Internal IT Auditor",
 "url": "https://www.klaviyo.com/careers/jobs/8037178003?gh_jid=8037178003"
 },
@@ -1226,8 +1220,6 @@
 "SOC 2"
 ],
 "themes": [
-"quality",
-"capacity",
 "winddown",
 "ai"
 ],
@@ -1403,7 +1395,6 @@
 "SOC 2"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Manager, Secure Architecture and Development Operations",

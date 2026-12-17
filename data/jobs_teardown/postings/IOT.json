@@ -411,7 +411,6 @@
 "FedRAMP"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Staff Application Security Engineer",
@@ -1030,7 +1029,6 @@
 "FedRAMP"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Staff Application Security Engineer",
@@ -1082,7 +1080,6 @@
 "FedRAMP"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Staff Application Security Engineer",
@@ -1097,7 +1094,6 @@
 "FedRAMP"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Staff Application Security Engineer",
@@ -1112,7 +1108,6 @@
 "FedRAMP"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Staff Application Security Engineer",
@@ -1127,7 +1122,6 @@
 "FedRAMP"
 ],
 "themes": [
-"quality",
 "ai"
 ],
 "title": "Staff Application Security Engineer",
@@ -1193,9 +1187,7 @@
 "loc": "London, England, United Kingdom; Remote - London",
 "pay": null,
 "terms": [],
-"themes": [
-"quality"
-],
+"themes": [],
 "title": "Senior Security Engineer - Enterprise Security",
 "url": "https://www.samsara.com/company/careers/roles/8223369?gh_jid=8223369"
 },
@@ -2402,9 +2394,7 @@
 "terms": [
 "Develop"
 ],
-"themes": [
-"quality"
-],
+"themes": [],
 "title": "Business SOX Compliance Manager",
 "url": "https://www.samsara.com/company/careers/roles/8353662?gh_jid=8353662"
 },
@@ -2744,9 +2734,7 @@
 "terms": [
 "Develop"
 ],
-"themes": [
-"quality"
-],
+"themes": [],
 "title": "Business SOX Compliance Manager",
 "url": "https://www.samsara.com/company/careers/roles/8375338?gh_jid=8375338"
 },
@@ -2966,7 +2954,6 @@
 "StatusPage"
 ],
 "themes": [
-"capacity",
 "winddown"
 ],
 "title": "Business Technology Engineer II",
