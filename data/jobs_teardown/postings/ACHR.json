@@ -58,9 +58,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Jose, California, United States",
 "pay": 147150.0,
-"terms": [
-"Bring 10"
-],
+"terms": [],
 "themes": [
 "erp"
 ],
@@ -84,8 +82,7 @@
 "pay": 233300.0,
 "terms": [
 "FedRAMP",
-"GitOps",
-"SOC 2"
+"GitOps"
 ],
 "themes": [],
 "title": "Sr Staff Site Reliability Engineer",
@@ -127,7 +124,6 @@
 "loc": "San Jose, California, United States",
 "pay": 167500.0,
 "terms": [
-"CAMRAD II",
 "FlightLab"
 ],
 "themes": [],
@@ -173,9 +169,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Jose, California, United States",
 "pay": 142550.0,
-"terms": [
-"Need 3"
-],
+"terms": [],
 "themes": [],
 "title": "Configuration Management - Specialist - Powertrain",
 "url": "https://job-boards.greenhouse.io/archer56/jobs/7741010003"
@@ -185,9 +179,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Jose, California, United States",
 "pay": 162000.0,
-"terms": [
-"Need 5"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Flight Test Data Engineer, Loads",
 "url": "https://job-boards.greenhouse.io/archer56/jobs/7741011003"
@@ -218,8 +210,7 @@
 "loc": "Arlington, Texas, United States",
 "pay": 67500.0,
 "terms": [
-"Management",
-"Need 5"
+"Management"
 ],
 "themes": [],
 "title": "Certification Documentation Coordinator",
@@ -262,9 +253,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Jose, California, United States",
 "pay": 233000.0,
-"terms": [
-"Parts 23"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Manager, Loads & Dynamics",
 "url": "https://job-boards.greenhouse.io/archer56/jobs/7789387003"
@@ -376,9 +365,7 @@
 "pay": 171100.0,
 "terms": [
 "Acumen",
-"AutoCAD",
-"NFPA 79",
-"RIA 15"
+"AutoCAD"
 ],
 "themes": [
 "launch"
@@ -438,8 +425,6 @@
 "loc": "Huntington Beach, California, United States",
 "pay": null,
 "terms": [
-"Minimum 10",
-"Minimum 5",
 "SolidWorks"
 ],
 "themes": [],
@@ -532,8 +517,7 @@
 "loc": "Salinas South Hanger (1585 Moffett)",
 "pay": 94150.0,
 "terms": [
-"Management",
-"Preferred 10"
+"Management"
 ],
 "themes": [],
 "title": "Flight Test Instrumentation Technician",
@@ -612,10 +596,8 @@
 "terms": [
 "AppSec",
 "GoogleSQL",
-"IDA Pro",
 "PowerShell",
 "ProofPoint",
-"Qualifications 5",
 "SecOps"
 ],
 "themes": [],
@@ -685,8 +667,7 @@
 "loc": "San Jose, California, United States",
 "pay": 279900.0,
 "terms": [
-"First 12",
-"Need 12"
+"First 12"
 ],
 "themes": [
 "restructuring"
@@ -761,9 +742,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Jose, California, United States",
 "pay": 144500.0,
-"terms": [
-"Engineering 3"
-],
+"terms": [],
 "themes": [],
 "title": "Flight Test Instrumentation Engineer",
 "url": "https://job-boards.greenhouse.io/archer56/jobs/8205580003"
@@ -798,9 +777,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Jose, California, United States",
 "pay": null,
-"terms": [
-"Need 4"
-],
+"terms": [],
 "themes": [],
 "title": "Battery Test Technician - Electrical/BMS",
 "url": "https://job-boards.greenhouse.io/archer56/jobs/8208522003"
@@ -847,9 +824,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Jose, California, United States",
 "pay": null,
-"terms": [
-"Need 3"
-],
+"terms": [],
 "themes": [],
 "title": "ITG Logistics Specialist",
 "url": "https://job-boards.greenhouse.io/archer56/jobs/8216755003"
@@ -903,8 +878,7 @@
 "pay": 233300.0,
 "terms": [
 "FedRAMP",
-"GitOps",
-"SOC 2"
+"GitOps"
 ],
 "themes": [],
 "title": "Sr Staff Site Reliability Engineer",
@@ -917,8 +891,6 @@
 "pay": 171100.0,
 "terms": [
 "AutoCAD",
-"NFPA 79",
-"RIA 15",
 "Tier-1"
 ],
 "themes": [

@@ -46,9 +46,7 @@
 "first_seen": "2026-12-17",
 "loc": "Bangalore",
 "pay": null,
-"terms": [
-"Typically 15"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -117,8 +115,7 @@
 "pay": 272900.0,
 "terms": [
 "FedRAMP",
-"OpenTelemetry",
-"SOC 2"
+"OpenTelemetry"
 ],
 "themes": [
 "ai"
@@ -162,10 +159,7 @@
 "first_seen": "2026-12-17",
 "loc": "Pune",
 "pay": null,
-"terms": [
-"OAuth 2.0",
-"SAML 2.0"
-],
+"terms": [],
 "themes": [],
 "title": "Software Engineer - IAM",
 "url": "https://www.rubrik.com/company/careers/departments/job.7956918?gh_jid=7956918"
@@ -218,8 +212,7 @@
 "loc": "Tel Aviv, Israel",
 "pay": null,
 "terms": [
-"RabbitMQ",
-"Requirements 5"
+"RabbitMQ"
 ],
 "themes": [],
 "title": "Senior Backend Engineer",
@@ -314,7 +307,6 @@
 "loc": "Palo Alto, CA",
 "pay": 179000.0,
 "terms": [
-"Are 6",
 "RevOps"
 ],
 "themes": [],
@@ -380,7 +372,6 @@
 "loc": "Bangalore, India",
 "pay": null,
 "terms": [
-"Qualifications 8",
 "Responsibilities 1"
 ],
 "themes": [
@@ -474,8 +465,7 @@
 "CloudFormation",
 "FedRAMP",
 "FluxCD",
-"GitOps",
-"SOC 2"
+"GitOps"
 ],
 "themes": [
 "restructuring",
@@ -494,7 +484,6 @@
 "InfoSec",
 "Management",
 "Manager",
-"Need 10",
 "Scope",
 "Strategy"
 ],
@@ -519,9 +508,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"Need 10"
-],
+"terms": [],
 "themes": [],
 "title": "Large Enterprise Account Executive",
 "url": "https://www.rubrik.com/company/careers/departments/job.8223036?gh_jid=8223036"
@@ -531,9 +518,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"Need 10"
-],
+"terms": [],
 "themes": [],
 "title": "Large Enterprise Account Executive",
 "url": "https://www.rubrik.com/company/careers/departments/job.8223043?gh_jid=8223043"
@@ -543,9 +528,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"Need 10"
-],
+"terms": [],
 "themes": [],
 "title": "Large Enterprise Account Executive",
 "url": "https://www.rubrik.com/company/careers/departments/job.8223049?gh_jid=8223049"
@@ -555,9 +538,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"Need 10"
-],
+"terms": [],
 "themes": [],
 "title": "Large Enterprise Account Executive",
 "url": "https://www.rubrik.com/company/careers/departments/job.8223155?gh_jid=8223155"
@@ -567,9 +548,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"Need 8"
-],
+"terms": [],
 "themes": [],
 "title": "Enterprise Account Executive",
 "url": "https://www.rubrik.com/company/careers/departments/job.8223214?gh_jid=8223214"
@@ -599,9 +578,7 @@
 "first_seen": "2026-12-17",
 "loc": "Sydney, Australia",
 "pay": null,
-"terms": [
-"Minimum 5"
-],
+"terms": [],
 "themes": [],
 "title": " Regional Sales Director, ANZ",
 "url": "https://www.rubrik.com/company/careers/departments/job.8223496?gh_jid=8223496"
@@ -721,11 +698,9 @@
 "loc": "Remote",
 "pay": 266000.0,
 "terms": [
-"Direct 24",
 "FedRAMP",
 "GenAI",
-"InfoSec",
-"SOC 2"
+"InfoSec"
 ],
 "themes": [
 "ai"
@@ -787,7 +762,6 @@
 "loc": "London, UK",
 "pay": null,
 "terms": [
-"Hyper-V",
 "PowerShell"
 ],
 "themes": [],
@@ -810,9 +784,7 @@
 "loc": "Tokyo, Japan",
 "pay": null,
 "terms": [
-"Bring 6",
 "Data Security",
-"Engineer II",
 "NetApp"
 ],
 "themes": [],
@@ -840,7 +812,6 @@
 "pay": null,
 "terms": [
 "DeepEval",
-"Engineering 1",
 "FastAPI",
 "LangGraph",
 "LangSmith",
@@ -862,7 +833,6 @@
 "pay": null,
 "terms": [
 "DeepEval",
-"Engineering 1",
 "FastAPI",
 "LangGraph",
 "LangSmith",
@@ -884,7 +854,6 @@
 "pay": null,
 "terms": [
 "DeepEval",
-"Engineering 1",
 "FastAPI",
 "LangGraph",
 "LangSmith",
@@ -906,7 +875,6 @@
 "pay": null,
 "terms": [
 "DeepEval",
-"Engineering 1",
 "FastAPI",
 "LangGraph",
 "LangSmith",
@@ -945,9 +913,7 @@
 "pay": 231500.0,
 "terms": [
 "Manager",
-"Ownership",
-"SOC 1",
-"SOC 2"
+"Ownership"
 ],
 "themes": [
 "legal"
@@ -1039,8 +1005,7 @@
 "terms": [
 "CyberSecurity",
 "FedRAMP",
-"Manager",
-"SOC 2"
+"Manager"
 ],
 "themes": [
 "ai"
@@ -1065,9 +1030,7 @@
 "first_seen": "2026-12-17",
 "loc": "Austin, TX",
 "pay": null,
-"terms": [
-"Need 1"
-],
+"terms": [],
 "themes": [],
 "title": "Regional Director, SMB Sales",
 "url": "https://www.rubrik.com/company/careers/departments/job.8306454?gh_jid=8306454"
@@ -1145,7 +1108,6 @@
 "pay": null,
 "terms": [
 "DeepEval",
-"Engineering 1",
 "FastAPI",
 "LangGraph",
 "LangSmith",
@@ -1167,7 +1129,6 @@
 "pay": null,
 "terms": [
 "DeepEval",
-"Engineering 1",
 "FastAPI",
 "LangGraph",
 "LangSmith",
@@ -1199,9 +1160,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"EXPERIENCE 7"
-],
+"terms": [],
 "themes": [
 "expansion"
 ],
@@ -1233,9 +1192,7 @@
 "first_seen": "2026-12-17",
 "loc": "US - Remote",
 "pay": 264200.0,
-"terms": [
-"Typically 8"
-],
+"terms": [],
 "themes": [],
 "title": "Staff Product Manager, Databases",
 "url": "https://www.rubrik.com/company/careers/departments/job.8327831?gh_jid=8327831"
@@ -1346,8 +1303,7 @@
 "loc": "Bangalore",
 "pay": null,
 "terms": [
-"Regular 1",
-"True 0"
+"Regular 1"
 ],
 "themes": [],
 "title": "Product Management Intern",
@@ -1358,9 +1314,7 @@
 "first_seen": "2026-12-17",
 "loc": "India",
 "pay": null,
-"terms": [
-"Need 5"
-],
+"terms": [],
 "themes": [],
 "title": "Sales Specialist Unstructured Data, India",
 "url": "https://www.rubrik.com/company/careers/departments/job.8345590?gh_jid=8345590"
@@ -1370,9 +1324,7 @@
 "first_seen": "2026-12-17",
 "loc": "London, UK",
 "pay": null,
-"terms": [
-"Need 3"
-],
+"terms": [],
 "themes": [],
 "title": "Regional Director Specialist Sales,International (Unstructured Data)",
 "url": "https://www.rubrik.com/company/careers/departments/job.8349318?gh_jid=8349318"
@@ -1382,10 +1334,7 @@
 "first_seen": "2026-12-17",
 "loc": "bangalore",
 "pay": null,
-"terms": [
-"OAuth 2.0",
-"SAML 2.0"
-],
+"terms": [],
 "themes": [],
 "title": "Software Engineer ",
 "url": "https://www.rubrik.com/company/careers/departments/job.8349847?gh_jid=8349847"
@@ -1395,10 +1344,7 @@
 "first_seen": "2026-12-17",
 "loc": "Bengaluru",
 "pay": null,
-"terms": [
-"OAuth 2.0",
-"SAML 2.0"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer - CPD ",
 "url": "https://www.rubrik.com/company/careers/departments/job.8349850?gh_jid=8349850"
@@ -1445,10 +1391,7 @@
 "Over 12",
 "Rubrik",
 "Structure",
-"Week 12",
-"Weeks 1",
-"Weeks 5",
-"Weeks 8"
+"Week 12"
 ],
 "themes": [
 "ai"
@@ -1569,7 +1512,6 @@
 "pay": null,
 "terms": [
 "DeepEval",
-"Engineering 1",
 "FastAPI",
 "LangGraph",
 "LangSmith",
@@ -1605,9 +1547,7 @@
 "first_seen": "2026-12-17",
 "loc": "Paris, France",
 "pay": null,
-"terms": [
-"Need 5"
-],
+"terms": [],
 "themes": [],
 "title": "Account Executive, Product Sales Specialist - Unstructured Data",
 "url": "https://www.rubrik.com/company/careers/departments/job.8359500?gh_jid=8359500"
@@ -1629,9 +1569,7 @@
 "first_seen": "2026-12-17",
 "loc": "Germany, Remote",
 "pay": null,
-"terms": [
-"Need 7"
-],
+"terms": [],
 "themes": [],
 "title": "MSP Account Executive - DACH",
 "url": "https://www.rubrik.com/company/careers/departments/job.8365152?gh_jid=8365152"
@@ -1661,9 +1599,7 @@
 "first_seen": "2026-12-17",
 "loc": "Germany, Remote",
 "pay": null,
-"terms": [
-"Need 5"
-],
+"terms": [],
 "themes": [],
 "title": "Account Executive, Product Sales Specialist (Unstructured Data) - DACH ",
 "url": "https://www.rubrik.com/company/careers/departments/job.8366991?gh_jid=8366991"
@@ -1674,8 +1610,7 @@
 "loc": "London, United Kingdom",
 "pay": null,
 "terms": [
-"Design",
-"Ideally 5"
+"Design"
 ],
 "themes": [],
 "title": "Sales Transformation Lead International, Specialist Sales ",
@@ -1716,9 +1651,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"Qualifications 15"
-],
+"terms": [],
 "themes": [],
 "title": "Senior GSI Account Executive",
 "url": "https://www.rubrik.com/company/careers/departments/job.8370558?gh_jid=8370558"
@@ -1730,9 +1663,7 @@
 "pay": null,
 "terms": [
 "Big 4",
-"FedRAMP",
-"SOC 2",
-"Top 20"
+"FedRAMP"
 ],
 "themes": [],
 "title": "Senior Information Security Analyst - Customer Trust",
@@ -1743,9 +1674,7 @@
 "first_seen": "2026-12-17",
 "loc": "London",
 "pay": null,
-"terms": [
-"Need 5"
-],
+"terms": [],
 "themes": [],
 "title": "Account Executive, Sales Specialist Unstructured Data - UK",
 "url": "https://www.rubrik.com/company/careers/departments/job.8371479?gh_jid=8371479"
@@ -1769,7 +1698,6 @@
 "pay": null,
 "terms": [
 "Data Security",
-"Required 12",
 "RevOps"
 ],
 "themes": [],
@@ -1782,7 +1710,6 @@
 "loc": "Bangalore, India",
 "pay": null,
 "terms": [
-"Hyper-V",
 "TestIM",
 "TestRail"
 ],
@@ -1798,9 +1725,7 @@
 "first_seen": "2026-12-17",
 "loc": "Bangalore,India",
 "pay": null,
-"terms": [
-"Writer I"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Technical Writer I",
 "url": "https://www.rubrik.com/company/careers/departments/job.8378306?gh_jid=8378306"
@@ -1952,9 +1877,7 @@
 "first_seen": "2026-12-17",
 "loc": "Spain",
 "pay": null,
-"terms": [
-"Desired 15"
-],
+"terms": [],
 "themes": [],
 "title": "Senior GSI Executive - Southern Europe",
 "url": "https://www.rubrik.com/company/careers/departments/job.8382805?gh_jid=8382805"
@@ -1974,9 +1897,7 @@
 "first_seen": "2026-12-17",
 "loc": "Singapore",
 "pay": null,
-"terms": [
-"Qualifications 15"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Global Account Manager - GSI, Singapore",
 "url": "https://www.rubrik.com/company/careers/departments/job.8385224?gh_jid=8385224"
@@ -2084,8 +2005,7 @@
 "Delivery",
 "Hybrid 3",
 "Leadership",
-"Manager",
-"Need 10"
+"Manager"
 ],
 "themes": [
 "ai"
@@ -2128,9 +2048,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo",
 "pay": null,
-"terms": [
-"Need 10"
-],
+"terms": [],
 "themes": [],
 "title": "Large Enterprise Account Executive",
 "url": "https://www.rubrik.com/company/careers/departments/job.8392210?gh_jid=8392210"
@@ -2170,9 +2088,7 @@
 "first_seen": "2026-12-17",
 "loc": "Northeast",
 "pay": null,
-"terms": [
-"Need 5"
-],
+"terms": [],
 "themes": [],
 "title": "SLED Account Executive - Higher Ed",
 "url": "https://www.rubrik.com/company/careers/departments/job.8393718?gh_jid=8393718"
@@ -2194,9 +2110,7 @@
 "first_seen": "2026-12-17",
 "loc": "United States",
 "pay": 187700.0,
-"terms": [
-"Bring 7"
-],
+"terms": [],
 "themes": [],
 "title": "Field Marketing Manager, SLED (West & Central)",
 "url": "https://www.rubrik.com/company/careers/departments/job.8394488?gh_jid=8394488"
@@ -2207,8 +2121,7 @@
 "loc": "Tokyo Japan",
 "pay": null,
 "terms": [
-"Hyper-V",
-"Qualifications 8"
+"Hyper-V"
 ],
 "themes": [],
 "title": "Channel Sales Engineer, Japan",
@@ -2349,9 +2262,7 @@
 "first_seen": "2026-12-17",
 "loc": "Bengaluru",
 "pay": null,
-"terms": [
-"Qualifications 8"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Technical Research Analyst",
 "url": "https://www.rubrik.com/company/careers/departments/job.8401372?gh_jid=8401372"
@@ -2428,8 +2339,7 @@
 "loc": "Tokyo Japan",
 "pay": null,
 "terms": [
-"Hyper-V",
-"Qualifications 8"
+"Hyper-V"
 ],
 "themes": [],
 "title": "Channel Sales Engineer ",
@@ -2459,8 +2369,6 @@
 "GlobalProtect",
 "HashiCorp",
 "NetFlow",
-"SCM Pro",
-"SOC 2",
 "WildFire"
 ],
 "themes": [],
@@ -2523,7 +2431,6 @@
 "loc": "Bangalore",
 "pay": null,
 "terms": [
-"CGPA 8",
 "Data Security"
 ],
 "themes": [
@@ -2673,9 +2580,7 @@
 "first_seen": "2026-12-17",
 "loc": "USA - Remote",
 "pay": 247700.0,
-"terms": [
-"Experience 15"
-],
+"terms": [],
 "themes": [],
 "title": "Vice President, Professional Services",
 "url": "https://www.rubrik.com/company/careers/departments/job.8463864?gh_jid=8463864"
@@ -2717,9 +2622,7 @@
 "first_seen": "2026-12-17",
 "loc": "London, United Kingdom",
 "pay": null,
-"terms": [
-"Ideally 5"
-],
+"terms": [],
 "themes": [],
 "title": "Public Sector Sales Engineer",
 "url": "https://www.rubrik.com/company/careers/departments/job.8484969?gh_jid=8484969"
@@ -2809,9 +2712,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote, EMEA",
 "pay": null,
-"terms": [
-"Need 5"
-],
+"terms": [],
 "themes": [
 "ai"
 ],

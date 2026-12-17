@@ -14,9 +14,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote US",
 "pay": 195000.0,
-"terms": [
-"Top 20"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -60,9 +58,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote US",
 "pay": 195000.0,
-"terms": [
-"USA 6"
-],
+"terms": [],
 "themes": [],
 "title": "Software Engineer II, Fullstack (Capital Orchestration)",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/7749755003"
@@ -257,9 +253,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote US",
 "pay": 260000.0,
-"terms": [
-"USA 13"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -311,9 +305,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote US",
 "pay": 260000.0,
-"terms": [
-"USA 13"
-],
+"terms": [],
 "themes": [],
 "title": "Staff Software Engineer, Backend (Order Platform)   ",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/7819704003"
@@ -533,7 +525,6 @@
 "pay": 250000.0,
 "terms": [
 "InfoSec",
-"SOC 2",
 "Top 10"
 ],
 "themes": [
@@ -549,7 +540,6 @@
 "pay": 203000.0,
 "terms": [
 "InfoSec",
-"SOC 2",
 "Top 10"
 ],
 "themes": [
@@ -575,9 +565,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote US",
 "pay": 357500.0,
-"terms": [
-"USA 21"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Director, Product Management (Financial Platforms)",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/7999793003"
@@ -1097,9 +1085,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote US",
 "pay": 260000.0,
-"terms": [
-"USA 13"
-],
+"terms": [],
 "themes": [],
 "title": "Staff Software Engineer, Frontend (Decisions Orchestration) ",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/8034825003"
@@ -1123,8 +1109,7 @@
 "pay": 183000.0,
 "terms": [
 "Canada 6",
-"InfoSec",
-"SOC 2"
+"InfoSec"
 ],
 "themes": [
 "ai"
@@ -1137,10 +1122,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote Canada",
 "pay": 158000.0,
-"terms": [
-"SOC 1",
-"SSAE 18"
-],
+"terms": [],
 "themes": [
 "integration",
 "launch",
@@ -1176,9 +1158,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote US; San Francisco, California, United States",
 "pay": 250000.0,
-"terms": [
-"USA 12"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1324,7 +1304,6 @@
 "loc": "Remote US",
 "pay": 80000.0,
 "terms": [
-"Specialist I",
 "WooCommerce"
 ],
 "themes": [],
@@ -1376,9 +1355,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote Canada",
 "pay": 158000.0,
-"terms": [
-"Engineer II"
-],
+"terms": [],
 "themes": [],
 "title": "Software Engineer II, Full Stack (Card Pre-Swipe Experience)",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/8042399003"
@@ -1430,9 +1407,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote US",
 "pay": 330000.0,
-"terms": [
-"USA 18"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1529,8 +1504,7 @@
 "ArgoCD",
 "CoreDNS",
 "DevProd",
-"GitOps",
-"Qualifications 10"
+"GitOps"
 ],
 "themes": [],
 "title": "Senior Staff Software Engineer, Backend (Compute Platform)",
@@ -1545,8 +1519,7 @@
 "ArgoCD",
 "CoreDNS",
 "DevProd",
-"GitOps",
-"Qualifications 10"
+"GitOps"
 ],
 "themes": [],
 "title": "Senior Staff Software Engineer, Backend (Compute Platform)",
@@ -1663,9 +1636,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote US",
 "pay": 392500.0,
-"terms": [
-"USA 24"
-],
+"terms": [],
 "themes": [
 "legal"
 ],
@@ -1733,9 +1704,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote US",
 "pay": 225000.0,
-"terms": [
-"USA 9"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer, Backend",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/8197334003"
@@ -1944,9 +1913,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote US",
 "pay": 175000.0,
-"terms": [
-"USA 6"
-],
+"terms": [],
 "themes": [],
 "title": "Affirm Bank Strategic Finance Lead",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/8202709003"
@@ -1956,9 +1923,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote US",
 "pay": 140000.0,
-"terms": [
-"USA 5"
-],
+"terms": [],
 "themes": [],
 "title": "Affirm Bank Accounting Lead",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/8202736003"
@@ -1969,8 +1934,7 @@
 "loc": "New York, New York, United States",
 "pay": null,
 "terms": [
-"Affirm",
-"Specialist I"
+"Affirm"
 ],
 "themes": [],
 "title": "Capital Markets Specialist I, Early Career",
@@ -2098,8 +2062,7 @@
 "loc": "Remote US",
 "pay": 195000.0,
 "terms": [
-"InfoSec",
-"SOC 2"
+"InfoSec"
 ],
 "themes": [
 "expansion",
@@ -2114,8 +2077,7 @@
 "loc": "Remote Canada",
 "pay": 158000.0,
 "terms": [
-"InfoSec",
-"SOC 2"
+"InfoSec"
 ],
 "themes": [
 "expansion",
@@ -2214,9 +2176,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote US",
 "pay": 110000.0,
-"terms": [
-"Specialist II"
-],
+"terms": [],
 "themes": [],
 "title": "Client Success Support Specialist II",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/8219403003"
@@ -2226,9 +2186,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote US",
 "pay": 155000.0,
-"terms": [
-"USA 5"
-],
+"terms": [],
 "themes": [],
 "title": "BSA Compliance Manager - Affirm Bank",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/8219408003"
@@ -2281,7 +2239,6 @@
 "loc": "Remote US",
 "pay": 70000.0,
 "terms": [
-"Associate II",
 "Minimum 1"
 ],
 "themes": [],
@@ -2294,7 +2251,6 @@
 "loc": "Remote US",
 "pay": 70000.0,
 "terms": [
-"Associate II",
 "Minimum 1"
 ],
 "themes": [],
@@ -2506,8 +2462,7 @@
 "loc": "Remote US",
 "pay": 195000.0,
 "terms": [
-"AuditBoard",
-"USA 6"
+"AuditBoard"
 ],
 "themes": [],
 "title": "Affirm Bank Enterprise Risk Management Manager",

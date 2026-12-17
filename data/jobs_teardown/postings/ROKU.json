@@ -4,9 +4,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts",
 "pay": 273800.0,
-"terms": [
-"Have 10"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -18,9 +16,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York",
 "pay": 301500.0,
-"terms": [
-"Have 10"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -32,9 +28,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Jose, California",
 "pay": 301500.0,
-"terms": [
-"Have 10"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -240,9 +234,7 @@
 "pay": 390050.0,
 "terms": [
 "CockroachDB",
-"GenAI",
-"Have 10",
-"Scala 3"
+"GenAI"
 ],
 "themes": [
 "ai"
@@ -255,9 +247,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Jose, California",
 "pay": 301500.0,
-"terms": [
-"Have 10"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -388,9 +378,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Jose, California",
 "pay": 364100.0,
-"terms": [
-"Have 5"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -577,7 +565,6 @@
 "BrightScript",
 "HbbTV",
 "OpenCode",
-"Required 7",
 "SceneGraph"
 ],
 "themes": [
@@ -756,9 +743,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Jose, California",
 "pay": 237450.0,
-"terms": [
-"Have 15"
-],
+"terms": [],
 "themes": [],
 "title": "Lead Product Manager, Experimentation Platform",
 "url": "https://www.weareroku.com/jobs/8353826?gh_jid=8353826"
@@ -828,9 +813,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York",
 "pay": 301500.0,
-"terms": [
-"Have 10"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -842,9 +825,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts",
 "pay": 273800.0,
-"terms": [
-"Have 10"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -876,9 +857,7 @@
 "first_seen": "2026-12-17",
 "loc": "Austin, Texas",
 "pay": 364100.0,
-"terms": [
-"Have 5"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -890,9 +869,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts",
 "pay": null,
-"terms": [
-"Have 5"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -904,9 +881,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, New York",
 "pay": null,
-"terms": [
-"Have 5"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -918,9 +893,7 @@
 "first_seen": "2026-12-17",
 "loc": "Santa Monica, California",
 "pay": 364100.0,
-"terms": [
-"Have 5"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1010,7 +983,6 @@
 "loc": "Aarhus, Denmark",
 "pay": null,
 "terms": [
-"DKK 1",
 "OpenTelemetry"
 ],
 "themes": [
@@ -1143,9 +1115,7 @@
 "first_seen": "2026-12-17",
 "loc": "Toronto, Canada",
 "pay": null,
-"terms": [
-"CAD 85"
-],
+"terms": [],
 "themes": [],
 "title": "Account Manager",
 "url": "https://www.weareroku.com/jobs/8484853?gh_jid=8484853"

@@ -42,7 +42,6 @@
 "loc": "Remote, USA",
 "pay": 188250.0,
 "terms": [
-"Roughly 3",
 "Tier 3"
 ],
 "themes": [
@@ -73,8 +72,7 @@
 "loc": "Remote, USA",
 "pay": 186500.0,
 "terms": [
-"PyMC",
-"Qualifications 8"
+"PyMC"
 ],
 "themes": [
 "ai"
@@ -101,7 +99,6 @@
 "pay": 180500.0,
 "terms": [
 "Mental",
-"Qualifications 5",
 "Tier 3"
 ],
 "themes": [],
@@ -163,7 +160,6 @@
 "loc": "Remote, USA",
 "pay": 261750.0,
 "terms": [
-"SOC 2",
 "Tier 3"
 ],
 "themes": [
@@ -193,7 +189,6 @@
 "loc": "Remote, USA; Remote, Canada",
 "pay": 204250.0,
 "terms": [
-"Qualifications 8",
 "Tier 3"
 ],
 "themes": [],
@@ -232,7 +227,6 @@
 "loc": "Remote, USA",
 "pay": 185750.0,
 "terms": [
-"Bar 7",
 "Engineer II",
 "FreeRTOS",
 "Senior II",
@@ -261,8 +255,7 @@
 "AutoGen",
 "CrewAI",
 "LangGraph",
-"Tier 3",
-"Top 10"
+"Tier 3"
 ],
 "themes": [
 "ai"
@@ -293,7 +286,6 @@
 "pay": 210500.0,
 "terms": [
 "MarTech",
-"Operations 12",
 "Tier 3"
 ],
 "themes": [
@@ -396,7 +388,6 @@
 "terms": [
 "ArgoCD",
 "ElastiCache",
-"Engineer II",
 "Tier 3"
 ],
 "themes": [
@@ -542,7 +533,6 @@
 "loc": "Remote, USA ; Remote, Canada",
 "pay": 170750.0,
 "terms": [
-"September 30",
 "Tier 3"
 ],
 "themes": [
@@ -557,7 +547,6 @@
 "loc": "Remote, USA",
 "pay": 134250.0,
 "terms": [
-"November 30",
 "Tier 3"
 ],
 "themes": [],

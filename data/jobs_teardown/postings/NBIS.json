@@ -49,9 +49,7 @@
 "first_seen": "2026-12-17",
 "loc": "Amsterdam, Netherlands; Remote - Europe",
 "pay": null,
-"terms": [
-"Optimize I"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Hypervisor Engineer",
 "url": "https://careers.nebius.com/?gh_jid=4383058101"
@@ -144,9 +142,7 @@
 "first_seen": "2026-12-17",
 "loc": "London, United Kingdom; Remote - Europe",
 "pay": null,
-"terms": [
-"Optimize I"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Hypervisor Engineer",
 "url": "https://careers.nebius.com/?gh_jid=4558238101"
@@ -239,7 +235,6 @@
 "loc": "Amsterdam, Netherlands",
 "pay": null,
 "terms": [
-"Bring 7",
 "Manager"
 ],
 "themes": [],
@@ -263,9 +258,7 @@
 "first_seen": "2026-12-17",
 "loc": "Germany; Israel; Netherlands; Prague, Czech Republic; Remote - Europe; United Kingdom",
 "pay": null,
-"terms": [
-"SOC 2"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Data Engineer",
 "url": "https://careers.nebius.com/?gh_jid=4724503101"
@@ -288,9 +281,7 @@
 "first_seen": "2026-12-17",
 "loc": "New Jersey, United States",
 "pay": 192500.0,
-"terms": [
-"Tier III"
-],
+"terms": [],
 "themes": [],
 "title": "Manager, Data Center Facilities",
 "url": "https://careers.nebius.com/?gh_jid=4752950101"
@@ -615,8 +606,6 @@
 "loc": "Lappeenranta, Finland",
 "pay": null,
 "terms": [
-"Experience 8",
-"OSHA 30",
 "Tier III",
 "Tier IV"
 ],
@@ -945,8 +934,7 @@
 "loc": "Amsterdam, Netherlands; Remote - Europe",
 "pay": null,
 "terms": [
-"Manager",
-"SOC 2"
+"Manager"
 ],
 "themes": [],
 "title": "Technical Program Manager, Data Centers",
@@ -981,9 +969,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York City, New York, United States",
 "pay": 185600.0,
-"terms": [
-"Have 6"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1020,9 +1006,7 @@
 "first_seen": "2026-12-17",
 "loc": "Lappeenranta, Finland",
 "pay": null,
-"terms": [
-"Experience 2"
-],
+"terms": [],
 "themes": [],
 "title": "Mechanical Data Center Operations Technician ",
 "url": "https://careers.nebius.com/?gh_jid=4911001101"
@@ -1056,9 +1040,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote",
 "pay": null,
-"terms": [
-"Requirements 5"
-],
+"terms": [],
 "themes": [
 "restructuring"
 ],
@@ -1214,9 +1196,7 @@
 "pay": null,
 "terms": [
 "EnCase",
-"Experience 7",
-"PowerShell",
-"SOC 2"
+"PowerShell"
 ],
 "themes": [],
 "title": "DFIR Lead",
@@ -1252,8 +1232,7 @@
 "loc": "Amsterdam, Netherlands; London, United Kingdom; Remote - Europe",
 "pay": null,
 "terms": [
-"Manager",
-"Requirements 5"
+"Manager"
 ],
 "themes": [],
 "title": "Senior Technical Project Manager - VPC",
@@ -1487,7 +1466,6 @@
 "pay": null,
 "terms": [
 "DevTools",
-"Have 5",
 "WebKit"
 ],
 "themes": [
@@ -1512,7 +1490,6 @@
 "loc": "Tel Aviv, Israel",
 "pay": null,
 "terms": [
-"Around 8",
 "Tier 3"
 ],
 "themes": [],
@@ -1524,9 +1501,7 @@
 "first_seen": "2026-12-17",
 "loc": "United States",
 "pay": 170000.0,
-"terms": [
-"Have 7"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1539,9 +1514,7 @@
 "loc": "Remote - Europe",
 "pay": null,
 "terms": [
-"Minimum 6",
-"PoCs",
-"SOC 2"
+"PoCs"
 ],
 "themes": [],
 "title": "Security Solutions Engineer",
@@ -1552,9 +1525,7 @@
 "first_seen": "2026-12-17",
 "loc": "Israel",
 "pay": null,
-"terms": [
-"Have 6"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1604,9 +1575,7 @@
 "first_seen": "2026-12-17",
 "loc": "M\u00e4nts\u00e4l\u00e4, Finland",
 "pay": null,
-"terms": [
-"Experience 2"
-],
+"terms": [],
 "themes": [],
 "title": "Data Center Operations Technician",
 "url": "https://careers.nebius.com/?gh_jid=4951062101"
@@ -1701,9 +1670,7 @@
 "first_seen": "2026-12-17",
 "loc": "United States",
 "pay": 170000.0,
-"terms": [
-"NFPA 70"
-],
+"terms": [],
 "themes": [],
 "title": "Electrical Design Engineer - Data Centers ",
 "url": "https://careers.nebius.com/?gh_jid=4956472101"
@@ -1724,8 +1691,7 @@
 "loc": "Israel",
 "pay": null,
 "terms": [
-"PowerShell",
-"SOC 2"
+"PowerShell"
 ],
 "themes": [],
 "title": "Security Engineering Lead",
@@ -1750,7 +1716,6 @@
 "pay": null,
 "terms": [
 "PowerShell",
-"SOC II",
 "SecOps"
 ],
 "themes": [],
@@ -1774,9 +1739,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - Europe",
 "pay": null,
-"terms": [
-"OAuth 2.0"
-],
+"terms": [],
 "themes": [],
 "title": "Application Integration Developer",
 "url": "https://careers.nebius.com/?gh_jid=4965522101"
@@ -1797,8 +1760,7 @@
 "loc": "Amsterdam, Netherlands; Berlin, Germany; United Kingdom",
 "pay": null,
 "terms": [
-"Layer 7",
-"Manage 4"
+"Layer 7"
 ],
 "themes": [],
 "title": "Senior/Tech Lead Backend Engineer (Managed Kubernetes)",
@@ -1821,11 +1783,7 @@
 "pay": null,
 "terms": [
 "NameID",
-"OAuth 2.0",
-"PowerShell",
-"SAML 2.0",
-"SCIM 2.0",
-"SOC 2"
+"PowerShell"
 ],
 "themes": [
 "winddown"
@@ -1940,9 +1898,7 @@
 "AntiDDOS",
 "DevSecOps",
 "FortiManager",
-"Layer 3",
 "Layer 7",
-"NSE 4",
 "NetBox",
 "SaltStack"
 ],
@@ -1967,7 +1923,6 @@
 "pay": null,
 "terms": [
 "Day-0",
-"Equinix IX",
 "NetBox",
 "PoPs",
 "Sev-1"
@@ -2011,10 +1966,8 @@
 "loc": "Prague, Czech Republic",
 "pay": null,
 "terms": [
-"OAuth 2.0",
 "OpenID",
-"PowerShell",
-"SAML 2.0"
+"PowerShell"
 ],
 "themes": [],
 "title": "Junior Identity & Access Engineer (Early Talent)",
@@ -2079,7 +2032,6 @@
 "pay": null,
 "terms": [
 "DevTools",
-"Have 5",
 "WebKit"
 ],
 "themes": [
@@ -2411,9 +2363,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tel Aviv, Israel",
 "pay": null,
-"terms": [
-"SOC 2"
-],
+"terms": [],
 "themes": [],
 "title": "Security Compliance Coordinator",
 "url": "https://careers.nebius.com/?gh_jid=4997919101"
@@ -2512,9 +2462,7 @@
 "first_seen": "2026-12-17",
 "loc": "United States",
 "pay": 199500.0,
-"terms": [
-"Qualifications 12"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -2581,9 +2529,7 @@
 "first_seen": "2026-12-17",
 "loc": "London, United Kingdom",
 "pay": null,
-"terms": [
-"Have 8"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -2595,9 +2541,7 @@
 "first_seen": "2026-12-17",
 "loc": "Amsterdam, Netherlands",
 "pay": null,
-"terms": [
-"Have 8"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -2609,9 +2553,7 @@
 "first_seen": "2026-12-17",
 "loc": "Zurich, Switzerland",
 "pay": null,
-"terms": [
-"Have 8"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -2670,7 +2612,6 @@
 "pay": null,
 "terms": [
 "DevTools",
-"Have 5",
 "WebGL"
 ],
 "themes": [
@@ -2708,7 +2649,6 @@
 "pay": null,
 "terms": [
 "DevTools",
-"Have 5",
 "WebGL"
 ],
 "themes": [
@@ -2877,9 +2817,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - Europe",
 "pay": null,
-"terms": [
-"Oversee 24"
-],
+"terms": [],
 "themes": [
 "capacity"
 ],
@@ -2891,9 +2829,7 @@
 "first_seen": "2026-12-17",
 "loc": "Israel",
 "pay": null,
-"terms": [
-"Oversee 24"
-],
+"terms": [],
 "themes": [
 "capacity"
 ],
@@ -2906,11 +2842,7 @@
 "loc": "Minnesota, United States",
 "pay": 60000.0,
 "terms": [
-"Overview",
-"Weeks 1",
-"Weeks 11",
-"Weeks 4",
-"Weeks 8"
+"Overview"
 ],
 "themes": [
 "winddown"
@@ -3026,9 +2958,7 @@
 "first_seen": "2026-12-17",
 "loc": "Amsterdam, Netherlands",
 "pay": null,
-"terms": [
-"Experience 5"
-],
+"terms": [],
 "themes": [],
 "title": "Business Operations Team Lead",
 "url": "https://careers.nebius.com/?gh_jid=5018233101"
@@ -3038,9 +2968,7 @@
 "first_seen": "2026-12-17",
 "loc": "Amsterdam, Netherlands",
 "pay": null,
-"terms": [
-"Data 4"
-],
+"terms": [],
 "themes": [],
 "title": "Account Receivable Accountant",
 "url": "https://careers.nebius.com/?gh_jid=5020394101"
@@ -3132,7 +3060,6 @@
 "loc": "New York City, New York, United States",
 "pay": 185750.0,
 "terms": [
-"Have 5",
 "TanStack",
 "WorkOS"
 ],
@@ -3225,7 +3152,6 @@
 "loc": "Amsterdam, Netherlands",
 "pay": null,
 "terms": [
-"Around 5",
 "Tier 3"
 ],
 "themes": [],
@@ -3247,9 +3173,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tel Aviv, Israel",
 "pay": null,
-"terms": [
-"SOC 2"
-],
+"terms": [],
 "themes": [],
 "title": "Legal Counsel \u2014 Cyber Security, Technology Safety & Physical Security ",
 "url": "https://careers.nebius.com/?gh_jid=5029513101"
@@ -3428,7 +3352,6 @@
 "loc": "United States",
 "pay": 160940.0,
 "terms": [
-"Bring 5",
 "CompTIA"
 ],
 "themes": [
@@ -3443,7 +3366,6 @@
 "loc": "Singapore",
 "pay": null,
 "terms": [
-"Bring 7",
 "Manager"
 ],
 "themes": [],
@@ -3523,9 +3445,7 @@
 "first_seen": "2026-12-17",
 "loc": "Amsterdam, Netherlands; Remote - Europe",
 "pay": null,
-"terms": [
-"Bring 8"
-],
+"terms": [],
 "themes": [],
 "title": "Development Lead",
 "url": "https://careers.nebius.com/?gh_jid=5048630101"
@@ -3650,9 +3570,7 @@
 "first_seen": "2026-12-17",
 "loc": "Amsterdam, Netherlands; London, United Kingdom; Zurich, Switzerland",
 "pay": null,
-"terms": [
-"Have 6"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -3700,7 +3618,6 @@
 "loc": "Amsterdam, Netherlands; London, United Kingdom; Remote - Europe; Tel Aviv, Israel",
 "pay": null,
 "terms": [
-"Have 3",
 "InfiniBand",
 "Manager"
 ],
@@ -3750,7 +3667,6 @@
 "loc": "B\u00e9thune, Pas-de-Calais, France",
 "pay": null,
 "terms": [
-"Bring 7",
 "Manager"
 ],
 "themes": [],
@@ -3806,7 +3722,6 @@
 "pay": null,
 "terms": [
 "Livre VI",
-"SSIAP 2",
 "SoWs"
 ],
 "themes": [],

@@ -32,7 +32,6 @@
 "loc": "Virginia",
 "pay": 270000.0,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -48,7 +47,6 @@
 "loc": "Miami",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -62,7 +60,6 @@
 "loc": "Zurich",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -89,7 +86,6 @@
 "loc": "S\u00e3o Paulo",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -103,7 +99,6 @@
 "loc": "Buenos Aires",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -119,7 +114,6 @@
 "loc": "S\u00e3o Paulo",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -162,7 +156,6 @@
 "loc": "Virginia",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -176,9 +169,6 @@
 "loc": "Buenos Aires",
 "pay": null,
 "terms": [
-"FOR 1",
-"HAS 1",
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -192,7 +182,6 @@
 "loc": "Miami",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -206,7 +195,6 @@
 "loc": "Ciudad de M\u00e9xico",
 "pay": null,
 "terms": [
-"IFRS 9",
 "NuCare",
 "NuLanguage"
 ],
@@ -222,7 +210,6 @@
 "loc": "Ciudad de M\u00e9xico",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -262,7 +249,6 @@
 "loc": "Buenos Aires",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -308,7 +294,6 @@
 "loc": "Ciudad de M\u00e9xico",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "Managers",
 "NuCare",
 "NuLanguage"
@@ -338,7 +323,6 @@
 "loc": "Zurich",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -352,10 +336,8 @@
 "loc": "Miami",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
-"NuLanguage",
-"Regulation V"
+"NuLanguage"
 ],
 "themes": [
 "legal"
@@ -369,7 +351,6 @@
 "loc": "Ciudad de M\u00e9xico",
 "pay": null,
 "terms": [
-"AMIB 3",
 "NuCare",
 "NuLanguage"
 ],
@@ -383,7 +364,6 @@
 "loc": "Palo Alto",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -412,7 +392,6 @@
 "loc": "Ciudad de M\u00e9xico",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -426,7 +405,6 @@
 "loc": "S\u00e3o Paulo",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -479,8 +457,6 @@
 "pay": null,
 "terms": [
 "Big 4",
-"IFRS 18",
-"IFRS 9",
 "NuCare",
 "NuLanguage",
 "RoMM"
@@ -495,7 +471,6 @@
 "loc": "Miami",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -511,7 +486,6 @@
 "loc": "Palo Alto",
 "pay": 113700.0,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -526,7 +500,6 @@
 "pay": null,
 "terms": [
 "DataBricks",
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -540,7 +513,6 @@
 "loc": "Miami",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -554,7 +526,6 @@
 "loc": "S\u00e3o Paulo",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -584,7 +555,6 @@
 "loc": "Virginia",
 "pay": 175200.0,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -597,9 +567,7 @@
 "first_seen": "2026-12-17",
 "loc": "Palo Alto",
 "pay": null,
-"terms": [
-"PROCESS 1"
-],
+"terms": [],
 "themes": [],
 "title": "Head of Design, Digital Assets",
 "url": "https://jobs.ashbyhq.com/nubank/691d4bd9-7b3c-4488-b33b-e8a7dda0fe0c"
@@ -648,9 +616,7 @@
 "first_seen": "2026-12-17",
 "loc": "Toronto",
 "pay": null,
-"terms": [
-"Hybrid 2"
-],
+"terms": [],
 "themes": [],
 "title": "Engineering Director - Toronto",
 "url": "https://jobs.ashbyhq.com/nubank/70ea401f-c84b-4983-9c1d-92a4266db16b"
@@ -676,10 +642,8 @@
 "loc": "S\u00e3o Paulo",
 "pay": null,
 "terms": [
-"IFRS 9",
 "NuCare",
-"NuLanguage",
-"Resolution 4"
+"NuLanguage"
 ],
 "themes": [
 "collections"
@@ -692,10 +656,7 @@
 "first_seen": "2026-12-17",
 "loc": "S\u00e3o Paulo",
 "pay": null,
-"terms": [
-"Form 20",
-"Form 6"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Director: Corporate Governance & Public Company Reporting",
 "url": "https://jobs.ashbyhq.com/nubank/89adcaf5-939e-45dd-a521-b02899d167d7"
@@ -769,7 +730,6 @@
 "loc": "S\u00e3o Paulo",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -783,7 +743,6 @@
 "loc": "S\u00e3o Paulo",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -797,7 +756,6 @@
 "loc": "Miami",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage",
 "RoPA"
@@ -827,7 +785,6 @@
 "loc": "S\u00e3o Paulo",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -843,7 +800,6 @@
 "loc": "Miami",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -875,9 +831,7 @@
 "first_seen": "2026-12-17",
 "loc": "Miami",
 "pay": null,
-"terms": [
-"PROCESS 1"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Staff Product Designer, Global Expansion",
 "url": "https://jobs.ashbyhq.com/nubank/a7e55abf-570f-4dc6-8b4b-b542c943e48b"
@@ -888,7 +842,6 @@
 "loc": "S\u00e3o Paulo",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -915,7 +868,6 @@
 "loc": "Bogota",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -944,7 +896,6 @@
 "loc": "Miami",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "LatAm",
 "NuCare",
 "NuLanguage",
@@ -976,7 +927,6 @@
 "loc": "S\u00e3o Paulo",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -992,7 +942,6 @@
 "loc": "S\u00e3o Paulo",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -1020,7 +969,6 @@
 "loc": "S\u00e3o Paulo",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -1036,7 +984,6 @@
 "loc": "S\u00e3o Paulo",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -1050,7 +997,6 @@
 "loc": "S\u00e3o Paulo",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage",
 "Top 10"
@@ -1068,7 +1014,6 @@
 "pay": null,
 "terms": [
 "FinOps",
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -1082,7 +1027,6 @@
 "loc": "Buenos Aires",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "LangGraph"
 ],
 "themes": [
@@ -1110,7 +1054,6 @@
 "pay": null,
 "terms": [
 "AppSec",
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -1137,7 +1080,6 @@
 "loc": "S\u00e3o Paulo",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -1165,7 +1107,6 @@
 "loc": "Bogota",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -1194,8 +1135,7 @@
 "loc": "Miami",
 "pay": null,
 "terms": [
-"NuScore",
-"PROCESS 1"
+"NuScore"
 ],
 "themes": [],
 "title": "Staff Product Designer, Credit Builder",
@@ -1220,7 +1160,6 @@
 "loc": "S\u00e3o Paulo",
 "pay": null,
 "terms": [
-"Hybrid 2",
 "NuCare",
 "NuLanguage"
 ],
@@ -1261,8 +1200,6 @@
 "loc": "Miami",
 "pay": null,
 "terms": [
-"Hybrid 2",
-"IFRS 9",
 "NuCare",
 "NuLanguage"
 ],

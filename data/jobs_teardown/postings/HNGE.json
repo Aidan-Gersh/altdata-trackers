@@ -111,9 +111,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco-HQ",
 "pay": 187600.0,
-"terms": [
-"SOC 2"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer - Frontend ",
 "url": "https://jobs.ashbyhq.com/hinge-health/1f31b983-ea99-4c4e-ad93-5b406d66d66c"
@@ -134,8 +132,7 @@
 "loc": "San Francisco-HQ",
 "pay": 187600.0,
 "terms": [
-"HingeSelect",
-"SOC 2"
+"HingeSelect"
 ],
 "themes": [],
 "title": "Senior Software Engineer - Accounts",
@@ -157,8 +154,6 @@
 "loc": "San Francisco-HQ",
 "pay": 285000.0,
 "terms": [
-"FIRST 3",
-"FIRST 6",
 "Lead 2",
 "SplitIO"
 ],
@@ -172,9 +167,7 @@
 "loc": "San Francisco-HQ",
 "pay": 285000.0,
 "terms": [
-"Enablement",
-"FIRST 3",
-"FIRST 6"
+"Enablement"
 ],
 "themes": [],
 "title": "Engineering Manager, Program Enablement",
@@ -230,8 +223,7 @@
 "pay": 188100.0,
 "terms": [
 "HingeSelect",
-"NestJS",
-"SOC 2"
+"NestJS"
 ],
 "themes": [
 "ai"
@@ -296,9 +288,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco-HQ",
 "pay": 187700.0,
-"terms": [
-"SOC 2"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -370,7 +360,6 @@
 "loc": "San Francisco-HQ",
 "pay": 167500.0,
 "terms": [
-"Engineer II",
 "First 30"
 ],
 "themes": [],
@@ -531,11 +520,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco-HQ",
 "pay": 195000.0,
-"terms": [
-"FIRST 3",
-"FIRST 6",
-"SOC 2"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -547,9 +532,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco-HQ",
 "pay": 206000.0,
-"terms": [
-"SOC 2"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Site Reliability Engineer",
 "url": "https://jobs.ashbyhq.com/hinge-health/9f06df99-a5c6-47bf-92c1-e92c725e6a5a"
@@ -559,10 +542,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote US",
 "pay": 158200.0,
-"terms": [
-"FIRST 3",
-"FIRST 6"
-],
+"terms": [],
 "themes": [],
 "title": "GI Clinical Commercial Consultant (APP)",
 "url": "https://jobs.ashbyhq.com/hinge-health/9fbbc3fb-c467-4af6-92be-326cd61c6ef0"
@@ -613,8 +593,7 @@
 "loc": "San Francisco-HQ",
 "pay": 187600.0,
 "terms": [
-"HingeSelect",
-"SOC 2"
+"HingeSelect"
 ],
 "themes": [],
 "title": "Senior Software Engineer - Backend",
@@ -649,10 +628,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco-HQ",
 "pay": 150968.0,
-"terms": [
-"FIRST 3",
-"FIRST 6"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -676,10 +652,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco-HQ",
 "pay": 190000.0,
-"terms": [
-"FIRST 3",
-"FIRST 6"
-],
+"terms": [],
 "themes": [],
 "title": "Event Content & Strategy Lead",
 "url": "https://jobs.ashbyhq.com/hinge-health/c242440d-5e2e-4c6b-9968-431fd7c2b125"
@@ -700,8 +673,7 @@
 "loc": "San Francisco-HQ",
 "pay": 234000.0,
 "terms": [
-"PySpark",
-"SOC 2"
+"PySpark"
 ],
 "themes": [],
 "title": "Staff Data Engineer - Data & ML Platform",
@@ -734,10 +706,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote US",
 "pay": 158200.0,
-"terms": [
-"FIRST 3",
-"FIRST 6"
-],
+"terms": [],
 "themes": [],
 "title": "Neurology Advanced Practice Provider",
 "url": "https://jobs.ashbyhq.com/hinge-health/d43aa6aa-5efe-4f67-a745-1be877513e78"
@@ -772,7 +741,6 @@
 "loc": "San Francisco-HQ",
 "pay": 263700.0,
 "terms": [
-"Have 4",
 "NestJS"
 ],
 "themes": [
@@ -786,10 +754,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote US",
 "pay": 239000.0,
-"terms": [
-"OAuth 2.0",
-"SOC 2"
-],
+"terms": [],
 "themes": [],
 "title": "Lead Security Engineer",
 "url": "https://jobs.ashbyhq.com/hinge-health/da7155c4-75c7-418a-a693-2171d6095d4b"
@@ -820,8 +785,7 @@
 "loc": "Montreal",
 "pay": null,
 "terms": [
-"CloudFormation",
-"SOC 2"
+"CloudFormation"
 ],
 "themes": [
 "ai"
@@ -924,8 +888,6 @@
 "pay": 230000.0,
 "terms": [
 "Builder",
-"FIRST 3",
-"FIRST 6",
 "Management"
 ],
 "themes": [

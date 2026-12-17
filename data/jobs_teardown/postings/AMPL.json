@@ -37,8 +37,6 @@
 "loc": "New York City",
 "pay": 242500.0,
 "terms": [
-"Almost 3",
-"Analytics 4",
 "First 90"
 ],
 "themes": [],
@@ -175,7 +173,6 @@
 "loc": "San Francisco ",
 "pay": 248500.0,
 "terms": [
-"Have 7",
 "NestJS"
 ],
 "themes": [
@@ -201,10 +198,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco ",
 "pay": null,
-"terms": [
-"SOC 2",
-"Support 2"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -424,9 +418,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco ",
 "pay": null,
-"terms": [
-"Developer I"
-],
+"terms": [],
 "themes": [
 "integration"
 ],

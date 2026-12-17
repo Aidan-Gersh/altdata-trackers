@@ -14,9 +14,7 @@
 "first_seen": "2026-12-17",
 "loc": "Palo Alto, CA",
 "pay": 120000.0,
-"terms": [
-"Require 5"
-],
+"terms": [],
 "themes": [],
 "title": "Physical Security Manager",
 "url": "https://jobs.lever.co/palantir/0492e9c4-9ba9-4da0-896f-75be5151bae9"
@@ -82,9 +80,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY",
 "pay": 167500.0,
-"terms": [
-"Require 5"
-],
+"terms": [],
 "themes": [
 "legal"
 ],
@@ -121,9 +117,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY",
 "pay": 105000.0,
-"terms": [
-"Require 2"
-],
+"terms": [],
 "themes": [],
 "title": "Talent Program and Events Strategist",
 "url": "https://jobs.lever.co/palantir/133e2f49-685b-4234-b118-8d8e6851fb2e"
@@ -143,9 +137,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY",
 "pay": 167500.0,
-"terms": [
-"Required 1"
-],
+"terms": [],
 "themes": [],
 "title": "Forward Deployed Software Engineer - Warp Speed",
 "url": "https://jobs.lever.co/palantir/13f99633-43b5-4459-8e84-25073f257c18"
@@ -158,9 +150,7 @@
 "terms": [
 "FedRAMP",
 "InfoSec",
-"OAuth 2.0",
 "PowerShell",
-"Require 5",
 "WebAuthn"
 ],
 "themes": [
@@ -177,9 +167,7 @@
 "terms": [
 "FedRAMP",
 "InfoSec",
-"OAuth 2.0",
 "PowerShell",
-"Require 5",
 "WebAuthn"
 ],
 "themes": [
@@ -215,9 +203,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY",
 "pay": 167500.0,
-"terms": [
-"Require 5"
-],
+"terms": [],
 "themes": [],
 "title": "Deal Team - Business Affairs",
 "url": "https://jobs.lever.co/palantir/16a1b500-13fe-4c22-ad89-372093b462da"
@@ -227,9 +213,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY",
 "pay": 100000.0,
-"terms": [
-"Require 3"
-],
+"terms": [],
 "themes": [],
 "title": "Legal Operations Specialist",
 "url": "https://jobs.lever.co/palantir/18383723-04a2-44ae-ae58-1166a76f0859"
@@ -299,9 +283,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY",
 "pay": 172500.0,
-"terms": [
-"Require 5"
-],
+"terms": [],
 "themes": [],
 "title": "Information Security Engineer - Infrastructure Security",
 "url": "https://jobs.lever.co/palantir/1e77a5e8-9843-4516-a186-7c24f0ff07a0"
@@ -355,9 +337,7 @@
 "first_seen": "2026-12-17",
 "loc": "Washington, D.C.",
 "pay": 58000.0,
-"terms": [
-"Require 2"
-],
+"terms": [],
 "themes": [],
 "title": "Support Specialist",
 "url": "https://jobs.lever.co/palantir/242321ea-cd7a-4240-bf23-2f995975ab5a"
@@ -397,9 +377,7 @@
 "first_seen": "2026-12-17",
 "loc": "Washington, D.C.",
 "pay": 172500.0,
-"terms": [
-"Require 4"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer, Substrate",
 "url": "https://jobs.lever.co/palantir/26176860-7b27-412a-9959-d8b8705acf53"
@@ -409,10 +387,7 @@
 "first_seen": "2026-12-17",
 "loc": "Washington, D.C.",
 "pay": 108500.0,
-"terms": [
-"Require 3",
-"SOC 2"
-],
+"terms": [],
 "themes": [],
 "title": "Supply Chain Security Analyst",
 "url": "https://jobs.lever.co/palantir/26c63e91-64bb-4a9d-8b24-f51754bffb83"
@@ -422,9 +397,7 @@
 "first_seen": "2026-12-17",
 "loc": "London, United Kingdom",
 "pay": null,
-"terms": [
-"Expect 25"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -436,9 +409,7 @@
 "first_seen": "2026-12-17",
 "loc": "Washington, D.C.",
 "pay": 167500.0,
-"terms": [
-"Require 2"
-],
+"terms": [],
 "themes": [],
 "title": "Forward Deployed Software Engineer  - Edge Autonomous Systems",
 "url": "https://jobs.lever.co/palantir/27bf5707-96fa-460e-8a5b-53bc192ca87b"
@@ -469,8 +440,7 @@
 "loc": "Palo Alto, CA",
 "pay": 93500.0,
 "terms": [
-"Initially 4",
-"Require 3"
+"Initially 4"
 ],
 "themes": [],
 "title": "Contract Operations",
@@ -481,9 +451,7 @@
 "first_seen": "2026-12-17",
 "loc": "Seoul, South Korea",
 "pay": null,
-"terms": [
-"Expect 25"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -495,9 +463,7 @@
 "first_seen": "2026-12-17",
 "loc": "Washington, D.C.",
 "pay": 167500.0,
-"terms": [
-"Require 5"
-],
+"terms": [],
 "themes": [],
 "title": "Deal Team - Business Affairs",
 "url": "https://jobs.lever.co/palantir/2add8e90-c65a-4684-8c0d-6dfa7a541871"
@@ -509,9 +475,7 @@
 "pay": 118500.0,
 "terms": [
 "AutoPkg",
-"FleetDM",
-"Jamf Pro",
-"Require 5"
+"FleetDM"
 ],
 "themes": [],
 "title": "Endpoint Systems Engineer",
@@ -523,8 +487,7 @@
 "loc": "Washington, D.C.",
 "pay": null,
 "terms": [
-"Initially 4",
-"Require 3"
+"Initially 4"
 ],
 "themes": [],
 "title": "Contract Operations",
@@ -546,8 +509,7 @@
 "loc": "London, United Kingdom",
 "pay": null,
 "terms": [
-"ElasticSearch",
-"Require 6"
+"ElasticSearch"
 ],
 "themes": [],
 "title": "Senior Backend Software Engineer - Infrastructure",
@@ -569,8 +531,7 @@
 "loc": "New York, NY",
 "pay": 167500.0,
 "terms": [
-"CircleCI",
-"Require 2"
+"CircleCI"
 ],
 "themes": [],
 "title": "Full Stack Software Engineer - Application Development",
@@ -601,9 +562,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY",
 "pay": 140000.0,
-"terms": [
-"Expect 25"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -667,9 +626,7 @@
 "first_seen": "2026-12-17",
 "loc": "Seoul, South Korea",
 "pay": null,
-"terms": [
-"Expect 25"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -713,9 +670,7 @@
 "first_seen": "2026-12-17",
 "loc": "London, United Kingdom",
 "pay": null,
-"terms": [
-"Require 5"
-],
+"terms": [],
 "themes": [],
 "title": "Information Security Engineer - Infrastructure Security",
 "url": "https://jobs.lever.co/palantir/36b26f06-1e25-4c33-8548-c9e70add0784"
@@ -759,9 +714,7 @@
 "first_seen": "2026-12-17",
 "loc": "Washington, D.C.",
 "pay": null,
-"terms": [
-"Require 4"
-],
+"terms": [],
 "themes": [],
 "title": "Software Engineer - Edge",
 "url": "https://jobs.lever.co/palantir/397fb983-47b7-4a53-a7df-f080f43f7720"
@@ -771,9 +724,7 @@
 "first_seen": "2026-12-17",
 "loc": "Seattle, WA",
 "pay": 167500.0,
-"terms": [
-"Require 3"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer, Network Infrastructure",
 "url": "https://jobs.lever.co/palantir/39c57909-ae76-4c86-9290-9fb50c689c4f"
@@ -796,8 +747,7 @@
 "loc": "New York, NY",
 "pay": 167500.0,
 "terms": [
-"CircleCI",
-"Require 2"
+"CircleCI"
 ],
 "themes": [
 "ai"
@@ -810,9 +760,7 @@
 "first_seen": "2026-12-17",
 "loc": "Palo Alto, CA",
 "pay": 100000.0,
-"terms": [
-"Require 3"
-],
+"terms": [],
 "themes": [],
 "title": "Legal Operations Specialist",
 "url": "https://jobs.lever.co/palantir/3c0c9552-f4ae-4467-b032-5809d2d62724"
@@ -823,8 +771,7 @@
 "loc": "New York, NY",
 "pay": 167500.0,
 "terms": [
-"CircleCI",
-"Require 2"
+"CircleCI"
 ],
 "themes": [],
 "title": "Software Engineer - Developer Productivity",
@@ -836,8 +783,7 @@
 "loc": "Warsaw, Poland",
 "pay": null,
 "terms": [
-"Ponad 5",
-"Require 5"
+"Ponad 5"
 ],
 "themes": [],
 "title": "Edge Infrastructure Engineer",
@@ -873,8 +819,7 @@
 "loc": "London, United Kingdom",
 "pay": null,
 "terms": [
-"DataFusion",
-"Require 4"
+"DataFusion"
 ],
 "themes": [],
 "title": "Software Engineer \u2013 Query Engines",
@@ -908,8 +853,7 @@
 "loc": "Washington, D.C.",
 "pay": 167500.0,
 "terms": [
-"CircleCI",
-"Require 2"
+"CircleCI"
 ],
 "themes": [],
 "title": "Web Application Developer - Defense",
@@ -940,9 +884,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY",
 "pay": 127500.0,
-"terms": [
-"Require 3"
-],
+"terms": [],
 "themes": [],
 "title": "Commercial Contracts Specialist",
 "url": "https://jobs.lever.co/palantir/45241c61-11af-45b5-86a0-a5302c028d6d"
@@ -972,9 +914,7 @@
 "first_seen": "2026-12-17",
 "loc": "London, United Kingdom",
 "pay": null,
-"terms": [
-"Require 1"
-],
+"terms": [],
 "themes": [],
 "title": "Talent Strategist",
 "url": "https://jobs.lever.co/palantir/484658a9-d6da-4d5f-9ab3-7c9f6ae3cd71"
@@ -984,9 +924,7 @@
 "first_seen": "2026-12-17",
 "loc": "Washington, D.C.",
 "pay": 167500.0,
-"terms": [
-"Require 5"
-],
+"terms": [],
 "themes": [
 "legal"
 ],
@@ -1030,9 +968,7 @@
 "first_seen": "2026-12-17",
 "loc": "Washington, D.C.",
 "pay": 172500.0,
-"terms": [
-"Require 5"
-],
+"terms": [],
 "themes": [],
 "title": "Information Security Engineer - Infrastructure Security",
 "url": "https://jobs.lever.co/palantir/4bfef5e0-6689-4db8-9ffe-ab6df6836845"
@@ -1062,9 +998,7 @@
 "first_seen": "2026-12-17",
 "loc": "Denver, CO",
 "pay": 170000.0,
-"terms": [
-"Require 8"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Manager, Corporate Accounting",
 "url": "https://jobs.lever.co/palantir/4c956604-f861-4140-a7d2-3e39fc834c1c"
@@ -1084,10 +1018,7 @@
 "first_seen": "2026-12-17",
 "loc": "Washington, D.C.",
 "pay": 120000.0,
-"terms": [
-"Require 2",
-"SOC 2"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1112,8 +1043,7 @@
 "loc": "London, United Kingdom",
 "pay": null,
 "terms": [
-"CircleCI",
-"Require 4"
+"CircleCI"
 ],
 "themes": [],
 "title": "Senior Front End Software Engineer - Application Development",
@@ -1124,9 +1054,7 @@
 "first_seen": "2026-12-17",
 "loc": "London, United Kingdom",
 "pay": null,
-"terms": [
-"Expect 25"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1160,9 +1088,7 @@
 "first_seen": "2026-12-17",
 "loc": "Washington, D.C.",
 "pay": 167500.0,
-"terms": [
-"Require 3"
-],
+"terms": [],
 "themes": [],
 "title": "DevOps Engineer",
 "url": "https://jobs.lever.co/palantir/51ea4a3b-7764-4c87-96e4-310e19c856d5"
@@ -1172,9 +1098,7 @@
 "first_seen": "2026-12-17",
 "loc": "Madrid, Spain",
 "pay": null,
-"terms": [
-"Require 1"
-],
+"terms": [],
 "themes": [],
 "title": "Forward Deployed Software Engineer - Spain",
 "url": "https://jobs.lever.co/palantir/53fb4c05-f949-4146-a046-5c063c36a628"
@@ -1184,9 +1108,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY",
 "pay": 167500.0,
-"terms": [
-"Require 3"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer, Network Infrastructure",
 "url": "https://jobs.lever.co/palantir/55005ee7-4e06-4520-b569-f6e8f26745cb"
@@ -1196,9 +1118,7 @@
 "first_seen": "2026-12-17",
 "loc": "London, United Kingdom",
 "pay": null,
-"terms": [
-"Require 1"
-],
+"terms": [],
 "themes": [],
 "title": "Forward Deployed Software Engineer - UK Government",
 "url": "https://jobs.lever.co/palantir/57a3f928-e7d3-4037-8196-b38e2f867152"
@@ -1208,9 +1128,7 @@
 "first_seen": "2026-12-17",
 "loc": "London, United Kingdom",
 "pay": null,
-"terms": [
-"Require 5"
-],
+"terms": [],
 "themes": [
 "legal"
 ],
@@ -1222,9 +1140,7 @@
 "first_seen": "2026-12-17",
 "loc": "Palo Alto, CA",
 "pay": 113500.0,
-"terms": [
-"Require 8"
-],
+"terms": [],
 "themes": [],
 "title": "International Accounting Senior Manager",
 "url": "https://jobs.lever.co/palantir/58d70cd6-362a-42e8-bf89-3feb9025c0d3"
@@ -1372,8 +1288,7 @@
 "pay": 172500.0,
 "terms": [
 "HuggingFace",
-"LangChain",
-"Require 5"
+"LangChain"
 ],
 "themes": [
 "ai"
@@ -1406,9 +1321,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY",
 "pay": 172500.0,
-"terms": [
-"Require 4"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer, Substrate",
 "url": "https://jobs.lever.co/palantir/68d690cf-fc8a-4755-9b69-abe13f93d262"
@@ -1429,8 +1342,7 @@
 "loc": "New York, NY",
 "pay": 167500.0,
 "terms": [
-"CircleCI",
-"Require 2"
+"CircleCI"
 ],
 "themes": [],
 "title": "Web Application Developer - Defense",
@@ -1476,7 +1388,6 @@
 "loc": "Miami, FL",
 "pay": 101000.0,
 "terms": [
-"Require 4",
 "TechOps"
 ],
 "themes": [
@@ -1512,9 +1423,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY",
 "pay": 167500.0,
-"terms": [
-"Require 6"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Backend Software Engineer - Application Development",
 "url": "https://jobs.lever.co/palantir/7177acab-5c64-4005-9b28-93f33b3e172a"
@@ -1525,8 +1434,7 @@
 "loc": "New York, NY",
 "pay": 167500.0,
 "terms": [
-"CircleCI",
-"Require 2"
+"CircleCI"
 ],
 "themes": [],
 "title": "Software Engineer - Frontend Developer Productivity",
@@ -1539,8 +1447,6 @@
 "pay": 167500.0,
 "terms": [
 "CloudFormation",
-"OAuth 2.0",
-"Require 3",
 "WebAuthn"
 ],
 "themes": [
@@ -1598,10 +1504,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY",
 "pay": 108500.0,
-"terms": [
-"Require 3",
-"SOC 2"
-],
+"terms": [],
 "themes": [],
 "title": "Supply Chain Security Analyst",
 "url": "https://jobs.lever.co/palantir/7600fb76-e25e-418c-bf83-d2b1444f2dc6"
@@ -1683,9 +1586,7 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago, IL",
 "pay": 167500.0,
-"terms": [
-"Require 1"
-],
+"terms": [],
 "themes": [],
 "title": "Forward Deployed Software Engineer",
 "url": "https://jobs.lever.co/palantir/7ea66860-ae93-4139-9388-b7284cb33f37"
@@ -1727,9 +1628,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY",
 "pay": 79000.0,
-"terms": [
-"Require 3"
-],
+"terms": [],
 "themes": [],
 "title": "Workplace Operations Lead",
 "url": "https://jobs.lever.co/palantir/808cd495-76c2-4c64-b4e1-53d3681a6dfd"
@@ -1740,8 +1639,7 @@
 "loc": "New York, NY",
 "pay": 172500.0,
 "terms": [
-"FedRAMP",
-"Require 4"
+"FedRAMP"
 ],
 "themes": [],
 "title": "Software Engineer - Apollo Systems",
@@ -1752,9 +1650,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY",
 "pay": 113500.0,
-"terms": [
-"Require 8"
-],
+"terms": [],
 "themes": [],
 "title": "International Accounting Senior Manager",
 "url": "https://jobs.lever.co/palantir/834d0720-5de4-4b46-813b-34db3b751e5c"
@@ -1765,7 +1661,6 @@
 "loc": "New York, NY",
 "pay": 101000.0,
 "terms": [
-"Require 4",
 "TechOps"
 ],
 "themes": [
@@ -1801,9 +1696,7 @@
 "first_seen": "2026-12-17",
 "loc": "Denver, CO",
 "pay": 118500.0,
-"terms": [
-"Require 5"
-],
+"terms": [],
 "themes": [],
 "title": "Security Systems Engineer",
 "url": "https://jobs.lever.co/palantir/8704b8c0-80b3-48b1-a82c-939994a0316c"
@@ -1813,9 +1706,7 @@
 "first_seen": "2026-12-17",
 "loc": "Seattle, WA",
 "pay": 172500.0,
-"terms": [
-"Require 5"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1827,9 +1718,7 @@
 "first_seen": "2026-12-17",
 "loc": "Washington, D.C.",
 "pay": 167500.0,
-"terms": [
-"Require 3"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer, Network Infrastructure",
 "url": "https://jobs.lever.co/palantir/89a77547-8b74-45b2-8590-f04b16e19a59"
@@ -1839,9 +1728,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY",
 "pay": 167500.0,
-"terms": [
-"Require 5"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer - Observability",
 "url": "https://jobs.lever.co/palantir/8a95dba1-b814-4243-be14-eba1df340ceb"
@@ -1861,9 +1748,7 @@
 "first_seen": "2026-12-17",
 "loc": "Washington, D.C.",
 "pay": 167500.0,
-"terms": [
-"Require 3"
-],
+"terms": [],
 "themes": [],
 "title": "Software Engineer - Mission Manager",
 "url": "https://jobs.lever.co/palantir/8aec0fba-0ac9-48a5-8f54-f2d8465d6698"
@@ -1893,9 +1778,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY",
 "pay": 172500.0,
-"terms": [
-"Require 2"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1907,9 +1790,7 @@
 "first_seen": "2026-12-17",
 "loc": "Canberra, Australia",
 "pay": null,
-"terms": [
-"Require 1"
-],
+"terms": [],
 "themes": [],
 "title": "Forward Deployed Software Engineer - AUS Government",
 "url": "https://jobs.lever.co/palantir/8f15d728-99cc-4003-9add-928bd72a7f30"
@@ -2003,9 +1884,7 @@
 "first_seen": "2026-12-17",
 "loc": "Palo Alto, CA",
 "pay": 127500.0,
-"terms": [
-"Require 3"
-],
+"terms": [],
 "themes": [],
 "title": "Commercial Contracts Specialist",
 "url": "https://jobs.lever.co/palantir/9675791e-59c3-4677-ac62-0c80c38da2eb"
@@ -2016,8 +1895,7 @@
 "loc": "Washington, D.C.",
 "pay": 167500.0,
 "terms": [
-"CircleCI",
-"Require 2"
+"CircleCI"
 ],
 "themes": [],
 "title": "Forward Deployed Engineer - Mixed Reality",
@@ -2029,8 +1907,7 @@
 "loc": "Palo Alto, CA",
 "pay": 167500.0,
 "terms": [
-"CircleCI",
-"Require 2"
+"CircleCI"
 ],
 "themes": [],
 "title": "Web Application Developer - Defense",
@@ -2051,9 +1928,7 @@
 "first_seen": "2026-12-17",
 "loc": "Seattle, WA",
 "pay": 118500.0,
-"terms": [
-"Require 5"
-],
+"terms": [],
 "themes": [],
 "title": "Security Systems Engineer",
 "url": "https://jobs.lever.co/palantir/98c244fc-444b-43ba-b152-30227191170b"
@@ -2063,9 +1938,7 @@
 "first_seen": "2026-12-17",
 "loc": "Washington, D.C.",
 "pay": 120500.0,
-"terms": [
-"Require 3"
-],
+"terms": [],
 "themes": [],
 "title": "People Partner",
 "url": "https://jobs.lever.co/palantir/99ab8dbd-fd69-4216-8c2a-09a202a1cb17"
@@ -2075,9 +1948,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY",
 "pay": 167500.0,
-"terms": [
-"Require 4"
-],
+"terms": [],
 "themes": [],
 "title": "Backend Software Engineer - Data Connectors",
 "url": "https://jobs.lever.co/palantir/9aadca04-df88-4b46-95d8-c3b2628b30b0"
@@ -2097,9 +1968,7 @@
 "first_seen": "2026-12-17",
 "loc": "Washington, D.C.",
 "pay": 113500.0,
-"terms": [
-"Require 8"
-],
+"terms": [],
 "themes": [],
 "title": "International Accounting Senior Manager",
 "url": "https://jobs.lever.co/palantir/9ba17f4a-9288-46ab-b89d-0fb1b863e2e1"
@@ -2110,8 +1979,7 @@
 "loc": "Denver, CO",
 "pay": 93500.0,
 "terms": [
-"Initially 4",
-"Require 3"
+"Initially 4"
 ],
 "themes": [],
 "title": "Contract Operations",
@@ -2228,8 +2096,7 @@
 "loc": "New York, NY",
 "pay": 167500.0,
 "terms": [
-"DataFusion",
-"Require 4"
+"DataFusion"
 ],
 "themes": [],
 "title": "Software Engineer \u2013 Query Engines",
@@ -2252,9 +2119,7 @@
 "first_seen": "2026-12-17",
 "loc": "Palo Alto, CA",
 "pay": 167500.0,
-"terms": [
-"Require 5"
-],
+"terms": [],
 "themes": [],
 "title": "Deal Team - Business Affairs",
 "url": "https://jobs.lever.co/palantir/a7a77fc5-9f68-4ded-aad7-4814d96cb316"
@@ -2266,8 +2131,6 @@
 "pay": 167500.0,
 "terms": [
 "CloudFormation",
-"OAuth 2.0",
-"Require 3",
 "WebAuthn"
 ],
 "themes": [
@@ -2311,9 +2174,7 @@
 "first_seen": "2026-12-17",
 "loc": "London, United Kingdom",
 "pay": null,
-"terms": [
-"Require 6"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Backend Software Engineer - Application Development",
 "url": "https://jobs.lever.co/palantir/a92b55d0-1d36-4884-8e65-f456450b3a74"
@@ -2323,9 +2184,7 @@
 "first_seen": "2026-12-17",
 "loc": "Palo Alto, CA",
 "pay": 118500.0,
-"terms": [
-"Require 5"
-],
+"terms": [],
 "themes": [],
 "title": "Security Systems Engineer",
 "url": "https://jobs.lever.co/palantir/a9788f77-d6d2-4ef9-9d57-7002d587b84f"
@@ -2368,8 +2227,7 @@
 "loc": "Washington, D.C.",
 "pay": 89000.0,
 "terms": [
-"Manager",
-"Require 1"
+"Manager"
 ],
 "themes": [],
 "title": "Talent Program Manager",
@@ -2390,9 +2248,7 @@
 "first_seen": "2026-12-17",
 "loc": "Washington, D.C.",
 "pay": 167500.0,
-"terms": [
-"Require 7"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Government Contracts Strategist",
 "url": "https://jobs.lever.co/palantir/ae1addd8-f7f2-4ff5-b963-7ffb63f496e0"
@@ -2415,7 +2271,6 @@
 "loc": "Washington, D.C.",
 "pay": 101000.0,
 "terms": [
-"Require 4",
 "TechOps"
 ],
 "themes": [
@@ -2429,9 +2284,7 @@
 "first_seen": "2026-12-17",
 "loc": "Palo Alto, CA",
 "pay": 170000.0,
-"terms": [
-"Require 8"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Manager, Corporate Accounting",
 "url": "https://jobs.lever.co/palantir/b0ae5f2e-ef97-437b-b2e1-a3098ecc154f"
@@ -2495,9 +2348,7 @@
 "first_seen": "2026-12-17",
 "loc": "London, United Kingdom",
 "pay": null,
-"terms": [
-"Expect 25"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -2559,8 +2410,7 @@
 "loc": "New York, NY",
 "pay": 167500.0,
 "terms": [
-"ElasticSearch",
-"Require 6"
+"ElasticSearch"
 ],
 "themes": [],
 "title": "Senior Backend Software Engineer - Infrastructure",
@@ -2581,9 +2431,7 @@
 "first_seen": "2026-12-17",
 "loc": "London, United Kingdom",
 "pay": null,
-"terms": [
-"Require 4"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer, Substrate",
 "url": "https://jobs.lever.co/palantir/b80d45be-7fe8-4a11-b159-65551320c61f"
@@ -2628,9 +2476,7 @@
 "terms": [
 "FedRAMP",
 "InfoSec",
-"OAuth 2.0",
 "PowerShell",
-"Require 5",
 "WebAuthn"
 ],
 "themes": [
@@ -2644,9 +2490,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY",
 "pay": 172500.0,
-"terms": [
-"Require 5"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -2680,9 +2524,7 @@
 "first_seen": "2026-12-17",
 "loc": "Denver, CO",
 "pay": 100000.0,
-"terms": [
-"Require 3"
-],
+"terms": [],
 "themes": [],
 "title": "Legal Operations Specialist",
 "url": "https://jobs.lever.co/palantir/bd500579-5e1c-441f-b42f-66822d07dbba"
@@ -2725,8 +2567,7 @@
 "loc": "New York, NY",
 "pay": 93500.0,
 "terms": [
-"Initially 4",
-"Require 3"
+"Initially 4"
 ],
 "themes": [],
 "title": "Contract Operations",
@@ -2747,9 +2588,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY",
 "pay": 167500.0,
-"terms": [
-"Require 3"
-],
+"terms": [],
 "themes": [],
 "title": "Software Engineer - Mission Manager",
 "url": "https://jobs.lever.co/palantir/c0b60d64-1244-4270-9d55-14115c97c24b"
@@ -2759,9 +2598,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY",
 "pay": 172500.0,
-"terms": [
-"Require 2"
-],
+"terms": [],
 "themes": [],
 "title": "Software Engineer - Defense Applications",
 "url": "https://jobs.lever.co/palantir/c288bb43-3c63-4557-bd96-600ef0d1b7a6"
@@ -2791,9 +2628,7 @@
 "first_seen": "2026-12-17",
 "loc": "Seattle, WA",
 "pay": 172500.0,
-"terms": [
-"Require 4"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer, Substrate",
 "url": "https://jobs.lever.co/palantir/c38bb622-6f8e-43a1-8ae7-32291da328a8"
@@ -2803,9 +2638,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY",
 "pay": 167500.0,
-"terms": [
-"Require 3"
-],
+"terms": [],
 "themes": [],
 "title": "DevOps Engineer",
 "url": "https://jobs.lever.co/palantir/c3f40e41-6258-4233-a7f9-091bf67df30b"
@@ -2816,8 +2649,7 @@
 "loc": "London, United Kingdom",
 "pay": null,
 "terms": [
-"CircleCI",
-"Require 2"
+"CircleCI"
 ],
 "themes": [],
 "title": "Full Stack Software Engineer - Application Development",
@@ -2828,10 +2660,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY",
 "pay": 120000.0,
-"terms": [
-"Require 2",
-"SOC 2"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -2899,9 +2728,7 @@
 "first_seen": "2026-12-17",
 "loc": "Seattle, WA",
 "pay": 167500.0,
-"terms": [
-"Require 3"
-],
+"terms": [],
 "themes": [],
 "title": "Software Engineer - Environment Platform",
 "url": "https://jobs.lever.co/palantir/cd2423c6-da68-430c-8be5-0ae7eea36497"
@@ -2935,8 +2762,6 @@
 "pay": null,
 "terms": [
 "CloudFormation",
-"OAuth 2.0",
-"Require 3",
 "WebAuthn"
 ],
 "themes": [
@@ -2951,8 +2776,7 @@
 "loc": "Palo Alto, CA",
 "pay": 167500.0,
 "terms": [
-"CircleCI",
-"Require 2"
+"CircleCI"
 ],
 "themes": [
 "ai"
@@ -2976,8 +2800,7 @@
 "loc": "New York, NY",
 "pay": 167500.0,
 "terms": [
-"CircleCI",
-"Require 4"
+"CircleCI"
 ],
 "themes": [],
 "title": "Senior Front End Software Engineer - Application Development",
@@ -3008,9 +2831,7 @@
 "first_seen": "2026-12-17",
 "loc": "Washington, D.C.",
 "pay": 172500.0,
-"terms": [
-"Require 5"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -3032,9 +2853,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY",
 "pay": 167500.0,
-"terms": [
-"Require 3"
-],
+"terms": [],
 "themes": [],
 "title": "Software Engineer - Environment Platform",
 "url": "https://jobs.lever.co/palantir/d5d83a8f-cb96-41cc-9612-c7224fbb2fbc"
@@ -3054,9 +2873,7 @@
 "first_seen": "2026-12-17",
 "loc": "Palo Alto, CA",
 "pay": 172500.0,
-"terms": [
-"Require 5"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -3068,9 +2885,7 @@
 "first_seen": "2026-12-17",
 "loc": "London, United Kingdom",
 "pay": null,
-"terms": [
-"Require 2"
-],
+"terms": [],
 "themes": [],
 "title": "People Operations Specialist",
 "url": "https://jobs.lever.co/palantir/d73f352a-1449-4e33-9017-d76deb3a2c0b"
@@ -3112,9 +2927,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY",
 "pay": 167500.0,
-"terms": [
-"Require 1"
-],
+"terms": [],
 "themes": [],
 "title": "Forward Deployed Software Engineer",
 "url": "https://jobs.lever.co/palantir/dab396d4-2f14-4796-aac0-0d82883dccf0"
@@ -3154,9 +2967,7 @@
 "first_seen": "2026-12-17",
 "loc": "Seattle, WA",
 "pay": 167500.0,
-"terms": [
-"Require 3"
-],
+"terms": [],
 "themes": [],
 "title": "Software Engineer - Mission Manager",
 "url": "https://jobs.lever.co/palantir/e168a922-a2f0-45d0-912c-678d66e15118"
@@ -3199,8 +3010,7 @@
 "loc": "Seattle, WA",
 "pay": 172500.0,
 "terms": [
-"FedRAMP",
-"Require 4"
+"FedRAMP"
 ],
 "themes": [],
 "title": "Software Engineer - Apollo Systems",
@@ -3211,9 +3021,7 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago, IL",
 "pay": 140000.0,
-"terms": [
-"Expect 25"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -3342,9 +3150,7 @@
 "first_seen": "2026-12-17",
 "loc": "London, United Kingdom",
 "pay": 172500.0,
-"terms": [
-"Require 2"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -3376,9 +3182,7 @@
 "first_seen": "2026-12-17",
 "loc": "Washington, D.C.",
 "pay": 105000.0,
-"terms": [
-"Require 1"
-],
+"terms": [],
 "themes": [],
 "title": "Talent Strategist",
 "url": "https://jobs.lever.co/palantir/ef824a5d-0932-4f96-9347-2e66cd5a7b83"
@@ -3422,9 +3226,7 @@
 "pay": 118500.0,
 "terms": [
 "AutoPkg",
-"FleetDM",
-"Jamf Pro",
-"Require 5"
+"FleetDM"
 ],
 "themes": [],
 "title": "Endpoint Systems Engineer",
@@ -3479,9 +3281,7 @@
 "first_seen": "2026-12-17",
 "loc": "Washington, D.C.",
 "pay": 172500.0,
-"terms": [
-"Require 2"
-],
+"terms": [],
 "themes": [],
 "title": "Software Engineer - Defense Applications",
 "url": "https://jobs.lever.co/palantir/f7dbfdf1-0bb1-4c11-ac15-6a139cee3410"
@@ -3557,9 +3357,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY",
 "pay": 118500.0,
-"terms": [
-"Require 5"
-],
+"terms": [],
 "themes": [],
 "title": "Security Systems Engineer",
 "url": "https://jobs.lever.co/palantir/fdbc68df-8817-49dc-96f3-18a53f4fcd4c"
@@ -3569,9 +3367,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY",
 "pay": 105000.0,
-"terms": [
-"Require 1"
-],
+"terms": [],
 "themes": [],
 "title": "Talent Strategist",
 "url": "https://jobs.lever.co/palantir/fef637bd-60f6-4603-b749-14e609c473a5"
@@ -3593,9 +3389,7 @@
 "first_seen": "2026-12-17",
 "loc": "Palo Alto, CA",
 "pay": 127500.0,
-"terms": [
-"Require 7"
-],
+"terms": [],
 "themes": [],
 "title": "International Tax Manager",
 "url": "https://jobs.lever.co/palantir/ff2c33a1-f707-4fc2-b003-4ba878812edf"

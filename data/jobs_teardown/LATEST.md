@@ -1,6 +1,6 @@
 # Job posting teardown: 2026-12-17
 
-What companies are hiring people to DO, read from the full text of every open job posting (11,434 postings at 67 listed companies). Themes, spikes, product names the SEC filings don't mention, open top seats, pulled roles.
+What companies are hiring people to DO, read from the full text of every open job posting (11,436 postings at 67 listed companies). Themes, spikes, product names the SEC filings don't mention, open top seats, pulled roles.
 
 <!-- why:start -->
 > **Why it matters** (what the flags below usually mean, the likely reasons, and what each one means for you. Rule-based and free; edit `why.yaml` to change it.)
@@ -11,7 +11,7 @@ What companies are hiring people to DO, read from the full text of every open jo
 > - **Restructuring / cost-cutting hiring** (ESTC). _Likely why:_ (1) a cost program already planned but not yet announced; (2) a turnaround team after a miss; (3) lender reporting / 13-week cash flow roles = liquidity is tight (restructuring tell). _What it means for you:_ Mixed for a short (cost cuts can lift margins); a clear lead for restructuring if the ads mention liquidity, covenants or lenders. _Check next:_ Read the example sentence; liquidity/lender words matter more than generic "transformation".
 > - **Quality / FDA remediation hiring** (HIMS, S). _Likely why:_ (1) an FDA inspection (Form 483) or warning letter being fixed; (2) a recall clean-up; (3) normal growth of a quality team at a scaling device maker. _What it means for you:_ Short lead for medtech: remediation costs margin, slows launches and sometimes halts shipments. _Check next:_ Search FDA warning letters and data/device_complaints/ for the company; look for "483" or "warning letter" in the example.
 > - **CFO / controller / GC seat open** (MDB, NU, PAYO). _Likely why:_ (1) normal turnover or growth (a divisional controller is routine); (2) a planned exit not yet announced; (3) someone left in a hurry (an "interim" title is the tell). _What it means for you:_ Short lead only for top seats (CFO, CAO, GC) not yet announced; the backtest showed CFO exits matter most with other red flags. _Check next:_ Check the last 8-K item 5.02 and data/exits/. Group, divisional and plant controllers are noise.
-> - **Product name not in SEC filings** (DASH, SNOW, RKLB, TOST, CRWV +13 more). _Likely why:_ (1) an internal tool or system name (most common, ignore); (2) an ordinary brand too small for the 10-K; (3) an unannounced product, model, market or partner (the lead). _What it means for you:_ Only (3) matters. An unannounced product that changes revenue mix is a long catalyst; a quiet replacement of a flagship can be a short. _Check next:_ Search the name with the company name in news and the USPTO (data/trademarks_domains/).
+> - **Product name not in SEC filings** (DASH, SNOW, RKLB, TOST, CRWV +17 more). _Likely why:_ (1) an internal tool or system name (most common, ignore); (2) an ordinary brand too small for the 10-K; (3) an unannounced product, model, market or partner (the lead). _What it means for you:_ Only (3) matters. An unannounced product that changes revenue mix is a long catalyst; a quiet replacement of a flagship can be a short. _Check next:_ Search the name with the company name in news and the USPTO (data/trademarks_domains/).
 > - **Your watch word in job ads** (COCO). _Likely why:_ The posting describes work on that product, market or problem. _What it means for you:_ What they hire for on your thesis variable tells you what management is actually working on. _Check next:_ Track the count weekly in data/jobs_teardown/ (watch words line).
 > - _...and 2 more signal types; see why.yaml._
 <!-- why:end -->
@@ -33,7 +33,6 @@ What companies are hiring people to DO, read from the full text of every open jo
   - "margin" in *Director, Product Strategy and Innovation*: "...ring strategic fit, consumer proposition, feasibility, margin, complexity, and speed to shelf. Provide clear decisio..."
   - "supply" in *Director, Data Engineering & Integrations*: "...AP: SAP ECC data extraction across finance, sales, and supply chain modules using standard connectors; SAP HANA and..."
 - Watch words in no posting: coconut, private label, Copra, Philippines, Indonesia, Sri Lanka, Treats, Walmart, freight, procurement
-- Open top seat: COCO is hiring a [Quality Manager](https://job-boards.greenhouse.io/thevitacococompany/jobs/4464168009) (Singapore)
 
 ## Theme spikes (hiring far above normal for a theme)
 
@@ -58,20 +57,14 @@ Product-like names (version numbers, (R)/TM, CamelCase, "Project X") in 2+ posti
 |---|---|---|---|---|
 | [DASH](https://finance.yahoo.com/quote/DASH) | DashMart | 89 | Area Manager, DashMart - Atlanta | About the Team DashMart is a local-fulfillment center owned and operated by DoorDash, offering customers household ess... |
 | [SNOW](https://finance.yahoo.com/quote/SNOW) | SnowPro | 21 | Sales Enablement, Principal | ...OLAP/OLTP, SQL, and/or Python - Snowflake experience, SnowPro Core, and/or SnowPro Advanced is a plus - Data science... |
-| [RKLB](https://finance.yahoo.com/quote/RKLB) | GED 2 | 11 | Aerospace Test Technician II | ...N AEROSPACE TEST TECHNICIAN II: High school diploma or GED 2+ years of experience in aerospace environmental testin... |
 | [RKLB](https://finance.yahoo.com/quote/RKLB) | EcosimPro | 10 | Electric Propulsion Engineer II  | ...idation using test data using software such as Amesim, EcosimPro, Simulink, Simscape, or similar. Experience working on... |
 | [TOST](https://finance.yahoo.com/quote/TOST) | DropWizard | 9 | Engineering Manager II, International - Americas Growth  | ...oservice architecture written using Java and Kotlin on DropWizard; we use AWS extensively, ranging from S3 to RDS to Dyn... |
 | [CRWV](https://finance.yahoo.com/quote/CRWV) | AstraZeneca | 9 | Engineering Manager, Weave - W&B | ...g been trusted by over 1,500 organizations — including AstraZeneca, Canva, Cohere, OpenAI, Meta, Snowflake, Square, Toyot... |
-| [RKLB](https://finance.yahoo.com/quote/RKLB) | GED 8 | 9 | AFP Operator - All Levels | ...CATIONS AS SENIOR AFP OPERATOR: High School Diploma or GED 8+ years of experience in composites production and manu... |
 | [SEZL](https://finance.yahoo.com/quote/SEZL) | NetworkPolicy | 8 | Senior Security Engineer, Network & Zero Trust | ...Deep, practical Kubernetes networking knowledge: CNI, NetworkPolicy semantics, DNS, ingress/egress — and experience rollin... |
-| [RKLB](https://finance.yahoo.com/quote/RKLB) | GED 5 | 8 | Aerospace Test Technician III | ...AEROSPACE TEST TECHNICIAN III: High school diploma or GED 5+ years of experience in aerospace environmental testin... |
 | [UPST](https://finance.yahoo.com/quote/UPST) | MidSenior | 7 | Capital Markets Manager | ...t (unsecured PL, auto, HELOC) is a plus #LI-REMOTE #LI-MidSenior At Upstart, your base pay is one part of your total co... |
 | [TOST](https://finance.yahoo.com/quote/TOST) | FireHydrant | 7 | Senior Infrastructure Engineer, Compute & Storage Platform | ...dog and Splunk for monitoring and observability and on FireHydrant for alerting and incident response. Infrastructure Eng... |
-| [PTON](https://finance.yahoo.com/quote/PTON) | PELOTON 2 | 7 | Coordinator, Programming | ...operational health of the Creative Studio YOU BRING TO PELOTON 2–4 years of experience in project coordination, product... |
-| [NET](https://finance.yahoo.com/quote/NET) | SEK 1 | 7 | Account Executive -  Startups, Sweden | ...Sweden based hires: Estimated annual salary is between SEK 1,217,000 - 1,673,000. This role is eligible to earn inc... |
 | [NET](https://finance.yahoo.com/quote/NET) | AppDev | 7 | Enterprise Account Executive | ...ying committees (Security, Networking, Infrastructure, AppDev, and Procurement) and close seven-figure agreements. E... |
 | [SNOW](https://finance.yahoo.com/quote/SNOW) | CoCo | 7 | Senior Manager, Product Data Science | ...ools and functions (e.g., Cortex AI functions, Agents, CoCo) to accelerate product development and data-driven dec... |
-| [S](https://finance.yahoo.com/quote/S) | Fortune 10 | 7 | Staff Windows Low Level C++ Engineer - Endpoint security | ...se & government customers across the globe (incl. 4 of Fortune 10 and hundreds of Global 2000). You’ll also be encourage... |
 | [RKLB](https://finance.yahoo.com/quote/RKLB) | InSAR | 7 | Director, Radar Payload | ...earance Experience with advanced SAR techniques (GMTI, InSAR, polarimetry, bistatic SAR) from space platforms Knowl... |
 | [RKLB](https://finance.yahoo.com/quote/RKLB) | StarCCM | 7 | Principal Combustion Devices Engineer | ...r a PhD. Advanced proficiency in NX, ANSYS Mechanical, StarCCM, MATLAB and GD&T. Proficiency in niche software like:... |
 | [OKTA](https://finance.yahoo.com/quote/OKTA) | JetBlue | 6 | Manager, Engineering | ...Over 7,950 organizations, including 20th Century Fox, JetBlue, Nordstrom, Slack, Teach for America and Twilio, trust... |
@@ -86,16 +79,22 @@ Product-like names (version numbers, (R)/TM, CamelCase, "Project X") in 2+ posti
 | [DBX](https://finance.yahoo.com/quote/DBX) | CorpFleet | 5 | Senior Client Platform Engineer, Endpoint Platform & Automation | ...le Description As a Senior Client Platform Engineer on CorpFleet Engineering, you will lead the migration to FleetDM an... |
 | [DBX](https://finance.yahoo.com/quote/DBX) | CorpInfra | 5 | Senior Client Platform Engineer, Endpoint Platform & Automation | ...shared ownership. You will partner with Security, IAM, CorpInfra, and support teams to resolve dependencies and make pr... |
 | [BRZE](https://finance.yahoo.com/quote/BRZE) | StaircaseAI | 5 | Customer Success Platform Administrator | ...ntiment, or early-warning signal tooling (for example, StaircaseAI), or the ability to ramp on it quickly. Experience man... |
-| [IOT](https://finance.yahoo.com/quote/IOT) | ADR I | 5 | Account Development Representative - DACH | ...nd work with mentors to progress through three levels: ADR I — focus on inbound leads: a high volume of conversatio... |
-| [IOT](https://finance.yahoo.com/quote/IOT) | ADR II | 5 | Account Development Representative - DACH | ...ft, Lusha), product knowledge, and objection handling. ADR II — work on top-of-funnel movement, creating high-qualit... |
-| [IOT](https://finance.yahoo.com/quote/IOT) | ADR III | 5 | Account Development Representative - DACH | ...sed messaging, cold calling 2.0, and AE collaboration. ADR III — work hand-in-hand with field Account Executives and... |
 | [CRWV](https://finance.yahoo.com/quote/CRWV) | JunOS | 5 | Data Center Manager - Plano, TX | ...or other scripting languages Cisco IOS and/or Juniper JunOS Bachelor’s degree in information technology, computer... |
 | [NBIS](https://finance.yahoo.com/quote/NBIS) | WideEP | 5 | Senior Applied Scientist, Efficient LLM Inference & Model Optimization | ...-of-experts models, including wide expert parallelism (WideEP). Study expert placement, load imbalance, and computat... |
-| [NBIS](https://finance.yahoo.com/quote/NBIS) | SmoothQuant | 5 | Senior Machine Learning Engineer, LLM Inference Optimization | ...tion, FP8 , INT8 , INT4 , NVFP4 , MXFP4 , AWQ , GPTQ , SmoothQuant. Experience with distillation, speculative decoding, E... |
+| [NBIS](https://finance.yahoo.com/quote/NBIS) | SmoothQuant | 5 | Senior Machine Learning Engineer, LLM Inference Optimization | ...tization, FP8, INT8, INT4, NVFP4, MXFP4, AWQ, GPTQ, or SmoothQuant. Experience with distillation, speculative decoding, E... |
 | [SNOW](https://finance.yahoo.com/quote/SNOW) | DataScience | 5 | Solution Engineer | ...fields, or equivalent experience preferred. Masters in DataScience or Business Administration is a plus. - Experience wit... |
 | [RKLB](https://finance.yahoo.com/quote/RKLB) | ScanSAR | 5 | Director, Radar Payload | ...p knowledge of SAR imaging modes (stripmap, spotlight, ScanSAR, TOPS) and processing algorithms for space-based platf... |
 | [RKLB](https://finance.yahoo.com/quote/RKLB) | InfluxDB | 5 | Ground Software Engineer II  | ...d/or Rust Frontend – Typescript and Angular Database – InfluxDB, PostgreSQL, or equivalent Experience with end-to-end... |
 | [DASH](https://finance.yahoo.com/quote/DASH) | DashOS | 4 | Director, Analytics, DashOS | About the Team DashOS is DoorDash’s platform for helping restaurants grow. It connects Marketplace, direct ordering,... |
+| [RDDT](https://finance.yahoo.com/quote/RDDT) | KarmaLab | 4 | Manager, Creative Strategy | ...r a Creative Strategy Manager in North America to help KarmaLab grow Reddit’s advertising business through creative st... |
+| [DDOG](https://finance.yahoo.com/quote/DDOG) | DatadogLife | 4 | Compensation Specialist | ...stack to manage complexity at scale. Learn more about #DatadogLife on Instagram, LinkedIn, and Datadog Learning Center. E... |
+| [KVYO](https://finance.yahoo.com/quote/KVYO) | IndeedGTM | 4 | Account Executive, Mid-Enterprise | ...covering our use of Covey here #LI-Hybrid #LI-BAILEY #IndeedGTM Massachusetts Applicants: It is unlawful in Massachuse... |
+| [ASAN](https://finance.yahoo.com/quote/ASAN) | LookML | 4 | Analytical Engineer | ...than replace rigor. Exposure to Unity Catalog, Looker/LookML, or reverse-ETL/activation (Salesforce, Marketo, Gains... |
+| [SNOW](https://finance.yahoo.com/quote/SNOW) | HoLs | 4 | Account Engineer | ...reusable, high-impact programs, such as Hands-on Labs (HoLs) and webinars, to educate a wide customer audience on... |
+| [S](https://finance.yahoo.com/quote/S) | LevelBlue | 4 | Staff Technical Project Manager  | ...taff Technical Project Manager you will govern complex LevelBlue-delivered professional-services projects from the Sent... |
+| [RKLB](https://finance.yahoo.com/quote/RKLB) | Teamcenter 4 | 4 | Senior PLM Business Analyst II - Teamcenter Development | ...experience (12+ years work experience) Experience with Teamcenter 4 tier Architecture and AWC Architecture Experience with... |
+| [COIN](https://finance.yahoo.com/quote/COIN) | FinHub | 3 | Associate Product Manager Intern | ...he scalable, compliant foundational systems (Identity, FinHub, Payments) that underpin all Coinbase products and lev... |
+| [PAYO](https://finance.yahoo.com/quote/PAYO) | BambooHR | 3 | Global HR Operations Specialist | ...ills • Familiarity with HR systems (e.g., Zoho People, BambooHR, or similar) is a plus The Payoneer Ways of Working Ac... |
 
 ## Open top seats (CFO, controller, GC, quality head, interim roles)
 
@@ -104,14 +103,7 @@ Product-like names (version numbers, (R)/TM, CamelCase, "Project X") in 2+ posti
 | [MDB](https://finance.yahoo.com/quote/MDB) | [VP, Corporate Controller](https://www.mongodb.com/careers/job/?gh_jid=8256571) | 1 | Palo Alto; San Francisco | 2026-12-17 |
 | [NU](https://finance.yahoo.com/quote/NU) | [CFO of NuColombia](https://jobs.ashbyhq.com/nubank/8aa0d342-de4d-4d09-b4fa-1e4897738670) | 1 | Bogota | 2026-12-17 |
 | [PAYO](https://finance.yahoo.com/quote/PAYO) | [Treasurer, PAYO Digital Bank](https://www.payoneer.com/careers/position/8210294/?gh_jid=8210294) | 1 | New York, US | 2026-12-17 |
-| [ABNB](https://finance.yahoo.com/quote/ABNB) | [Quality Assurance & Standards Manager](https://careers.airbnb.com/positions/8259224?gh_jid=8259224) | 1 | San Francisco, CA | 2026-12-17 |
-| [CVNA](https://finance.yahoo.com/quote/CVNA) | [Quality Control Lead](https://www.carvana.com/careers/apply?gh_jid=8488223) | 1 | Heath, OH | 2026-12-17 |
-| [CVNA](https://finance.yahoo.com/quote/CVNA) | [Quality Control Line Lead](https://www.carvana.com/careers/apply?gh_jid=8430620) | 1 | Fairburn, GA | 2026-12-17 |
-| [CVNA](https://finance.yahoo.com/quote/CVNA) | [Quality Control Line Lead - Blue Mound - 1st Shift](https://www.carvana.com/careers/apply?gh_jid=8496255) | 1 | Blue Mound, TX | 2026-12-17 |
-| [CVNA](https://finance.yahoo.com/quote/CVNA) | [Quality Control Line Lead - San Antonio, TX](https://www.carvana.com/careers/apply?gh_jid=8485019) | 1 | San Antonio, TX | 2026-12-17 |
 | [DDOG](https://finance.yahoo.com/quote/DDOG) | [VP, Investor Relations](https://careers.datadoghq.com/detail/8243782/?gh_jid=8243782) | 1 | New York, New York, USA | 2026-12-17 |
-| [HIMS](https://finance.yahoo.com/quote/HIMS) | [Quality Director Peptide API & Development](https://jobs.ashbyhq.com/hims-and-hers/d2cfc29a-6c6e-4cff-a350-dfcdfac0b289) | 1 | Menlo Park, California | 2026-12-17 |
-| [HIMS](https://finance.yahoo.com/quote/HIMS) | [Quality Control Supervisor, Incoming](https://jobs.ashbyhq.com/hims-and-hers/0c5defe1-93e5-4edf-a40a-e11a30697824) | 1 | Mesa, Arizona | 2026-12-17 |
 | [HOOD](https://finance.yahoo.com/quote/HOOD) | [Chief Compliance Officer, RH Lithuania](https://boards.greenhouse.io/robinhood/jobs/8447266?t=gh_src=&gh_jid=8447266) | 1 | Vilnius, Lithuania | 2026-12-17 |
 | [HOOD](https://finance.yahoo.com/quote/HOOD) | [Investor Relations, Senior Manager](https://boards.greenhouse.io/robinhood/jobs/8447883?t=gh_src=&gh_jid=8447883) | 1 | Menlo Park, CA | 2026-12-17 |
 | [OMDA](https://finance.yahoo.com/quote/OMDA) | [Chief Revenue Officer](https://job-boards.greenhouse.io/omadahealth/jobs/7816243) | 1 | Remote, USA | 2026-12-17 |
@@ -142,8 +134,8 @@ Nothing big pulled (or this is the first run; pulled roles show from next week).
 
 ## Run status
 
-67 companies read, 3 didn't load. SEC filings compared for 49 companies.
+67 companies read, 3 didn't load. SEC filings compared for 47 companies.
 
-Didn't load (fix the board word in jobs_teardown.yaml, or delete the line): DXCM (Workday answered 429); PODD (Workday answered 429); TNDM (Workday answered 422)
+Didn't load (fix the board word in jobs_teardown.yaml, or delete the line): DXCM (Workday answered 429); PODD (Workday answered 429); TNDM (Workday answered 429)
 
 Sources: public Greenhouse, Lever, Ashby and Workday job-board feeds; SEC EDGAR filings. Phrase lists and companies: jobs_teardown.yaml. Guide: JOBS_TEARDOWN.md.

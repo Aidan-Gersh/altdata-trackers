@@ -246,7 +246,6 @@
 "pay": 166500.0,
 "terms": [
 "Series 24",
-"Series 7",
 "Zone 1",
 "Zone 2",
 "Zone 3"
@@ -327,7 +326,6 @@
 "loc": "Menlo Park, CA",
 "pay": 277500.0,
 "terms": [
-"BRING 10",
 "Zone 1",
 "Zone 2",
 "Zone 3"
@@ -359,7 +357,6 @@
 "loc": "Menlo Park, CA; New York, NY",
 "pay": null,
 "terms": [
-"Dagger 2",
 "OkHttp",
 "RxJava 2",
 "Zone 1"
@@ -626,7 +623,6 @@
 "loc": "Menlo Park, CA; New York, NY",
 "pay": 180500.0,
 "terms": [
-"Lead 0",
 "Zone 1",
 "Zone 2",
 "Zone 3"
@@ -668,7 +664,6 @@
 "terms": [
 "Series 63",
 "Series 7",
-"Series 9",
 "Zone 2",
 "Zone 3"
 ],
@@ -903,7 +898,6 @@
 "loc": "Menlo Park, CA; New York, NY",
 "pay": 185000.0,
 "terms": [
-"Engineering 10",
 "Zone 1",
 "Zone 2",
 "Zone 3"
@@ -959,7 +953,6 @@
 "loc": "Menlo Park, CA; New York, NY",
 "pay": 180500.0,
 "terms": [
-"Degree 4",
 "Zone 1",
 "Zone 2",
 "Zone 3"
@@ -1178,7 +1171,6 @@
 "loc": "Denver, CO; Westlake, TX",
 "pay": null,
 "terms": [
-"Possess 1",
 "Zone 2",
 "Zone 3"
 ],
@@ -1263,7 +1255,6 @@
 "loc": "Bellevue, WA",
 "pay": 213000.0,
 "terms": [
-"Aurora I",
 "ElastiCache",
 "FinOps",
 "Zone 1",
@@ -1282,7 +1273,6 @@
 "loc": "Menlo Park, CA; Washington, DC",
 "pay": 203500.0,
 "terms": [
-"Forms 10",
 "Zone 1",
 "Zone 2",
 "Zone 3"
@@ -1297,7 +1287,6 @@
 "loc": "New York, NY",
 "pay": 250000.0,
 "terms": [
-"Bring 8",
 "Zone 1",
 "Zone 2",
 "Zone 3"
@@ -1315,7 +1304,6 @@
 "Exposure",
 "LogicGate",
 "MiCA",
-"NYDFS 23",
 "Zone 1",
 "Zone 2",
 "Zone 3"
@@ -1386,7 +1374,6 @@
 "loc": "Chicago, IL; Menlo Park, CA; New York, NY",
 "pay": 180500.0,
 "terms": [
-"Degree 4",
 "Zone 1",
 "Zone 2",
 "Zone 3"
@@ -1462,8 +1449,7 @@
 "terms": [
 "BaFin",
 "MiCA",
-"MiFID",
-"MiFID II"
+"MiFID"
 ],
 "themes": [],
 "title": "President, Bitstamp Europe",
@@ -1505,7 +1491,6 @@
 "loc": "Menlo Park, CA; New York, NY",
 "pay": 213000.0,
 "terms": [
-"Bring 5",
 "Zone 1",
 "Zone 2",
 "Zone 3"
@@ -1520,7 +1505,6 @@
 "loc": "Menlo Park, CA; New York, NY",
 "pay": 180500.0,
 "terms": [
-"Bring 4",
 "Zone 1",
 "Zone 2",
 "Zone 3"
@@ -1597,9 +1581,6 @@
 "terms": [
 "Series 24",
 "Series 3",
-"Series 63",
-"Series 7",
-"Series 9",
 "Zone 2",
 "Zone 3"
 ],
@@ -1623,7 +1604,6 @@
 "loc": "Denver, CO",
 "pay": 120250.0,
 "terms": [
-"Series 7",
 "Zone 1",
 "Zone 2",
 "Zone 3"
@@ -1671,7 +1651,6 @@
 "loc": "Menlo Park, CA",
 "pay": 92500.0,
 "terms": [
-"Minimum 2",
 "Zone 1",
 "Zone 2",
 "Zone 3"
@@ -1688,7 +1667,6 @@
 "loc": "Menlo Park, CA",
 "pay": 250000.0,
 "terms": [
-"Bring 8",
 "Zone 1",
 "Zone 2",
 "Zone 3"
@@ -1741,7 +1719,6 @@
 "loc": "Menlo Park, CA; New York, NY",
 "pay": 208000.0,
 "terms": [
-"Degree 6",
 "Zone 1",
 "Zone 2",
 "Zone 3"
@@ -1840,7 +1817,6 @@
 "loc": "Menlo Park, CA; New York, NY",
 "pay": 157500.0,
 "terms": [
-"Degree 6",
 "Zone 1",
 "Zone 2",
 "Zone 3"
@@ -1950,9 +1926,7 @@
 "pay": null,
 "terms": [
 "Friday 7",
-"Series 63",
 "Series 7",
-"Series 9",
 "Sunday 8",
 "Zone 2",
 "Zone 3"
@@ -2192,7 +2166,6 @@
 "loc": "Westlake, TX",
 "pay": 120250.0,
 "terms": [
-"Series 7",
 "Zone 1",
 "Zone 2",
 "Zone 3"
@@ -2209,7 +2182,6 @@
 "terms": [
 "Series 24",
 "Series 3",
-"Series 7",
 "Zone 1",
 "Zone 2",
 "Zone 3"

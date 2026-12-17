@@ -46,10 +46,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo",
 "pay": null,
-"terms": [
-"TEAM 1",
-"UIPATH 1"
-],
+"terms": [],
 "themes": [],
 "title": "Enterprise Account Executive - FSI",
 "url": "https://jobs.ashbyhq.com/uipath/0e6bb9fe-d674-4b85-823e-842f6ed9f2e4"
@@ -120,7 +117,6 @@
 "loc": "Bangalore",
 "pay": null,
 "terms": [
-"Approximately 5",
 "UiPath"
 ],
 "themes": [
@@ -177,7 +173,6 @@
 "loc": "Bucharest",
 "pay": null,
 "terms": [
-"Approximately 60",
 "UiPath"
 ],
 "themes": [],
@@ -217,7 +212,6 @@
 "loc": "Bucharest",
 "pay": null,
 "terms": [
-"Hyper-V",
 "UiPath"
 ],
 "themes": [
@@ -259,7 +253,6 @@
 "terms": [
 "After 1",
 "Month 4",
-"Months 0",
 "UiPath"
 ],
 "themes": [
@@ -288,7 +281,6 @@
 "pay": null,
 "terms": [
 "HighRadius",
-"UIPATH 1",
 "UiPath"
 ],
 "themes": [
@@ -758,7 +750,6 @@
 "terms": [
 "GuidingCare",
 "HealthRules",
-"ICD-10",
 "UiPath",
 "UnitedHealth"
 ],
@@ -1101,7 +1092,6 @@
 "loc": "Bellevue",
 "pay": 216000.0,
 "terms": [
-"Typically 10",
 "UiPath"
 ],
 "themes": [
@@ -1116,7 +1106,6 @@
 "loc": "Remote",
 "pay": null,
 "terms": [
-"Minimum 2",
 "UiPath"
 ],
 "themes": [],

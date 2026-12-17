@@ -92,8 +92,7 @@
 "pay": 212000.0,
 "terms": [
 "CoreWeave",
-"FedRAMP",
-"SOC 2"
+"FedRAMP"
 ],
 "themes": [],
 "title": "Senior Specialist Field Engineer  - Security",
@@ -121,7 +120,6 @@
 "loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
 "pay": 178500.0,
 "terms": [
-"Bring 3",
 "CoreWeave",
 "VictoriaMetrics"
 ],
@@ -148,11 +146,9 @@
 "loc": "New York, NY / Livingston, NJ",
 "pay": 156500.0,
 "terms": [
-"Approximately 80",
 "CoreWeave",
 "MetalDev",
-"PromQL",
-"Qualifications 5"
+"PromQL"
 ],
 "themes": [],
 "title": "Senior Operations Engineer, MetalDev",
@@ -197,8 +193,7 @@
 "terms": [
 "ArgoCD",
 "CoreWeave",
-"GitOps",
-"Qualifications 10"
+"GitOps"
 ],
 "themes": [
 "ai"
@@ -350,7 +345,6 @@
 "loc": "Sunnyvale, CA / Bellevue, WA",
 "pay": 171500.0,
 "terms": [
-"Are 4",
 "CoreWeave",
 "TensorRT"
 ],
@@ -459,7 +453,6 @@
 "loc": "Bellevue, WA / Sunnyvale, CA ",
 "pay": 254500.0,
 "terms": [
-"Are 15",
 "CoreWeave"
 ],
 "themes": [],
@@ -523,7 +516,6 @@
 "loc": "Livingston, NJ / New York, NY / San Francisco, CA / Sunnyvale, CA / Bellevue, WA ",
 "pay": 203500.0,
 "terms": [
-"Are 3",
 "CoreWeave"
 ],
 "themes": [
@@ -614,8 +606,7 @@
 "loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
 "pay": 203500.0,
 "terms": [
-"InSpec",
-"SOC 2"
+"InSpec"
 ],
 "themes": [
 "capacity"
@@ -648,8 +639,7 @@
 "pay": 203500.0,
 "terms": [
 "CoreWeave",
-"DevEx",
-"Qualifications 6"
+"DevEx"
 ],
 "themes": [
 "ai"
@@ -688,8 +678,7 @@
 "loc": "New York, NY / Sunnyvale, CA",
 "pay": 231500.0,
 "terms": [
-"CoreWeave",
-"React 5"
+"CoreWeave"
 ],
 "themes": [
 "ai"
@@ -759,7 +748,6 @@
 "loc": "Seattle, WA",
 "pay": 236500.0,
 "terms": [
-"Are 12",
 "CoreWeave"
 ],
 "themes": [],
@@ -931,8 +919,7 @@
 "pay": 141500.0,
 "terms": [
 "CoreWeave",
-"Design",
-"Experience 5"
+"Design"
 ],
 "themes": [],
 "title": "Learning Partner, Data Center Operations",
@@ -1312,8 +1299,7 @@
 "loc": "Sunnyvale, CA / San Francisco, CA / Seattle, WA / New York, NY",
 "pay": 172000.0,
 "terms": [
-"CoreWeave",
-"Required 6"
+"CoreWeave"
 ],
 "themes": [],
 "title": "Senior Field Business Development Manager",
@@ -1337,7 +1323,6 @@
 "loc": "San Francisco, CA",
 "pay": 212000.0,
 "terms": [
-"Are 1",
 "AstraZeneca",
 "ClickHouse",
 "CoreWeave"
@@ -1426,7 +1411,6 @@
 "loc": "Sunnyvale, CA / San Francisco, CA",
 "pay": 212000.0,
 "terms": [
-"Are 3",
 "CoreWeave",
 "GenAI"
 ],
@@ -1444,8 +1428,7 @@
 "terms": [
 "CoreWeave",
 "LangChain",
-"LlamaIndex",
-"Qualifications 5"
+"LlamaIndex"
 ],
 "themes": [
 "ai"
@@ -1471,7 +1454,6 @@
 "loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
 "pay": 203500.0,
 "terms": [
-"Are 8",
 "CoreWeave",
 "VictoriaMetrics"
 ],
@@ -1498,8 +1480,7 @@
 "pay": 134000.0,
 "terms": [
 "Big 4",
-"CoreWeave",
-"Form 10"
+"CoreWeave"
 ],
 "themes": [
 "controls",
@@ -1528,7 +1509,6 @@
 "loc": "Sunnyvale, CA",
 "pay": 185000.0,
 "terms": [
-"Are 6",
 "CoreWeave"
 ],
 "themes": [],
@@ -1541,7 +1521,6 @@
 "loc": "Los Angeles, California",
 "pay": 185000.0,
 "terms": [
-"Are 6",
 "CoreWeave"
 ],
 "themes": [],
@@ -1735,7 +1714,6 @@
 "pay": 212000.0,
 "terms": [
 "CoreWeave",
-"OAuth 2.0",
 "OpenID"
 ],
 "themes": [],
@@ -1777,8 +1755,7 @@
 "pay": 119000.0,
 "terms": [
 "Analyst",
-"CoreWeave",
-"Qualifications 3"
+"CoreWeave"
 ],
 "themes": [],
 "title": "Global Mobility Program Analyst",
@@ -1849,7 +1826,6 @@
 "pay": 265000.0,
 "terms": [
 "CoreWeave",
-"OAuth 2.0",
 "OpenID"
 ],
 "themes": [],
@@ -1911,8 +1887,7 @@
 "pay": 212000.0,
 "terms": [
 "AI Hyperscaler",
-"CoreWeave",
-"Qualifications 5"
+"CoreWeave"
 ],
 "themes": [],
 "title": "Technical Program Manager (TPM) \u2013 Global Expansion (Network infrastructure)",
@@ -2030,8 +2005,7 @@
 "pay": 265000.0,
 "terms": [
 "AstraZeneca",
-"CoreWeave",
-"Qualifications 8"
+"CoreWeave"
 ],
 "themes": [
 "ai"
@@ -2192,8 +2166,7 @@
 "pay": 114000.0,
 "terms": [
 "Big 4",
-"CoreWeave",
-"Forms 10"
+"CoreWeave"
 ],
 "themes": [],
 "title": "Senior Accountant, Treasury Accounting",
@@ -2325,8 +2298,7 @@
 "pay": 212000.0,
 "terms": [
 "CoreWeave",
-"PeopleOps",
-"SOC 2"
+"PeopleOps"
 ],
 "themes": [
 "ai"
@@ -2351,10 +2323,7 @@
 "first_seen": "2026-12-17",
 "loc": "Livingston, NJ / San Francisco, CA / Sunnyvale, CA / Manhattan, NY ",
 "pay": 156500.0,
-"terms": [
-"Are 3",
-"Engineer I"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Security Operations Engineer ",
 "url": "https://coreweave.com/careers/job?4717610006&board=coreweave&gh_jid=4717610006"
@@ -2367,7 +2336,6 @@
 "terms": [
 "CoreWeave",
 "Developer I",
-"Qualifications 2",
 "RevOps"
 ],
 "themes": [],
@@ -2493,7 +2461,6 @@
 "loc": "Dallas, TX",
 "pay": 162000.0,
 "terms": [
-"Are 6",
 "CoreWeave",
 "Developer I"
 ],
@@ -2509,7 +2476,6 @@
 "loc": "Sunnyvale, CA",
 "pay": 212000.0,
 "terms": [
-"Are 5",
 "ClickHouse",
 "CoreWeave",
 "OpenTelemetry",
@@ -2652,7 +2618,6 @@
 "loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
 "pay": 241000.0,
 "terms": [
-"Are 10",
 "CoreWeave"
 ],
 "themes": [],
@@ -2665,7 +2630,6 @@
 "loc": "Sunnyvale, CA / San Francisco, CA / Bellevue, WA",
 "pay": 150500.0,
 "terms": [
-"Are 5",
 "CoreWeave"
 ],
 "themes": [],
@@ -2914,8 +2878,7 @@
 "loc": "New York, NY",
 "pay": 125500.0,
 "terms": [
-"CoreWeave",
-"Have 3"
+"CoreWeave"
 ],
 "themes": [],
 "title": "Executive Assistant",
@@ -3109,8 +3072,7 @@
 "pay": 215500.0,
 "terms": [
 "CoreWeave",
-"Manager",
-"Qualifications 7"
+"Manager"
 ],
 "themes": [
 "integration",
@@ -3125,8 +3087,7 @@
 "loc": "San Francisco, CA",
 "pay": 125500.0,
 "terms": [
-"CoreWeave",
-"Qualifications 3"
+"CoreWeave"
 ],
 "themes": [],
 "title": "Executive Assistant",
@@ -3150,7 +3111,6 @@
 "loc": "Sunnyvale, CA / Bellevue, WA",
 "pay": 183500.0,
 "terms": [
-"Approximately 7",
 "CoreWeave",
 "RoHS"
 ],
@@ -3165,8 +3125,7 @@
 "pay": 167000.0,
 "terms": [
 "CoreWeave",
-"Manager",
-"Own 24"
+"Manager"
 ],
 "themes": [],
 "title": "Facilities Command Center, Manager",
@@ -3216,8 +3175,7 @@
 "loc": "Sunnyvale, CA/Livingston, NJ/ Manhattan, NY, Washington, DC/ US - Remote",
 "pay": 212000.0,
 "terms": [
-"CoreWeave",
-"Qualifications 8"
+"CoreWeave"
 ],
 "themes": [],
 "title": "Senior Security Engineer, Threat Intelligence (Cyber - Threat Hunting)",
@@ -3387,8 +3345,7 @@
 "terms": [
 "CoreWeave",
 "HashiCorp",
-"Management",
-"OAuth 2.0"
+"Management"
 ],
 "themes": [],
 "title": "Senior Technical Program Manager, Production IAM",
@@ -3429,8 +3386,7 @@
 "pay": 156500.0,
 "terms": [
 "AutoCAD",
-"CoreWeave",
-"NFPA 75"
+"CoreWeave"
 ],
 "themes": [],
 "title": "EHS-by-Design Specialist",
@@ -3442,8 +3398,7 @@
 "loc": "Livingston, NJ",
 "pay": 147500.0,
 "terms": [
-"CoreWeave",
-"Qualifications 6"
+"CoreWeave"
 ],
 "themes": [],
 "title": "Benefits Lead",
@@ -3455,8 +3410,7 @@
 "loc": "Dallas, TX",
 "pay": 157500.0,
 "terms": [
-"CoreWeave",
-"Form 10"
+"CoreWeave"
 ],
 "themes": [
 "controls",
@@ -3473,7 +3427,6 @@
 "pay": 178500.0,
 "terms": [
 "CoreWeave",
-"Layer 2",
 "Layer 3",
 "NetBox",
 "PoPs"
@@ -3516,8 +3469,7 @@
 "pay": 141500.0,
 "terms": [
 "Big 4",
-"CoreWeave",
-"Forms 10"
+"CoreWeave"
 ],
 "themes": [
 "controls"
@@ -3561,8 +3513,7 @@
 "HttpOnly",
 "OpenTelemetry",
 "SameSite",
-"Top 10",
-"WCAG 2.2"
+"Top 10"
 ],
 "themes": [],
 "title": "Staff Software Engineer, Full-Stack (Security Products)",
@@ -3587,7 +3538,6 @@
 "loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / San Francisco, CA / Bellevue, WA",
 "pay": 173500.0,
 "terms": [
-"Are 7",
 "CoreWeave",
 "First 90",
 "RevOps"
@@ -3761,9 +3711,7 @@
 "terms": [
 "CoreWeave",
 "FedRAMP",
-"Management",
-"SOC 2",
-"Top 10"
+"Management"
 ],
 "themes": [],
 "title": "Senior Technical Program Manager, Offensive Security",
@@ -3800,7 +3748,6 @@
 "loc": "Bellevue, WA / Livingston, NJ / Manhattan, NY / San Francisco, CA / Sunnyvale, CA",
 "pay": 241000.0,
 "terms": [
-"Are 5",
 "CoreWeave"
 ],
 "themes": [],
@@ -3826,11 +3773,9 @@
 "loc": "Sunnyvale, CA, Bellevue, WA, New Yok, NY",
 "pay": 254500.0,
 "terms": [
-"Are 12",
 "CoreWeave",
 "Familiarity",
-"FedRAMP",
-"SOC 2"
+"FedRAMP"
 ],
 "themes": [],
 "title": "Director of Product Management - Security & Enterprise",
@@ -3855,8 +3800,7 @@
 "loc": "New York, NY",
 "pay": 212000.0,
 "terms": [
-"CoreWeave",
-"Qualifications 5"
+"CoreWeave"
 ],
 "themes": [],
 "title": "Senior Security Engineer, Production Engineering",
@@ -3882,7 +3826,6 @@
 "loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
 "pay": 183500.0,
 "terms": [
-"Are 5",
 "CoreWeave"
 ],
 "themes": [],
@@ -3897,8 +3840,7 @@
 "terms": [
 "CoreWeave",
 "FedRAMP",
-"Manager",
-"SOC 2"
+"Manager"
 ],
 "themes": [
 "ai"
@@ -3912,8 +3854,7 @@
 "loc": "New York, NY / Sunnyvale, CA / Bellevue, WA",
 "pay": 212000.0,
 "terms": [
-"CoreWeave",
-"Qualifications 5"
+"CoreWeave"
 ],
 "themes": [
 "ai"
@@ -3927,8 +3868,7 @@
 "loc": "New York, NY / Sunnyvale, CA / Bellevue, WA",
 "pay": 178500.0,
 "terms": [
-"CoreWeave",
-"Qualifications 5"
+"CoreWeave"
 ],
 "themes": [
 "ai"
@@ -3955,7 +3895,6 @@
 "loc": "Sunnyvale, CA",
 "pay": 212000.0,
 "terms": [
-"Qualifications 7",
 "RoCE"
 ],
 "themes": [],
@@ -4055,8 +3994,7 @@
 "loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
 "pay": 241000.0,
 "terms": [
-"CoreWeave",
-"Qualifications 8"
+"CoreWeave"
 ],
 "themes": [
 "ai"
@@ -4083,8 +4021,7 @@
 "loc": "Sunnyvale, CA",
 "pay": 156500.0,
 "terms": [
-"Engineer I",
-"Qualifications 3"
+"Engineer I"
 ],
 "themes": [],
 "title": "Senior Security Engineer, OT Security Operations",
@@ -4096,11 +4033,8 @@
 "loc": "Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA",
 "pay": 207000.0,
 "terms": [
-"AIUC-1",
-"Are 7",
 "CoreWeave",
 "Manager",
-"SOC 2",
 "Type 1",
 "Type 2"
 ],
@@ -4118,8 +4052,7 @@
 "pay": 212000.0,
 "terms": [
 "CoreWeave",
-"InfiniBand",
-"Requirements 3"
+"InfiniBand"
 ],
 "themes": [],
 "title": "Hardware Engineering Manager",
@@ -4187,8 +4120,7 @@
 "loc": "San Francisco, CA",
 "pay": 302500.0,
 "terms": [
-"CoreWeave",
-"Requirements 15"
+"CoreWeave"
 ],
 "themes": [],
 "title": "Vice President, Brand & Creative",
@@ -4242,10 +4174,7 @@
 "loc": "Sunnyvale, CA",
 "pay": 183500.0,
 "terms": [
-"CoreWeave",
-"PCIe Gen4",
-"PCIe Gen5",
-"PCIe Gen6"
+"CoreWeave"
 ],
 "themes": [],
 "title": "Senior Global Supply Manager, NVMe & SSD",
@@ -4323,7 +4252,6 @@
 "loc": "San Francisco, CA",
 "pay": 212000.0,
 "terms": [
-"Are 15",
 "CoreWeave",
 "RevOps"
 ],
@@ -4411,7 +4339,6 @@
 "loc": "Sunnyvale, CA/San Francisco, CA/Livingston, NJ/Manhattan, NY/ Dallas, TX",
 "pay": null,
 "terms": [
-"Are 2",
 "CoreWeave"
 ],
 "themes": [],
@@ -4541,8 +4468,7 @@
 "pay": 156500.0,
 "terms": [
 "CoreWeave",
-"Manager",
-"SOC 2"
+"Manager"
 ],
 "themes": [],
 "title": "Data Center Security Initiatives Project Manager",

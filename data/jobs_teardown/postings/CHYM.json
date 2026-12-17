@@ -89,9 +89,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY, USA; San Francisco, CA, USA",
 "pay": 158500.0,
-"terms": [
-"Have 4"
-],
+"terms": [],
 "themes": [],
 "title": "Software Engineer, Financial Platform",
 "url": "https://boards.greenhouse.io/chime/jobs/8594959002?gh_jid=8594959002"
@@ -355,7 +353,6 @@
 "loc": "San Francisco, CA, USA",
 "pay": 142000.0,
 "terms": [
-"Minimum 4",
 "StratFin"
 ],
 "themes": [],

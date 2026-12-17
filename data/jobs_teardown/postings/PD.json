@@ -5,8 +5,7 @@
 "loc": "Remote (USA)",
 "pay": null,
 "terms": [
-"PagerDuty",
-"QUALIFICATIONS 7"
+"PagerDuty"
 ],
 "themes": [],
 "title": "Territory Executive (US)",
@@ -18,8 +17,7 @@
 "loc": "Remote (USA)",
 "pay": null,
 "terms": [
-"PagerDuty",
-"QUALIFICATIONS 7"
+"PagerDuty"
 ],
 "themes": [],
 "title": "Account Manager (US)",
@@ -56,7 +54,6 @@
 "pay": 159200.0,
 "terms": [
 "CaptivateIQ",
-"Experience 4",
 "PagerDuty",
 "PowerBI"
 ],
@@ -124,8 +121,7 @@
 "loc": "Santiago",
 "pay": null,
 "terms": [
-"PagerDuty",
-"Qualifications 10"
+"PagerDuty"
 ],
 "themes": [
 "expansion"
@@ -180,8 +176,7 @@
 "CloudTrail",
 "FedRAMP",
 "GuardDuty",
-"PagerDuty",
-"SOC 2"
+"PagerDuty"
 ],
 "themes": [
 "ai"
@@ -195,8 +190,7 @@
 "loc": "Atlanta",
 "pay": null,
 "terms": [
-"PagerDuty",
-"Qualifications 3"
+"PagerDuty"
 ],
 "themes": [],
 "title": "Procurement Manager",
@@ -208,8 +202,7 @@
 "loc": "San Francisco",
 "pay": 150750.0,
 "terms": [
-"PagerDuty",
-"QUALIFICATIONS 8"
+"PagerDuty"
 ],
 "themes": [],
 "title": "Enterprise Account Executive (San Francisco)",
@@ -221,8 +214,7 @@
 "loc": "Remote (USA - Boston, MA)",
 "pay": 115750.0,
 "terms": [
-"PagerDuty",
-"QUALIFICATIONS 7"
+"PagerDuty"
 ],
 "themes": [],
 "title": "Account Manager - Boston",
@@ -234,8 +226,7 @@
 "loc": "Atlanta",
 "pay": null,
 "terms": [
-"PagerDuty",
-"Qualifications 10"
+"PagerDuty"
 ],
 "themes": [],
 "title": "Senior FP&A Manager ",
@@ -261,8 +252,7 @@
 "pay": null,
 "terms": [
 "MindTickle",
-"PagerDuty",
-"Seismic 3"
+"PagerDuty"
 ],
 "themes": [],
 "title": "Senior Director, Field Enablement",
@@ -292,8 +282,7 @@
 "CloudTrail",
 "FedRAMP",
 "GuardDuty",
-"PagerDuty",
-"SOC 2"
+"PagerDuty"
 ],
 "themes": [
 "ai"
@@ -308,11 +297,8 @@
 "pay": 240150.0,
 "terms": [
 "ArgoCD",
-"Define 3",
 "GitOps",
-"PagerDuty",
-"QUALIFICATIONS 8",
-"SDE V"
+"PagerDuty"
 ],
 "themes": [
 "ai"
@@ -327,11 +313,8 @@
 "pay": 240150.0,
 "terms": [
 "ArgoCD",
-"Define 3",
 "GitOps",
-"PagerDuty",
-"QUALIFICATIONS 8",
-"SDE V"
+"PagerDuty"
 ],
 "themes": [
 "ai"
@@ -346,11 +329,8 @@
 "pay": null,
 "terms": [
 "ArgoCD",
-"Define 3",
 "GitOps",
-"PagerDuty",
-"QUALIFICATIONS 8",
-"SDE V"
+"PagerDuty"
 ],
 "themes": [
 "ai"
@@ -365,8 +345,7 @@
 "pay": 138050.0,
 "terms": [
 "Design",
-"PagerDuty",
-"Qualifications 5"
+"PagerDuty"
 ],
 "themes": [
 "ai"
@@ -450,8 +429,7 @@
 "loc": "Santiago",
 "pay": null,
 "terms": [
-"PagerDuty",
-"QUALIFICATIONS 5"
+"PagerDuty"
 ],
 "themes": [],
 "title": "Customer Success Manager",
@@ -478,8 +456,7 @@
 "loc": "San Francisco",
 "pay": null,
 "terms": [
-"PagerDuty",
-"Qualifications 3"
+"PagerDuty"
 ],
 "themes": [],
 "title": "Procurement Manager",
@@ -491,8 +468,7 @@
 "loc": "Toronto",
 "pay": null,
 "terms": [
-"PagerDuty",
-"Qualifications 3"
+"PagerDuty"
 ],
 "themes": [],
 "title": "Procurement Manager",
@@ -520,8 +496,7 @@
 "pay": null,
 "terms": [
 "PagerDuty",
-"Partner II",
-"Qualifications 8"
+"Partner II"
 ],
 "themes": [],
 "title": "Senior Talent Partner II",
@@ -584,8 +559,7 @@
 "loc": "San Francisco",
 "pay": 150750.0,
 "terms": [
-"PagerDuty",
-"QUALIFICATIONS 8"
+"PagerDuty"
 ],
 "themes": [],
 "title": "Future Openings - Enterprise Account Executive ",
@@ -597,8 +571,7 @@
 "loc": "Remote (USA - New York City, NY)",
 "pay": 150250.0,
 "terms": [
-"PagerDuty",
-"QUALIFICATIONS 8"
+"PagerDuty"
 ],
 "themes": [],
 "title": "Future Openings -  Enterprise Account Executive ",
@@ -623,8 +596,7 @@
 "loc": "Remote (USA)",
 "pay": 142000.0,
 "terms": [
-"PagerDuty",
-"QUALIFICATIONS 8"
+"PagerDuty"
 ],
 "themes": [],
 "title": "Enterprise Account Executive (Denver)",
@@ -636,8 +608,7 @@
 "loc": "Atlanta",
 "pay": null,
 "terms": [
-"PagerDuty",
-"Qualifications 5"
+"PagerDuty"
 ],
 "themes": [
 "ai"
@@ -664,8 +635,7 @@
 "loc": "Lisbon",
 "pay": null,
 "terms": [
-"PagerDuty",
-"With 10"
+"PagerDuty"
 ],
 "themes": [],
 "title": "Senior Software Engineer - Incident Communications & Status Page Team",
@@ -690,7 +660,6 @@
 "pay": null,
 "terms": [
 "PagerDuty",
-"SDE I",
 "Tier-1",
 "VoIP"
 ],
@@ -717,7 +686,6 @@
 "pay": 60125.0,
 "terms": [
 "PagerDuty",
-"Qualifications 1",
 "ZoomInfo"
 ],
 "themes": [],

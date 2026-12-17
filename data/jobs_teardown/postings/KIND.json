@@ -5,8 +5,7 @@
 "loc": "San Francisco, CA",
 "pay": 207500.0,
 "terms": [
-"OneMedical",
-"Team 5"
+"OneMedical"
 ],
 "themes": [],
 "title": "Senior Software Engineer - Backend",
@@ -30,8 +29,7 @@
 "loc": "US Remote",
 "pay": 207500.0,
 "terms": [
-"OneMedical",
-"Team 6"
+"OneMedical"
 ],
 "themes": [],
 "title": "Senior Software Engineer - Backend",
@@ -52,9 +50,7 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago, IL",
 "pay": 215000.0,
-"terms": [
-"Team 10"
-],
+"terms": [],
 "themes": [],
 "title": "Client Partner, Financial Services",
 "url": "https://about.nextdoor.com/careers-list/?gh_jid=8155015"
@@ -64,9 +60,7 @@
 "first_seen": "2026-12-17",
 "loc": "Los Angeles, CA",
 "pay": 240000.0,
-"terms": [
-"Team 10"
-],
+"terms": [],
 "themes": [],
 "title": "Client Partner, LA",
 "url": "https://about.nextdoor.com/careers-list/?gh_jid=8164898"
@@ -76,9 +70,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY",
 "pay": 220000.0,
-"terms": [
-"Team 10"
-],
+"terms": [],
 "themes": [],
 "title": "Client Partner, NY",
 "url": "https://about.nextdoor.com/careers-list/?gh_jid=8165073"
@@ -100,9 +92,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York, NY",
 "pay": 122500.0,
-"terms": [
-"Team 2"
-],
+"terms": [],
 "themes": [],
 "title": "Account Manager",
 "url": "https://about.nextdoor.com/careers-list/?gh_jid=8229367"
@@ -112,9 +102,7 @@
 "first_seen": "2026-12-17",
 "loc": "US Remote",
 "pay": 267500.0,
-"terms": [
-"Team 12"
-],
+"terms": [],
 "themes": [],
 "title": "Principal Product Manager, Ads Marketplace & Optimization",
 "url": "https://about.nextdoor.com/careers-list/?gh_jid=8259381"
@@ -134,9 +122,7 @@
 "first_seen": "2026-12-17",
 "loc": "US Remote",
 "pay": 194575.0,
-"terms": [
-"Team 8"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Designer, Monetization ",
 "url": "https://about.nextdoor.com/careers-list/?gh_jid=8268165"
@@ -146,9 +132,7 @@
 "first_seen": "2026-12-17",
 "loc": "US Remote",
 "pay": 182500.0,
-"terms": [
-"Team 5"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -181,8 +165,7 @@
 "loc": "Dallas, TX",
 "pay": 300000.0,
 "terms": [
-"MuleSoft",
-"SOC 2"
+"MuleSoft"
 ],
 "themes": [],
 "title": "Chief Information & Security Officer",
@@ -193,9 +176,7 @@
 "first_seen": "2026-12-17",
 "loc": "US OH Remote",
 "pay": 210000.0,
-"terms": [
-"Team 10"
-],
+"terms": [],
 "themes": [],
 "title": "Client Partner, Central ",
 "url": "https://about.nextdoor.com/careers-list/?gh_jid=8370301"
@@ -205,9 +186,7 @@
 "first_seen": "2026-12-17",
 "loc": "US MN Remote",
 "pay": 210000.0,
-"terms": [
-"Team 10"
-],
+"terms": [],
 "themes": [],
 "title": "Client Partner, Central ",
 "url": "https://about.nextdoor.com/careers-list/?gh_jid=8397356"
@@ -218,8 +197,7 @@
 "loc": "Dallas, TX",
 "pay": 192500.0,
 "terms": [
-"OneMedical",
-"Team 5"
+"OneMedical"
 ],
 "themes": [],
 "title": "Senior Software Engineer - Backend",
@@ -255,8 +233,7 @@
 "terms": [
 "ArgoCD",
 "CloudFormation",
-"PagerDuty",
-"Team 7"
+"PagerDuty"
 ],
 "themes": [],
 "title": "Senior Software Engineer, Cloud Engineering",
@@ -270,8 +247,7 @@
 "terms": [
 "ArgoCD",
 "CloudFormation",
-"PagerDuty",
-"Team 7"
+"PagerDuty"
 ],
 "themes": [],
 "title": "Senior Software Engineer, Cloud Engineering",
@@ -285,8 +261,7 @@
 "terms": [
 "ArgoCD",
 "CloudFormation",
-"PagerDuty",
-"Team 7"
+"PagerDuty"
 ],
 "themes": [],
 "title": "Senior Software Engineer, Cloud Engineering",
@@ -307,9 +282,7 @@
 "first_seen": "2026-12-17",
 "loc": "Dallas, TX",
 "pay": 115000.0,
-"terms": [
-"Team 5"
-],
+"terms": [],
 "themes": [
 "ai"
 ],

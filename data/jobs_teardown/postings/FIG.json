@@ -401,8 +401,7 @@
 "terms": [
 "FedRAMP",
 "Manager",
-"OpenSearch",
-"SOC 2"
+"OpenSearch"
 ],
 "themes": [
 "restructuring"
@@ -742,8 +741,7 @@
 "loc": "San Francisco, CA \u2022 New York, NY \u2022 United States",
 "pay": 276000.0,
 "terms": [
-"FedRAMP",
-"SOC 2"
+"FedRAMP"
 ],
 "themes": [],
 "title": "Director, Governance Risk & Compliance",
@@ -1119,9 +1117,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA \u2022 New York, NY \u2022 United States",
 "pay": 305500.0,
-"terms": [
-"Bring 5"
-],
+"terms": [],
 "themes": [],
 "title": "Software Engineer - Application Platform",
 "url": "https://boards.greenhouse.io/figma/jobs/6242561004?gh_jid=6242561004"
@@ -1593,9 +1589,7 @@
 "first_seen": "2026-12-17",
 "loc": "Dublin, Ireland",
 "pay": null,
-"terms": [
-"IFRS 15"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Manager, Technical Revenue Accounting (Dublin, Ireland)",
 "url": "https://boards.greenhouse.io/figma/jobs/6288373004?gh_jid=6288373004"
@@ -1663,9 +1657,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA \u2022 New York, NY \u2022 United States",
 "pay": 158500.0,
-"terms": [
-"Form 10"
-],
+"terms": [],
 "themes": [
 "separation"
 ],
@@ -1678,7 +1670,6 @@
 "loc": "S\u00e3o Paulo, Brazil",
 "pay": null,
 "terms": [
-"Approximately 85",
 "LatAm"
 ],
 "themes": [],

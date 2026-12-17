@@ -24,9 +24,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - US",
 "pay": 192550.0,
-"terms": [
-"Required 7"
-],
+"terms": [],
 "themes": [],
 "title": "Principal Product Manager, Savings (R13997)",
 "url": "https://job-boards.greenhouse.io/oportun/jobs/4690516005"
@@ -37,8 +35,7 @@
 "loc": "Remote - MX",
 "pay": null,
 "terms": [
-"PySpark",
-"Required 8"
+"PySpark"
 ],
 "themes": [],
 "title": "Sr. Data Analytics Engineer (R14153)",
@@ -115,8 +112,7 @@
 "loc": "Remote - MX",
 "pay": null,
 "terms": [
-"MarTech",
-"Required 5"
+"MarTech"
 ],
 "themes": [],
 "title": "Manager, Marketing Data and Technology (R14345)",
@@ -127,9 +123,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - US",
 "pay": 205650.0,
-"terms": [
-"Required 12"
-],
+"terms": [],
 "themes": [],
 "title": "Director, Regulatory Counsel (R14354)",
 "url": "https://job-boards.greenhouse.io/oportun/jobs/4752797005"
@@ -149,10 +143,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - MX",
 "pay": null,
-"terms": [
-"Have 10",
-"Required 8"
-],
+"terms": [],
 "themes": [
 "collections",
 "pricing"
@@ -175,9 +166,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - MX",
 "pay": null,
-"terms": [
-"Required 3"
-],
+"terms": [],
 "themes": [],
 "title": "Sr. Financial Analyst (R14363)",
 "url": "https://job-boards.greenhouse.io/oportun/jobs/4754923005"
@@ -189,7 +178,6 @@
 "pay": null,
 "terms": [
 "PySpark",
-"Required 5",
 "SageMaker"
 ],
 "themes": [
@@ -204,7 +192,6 @@
 "loc": "Remote - India",
 "pay": null,
 "terms": [
-"Required 4",
 "SageMaker"
 ],
 "themes": [],
@@ -440,9 +427,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - India",
 "pay": null,
-"terms": [
-"Typically 5"
-],
+"terms": [],
 "themes": [],
 "title": "Sr. Machine Learning Scientist (R14403)",
 "url": "https://job-boards.greenhouse.io/oportun/jobs/4764516005"
@@ -452,9 +437,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - IN",
 "pay": null,
-"terms": [
-"Typically 8"
-],
+"terms": [],
 "themes": [],
 "title": "Staff Machine Learning Scientist (R14406)",
 "url": "https://job-boards.greenhouse.io/oportun/jobs/4764518005"
@@ -464,9 +447,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - India",
 "pay": null,
-"terms": [
-"Typically 5"
-],
+"terms": [],
 "themes": [],
 "title": "Sr. Machine Learning Scientist (R14407)",
 "url": "https://job-boards.greenhouse.io/oportun/jobs/4765133005"
@@ -476,9 +457,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - India",
 "pay": null,
-"terms": [
-"Typically 10"
-],
+"terms": [],
 "themes": [],
 "title": "Sr Staff Machine Learning Scientist (R14404)",
 "url": "https://job-boards.greenhouse.io/oportun/jobs/4765135005"

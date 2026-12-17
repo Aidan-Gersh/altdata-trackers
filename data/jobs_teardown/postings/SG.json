@@ -123,10 +123,7 @@
 "first_seen": "2026-12-17",
 "loc": "Los Angeles, CA",
 "pay": 110000.0,
-"terms": [
-"Required 2",
-"UKG Pro"
-],
+"terms": [],
 "themes": [],
 "title": "Systems Analyst, People Technology",
 "url": "https://careers.sweetgreen.com/jobs/8178243?gh_jid=8178243"
@@ -147,7 +144,6 @@
 "loc": "Los Angeles, CA",
 "pay": 165000.0,
 "terms": [
-"Background 8",
 "Employee",
 "Experience"
 ],
@@ -528,8 +524,7 @@
 "loc": "Los Angeles, CA",
 "pay": 219500.0,
 "terms": [
-"Employee",
-"Required 12"
+"Employee"
 ],
 "themes": [],
 "title": "Senior Director Total Rewards & People Operations",

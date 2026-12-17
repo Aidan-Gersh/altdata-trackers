@@ -44,9 +44,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - United States",
 "pay": 260050.0,
-"terms": [
-"Qualifications 3"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -58,9 +56,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - Ontario, Canada",
 "pay": null,
-"terms": [
-"Qualifications 3"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -72,9 +68,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - United States",
 "pay": 222950.0,
-"terms": [
-"Qualifications 3"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -86,9 +80,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - Ontario, Canada",
 "pay": null,
-"terms": [
-"Qualifications 3"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -134,8 +126,7 @@
 "loc": "Remote - United States",
 "pay": 276000.0,
 "terms": [
-"GenAI",
-"Qualifications 7"
+"GenAI"
 ],
 "themes": [
 "ai"
@@ -174,9 +165,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - United States",
 "pay": 228950.0,
-"terms": [
-"Have 5"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -220,9 +209,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - United Kingdom",
 "pay": null,
-"terms": [
-"Roughly 50"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -234,9 +221,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - The Netherlands",
 "pay": null,
-"terms": [
-"Roughly 50"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -530,9 +515,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - United States",
 "pay": 197050.0,
-"terms": [
-"Reddit Pro"
-],
+"terms": [],
 "themes": [],
 "title": "Front End Software Engineer, Consumer Engineering",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8147559"
@@ -542,9 +525,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - United States",
 "pay": 228950.0,
-"terms": [
-"Reddit Pro"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Frontend Software Engineer, Consumer Engineering",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8147617"
@@ -586,9 +567,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York City, NY",
 "pay": 155250.0,
-"terms": [
-"Qualifications 7"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Client Account Executive (B2C Services)",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8171546"
@@ -598,9 +577,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - United States",
 "pay": 196500.0,
-"terms": [
-"Reddit Pro"
-],
+"terms": [],
 "themes": [],
 "title": "Software Engineer, Consumer Engineering",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8172457"
@@ -623,9 +600,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - United States",
 "pay": 228500.0,
-"terms": [
-"Reddit Pro"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer, Consumer Engineering",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8187247"
@@ -703,9 +678,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - United States",
 "pay": 260000.0,
-"terms": [
-"Reddit Pro"
-],
+"terms": [],
 "themes": [],
 "title": "Staff Software Engineer, Consumer Engineering",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8205702"
@@ -739,9 +712,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - United States",
 "pay": 197050.0,
-"terms": [
-"Requirements 3"
-],
+"terms": [],
 "themes": [],
 "title": "Frontend Engineer, Ads Campaign Manager",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8240716"
@@ -813,7 +784,6 @@
 "loc": "San Francisco, CA",
 "pay": 228950.0,
 "terms": [
-"Reddit Pro",
 "VideoToolbox"
 ],
 "themes": [],
@@ -827,8 +797,7 @@
 "pay": 228950.0,
 "terms": [
 "ExoPlayer",
-"MediaCodec",
-"Reddit Pro"
+"MediaCodec"
 ],
 "themes": [],
 "title": "Senior Android Software Engineer, Consumer Engineering",
@@ -840,7 +809,6 @@
 "loc": "Chicago, IL; New York City, NY",
 "pay": 218400.0,
 "terms": [
-"Qualifications 8",
 "WooCommerce"
 ],
 "themes": [],
@@ -938,9 +906,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - United States",
 "pay": 233500.0,
-"terms": [
-"Qualifications 8"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -952,9 +918,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - United States",
 "pay": 216250.0,
-"terms": [
-"Qualifications 5"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1118,10 +1082,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - United States",
 "pay": 228950.0,
-"terms": [
-"NIS 2",
-"SOC 2"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer, GRC ",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8350749"
@@ -1251,9 +1212,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York City, NY",
 "pay": 276000.0,
-"terms": [
-"Roughly 50"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1287,9 +1246,7 @@
 "first_seen": "2026-12-17",
 "loc": "Berlin, Germany",
 "pay": null,
-"terms": [
-"Qualifications 8"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Client Partner, Large Customer Sales \u2013 DACH",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8398820"
@@ -1342,8 +1299,7 @@
 "loc": "Remote - United States",
 "pay": 260450.0,
 "terms": [
-"AdTech",
-"Qualifications 6"
+"AdTech"
 ],
 "themes": [
 "ai"
@@ -1443,8 +1399,7 @@
 "loc": "Remote - United States",
 "pay": 260450.0,
 "terms": [
-"AdTech",
-"Qualifications 6"
+"AdTech"
 ],
 "themes": [
 "ai"
@@ -1657,9 +1612,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - United States",
 "pay": 335050.0,
-"terms": [
-"Qualifications 7"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Staff Engineer, Ads Formats, Catalogs and Safety",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8440092"
@@ -1669,9 +1622,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA",
 "pay": 155250.0,
-"terms": [
-"Qualifications 7"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Client Account Executive, Mid-Market Sales (Signature Goods)",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8441025"
@@ -1713,9 +1664,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York City, NY",
 "pay": 137600.0,
-"terms": [
-"Qualifications 5"
-],
+"terms": [],
 "themes": [],
 "title": "Client Account Executive, Mid-Market (B2C Services)",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8444116"
@@ -1735,9 +1684,7 @@
 "first_seen": "2026-12-17",
 "loc": "New York City, NY",
 "pay": 155250.0,
-"terms": [
-"Qualifications 7"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Client Account Executive, Mid-Market (Shopping Goods)",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8444505"
@@ -1827,9 +1774,7 @@
 "first_seen": "2026-12-17",
 "loc": "Los Angeles, CA",
 "pay": 155250.0,
-"terms": [
-"Qualifications 7"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Client Account Executive, Mid-Market (B2C Services)",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8448397"
@@ -1839,9 +1784,7 @@
 "first_seen": "2026-12-17",
 "loc": "Amsterdam, Netherlands",
 "pay": null,
-"terms": [
-"Experience 10"
-],
+"terms": [],
 "themes": [],
 "title": "Manager, Mid-Market Sales (Benelux)",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8456313"
@@ -1851,9 +1794,7 @@
 "first_seen": "2026-12-17",
 "loc": "Amsterdam, Netherlands",
 "pay": null,
-"terms": [
-"Experience 10"
-],
+"terms": [],
 "themes": [],
 "title": "Manager, Mid-Market Sales (DACH)",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8456316"
@@ -1955,9 +1896,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - United States",
 "pay": 276000.0,
-"terms": [
-"Qualifications 7"
-],
+"terms": [],
 "themes": [
 "collections",
 "quality"

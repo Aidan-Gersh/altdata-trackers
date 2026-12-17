@@ -5,8 +5,7 @@
 "loc": "Bengaluru, India",
 "pay": null,
 "terms": [
-"DevSecOps",
-"Minimum 3"
+"DevSecOps"
 ],
 "themes": [],
 "title": "Staff Site Reliability Engineer, Security- GCP",
@@ -28,11 +27,9 @@
 "loc": "US Remote East Coast",
 "pay": 242250.0,
 "terms": [
-"OAuth 2.0",
 "OpenID",
 "PoVs",
 "PowerShell",
-"SAML 2.0",
 "WebAuthn"
 ],
 "themes": [
@@ -127,9 +124,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, California",
 "pay": 211500.0,
-"terms": [
-"Experience 8"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Growth Manager, Free Trial",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7544049"
@@ -188,7 +183,6 @@
 "loc": "Bengaluru",
 "pay": null,
 "terms": [
-"Have 7",
 "MongoDB"
 ],
 "themes": [],
@@ -299,8 +293,7 @@
 "loc": "Bengaluru",
 "pay": null,
 "terms": [
-"MongoDB",
-"Qualifications 4"
+"MongoDB"
 ],
 "themes": [],
 "title": "Senior Software Engineer \u2013 Tooling & Platform (Terraform)",
@@ -350,7 +343,6 @@
 "loc": "Bengaluru, India",
 "pay": null,
 "terms": [
-"OAuth 2.0",
 "SignalFX"
 ],
 "themes": [],
@@ -437,9 +429,7 @@
 "first_seen": "2026-12-17",
 "loc": "Bengaluru",
 "pay": null,
-"terms": [
-"Qualifications 4"
-],
+"terms": [],
 "themes": [],
 "title": "People Operations Specialist",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7960157"
@@ -449,9 +439,7 @@
 "first_seen": "2026-12-17",
 "loc": "Bengaluru, India",
 "pay": null,
-"terms": [
-"Experience 3"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Site Reliability Engineer",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7963271"
@@ -483,9 +471,7 @@
 "first_seen": "2026-12-17",
 "loc": "Bengaluru, India",
 "pay": null,
-"terms": [
-"Requirements 7"
-],
+"terms": [],
 "themes": [],
 "title": "Principal Software Engineer - macOS",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8007078"
@@ -495,9 +481,7 @@
 "first_seen": "2026-12-17",
 "loc": "Bengaluru, India",
 "pay": null,
-"terms": [
-"Requirements 7"
-],
+"terms": [],
 "themes": [],
 "title": "Staff Software Engineer - Windows",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8007091"
@@ -518,7 +502,6 @@
 "loc": "Bengaluru",
 "pay": null,
 "terms": [
-"Have 7",
 "MongoDB"
 ],
 "themes": [],
@@ -579,9 +562,7 @@
 "first_seen": "2026-12-17",
 "loc": "Massachusetts Remote",
 "pay": 224000.0,
-"terms": [
-"Typically 25"
-],
+"terms": [],
 "themes": [],
 "title": "Solutions Engineer, Okta(Enterprise)",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8051063"
@@ -601,9 +582,7 @@
 "first_seen": "2026-12-17",
 "loc": "Bengaluru, India",
 "pay": null,
-"terms": [
-"Qualifications 10"
-],
+"terms": [],
 "themes": [],
 "title": "Principal Architect, Professional Services R&D",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8056218"
@@ -623,9 +602,7 @@
 "first_seen": "2026-12-17",
 "loc": "Maryland; Washington, DC",
 "pay": 166000.0,
-"terms": [
-"Polygraph 4"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer in Test, Federal Classified",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8069707"
@@ -731,8 +708,7 @@
 "loc": "Bengaluru, India",
 "pay": null,
 "terms": [
-"MongoDB",
-"Qualifications 7"
+"MongoDB"
 ],
 "themes": [],
 "title": "Staff Software Engineer ",
@@ -755,9 +731,7 @@
 "first_seen": "2026-12-17",
 "loc": "Dublin",
 "pay": null,
-"terms": [
-"Bring 6"
-],
+"terms": [],
 "themes": [],
 "title": "Staff Product Security Engineer, PSIRT",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8087739"
@@ -832,7 +806,6 @@
 "loc": "Bengaluru, India",
 "pay": null,
 "terms": [
-"Ansible 8",
 "CircleCI",
 "CloudFormation",
 "CloudWatch"
@@ -846,9 +819,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, California",
 "pay": 249100.0,
-"terms": [
-"Abilities 8"
-],
+"terms": [],
 "themes": [],
 "title": "Engineering Manager, Okta Identity Governance",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8107083"
@@ -871,7 +842,6 @@
 "loc": "Toronto, Ontario, Canada",
 "pay": 161500.0,
 "terms": [
-"Have 5",
 "MongoDB"
 ],
 "themes": [],
@@ -885,7 +855,6 @@
 "pay": null,
 "terms": [
 "CircleCI",
-"Have 5",
 "Tier 0"
 ],
 "themes": [
@@ -920,7 +889,6 @@
 "HashiCorp",
 "InfoSec",
 "ModSecurity",
-"OAuth 2.0",
 "SonarQube"
 ],
 "themes": [],
@@ -969,7 +937,6 @@
 "pay": null,
 "terms": [
 "ArgoCD",
-"OAuth 2.0",
 "SignalFX"
 ],
 "themes": [],
@@ -1040,8 +1007,7 @@
 "loc": "Bellevue, Washington; Chicago, Illinois; San Francisco, California; Toronto, Ontario, Canada",
 "pay": 195500.0,
 "terms": [
-"FastPass",
-"Qualifications 8"
+"FastPass"
 ],
 "themes": [],
 "title": "Staff Product Marketing Manager, Okta Device Access",
@@ -1052,10 +1018,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tel Aviv 1",
 "pay": null,
-"terms": [
-"Critical 0",
-"Qualifications 10"
-],
+"terms": [],
 "themes": [],
 "title": "Staff Product Manager, Product Platform",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8164066"
@@ -1075,9 +1038,7 @@
 "first_seen": "2026-12-17",
 "loc": "Bellevue, Washington; Chicago, Illinois; New York, New York; Washington, DC",
 "pay": 348850.0,
-"terms": [
-"Leverage 12"
-],
+"terms": [],
 "themes": [],
 "title": "Vice President, Vertical Strategy & Commercialization",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8175690"
@@ -1098,7 +1059,6 @@
 "loc": "Germany",
 "pay": null,
 "terms": [
-"Salvatorplatz 3",
 "Top 5"
 ],
 "themes": [],
@@ -1136,8 +1096,7 @@
 "loc": "Bengaluru, India",
 "pay": null,
 "terms": [
-"JetBlue",
-"Over 7"
+"JetBlue"
 ],
 "themes": [
 "collections"
@@ -1150,9 +1109,7 @@
 "first_seen": "2026-12-17",
 "loc": "Toronto, Ontario, Canada",
 "pay": 161500.0,
-"terms": [
-"Have 3"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer, Fullstack",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8186804"
@@ -1187,9 +1144,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tel Aviv 1",
 "pay": null,
-"terms": [
-"Role 5"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1228,7 +1183,6 @@
 "terms": [
 "CircleCI",
 "FedRAMP",
-"SOC 2",
 "SailPoint"
 ],
 "themes": [],
@@ -1331,8 +1285,7 @@
 "pay": null,
 "terms": [
 "LangChain",
-"LangGraph",
-"Role 5"
+"LangGraph"
 ],
 "themes": [
 "ai"
@@ -1391,8 +1344,7 @@
 "pay": null,
 "terms": [
 "JetBlue",
-"OpenID",
-"Over 7"
+"OpenID"
 ],
 "themes": [],
 "title": "Staff Software Engineer",
@@ -1418,8 +1370,6 @@
 "loc": "Bengaluru, India",
 "pay": null,
 "terms": [
-"Abilities 6",
-"OAuth 2.0",
 "OpenID",
 "RabbitMQ"
 ],
@@ -1446,7 +1396,6 @@
 "pay": 249100.0,
 "terms": [
 "CircleCI",
-"Role 10",
 "SailPoint"
 ],
 "themes": [
@@ -1462,7 +1411,6 @@
 "loc": "Toronto, ON, Canada",
 "pay": 166250.0,
 "terms": [
-"OAuth 2.0",
 "OpenID"
 ],
 "themes": [],
@@ -1474,9 +1422,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, California",
 "pay": 230500.0,
-"terms": [
-"Requirements 7"
-],
+"terms": [],
 "themes": [],
 "title": "Staff Software Engineer, MacOS",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8237681"
@@ -1489,8 +1435,7 @@
 "terms": [
 "ChatOps",
 "FedRAMP",
-"OpenTelemetry",
-"SOC 2"
+"OpenTelemetry"
 ],
 "themes": [
 "ai"
@@ -1531,8 +1476,6 @@
 "terms": [
 "CircleCI",
 "FedRAMP",
-"Role 5",
-"SOC 2",
 "SailPoint"
 ],
 "themes": [],
@@ -1627,9 +1570,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, United States",
 "pay": 202150.0,
-"terms": [
-"Abilities 5"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer, OIG",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8243128"
@@ -1639,9 +1580,7 @@
 "first_seen": "2026-12-17",
 "loc": "Bellevue, Washington",
 "pay": 196000.0,
-"terms": [
-"Abilities 5"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer, OIG",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8243981"
@@ -1651,9 +1590,7 @@
 "first_seen": "2026-12-17",
 "loc": "Bellevue, Washington",
 "pay": 230500.0,
-"terms": [
-"Abilities 8"
-],
+"terms": [],
 "themes": [],
 "title": "Staff Software Engineer, OIG",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8243989"
@@ -1663,9 +1600,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, United States",
 "pay": 239600.0,
-"terms": [
-"Abilities 8"
-],
+"terms": [],
 "themes": [],
 "title": "Staff Software Engineer",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8243997"
@@ -1754,8 +1689,7 @@
 "terms": [
 "CompTIA",
 "OpenID",
-"PowerShell",
-"SAML 2.0"
+"PowerShell"
 ],
 "themes": [],
 "title": "Product Acceleration Specialist",
@@ -1811,9 +1745,7 @@
 "first_seen": "2026-12-17",
 "loc": "Toronto, Ontario, Canada",
 "pay": 161500.0,
-"terms": [
-"Abilities 5"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer, OIG",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8264443"
@@ -1929,7 +1861,6 @@
 "BiometricPrompt",
 "BrowserStack",
 "CircleCI",
-"Required 5",
 "StrongBox"
 ],
 "themes": [],
@@ -2213,7 +2144,6 @@
 "loc": "Bengaluru, India",
 "pay": null,
 "terms": [
-"Have 4",
 "NodeJS"
 ],
 "themes": [],
@@ -2236,7 +2166,6 @@
 "loc": "Bengaluru, India",
 "pay": null,
 "terms": [
-"Finance 2",
 "SafeGuard"
 ],
 "themes": [],
@@ -2260,9 +2189,7 @@
 "first_seen": "2026-12-17",
 "loc": "Toronto, ON, Canada",
 "pay": 161500.0,
-"terms": [
-"Abilities 5"
-],
+"terms": [],
 "themes": [
 "restructuring",
 "ai"
@@ -2316,7 +2243,6 @@
 "loc": "Singapore",
 "pay": null,
 "terms": [
-"OAuth 2.0",
 "OpenID"
 ],
 "themes": [
@@ -2330,10 +2256,7 @@
 "first_seen": "2026-12-17",
 "loc": "Toronto, Ontario, Canada",
 "pay": 135650.0,
-"terms": [
-"Engineer II",
-"Have 3"
-],
+"terms": [],
 "themes": [
 "winddown"
 ],
@@ -2345,9 +2268,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, United States",
 "pay": 202000.0,
-"terms": [
-"Bring 10"
-],
+"terms": [],
 "themes": [],
 "title": "Sr. Manager, Digital Product Owner",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8335184"
@@ -2394,7 +2315,6 @@
 "loc": "Bengaluru, India",
 "pay": null,
 "terms": [
-"OAuth 2.0",
 "OpenID"
 ],
 "themes": [],
@@ -2429,8 +2349,7 @@
 "loc": "San Francisco, CA, United States",
 "pay": 197400.0,
 "terms": [
-"Management",
-"Role 8"
+"Management"
 ],
 "themes": [],
 "title": "Senior Manager, AV Operations & Events",
@@ -2461,9 +2380,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, United States",
 "pay": 382650.0,
-"terms": [
-"Expertise 15"
-],
+"terms": [],
 "themes": [],
 "title": "Vice President, Global Affairs",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8351304"
@@ -2530,9 +2447,7 @@
 "first_seen": "2026-12-17",
 "loc": "Bengaluru",
 "pay": null,
-"terms": [
-"Experience 3"
-],
+"terms": [],
 "themes": [
 "restructuring"
 ],
@@ -2544,9 +2459,7 @@
 "first_seen": "2026-12-17",
 "loc": "Toronto, Ontario, Canada",
 "pay": 194750.0,
-"terms": [
-"OAuth 2.0"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -2580,8 +2493,7 @@
 "pay": null,
 "terms": [
 "JetBlue",
-"OpenID",
-"Over 7"
+"OpenID"
 ],
 "themes": [],
 "title": "Senior Software Engineer - Full Stack Developer",
@@ -2609,8 +2521,6 @@
 "terms": [
 "CircleCI",
 "FedRAMP",
-"Role 5",
-"SOC 2",
 "SailPoint"
 ],
 "themes": [],
@@ -2637,8 +2547,6 @@
 "terms": [
 "CircleCI",
 "FedRAMP",
-"Role 5",
-"SOC 2",
 "SailPoint"
 ],
 "themes": [],
@@ -2666,9 +2574,7 @@
 "first_seen": "2026-12-17",
 "loc": "Toronto, ON, Canada",
 "pay": 166000.0,
-"terms": [
-"Requirements 5"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359921"
@@ -2679,8 +2585,6 @@
 "loc": "San Francisco, CA, United States",
 "pay": 244500.0,
 "terms": [
-"Minimum 3",
-"Minimum 5",
 "OpenTelemetry"
 ],
 "themes": [],
@@ -2748,9 +2652,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, United States",
 "pay": 230500.0,
-"terms": [
-"Abilities 8"
-],
+"terms": [],
 "themes": [],
 "title": "Staff Software Engineer - Okta Identity Governance",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8373834"
@@ -2770,9 +2672,7 @@
 "first_seen": "2026-12-17",
 "loc": "Bengaluru, India",
 "pay": null,
-"terms": [
-"OAuth 2.0"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -2825,9 +2725,7 @@
 "first_seen": "2026-12-17",
 "loc": "Toronto, ON, Canada",
 "pay": 190000.0,
-"terms": [
-"Abilities 8"
-],
+"terms": [],
 "themes": [],
 "title": "Staff Software Engineer",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8384022"
@@ -2837,9 +2735,7 @@
 "first_seen": "2026-12-17",
 "loc": "Toronto, ON, Canada",
 "pay": 166250.0,
-"terms": [
-"Abilities 5"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer ",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8384032"
@@ -2984,8 +2880,6 @@
 "terms": [
 "CircleCI",
 "FedRAMP",
-"Role 5",
-"SOC 2",
 "SailPoint"
 ],
 "themes": [],
@@ -3000,8 +2894,6 @@
 "terms": [
 "CircleCI",
 "FedRAMP",
-"Role 5",
-"SOC 2",
 "SailPoint"
 ],
 "themes": [],
@@ -3013,9 +2905,7 @@
 "first_seen": "2026-12-17",
 "loc": "Toronto, ON, Canada",
 "pay": 166250.0,
-"terms": [
-"Abilities 5"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396761"
@@ -3035,11 +2925,7 @@
 "first_seen": "2026-12-17",
 "loc": "Singapore Office",
 "pay": null,
-"terms": [
-"Day 30",
-"OAuth 2.0",
-"Role 5"
-],
+"terms": [],
 "themes": [
 "launch"
 ],
@@ -3105,11 +2991,7 @@
 "first_seen": "2026-12-17",
 "loc": "Sydney, New South Wales, Australia",
 "pay": null,
-"terms": [
-"Day 30",
-"OAuth 2.0",
-"Role 5"
-],
+"terms": [],
 "themes": [
 "launch"
 ],
@@ -3169,7 +3051,6 @@
 "pay": null,
 "terms": [
 "JetBlue",
-"Over 7",
 "Top 5"
 ],
 "themes": [],
@@ -3182,8 +3063,7 @@
 "loc": "Bengaluru",
 "pay": null,
 "terms": [
-"NotebookLM",
-"Qualifications 2"
+"NotebookLM"
 ],
 "themes": [],
 "title": "People Operations Specialist (Payroll & Compensation )",
@@ -3233,9 +3113,7 @@
 "first_seen": "2026-12-17",
 "loc": "Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States; Toronto, ON, Canada",
 "pay": 292000.0,
-"terms": [
-"Minimum 3"
-],
+"terms": [],
 "themes": [],
 "title": "Director, Content Strategy & Messaging",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8407531"
@@ -3379,7 +3257,6 @@
 "loc": "San Francisco, CA, United States",
 "pay": 202150.0,
 "terms": [
-"Closing 1",
 "Directors",
 "Enrollment",
 "PitchBook",
@@ -3410,7 +3287,6 @@
 "loc": "San Francisco, CA, United States",
 "pay": 218500.0,
 "terms": [
-"Bring 10",
 "FedRAMP",
 "Manager"
 ],
@@ -3493,7 +3369,6 @@
 "loc": "Bengaluru",
 "pay": null,
 "terms": [
-"Bring 5",
 "MongoDB"
 ],
 "themes": [],
@@ -3515,9 +3390,7 @@
 "first_seen": "2026-12-17",
 "loc": "Dublin",
 "pay": null,
-"terms": [
-"Requirements 8"
-],
+"terms": [],
 "themes": [],
 "title": "Field Enablement Manager, EMEA",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8433252"
@@ -3557,10 +3430,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, United States",
 "pay": 133000.0,
-"terms": [
-"SOC 2",
-"Type II"
-],
+"terms": [],
 "themes": [],
 "title": "Physical Security System Program Manager",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8439442"
@@ -3582,9 +3452,7 @@
 "first_seen": "2026-12-17",
 "loc": "Bellevue, WA, United States",
 "pay": 202150.0,
-"terms": [
-"OAuth 2.0"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -3656,7 +3524,6 @@
 "loc": "Washington, District of Columbia, United States",
 "pay": 175750.0,
 "terms": [
-"Bring 8",
 "ClearanceJobs",
 "ClearedJobs",
 "GovCon"
@@ -3698,8 +3565,7 @@
 "terms": [
 "GraphDB",
 "JetBlue",
-"OpenID",
-"Over 7"
+"OpenID"
 ],
 "themes": [],
 "title": "Staff Software Engineer",
@@ -3735,9 +3601,7 @@
 "first_seen": "2026-12-17",
 "loc": "London, United Kingdom",
 "pay": null,
-"terms": [
-"Requirements 8"
-],
+"terms": [],
 "themes": [],
 "title": "Sales Strategy & Operations Manager, WEMEA & CEE",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8456152"
@@ -3758,8 +3622,6 @@
 "loc": "Toronto, ON, Canada",
 "pay": 166250.0,
 "terms": [
-"Have 2",
-"Have 5",
 "MongoDB",
 "NodeJS"
 ],
@@ -3881,7 +3743,6 @@
 "pay": 331450.0,
 "terms": [
 "McKinnon",
-"SOC 2",
 "Type II"
 ],
 "themes": [],
@@ -3895,7 +3756,6 @@
 "pay": 282000.0,
 "terms": [
 "McKinnon",
-"SOC 2",
 "Top 10",
 "Type II"
 ],
@@ -3927,8 +3787,7 @@
 "terms": [
 "AgentOps",
 "DataOps",
-"GenAI",
-"SOC 2"
+"GenAI"
 ],
 "themes": [
 "ai"
@@ -4007,7 +3866,6 @@
 "pay": null,
 "terms": [
 "ReactJS",
-"Requirements 7",
 "WebAuthn"
 ],
 "themes": [],
@@ -4019,9 +3877,7 @@
 "first_seen": "2026-12-17",
 "loc": "Bengaluru",
 "pay": null,
-"terms": [
-"Requirements 7"
-],
+"terms": [],
 "themes": [],
 "title": "Staff Software Engineer, Windows",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8484346"
@@ -4031,9 +3887,7 @@
 "first_seen": "2026-12-17",
 "loc": "Bengaluru",
 "pay": null,
-"terms": [
-"Requirements 7"
-],
+"terms": [],
 "themes": [],
 "title": "Staff Software Engineer, Apple",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8484371"
@@ -4043,9 +3897,7 @@
 "first_seen": "2026-12-17",
 "loc": "Dublin",
 "pay": null,
-"terms": [
-"Requirements 8"
-],
+"terms": [],
 "themes": [],
 "title": "Deal Strategy Manager EMEA ",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8485354"
@@ -4055,9 +3907,7 @@
 "first_seen": "2026-12-17",
 "loc": "Bellevue, WA, United States; Chicago, Illinois, United States; New York, New York, United States; Washington, District of Columbia, United States",
 "pay": 180500.0,
-"terms": [
-"Have 5"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Site Reliability Engineer (Auth0)",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486261"
@@ -4087,9 +3937,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA, United States",
 "pay": 167300.0,
-"terms": [
-"Abilities 7"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Product Marketing Specialist, Technical Marketing",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486467"
@@ -4113,10 +3961,7 @@
 "first_seen": "2026-12-17",
 "loc": "Bellevue, WA, United States; Chicago, Illinois, United States",
 "pay": 266000.0,
-"terms": [
-"OAuth 2.0",
-"Required 10"
-],
+"terms": [],
 "themes": [],
 "title": "Principal Blueprint Activation Engineer",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486594"
@@ -4171,7 +4016,6 @@
 "pay": 194750.0,
 "terms": [
 "ReactJS",
-"Requirements 7",
 "WebAuthn"
 ],
 "themes": [],

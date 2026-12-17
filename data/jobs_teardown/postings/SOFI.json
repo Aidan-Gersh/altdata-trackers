@@ -149,7 +149,6 @@
 "loc": "UT - Cottonwood Heights - FL Jacksonville",
 "pay": null,
 "terms": [
-"Series 7",
 "SoFi"
 ],
 "themes": [],
@@ -165,8 +164,7 @@
 "DataHub",
 "FinTech",
 "OpenMetadata",
-"SoFi",
-"Tier-0"
+"SoFi"
 ],
 "themes": [
 "ai"
@@ -195,7 +193,6 @@
 "loc": "Cottonwood Heights, Utah, United States",
 "pay": null,
 "terms": [
-"Required 4",
 "SoFi"
 ],
 "themes": [],
@@ -245,7 +242,6 @@
 "loc": "CA - San Francisco; WA - Seattle; UT - Cottonwood Heights",
 "pay": null,
 "terms": [
-"SOC 2",
 "SoFi"
 ],
 "themes": [
@@ -320,9 +316,7 @@
 "loc": "WA - Seattle; CA - San Francisco",
 "pay": null,
 "terms": [
-"OAuth 2.0",
-"SoFi",
-"Top 10"
+"SoFi"
 ],
 "themes": [
 "ai"
@@ -349,9 +343,7 @@
 "first_seen": "2026-12-17",
 "loc": "Cottonwood Heights, Utah, Jacksonville - FL",
 "pay": null,
-"terms": [
-"NPS 70"
-],
+"terms": [],
 "themes": [],
 "title": "Data Scientist",
 "url": "https://sofi.com/careers/job/8197871003?gh_jid=8197871003"
@@ -376,7 +368,6 @@
 "loc": "San Francisco, CA",
 "pay": null,
 "terms": [
-"Need 8",
 "SoFi"
 ],
 "themes": [],
@@ -389,7 +380,6 @@
 "loc": "CA - San Francisco",
 "pay": null,
 "terms": [
-"Bring 12",
 "SoFi"
 ],
 "themes": [],
@@ -402,7 +392,6 @@
 "loc": "WA - Seattle; UT - Cottonwood Heights; CA - San Francisco; NY - New York City; TX - Frisco",
 "pay": null,
 "terms": [
-"SOC 2",
 "SoFi"
 ],
 "themes": [],
@@ -427,8 +416,6 @@
 "loc": "WA - Seattle; CA - San Francisco; UT - Cottonwood Heights; NY - New York City; TX - Frisco ",
 "pay": null,
 "terms": [
-"SOC 1",
-"SOC 2",
 "SoFi",
 "Top 10"
 ],
@@ -444,7 +431,6 @@
 "loc": "Frisco, TX ",
 "pay": null,
 "terms": [
-"Minimum 2",
 "SoFi"
 ],
 "themes": [],
@@ -458,7 +444,6 @@
 "pay": null,
 "terms": [
 "Minimum 4",
-"Minimum 5",
 "SoFi"
 ],
 "themes": [],
@@ -552,8 +537,7 @@
 "loc": "CA - San Francisco; NY - New York City",
 "pay": null,
 "terms": [
-"SoFi",
-"SoFi Plus"
+"SoFi"
 ],
 "themes": [],
 "title": "Business Operations Director, Member",
@@ -670,7 +654,6 @@
 "loc": "CA - San Francisco; NY - New York City",
 "pay": null,
 "terms": [
-"Series 7",
 "SoFi"
 ],
 "themes": [],
@@ -735,7 +718,6 @@
 "pay": null,
 "terms": [
 "Metro 2",
-"Regulation V",
 "SoFi"
 ],
 "themes": [
@@ -788,7 +770,6 @@
 "loc": "CA - San Francisco; NY - New York City",
 "pay": null,
 "terms": [
-"Need 15",
 "SoFi"
 ],
 "themes": [],

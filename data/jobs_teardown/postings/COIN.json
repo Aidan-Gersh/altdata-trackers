@@ -53,8 +53,7 @@
 "pay": null,
 "terms": [
 "MiCA",
-"MiFID",
-"MiFID II"
+"MiFID"
 ],
 "themes": [
 "legal"
@@ -340,9 +339,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - India",
 "pay": null,
-"terms": [
-"Experience 5"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -389,8 +386,7 @@
 "loc": "Remote - USA",
 "pay": 185832.5,
 "terms": [
-"Big 4",
-"Experience 9"
+"Big 4"
 ],
 "themes": [
 "controls",
@@ -650,9 +646,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - Singapore",
 "pay": 200900.0,
-"terms": [
-"Skills 10"
-],
+"terms": [],
 "themes": [
 "quality"
 ],
@@ -1011,7 +1005,6 @@
 "loc": "Remote - USA",
 "pay": 161967.5,
 "terms": [
-"Building 0",
 "Management",
 "Manager"
 ],
@@ -1204,9 +1197,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - Singapore",
 "pay": 239000.0,
-"terms": [
-"Experience 10"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1440,9 +1431,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - USA",
 "pay": 181022.5,
-"terms": [
-"Forms 10"
-],
+"terms": [],
 "themes": [
 "controls"
 ],
@@ -1468,9 +1457,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - USA",
 "pay": 200077.5,
-"terms": [
-"EEO-1"
-],
+"terms": [],
 "themes": [
 "legal"
 ],
@@ -1505,7 +1492,6 @@
 "terms": [
 "ClickHouse",
 "ElastiCache",
-"Experience 8",
 "MongoDB"
 ],
 "themes": [],
@@ -1710,8 +1696,7 @@
 "loc": "Manila, Philippines",
 "pay": null,
 "terms": [
-"LibreChat",
-"Specialist II"
+"LibreChat"
 ],
 "themes": [
 "ai"
@@ -1759,9 +1744,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - USA",
 "pay": 181022.5,
-"terms": [
-"Big 4"
-],
+"terms": [],
 "themes": [],
 "title": "Manager, Tax Information Reporting and Withholding Advisory",
 "url": "https://www.coinbase.com/careers/positions/8338076?gh_jid=8338076"
@@ -1784,8 +1767,7 @@
 "loc": "Manila, Philippines",
 "pay": null,
 "terms": [
-"LibreChat",
-"Specialist II"
+"LibreChat"
 ],
 "themes": [
 "ai"
@@ -1836,9 +1818,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - Singapore",
 "pay": 72700.0,
-"terms": [
-"Specialist II"
-],
+"terms": [],
 "themes": [],
 "title": "Inbound Specialist II, Premium & Wealth",
 "url": "https://www.coinbase.com/careers/positions/8348533?gh_jid=8348533"
@@ -1872,9 +1852,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - UK",
 "pay": null,
-"terms": [
-"Experience 5"
-],
+"terms": [],
 "themes": [],
 "title": "Product Marketing Manager - EMEA",
 "url": "https://www.coinbase.com/careers/positions/8350767?gh_jid=8350767"
@@ -1908,9 +1886,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - USA",
 "pay": 196285.0,
-"terms": [
-"Experience 5"
-],
+"terms": [],
 "themes": [],
 "title": "Payments Infrastructure Product Manager",
 "url": "https://www.coinbase.com/careers/positions/8356838?gh_jid=8356838"
@@ -2185,9 +2161,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - USA",
 "pay": 142450.0,
-"terms": [
-"SOC 1"
-],
+"terms": [],
 "themes": [],
 "title": "Associate Manager, SOX and Internal Controls",
 "url": "https://www.coinbase.com/careers/positions/8394348?gh_jid=8394348"
@@ -2198,7 +2172,6 @@
 "loc": "Dallas, TX",
 "pay": 152405.0,
 "terms": [
-"Top 10",
 "Top 25"
 ],
 "themes": [
@@ -2289,8 +2262,6 @@
 "loc": "Remote - USA",
 "pay": 142450.0,
 "terms": [
-"Form 8",
-"Forms 10",
 "LibreChat"
 ],
 "themes": [
@@ -2352,9 +2323,7 @@
 "loc": "Remote - Canada",
 "pay": 212200.0,
 "terms": [
-"Experience 13",
-"Form 1",
-"Form 31"
+"Form 1"
 ],
 "themes": [],
 "title": "Head of Finance, Canada",
@@ -2366,7 +2335,6 @@
 "loc": "Hybrid - New York, NY",
 "pay": null,
 "terms": [
-"Top 10",
 "Top 25"
 ],
 "themes": [
@@ -2591,9 +2559,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - USA",
 "pay": 237262.5,
-"terms": [
-"Experience 8"
-],
+"terms": [],
 "themes": [],
 "title": "Staff Blockchain Security Engineer",
 "url": "https://www.coinbase.com/careers/positions/8448640?gh_jid=8448640"

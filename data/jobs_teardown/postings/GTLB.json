@@ -118,9 +118,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote, United Kingdom",
 "pay": null,
-"terms": [
-"Ensure 3"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -386,9 +384,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote, Canada; Remote, United States",
 "pay": 187200.0,
-"terms": [
-"Top 10"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -551,9 +547,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote, United States",
 "pay": 226800.0,
-"terms": [
-"Bring 6"
-],
+"terms": [],
 "themes": [
 "winddown"
 ],
@@ -592,7 +586,6 @@
 "loc": "Remote, United States",
 "pay": 140600.0,
 "terms": [
-"Bring 7",
 "EntApps",
 "MarTech",
 "RevOps",
@@ -931,8 +924,7 @@
 "loc": "Remote, Singapore",
 "pay": null,
 "terms": [
-"DevSecOps",
-"Minimum 2"
+"DevSecOps"
 ],
 "themes": [
 "ai"
@@ -1498,8 +1490,7 @@
 "pay": 244100.0,
 "terms": [
 "DevSecOps",
-"FedRAMP",
-"SOC 2"
+"FedRAMP"
 ],
 "themes": [],
 "title": "Principal Security GRC Manager, Legal Assurance (USA)",
@@ -1562,10 +1553,8 @@
 "loc": "Bangalore, India",
 "pay": null,
 "terms": [
-"OAuth 2.0",
 "OmniAuth",
-"OpenID",
-"SAML 2.0"
+"OpenID"
 ],
 "themes": [
 "ai"
@@ -1603,7 +1592,6 @@
 "loc": "Remote, United States",
 "pay": 79100.0,
 "terms": [
-"Stage 1",
 "Stage 3"
 ],
 "themes": [],
@@ -1975,7 +1963,6 @@
 "pay": null,
 "terms": [
 "DevSecOps",
-"Swedish 5",
 "ZoomInfo"
 ],
 "themes": [],
@@ -2496,9 +2483,7 @@
 "loc": "Remote, Brazil",
 "pay": null,
 "terms": [
-"DevSecOps",
-"Lei 13",
-"Lei 14"
+"DevSecOps"
 ],
 "themes": [],
 "title": "Senior Solutions Architect, LATAM Public Sector",
@@ -2860,9 +2845,7 @@
 "loc": "Remote, United Kingdom",
 "pay": null,
 "terms": [
-"OAuth 2.0",
-"OpenID",
-"SAML 2.0"
+"OpenID"
 ],
 "themes": [
 "ai"

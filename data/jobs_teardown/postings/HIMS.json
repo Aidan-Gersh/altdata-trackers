@@ -65,8 +65,7 @@
 "pay": null,
 "terms": [
 "Management",
-"Manager",
-"Tech II"
+"Manager"
 ],
 "themes": [],
 "title": "Maintenance Technician, Pharmaceutical Compounding ",
@@ -101,7 +100,6 @@
 "loc": "Los Alamitos, California",
 "pay": null,
 "terms": [
-"ISO 5",
 "Typically 7"
 ],
 "themes": [],
@@ -113,9 +111,7 @@
 "first_seen": "2026-12-17",
 "loc": "Mesa, Arizona",
 "pay": null,
-"terms": [
-"Minimum 3"
-],
+"terms": [],
 "themes": [
 "quality"
 ],
@@ -163,7 +159,6 @@
 "loc": "Mesa, Arizona",
 "pay": null,
 "terms": [
-"ISO 7",
 "Management"
 ],
 "themes": [],
@@ -247,9 +242,7 @@
 "first_seen": "2026-12-17",
 "loc": "Gilbert, Arizona",
 "pay": null,
-"terms": [
-"FDA 21"
-],
+"terms": [],
 "themes": [],
 "title": "Quality Systems Specialist",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/226964e1-8f68-4eb8-b5be-6c6ba11d6e4a"
@@ -306,9 +299,7 @@
 "first_seen": "2026-12-17",
 "loc": "New Albany, Ohio",
 "pay": null,
-"terms": [
-"FDA 21"
-],
+"terms": [],
 "themes": [],
 "title": "Quality Systems Document Control Specialist",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/2d9532e8-4af6-4897-a1eb-b84cc5a5af66"
@@ -366,9 +357,7 @@
 "first_seen": "2026-12-17",
 "loc": "Los Alamitos, California",
 "pay": 155000.0,
-"terms": [
-"ISO 5"
-],
+"terms": [],
 "themes": [
 "quality",
 "capacity"
@@ -600,9 +589,7 @@
 "first_seen": "2026-12-17",
 "loc": "New Albany, Ohio",
 "pay": null,
-"terms": [
-"Minimum 3"
-],
+"terms": [],
 "themes": [
 "quality"
 ],
@@ -614,10 +601,7 @@
 "first_seen": "2026-12-17",
 "loc": "Los Alamitos, California",
 "pay": null,
-"terms": [
-"CFR 21",
-"ISO 5"
-],
+"terms": [],
 "themes": [
 "quality"
 ],
@@ -925,9 +909,7 @@
 "loc": "Los Alamitos, California",
 "pay": 160000.0,
 "terms": [
-"Annex 1",
-"FIRST 12",
-"GLP-1"
+"Annex 1"
 ],
 "themes": [
 "capacity"
@@ -976,8 +958,7 @@
 "pay": null,
 "terms": [
 "Management",
-"Manager",
-"Tech II"
+"Manager"
 ],
 "themes": [],
 "title": "Maintenance Tech II, Compounding Facilities",
@@ -1093,7 +1074,6 @@
 "loc": "Mesa, Arizona",
 "pay": null,
 "terms": [
-"Annex 1",
 "AutoCAD"
 ],
 "themes": [],
@@ -1219,9 +1199,7 @@
 "first_seen": "2026-12-17",
 "loc": "North York, Ontario",
 "pay": null,
-"terms": [
-"THURSDAY 9"
-],
+"terms": [],
 "themes": [],
 "title": "Warehouse Associate, Box Truck Driver",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/bc2c0f98-d5c8-43e8-a7d3-f360658829a0"
@@ -1343,9 +1321,7 @@
 "first_seen": "2026-12-17",
 "loc": "UK - Remote",
 "pay": null,
-"terms": [
-"Big 4"
-],
+"terms": [],
 "themes": [
 "restructuring"
 ],
@@ -1617,8 +1593,7 @@
 "loc": "Mesa, Arizona",
 "pay": null,
 "terms": [
-"Management",
-"Technician II"
+"Management"
 ],
 "themes": [],
 "title": "Facilities Tech II, Maintenance",
@@ -1630,7 +1605,6 @@
 "loc": "US - Remote",
 "pay": 150000.0,
 "terms": [
-"SOC 2",
 "Top 10",
 "WhiteSource"
 ],
@@ -1654,7 +1628,6 @@
 "loc": "New Albany, Ohio",
 "pay": null,
 "terms": [
-"FDA 21",
 "MasterControl",
 "TrackWise"
 ],

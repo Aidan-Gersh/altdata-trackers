@@ -265,10 +265,8 @@
 "loc": "US-CA-Menlo Park",
 "pay": 185250.0,
 "terms": [
-"Essentials Plus",
 "FedRAMP",
 "OneTrust",
-"SOC 2",
 "SnowTrust"
 ],
 "themes": [],
@@ -418,7 +416,6 @@
 "loc": "SG-Singapore",
 "pay": null,
 "terms": [
-"Approximate 60",
 "Big 5",
 "MicroStrategy",
 "Minimum 8",
@@ -834,7 +831,6 @@
 "loc": "US-CA-Menlo Park",
 "pay": 370500.0,
 "terms": [
-"ENGINEER II",
 "Engineer II"
 ],
 "themes": [
@@ -1068,9 +1064,7 @@
 "first_seen": "2026-12-17",
 "loc": "US-CA-Menlo Park",
 "pay": 321750.0,
-"terms": [
-"AIM-V"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Engineering Manager - AIM Virtualization",
 "url": "https://jobs.ashbyhq.com/snowflake/3c806286-0ec6-47a8-a2fa-2df841c96709"
@@ -1225,9 +1219,7 @@
 "terms": [
 "AutoGen",
 "CrewAI",
-"LangGraph",
-"SOC 1",
-"SOC 2"
+"LangGraph"
 ],
 "themes": [
 "ai"
@@ -1397,7 +1389,6 @@
 "loc": "KR-Seoul",
 "pay": null,
 "terms": [
-"Article 23",
 "DataLake",
 "DevSecOps",
 "PrivateLink",
@@ -1692,8 +1683,7 @@
 "terms": [
 "FoundationDB",
 "LevelDB",
-"RocksDB",
-"SIGMOD 21"
+"RocksDB"
 ],
 "themes": [],
 "title": "Senior Software Engineer - Foundation DB",
@@ -1916,8 +1906,7 @@
 "GenAI",
 "Management",
 "Manager",
-"Managers",
-"Typically 8"
+"Managers"
 ],
 "themes": [
 "ai"
@@ -2125,9 +2114,7 @@
 "first_seen": "2026-12-17",
 "loc": "US-CA-Menlo Park",
 "pay": 287600.0,
-"terms": [
-"Typically 8"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -2389,9 +2376,7 @@
 "first_seen": "2026-12-17",
 "loc": "US-CA-Menlo Park",
 "pay": 111000.0,
-"terms": [
-"OSHA 10"
-],
+"terms": [],
 "themes": [],
 "title": "Security Technology Field Technician/Installer",
 "url": "https://jobs.ashbyhq.com/snowflake/834e9f50-cefa-4266-9e86-31da4e52faaa"
@@ -2808,7 +2793,6 @@
 "loc": "US-VA-Remote",
 "pay": 191012.5,
 "terms": [
-"Approximately 25",
 "CoCo",
 "CoWork"
 ],
@@ -2822,7 +2806,6 @@
 "loc": "US-CA-Menlo Park",
 "pay": 263600.0,
 "terms": [
-"Have 10",
 "LeanData",
 "RevOps",
 "ZoomInfo"
@@ -3499,7 +3482,6 @@
 "loc": "US-CA-Menlo Park",
 "pay": 342000.0,
 "terms": [
-"ENGINEER 2",
 "Engineer 2"
 ],
 "themes": [],
@@ -4184,7 +4166,6 @@
 "loc": "IN-Bangalore-MSO",
 "pay": null,
 "terms": [
-"Minimum 10",
 "PowerBI"
 ],
 "themes": [],
@@ -4371,9 +4352,7 @@
 "first_seen": "2026-12-17",
 "loc": "NL-Amsterdam",
 "pay": null,
-"terms": [
-"IFRS 15"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Manager, Deal Desk EMEA",
 "url": "https://jobs.ashbyhq.com/snowflake/e722d250-b28e-42df-9187-6c5a4943bd7d"
@@ -4722,7 +4701,6 @@
 "loc": "US-WA-Bellevue",
 "pay": 370500.0,
 "terms": [
-"ENGINEER II",
 "Engineer II"
 ],
 "themes": [

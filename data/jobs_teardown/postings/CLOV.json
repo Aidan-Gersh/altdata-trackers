@@ -142,7 +142,6 @@
 "loc": "Field - New Jersey",
 "pay": 160000.0,
 "terms": [
-"Qualifications 1",
 "WiFi"
 ],
 "themes": [],
@@ -450,9 +449,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote - USA",
 "pay": 225600.0,
-"terms": [
-"Forms 10"
-],
+"terms": [],
 "themes": [],
 "title": "Associate General Counsel, SEC & Corporate Governance",
 "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8406330"
@@ -473,7 +470,6 @@
 "loc": "Tennessee, United States; Texas, United States",
 "pay": 123850.0,
 "terms": [
-"ICD-10",
 "NextGen"
 ],
 "themes": [],
@@ -507,8 +503,7 @@
 "pay": 123850.0,
 "terms": [
 "InfoSec",
-"MarTech",
-"SOC 2"
+"MarTech"
 ],
 "themes": [],
 "title": "Senior IT Procurement Manager",

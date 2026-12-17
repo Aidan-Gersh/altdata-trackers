@@ -48,7 +48,6 @@
 "loc": "Slovakia",
 "pay": null,
 "terms": [
-"Fortune 10",
 "SentinelOne"
 ],
 "themes": [],
@@ -61,7 +60,6 @@
 "loc": "Poland",
 "pay": null,
 "terms": [
-"Fortune 10",
 "SentinelOne"
 ],
 "themes": [],
@@ -74,7 +72,6 @@
 "loc": "Brno, South Moravian, Czech Republic",
 "pay": null,
 "terms": [
-"Fortune 10",
 "MultiSport",
 "SentinelOne"
 ],
@@ -88,7 +85,6 @@
 "loc": "Prague, Czech Republic",
 "pay": null,
 "terms": [
-"Fortune 10",
 "MultiSport",
 "SentinelOne"
 ],
@@ -102,7 +98,6 @@
 "loc": "Spain",
 "pay": null,
 "terms": [
-"Fortune 10",
 "SentinelOne"
 ],
 "themes": [],
@@ -115,7 +110,6 @@
 "loc": "Italy",
 "pay": null,
 "terms": [
-"Fortune 10",
 "SentinelOne"
 ],
 "themes": [],
@@ -289,7 +283,6 @@
 "loc": "France",
 "pay": null,
 "terms": [
-"Fortune 10",
 "SentinelOne"
 ],
 "themes": [],
@@ -469,7 +462,6 @@
 "terms": [
 "FedRAMP",
 "Review",
-"SOC 2",
 "SentinelOne"
 ],
 "themes": [],
@@ -1374,9 +1366,6 @@
 "loc": "Costa Rica",
 "pay": null,
 "terms": [
-"SOC 2",
-"SSAE 16",
-"SSAE 18",
 "SentinelOne"
 ],
 "themes": [],

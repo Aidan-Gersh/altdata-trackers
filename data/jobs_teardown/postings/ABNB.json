@@ -104,8 +104,7 @@
 "pay": 274500.0,
 "terms": [
 "AgenticAI",
-"GenAI",
-"Learning 2"
+"GenAI"
 ],
 "themes": [
 "ai"
@@ -364,8 +363,7 @@
 "loc": "United States",
 "pay": 257000.0,
 "terms": [
-"DevEx",
-"Expertise 10"
+"DevEx"
 ],
 "themes": [],
 "title": "Lead Platform Manager, Tech Foundations",
@@ -377,8 +375,7 @@
 "loc": "San Francisco, CA",
 "pay": 143500.0,
 "terms": [
-"AirSupport",
-"Expertise 8"
+"AirSupport"
 ],
 "themes": [],
 "title": "Senior Executive IT Support Engineer, Tech Foundations",
@@ -429,9 +426,7 @@
 "first_seen": "2026-12-17",
 "loc": "Singapore",
 "pay": null,
-"terms": [
-"Expertise 6"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -500,8 +495,7 @@
 "loc": "Remote - USA",
 "pay": 238500.0,
 "terms": [
-"AirCover",
-"Expertise 10"
+"AirCover"
 ],
 "themes": [
 "ai"
@@ -610,9 +604,7 @@
 "first_seen": "2026-12-17",
 "loc": "Paris, France",
 "pay": null,
-"terms": [
-"Expertise 5"
-],
+"terms": [],
 "themes": [],
 "title": "Market Manager, France (Hotels)",
 "url": "https://careers.airbnb.com/positions/8272909?gh_jid=8272909"
@@ -622,9 +614,7 @@
 "first_seen": "2026-12-17",
 "loc": "Barcelona, Madrid",
 "pay": null,
-"terms": [
-"Expertise 5"
-],
+"terms": [],
 "themes": [],
 "title": "Market Manager, Spain (Hotels)",
 "url": "https://careers.airbnb.com/positions/8272923?gh_jid=8272923"
@@ -634,9 +624,7 @@
 "first_seen": "2026-12-17",
 "loc": "Milan, Italy",
 "pay": null,
-"terms": [
-"Expertise 5"
-],
+"terms": [],
 "themes": [],
 "title": "Market Manager, Italy (Hotels)",
 "url": "https://careers.airbnb.com/positions/8272929?gh_jid=8272929"
@@ -646,9 +634,7 @@
 "first_seen": "2026-12-17",
 "loc": "London, United Kingdom",
 "pay": null,
-"terms": [
-"Capabilities 9"
-],
+"terms": [],
 "themes": [],
 "title": "Staff Software Engineer - Hosting Services",
 "url": "https://careers.airbnb.com/positions/8281533?gh_jid=8281533"
@@ -673,9 +659,7 @@
 "first_seen": "2026-12-17",
 "loc": "Bangkok, Thailand",
 "pay": null,
-"terms": [
-"Expertise 15"
-],
+"terms": [],
 "themes": [],
 "title": "Manager, Homes Supply, Thailand & Vietnam",
 "url": "https://careers.airbnb.com/positions/8299396?gh_jid=8299396"
@@ -719,10 +703,7 @@
 "first_seen": "2026-12-17",
 "loc": "Paris, France",
 "pay": null,
-"terms": [
-"Expertise 6",
-"Preferably 2"
-],
+"terms": [],
 "themes": [],
 "title": "Market Manager ",
 "url": "https://careers.airbnb.com/positions/8303198?gh_jid=8303198"
@@ -822,9 +803,7 @@
 "first_seen": "2026-12-17",
 "loc": "Brazil",
 "pay": null,
-"terms": [
-"Expertise 5"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -847,7 +826,6 @@
 "loc": "San Francisco, CA",
 "pay": 143500.0,
 "terms": [
-"Expertise 8",
 "RevOps"
 ],
 "themes": [
@@ -861,9 +839,7 @@
 "first_seen": "2026-12-17",
 "loc": "Bangalore, India",
 "pay": null,
-"terms": [
-"Expertise 8"
-],
+"terms": [],
 "themes": [],
 "title": "Supervisor - Trust and Safety Operations",
 "url": "https://careers.airbnb.com/positions/8327049?gh_jid=8327049"
@@ -873,9 +849,7 @@
 "first_seen": "2026-12-17",
 "loc": "Gurugram, India",
 "pay": null,
-"terms": [
-"Min 8"
-],
+"terms": [],
 "themes": [],
 "title": "Emergency Response Manager, APAC",
 "url": "https://careers.airbnb.com/positions/8327789?gh_jid=8327789"
@@ -897,9 +871,7 @@
 "first_seen": "2026-12-17",
 "loc": "USA",
 "pay": 238500.0,
-"terms": [
-"Expertise 3"
-],
+"terms": [],
 "themes": [],
 "title": "Engineering Manager, Streaming Infrastructure",
 "url": "https://careers.airbnb.com/positions/8330153?gh_jid=8330153"
@@ -909,9 +881,7 @@
 "first_seen": "2026-12-17",
 "loc": "Brazil",
 "pay": null,
-"terms": [
-"Expertise 5"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -976,7 +946,6 @@
 "loc": "Singapore",
 "pay": null,
 "terms": [
-"Expertise 7",
 "Management",
 "Manager"
 ],
@@ -1023,9 +992,7 @@
 "first_seen": "2026-12-17",
 "loc": "Barcelona, Spain",
 "pay": null,
-"terms": [
-"Expertise 6"
-],
+"terms": [],
 "themes": [],
 "title": "Market Manager, Spain & Portugal",
 "url": "https://careers.airbnb.com/positions/8350117?gh_jid=8350117"
@@ -1057,9 +1024,7 @@
 "first_seen": "2026-12-17",
 "loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"Experience 6"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Market Manager, Luxe",
 "url": "https://careers.airbnb.com/positions/8351488?gh_jid=8351488"
@@ -1069,9 +1034,7 @@
 "first_seen": "2026-12-17",
 "loc": "Singapore",
 "pay": null,
-"terms": [
-"Expertise 6"
-],
+"terms": [],
 "themes": [
 "expansion"
 ],
@@ -1083,9 +1046,7 @@
 "first_seen": "2026-12-17",
 "loc": "Berlin, Germany ",
 "pay": null,
-"terms": [
-"Expertise 8"
-],
+"terms": [],
 "themes": [
 "expansion"
 ],
@@ -1117,11 +1078,7 @@
 "first_seen": "2026-12-17",
 "loc": "United States",
 "pay": null,
-"terms": [
-"August 13",
-"January 4",
-"May 24"
-],
+"terms": [],
 "themes": [],
 "title": "Legal Intern, Tax",
 "url": "https://careers.airbnb.com/positions/8360382?gh_jid=8360382"
@@ -1151,9 +1108,7 @@
 "first_seen": "2026-12-17",
 "loc": "Barcelona, Spain",
 "pay": null,
-"terms": [
-"Expertise 6"
-],
+"terms": [],
 "themes": [
 "expansion"
 ],
@@ -1175,9 +1130,7 @@
 "first_seen": "2026-12-17",
 "loc": "Paris, France",
 "pay": null,
-"terms": [
-"Expertise 8"
-],
+"terms": [],
 "themes": [
 "expansion"
 ],
@@ -1234,7 +1187,6 @@
 "terms": [
 "CrewAI",
 "LangGraph",
-"Required 5",
 "Run 1",
 "WhatsApp"
 ],
@@ -1262,8 +1214,7 @@
 "loc": "Paris, France",
 "pay": null,
 "terms": [
-"March 15",
-"September 15"
+"March 15"
 ],
 "themes": [],
 "title": "Brand Marketing Intern, France",
@@ -1287,8 +1238,7 @@
 "terms": [
 "AirReady",
 "Execution",
-"OneTrack",
-"Required 7"
+"OneTrack"
 ],
 "themes": [],
 "title": "Manager, Quality ROW",
@@ -1405,8 +1355,7 @@
 "loc": "United States",
 "pay": 151000.0,
 "terms": [
-"Design",
-"Experience 8"
+"Design"
 ],
 "themes": [],
 "title": "Senior Connectivity Partner Manager",
@@ -1483,9 +1432,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA - US",
 "pay": 193000.0,
-"terms": [
-"Expertise 8"
-],
+"terms": [],
 "themes": [
 "quality",
 "ai"
@@ -1618,9 +1565,7 @@
 "first_seen": "2026-12-17",
 "loc": "Gurgaon, India",
 "pay": null,
-"terms": [
-"Minimum 12"
-],
+"terms": [],
 "themes": [],
 "title": "Manager - Supply Operations, Gurugram",
 "url": "https://careers.airbnb.com/positions/8418573?gh_jid=8418573"
@@ -1654,10 +1599,7 @@
 "first_seen": "2026-12-17",
 "loc": "United States",
 "pay": null,
-"terms": [
-"August 13",
-"May 24"
-],
+"terms": [],
 "themes": [],
 "title": "Legal Intern, Privacy",
 "url": "https://careers.airbnb.com/positions/8431495?gh_jid=8431495"
@@ -1667,11 +1609,7 @@
 "first_seen": "2026-12-17",
 "loc": "United States",
 "pay": null,
-"terms": [
-"August 13",
-"January 4",
-"May 24"
-],
+"terms": [],
 "themes": [],
 "title": "Legal Intern, General Counsel",
 "url": "https://careers.airbnb.com/positions/8431597?gh_jid=8431597"
@@ -1703,7 +1641,6 @@
 "pay": null,
 "terms": [
 "CreatorIQ",
-"Expertise 8",
 "TikTok"
 ],
 "themes": [],
@@ -1797,9 +1734,7 @@
 "first_seen": "2026-12-17",
 "loc": "Singapore",
 "pay": null,
-"terms": [
-"Requirements 10"
-],
+"terms": [],
 "themes": [],
 "title": "Law Enforcement Engagement Regional Lead, APAC",
 "url": "https://careers.airbnb.com/positions/8463123?gh_jid=8463123"
@@ -1829,9 +1764,7 @@
 "first_seen": "2026-12-17",
 "loc": "Bogot\u00e1, Colombia",
 "pay": null,
-"terms": [
-"Expertise 6"
-],
+"terms": [],
 "themes": [],
 "title": "Gerente de Mercado, Colombia / Market Manager, Colombia",
 "url": "https://careers.airbnb.com/positions/8465841?gh_jid=8465841"
@@ -1841,9 +1774,7 @@
 "first_seen": "2026-12-17",
 "loc": "Sydney, Australia",
 "pay": null,
-"terms": [
-"Requirements 10"
-],
+"terms": [],
 "themes": [],
 "title": "Law Enforcement Engagement Regional Lead, APAC",
 "url": "https://careers.airbnb.com/positions/8467045?gh_jid=8467045"
@@ -1854,7 +1785,6 @@
 "loc": "San Francisco, CA",
 "pay": 202500.0,
 "terms": [
-"OAuth 2.0",
 "OpenID"
 ],
 "themes": [],

@@ -5,7 +5,6 @@
 "loc": "Boston, MA",
 "pay": 305000.0,
 "terms": [
-"April 3",
 "FinOps"
 ],
 "themes": [],
@@ -18,7 +17,6 @@
 "loc": "Boston, MA",
 "pay": 79000.0,
 "terms": [
-"April 3",
 "MarTech"
 ],
 "themes": [],
@@ -31,7 +29,6 @@
 "loc": "Denver, CO",
 "pay": 79000.0,
 "terms": [
-"April 3",
 "MarTech"
 ],
 "themes": [],
@@ -44,7 +41,6 @@
 "loc": "Boston, MA",
 "pay": 79000.0,
 "terms": [
-"April 3",
 "IndeedGTM"
 ],
 "themes": [],
@@ -69,7 +65,6 @@
 "loc": "Boston, MA",
 "pay": 185000.0,
 "terms": [
-"April 3",
 "ProxySQL",
 "RabbitMQ"
 ],
@@ -83,7 +78,6 @@
 "loc": "Boston, MA",
 "pay": 138000.0,
 "terms": [
-"April 3",
 "MarTech",
 "TaylorMade"
 ],
@@ -97,7 +91,6 @@
 "loc": "Denver, CO",
 "pay": 138000.0,
 "terms": [
-"April 3",
 "IndeedGTM",
 "MarTech",
 "TaylorMade"
@@ -124,7 +117,6 @@
 "loc": "Boston, MA",
 "pay": 185000.0,
 "terms": [
-"April 3",
 "RabbitMQ"
 ],
 "themes": [
@@ -139,8 +131,6 @@
 "loc": "Boston, MA",
 "pay": 217000.0,
 "terms": [
-"Have 4",
-"Have 8",
 "Travel"
 ],
 "themes": [],
@@ -153,8 +143,6 @@
 "loc": "Denver, CO",
 "pay": 217000.0,
 "terms": [
-"Have 4",
-"Have 8",
 "Travel"
 ],
 "themes": [],
@@ -167,8 +155,6 @@
 "loc": "San Francisco, CA",
 "pay": 217000.0,
 "terms": [
-"Have 4",
-"Have 8",
 "Travel"
 ],
 "themes": [],
@@ -180,9 +166,7 @@
 "first_seen": "2026-12-17",
 "loc": "Singapore",
 "pay": null,
-"terms": [
-"April 3"
-],
+"terms": [],
 "themes": [],
 "title": "Account Executive- Mid Enterprise ",
 "url": "https://www.klaviyo.com/careers/jobs/7718462003?gh_jid=7718462003"
@@ -193,7 +177,6 @@
 "loc": "Boston, MA",
 "pay": 185000.0,
 "terms": [
-"April 3",
 "FastAPI",
 "RabbitMQ"
 ],
@@ -312,9 +295,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, MA",
 "pay": 170000.0,
-"terms": [
-"Are 3"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Product Manager, Personalization ML Products",
 "url": "https://www.klaviyo.com/careers/jobs/7809609003?gh_jid=7809609003"
@@ -383,8 +364,7 @@
 "loc": "Boston, MA",
 "pay": 140000.0,
 "terms": [
-"PowerShell",
-"SOC 2"
+"PowerShell"
 ],
 "themes": [
 "ai"
@@ -495,9 +475,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, MA; San Francisco, CA",
 "pay": 210000.0,
-"terms": [
-"Are 8"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Manager, Corporate Development",
 "url": "https://www.klaviyo.com/careers/jobs/8002958003?gh_jid=8002958003"
@@ -528,7 +506,6 @@
 "loc": "Boston, MA",
 "pay": 195000.0,
 "terms": [
-"Are 10",
 "MarTech"
 ],
 "themes": [
@@ -543,7 +520,6 @@
 "loc": "San Francisco, CA",
 "pay": 195000.0,
 "terms": [
-"Are 10",
 "MarTech"
 ],
 "themes": [
@@ -626,7 +602,6 @@
 "loc": "Sydney, AU",
 "pay": 140000.0,
 "terms": [
-"April 3",
 "Partner",
 "Partners"
 ],
@@ -794,8 +769,7 @@
 "loc": "Boston, MA",
 "pay": 225000.0,
 "terms": [
-"FinTech",
-"Minimum 5"
+"FinTech"
 ],
 "themes": [
 "ai"
@@ -822,7 +796,6 @@
 "loc": "Dublin, IE",
 "pay": null,
 "terms": [
-"April 3",
 "MarTech",
 "Minimum 1"
 ],
@@ -835,9 +808,7 @@
 "first_seen": "2026-12-17",
 "loc": "Sydney, AU",
 "pay": 160000.0,
-"terms": [
-"April 3"
-],
+"terms": [],
 "themes": [],
 "title": "Mid Enterprise Account Executive",
 "url": "https://www.klaviyo.com/careers/jobs/8034555003?gh_jid=8034555003"
@@ -879,9 +850,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, MA",
 "pay": 135000.0,
-"terms": [
-"Are 5"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Employer Brand Specialist",
 "url": "https://www.klaviyo.com/careers/jobs/8035895003?gh_jid=8035895003"
@@ -909,8 +878,7 @@
 "terms": [
 "AuditBoard",
 "Big 4",
-"Experience",
-"SOC 1"
+"Experience"
 ],
 "themes": [
 "ai"
@@ -926,8 +894,7 @@
 "terms": [
 "Advise",
 "AuditBoard",
-"Big 4",
-"SOC 1"
+"Big 4"
 ],
 "themes": [],
 "title": "Senior Internal IT Auditor",
@@ -941,8 +908,7 @@
 "terms": [
 "AuditBoard",
 "Big 4",
-"Experience",
-"SOC 1"
+"Experience"
 ],
 "themes": [
 "ai"
@@ -958,8 +924,7 @@
 "terms": [
 "Advise",
 "AuditBoard",
-"Big 4",
-"SOC 1"
+"Big 4"
 ],
 "themes": [],
 "title": "Senior Internal IT Auditor",
@@ -1031,7 +996,6 @@
 "loc": "Boston, MA; Denver, CO; San Francisco, CA",
 "pay": 205000.0,
 "terms": [
-"Qualifications 8",
 "Responsibilities 1"
 ],
 "themes": [],
@@ -1044,8 +1008,7 @@
 "loc": "San Francisco, CA",
 "pay": 225000.0,
 "terms": [
-"FinTech",
-"Minimum 5"
+"FinTech"
 ],
 "themes": [
 "ai"
@@ -1106,8 +1069,6 @@
 "loc": "Sydney, AU",
 "pay": 300000.0,
 "terms": [
-"April 3",
-"Are 8",
 "MarTech",
 "RevOps"
 ],
@@ -1203,9 +1164,7 @@
 "first_seen": "2026-12-17",
 "loc": "Sydney, AU",
 "pay": 100000.0,
-"terms": [
-"April 3"
-],
+"terms": [],
 "themes": [],
 "title": "Commercial Account Executive - ANZ",
 "url": "https://www.klaviyo.com/careers/jobs/8208755003?gh_jid=8208755003"
@@ -1215,10 +1174,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, MA",
 "pay": 219000.0,
-"terms": [
-"Are 7",
-"SOC 2"
-],
+"terms": [],
 "themes": [
 "winddown",
 "ai"
@@ -1310,7 +1266,6 @@
 "loc": "Dublin, IE",
 "pay": null,
 "terms": [
-"April 3",
 "MarTech",
 "Minimum 1"
 ],
@@ -1324,7 +1279,6 @@
 "loc": "Dublin, IE",
 "pay": null,
 "terms": [
-"April 3",
 "MarTech",
 "Minimum 2"
 ],
@@ -1338,7 +1292,6 @@
 "loc": "Dublin, IE",
 "pay": null,
 "terms": [
-"April 3",
 "MarTech",
 "Minimum 2"
 ],
@@ -1391,9 +1344,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, MA",
 "pay": 219000.0,
-"terms": [
-"SOC 2"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1438,7 +1389,6 @@
 "loc": "Boston, MA",
 "pay": 305000.0,
 "terms": [
-"Bring 12",
 "FinOps",
 "GenAI"
 ],
@@ -1454,7 +1404,6 @@
 "loc": "Boston, MA",
 "pay": 305000.0,
 "terms": [
-"Bring 12",
 "FinOps",
 "GenAI"
 ],
@@ -1469,10 +1418,7 @@
 "first_seen": "2026-12-17",
 "loc": "Dublin, IE",
 "pay": null,
-"terms": [
-"April 3",
-"Have 1"
-],
+"terms": [],
 "themes": [],
 "title": "Outbound Business Development Representative - DACH Enterprise",
 "url": "https://www.klaviyo.com/careers/jobs/8222559003?gh_jid=8222559003"
@@ -1504,9 +1450,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, MA",
 "pay": 90000.0,
-"terms": [
-"Are 2"
-],
+"terms": [],
 "themes": [],
 "title": "Customer Success Manager",
 "url": "https://www.klaviyo.com/careers/jobs/8229963003?gh_jid=8229963003"
@@ -1516,9 +1460,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, MA",
 "pay": 135000.0,
-"terms": [
-"Experience 5"
-],
+"terms": [],
 "themes": [],
 "title": "Sr. Executive Business Partner",
 "url": "https://www.klaviyo.com/careers/jobs/8231353003?gh_jid=8231353003"
@@ -1529,10 +1471,7 @@
 "loc": "Boston, MA",
 "pay": null,
 "terms": [
-"Are 1",
-"FreshService",
-"Jamf Pro",
-"Specialist I"
+"FreshService"
 ],
 "themes": [],
 "title": "IT Specialist",
@@ -1543,9 +1482,7 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA",
 "pay": 117500.0,
-"terms": [
-"Are 5"
-],
+"terms": [],
 "themes": [],
 "title": "Sr. Customer Success Manager",
 "url": "https://www.klaviyo.com/careers/jobs/8231770003?gh_jid=8231770003"
@@ -1567,9 +1504,7 @@
 "first_seen": "2026-12-17",
 "loc": "Dublin, IE",
 "pay": null,
-"terms": [
-"Are 8"
-],
+"terms": [],
 "themes": [],
 "title": "Director, Professional Services, EMEA",
 "url": "https://www.klaviyo.com/careers/jobs/8234227003?gh_jid=8234227003"
@@ -1579,9 +1514,7 @@
 "first_seen": "2026-12-17",
 "loc": "Boston, MA",
 "pay": 305000.0,
-"terms": [
-"April 3"
-],
+"terms": [],
 "themes": [],
 "title": "Principal Engineer, Enterprise Scalability",
 "url": "https://www.klaviyo.com/careers/jobs/8234818003?gh_jid=8234818003"
@@ -1591,9 +1524,7 @@
 "first_seen": "2026-12-17",
 "loc": "Chicago, IL; Denver, CO; New York, NY",
 "pay": 305000.0,
-"terms": [
-"April 3"
-],
+"terms": [],
 "themes": [],
 "title": "Principal Engineer, Enterprise Scalability - Remote",
 "url": "https://www.klaviyo.com/careers/jobs/8234819003?gh_jid=8234819003"
@@ -1613,10 +1544,7 @@
 "first_seen": "2026-12-17",
 "loc": "Dublin, IE",
 "pay": null,
-"terms": [
-"April 3",
-"Have 1"
-],
+"terms": [],
 "themes": [],
 "title": "Outbound Business Development Representative - France",
 "url": "https://www.klaviyo.com/careers/jobs/8237002003?gh_jid=8237002003"

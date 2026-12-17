@@ -5,7 +5,6 @@
 "loc": "In-Office",
 "pay": 230000.0,
 "terms": [
-"Experience 5",
 "WebAssembly"
 ],
 "themes": [
@@ -19,9 +18,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"CSP 3"
-],
+"terms": [],
 "themes": [],
 "title": "Territory Account Executive   ",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/6528593?gh_jid=6528593"
@@ -44,7 +41,6 @@
 "loc": "In-Office",
 "pay": 230000.0,
 "terms": [
-"Experience 2",
 "JavaScriptCore",
 "SpiderMonkey",
 "WebAssembly"
@@ -58,9 +54,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"German 2"
-],
+"terms": [],
 "themes": [
 "pricing",
 "ai"
@@ -83,9 +77,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": 230000.0,
-"terms": [
-"Experience 5"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Design Engineer",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/6998777?gh_jid=6998777"
@@ -108,8 +100,7 @@
 "loc": "In-Office",
 "pay": 230000.0,
 "terms": [
-"Cloudflare",
-"Minimum 5"
+"Cloudflare"
 ],
 "themes": [],
 "title": "Senior Systems Engineer, Basin Pipelines",
@@ -120,9 +111,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 8"
-],
+"terms": [],
 "themes": [],
 "title": "Digital Native  Account Executive, Spain",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/7272028?gh_jid=7272028"
@@ -176,9 +165,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Qualifications 10"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Named Account Executive, Bengaluru",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/7405115?gh_jid=7405115"
@@ -224,8 +211,7 @@
 "loc": "Hybrid",
 "pay": 199500.0,
 "terms": [
-"ClickHouse",
-"February 16"
+"ClickHouse"
 ],
 "themes": [],
 "title": "Distributed Systems Engineer - Data Platform (Delivery, Database, Retrieval)",
@@ -249,9 +235,7 @@
 "first_seen": "2026-12-17",
 "loc": "Distributed",
 "pay": null,
-"terms": [
-"Experience 10"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Majors Account Executive, Toronto ",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/7474034?gh_jid=7474034"
@@ -261,9 +245,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 5"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Commercial Account Executive",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/7478874?gh_jid=7478874"
@@ -286,9 +268,7 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -327,7 +307,6 @@
 "loc": "Distributed",
 "pay": null,
 "terms": [
-"Degree 10",
 "Minimum 7"
 ],
 "themes": [],
@@ -361,10 +340,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"CSP 3",
-"Experience 10"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Majors Account Executive, France",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/7552575?gh_jid=7552575"
@@ -384,9 +360,7 @@
 "first_seen": "2026-12-17",
 "loc": "In-Office",
 "pay": 230000.0,
-"terms": [
-"Experience 5"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -398,9 +372,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": 218500.0,
-"terms": [
-"Skills 10"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -414,8 +386,7 @@
 "pay": null,
 "terms": [
 "FedRAMP",
-"InsightVM",
-"SOC-2"
+"InsightVM"
 ],
 "themes": [
 "ai"
@@ -429,11 +400,7 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"DKK 1",
-"PoCs",
-"SEK 1",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -460,10 +427,7 @@
 "first_seen": "2026-12-17",
 "loc": "Distributed",
 "pay": null,
-"terms": [
-"SEK 1",
-"SEK 2"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Named Account Executive, Nordics",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/7668318?gh_jid=7668318"
@@ -474,9 +438,7 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -500,8 +462,7 @@
 "loc": "Hybrid",
 "pay": 116500.0,
 "terms": [
-"Managers",
-"November 23"
+"Managers"
 ],
 "themes": [
 "winddown"
@@ -527,8 +488,7 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"FedRAMP",
-"SOC 2"
+"FedRAMP"
 ],
 "themes": [
 "ai"
@@ -566,9 +526,7 @@
 "loc": "Distributed",
 "pay": null,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -637,9 +595,7 @@
 "loc": "Distributed",
 "pay": null,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -652,9 +608,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Fortune 1"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Named Account Executive, Benelux",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/7866619?gh_jid=7866619"
@@ -687,9 +641,7 @@
 "loc": "Distributed",
 "pay": null,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -703,9 +655,7 @@
 "loc": "Distributed",
 "pay": null,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -719,9 +669,7 @@
 "loc": "Distributed",
 "pay": null,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -735,7 +683,6 @@
 "loc": "In-Office",
 "pay": null,
 "terms": [
-"IFRS 15",
 "OneStream"
 ],
 "themes": [
@@ -750,9 +697,7 @@
 "loc": "Hybrid",
 "pay": 263000.0,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -790,7 +735,6 @@
 "loc": "Hybrid",
 "pay": 199500.0,
 "terms": [
-"December 01",
 "SaltStack"
 ],
 "themes": [
@@ -804,10 +748,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": 182500.0,
-"terms": [
-"Experience 7",
-"January 12"
-],
+"terms": [],
 "themes": [],
 "title": "Finance Business Partner, G&A",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/7997341?gh_jid=7997341"
@@ -827,9 +768,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": 277500.0,
-"terms": [
-"Experience 5"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Account Executive, Startups (San Francisco)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8015719?gh_jid=8015719"
@@ -882,8 +821,7 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"Management",
-"Requirements 15"
+"Management"
 ],
 "themes": [],
 "title": "Senior Professional Services Engineer",
@@ -923,8 +861,6 @@
 "pay": null,
 "terms": [
 "CompTIA",
-"INTERDICT I",
-"Layers 3",
 "PhishGuard"
 ],
 "themes": [],
@@ -953,7 +889,6 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"Architecture 3",
 "ArgoCD",
 "FastAPI",
 "GenAI",
@@ -986,9 +921,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 6"
-],
+"terms": [],
 "themes": [],
 "title": "Territory Account Executive, Qatar",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8045309?gh_jid=8045309"
@@ -999,7 +932,6 @@
 "loc": "Distributed",
 "pay": null,
 "terms": [
-"Experience 15",
 "Responsibilities 1"
 ],
 "themes": [
@@ -1075,9 +1007,7 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -1106,11 +1036,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": 199500.0,
-"terms": [
-"December 1",
-"Layers 3",
-"Requirements 8"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Systems Engineer, Cloudflare Tunnel",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8079117?gh_jid=8079117"
@@ -1123,9 +1049,7 @@
 "terms": [
 "CompTIA",
 "FedRAMP",
-"January 26",
-"Route 53",
-"SOC 2"
+"Route 53"
 ],
 "themes": [],
 "title": "Professional Services Consultant, Zero Trust",
@@ -1152,9 +1076,7 @@
 "first_seen": "2026-12-17",
 "loc": "In-Office",
 "pay": 230000.0,
-"terms": [
-"Experience 4"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer, Cloudflare Queues",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8080780?gh_jid=8080780"
@@ -1164,9 +1086,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Layers 3"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -1179,7 +1099,6 @@
 "loc": "Hybrid",
 "pay": 261500.0,
 "terms": [
-"Experience 3",
 "ExpressRoute",
 "Layer 3",
 "NetBox"
@@ -1193,10 +1112,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": 185500.0,
-"terms": [
-"December 28",
-"Skills 8"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Systems Engineer, Cloudflare One Appliance Team",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8087792?gh_jid=8087792"
@@ -1235,9 +1151,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"OAuth 2.0"
-],
+"terms": [],
 "themes": [],
 "title": "Systems Engineer, Product Platform Tools",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8089031?gh_jid=8089031"
@@ -1247,9 +1161,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": 314500.0,
-"terms": [
-"Experience 5"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Named Account Executive (AI & Digital Natives)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8089141?gh_jid=8089141"
@@ -1309,9 +1221,7 @@
 "first_seen": "2026-12-17",
 "loc": "Distributed",
 "pay": 337000.0,
-"terms": [
-"Experience 10"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Majors Account Executive - Chicago",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8099002?gh_jid=8099002"
@@ -1332,9 +1242,7 @@
 "loc": "Hybrid",
 "pay": 135500.0,
 "terms": [
-"November 01",
-"SaltStack",
-"Skills 5"
+"SaltStack"
 ],
 "themes": [
 "ai"
@@ -1363,9 +1271,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"OAuth 2.0"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Systems Engineer, Identity & Access Management",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8104955?gh_jid=8104955"
@@ -1387,9 +1293,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Fluency 3"
-],
+"terms": [],
 "themes": [],
 "title": "Territory Account Executive",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8109271?gh_jid=8109271"
@@ -1411,9 +1315,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Github 2"
-],
+"terms": [],
 "themes": [],
 "title": "Data Analyst",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8109620?gh_jid=8109620"
@@ -1453,9 +1355,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": 314500.0,
-"terms": [
-"Experience 5"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Named Account Executive - High Tech (NY Metro)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8122875?gh_jid=8122875"
@@ -1479,9 +1379,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Qualifications 10"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Named Account Executive, Mumbai",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8127559?gh_jid=8127559"
@@ -1516,9 +1414,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": 199500.0,
-"terms": [
-"November 19"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Software Engineer - Quicksilver - Distributed Key Value",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8140310?gh_jid=8140310"
@@ -1543,8 +1439,7 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"FedRAMP",
-"SOC 2"
+"FedRAMP"
 ],
 "themes": [
 "ai"
@@ -1572,8 +1467,7 @@
 "pay": null,
 "terms": [
 "ArcOS",
-"NetHW",
-"November 01"
+"NetHW"
 ],
 "themes": [
 "launch"
@@ -1618,9 +1512,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 8"
-],
+"terms": [],
 "themes": [],
 "title": "Territory Account Executive, Israel",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8155990?gh_jid=8155990"
@@ -1643,7 +1535,6 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"Skills 10",
 "Tier-1"
 ],
 "themes": [
@@ -1727,10 +1618,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 10",
-"Position 3"
-],
+"terms": [],
 "themes": [],
 "title": "Principal Partner Account Manager, Service Provider, EMEA",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8161251?gh_jid=8161251"
@@ -1741,9 +1629,7 @@
 "loc": "Hybrid",
 "pay": 161500.0,
 "terms": [
-"December 16",
 "FedRAMP",
-"SOC 2",
 "UiPath"
 ],
 "themes": [
@@ -1861,9 +1747,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 8"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Named Account Executive, Ankara (Public Sector)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8169785?gh_jid=8169785"
@@ -1874,9 +1758,7 @@
 "loc": "Distributed; Hybrid",
 "pay": 240000.0,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -1890,9 +1772,7 @@
 "loc": "Distributed",
 "pay": 240000.0,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -1906,9 +1786,7 @@
 "loc": "Distributed",
 "pay": 263000.0,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -1921,9 +1799,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 10"
-],
+"terms": [],
 "themes": [],
 "title": "Senior, Majors Account Executive",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8173393?gh_jid=8173393"
@@ -2027,9 +1903,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 10"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Named Account Executive, UAE (Public Sector)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8179405?gh_jid=8179405"
@@ -2039,9 +1913,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 6"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Territory Account Executive, Oman",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8179461?gh_jid=8179461"
@@ -2052,8 +1924,7 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"CloudFront",
-"Experience 3"
+"CloudFront"
 ],
 "themes": [
 "ai"
@@ -2067,9 +1938,7 @@
 "loc": "Distributed",
 "pay": null,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -2106,7 +1975,6 @@
 "loc": "Distributed",
 "pay": null,
 "terms": [
-"Experience 8",
 "Management",
 "Partners 2"
 ],
@@ -2123,7 +1991,6 @@
 "pay": 164000.0,
 "terms": [
 "BizApps",
-"Experience 7",
 "LeanData",
 "MarTech",
 "Sub-15"
@@ -2179,9 +2046,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": 275000.0,
-"terms": [
-"March 1"
-],
+"terms": [],
 "themes": [],
 "title": "Solutions Architect, AI/Cloudflare Developer Platform ",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8189858?gh_jid=8189858"
@@ -2207,7 +2072,6 @@
 "pay": null,
 "terms": [
 "ClickHouse",
-"Experience 3",
 "Layers 3"
 ],
 "themes": [],
@@ -2241,9 +2105,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"SEK 1"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Solutions Architect, Cloudflare Developer Platform - Hebrew Speaker",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8201957?gh_jid=8201957"
@@ -2263,9 +2125,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 5"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Territory Account Executive (Atlanta)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8202094?gh_jid=8202094"
@@ -2275,9 +2135,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": 293500.0,
-"terms": [
-"Experience 10"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Named Account Executive, New York",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8202120?gh_jid=8202120"
@@ -2319,9 +2177,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 8"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Named Account Executive, Israel - Digital Natives Enterprise",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8207632?gh_jid=8207632"
@@ -2386,9 +2242,7 @@
 "first_seen": "2026-12-17",
 "loc": "Singapore",
 "pay": null,
-"terms": [
-"Minimum 8"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -2437,9 +2291,7 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"FlexDeploy",
-"November 01",
-"Skills 8"
+"FlexDeploy"
 ],
 "themes": [
 "ai"
@@ -2452,9 +2304,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 12"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Account Executive, Strategic Pursuits - FSI, SAARC (Based in Bangalore)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8222299?gh_jid=8222299"
@@ -2465,10 +2315,7 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"INTERDICT I",
-"Layers 3",
 "PhishGuard",
-"Requirements 4",
 "Top 10"
 ],
 "themes": [
@@ -2484,9 +2331,7 @@
 "loc": "Hybrid",
 "pay": 275000.0,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -2500,9 +2345,7 @@
 "loc": "Hybrid",
 "pay": 243000.0,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -2558,7 +2401,6 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"Experience 13",
 "Management",
 "Partners 2",
 "Responsibilities 1"
@@ -2575,9 +2417,7 @@
 "loc": "Hybrid",
 "pay": 243000.0,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -2601,8 +2441,7 @@
 "loc": "Distributed; Hybrid",
 "pay": 195000.0,
 "terms": [
-"OpenCode",
-"Qualifications 7"
+"OpenCode"
 ],
 "themes": [],
 "title": "Principal Campaign Manager",
@@ -2616,7 +2455,6 @@
 "terms": [
 "AutoCAD",
 "EasyPower",
-"NFPA 70",
 "PowerTools"
 ],
 "themes": [],
@@ -2650,9 +2488,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": 493000.0,
-"terms": [
-"Experience 5"
-],
+"terms": [],
 "themes": [],
 "title": "Named Sales Director, East (Northern VA/DC Metro)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8231630?gh_jid=8231630"
@@ -2735,9 +2571,7 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -2770,9 +2604,7 @@
 "first_seen": "2026-12-17",
 "loc": "Distributed",
 "pay": 337000.0,
-"terms": [
-"Experience 10"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Majors Account Executive - Minnesota",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8239834?gh_jid=8239834"
@@ -2782,9 +2614,7 @@
 "first_seen": "2026-12-17",
 "loc": "Distributed",
 "pay": 337000.0,
-"terms": [
-"Experience 10"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Majors Account Executive - Wisconsin",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8239900?gh_jid=8239900"
@@ -2805,8 +2635,7 @@
 "loc": "Hybrid",
 "pay": 178000.0,
 "terms": [
-"ClickHouse",
-"Experience 3"
+"ClickHouse"
 ],
 "themes": [],
 "title": "System Engineer, Behavioral Analysis",
@@ -2832,7 +2661,6 @@
 "loc": "Distributed",
 "pay": 230000.0,
 "terms": [
-"December 25",
 "HashiCorp",
 "OpenBao"
 ],
@@ -2922,9 +2750,7 @@
 "loc": "Hybrid",
 "pay": 275000.0,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -2938,9 +2764,7 @@
 "loc": "Hybrid",
 "pay": 262500.0,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -2985,7 +2809,6 @@
 "pay": 188000.0,
 "terms": [
 "FedRAMP",
-"Knowledge 8",
 "Management",
 "Manager"
 ],
@@ -3001,7 +2824,6 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"Experience 3",
 "PowerBI",
 "RevOps"
 ],
@@ -3080,9 +2902,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 8"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Named Account Executive, Saudi Arabia",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8258771?gh_jid=8258771"
@@ -3103,8 +2923,7 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"OpenCode",
-"Qualifications 7"
+"OpenCode"
 ],
 "themes": [],
 "title": "Senior Events Manager",
@@ -3146,7 +2965,6 @@
 "terms": [
 "ArgoCD",
 "ClusterAPI",
-"December 25",
 "KubeVirt",
 "SaltStack"
 ],
@@ -3186,8 +3004,7 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"OpenCode",
-"SEK 1"
+"OpenCode"
 ],
 "themes": [],
 "title": "Senior Forward Deployed Engineer",
@@ -3198,9 +3015,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 3"
-],
+"terms": [],
 "themes": [],
 "title": "Partner Account Manager, Japan (Based in Tokyo)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8266408?gh_jid=8266408"
@@ -3236,9 +3051,7 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -3252,9 +3065,7 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -3290,7 +3101,6 @@
 "loc": "Hybrid",
 "pay": 193500.0,
 "terms": [
-"Experience 5",
 "Friday 09"
 ],
 "themes": [],
@@ -3325,8 +3135,7 @@
 "terms": [
 "FedRAMP",
 "GenAI",
-"Managers",
-"SOC-2"
+"Managers"
 ],
 "themes": [
 "ai"
@@ -3350,8 +3159,7 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"Friday 09",
-"Requirements 5"
+"Friday 09"
 ],
 "themes": [],
 "title": "Services Sales Manager - Professional Services",
@@ -3372,9 +3180,7 @@
 "first_seen": "2026-12-17",
 "loc": "Distributed",
 "pay": null,
-"terms": [
-"Experience 5"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Named Account Executive (AI & Digital Natives)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8275432?gh_jid=8275432"
@@ -3412,7 +3218,6 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"November 25",
 "WebAssembly",
 "WebGL",
 "WebRTC"
@@ -3427,7 +3232,6 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"November 25",
 "WebAssembly",
 "WebGL",
 "WebRTC"
@@ -3441,9 +3245,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Approximately 2"
-],
+"terms": [],
 "themes": [],
 "title": "Infrastructure Business Operations Associate ",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8278383?gh_jid=8278383"
@@ -3492,7 +3294,6 @@
 "loc": "In-Office",
 "pay": null,
 "terms": [
-"ITIL 4",
 "Jamf Pro",
 "Specialist II"
 ],
@@ -3548,12 +3349,10 @@
 "loc": "Hybrid",
 "pay": 206500.0,
 "terms": [
-"Experience 6",
 "Layer 1",
 "Layer 2",
 "NetBox",
-"PagerDuty",
-"Tier III"
+"PagerDuty"
 ],
 "themes": [
 "winddown"
@@ -3580,9 +3379,7 @@
 "loc": "Hybrid",
 "pay": 262500.0,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -3608,7 +3405,6 @@
 "loc": "Hybrid",
 "pay": 515500.0,
 "terms": [
-"February 02",
 "RevOps"
 ],
 "themes": [],
@@ -3645,10 +3441,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": 150000.0,
-"terms": [
-"January 19",
-"Skills 5"
-],
+"terms": [],
 "themes": [
 "launch",
 "capacity"
@@ -3689,8 +3482,6 @@
 "loc": "Distributed",
 "pay": 187500.0,
 "terms": [
-"Experience 8",
-"January 24",
 "RevOps",
 "RevTech",
 "ZoomInfo"
@@ -3731,8 +3522,7 @@
 "loc": "Hybrid",
 "pay": 225500.0,
 "terms": [
-"ClickHouse",
-"November 30"
+"ClickHouse"
 ],
 "themes": [
 "ai"
@@ -3770,9 +3560,7 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -3786,8 +3574,7 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"FedRAMP",
-"SOC 2"
+"FedRAMP"
 ],
 "themes": [
 "ai"
@@ -3950,9 +3737,7 @@
 "loc": "Distributed",
 "pay": null,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -3965,9 +3750,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"November 25"
-],
+"terms": [],
 "themes": [
 "restructuring"
 ],
@@ -4005,9 +3788,7 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -4020,9 +3801,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 3"
-],
+"terms": [],
 "themes": [],
 "title": "Technical Support Engineer, Developer Platform",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8329741?gh_jid=8329741"
@@ -4071,9 +3850,7 @@
 "loc": "Hybrid",
 "pay": 275000.0,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -4100,8 +3877,7 @@
 "loc": "In-Office",
 "pay": null,
 "terms": [
-"OpEx",
-"Requirements 5"
+"OpEx"
 ],
 "themes": [],
 "title": "Workplace Operations Manager ",
@@ -4133,9 +3909,7 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -4149,9 +3923,7 @@
 "loc": "Distributed",
 "pay": 262500.0,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -4177,9 +3949,7 @@
 "loc": "Distributed",
 "pay": null,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -4192,9 +3962,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 7"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Named Account Executive - Digital Natives and Startups, Benelux",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8336447?gh_jid=8336447"
@@ -4219,9 +3987,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 5"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Systems Engineer, SDKs, Terraform, & Code Generation",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8338018?gh_jid=8338018"
@@ -4242,7 +4008,6 @@
 "loc": "Hybrid",
 "pay": 493000.0,
 "terms": [
-"Experience 5",
 "PacNW"
 ],
 "themes": [],
@@ -4308,8 +4073,7 @@
 "terms": [
 "FedRAMP",
 "GenAI",
-"Managers",
-"SOC-2"
+"Managers"
 ],
 "themes": [
 "ai"
@@ -4407,9 +4171,7 @@
 "loc": "Hybrid",
 "pay": 262500.0,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -4422,9 +4184,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 5"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Territory Account Executive",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8358480?gh_jid=8358480"
@@ -4435,8 +4195,7 @@
 "loc": "Hybrid",
 "pay": 262500.0,
 "terms": [
-"Global",
-"Qualifications 10"
+"Global"
 ],
 "themes": [],
 "title": "Principal, Customer Storytelling & Advocacy",
@@ -4459,9 +4218,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Requirements 6"
-],
+"terms": [],
 "themes": [],
 "title": "Internal Audit Manager",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8359926?gh_jid=8359926"
@@ -4481,9 +4238,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": 135500.0,
-"terms": [
-"Requirements 6"
-],
+"terms": [],
 "themes": [],
 "title": "Executive Assistant - Developer Platform",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8360491?gh_jid=8360491"
@@ -4534,7 +4289,6 @@
 "loc": "Hybrid",
 "pay": 178000.0,
 "terms": [
-"Science 8",
 "TeamCity"
 ],
 "themes": [],
@@ -4561,9 +4315,7 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"FedRAMP",
-"Position 3",
-"SOC 2"
+"FedRAMP"
 ],
 "themes": [
 "ai"
@@ -4576,9 +4328,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 4"
-],
+"terms": [],
 "themes": [],
 "title": "Account Executive - Startups, Nordics",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8370889?gh_jid=8370889"
@@ -4598,9 +4348,7 @@
 "first_seen": "2026-12-17",
 "loc": "Distributed; Hybrid",
 "pay": 496500.0,
-"terms": [
-"Bring 12"
-],
+"terms": [],
 "themes": [],
 "title": "Regional Vice President, Startups \u2013 AI & Digital Natives (East)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8372387?gh_jid=8372387"
@@ -4630,9 +4378,7 @@
 "first_seen": "2026-12-17",
 "loc": "Distributed",
 "pay": null,
-"terms": [
-"Experience 8"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Named Account Executive (Nebraska/Dakota's)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8373948?gh_jid=8373948"
@@ -4642,9 +4388,7 @@
 "first_seen": "2026-12-17",
 "loc": "Distributed",
 "pay": null,
-"terms": [
-"Experience 6"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Territory Account Executive (Kansas City)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8373969?gh_jid=8373969"
@@ -4665,7 +4409,6 @@
 "loc": "Hybrid",
 "pay": 387500.0,
 "terms": [
-"Are 12",
 "MongoDB",
 "RevOps"
 ],
@@ -4679,7 +4422,6 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"Are 12",
 "MongoDB",
 "RevOps"
 ],
@@ -4694,10 +4436,7 @@
 "pay": null,
 "terms": [
 "ClickHouse",
-"INTERDICT I",
-"Layer 3",
 "Layer 7",
-"Layers 3",
 "PhishGuard"
 ],
 "themes": [
@@ -4712,8 +4451,7 @@
 "loc": "In-Office",
 "pay": null,
 "terms": [
-"Galileo",
-"Responsibilities 8"
+"Galileo"
 ],
 "themes": [],
 "title": "Senior Named Account Executive ",
@@ -4738,8 +4476,7 @@
 "loc": "In-Office",
 "pay": null,
 "terms": [
-"OpEx",
-"Requirements 5"
+"OpEx"
 ],
 "themes": [],
 "title": "Workplace Operations Manager \u2013 Singapore",
@@ -4764,9 +4501,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": 237500.0,
-"terms": [
-"January 13"
-],
+"terms": [],
 "themes": [],
 "title": "Principal Software Engineer, Identity & Access Management",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8383577?gh_jid=8383577"
@@ -4810,9 +4545,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Fluency 3"
-],
+"terms": [],
 "themes": [],
 "title": "Territory Account Executive",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8384276?gh_jid=8384276"
@@ -4892,7 +4625,6 @@
 "terms": [
 "FedRAMP",
 "Leadership",
-"SOC 2",
 "Strategy"
 ],
 "themes": [
@@ -4938,9 +4670,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 2"
-],
+"terms": [],
 "themes": [],
 "title": "Account Executive, Start Ups",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8392878?gh_jid=8392878"
@@ -4961,9 +4691,7 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -4976,9 +4704,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 10"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Majors Account Executive, New Business",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8393538?gh_jid=8393538"
@@ -4988,9 +4714,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 8"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Majors Account Manager",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8393704?gh_jid=8393704"
@@ -5001,7 +4725,6 @@
 "loc": "Hybrid",
 "pay": 193500.0,
 "terms": [
-"February 14",
 "Friday 09",
 "Layer 7"
 ],
@@ -5059,8 +4782,7 @@
 "terms": [
 "FedRAMP",
 "GenAI",
-"Managers",
-"SOC-2"
+"Managers"
 ],
 "themes": [
 "ai"
@@ -5074,9 +4796,7 @@
 "loc": "In-Office",
 "pay": null,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -5125,7 +4845,6 @@
 "pay": null,
 "terms": [
 "CallKit",
-"Skills 4",
 "WebRTC"
 ],
 "themes": [
@@ -5164,8 +4883,7 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"Minimum 1",
-"Requirements 5"
+"Minimum 1"
 ],
 "themes": [],
 "title": "Customer Engineering Manager",
@@ -5177,8 +4895,7 @@
 "loc": "Remote Mexico",
 "pay": null,
 "terms": [
-"Minimum 1",
-"Requirements 5"
+"Minimum 1"
 ],
 "themes": [],
 "title": "Customer Engineering Manager",
@@ -5190,8 +4907,7 @@
 "loc": "Distributed",
 "pay": null,
 "terms": [
-"PoCs",
-"SOC-2"
+"PoCs"
 ],
 "themes": [],
 "title": "Senior Customer Engineer - Brazil (US based)",
@@ -5229,7 +4945,6 @@
 "loc": "Distributed",
 "pay": 339500.0,
 "terms": [
-"Are 10",
 "RevOps"
 ],
 "themes": [],
@@ -5289,8 +5004,7 @@
 "loc": "Hybrid",
 "pay": 352500.0,
 "terms": [
-"Galileo",
-"Spend 70"
+"Galileo"
 ],
 "themes": [],
 "title": "Director, Strategic Industry Lead - Industrials",
@@ -5364,7 +5078,6 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"IFRS 15",
 "OneStream"
 ],
 "themes": [
@@ -5400,7 +5113,6 @@
 "pay": null,
 "terms": [
 "DeFi",
-"Layer 1",
 "Layer 2"
 ],
 "themes": [],
@@ -5422,9 +5134,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Requirements 5"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Business Manager, China-to-Global",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8405298?gh_jid=8405298"
@@ -5447,8 +5157,7 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"FedRAMP",
-"SOC 2"
+"FedRAMP"
 ],
 "themes": [
 "ai"
@@ -5508,8 +5217,7 @@
 "loc": "Hybrid",
 "pay": 352500.0,
 "terms": [
-"Galileo",
-"Spend 70"
+"Galileo"
 ],
 "themes": [],
 "title": "Director, Strategic Industry Lead - Enterprise Technology",
@@ -5521,8 +5229,7 @@
 "loc": "Hybrid",
 "pay": 352500.0,
 "terms": [
-"Galileo",
-"Spend 70"
+"Galileo"
 ],
 "themes": [],
 "title": "Director, Strategic Industry Lead - Healthcare",
@@ -5603,10 +5310,7 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"PoCs",
-"Position 3",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -5619,9 +5323,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 8"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Named Account Executive, New Business",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8411224?gh_jid=8411224"
@@ -5641,9 +5343,7 @@
 "first_seen": "2026-12-17",
 "loc": "Distributed",
 "pay": null,
-"terms": [
-"Experience 5"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Account Executive, Startups (Southeast)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8411781?gh_jid=8411781"
@@ -5653,9 +5353,7 @@
 "first_seen": "2026-12-17",
 "loc": "Distributed",
 "pay": 277500.0,
-"terms": [
-"Bring 5"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Startups Growth Account Executive",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8412706?gh_jid=8412706"
@@ -5680,8 +5378,7 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"FedRAMP",
-"SOC 2"
+"FedRAMP"
 ],
 "themes": [
 "ai"
@@ -5750,7 +5447,6 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"DKK 1",
 "Minimum 6"
 ],
 "themes": [],
@@ -5763,8 +5459,7 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"Minimum 6",
-"SEK 1"
+"Minimum 6"
 ],
 "themes": [],
 "title": "Named Account Executive, Norway & Finland",
@@ -5787,9 +5482,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"IFRS 15"
-],
+"terms": [],
 "themes": [],
 "title": "Revenue Account",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8414617?gh_jid=8414617"
@@ -5800,8 +5493,7 @@
 "loc": "Hybrid",
 "pay": 155500.0,
 "terms": [
-"Big 4",
-"March 3"
+"Big 4"
 ],
 "themes": [
 "controls"
@@ -5836,9 +5528,7 @@
 "first_seen": "2026-12-17",
 "loc": "Distributed",
 "pay": 339500.0,
-"terms": [
-"February 22"
-],
+"terms": [],
 "themes": [
 "expansion"
 ],
@@ -5850,10 +5540,7 @@
 "first_seen": "2026-12-17",
 "loc": "In-Office",
 "pay": 415500.0,
-"terms": [
-"February 22",
-"Position 3"
-],
+"terms": [],
 "themes": [],
 "title": "Founder in Residence",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8415944?gh_jid=8415944"
@@ -5863,9 +5550,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": 218500.0,
-"terms": [
-"February 22"
-],
+"terms": [],
 "themes": [],
 "title": "Principal, Strategy",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8415946?gh_jid=8415946"
@@ -5896,9 +5581,7 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -5934,8 +5617,7 @@
 "loc": "Distributed",
 "pay": 365000.0,
 "terms": [
-"AppDev",
-"Experience 8"
+"AppDev"
 ],
 "themes": [],
 "title": "Enterprise Account Executive",
@@ -5947,8 +5629,7 @@
 "loc": "Hybrid",
 "pay": 355000.0,
 "terms": [
-"AppDev",
-"Experience 8"
+"AppDev"
 ],
 "themes": [],
 "title": "Enterprise Account Executive ",
@@ -5960,8 +5641,7 @@
 "loc": "Distributed",
 "pay": 365000.0,
 "terms": [
-"AppDev",
-"Experience 8"
+"AppDev"
 ],
 "themes": [],
 "title": "Enterprise Account Executive ",
@@ -5973,8 +5653,7 @@
 "loc": "Distributed",
 "pay": 365000.0,
 "terms": [
-"AppDev",
-"Experience 8"
+"AppDev"
 ],
 "themes": [],
 "title": "Enterprise Account Executive",
@@ -5986,8 +5665,7 @@
 "loc": "Distributed",
 "pay": 365000.0,
 "terms": [
-"AppDev",
-"Experience 8"
+"AppDev"
 ],
 "themes": [],
 "title": "Enterprise Account Executive",
@@ -5999,8 +5677,7 @@
 "loc": "Distributed",
 "pay": 365000.0,
 "terms": [
-"AppDev",
-"Experience 8"
+"AppDev"
 ],
 "themes": [],
 "title": "Enterprise Account Executive",
@@ -6012,8 +5689,7 @@
 "loc": "Distributed",
 "pay": 350000.0,
 "terms": [
-"AppDev",
-"Experience 8"
+"AppDev"
 ],
 "themes": [],
 "title": "Enterprise Account Executive ",
@@ -6024,9 +5700,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Skills 3"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -6062,10 +5736,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 4",
-"SEK 1"
-],
+"terms": [],
 "themes": [],
 "title": "Account Executive -  Startups, Sweden",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8418877?gh_jid=8418877"
@@ -6075,9 +5746,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 7"
-],
+"terms": [],
 "themes": [],
 "title": "Account Executive - Digital Natives and Startups, Belgium & Luxembourg",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8419243?gh_jid=8419243"
@@ -6137,9 +5806,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 8"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Named Account Executive",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8421243?gh_jid=8421243"
@@ -6149,9 +5816,7 @@
 "first_seen": "2026-12-17",
 "loc": "Distributed",
 "pay": 277500.0,
-"terms": [
-"Bring 5"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Startups Growth Account Executive (NYC)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8430128?gh_jid=8430128"
@@ -6161,9 +5826,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": 290500.0,
-"terms": [
-"Bring 5"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Startups Growth Account Executive (SF)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8430150?gh_jid=8430150"
@@ -6194,11 +5857,8 @@
 "loc": "Hybrid",
 "pay": 262500.0,
 "terms": [
-"February 28",
 "Global",
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -6239,9 +5899,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 12"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Account Executive, Strategic Pursuits, Telco ANZ (Based in Sydney/Melbourne)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8432232?gh_jid=8432232"
@@ -6251,9 +5909,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 5"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Named Account Executive, Atlanta or Miami",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8433972?gh_jid=8433972"
@@ -6267,7 +5923,6 @@
 "AppSec",
 "DevSecOps",
 "FedRAMP",
-"SOC 2",
 "Top 10"
 ],
 "themes": [
@@ -6282,8 +5937,7 @@
 "loc": "Hybrid",
 "pay": 186500.0,
 "terms": [
-"CycloneDX",
-"February 20"
+"CycloneDX"
 ],
 "themes": [],
 "title": "Zero Day Engineer",
@@ -6326,9 +5980,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": 178000.0,
-"terms": [
-"March 2"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -6341,9 +5993,7 @@
 "loc": "Distributed",
 "pay": null,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -6357,9 +6007,7 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -6383,9 +6031,7 @@
 "loc": "Distributed",
 "pay": null,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -6398,9 +6044,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 6"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Enterprise Account Executive - Brazil",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8442777?gh_jid=8442777"
@@ -6420,9 +6064,7 @@
 "first_seen": "2026-12-17",
 "loc": "Distributed; Hybrid",
 "pay": 186000.0,
-"terms": [
-"March 3"
-],
+"terms": [],
 "themes": [
 "ai"
 ],
@@ -6450,10 +6092,7 @@
 "pay": 239000.0,
 "terms": [
 "Global",
-"March 4",
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -6468,9 +6107,7 @@
 "pay": 262500.0,
 "terms": [
 "Global",
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -6485,9 +6122,7 @@
 "pay": 239000.0,
 "terms": [
 "Global",
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -6502,9 +6137,7 @@
 "pay": 239000.0,
 "terms": [
 "Global",
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -6594,10 +6227,7 @@
 "first_seen": "2026-12-17",
 "loc": "Remote",
 "pay": 218500.0,
-"terms": [
-"March 10",
-"Skills 6"
-],
+"terms": [],
 "themes": [],
 "title": "Principal Sales Compensation & Strategy Manager",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8461146?gh_jid=8461146"
@@ -6654,8 +6284,7 @@
 "loc": "Distributed",
 "pay": null,
 "terms": [
-"FedRAMP",
-"SOC 2"
+"FedRAMP"
 ],
 "themes": [
 "ai"
@@ -6669,8 +6298,7 @@
 "loc": "Distributed",
 "pay": null,
 "terms": [
-"FedRAMP",
-"SOC 2"
+"FedRAMP"
 ],
 "themes": [
 "ai"
@@ -6683,9 +6311,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 12"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Account Executive, Strategic Pursuits, Banking/FSI APJC (Based in Singapore)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8466331?gh_jid=8466331"
@@ -6695,9 +6321,7 @@
 "first_seen": "2026-12-17",
 "loc": "Distributed",
 "pay": null,
-"terms": [
-"Experience 12"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Account Executive, Strategic Pursuits, Banking/FSI (Based in Mumbai)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8466366?gh_jid=8466366"
@@ -6707,9 +6331,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 12"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Account Executive, Strategic Pursuits, Digital Platform APJC ",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8466374?gh_jid=8466374"
@@ -6720,9 +6342,7 @@
 "loc": "Distributed",
 "pay": null,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -6736,9 +6356,7 @@
 "loc": "Distributed",
 "pay": null,
 "terms": [
-"PoCs",
-"SOC 2",
-"TLS 1.3"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -6763,9 +6381,7 @@
 "first_seen": "2026-12-17",
 "loc": "Distributed",
 "pay": 277500.0,
-"terms": [
-"Experience 5"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Account Executive, Startups (Seattle)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8469134?gh_jid=8469134"
@@ -6819,8 +6435,7 @@
 "pay": null,
 "terms": [
 "AzureAD",
-"Friday 09",
-"SOC-2"
+"Friday 09"
 ],
 "themes": [],
 "title": "Forward Deployed Engineer, Professional Services - Zero Trust/CF1",
@@ -6890,8 +6505,7 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"OpenCode",
-"Position 3"
+"OpenCode"
 ],
 "themes": [],
 "title": "Senior Forward Deployed Engineer",
@@ -6914,9 +6528,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": 277500.0,
-"terms": [
-"Experience 5"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Account Executive, Startups (Bay Area)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8477530?gh_jid=8477530"
@@ -6946,9 +6558,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 12"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Account Executive, Strategic Accounts ",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8484655?gh_jid=8484655"
@@ -6958,9 +6568,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"SEK 1"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Solutions Architect, Cloudflare Developer Platform ",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8485412?gh_jid=8485412"
@@ -7012,9 +6620,7 @@
 "pay": null,
 "terms": [
 "DigiCert",
-"Experience 5",
 "FedRAMP",
-"SOC 2",
 "WebTrust"
 ],
 "themes": [],
@@ -7026,9 +6632,7 @@
 "first_seen": "2026-12-17",
 "loc": "Hybrid",
 "pay": null,
-"terms": [
-"Experience 5"
-],
+"terms": [],
 "themes": [],
 "title": "Senior Territory Account Executive (Florida)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8491073?gh_jid=8491073"
@@ -7042,7 +6646,6 @@
 "ClickHouse",
 "DevRel",
 "DuckDB",
-"Experience 7",
 "StarRocks"
 ],
 "themes": [

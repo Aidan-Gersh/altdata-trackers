@@ -7,7 +7,6 @@
 "terms": [
 "MongoDB",
 "OutreachCollaborate",
-"Role 3",
 "ServicesDevelop",
 "ZoomInfo"
 ],
@@ -46,8 +45,7 @@
 "loc": "Sydney",
 "pay": null,
 "terms": [
-"MongoDB",
-"Requirements 5"
+"MongoDB"
 ],
 "themes": [],
 "title": "Senior / Enterprise Account Executive, Acquisition",
@@ -60,7 +58,6 @@
 "pay": 150000.0,
 "terms": [
 "MongoDB",
-"Role 5",
 "ZoomInfo"
 ],
 "themes": [],
@@ -98,7 +95,6 @@
 "pay": 150000.0,
 "terms": [
 "MongoDB",
-"Role 5",
 "ZoomInfo"
 ],
 "themes": [],
@@ -190,7 +186,6 @@
 "pay": 150000.0,
 "terms": [
 "MongoDB",
-"Role 5",
 "ZoomInfo"
 ],
 "themes": [],
@@ -204,7 +199,6 @@
 "pay": 150000.0,
 "terms": [
 "MongoDB",
-"Role 5",
 "ZoomInfo"
 ],
 "themes": [],
@@ -230,7 +224,6 @@
 "pay": 150000.0,
 "terms": [
 "MongoDB",
-"Role 5",
 "ZoomInfo"
 ],
 "themes": [],
@@ -244,7 +237,6 @@
 "pay": 150000.0,
 "terms": [
 "MongoDB",
-"Role 5",
 "ZoomInfo"
 ],
 "themes": [],
@@ -452,7 +444,6 @@
 "pay": 150000.0,
 "terms": [
 "MongoDB",
-"Role 5",
 "ZoomInfo"
 ],
 "themes": [],
@@ -465,7 +456,6 @@
 "loc": "San Francisco",
 "pay": 154000.0,
 "terms": [
-"Ideally 8",
 "MongoDB"
 ],
 "themes": [
@@ -480,7 +470,6 @@
 "loc": "Boston",
 "pay": 154000.0,
 "terms": [
-"Ideally 8",
 "MongoDB"
 ],
 "themes": [
@@ -636,7 +625,6 @@
 "pay": 160000.0,
 "terms": [
 "MongoDB",
-"Role 5",
 "ZoomInfo"
 ],
 "themes": [],
@@ -650,7 +638,6 @@
 "pay": 188000.0,
 "terms": [
 "ArgoCD",
-"Have 6",
 "MongoDB"
 ],
 "themes": [],
@@ -664,7 +651,6 @@
 "pay": 172000.0,
 "terms": [
 "ArgoCD",
-"Have 6",
 "MongoDB"
 ],
 "themes": [],
@@ -677,7 +663,6 @@
 "loc": "Austin; Boston; Chicago; Miami; New York City; Philadelphia; Pittsburgh; Raleigh; United States; Washington DC",
 "pay": 188000.0,
 "terms": [
-"Have 5",
 "MongoDB"
 ],
 "themes": [],
@@ -717,7 +702,6 @@
 "loc": "New York City",
 "pay": 213500.0,
 "terms": [
-"Have 10",
 "MongoDB"
 ],
 "themes": [],
@@ -758,7 +742,6 @@
 "pay": 224000.0,
 "terms": [
 "MongoDB",
-"Qualifications 10",
 "SuccessFactors",
 "ZenDesk"
 ],
@@ -789,7 +772,6 @@
 "loc": "Paris",
 "pay": null,
 "terms": [
-"Ideally 8",
 "MongoDB"
 ],
 "themes": [
@@ -804,7 +786,6 @@
 "loc": "Dublin",
 "pay": null,
 "terms": [
-"Have 10",
 "MongoDB"
 ],
 "themes": [],
@@ -817,8 +798,7 @@
 "loc": "New York City",
 "pay": 164500.0,
 "terms": [
-"MongoDB",
-"Requirements 3"
+"MongoDB"
 ],
 "themes": [],
 "title": "Site Reliability Engineer 3",
@@ -830,8 +810,7 @@
 "loc": "Bengaluru",
 "pay": null,
 "terms": [
-"MongoDB",
-"Science 10"
+"MongoDB"
 ],
 "themes": [],
 "title": "Account Executive, Acquisition \u2014 Digital Native Accounts (India)",
@@ -883,7 +862,6 @@
 "terms": [
 "MongoDB",
 "MuleSoft",
-"Qualifications 15",
 "SuiteCloud",
 "SuiteFlow",
 "SuiteQL",
@@ -900,8 +878,7 @@
 "loc": "Austin; Dallas; New York City; Seattle",
 "pay": 187000.0,
 "terms": [
-"MongoDB",
-"Profile 10"
+"MongoDB"
 ],
 "themes": [],
 "title": "Staff Engineer, Query Execution",
@@ -940,8 +917,7 @@
 "Developer I",
 "Engineer III",
 "FedRAMP",
-"MongoDB",
-"SOC 2"
+"MongoDB"
 ],
 "themes": [],
 "title": "Salesforce Engineer III, FedRAMP",
@@ -967,7 +943,6 @@
 "loc": "Cork",
 "pay": null,
 "terms": [
-"Have 10",
 "MongoDB"
 ],
 "themes": [],
@@ -980,8 +955,7 @@
 "loc": "Austin; New York City; Palo Alto; Seattle",
 "pay": 187000.0,
 "terms": [
-"MongoDB",
-"Requirements 8"
+"MongoDB"
 ],
 "themes": [
 "ai"
@@ -995,7 +969,6 @@
 "loc": "Melbourne; Sydney",
 "pay": null,
 "terms": [
-"Ideally 8",
 "MongoDB"
 ],
 "themes": [
@@ -1131,7 +1104,6 @@
 "loc": "Warsaw",
 "pay": null,
 "terms": [
-"Ideally 8",
 "MongoDB"
 ],
 "themes": [
@@ -1146,7 +1118,6 @@
 "loc": "Toronto",
 "pay": 155000.0,
 "terms": [
-"Ideally 8",
 "MongoDB"
 ],
 "themes": [
@@ -1173,8 +1144,7 @@
 "loc": "Ireland",
 "pay": null,
 "terms": [
-"MongoDB",
-"Profile 5"
+"MongoDB"
 ],
 "themes": [],
 "title": "Senior Software Engineer, Query Execution",
@@ -1227,8 +1197,7 @@
 "loc": "Dublin, Ireland",
 "pay": null,
 "terms": [
-"MongoDB",
-"Table 2"
+"MongoDB"
 ],
 "themes": [],
 "title": "Manager, Sales Development",
@@ -1278,8 +1247,7 @@
 "pay": 187000.0,
 "terms": [
 "Management",
-"MongoDB",
-"Skills 8"
+"MongoDB"
 ],
 "themes": [
 "launch"
@@ -1293,8 +1261,7 @@
 "loc": "Atlanta; Austin; Boston; Chicago; Dallas; Florida; New York City; Washington DC",
 "pay": 93000.0,
 "terms": [
-"MongoDB",
-"Required 5"
+"MongoDB"
 ],
 "themes": [
 "restructuring"
@@ -1395,7 +1362,6 @@
 "pay": 150000.0,
 "terms": [
 "MongoDB",
-"Role 10",
 "ZoomInfo"
 ],
 "themes": [],
@@ -1444,8 +1410,7 @@
 "terms": [
 "CodeBuild",
 "LangGraph",
-"MongoDB",
-"Typically 8"
+"MongoDB"
 ],
 "themes": [
 "ai"
@@ -1461,8 +1426,7 @@
 "terms": [
 "CodeBuild",
 "LangGraph",
-"MongoDB",
-"Typically 5"
+"MongoDB"
 ],
 "themes": [
 "ai"
@@ -1476,7 +1440,6 @@
 "loc": "Tokyo",
 "pay": null,
 "terms": [
-"Ideally 8",
 "MongoDB"
 ],
 "themes": [],
@@ -1561,7 +1524,6 @@
 "About",
 "FedRAMP",
 "MongoDB",
-"Profile 5",
 "ReBAC"
 ],
 "themes": [],
@@ -1577,7 +1539,6 @@
 "About",
 "FedRAMP",
 "MongoDB",
-"Profile 5",
 "ReBAC"
 ],
 "themes": [],
@@ -1590,8 +1551,7 @@
 "loc": "Tel Aviv",
 "pay": null,
 "terms": [
-"MongoDB",
-"Table 2"
+"MongoDB"
 ],
 "themes": [],
 "title": "Commercial Growth Account Executive - Acquisition",
@@ -1615,7 +1575,6 @@
 "loc": "San Francisco",
 "pay": 160000.0,
 "terms": [
-"Are 8",
 "MongoDB"
 ],
 "themes": [],
@@ -1628,7 +1587,6 @@
 "loc": "London",
 "pay": null,
 "terms": [
-"Are 2",
 "MongoDB"
 ],
 "themes": [],
@@ -1641,7 +1599,6 @@
 "loc": "Berlin; Frankfurt; Munich",
 "pay": null,
 "terms": [
-"Are 8",
 "MongoDB"
 ],
 "themes": [],
@@ -1654,7 +1611,6 @@
 "loc": "San Francisco",
 "pay": 160000.0,
 "terms": [
-"Are 8",
 "MongoDB"
 ],
 "themes": [],
@@ -1667,7 +1623,6 @@
 "loc": "Stockholm",
 "pay": null,
 "terms": [
-"Are 8",
 "MongoDB"
 ],
 "themes": [],
@@ -1680,7 +1635,6 @@
 "loc": "Singapore",
 "pay": null,
 "terms": [
-"Ideally 8",
 "MongoDB"
 ],
 "themes": [
@@ -1757,8 +1711,7 @@
 "loc": "London",
 "pay": null,
 "terms": [
-"MongoDB",
-"Requirements 4"
+"MongoDB"
 ],
 "themes": [],
 "title": "Enterprise Account Executive",
@@ -1794,9 +1747,7 @@
 "loc": "Gurugram",
 "pay": null,
 "terms": [
-"MongoDB",
-"Qualifications 10",
-"Rust 4"
+"MongoDB"
 ],
 "themes": [],
 "title": "Senior Engineering Manager, Atlas Agent Engine",
@@ -1823,8 +1774,7 @@
 "pay": 162000.0,
 "terms": [
 "FedRAMP",
-"MongoDB",
-"Typically 7"
+"MongoDB"
 ],
 "themes": [],
 "title": "Critical Situation Manager",
@@ -1836,7 +1786,6 @@
 "loc": "Gurugram",
 "pay": null,
 "terms": [
-"Have 6",
 "MongoDB"
 ],
 "themes": [],
@@ -1901,7 +1850,6 @@
 "loc": "Gurugram",
 "pay": null,
 "terms": [
-"Has 10",
 "MongoDB"
 ],
 "themes": [],
@@ -1914,8 +1862,7 @@
 "loc": "Gurugram",
 "pay": null,
 "terms": [
-"MongoDB",
-"Qualifications 8"
+"MongoDB"
 ],
 "themes": [],
 "title": "Manager Compliance",
@@ -1928,7 +1875,6 @@
 "pay": 160000.0,
 "terms": [
 "MongoDB",
-"Role 5",
 "ServicesDevelop",
 "ZoomInfo"
 ],
@@ -1981,8 +1927,7 @@
 "pay": null,
 "terms": [
 "Leadership",
-"MongoDB",
-"Requirements 10"
+"MongoDB"
 ],
 "themes": [
 "launch"
@@ -1997,7 +1942,6 @@
 "pay": null,
 "terms": [
 "MongoDB",
-"Role 5",
 "ZoomInfo"
 ],
 "themes": [],
@@ -2046,8 +1990,7 @@
 "loc": "Stockholm",
 "pay": null,
 "terms": [
-"MongoDB",
-"Qualifications 4"
+"MongoDB"
 ],
 "themes": [],
 "title": "Enterprise Account Executive",
@@ -2083,7 +2026,6 @@
 "loc": "Atlanta; Austin; Baltimore; Boston; Chicago; Conshohocken; Dallas; Houston; Minneapolis; New York City; Pittsburgh; Washington DC",
 "pay": 129000.0,
 "terms": [
-"Expertise 7",
 "MongoDB"
 ],
 "themes": [],
@@ -2134,7 +2076,6 @@
 "loc": "Bengaluru",
 "pay": null,
 "terms": [
-"ATSE II",
 "MongoDB"
 ],
 "themes": [],
@@ -2204,8 +2145,7 @@
 "loc": "Gurugram",
 "pay": null,
 "terms": [
-"MongoDB",
-"Requirements 4"
+"MongoDB"
 ],
 "themes": [],
 "title": "Software Engineer 3",
@@ -2250,7 +2190,6 @@
 "pay": null,
 "terms": [
 "FastAPI",
-"Has 2",
 "LangGraph",
 "MongoDB"
 ],
@@ -2267,7 +2206,6 @@
 "pay": null,
 "terms": [
 "FastAPI",
-"Has 6",
 "LangGraph",
 "MongoDB"
 ],
@@ -2284,12 +2222,10 @@
 "pay": 224000.0,
 "terms": [
 "MongoDB",
-"Required 10",
 "RevOps",
 "SuiteFlow",
 "SuiteScript",
 "SuiteScript 1",
-"SuiteScript 1.0",
 "SuiteTalk"
 ],
 "themes": [],
@@ -2326,7 +2262,6 @@
 "loc": "Malaysia; Singapore",
 "pay": null,
 "terms": [
-"Ideally 8",
 "MongoDB"
 ],
 "themes": [],
@@ -2339,7 +2274,6 @@
 "loc": "S\u00e3o Paulo",
 "pay": null,
 "terms": [
-"Ideally 8",
 "MongoDB"
 ],
 "themes": [
@@ -2368,8 +2302,7 @@
 "loc": "Bengaluru",
 "pay": null,
 "terms": [
-"MongoDB",
-"Required 2"
+"MongoDB"
 ],
 "themes": [],
 "title": "Lead, Technical Services Engineer - Partners",
@@ -2394,7 +2327,6 @@
 "pay": null,
 "terms": [
 "MongoDB",
-"Required 3",
 "Within 30",
 "Within 60",
 "Within 90"
@@ -2411,7 +2343,6 @@
 "loc": "Gurugram",
 "pay": null,
 "terms": [
-"Minimum 7",
 "MongoDB",
 "SuccessFactors"
 ],
@@ -2425,8 +2356,7 @@
 "loc": "Singapore",
 "pay": null,
 "terms": [
-"MongoDB",
-"Requirements 5"
+"MongoDB"
 ],
 "themes": [],
 "title": "Partner Specialist",
@@ -2462,8 +2392,7 @@
 "loc": "Dublin, Ireland",
 "pay": null,
 "terms": [
-"MongoDB",
-"Profile 3"
+"MongoDB"
 ],
 "themes": [],
 "title": "Software Engineer 3, Server Programmability",
@@ -2488,8 +2417,7 @@
 "pay": 228500.0,
 "terms": [
 "Big 4",
-"MongoDB",
-"Requirements 15"
+"MongoDB"
 ],
 "themes": [
 "controls"
@@ -2541,8 +2469,7 @@
 "pay": 110000.0,
 "terms": [
 "BootcampInternal",
-"MongoDB",
-"Table 2"
+"MongoDB"
 ],
 "themes": [],
 "title": "Manager, Sales Development",
@@ -2554,8 +2481,7 @@
 "loc": "London",
 "pay": null,
 "terms": [
-"MongoDB",
-"Requirements 4"
+"MongoDB"
 ],
 "themes": [],
 "title": "Enterprise Account Executive",
@@ -2579,7 +2505,6 @@
 "loc": "Tokyo",
 "pay": null,
 "terms": [
-"Ideally 8",
 "MongoDB"
 ],
 "themes": [],
@@ -2592,7 +2517,6 @@
 "loc": "Gurugram",
 "pay": null,
 "terms": [
-"Minimum 7",
 "MongoDB",
 "SuccessFactors"
 ],
@@ -2634,7 +2558,6 @@
 "loc": "Gurugram",
 "pay": null,
 "terms": [
-"Has 4",
 "MongoDB"
 ],
 "themes": [],
@@ -2672,8 +2595,7 @@
 "loc": "United States",
 "pay": 224000.0,
 "terms": [
-"MongoDB",
-"Qualifications 8"
+"MongoDB"
 ],
 "themes": [
 "launch"
@@ -2687,8 +2609,7 @@
 "loc": "Alberta; British Columbia; Manitoba; Nova Scotia; Ontario; Quebec",
 "pay": 185000.0,
 "terms": [
-"MongoDB",
-"Qualifications 8"
+"MongoDB"
 ],
 "themes": [
 "launch"
@@ -2702,8 +2623,7 @@
 "loc": "New York City; Seattle; United States",
 "pay": 301000.0,
 "terms": [
-"MongoDB",
-"Requirements 12"
+"MongoDB"
 ],
 "themes": [],
 "title": "Principal Software Engineer, Security",
@@ -2716,8 +2636,7 @@
 "pay": 274000.0,
 "terms": [
 "Manager",
-"MongoDB",
-"Requirements 10"
+"MongoDB"
 ],
 "themes": [
 "ai"
@@ -2731,8 +2650,7 @@
 "loc": "Gurugram",
 "pay": null,
 "terms": [
-"MongoDB",
-"Requirements 12"
+"MongoDB"
 ],
 "themes": [
 "launch"
@@ -2805,7 +2723,6 @@
 "terms": [
 "MongoDB",
 "PagerDuty",
-"Required 1",
 "Within 30",
 "Within 60",
 "Within 90"
@@ -2820,8 +2737,7 @@
 "loc": "Dublin, Ireland",
 "pay": null,
 "terms": [
-"MongoDB",
-"Profile 3"
+"MongoDB"
 ],
 "themes": [],
 "title": "Software Engineer 3, Query Optimization",
@@ -2834,8 +2750,7 @@
 "pay": null,
 "terms": [
 "Engineer 3",
-"MongoDB",
-"Profile 5"
+"MongoDB"
 ],
 "themes": [],
 "title": "Senior Software Engineer, Query",
@@ -2864,7 +2779,6 @@
 "terms": [
 "ControlUp",
 "InfoSec",
-"Jamf Pro",
 "MacAdmins",
 "MongoDB",
 "PowerShell",
@@ -2908,8 +2822,7 @@
 "loc": "Gurugram",
 "pay": null,
 "terms": [
-"MongoDB",
-"Profile 4"
+"MongoDB"
 ],
 "themes": [],
 "title": "Manager, Solutions Architecture",
@@ -2933,7 +2846,6 @@
 "loc": "Tokyo",
 "pay": null,
 "terms": [
-"Bring 7",
 "MongoDB"
 ],
 "themes": [],
@@ -2946,7 +2858,6 @@
 "loc": "New York City",
 "pay": 154000.0,
 "terms": [
-"Ideally 8",
 "MongoDB"
 ],
 "themes": [
@@ -2962,8 +2873,7 @@
 "pay": 146000.0,
 "terms": [
 "About",
-"MongoDB",
-"Profile 2"
+"MongoDB"
 ],
 "themes": [],
 "title": "Software Engineer 3, Identity and Access Management",
@@ -3002,7 +2912,6 @@
 "pay": null,
 "terms": [
 "MongoDB",
-"Profile 10",
 "ReactJS"
 ],
 "themes": [
@@ -3065,8 +2974,7 @@
 "loc": "Bengaluru; Gurugram",
 "pay": null,
 "terms": [
-"MongoDB",
-"Skills 6"
+"MongoDB"
 ],
 "themes": [],
 "title": "Business Systems Analyst 3",
@@ -3129,8 +3037,7 @@
 "loc": "Singapore",
 "pay": null,
 "terms": [
-"MongoDB",
-"Profile 4"
+"MongoDB"
 ],
 "themes": [],
 "title": "Manager, Solutions Architecture",
@@ -3142,7 +3049,6 @@
 "loc": "Singapore",
 "pay": null,
 "terms": [
-"Ideally 8",
 "MongoDB"
 ],
 "themes": [],
@@ -3155,8 +3061,7 @@
 "loc": "Palo Alto",
 "pay": 85000.0,
 "terms": [
-"MongoDB",
-"Requirements 4"
+"MongoDB"
 ],
 "themes": [],
 "title": "Executive Assistant",
@@ -3180,8 +3085,7 @@
 "loc": "Gurugram",
 "pay": null,
 "terms": [
-"MongoDB",
-"Requirements 12"
+"MongoDB"
 ],
 "themes": [],
 "title": "Staff Engineer",
@@ -3208,8 +3112,7 @@
 "pay": null,
 "terms": [
 "GenAI",
-"MongoDB",
-"Qualifications 4"
+"MongoDB"
 ],
 "themes": [
 "ai"
@@ -3247,8 +3150,7 @@
 "loc": "New York City; Palo Alto; San Francisco; Seattle; United States",
 "pay": 203500.0,
 "terms": [
-"MongoDB",
-"Qualifications 7"
+"MongoDB"
 ],
 "themes": [],
 "title": "Manager, Product Management, Atlas Clusters",
@@ -3273,9 +3175,7 @@
 "pay": null,
 "terms": [
 "Manager",
-"MongoDB",
-"Requirements 7",
-"SOC 2"
+"MongoDB"
 ],
 "themes": [],
 "title": "Program Manager, GRC Audit",
@@ -3287,7 +3187,6 @@
 "loc": "London",
 "pay": null,
 "terms": [
-"Ideally 8",
 "MongoDB"
 ],
 "themes": [
@@ -3303,12 +3202,8 @@
 "pay": 224000.0,
 "terms": [
 "AuditBoard",
-"Big 4",
 "First 90",
-"MongoDB",
-"Required 8",
-"SOC 1",
-"SOC 2"
+"MongoDB"
 ],
 "themes": [],
 "title": "Staff Technical Program Manager, IT Audit & Governance",
@@ -3359,8 +3254,7 @@
 "loc": "Dublin",
 "pay": null,
 "terms": [
-"MongoDB",
-"Profile 5"
+"MongoDB"
 ],
 "themes": [],
 "title": "Senior Software Engineer, Cluster to Cluster Synchronization, Migration Tooling",
@@ -3421,8 +3315,7 @@
 "loc": "Austin; Boston; Chicago; Dallas; New York City; Palo Alto; San Francisco; Seattle; United States",
 "pay": 187000.0,
 "terms": [
-"MongoDB",
-"Profile 5"
+"MongoDB"
 ],
 "themes": [],
 "title": "Senior Software Engineer, Database Integration & Observability",
@@ -3434,8 +3327,7 @@
 "loc": "Colorado; United States",
 "pay": 85000.0,
 "terms": [
-"MongoDB",
-"Requirements 4"
+"MongoDB"
 ],
 "themes": [],
 "title": "Executive Assistant",
@@ -3460,8 +3352,7 @@
 "loc": "Dublin, Ireland",
 "pay": null,
 "terms": [
-"MongoDB",
-"Qualifications 5"
+"MongoDB"
 ],
 "themes": [],
 "title": "Manager, Engineering",
@@ -3503,8 +3394,7 @@
 "terms": [
 "GenAI",
 "Manager",
-"MongoDB",
-"Requirements 10"
+"MongoDB"
 ],
 "themes": [
 "ai"
@@ -3530,8 +3420,7 @@
 "loc": "Dublin, Ireland",
 "pay": null,
 "terms": [
-"MongoDB",
-"Required 7"
+"MongoDB"
 ],
 "themes": [
 "ai"
@@ -3545,8 +3434,7 @@
 "loc": "Gurugram",
 "pay": null,
 "terms": [
-"MongoDB",
-"Requirements 7"
+"MongoDB"
 ],
 "themes": [],
 "title": "Senior Software Engineer, Enterprise Advanced",
@@ -3587,7 +3475,6 @@
 "pay": 107500.0,
 "terms": [
 "FinOps",
-"First 6",
 "Management",
 "MongoDB"
 ],
@@ -3629,7 +3516,6 @@
 "loc": "Dublin",
 "pay": null,
 "terms": [
-"Have 6",
 "MongoDB"
 ],
 "themes": [
@@ -3659,7 +3545,6 @@
 "pay": 108000.0,
 "terms": [
 "GenAI",
-"Have 5",
 "MongoDB",
 "Operations"
 ],
@@ -3675,7 +3560,6 @@
 "loc": "Atlanta; Austin; Boston; Chicago; Denver; Miami; New York City; Philadelphia; Raleigh; San Francisco; Tampa; Washington DC",
 "pay": 104000.0,
 "terms": [
-"Have 5",
 "MongoDB",
 "Operations"
 ],
@@ -3689,7 +3573,6 @@
 "loc": "Dublin, Ireland; Great Britain; Ireland; London",
 "pay": null,
 "terms": [
-"Have 5",
 "MongoDB",
 "Operations"
 ],
@@ -3757,7 +3640,6 @@
 "terms": [
 "Engineer 3",
 "MongoDB",
-"Profile 3",
 "Success"
 ],
 "themes": [],
@@ -3812,8 +3694,7 @@
 "loc": "New York City",
 "pay": 80000.0,
 "terms": [
-"MongoDB",
-"Requirements 3"
+"MongoDB"
 ],
 "themes": [],
 "title": "Corporate Recruiter, Contract",
@@ -3837,7 +3718,6 @@
 "loc": "Atlanta; Charlotte; Miami; Orlando; Raleigh",
 "pay": 154000.0,
 "terms": [
-"Ideally 8",
 "MongoDB"
 ],
 "themes": [
@@ -3877,7 +3757,6 @@
 "loc": "Tel Aviv",
 "pay": null,
 "terms": [
-"Ideally 8",
 "MongoDB"
 ],
 "themes": [
@@ -3892,8 +3771,7 @@
 "loc": "Austin; New York City; United States",
 "pay": 79000.0,
 "terms": [
-"MongoDB",
-"Required 5"
+"MongoDB"
 ],
 "themes": [],
 "title": "Lead, Candidate Experience",
@@ -3960,8 +3838,7 @@
 "pay": null,
 "terms": [
 "Growth 3",
-"MongoDB",
-"Profile 6"
+"MongoDB"
 ],
 "themes": [],
 "title": "Senior Software Engineer",
@@ -3985,8 +3862,7 @@
 "loc": "Dublin",
 "pay": null,
 "terms": [
-"MongoDB",
-"Operations 1"
+"MongoDB"
 ],
 "themes": [],
 "title": "Manager, Customer Success Operations",
@@ -3999,8 +3875,7 @@
 "pay": null,
 "terms": [
 "Management",
-"MongoDB",
-"Profile 3"
+"MongoDB"
 ],
 "themes": [],
 "title": "Engineering Manager, Workload Resilience",
@@ -4013,9 +3888,7 @@
 "pay": null,
 "terms": [
 "Engineer 2",
-"MongoDB",
-"OAuth 2.0",
-"Qualifications 1"
+"MongoDB"
 ],
 "themes": [],
 "title": "Software Engineer 2, Atlas Growth Partner Integrations",
@@ -4027,8 +3900,7 @@
 "loc": "Toronto",
 "pay": 120000.0,
 "terms": [
-"MongoDB",
-"Table 2"
+"MongoDB"
 ],
 "themes": [],
 "title": "Manager, Sales Development",
@@ -4042,7 +3914,6 @@
 "terms": [
 "ControlUp",
 "InfoSec",
-"Jamf Pro",
 "MacAdmins",
 "MongoDB",
 "PowerShell",
@@ -4058,8 +3929,7 @@
 "loc": "Dublin, Ireland",
 "pay": null,
 "terms": [
-"MongoDB",
-"Table 2"
+"MongoDB"
 ],
 "themes": [],
 "title": "Manager, Sales Development - Italian",
@@ -4250,14 +4120,37 @@
 "title": "Senior Software Engineer, Cloud Payments",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8397701"
 },
+"gh8398137": {
+"dept": "Solutions Architecture, APAC",
+"first_seen": "2026-12-17",
+"loc": "Melbourne",
+"pay": null,
+"terms": [
+"MongoDB"
+],
+"themes": [],
+"title": "Senior Solutions Architect",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8398137"
+},
+"gh8398142": {
+"dept": "Solutions Architecture, APAC",
+"first_seen": "2026-12-17",
+"loc": "Sydney",
+"pay": null,
+"terms": [
+"MongoDB"
+],
+"themes": [],
+"title": "Senior Solutions Architect",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8398142"
+},
 "gh8398664": {
 "dept": "Recruiting ",
 "first_seen": "2026-12-17",
 "loc": "Dublin, Ireland",
 "pay": null,
 "terms": [
-"MongoDB",
-"Requirements 5"
+"MongoDB"
 ],
 "themes": [],
 "title": "GTM Recruiter, Contract",
@@ -4324,7 +4217,6 @@
 "loc": "Beijing",
 "pay": null,
 "terms": [
-"Ideally 8",
 "MongoDB"
 ],
 "themes": [
@@ -4418,7 +4310,6 @@
 "pay": 54000.0,
 "terms": [
 "MongoDB",
-"Requirements 3",
 "ZenDesk"
 ],
 "themes": [],
@@ -4468,7 +4359,6 @@
 "pay": null,
 "terms": [
 "Engineer 3",
-"Have 3",
 "MongoDB"
 ],
 "themes": [],
@@ -4618,7 +4508,6 @@
 "loc": "Mexico City",
 "pay": null,
 "terms": [
-"Ideally 8",
 "MongoDB"
 ],
 "themes": [
@@ -4633,8 +4522,7 @@
 "loc": "United States",
 "pay": 80000.0,
 "terms": [
-"MongoDB",
-"Requirements 5"
+"MongoDB"
 ],
 "themes": [],
 "title": "GTM Recruiter, Contract",
@@ -4646,8 +4534,7 @@
 "loc": "Palo Alto",
 "pay": 112500.0,
 "terms": [
-"MongoDB",
-"Requirements 10"
+"MongoDB"
 ],
 "themes": [],
 "title": "Senior Manager, Workplace Operations, Safety & Security",
@@ -4660,8 +4547,7 @@
 "pay": 141000.0,
 "terms": [
 "Manager",
-"MongoDB",
-"Typically 8"
+"MongoDB"
 ],
 "themes": [],
 "title": "Senior Program Manager",
@@ -4674,7 +4560,6 @@
 "pay": null,
 "terms": [
 "MongoDB",
-"Profile 5",
 "ReBAC"
 ],
 "themes": [],
@@ -4689,7 +4574,6 @@
 "terms": [
 "ClickHouse",
 "DuckDB",
-"Ideally 6",
 "MongoDB"
 ],
 "themes": [],
@@ -4702,8 +4586,7 @@
 "loc": "Dublin, Ireland",
 "pay": null,
 "terms": [
-"MongoDB",
-"Profile 2"
+"MongoDB"
 ],
 "themes": [],
 "title": "Software Engineer 3, Identity and Access Management",
@@ -4728,8 +4611,7 @@
 "pay": null,
 "terms": [
 "Management",
-"MongoDB",
-"Profile 3"
+"MongoDB"
 ],
 "themes": [],
 "title": "Manager, Engineering",
@@ -4777,8 +4659,7 @@
 "loc": "British Columbia; Ontario; United States",
 "pay": 157500.0,
 "terms": [
-"MongoDB",
-"Profile 3"
+"MongoDB"
 ],
 "themes": [],
 "title": "Software Engineer, Cluster Scalability",
@@ -4790,7 +4671,6 @@
 "loc": "Ireland",
 "pay": null,
 "terms": [
-"Bring 4",
 "Manager",
 "MongoDB",
 "SuccessFactors"
@@ -4847,8 +4727,7 @@
 "loc": "Bengaluru",
 "pay": null,
 "terms": [
-"MongoDB",
-"Profile 4"
+"MongoDB"
 ],
 "themes": [],
 "title": "Manager, Solutions Architecture",
@@ -4860,7 +4739,6 @@
 "loc": "London",
 "pay": null,
 "terms": [
-"Ideally 8",
 "MongoDB"
 ],
 "themes": [
@@ -4875,7 +4753,6 @@
 "loc": "Paris",
 "pay": null,
 "terms": [
-"Ideally 8",
 "MongoDB"
 ],
 "themes": [
@@ -4995,7 +4872,6 @@
 "loc": "Madrid",
 "pay": null,
 "terms": [
-"Ideally 8",
 "MongoDB"
 ],
 "themes": [
@@ -5010,8 +4886,7 @@
 "loc": "New York City",
 "pay": null,
 "terms": [
-"MongoDB",
-"Qualifications 3"
+"MongoDB"
 ],
 "themes": [],
 "title": "Software Engineer 3, Billing Platform",
@@ -5023,8 +4898,7 @@
 "loc": "Dublin",
 "pay": null,
 "terms": [
-"MongoDB",
-"Qualifications 5"
+"MongoDB"
 ],
 "themes": [],
 "title": "Senior Software Engineer",
@@ -5036,8 +4910,7 @@
 "loc": "Dublin, Ireland",
 "pay": null,
 "terms": [
-"MongoDB",
-"Qualifications 3"
+"MongoDB"
 ],
 "themes": [],
 "title": "Software Engineer 3, Billing Platform",
@@ -5081,9 +4954,7 @@
 "pay": null,
 "terms": [
 "FedRAMP",
-"MongoDB",
-"Requirements 7",
-"SOC 2"
+"MongoDB"
 ],
 "themes": [],
 "title": "Senior Information Security Analyst",
@@ -5097,7 +4968,6 @@
 "terms": [
 "ClickHouse",
 "DuckDB 2",
-"Ideally 6",
 "MongoDB"
 ],
 "themes": [],
@@ -5134,8 +5004,7 @@
 "loc": "United States",
 "pay": 115500.0,
 "terms": [
-"MongoDB",
-"Requirements 8"
+"MongoDB"
 ],
 "themes": [],
 "title": "Manager, Executive Assistant, Product & Technology",
@@ -5147,8 +5016,7 @@
 "loc": "New York City; Seattle; United States",
 "pay": 187000.0,
 "terms": [
-"MongoDB",
-"Requirements 7"
+"MongoDB"
 ],
 "themes": [],
 "title": "Senior Product Security Engineer, Assessments",
@@ -5200,8 +5068,7 @@
 "loc": "Cork, Ireland; Dublin, Ireland",
 "pay": null,
 "terms": [
-"MongoDB",
-"Qualifications 3"
+"MongoDB"
 ],
 "themes": [],
 "title": "Senior Tax Analyst",
@@ -5226,7 +5093,6 @@
 "pay": 154000.0,
 "terms": [
 "AgentCore",
-"Ideally 6",
 "LangGraph",
 "MongoDB"
 ],
@@ -5284,7 +5150,6 @@
 "loc": "Chicago",
 "pay": 154000.0,
 "terms": [
-"Ideally 8",
 "MongoDB"
 ],
 "themes": [
@@ -5299,7 +5164,6 @@
 "loc": "Atlanta; Austin; Charlotte; Chicago; Denver; Philadelphia; United States",
 "pay": 137000.0,
 "terms": [
-"IFRS 9",
 "MongoDB"
 ],
 "themes": [],
@@ -5338,7 +5202,6 @@
 "pay": null,
 "terms": [
 "AgentCore",
-"Ideally 6",
 "LangGraph",
 "MongoDB"
 ],
@@ -5355,8 +5218,7 @@
 "pay": null,
 "terms": [
 "FinOps",
-"MongoDB",
-"Skillsets 12"
+"MongoDB"
 ],
 "themes": [],
 "title": "Director, Analytics",
@@ -5368,7 +5230,6 @@
 "loc": "Columbus",
 "pay": null,
 "terms": [
-"Ideally 8",
 "MongoDB"
 ],
 "themes": [
@@ -5383,7 +5244,6 @@
 "loc": "Seattle",
 "pay": 154000.0,
 "terms": [
-"Ideally 8",
 "MongoDB"
 ],
 "themes": [
@@ -5398,7 +5258,6 @@
 "loc": "Denver",
 "pay": 154000.0,
 "terms": [
-"Ideally 8",
 "MongoDB"
 ],
 "themes": [
@@ -5476,7 +5335,6 @@
 "loc": "Seattle",
 "pay": 137000.0,
 "terms": [
-"Bring 6",
 "DevRel",
 "MongoDB"
 ],
@@ -5532,8 +5390,7 @@
 "pay": 203500.0,
 "terms": [
 "Management",
-"MongoDB",
-"Profile 3"
+"MongoDB"
 ],
 "themes": [],
 "title": "Engineering Manager, Workload Resilience",
@@ -5557,8 +5414,7 @@
 "loc": "New York City",
 "pay": 145500.0,
 "terms": [
-"MongoDB",
-"Operations 1"
+"MongoDB"
 ],
 "themes": [],
 "title": "Manager, Customer Success Operations",
@@ -5621,7 +5477,6 @@
 "loc": "Detroit",
 "pay": 154000.0,
 "terms": [
-"Ideally 8",
 "MongoDB"
 ],
 "themes": [
@@ -5636,7 +5491,6 @@
 "loc": "Tysons",
 "pay": 154000.0,
 "terms": [
-"Ideally 8",
 "MongoDB"
 ],
 "themes": [
@@ -5692,8 +5546,7 @@
 "pay": null,
 "terms": [
 "FinOps",
-"MongoDB",
-"Skillsets 12"
+"MongoDB"
 ],
 "themes": [],
 "title": "Director, Analytics",
@@ -5705,8 +5558,7 @@
 "loc": "Mumbai",
 "pay": null,
 "terms": [
-"MongoDB",
-"Profile 6"
+"MongoDB"
 ],
 "themes": [],
 "title": "Manager, Solutions Architecture",
@@ -5730,8 +5582,7 @@
 "loc": "New York City",
 "pay": 199000.0,
 "terms": [
-"MongoDB",
-"Profile 3"
+"MongoDB"
 ],
 "themes": [],
 "title": "Manager, Solutions Architecture",
@@ -5743,8 +5594,7 @@
 "loc": "Dublin, Ireland",
 "pay": null,
 "terms": [
-"MongoDB",
-"Table 2"
+"MongoDB"
 ],
 "themes": [],
 "title": "Manager, Sales Development - GCP",
@@ -5780,8 +5630,7 @@
 "loc": "Cork, Ireland; Dublin, Ireland",
 "pay": null,
 "terms": [
-"MongoDB",
-"Requirements 5"
+"MongoDB"
 ],
 "themes": [],
 "title": "Senior Recruiter",
@@ -5868,7 +5717,6 @@
 "pay": 122500.0,
 "terms": [
 "MongoDB",
-"Requirements 3",
 "Within 1",
 "Within 2",
 "Within 3"
@@ -5883,8 +5731,7 @@
 "loc": "Denver; Los Angeles; Seattle",
 "pay": 199000.0,
 "terms": [
-"MongoDB",
-"Profile 4"
+"MongoDB"
 ],
 "themes": [],
 "title": "Manager, Solutions Architecture",
@@ -5896,7 +5743,6 @@
 "loc": "Mumbai",
 "pay": null,
 "terms": [
-"Ideally 8",
 "MongoDB"
 ],
 "themes": [
@@ -5989,7 +5835,6 @@
 "loc": "Bengaluru",
 "pay": null,
 "terms": [
-"Ideally 8",
 "MongoDB"
 ],
 "themes": [
@@ -6004,7 +5849,6 @@
 "loc": "Malaysia",
 "pay": null,
 "terms": [
-"Ideally 8",
 "MongoDB"
 ],
 "themes": [
@@ -6046,7 +5890,6 @@
 "pay": 102500.0,
 "terms": [
 "MongoDB",
-"Requirements 3",
 "Within 1",
 "Within 2",
 "Within 3"
