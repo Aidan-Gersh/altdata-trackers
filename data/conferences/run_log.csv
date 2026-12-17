@@ -1,0 +1,402 @@
+run_date,step,status,note
+2026-12-17,search 2026-11-02..2026-11-03,OK,448 hits
+2026-12-17,search 2026-11-04..2026-11-05,OK,1029 hits
+2026-12-17,search 2026-11-06..2026-11-07,OK,97 hits
+2026-12-17,search 2026-11-08..2026-11-09,OK,240 hits
+2026-12-17,search 2026-11-10..2026-11-11,OK,172 hits
+2026-12-17,search 2026-11-12..2026-11-13,OK,351 hits
+2026-12-17,search 2026-11-14..2026-11-15,OK,0 hits
+2026-12-17,search 2026-11-16..2026-11-17,OK,178 hits
+2026-12-17,search 2026-11-18..2026-11-19,OK,93 hits
+2026-12-17,search 2026-11-20..2026-11-21,OK,40 hits
+2026-12-17,search 2026-11-22..2026-11-23,OK,58 hits
+2026-12-17,search 2026-11-24..2026-11-25,OK,69 hits
+2026-12-17,search 2026-11-26..2026-11-27,OK,0 hits
+2026-12-17,search 2026-11-28..2026-11-29,OK,0 hits
+2026-12-17,search 2026-11-30..2026-12-01,OK,80 hits
+2026-12-17,search 2026-12-02..2026-12-03,OK,95 hits
+2026-12-17,search 2026-12-04..2026-12-05,OK,10 hits
+2026-12-17,search 2026-12-06..2026-12-07,OK,42 hits
+2026-12-17,search 2026-12-08..2026-12-09,OK,110 hits
+2026-12-17,search 2026-12-10..2026-12-11,OK,55 hits
+2026-12-17,search 2026-12-12..2026-12-13,OK,0 hits
+2026-12-17,search 2026-12-14..2026-12-15,OK,78 hits
+2026-12-17,search 2026-12-16..2026-12-17,OK,40 hits
+2026-12-17,conference filings,OK,280 Item 7.01 exhibits from 222 companies
+2026-12-17,after size floor,OK,"184 exhibits, 147 companies ($300M+)"
+2026-12-17,transcript index,OK,"5,996 calls for 126 of 147 companies"
+2026-12-17,doc WERN wern-8xk110326exhibit.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/793074/000079307426000168/wern-8xk110326exhibit.htm TTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/793074/0000793074260001"
+2026-12-17,doc CVI d87305dex991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1376139/000119312526444428/d87305dex991.htm  raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1376139/000119312526444"
+2026-12-17,doc DLTR ex991q3-26earningscallanno.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/935703/000093570326000128/ex991q3-26earningscallanno.htm ror(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/935703/0000935703260001"
+2026-12-17,doc LITE d163169dex991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1633978/000119312526442758/d163169dex991.htm raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1633978/000119312526442"
+2026-12-17,doc AVBC avbc-ex99_1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/2058758/000119312526445645/avbc-ex99_1.htm   raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/2058758/000119312526445"
+2026-12-17,doc FLNC tm2628729d1_ex99-2.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1868941/000110465926120941/tm2628729d1_ex99-2.htm  HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1868941/000110465926120"
+2026-12-17,doc CE q320268-kex991a.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1306830/000130683026000130/q320268-kex991a.htm ise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1306830/000130683026000"
+2026-12-17,doc LITE d163169dex992.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1633978/000119312526442758/d163169dex992.htm raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1633978/000119312526442"
+2026-12-17,doc CE q320268-kex992.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1306830/000130683026000130/q320268-kex992.htm aise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1306830/000130683026000"
+2026-12-17,doc JXN tm2628205d1_ex99-1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1822993/000110465926122015/tm2628205d1_ex99-1.htm  HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1822993/000110465926122"
+2026-12-17,doc LH formpr110426ex991ubsghccon.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/920148/000092014826000227/formpr110426ex991ubsghccon.htm ror(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/920148/0000920148260002"
+2026-12-17,doc CVS d148827dex991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/64803/000119312526446150/d148827dex991.htm   raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/64803/00011931252644615"
+2026-12-17,doc SHLS d130123dex991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1831651/000119312526446356/d130123dex991.htm raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1831651/000119312526446"
+2026-12-17,doc ARRY d184627dex991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1820721/000119312526446483/d184627dex991.htm raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1820721/000119312526446"
+2026-12-17,doc SAIA saia-ex99_1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1177702/000119312526447459/saia-ex99_1.htm   raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1177702/000119312526447"
+2026-12-17,doc EPAC ef20084875_ex99-1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/6955/000114036126041888/ef20084875_ex99-1.htm aise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/6955/000114036126041888"
+2026-12-17,doc VYX exhibit991-q32026earningsr.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/70866/000007086626000038/exhibit991-q32026earningsr.htm rror(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/70866/00000708662600003"
+2026-12-17,doc WLDN wldn-ex99d1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1370450/000110465926123327/wldn-ex99d1.htm   raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1370450/000110465926123"
+2026-12-17,doc IVT a11-04x2026inventrustann.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1307748/000130774826000229/a11-04x2026inventrustann.htm rror(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1307748/000130774826000"
+2026-12-17,doc FIVN projectlanderpressreleas.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1288847/000128884726000141/projectlanderpressreleas.htm rror(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1288847/000128884726000"
+2026-12-17,doc LCII lcii-transcriptx20261105.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/763744/000076374426000118/lcii-transcriptx20261105.htm Error(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/763744/0000763744260001"
+2026-12-17,doc PNFP baab2026finaldeck.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/2082866/000208286626000094/baab2026finaldeck.htm e HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/2082866/000208286626000"
+2026-12-17,doc GABC gabcinvestordeck-hovde11.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/714395/000071439526000043/gabcinvestordeck-hovde11.htm Error(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/714395/0000714395260000"
+2026-12-17,doc AQST corporatepowerpointprese.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1398733/000139873326000077/corporatepowerpointprese.htm rror(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1398733/000139873326000"
+2026-12-17,doc NWBI ndrpost3q2026.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1471265/000147126526000046/ndrpost3q2026.htm raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1471265/000147126526000"
+2026-12-17,doc IBCP ibcp-investorpresentatio.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/39311/000003931126000069/ibcp-investorpresentatio.htm PError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/39311/00000393112600006"
+2026-12-17,doc VSTM tm2628982d2_ex99-1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1526119/000110465926123386/tm2628982d2_ex99-1.htm  HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1526119/000110465926123"
+2026-12-17,doc WTRG d180657dex991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/78128/000119312526449889/d180657dex991.htm   raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/78128/00011931252644988"
+2026-12-17,doc USB d172862dex991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/36104/000119312526450781/d172862dex991.htm   raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/36104/00011931252645078"
+2026-12-17,doc ANDE harvestonepressrelease.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/821026/000082102626000155/harvestonepressrelease.htm TPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/821026/0000821026260001"
+2026-12-17,doc RGR ex99-1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/95029/000117494726000955/ex99-1.htm atus
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/95029/00011749472600095"
+2026-12-17,doc NWE exh991eei26.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1993004/000199300426000062/exh991eei26.htm   raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1993004/000199300426000"
+2026-12-17,doc IPFX ea031129001ex99-1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/2102041/000121390026117271/ea031129001ex99-1.htm e HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/2102041/000121390026117"
+2026-12-17,doc RPM d152872dex991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/110621/000119312526452970/d152872dex991.htm  raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/110621/0001193125264529"
+2026-12-17,doc VRDN d106932dex991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1590750/000119312526452665/d106932dex991.htm raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1590750/000119312526452"
+2026-12-17,doc AWI awi-ex99_1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/7431/000119312526453697/awi-ex99_1.htm s
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/7431/000119312526453697"
+2026-12-17,doc CNH d127826dex991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1567094/000119312526452698/d127826dex991.htm raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1567094/000119312526452"
+2026-12-17,doc OPY a26-prx11newhq_pressrele.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/791963/000162828026071942/a26-prx11newhq_pressrele.htm Error(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/791963/0001628280260719"
+2026-12-17,doc CRMD ea031142301ex99-1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1410098/000121390026117213/ea031142301ex99-1.htm e HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1410098/000121390026117"
+2026-12-17,doc NRG tm2629302d1_ex99-1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1013871/000110465926124147/tm2629302d1_ex99-1.htm  HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1013871/000110465926124"
+2026-12-17,doc SON exhibit991pressreleaseofso.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/91767/000009176726000054/exhibit991pressreleaseofso.htm rror(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/91767/00000917672600005"
+2026-12-17,doc MANE exhibit991datarelease11926.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1827635/000182763526000038/exhibit991datarelease11926.htm or(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1827635/000182763526000"
+2026-12-17,doc CNH ex991q326.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1567094/000156709426000020/ex991q326.htm     raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1567094/000156709426000"
+2026-12-17,doc USPH usphq326_110526-transcriptfi.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/885978/000088597826000078/usphq326_110526-transcriptfi.htm r(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/885978/0000885978260000"
+2026-12-17,doc QXO eh260853599_ex9901.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1236275/000095014226002986/eh260853599_ex9901.htm  HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1236275/000095014226002"
+2026-12-17,doc HE eeiinvestormeetings_1172.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/354707/000035470726000082/eeiinvestormeetings_1172.htm Error(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/354707/0000354707260000"
+2026-12-17,doc WOR wor-ex99_2.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/108516/000119312526454489/wor-ex99_2.htm     raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/108516/0001193125264544"
+2026-12-17,doc ARR arrprforupdatedestimatedbo.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1428205/000142820526000128/arrprforupdatedestimatedbo.htm or(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1428205/000142820526000"
+2026-12-17,doc FDS investordaypressrelease111.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1013237/000162828026072750/investordaypressrelease111.htm or(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1013237/000162828026072"
+2026-12-17,doc AROC tm2629454d1_ex99-1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1389050/000110465926125218/tm2629454d1_ex99-1.htm  HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1389050/000110465926125"
+2026-12-17,doc CMC d175568dex991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/22444/000119312526454440/d175568dex991.htm   raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/22444/00011931252645444"
+2026-12-17,doc WOR wor-ex99_1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/108516/000119312526454489/wor-ex99_1.htm     raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/108516/0001193125264544"
+2026-12-17,doc CRMD ea031153201ex99-1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1410098/000121390026118109/ea031153201ex99-1.htm e HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1410098/000121390026118"
+2026-12-17,doc CBNA piper-sandlerx2026xfinan.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1392272/000162828026072735/piper-sandlerx2026xfinan.htm rror(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1392272/000162828026072"
+2026-12-17,doc KBR exhibit99-211112026.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1357615/000135761526000205/exhibit99-211112026.htm HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1357615/000135761526000"
+2026-12-17,doc KBR exhibit99-111112026.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1357615/000135761526000205/exhibit99-111112026.htm HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1357615/000135761526000"
+2026-12-17,doc ELTP ex99-1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1053369/000149315226051105/ex99-1.htm us
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1053369/000149315226051"
+2026-12-17,doc KBR exhibit99-111122026.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1357615/000135761526000207/exhibit99-111122026.htm HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1357615/000135761526000"
+2026-12-17,doc ARDT ex99-pressreleasex111226.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1756655/000162828026073411/ex99-pressreleasex111226.htm rror(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1756655/000162828026073"
+2026-12-17,doc RVTY a2026investordaypressrelea.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/31791/000162828026073578/a2026investordaypressrelea.htm rror(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/31791/00016282802607357"
+2026-12-17,doc IBP ibp-11122026odgpressrelease.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1580905/000162828026073103/ibp-11122026odgpressrelease.htm r(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1580905/000162828026073"
+2026-12-17,doc FWRG exh9912026investordaypress.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1789940/000178994026000104/exh9912026investordaypress.htm or(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1789940/000178994026000"
+2026-12-17,doc WY wy-ex99_1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/106535/000010653526000013/wy-ex99_1.htm 
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/106535/0000106535260000"
+2026-12-17,doc WOR wor-ex99_1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/108516/000119312526460589/wor-ex99_1.htm     raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/108516/0001193125264605"
+2026-12-17,doc KHC exhibit991-khcpressrelease.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1637459/000163745926000084/exhibit991-khcpressrelease.htm or(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1637459/000163745926000"
+2026-12-17,doc MUR mur-2026119xex991xpressrel.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/717423/000162828026073050/mur-2026119xex991xpressrel.htm ror(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/717423/0001628280260730"
+2026-12-17,doc MUR mur-20261111xex992xpressre.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/717423/000162828026073050/mur-20261111xex992xpressre.htm ror(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/717423/0001628280260730"
+2026-12-17,doc XXI twentyone-q3earningsshareh.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/2070457/000162828026073571/twentyone-q3earningsshareh.htm or(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/2070457/000162828026073"
+2026-12-17,doc TRMK d152581dex991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/36146/000119312526457072/d152581dex991.htm   raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/36146/00011931252645707"
+2026-12-17,doc HWC hwc-ex99_1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/750577/000119312526457037/hwc-ex99_1.htm     raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/750577/0001193125264570"
+2026-12-17,doc KBR exhibit99-211122026.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1357615/000135761526000207/exhibit99-211122026.htm HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1357615/000135761526000"
+2026-12-17,doc RVTY investorday2026presentat.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/31791/000162828026073578/investorday2026presentat.htm PError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/31791/00016282802607357"
+2026-12-17,doc PRAX praxis_investorxdayx2026.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1689548/000168954826000091/praxis_investorxdayx2026.htm rror(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1689548/000168954826000"
+2026-12-17,doc VFC nov17jpmfiresidepressrelea.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/103379/000010337926000142/nov17jpmfiresidepressrelea.htm ror(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/103379/0000103379260001"
+2026-12-17,doc WOR wor-ex99_2.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/108516/000119312526464853/wor-ex99_2.htm     raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/108516/0001193125264648"
+2026-12-17,doc HROW hrow_presentationxjeffer.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1360214/000162828026074199/hrow_presentationxjeffer.htm rror(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1360214/000162828026074"
+2026-12-17,doc NNBR pressrelease-111626craigha.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/918541/000091854126000122/pressrelease-111626craigha.htm ror(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/918541/0000918541260001"
+2026-12-17,doc NKE q2fy27exhibit991investorday.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm or(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/320187/0000320187260002"
+2026-12-17,doc VMRK vmrk-ex99.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/906107/000119312526462316/vmrk-ex99.htm 
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/906107/0001193125264623"
+2026-12-17,doc CRMD ea031221101ex99-1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1410098/000121390026120016/ea031221101ex99-1.htm e HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1410098/000121390026120"
+2026-12-17,doc AQST jefferiesglobalhealthcar.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1398733/000139873326000079/jefferiesglobalhealthcar.htm rror(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1398733/000139873326000"
+2026-12-17,doc MOD tm2629849d1_ex99-1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/67347/000110465926128553/tm2629849d1_ex99-1.htm se HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/67347/00011046592612855"
+2026-12-17,doc ABCB ex991november162026pressre.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/351569/000035156926000166/ex991november162026pressre.htm ror(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/351569/0000351569260001"
+2026-12-17,doc SLS tm2629947d1_ex99-1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1390478/000110465926128825/tm2629947d1_ex99-1.htm  HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1390478/000110465926128"
+2026-12-17,doc NNBR nninccraig-hallumnovembe.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/918541/000091854126000122/nninccraig-hallumnovembe.htm Error(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/918541/0000918541260001"
+2026-12-17,doc TMP investorpresentationq320.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1005817/000100581726000183/investorpresentationq320.htm rror(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1005817/000100581726000"
+2026-12-17,doc MAC d176665dex993.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/912242/000119312526462071/d176665dex993.htm  raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/912242/0001193125264620"
+2026-12-17,doc INDB investorpresentationslid.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/776901/000077690126000174/investorpresentationslid.htm Error(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/776901/0000776901260001"
+2026-12-17,doc WERN wern-8xk111926exhibit.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/793074/000079307426000174/wern-8xk111926exhibit.htm TTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/793074/0000793074260001"
+2026-12-17,doc MH d189855dex991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1951070/000119312526466201/d189855dex991.htm raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1951070/000119312526466"
+2026-12-17,doc PVLA pvla-ex99_2.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1583648/000119312526467823/pvla-ex99_2.htm   raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1583648/000119312526467"
+2026-12-17,doc UGI ex991-pressreleaseofugicor.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/884614/000088461426000065/ex991-pressreleaseofugicor.htm ror(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/884614/0000884614260000"
+2026-12-17,doc CTGO ctgo-ex99_1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1502377/000119312526466241/ctgo-ex99_1.htm   raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1502377/000119312526466"
+2026-12-17,doc IE tm2630245d1_ex99-1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1879016/000110465926129939/tm2630245d1_ex99-1.htm  HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1879016/000110465926129"
+2026-12-17,doc MOD mod-ex99d1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/67347/000110465926129392/mod-ex99d1.htm 
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/67347/00011046592612939"
+2026-12-17,doc CPAY ex991billacquisitionnovemb.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1175454/000117545426000066/ex991billacquisitionnovemb.htm or(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1175454/000117545426000"
+2026-12-17,doc KYMR d188151dex991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1815442/000119312526470926/d188151dex991.htm raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1815442/000119312526470"
+2026-12-17,doc DC tm2629467d1_ex99-1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1852353/000110465926131078/tm2629467d1_ex99-1.htm  HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1852353/000110465926131"
+2026-12-17,doc GDRX aitem301exhibit.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1809519/000180951926000212/aitem301exhibit.htm ise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1809519/000180951926000"
+2026-12-17,doc TPL d166244dex991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1811074/000119312526472518/d166244dex991.htm raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1811074/000119312526472"
+2026-12-17,doc EROK d179845dex991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/2104882/000119312526470902/d179845dex991.htm raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/2104882/000119312526470"
+2026-12-17,doc ZS d115803dex991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1713683/000119312526471211/d115803dex991.htm raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1713683/000119312526471"
+2026-12-17,doc CRWD tm2630454d1_ex99-1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1535527/000110465926130785/tm2630454d1_ex99-1.htm  HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1535527/000110465926130"
+2026-12-17,doc DC tm2629467d1_ex96-1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1852353/000110465926131078/tm2629467d1_ex96-1.htm  HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1852353/000110465926131"
+2026-12-17,doc LEU centrusenergytohostinves.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1065059/000162828026075756/centrusenergytohostinves.htm rror(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1065059/000162828026075"
+2026-12-17,doc AVZO d128039dex991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1739410/000119312526478423/d128039dex991.htm raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1739410/000119312526478"
+2026-12-17,doc INSM ef20086426_ex99-1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1104506/000114036126045364/ef20086426_ex99-1.htm e HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1104506/000114036126045"
+2026-12-17,doc AVZO d128039dex993.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1739410/000119312526478423/d128039dex993.htm raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1739410/000119312526478"
+2026-12-17,doc JBS ea031344701ex99-2.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1791942/000121390026123726/ea031344701ex99-2.htm e HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1791942/000121390026123"
+2026-12-17,doc ZBIO tm2630810d1_ex99-1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1953926/000110465926132606/tm2630810d1_ex99-1.htm  HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1953926/000110465926132"
+2026-12-17,doc AVTX ex-991cppdrelease.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1534120/000153412026000059/ex-991cppdrelease.htm e HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1534120/000153412026000"
+2026-12-17,doc PCVX d171432dex991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1649094/000119312526482980/d171432dex991.htm raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1649094/000119312526482"
+2026-12-17,doc OGS ogs2027guidancenr.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1587732/000158773226000054/ogs2027guidancenr.htm e HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1587732/000158773226000"
+2026-12-17,doc BCPC ef20086760_ex99-1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/9326/000114036126046095/ef20086760_ex99-1.htm aise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/9326/000114036126046095"
+2026-12-17,doc KNTK d33771dex991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1692787/000119312526481020/d33771dex991.htm  raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1692787/000119312526481"
+2026-12-17,doc TRGP d77030dex991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1389170/000119312526481017/d77030dex991.htm  raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1389170/000119312526481"
+2026-12-17,doc UMAC umac_ex9901.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1956955/000168316826009209/umac_ex9901.htm   raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1956955/000168316826009"
+2026-12-17,doc MPT d141410dex991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1287865/000119312526483001/d141410dex991.htm raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1287865/000119312526483"
+2026-12-17,doc RYZ ryz-ex99_1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1481582/000119312526483741/ryz-ex99_1.htm    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1481582/000119312526483"
+2026-12-17,doc RAPP d16445dex991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/2012593/000119312526482919/d16445dex991.htm  raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/2012593/000119312526482"
+2026-12-17,doc EPC epcinvestordeck-113026x2.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1096752/000162828026076334/epcinvestordeck-113026x2.htm rror(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1096752/000162828026076"
+2026-12-17,doc BANF banf-ex99_1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/760498/000119312526482160/banf-ex99_1.htm    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/760498/0001193125264821"
+2026-12-17,doc HPP hpp2026investordayfinal.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1482512/000148251226000092/hpp2026investordayfinal.htm Error(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1482512/000148251226000"
+2026-12-17,doc MAA maa-ex99_1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/912595/000119312526482059/maa-ex99_1.htm     raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/912595/0001193125264820"
+2026-12-17,doc OGS ogs2026jefferiesvirtualgas.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1587732/000158773226000056/ogs2026jefferiesvirtualgas.htm or(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1587732/000158773226000"
+2026-12-17,doc HRB investordaypressreleaseex9.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/12659/000001265926000049/investordaypressreleaseex9.htm rror(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/12659/00000126592600004"
+2026-12-17,doc CNM d93295dex991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1856525/000119312526485974/d93295dex991.htm  raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1856525/000119312526485"
+2026-12-17,doc DLX exhibit991120220268-k.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/27996/000002799626000141/exhibit991120220268-k.htm HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/27996/00000279962600014"
+2026-12-17,doc ZETA zeta-ex99_1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1851003/000119312526485185/zeta-ex99_1.htm   raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1851003/000119312526485"
+2026-12-17,doc HSY exhibit991-wonkapressrelea.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/47111/000162828026076897/exhibit991-wonkapressrelea.htm rror(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/47111/00016282802607689"
+2026-12-17,doc GPC d163230dex991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/40987/000119312526486047/d163230dex991.htm   raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/40987/00011931252648604"
+2026-12-17,doc DLX exhibit992120220268-k.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/27996/000002799626000141/exhibit992120220268-k.htm HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/27996/00000279962600014"
+2026-12-17,doc ARE ex991-2026investordaydec.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1035443/000103544326000084/ex991-2026investordaydec.htm rror(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1035443/000103544326000"
+2026-12-17,doc FFIV exhibit991-december2026.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1048695/000104869526000080/exhibit991-december2026.htm Error(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1048695/000104869526000"
+2026-12-17,doc LEU ex992_12072026finalpress.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/ex992_12072026finalpress.htm rror(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1065059/000162828026077"
+2026-12-17,doc LEU ex991_investordaypresent.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/ex991_investordaypresent.htm rror(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1065059/000162828026077"
+2026-12-17,doc RPAY rpay-ex99_1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1720592/000119312526488980/rpay-ex99_1.htm   raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1720592/000119312526488"
+2026-12-17,doc MMSI mmsi-ex99d1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/856982/000085698226000054/mmsi-ex99d1.htm    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/856982/0000856982260000"
+2026-12-17,doc RLAY rlay-ex99_1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1812364/000119312526488894/rlay-ex99_1.htm   raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1812364/000119312526488"
+2026-12-17,doc IRTC irtc2026off-seasonproxyo.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1388658/000138865826000103/irtc2026off-seasonproxyo.htm rror(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1388658/000138865826000"
+2026-12-17,doc OTEX exhibit991-pressreleasedec.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1002638/000100263826000105/exhibit991-pressreleasedec.htm or(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1002638/000100263826000"
+2026-12-17,doc KEY goldmansachsconferencepr.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/91576/000009157626000026/goldmansachsconferencepr.htm PError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/91576/00000915762600002"
+2026-12-17,doc PNFP gs2026deckfinal.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/2082866/000208286626000101/gs2026deckfinal.htm ise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/2082866/000208286626000"
+2026-12-17,doc ALGT investordaycombineddeck.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1362468/000136246826000067/investordaycombineddeck.htm Error(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1362468/000136246826000"
+2026-12-17,doc TMUS d188855dex991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1283699/000119312526490052/d188855dex991.htm raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1283699/000119312526490"
+2026-12-17,doc VAC pressrelease-investordayde.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1524358/000152435826000044/pressrelease-investordayde.htm or(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1524358/000152435826000"
+2026-12-17,doc LOW exhibit991-12092026.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/60667/000006066726000136/exhibit991-12092026.htm e HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/60667/00000606672600013"
+2026-12-17,doc MBX mbx-ex99_1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1776111/000119312526491549/mbx-ex99_1.htm    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1776111/000119312526491"
+2026-12-17,doc ROIV ef20087284_ex99-1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1635088/000114036126047461/ef20087284_ex99-1.htm e HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1635088/000114036126047"
+2026-12-17,doc GPC d202486dex991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/40987/000119312526490278/d202486dex991.htm   raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/40987/00011931252649027"
+2026-12-17,doc GPC d202530dex991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/40987/000119312526491570/d202530dex991.htm   raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/40987/00011931252649157"
+2026-12-17,doc DNTH dnth-ex99_1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1690585/000169058526000051/dnth-ex99_1.htm   raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1690585/000169058526000"
+2026-12-17,doc NNBR nnincoppenheimerdecember.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/918541/000091854126000124/nnincoppenheimerdecember.htm Error(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/918541/0000918541260001"
+2026-12-17,doc MBX mbx-ex99_2.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1776111/000119312526491549/mbx-ex99_2.htm    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1776111/000119312526491"
+2026-12-17,doc ALGT exhibit991investordaytrans.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1362468/000136246826000071/exhibit991investordaytrans.htm or(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1362468/000136246826000"
+2026-12-17,doc EMAT ea031494301ex99-1.pdf,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1866226/000121390026127859/ea031494301ex99-1.pdf e HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1866226/000121390026127"
+2026-12-17,doc FITB a2026goldmansachsconfere.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/35527/000003552726000245/a2026goldmansachsconfere.htm PError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/35527/00000355272600024"
+2026-12-17,doc CE ex993non-usgaapfinancialme.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1306830/000130683026000143/ex993non-usgaapfinancialme.htm or(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1306830/000130683026000"
+2026-12-17,doc GPC d202486dex992.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/40987/000119312526490278/d202486dex992.htm   raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/40987/00011931252649027"
+2026-12-17,doc GPC d202530dex992.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/40987/000119312526491570/d202530dex992.htm   raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/40987/00011931252649157"
+2026-12-17,doc VAC marriottvacationsworldwi.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1524358/000152435826000044/marriottvacationsworldwi.htm rror(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1524358/000152435826000"
+2026-12-17,doc SFNC d134956dex991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/90498/000119312526492181/d134956dex991.htm   raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/90498/00011931252649218"
+2026-12-17,doc XRN exhibit991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1533615/000162828026078520/exhibit991.htm    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1533615/000162828026078"
+2026-12-17,doc PVLA pvla-ex99_2.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1583648/000119312526492652/pvla-ex99_2.htm   raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1583648/000119312526492"
+2026-12-17,doc RLAY rlay-ex99_1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1812364/000119312526495912/rlay-ex99_1.htm   raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1812364/000119312526495"
+2026-12-17,doc NET net8k12142026exhibit991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/net8k12142026exhibit991.htm Error(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1477333/000147733326000"
+2026-12-17,doc NVTS tm2631838d1_ex99-1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1821769/000110465926137088/tm2631838d1_ex99-1.htm  HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1821769/000110465926137"
+2026-12-17,doc PFE pfe-12152026xexh99.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-12152026xexh99.htm se HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/78003/00000780032600013"
+2026-12-17,doc AIN ain-20261214xex991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/819793/000162828026078733/ain-20261214xex991.htm e HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/819793/0001628280260787"
+2026-12-17,doc XPRO tm2631801d1_ex99-2.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/2126198/000110465926137021/tm2631801d1_ex99-2.htm  HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/2126198/000110465926137"
+2026-12-17,doc TRMB trimbletodivesttlpressrele.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/864749/000086474926000125/trimbletodivesttlpressrele.htm ror(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/864749/0000864749260001"
+2026-12-17,doc KHC exhibit991-khcpressrelease.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1637459/000163745926000095/exhibit991-khcpressrelease.htm or(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1637459/000163745926000"
+2026-12-17,doc ORKA ea031535101ex99-1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/907654/000121390026129117/ea031535101ex99-1.htm se HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/907654/0001213900261291"
+2026-12-17,doc CTGO ctgo-ex99_1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1502377/000119312526497576/ctgo-ex99_1.htm   raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1502377/000119312526497"
+2026-12-17,doc USAR ea031537401ex99-2.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/ea031537401ex99-2.htm e HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1970622/000121390026129"
+2026-12-17,doc AGLT ex_1059412.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/2074973/000143774926040038/ex_1059412.htm    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/2074973/000143774926040"
+2026-12-17,doc XENE d155590dex991.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1582313/000119312526498652/d155590dex991.htm raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1582313/000119312526498"
+2026-12-17,doc WULF exhibit992pr.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/exhibit992pr.htm  raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1083301/000162828026079"
+2026-12-17,doc HRMY hrmy-ex99d1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/hrmy-ex99d1.htm   raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1802665/000110465926137"
+2026-12-17,doc TIC ticsolutions-x4q26reaffirm.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/2032966/000162828026079452/ticsolutions-x4q26reaffirm.htm or(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/2032966/000162828026079"
+2026-12-17,doc KRYS kb111halite-1dataupdateprf.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1711279/000171127926000076/kb111halite-1dataupdateprf.htm or(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1711279/000171127926000"
+2026-12-17,doc RZLT tm2632058d1_ex99-1.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1509261/000110465926137927/tm2632058d1_ex99-1.htm  HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1509261/000110465926137"
+2026-12-17,doc TPB ex_1058942.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1290677/000143774926039964/ex_1058942.htm    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1290677/000143774926039"
+2026-12-17,doc GWRE hxclosingannouncement-1226.htm,FAILED,"403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1528396/000152839626000086/hxclosingannouncement-1226.htm or(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1528396/000152839626000"
+2026-12-17,scored,OK,"0 documents with content, 59s"
