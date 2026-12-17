@@ -118,12 +118,14 @@ def fmt_tone(x, plus=False):
 
 
 class Budget:
-    """Counts Arctic Shift requests so one run stays polite (about one request every 2 s)."""
-    def __init__(self, n):
+    """Counts Arctic Shift requests so one run stays polite (about one request every 2 s),
+    and stops the Reddit part after a time limit so the whole run fits in GitHub's job limit."""
+    def __init__(self, n, minutes=40):
         self.left = n
+        self.deadline = time.time() + minutes * 60
 
     def take(self):
-        if self.left <= 0:
+        if self.left <= 0 or time.time() > self.deadline:
             return False
         self.left -= 1
         return True
@@ -133,14 +135,14 @@ def arctic(params, budget, path=ARCTIC):
     if not budget.take():
         raise RuntimeError("request budget for this run used up")
     last = None
-    for attempt in range(3):
+    for attempt in range(2):
         try:
-            data = common.get_json(path, params=params, timeout=90, tries=2)
+            data = common.get_json(path, params=params, timeout=45, tries=1)
             time.sleep(1.5)
             return data
         except Exception as e:
             last = e
-            time.sleep(5 * (attempt + 1))
+            time.sleep(5)
     raise last
 
 
@@ -200,7 +202,7 @@ def daily_counts(sub, raw, groups):
 
 def pull_reddit(cfg, groups, log):
     ac = cfg.get("arctic") or {}
-    budget = Budget(int(ac.get("max_requests_per_run", 900)))
+    budget = Budget(int(ac.get("max_requests_per_run", 600)), float(ac.get("max_minutes", 40)))
     cap = int(ac.get("max_posts_per_sub_per_run", 6000))
     target_start = TODAY - pd.Timedelta(weeks=int(ac.get("backfill_weeks", 52)))
     first = TODAY - pd.Timedelta(weeks=int(ac.get("first_pull_weeks", 12)))
@@ -236,20 +238,32 @@ def pull_reddit(cfg, groups, log):
                         + (f"; count endpoint unavailable ({vol_fail}), daily history below is used instead" if vol_fail else "")})
 
     # post-level counts: newest posts first (forward), then older history with what's left
-    got_subs, empty_subs, notes = 0, [], []
+    got_subs, empty_subs, notes, later = 0, [], [], []
     for t, sub in subs:
         s = st.get(sub)
         newest = pd.Timestamp(s["newest_day"]) if s is not None and s.get("newest_day") else None
         oldest = pd.Timestamp(s["oldest_day"]) if s is not None and s.get("oldest_day") else None
-        start = newest if newest is not None else first
-        raw, complete, why = fetch_range(sub, start, pd.Timestamp.utcnow().tz_localize(None), budget, cap)
-        daily, posts = daily_counts(sub, raw, groups)
-        if not complete and len(daily):            # stopped mid-way: the last day is partial
-            daily = daily.iloc[:-1]
-            posts = posts[posts["day"].astype(str) <= daily["day"].max()] if len(daily) else posts.iloc[0:0]
+        if newest is None:
+            # first time: read newest posts first (now back to `first`), so the latest weeks exist
+            # even if the run stops early
+            raw, complete, why = fetch_range(sub, first, pd.Timestamp.utcnow().tz_localize(None), budget, cap, desc=True)
+            daily, posts = daily_counts(sub, raw, groups)
+            if len(daily):
+                daily = daily.sort_values("day")
+                if not complete:                    # the oldest day fetched is partial
+                    daily = daily.iloc[1:]
+                    posts = posts[posts["day"].astype(str) >= daily["day"].min()] if len(daily) else posts.iloc[0:0]
+        else:
+            raw, complete, why = fetch_range(sub, newest, pd.Timestamp.utcnow().tz_localize(None), budget, cap)
+            daily, posts = daily_counts(sub, raw, groups)
+            if not complete and len(daily):            # stopped mid-way: the last day is partial
+                daily = daily.iloc[:-1]
+                posts = posts[posts["day"].astype(str) <= daily["day"].max()] if len(daily) else posts.iloc[0:0]
         if len(daily):
             upsert("reddit_daily.csv", daily, ["sub", "day"])
-            newest = pd.Timestamp(daily["day"].max())
+            if newest is None:
+                oldest = pd.Timestamp(daily["day"].min())
+            newest = pd.Timestamp(daily["day"].max()) if newest is None or complete else max(newest, pd.Timestamp(daily["day"].max()))
             oldest = oldest if oldest is not None else pd.Timestamp(daily["day"].min())
             got_subs += 1
         elif not raw:
@@ -262,23 +276,36 @@ def pull_reddit(cfg, groups, log):
             for _, x in posts.iterrows():
                 examples.append({"ticker": t, "sub": sub, "day": str(x["day"]), "title": x["title"], "topics": ",".join(x["hits"]),
                                  "score": x["score"], "comments": x["comments"], "url": x["url"]})
-        # older history, newest-first, until the 52-week mark or the budget runs out
-        if oldest is not None and oldest > target_start and budget.left > 20:
-            raw2, complete2, why2 = fetch_range(sub, target_start, oldest, budget, cap, desc=True)
-            d2, _ = daily_counts(sub, raw2, groups)
+        later.append((t, sub))
+        row = {"sub": sub, "newest_day": "" if newest is None else str(newest.date()),
+               "oldest_day": "" if oldest is None else str(oldest.date())}
+        new_state.append(row)
+        upsert("arctic_state.csv", pd.DataFrame([row]), ["sub"])   # saved after every subreddit
+    # second pass: older history for every subreddit, newest-first, with whatever budget is left
+    cur = read("arctic_state.csv", dtype=str)
+    cur = {r["sub"]: r for _, r in cur.iterrows()} if len(cur) else {}
+    for t, sub in later:
+        if budget.left <= 20 or time.time() > budget.deadline:
+            break
+        s = cur.get(sub)
+        if s is None or not s.get("oldest_day"):
+            continue
+        oldest = pd.Timestamp(s["oldest_day"])
+        if oldest <= target_start:
+            continue
+        raw2, complete2, why2 = fetch_range(sub, target_start, oldest, budget, cap, desc=True)
+        d2, _ = daily_counts(sub, raw2, groups)
+        if len(d2):
+            d2 = d2.sort_values("day")
+            if not complete2:                   # the oldest day fetched is partial: drop it
+                d2 = d2.iloc[1:]
             if len(d2):
-                d2 = d2.sort_values("day")
-                if not complete2:                   # the oldest day fetched is partial: drop it
-                    d2 = d2.iloc[1:]
-                if len(d2):
-                    upsert("reddit_daily.csv", d2, ["sub", "day"])
-                    oldest = pd.Timestamp(d2["day"].min())
-            if complete2:
-                oldest = min(oldest, target_start)
-        new_state.append({"sub": sub, "newest_day": "" if newest is None else str(newest.date()),
-                          "oldest_day": "" if oldest is None else str(oldest.date())})
-    if new_state:
-        upsert("arctic_state.csv", pd.DataFrame(new_state), ["sub"])
+                upsert("reddit_daily.csv", d2, ["sub", "day"])
+                oldest = pd.Timestamp(d2["day"].min())
+        if complete2:
+            oldest = min(oldest, target_start)
+        upsert("arctic_state.csv", pd.DataFrame([{"sub": sub, "newest_day": s.get("newest_day", ""),
+                                                  "oldest_day": str(oldest.date())}]), ["sub"])
     if examples:
         ex = upsert("examples.csv", pd.DataFrame(examples), ["url"])
         ex = ex[pd.to_datetime(ex["day"]) > TODAY - pd.Timedelta(days=60)]

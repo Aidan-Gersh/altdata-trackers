@@ -51,8 +51,9 @@ signal:
 # Arctic Shift politeness: about one request every 2 seconds, and a cap per run.
 arctic:
   backfill_weeks: 60       # how far back the post-level history goes (built up over a few runs; >52 so December can be compared with last December)
-  first_pull_weeks: 12     # what the first run fetches before backfilling older weeks
-  max_requests_per_run: 900
+  first_pull_weeks: 8      # what the first run fetches (newest first) before backfilling older weeks
+  max_requests_per_run: 600
+  max_minutes: 40          # stop reading Reddit after this long so the run fits GitHub's time limit
   max_posts_per_sub_per_run: 6000
 
 wayback:
