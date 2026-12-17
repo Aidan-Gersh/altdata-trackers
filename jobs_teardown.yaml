@@ -174,8 +174,8 @@ themes:
     phrases: ['generative AI', '\bGenAI\b', '\bLLMs?\b', 'large language model', 'AI agents?', 'agentic']
 
 # Job titles that mean a top or finance-chain seat is open (an exit tell; pairs with data/exits/).
-exec_titles: ['^(?:(?:senior |svp|evp|vp|vice president|interim|acting)[ ,&]*)*(?:chief financial officer|CFO\b|chief accounting officer|(?:corporate |global )?controller\b|treasurer\b|general counsel\b|chief legal officer|chief compliance officer|chief audit executive|head of internal audit|investor relations|chief executive officer|CEO\b|chief operating officer|chief revenue officer|chief commercial officer|chief medical officer|chief scientific officer|head of quality|quality\b)',
-              '\binterim\b', '^CFO of ']
+exec_titles: ['^(?:(?:senior |svp|evp|vp|vice president|interim|acting)[ ,&]*)*(?:chief financial officer|CFO\b|chief accounting officer|(?:corporate |global )?controller\b|treasurer\b|general counsel\b|chief legal officer|chief compliance officer|chief audit executive|head of internal audit|investor relations|chief executive officer|CEO\b|chief operating officer|chief revenue officer|chief commercial officer|chief medical officer|chief scientific officer|head of quality)',
+              '\binterim\b', '^CFO of ', '^(?:svp|evp|vp|vice president)[, ]+(?:of )?quality']
 # Titles that look like a top seat but aren't (interns, deputies, staff to the CFO, auditors).
 exec_exclude: '\b(?:intern|internship|associate|assistant|deputy|analyst|specialist|auditor|coordinator|engineer|technician|inspector|chief of staff|office of)\b'
 
