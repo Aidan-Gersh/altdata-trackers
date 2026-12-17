@@ -1,0 +1,104 @@
+# =============================================================================
+# trials.yaml: settings for the CLINICAL TRIAL REGISTRY tracker (trials_watch.py).
+# =============================================================================
+# Every Monday it reads every company-sponsored trial that changed on ClinicalTrials.gov in
+# the past week, matches the sponsor to a listed stock, pulls the trial's previous version
+# from the registry's own history, and flags the changes that usually come before bad (or good)
+# news: a swapped primary endpoint, a delayed finish date, a cut or raised enrollment target,
+# a dropped dose arm, a trial stopped, suspended or withdrawn. Guide: TRIALS.md.
+# Free, no key. You can edit anything below on github.com (pencil icon).
+# =============================================================================
+
+lookback_days: 8          # first run only; after that it covers "since the last run" (max 21 days)
+max_history: 650          # most trials whose history it pulls per run (2 calls each, ~1.2 s apart)
+min_delay_months: 3       # a finish date pushed back at least this far gets flagged
+enroll_cut_pct: 20        # target enrollment cut by at least this % = flag
+enroll_raise_pct: 25      # target raised by at least this % = flag (often a sample-size re-estimate)
+quiet_check: 40           # how many top flags to check for an SEC filing that names the trial
+skip_phases: [EARLY_PHASE1]   # too early to move a stock (Phase 1 is kept for small biotechs)
+
+# Your names and their peers: always shown first, never cut by max_history.
+# match = words that appear in the sponsor's name on ClinicalTrials.gov (case doesn't matter).
+focus:
+  - {ticker: PODD, match: [Insulet], role: yours}
+  - {ticker: TNDM, match: [Tandem Diabetes], role: peer, of: PODD}
+  - {ticker: DXCM, match: [DexCom], role: peer, of: PODD}
+  - {ticker: MDT, match: [Medtronic Diabetes, MiniMed], role: peer, of: PODD}
+  - {ticker: BBNX, match: [Beta Bionics], role: peer, of: PODD}
+  - {ticker: ABT, match: [Abbott Diabetes], role: peer, of: PODD}
+  - {ticker: LLY, match: [Eli Lilly], role: peer, of: PODD, note: "GLP-1 / insulin trials change how many people end up on pumps"}
+  - {ticker: NVO, match: [Novo Nordisk], role: peer, of: PODD, note: "GLP-1 / insulin trials change how many people end up on pumps"}
+
+# Sponsor names that don't match the SEC's company list on their own (subsidiaries, foreign
+# parents, old names). Left side = words in the sponsor name; right side = ticker.
+aliases:
+  Hoffmann-La Roche: RHHBY
+  Genentech: RHHBY
+  Chugai: CHGCY
+  Janssen: JNJ
+  Johnson & Johnson: JNJ
+  Merck Sharp & Dohme: MRK
+  MSD: MRK
+  Organon: OGN
+  AstraZeneca: AZN
+  Alexion: AZN
+  Acerta: AZN
+  Sanofi: SNY
+  Genzyme: SNY
+  GlaxoSmithKline: GSK
+  GSK: GSK
+  ViiV: GSK
+  Novartis: NVS
+  Sandoz: SDZNY
+  Takeda: TAK
+  Shire: TAK
+  Daiichi Sankyo: DSNKY
+  Astellas: ALPMY
+  Eisai: ESALY
+  Otsuka: OTSKY
+  Bayer: BAYRY
+  Novo Nordisk: NVO
+  Eli Lilly: LLY
+  Loxo: LLY
+  Pfizer: PFE
+  Seagen: PFE
+  Bristol-Myers Squibb: BMY
+  Celgene: BMY
+  Karuna: BMY
+  Juno Therapeutics: BMY
+  Gilead: GILD
+  Kite: GILD
+  AbbVie: ABBV
+  Allergan: ABBV
+  Pharmacyclics: ABBV
+  Amgen: AMGN
+  Horizon Therapeutics: AMGN
+  ModernaTX: MRNA
+  BioNTech: BNTX
+  Regeneron: REGN
+  Vertex: VRTX
+  Biogen: BIIB
+  Merck KGaA: MKKGY
+  EMD Serono: MKKGY
+  UCB: UCBJY
+  argenx: ARGX
+  Ipsen: IPSEY
+  CSL Behring: CSLLY
+  Grifols: GRFS
+  Teva: TEVA
+  Viatris: VTRS
+  Insulet: PODD
+  Medtronic: MDT
+  Boston Scientific: BSX
+  Edwards Lifesciences: EW
+  Abbott: ABT
+  Intuitive Surgical: ISRG
+  Stryker: SYK
+  Zimmer: ZBH
+  Baxter: BAX
+  Becton: BDX
+  BeiGene: ONC
+  BeOne: ONC
+  Hutchmed: HCM
+  Zai Lab: ZLAB
+  Legend Biotech: LEGN
