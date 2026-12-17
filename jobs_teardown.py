@@ -216,7 +216,7 @@ def pay_mid(text):
 
 TERM_RX = [
     re.compile(r"\b([A-Z][A-Za-z]+(?:[ -][A-Z][A-Za-z]+)?)\s*[®™]"),                    # Treats®
-    re.compile(r"\b([A-Z][a-zA-Z]{2,}[ -](?:\d{1,2}(?:\.\d)?|[IVX]{1,3}|X|Pro|Max|Mini|Plus|Gen ?\d))\b"),  # Omnipod 6
+    re.compile(r"\b([A-Z][a-z][a-zA-Z]+[ -](?:\d{1,2}(?:\.\d)?|[IVX]{1,3}|Pro|Max|Mini|Plus|Gen ?\d))\b(?![+,–\-/\d%]|\.\d|\s*(?:-|–|to)\s*\d)"),  # Omnipod 6
     re.compile(r"\b([A-Z][a-z]+[A-Z][A-Za-z]+(?:[ -]\d{1,2})?)\b"),                       # SmartAdjust
     re.compile(r"(?:[Pp]roject|[Cc]ode ?name|[Pp]rogram)\s+[\"“']?([A-Z][a-zA-Z]{3,})\b"),  # Project Falcon
 ]
@@ -226,7 +226,7 @@ STOP_TERMS = {
     "ChatGPT", "PyTorch", "TensorFlow", "BigQuery", "DynamoDB", "GraphQL", "NetSuite", "QuickBooks",
     "SharePoint", "HubSpot", "SalesForce", "FedEx", "McDonald", "DoorDash", "PayPal", "WordPress",
     "Covid", "COVID", "Windows 10", "Windows 11", "Section 508", "Title VII", "Title IX", "Level 3", "Level 2",
-    "Level 1", "Grade 1", "Phase 1", "Phase 2", "Phase 3", "Tier 1", "Tier 2", "Series A", "Series B", "Python 3",
+    "Level 1", "Grade 1", "Fortune 10", "Fortune 100", "Phase 1", "Phase 2", "Phase 3", "Tier 1", "Tier 2", "Series A", "Series B", "Python 3",
     "Office 365", "Microsoft 365", "Covid-19", "Form I", "Part 11", "Class II", "Class III", "Day 1", "Fortune 500",
     "Inc 5000", "Java 8", "Java 17", "Web 3", "Industry 4", "Workday", "ServiceNow", "Tableau", "CrowdStrike",
 }
