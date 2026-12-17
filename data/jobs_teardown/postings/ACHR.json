@@ -1,0 +1,955 @@
+{
+"gh6292277003": {
+"dept": "Digital Transformation Office (DTO)",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 217500.0,
+"terms": [
+"Responsibilities 1"
+],
+"themes": [
+"erp",
+"capacity"
+],
+"title": "Principal Solution Architect \u2013 Supply Chain Systems",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/6292277003"
+},
+"gh7247106003": {
+"dept": "Digital Transformation Office (DTO)",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 157500.0,
+"terms": [],
+"themes": [],
+"title": "Staff Manufacturing Systems Analyst",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7247106003"
+},
+"gh7563696003": {
+"dept": "Finance",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 229950.0,
+"terms": [],
+"themes": [],
+"title": "Principal Financial Planning & Analysis Partner",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7563696003"
+},
+"gh7593784003": {
+"dept": "Business Systems",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 127500.0,
+"terms": [],
+"themes": [],
+"title": "Configuration and Data Management Specialist",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7593784003"
+},
+"gh7615926003": {
+"dept": "Design Advanced & Production",
+"first_seen": "2026-12-17",
+"loc": "South East Hampshire, UK",
+"pay": null,
+"terms": [],
+"themes": [
+"pricing"
+],
+"title": "UX Product Designer ",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7615926003"
+},
+"gh7631484003": {
+"dept": "Digital Transformation Office (DTO)",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 147150.0,
+"terms": [
+"Bring 10"
+],
+"themes": [
+"erp"
+],
+"title": "Staff Supply Chain System Analyst",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7631484003"
+},
+"gh7656835003": {
+"dept": "People Operations",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 229950.0,
+"terms": [],
+"themes": [
+"capacity",
+"legal"
+],
+"title": "Employee Relations Director",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7656835003"
+},
+"gh7666316003": {
+"dept": "Digital Transformation Office (DTO)",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 233300.0,
+"terms": [
+"FedRAMP",
+"GitOps",
+"SOC 2"
+],
+"themes": [
+"quality"
+],
+"title": "Sr Staff Site Reliability Engineer",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7666316003"
+},
+"gh7672717003": {
+"dept": "Broadpoint",
+"first_seen": "2026-12-17",
+"loc": "Huntington Beach, California, United States",
+"pay": 128000.0,
+"terms": [],
+"themes": [],
+"title": "Tooling Design Engineer",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7672717003"
+},
+"gh7703617003": {
+"dept": "AI Products",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 305000.0,
+"terms": [],
+"themes": [],
+"title": "Principal AI Research Engineer",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7703617003"
+},
+"gh7727896003": {
+"dept": "AI Products",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 165000.0,
+"terms": [],
+"themes": [],
+"title": "Lead Engineer, Embedded",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7727896003"
+},
+"gh7740962003": {
+"dept": "Propeller",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 167500.0,
+"terms": [
+"CAMRAD II",
+"FlightLab"
+],
+"themes": [],
+"title": "Senior Blade Structures Engineer",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7740962003"
+},
+"gh7740999003": {
+"dept": "Airframe",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 279900.0,
+"terms": [],
+"themes": [],
+"title": "Director, Structures Engineering ",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7740999003"
+},
+"gh7741002003": {
+"dept": "Airframe",
+"first_seen": "2026-12-17",
+"loc": "Arlington, Texas, United States; San Jose, California, United States",
+"pay": 194400.0,
+"terms": [
+"FiberSim"
+],
+"themes": [],
+"title": "Staff Design Engineer, Airframe ",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7741002003"
+},
+"gh7741005003": {
+"dept": "Thrust Unit",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 201000.0,
+"terms": [
+"LabVIEW"
+],
+"themes": [],
+"title": "Manager, Mechanical Actuator Development ",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7741005003"
+},
+"gh7741010003": {
+"dept": "Vehicle Architecture",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 142550.0,
+"terms": [
+"Need 3"
+],
+"themes": [],
+"title": "Configuration Management - Specialist - Powertrain",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7741010003"
+},
+"gh7741011003": {
+"dept": "Structural Analysis, Loads & Dynamics",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 162000.0,
+"terms": [
+"Need 5"
+],
+"themes": [],
+"title": "Senior Flight Test Data Engineer, Loads",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7741011003"
+},
+"gh7741012003": {
+"dept": "Electrical Engineering",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 194400.0,
+"terms": [],
+"themes": [],
+"title": "Staff Power Electronics Engineer",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7741012003"
+},
+"gh7741074003": {
+"dept": "Certification ",
+"first_seen": "2026-12-17",
+"loc": "Arlington, Texas, United States",
+"pay": 223900.0,
+"terms": [],
+"themes": [],
+"title": "Principal Certification Engineer",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7741074003"
+},
+"gh7741890003": {
+"dept": "Certification ",
+"first_seen": "2026-12-17",
+"loc": "Arlington, Texas, United States",
+"pay": 67500.0,
+"terms": [
+"Management",
+"Need 5"
+],
+"themes": [],
+"title": "Certification Documentation Coordinator",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7741890003"
+},
+"gh7767448003": {
+"dept": "Business Systems",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 142550.0,
+"terms": [
+"TeamCity"
+],
+"themes": [],
+"title": "Senior Application Engineer, PLM/Teamcenter",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7767448003"
+},
+"gh7788858003": {
+"dept": "Flight Test and Operational Safety",
+"first_seen": "2026-12-17",
+"loc": "Salinas, California, United States",
+"pay": 97500.0,
+"terms": [],
+"themes": [],
+"title": "Flight Test Maintenance (A&P)",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7788858003"
+},
+"gh7789382003": {
+"dept": "Thrust Unit",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 190000.0,
+"terms": [],
+"themes": [],
+"title": "Staff Systems Engineer, Electric Propulsion",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7789382003"
+},
+"gh7789387003": {
+"dept": "Structural Analysis, Loads & Dynamics",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 233000.0,
+"terms": [
+"Parts 23"
+],
+"themes": [],
+"title": "Senior Manager, Loads & Dynamics",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7789387003"
+},
+"gh7793193003": {
+"dept": "San Jose Tech Ops EPS",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": null,
+"terms": [],
+"themes": [
+"launch"
+],
+"title": "Lead Powertrain (EPS) Manufacturing Technician",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7793193003"
+},
+"gh7798881003": {
+"dept": "AI Products",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 215000.0,
+"terms": [],
+"themes": [],
+"title": "Staff AI Research Engineer, ASR",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7798881003"
+},
+"gh7805057003": {
+"dept": "Design Advanced & Production",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": null,
+"terms": [
+"Real 0"
+],
+"themes": [
+"capacity"
+],
+"title": "Staff Product Designer",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7805057003"
+},
+"gh7805058003": {
+"dept": "AI Products",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Deployment Operations Coordinator",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7805058003"
+},
+"gh7814758003": {
+"dept": "High Voltage Power & Ground Service (Battery)",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 233000.0,
+"terms": [
+"Part-33"
+],
+"themes": [],
+"title": "Technical Lead, Turbogenerator",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7814758003"
+},
+"gh7817931003": {
+"dept": "Special Projects Group",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 201000.0,
+"terms": [
+"SolidWorks"
+],
+"themes": [],
+"title": "Staff Design Engineer, UAS Programs",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7817931003"
+},
+"gh7817933003": {
+"dept": "Special Projects Group",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 200200.0,
+"terms": [
+"Execution"
+],
+"themes": [],
+"title": "Staff Engineering Program Manager, UAS Programs",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7817933003"
+},
+"gh7817935003": {
+"dept": "Special Projects Group",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 201000.0,
+"terms": [],
+"themes": [],
+"title": "Staff Software Engineer - UAS Programs",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7817935003"
+},
+"gh7817936003": {
+"dept": "Special Projects Group",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 195200.0,
+"terms": [],
+"themes": [],
+"title": "Staff Ground Systems Engineer \u2013 UAS Programs",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7817936003"
+},
+"gh7832149003": {
+"dept": "Manufacturing Design Engineering",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 171100.0,
+"terms": [
+"Acumen",
+"AutoCAD",
+"NFPA 79",
+"RIA 15"
+],
+"themes": [
+"launch",
+"capacity"
+],
+"title": "Manager, Manufacturing Design Engineering - Electric Motor",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7832149003"
+},
+"gh7836104003": {
+"dept": "Hybrid ",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Sr. Wiring Technician",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7836104003"
+},
+"gh7836107003": {
+"dept": "Hybrid ",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 143000.0,
+"terms": [],
+"themes": [],
+"title": "Senior Flight Test Engineer",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7836107003"
+},
+"gh7860278003": {
+"dept": "Quality",
+"first_seen": "2026-12-17",
+"loc": "Salinas, California, United States",
+"pay": 135450.0,
+"terms": [],
+"themes": [
+"quality",
+"legal"
+],
+"title": "Sr. Product Quality Engineer - Flight Test",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7860278003"
+},
+"gh7860279003": {
+"dept": "Quality",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 135450.0,
+"terms": [
+"Tier-1"
+],
+"themes": [
+"quality"
+],
+"title": "Sr. Product Quality Engineer - Powertrain",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7860279003"
+},
+"gh7886847003": {
+"dept": "Hybrid ",
+"first_seen": "2026-12-17",
+"loc": "Huntington Beach, California, United States",
+"pay": null,
+"terms": [
+"Minimum 10",
+"Minimum 5",
+"SolidWorks"
+],
+"themes": [],
+"title": "Composite Technician",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7886847003"
+},
+"gh7886849003": {
+"dept": "Hybrid ",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 171000.0,
+"terms": [
+"HarnessXC"
+],
+"themes": [],
+"title": "Electrical Engineer, Wiring Design",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7886849003"
+},
+"gh7921071003": {
+"dept": "Executive",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 260000.0,
+"terms": [
+"AlphaSense",
+"PitchBook"
+],
+"themes": [],
+"title": "Corporate Development Director",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7921071003"
+},
+"gh7976316003": {
+"dept": "Hybrid ",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 190200.0,
+"terms": [
+"CadQuery",
+"NeoCASS",
+"OpenAeroStruct",
+"OpenVSP",
+"SolidWorks"
+],
+"themes": [],
+"title": "Structures Architect \u2014 Conceptual Design",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7976316003"
+},
+"gh7976319003": {
+"dept": "Hybrid ",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 205200.0,
+"terms": [
+"AeroSandbox",
+"OpenMDAO"
+],
+"themes": [],
+"title": "Vehicle Architect \u2014 Conceptual Sizing",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7976319003"
+},
+"gh7984475003": {
+"dept": "Plane Finder",
+"first_seen": "2026-12-17",
+"loc": "South East Hampshire, UK",
+"pay": null,
+"terms": [
+"Real 0"
+],
+"themes": [
+"ai"
+],
+"title": "Staff Software Engineer, Android",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7984475003"
+},
+"gh7985643003": {
+"dept": "Flight Test and Operational Safety",
+"first_seen": "2026-12-17",
+"loc": "Salinas, California, United States",
+"pay": 108350.0,
+"terms": [
+"Class 3"
+],
+"themes": [],
+"title": "Flight Test Engineer",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7985643003"
+},
+"gh7986531003": {
+"dept": "Flight Test and Operational Safety",
+"first_seen": "2026-12-17",
+"loc": "Salinas South Hanger (1585 Moffett)",
+"pay": 94150.0,
+"terms": [
+"Management",
+"Preferred 10"
+],
+"themes": [],
+"title": "Flight Test Instrumentation Technician",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7986531003"
+},
+"gh7990159003": {
+"dept": "People Operations",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 147150.0,
+"terms": [],
+"themes": [],
+"title": "Benefits Manager",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7990159003"
+},
+"gh7994526003": {
+"dept": "Flight Test and Operational Safety",
+"first_seen": "2026-12-17",
+"loc": "Remote",
+"pay": 178700.0,
+"terms": [],
+"themes": [],
+"title": "Flight Test Planning Specialist",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7994526003"
+},
+"gh7994941003": {
+"dept": "Executive",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 147150.0,
+"terms": [],
+"themes": [],
+"title": "Executive Protection Agent",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7994941003"
+},
+"gh7994942003": {
+"dept": "Executive",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 183950.0,
+"terms": [
+"Leadership"
+],
+"themes": [],
+"title": "Executive Protection Lead",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7994942003"
+},
+"gh7995012003": {
+"dept": "AI Products",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 162500.0,
+"terms": [],
+"themes": [],
+"title": "Senior Data Scientist",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7995012003"
+},
+"gh7996613003": {
+"dept": "Business Systems",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 232500.0,
+"terms": [
+"SysML",
+"TeamCity"
+],
+"themes": [],
+"title": "Senior Staff Applications Engineer",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7996613003"
+},
+"gh7996651003": {
+"dept": "Digital Transformation Office (DTO)",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 162000.0,
+"terms": [
+"AppSec",
+"GoogleSQL",
+"IDA Pro",
+"PowerShell",
+"ProofPoint",
+"Qualifications 5",
+"SecOps"
+],
+"themes": [
+"quality",
+"legal"
+],
+"title": "Senior Incident Response Engineer",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/7996651003"
+},
+"gh8009003003": {
+"dept": "AI Products",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 341500.0,
+"terms": [],
+"themes": [],
+"title": "Senior Director, AI Research",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/8009003003"
+},
+"gh8035779003": {
+"dept": "Vehicle Architecture",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 167500.0,
+"terms": [
+"Governance",
+"Systems"
+],
+"themes": [],
+"title": "Sr. Systems Engineer, Development Assurance",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/8035779003"
+},
+"gh8035780003": {
+"dept": "Airframe",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 246350.0,
+"terms": [
+"Minimum 8"
+],
+"themes": [
+"quality",
+"legal"
+],
+"title": "Principal M&P Engineer, Metallics",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/8035780003"
+},
+"gh8039343003": {
+"dept": "Legal",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 147150.0,
+"terms": [],
+"themes": [],
+"title": "Corporate Paralegal",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/8039343003"
+},
+"gh8039344003": {
+"dept": "Legal",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 147150.0,
+"terms": [],
+"themes": [
+"legal"
+],
+"title": "Litigation Paralegal",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/8039344003"
+},
+"gh8039676003": {
+"dept": "Digital Transformation Office (DTO)",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 279900.0,
+"terms": [
+"First 12",
+"Need 12"
+],
+"themes": [
+"restructuring",
+"capacity"
+],
+"title": "Director, Strategic Digital Technology",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/8039676003"
+},
+"gh8077822003": {
+"dept": "People Operations",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 169300.0,
+"terms": [
+"Modeling"
+],
+"themes": [],
+"title": "Equity Manager ",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/8077822003"
+},
+"gh8166600003": {
+"dept": "High Voltage Power & Ground Service (Battery)",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 170000.0,
+"terms": [
+"Management",
+"Responsibilities 1"
+],
+"themes": [],
+"title": "Lead Supply Chain Manager",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/8166600003"
+},
+"gh8199293003": {
+"dept": "Program Management",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 162000.0,
+"terms": [
+"Management",
+"Manager"
+],
+"themes": [],
+"title": "Engineering Program Manager, Motor Gearbox",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/8199293003"
+},
+"gh8199768003": {
+"dept": "Quality",
+"first_seen": "2026-12-17",
+"loc": "Salinas, California, United States",
+"pay": null,
+"terms": [
+"OmniScan"
+],
+"themes": [
+"launch"
+],
+"title": "NDT Inspector Lead",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/8199768003"
+},
+"gh8202960003": {
+"dept": "AI Products",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 177500.0,
+"terms": [],
+"themes": [],
+"title": "Senior AI Research Engineer",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/8202960003"
+},
+"gh8205580003": {
+"dept": "Flight Test and Operational Safety",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 144500.0,
+"terms": [
+"Engineering 3"
+],
+"themes": [],
+"title": "Flight Test Instrumentation Engineer",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/8205580003"
+},
+"gh8205581003": {
+"dept": "Air Vehicle Systems",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 194400.0,
+"terms": [
+"SolidWorks"
+],
+"themes": [],
+"title": "Mass Properties Manager",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/8205581003"
+},
+"gh8208521003": {
+"dept": "High Voltage Power & Ground Service (Battery)",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 134050.0,
+"terms": [
+"Management",
+"Managers"
+],
+"themes": [],
+"title": "Supply Chain Planner - Powertrain",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/8208521003"
+},
+"gh8208522003": {
+"dept": "High Voltage Power & Ground Service (Battery)",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": null,
+"terms": [
+"Need 4"
+],
+"themes": [
+"capacity"
+],
+"title": "Battery Test Technician - Electrical/BMS",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/8208522003"
+},
+"gh8214215003": {
+"dept": "High Voltage Power & Ground Service (Battery)",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 201000.0,
+"terms": [],
+"themes": [],
+"title": "Senior BMS Electrical Engineer",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/8214215003"
+},
+"gh8214274003": {
+"dept": "AI Products",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 230000.0,
+"terms": [
+"Leadership",
+"Management",
+"Manager",
+"PgMP"
+],
+"themes": [],
+"title": "Sr. Staff Program Manager",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/8214274003"
+},
+"gh8216753003": {
+"dept": "Cabin",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 142550.0,
+"terms": [],
+"themes": [
+"restructuring"
+],
+"title": "Senior Engineer, Interiors",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/8216753003"
+},
+"gh8216755003": {
+"dept": "Integrated Test",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": null,
+"terms": [
+"Need 3"
+],
+"themes": [],
+"title": "ITG Logistics Specialist",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/8216755003"
+},
+"gh8216756003": {
+"dept": "BMS and Battery Control",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 162000.0,
+"terms": [
+"Experience"
+],
+"themes": [],
+"title": "Sr. Battery Controls Engineer",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/8216756003"
+},
+"gh8216757003": {
+"dept": "BMS and Battery Control",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 198500.0,
+"terms": [],
+"themes": [],
+"title": "Staff Electrical Modeling & Integration Engineer",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/8216757003"
+},
+"gh8219837003": {
+"dept": "Airline Operations",
+"first_seen": "2026-12-17",
+"loc": "Hawthorne, California, United States",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Line Service Technician",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/8219837003"
+},
+"gh8223911003": {
+"dept": "EH&S",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 94150.0,
+"terms": [],
+"themes": [],
+"title": "EH&S Coordinator",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/8223911003"
+},
+"gh8233611003": {
+"dept": "Digital Transformation Office (DTO)",
+"first_seen": "2026-12-17",
+"loc": "Remote",
+"pay": 233300.0,
+"terms": [
+"FedRAMP",
+"GitOps",
+"SOC 2"
+],
+"themes": [
+"quality"
+],
+"title": "Sr Staff Site Reliability Engineer",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/8233611003"
+},
+"gh8233614003": {
+"dept": "Manufacturing Design Engineering",
+"first_seen": "2026-12-17",
+"loc": "San Jose, California, United States",
+"pay": 171100.0,
+"terms": [
+"AutoCAD",
+"NFPA 79",
+"RIA 15",
+"Tier-1"
+],
+"themes": [
+"launch",
+"capacity",
+"legal"
+],
+"title": "Staff Manufacturing Engineer - Electric Motor",
+"url": "https://job-boards.greenhouse.io/archer56/jobs/8233614003"
+}
+}

@@ -1,0 +1,4271 @@
+{
+"gh6671260": {
+"dept": "Security Engineering",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"DevSecOps",
+"Minimum 3"
+],
+"themes": [
+"quality"
+],
+"title": "Staff Site Reliability Engineer, Security- GCP",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=6671260"
+},
+"gh6899319": {
+"dept": "Engineering Quality",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Manager, Technical Writing",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=6899319"
+},
+"gh6948361": {
+"dept": "SE Field",
+"first_seen": "2026-12-17",
+"loc": "US Remote East Coast",
+"pay": 242250.0,
+"terms": [
+"OAuth 2.0",
+"OpenID",
+"PoVs",
+"PowerShell",
+"SAML 2.0",
+"WebAuthn"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Solutions Engineer, Okta ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=6948361"
+},
+"gh7013739": {
+"dept": "Sales Development",
+"first_seen": "2026-12-17",
+"loc": "New York, New York, United States",
+"pay": null,
+"terms": [
+"JetBlue",
+"Onsite 4"
+],
+"themes": [],
+"title": "Sales Development Representative, Latin America",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7013739"
+},
+"gh7233187": {
+"dept": "SW Eng - Core Identity",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 190000.0,
+"terms": [],
+"themes": [],
+"title": "Staff Software Engineer - Identity and Threat Protection",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7233187"
+},
+"gh7233212": {
+"dept": "SW Eng - Core Identity",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"GraphDB",
+"OpenID",
+"WebAuthn"
+],
+"themes": [],
+"title": "Software Backend Architect",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7233212"
+},
+"gh7247309": {
+"dept": "SW Eng - Infrastructure",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Manager, Site Reliability Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7247309"
+},
+"gh7463779": {
+"dept": "Strategic Accounts",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 385000.0,
+"terms": [],
+"themes": [],
+"title": "Strategic Account Executive, Auth0",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7463779"
+},
+"gh7471202": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"ReactJS"
+],
+"themes": [],
+"title": "Staff Full-Stack Engineer ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7471202"
+},
+"gh7529446": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer - Java Developer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7529446"
+},
+"gh7544049": {
+"dept": "Web Marketing",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, California",
+"pay": 211500.0,
+"terms": [
+"Experience 8"
+],
+"themes": [],
+"title": "Senior Growth Manager, Free Trial",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7544049"
+},
+"gh7560775": {
+"dept": "CIAM Devex",
+"first_seen": "2026-12-17",
+"loc": "Dublin, Ireland",
+"pay": null,
+"terms": [
+"NodeJS"
+],
+"themes": [],
+"title": "Staff Software Engineer, Delegated Administration (Auth0)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7560775"
+},
+"gh7575679": {
+"dept": "Tech Ops",
+"first_seen": "2026-12-17",
+"loc": "Maryland; Washington, DC",
+"pay": 218500.0,
+"terms": [
+"FedRAMP"
+],
+"themes": [],
+"title": "Staff  Site Reliability Engineer, Networking w/ active TS/SCI",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7575679"
+},
+"gh7586370": {
+"dept": "Corporate Sales",
+"first_seen": "2026-12-17",
+"loc": "Mexico",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Sr. Commercial Account Executive",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7586370"
+},
+"gh7593555": {
+"dept": "CIAM Devex",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"MongoDB",
+"NodeJS",
+"Tier-0"
+],
+"themes": [],
+"title": "Staff Engineer - Fullstack",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7593555"
+},
+"gh7599312": {
+"dept": "SW Eng - Infrastructure",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"Have 7",
+"MongoDB"
+],
+"themes": [],
+"title": "Staff Software Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7599312"
+},
+"gh7607491": {
+"dept": "BT Operations",
+"first_seen": "2026-12-17",
+"loc": "Washington D.C.",
+"pay": 255500.0,
+"terms": [
+"FedRAMP",
+"GovSlack",
+"LangChain",
+"LlamaIndex"
+],
+"themes": [
+"ai"
+],
+"title": "Principal Classified Systems Architect, Okta Federal",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7607491"
+},
+"gh7617976": {
+"dept": "Tech Ops",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, Washington; Chicago, Illinois; New York, New York; San Francisco, California; Washington, DC",
+"pay": 190000.0,
+"terms": [
+"InnoDB",
+"PgBouncer",
+"Qualifications 4"
+],
+"themes": [],
+"title": "Senior Database Reliability Engineer (DBRE)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7617976"
+},
+"gh7626222": {
+"dept": "CAO Org",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"Coordination"
+],
+"themes": [
+"erp",
+"ai"
+],
+"title": "AP & Expenses Projects Analyst",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7626222"
+},
+"gh7660357": {
+"dept": "Enterprise Sales",
+"first_seen": "2026-12-17",
+"loc": "Massachusetts Remote; New York, New York, United States; Washington, District of Columbia, United States",
+"pay": 700000.0,
+"terms": [],
+"themes": [],
+"title": "Vice President of Enterprise Sales, East",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7660357"
+},
+"gh7696955": {
+"dept": "SW Eng - Core Identity",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"FastPass",
+"WebAuthn"
+],
+"themes": [],
+"title": "Principal Software Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7696955"
+},
+"gh7741663": {
+"dept": "BT Engineering Services",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"CloudFormation",
+"DevEx"
+],
+"themes": [
+"ai"
+],
+"title": "Principal Software Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7741663"
+},
+"gh7744555": {
+"dept": "Engineering Quality",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"CircleCI",
+"ResponsibilitiesTest",
+"SumoLogic",
+"TestNG"
+],
+"themes": [],
+"title": " Senior Software Engineer in Test",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7744555"
+},
+"gh7765038": {
+"dept": "SW Eng - Infrastructure",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"MongoDB",
+"Qualifications 4"
+],
+"themes": [],
+"title": "Senior Software Engineer \u2013 Tooling & Platform (Terraform)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7765038"
+},
+"gh7781674": {
+"dept": "SW Eng - Infrastructure",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"ReST"
+],
+"themes": [],
+"title": "Principal Software Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7781674"
+},
+"gh7821050": {
+"dept": "SE Field CTO",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"PeopleSoft",
+"PingAccess",
+"PowerShell"
+],
+"themes": [],
+"title": "Senior Identity Specialist -OnPremises",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7821050"
+},
+"gh7821640": {
+"dept": "Brand & Creative",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA, United States; Chicago, Illinois, United States",
+"pay": 169950.0,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Brand Art Director",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7821640"
+},
+"gh7831189": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"OAuth 2.0",
+"SignalFX"
+],
+"themes": [],
+"title": "Staff Software Engineer, Identity Administration (Full Stack)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7831189"
+},
+"gh7834352": {
+"dept": "Corporate Communication",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, Washington; San Francisco, California",
+"pay": 266000.0,
+"terms": [
+"TechCrunch"
+],
+"themes": [
+"ai"
+],
+"title": "Director, Product Communications",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7834352"
+},
+"gh7849955": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Principal Software Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7849955"
+},
+"gh7860180": {
+"dept": "Business Operations",
+"first_seen": "2026-12-17",
+"loc": "Sydney, Australia",
+"pay": null,
+"terms": [
+"Impact 1"
+],
+"themes": [
+"ai"
+],
+"title": "Sales Strategy & Operations Manager, ANZ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7860180"
+},
+"gh7882676": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"GraphDB",
+"OpenID"
+],
+"themes": [],
+"title": "Software Architect, Java Backend",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7882676"
+},
+"gh7905576": {
+"dept": "Product Management",
+"first_seen": "2026-12-17",
+"loc": "Toronto, Ontario, Canada",
+"pay": 173100.0,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Senior Product Manager, Auth0 AI and Identity Products (Auth0)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7905576"
+},
+"gh7936541": {
+"dept": "Sales Development",
+"first_seen": "2026-12-17",
+"loc": "Sydney, Australia",
+"pay": null,
+"terms": [
+"SalesLoft"
+],
+"themes": [],
+"title": "Sales Development Representative - Join Our Talent Community",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7936541"
+},
+"gh7960157": {
+"dept": "Employee and Manager Experience",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"Qualifications 4"
+],
+"themes": [
+"restructuring"
+],
+"title": "People Operations Specialist",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7960157"
+},
+"gh7963271": {
+"dept": "Tech Ops",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"Experience 3"
+],
+"themes": [],
+"title": "Senior Site Reliability Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7963271"
+},
+"gh7988286": {
+"dept": "Strategic Accounts",
+"first_seen": "2026-12-17",
+"loc": "London, United Kingdom",
+"pay": null,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Strategic Account Executive UK/I",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7988286"
+},
+"gh7992071": {
+"dept": "Enterprise Sales",
+"first_seen": "2026-12-17",
+"loc": "Tokyo, Japan",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "AE, Okta & Auth0",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7992071"
+},
+"gh8007078": {
+"dept": "SW Eng - Core Identity",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"Requirements 7"
+],
+"themes": [],
+"title": "Principal Software Engineer - macOS",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8007078"
+},
+"gh8007091": {
+"dept": "SW Eng - Core Identity",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"Requirements 7"
+],
+"themes": [],
+"title": "Staff Software Engineer - Windows",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8007091"
+},
+"gh8022189": {
+"dept": "Enterprise Sales",
+"first_seen": "2026-12-17",
+"loc": "Tennessee",
+"pay": 309000.0,
+"terms": [],
+"themes": [],
+"title": "Enterprise Account Executive",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8022189"
+},
+"gh8022950": {
+"dept": "SW Eng - Infrastructure",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"Have 7",
+"MongoDB"
+],
+"themes": [],
+"title": "Staff Software Engineer - Infra & Database",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8022950"
+},
+"gh8022979": {
+"dept": "Product Design & UXR",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Product Designer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8022979"
+},
+"gh8036390": {
+"dept": "CIAM Customer Support",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"CircleCI"
+],
+"themes": [],
+"title": "Documentation Tools Manager",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8036390"
+},
+"gh8039085": {
+"dept": "Developer Relations",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"CircleCI",
+"DocTool",
+"OpenAPI",
+"VuePress"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8039085"
+},
+"gh8039368": {
+"dept": "FP&A",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, California",
+"pay": 170000.0,
+"terms": [],
+"themes": [],
+"title": "Finance Manager, Workplace, Customer Zero, and COO Consolidations ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8039368"
+},
+"gh8051063": {
+"dept": "SE Field",
+"first_seen": "2026-12-17",
+"loc": "Massachusetts Remote",
+"pay": 224000.0,
+"terms": [
+"Typically 25"
+],
+"themes": [],
+"title": "Solutions Engineer, Okta(Enterprise)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8051063"
+},
+"gh8054427": {
+"dept": "Strategic Accounts",
+"first_seen": "2026-12-17",
+"loc": "Texas",
+"pay": 380000.0,
+"terms": [],
+"themes": [],
+"title": "Strategic Account Executive ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8054427"
+},
+"gh8056218": {
+"dept": "Professional Services",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"Qualifications 10"
+],
+"themes": [],
+"title": "Principal Architect, Professional Services R&D",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8056218"
+},
+"gh8059294": {
+"dept": "Enterprise Sales",
+"first_seen": "2026-12-17",
+"loc": "London, United Kingdom",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Public Sector Enterprise Account Executive, Auth0",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8059294"
+},
+"gh8069707": {
+"dept": "Engineering Quality",
+"first_seen": "2026-12-17",
+"loc": "Maryland; Washington, DC",
+"pay": 166000.0,
+"terms": [
+"Polygraph 4"
+],
+"themes": [],
+"title": "Senior Software Engineer in Test, Federal Classified",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8069707"
+},
+"gh8071442": {
+"dept": "SW Eng - Infrastructure",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 199500.0,
+"terms": [],
+"themes": [],
+"title": "Staff Site Reliability Engineer - IDaaS",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8071442"
+},
+"gh8071448": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 142500.0,
+"terms": [
+"WebDriver"
+],
+"themes": [],
+"title": "Senior Software Engineer in Test, UI Platform",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8071448"
+},
+"gh8071508": {
+"dept": "SW Eng - Core Identity",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Principal Software Engineer ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8071508"
+},
+"gh8072515": {
+"dept": "Product Management",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, Washington; Chicago, Illinois; New York, New York; Toronto, Ontario, Canada; Washington, DC",
+"pay": 200500.0,
+"terms": [
+"Tier 0",
+"WebAuthn"
+],
+"themes": [],
+"title": "Senior Product Manager - Auth0",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8072515"
+},
+"gh8073062": {
+"dept": "BT Engineering Services",
+"first_seen": "2026-12-17",
+"loc": "Washington, DC",
+"pay": 206500.0,
+"terms": [
+"CloudWatch",
+"FedRAMP"
+],
+"themes": [
+"quality"
+],
+"title": "Staff TDI Site Reliability Engineer, Okta Federal",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8073062"
+},
+"gh8073066": {
+"dept": "BT Engineering Services",
+"first_seen": "2026-12-17",
+"loc": "Washington, DC",
+"pay": 206500.0,
+"terms": [
+"CloudWatch"
+],
+"themes": [
+"quality"
+],
+"title": "Staff TDI Site Reliability Engineer, Okta Federal",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8073066"
+},
+"gh8074824": {
+"dept": "BT People Legal and Finance Technology",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "People Technology Delivery Lead",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8074824"
+},
+"gh8079016": {
+"dept": "Tax & Treasury",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"Big 4",
+"OneSource"
+],
+"themes": [
+"expansion"
+],
+"title": "Tax Senior Analyst, Foreign Compliance and Reporting",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8079016"
+},
+"gh8081016": {
+"dept": "SW Eng - Infrastructure",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"MongoDB",
+"Qualifications 7"
+],
+"themes": [],
+"title": "Staff Software Engineer ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8081016"
+},
+"gh8081732": {
+"dept": "SW Eng - Infrastructure",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 282000.0,
+"terms": [
+"MongoDB"
+],
+"themes": [],
+"title": "Principal Software Engineer, Cloud Tooling and Pipeline ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8081732"
+},
+"gh8087739": {
+"dept": "Sec - Product Security",
+"first_seen": "2026-12-17",
+"loc": "Dublin",
+"pay": null,
+"terms": [
+"Bring 6"
+],
+"themes": [
+"quality",
+"legal"
+],
+"title": "Staff Product Security Engineer, PSIRT",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8087739"
+},
+"gh8088417": {
+"dept": "Legal",
+"first_seen": "2026-12-17",
+"loc": "Washington D.C.",
+"pay": 214000.0,
+"terms": [
+"FedRAMP",
+"GovRAMP"
+],
+"themes": [],
+"title": "Corporate Counsel, U.S. Federal,\u00a0 Defense and National Security Compliance",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8088417"
+},
+"gh8090536": {
+"dept": "Digital Media",
+"first_seen": "2026-12-17",
+"loc": "Dublin, Ireland",
+"pay": null,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "EMEA Digital Media Manager ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8090536"
+},
+"gh8094082": {
+"dept": "SE Field",
+"first_seen": "2026-12-17",
+"loc": "Dublin",
+"pay": null,
+"terms": [
+"Top 5"
+],
+"themes": [],
+"title": "Senior Manager, Solutions Engineering, Okta",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8094082"
+},
+"gh8097489": {
+"dept": "SW Eng - Infrastructure",
+"first_seen": "2026-12-17",
+"loc": "Maryland; Washington, DC",
+"pay": 218500.0,
+"terms": [
+"ArgoCD",
+"FedRAMP",
+"GitOps",
+"OpenSearch"
+],
+"themes": [],
+"title": "Staff Site Reliability Engineer, Federal (TS/SCI)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8097489"
+},
+"gh8099186": {
+"dept": "Digital Media",
+"first_seen": "2026-12-17",
+"loc": "Toronto, Ontario, Canada",
+"pay": 135650.0,
+"terms": [
+"Management"
+],
+"themes": [],
+"title": "Global Paid Search Marketing Manager",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8099186"
+},
+"gh8102369": {
+"dept": "SW Eng - Infrastructure",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"Ansible 8",
+"CircleCI",
+"CloudFormation",
+"CloudWatch"
+],
+"themes": [],
+"title": "Staff SRE for K8s Platform Team (AWS, Kubernetes, Platform Creation, Helm, Karpenter, Istio)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8102369"
+},
+"gh8107083": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, California",
+"pay": 249100.0,
+"terms": [
+"Abilities 8"
+],
+"themes": [],
+"title": "Engineering Manager, Okta Identity Governance",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8107083"
+},
+"gh8110864": {
+"dept": "BT Engineering Services",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"WiFi"
+],
+"themes": [],
+"title": "Staff Network Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8110864"
+},
+"gh8112913": {
+"dept": "SW Eng - Infrastructure",
+"first_seen": "2026-12-17",
+"loc": "Toronto, Ontario, Canada",
+"pay": 161500.0,
+"terms": [
+"Have 5",
+"MongoDB"
+],
+"themes": [],
+"title": "Senior Software Engineer, Datastores (Auth0)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8112913"
+},
+"gh8113501": {
+"dept": "CIAM Devex",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"CircleCI",
+"Have 5",
+"Tier 0"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer, Customer Dev Tools (Auth0)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8113501"
+},
+"gh8127234": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"OpenSearch"
+],
+"themes": [
+"ai"
+],
+"title": "Principal Software Engineer - PAM",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8127234"
+},
+"gh8130056": {
+"dept": "BT Go To Market Technology",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"CircleCI",
+"DevSecOps",
+"GitGuardian",
+"HashiCorp",
+"InfoSec",
+"ModSecurity",
+"OAuth 2.0",
+"SonarQube"
+],
+"themes": [],
+"title": "Staff DevSecOps Engineer, Enterprise Technology",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8130056"
+},
+"gh8139694": {
+"dept": "CIAM Devex",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 166250.0,
+"terms": [
+"MongoDB"
+],
+"themes": [],
+"title": "Senior Software Engineer, Actions  (Auth0)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8139694"
+},
+"gh8139707": {
+"dept": "Cloudmaker",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA, United States; Chicago, Illinois, United States; New York, New York, United States; San Francisco, CA, United States; Washington, District of Columbia, United States",
+"pay": 207000.0,
+"terms": [],
+"themes": [],
+"title": "ISV Success Manager",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8139707"
+},
+"gh8143141": {
+"dept": "Engineering Quality",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 142500.0,
+"terms": [
+"SpyCloud",
+"TestCafe"
+],
+"themes": [],
+"title": "Senior Software Engineer in Test",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8143141"
+},
+"gh8147075": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"ArgoCD",
+"OAuth 2.0",
+"SignalFX"
+],
+"themes": [],
+"title": "Staff Software Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8147075"
+},
+"gh8154916": {
+"dept": "BT People Legal and Finance Technology",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"SageMaker",
+"SuiteCloud",
+"SuiteFlow",
+"SuiteScript",
+"SuiteScripts",
+"SuiteTalk"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer (NetSuite Developer)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8154916"
+},
+"gh8155421": {
+"dept": "Cloudmaker",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA, United States; Chicago, Illinois, United States; New York, New York, United States; San Francisco, CA, United States; Washington, District of Columbia, United States",
+"pay": 192000.0,
+"terms": [
+"Manager"
+],
+"themes": [],
+"title": "Program Manager, ISV Ecosystem",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8155421"
+},
+"gh8156825": {
+"dept": "Sec - Product Security",
+"first_seen": "2026-12-17",
+"loc": "Toronto, Ontario, Canada",
+"pay": 171000.0,
+"terms": [
+"Top 10",
+"Top 25"
+],
+"themes": [
+"quality",
+"ai"
+],
+"title": "Staff Product Security Engineer, Reviews",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8156825"
+},
+"gh8161278": {
+"dept": "SW Eng - Infrastructure",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"ReST"
+],
+"themes": [],
+"title": "Staff Software Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8161278"
+},
+"gh8162877": {
+"dept": "Product Marketing",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, Washington; Chicago, Illinois; San Francisco, California; Toronto, Ontario, Canada",
+"pay": 195500.0,
+"terms": [
+"FastPass",
+"Qualifications 8"
+],
+"themes": [],
+"title": "Staff Product Marketing Manager, Okta Device Access",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8162877"
+},
+"gh8164066": {
+"dept": "Product Management",
+"first_seen": "2026-12-17",
+"loc": "Tel Aviv 1",
+"pay": null,
+"terms": [
+"Critical 0",
+"Qualifications 10"
+],
+"themes": [
+"erp",
+"pricing"
+],
+"title": "Staff Product Manager, Product Platform",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8164066"
+},
+"gh8168822": {
+"dept": "SE Leadership & Shared Services",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Solutions Engineer, Okta",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8168822"
+},
+"gh8175690": {
+"dept": "Product Management",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, Washington; Chicago, Illinois; New York, New York; Washington, DC",
+"pay": 348850.0,
+"terms": [
+"Leverage 12"
+],
+"themes": [
+"pricing"
+],
+"title": "Vice President, Vertical Strategy & Commercialization",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8175690"
+},
+"gh8176095": {
+"dept": "Regional Alliances & GSI",
+"first_seen": "2026-12-17",
+"loc": "Dublin",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Director Channel and Alliances - Emerging Markets",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8176095"
+},
+"gh8176587": {
+"dept": "SE Field",
+"first_seen": "2026-12-17",
+"loc": "Germany",
+"pay": null,
+"terms": [
+"Salvatorplatz 3",
+"Top 5"
+],
+"themes": [],
+"title": "Director, Solutions Engineering, EMEA CEE",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8176587"
+},
+"gh8178030": {
+"dept": "Enterprise Sales",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, California",
+"pay": 342000.0,
+"terms": [],
+"themes": [],
+"title": "Regional Sales Manager, Enterprise ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8178030"
+},
+"gh8184826": {
+"dept": "BT Engineering Services",
+"first_seen": "2026-12-17",
+"loc": "Dublin, Ireland",
+"pay": null,
+"terms": [
+"ArgoCD",
+"GitOps"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Site Reliability Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8184826"
+},
+"gh8185311": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"JetBlue",
+"Over 7"
+],
+"themes": [
+"collections"
+],
+"title": "Senior Fullstack Engineer (Java + React.js)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8185311"
+},
+"gh8186804": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Toronto, Ontario, Canada",
+"pay": 161500.0,
+"terms": [
+"Have 3"
+],
+"themes": [],
+"title": "Senior Software Engineer, Fullstack",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8186804"
+},
+"gh8196226": {
+"dept": "Recruiting",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, California",
+"pay": 313500.0,
+"terms": [],
+"themes": [
+"capacity"
+],
+"title": "Senior Director, GTM Recruiting",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8196226"
+},
+"gh8203481": {
+"dept": "BT Engineering Services",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"CloudFormation",
+"DevEx"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer - Fullstack",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8203481"
+},
+"gh8203628": {
+"dept": "Spera Eng",
+"first_seen": "2026-12-17",
+"loc": "Tel Aviv 1",
+"pay": null,
+"terms": [
+"Role 5"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8203628"
+},
+"gh8208369": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Toronto, Ontario, Canada",
+"pay": 194500.0,
+"terms": [
+"ReactJS"
+],
+"themes": [
+"ai"
+],
+"title": "Staff Frontend Engineer, SecureAI ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8208369"
+},
+"gh8209123": {
+"dept": "Digital Media",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, Washington; Chicago, Illinois; San Francisco, California; Toronto, Ontario, Canada",
+"pay": 319000.0,
+"terms": [],
+"themes": [],
+"title": "Senior Director of Paid Media",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8209123"
+},
+"gh8210784": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Maryland Remote",
+"pay": 180500.0,
+"terms": [
+"CircleCI",
+"FedRAMP",
+"SOC 2",
+"SailPoint"
+],
+"themes": [],
+"title": "Staff Software Engineer (TS/SCI)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8210784"
+},
+"gh8210915": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Washington D.C.",
+"pay": 180500.0,
+"terms": [
+"FedRAMP",
+"OpenTelemetry",
+"RabbitMQ"
+],
+"themes": [
+"restructuring",
+"quality"
+],
+"title": "Senior Software Engineer (TS/SCI)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8210915"
+},
+"gh8212358": {
+"dept": "SW Eng - Infrastructure",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, California",
+"pay": 195800.0,
+"terms": [],
+"themes": [],
+"title": "Senior Software Engineer - Core Infrastructure",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8212358"
+},
+"gh8213700": {
+"dept": "BT People Legal and Finance Technology",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, Washington; Chicago, Illinois; New York, New York; Washington, DC",
+"pay": 156750.0,
+"terms": [
+"GenAI"
+],
+"themes": [
+"ai"
+],
+"title": "Staff Product Analyst, Finance Technologies (Source to Pay)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8213700"
+},
+"gh8213755": {
+"dept": "Product Management",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, Washington; Chicago, Illinois; New York, New York; San Francisco, California; Seattle, Washington; Washington, DC",
+"pay": 224500.0,
+"terms": [
+"SailPoint"
+],
+"themes": [],
+"title": "Senior Product Manager - Okta Identity Governance",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8213755"
+},
+"gh8220226": {
+"dept": "Workplace Security Operations",
+"first_seen": "2026-12-17",
+"loc": "Dublin, Ireland",
+"pay": null,
+"terms": [
+"GradIOSH",
+"Responsibilities 1"
+],
+"themes": [
+"quality",
+"legal"
+],
+"title": "Health & Safety Program Manager",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8220226"
+},
+"gh8220791": {
+"dept": "Partner Marketing",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 319300.0,
+"terms": [],
+"themes": [],
+"title": "Senior Director, Global Partner Marketing",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8220791"
+},
+"gh8222505": {
+"dept": "Deal Strategy, Ops & Subs Compliance",
+"first_seen": "2026-12-17",
+"loc": "Singapore",
+"pay": null,
+"terms": [
+"Top 5"
+],
+"themes": [
+"pricing"
+],
+"title": "Head of APJ Deal Desk",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8222505"
+},
+"gh8223817": {
+"dept": "BT Go To Market Technology",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"LangChain",
+"LangGraph",
+"Role 5"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer Salesforce",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8223817"
+},
+"gh8229326": {
+"dept": "Product Design & UXR",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 166500.0,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Staff UX Researcher",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8229326"
+},
+"gh8229910": {
+"dept": "SW Eng - Core Identity",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"WebAuth"
+],
+"themes": [],
+"title": "Principal UI Software Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8229910"
+},
+"gh8230852": {
+"dept": "BT Go To Market Technology",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Application Development Analyst",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8230852"
+},
+"gh8232605": {
+"dept": "Product Design & UXR",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Staff UX Designer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8232605"
+},
+"gh8236496": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"JetBlue",
+"OpenID",
+"Over 7"
+],
+"themes": [],
+"title": "Staff Software Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8236496"
+},
+"gh8236508": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"FedRAMP"
+],
+"themes": [
+"quality",
+"ai"
+],
+"title": "Staff Software Engineer - Full Stack",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8236508"
+},
+"gh8236530": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"Abilities 6",
+"OAuth 2.0",
+"OpenID",
+"RabbitMQ"
+],
+"themes": [],
+"title": "Staff Software Engineer, Lifecycle Management",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8236530"
+},
+"gh8236758": {
+"dept": "SE Field",
+"first_seen": "2026-12-17",
+"loc": "Warsaw, Poland",
+"pay": null,
+"terms": [
+"PowerShell"
+],
+"themes": [],
+"title": "Senior Solutions Engineer, Okta",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8236758"
+},
+"gh8237524": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 249100.0,
+"terms": [
+"CircleCI",
+"Role 10",
+"SailPoint"
+],
+"themes": [
+"expansion",
+"ai"
+],
+"title": "Engineering Manager, Governance Intelligence",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8237524"
+},
+"gh8237676": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 166250.0,
+"terms": [
+"OAuth 2.0",
+"OpenID"
+],
+"themes": [],
+"title": "Senior Software Engineer - Client SDK Team",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8237676"
+},
+"gh8237681": {
+"dept": "SW Eng - Core Identity",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, California",
+"pay": 230500.0,
+"terms": [
+"Requirements 7"
+],
+"themes": [],
+"title": "Staff Software Engineer, MacOS",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8237681"
+},
+"gh8237695": {
+"dept": "SW - Engineering Services",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 166250.0,
+"terms": [
+"ChatOps",
+"FedRAMP",
+"OpenTelemetry",
+"SOC 2"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer, Developer Experience (CI/CD & Release Engineering)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8237695"
+},
+"gh8237969": {
+"dept": "Enterprise Sales",
+"first_seen": "2026-12-17",
+"loc": "Florida; Georgia; North Carolina; Tennessee",
+"pay": 427500.0,
+"terms": [],
+"themes": [],
+"title": "Area Sales Director, Enterprise (Auth0)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8237969"
+},
+"gh8239244": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"FedRAMP",
+"WireMock"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Fullstack Engineer (Java Heavy + Front End)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8239244"
+},
+"gh8240685": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 142500.0,
+"terms": [
+"CircleCI",
+"FedRAMP",
+"Role 5",
+"SOC 2",
+"SailPoint"
+],
+"themes": [],
+"title": "Senior Software Engineer in Test",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8240685"
+},
+"gh8242227": {
+"dept": "BT Go To Market Technology",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"CloudFormation",
+"FullStack",
+"LangChain",
+"LangGraph",
+"LangSmith"
+],
+"themes": [
+"ai"
+],
+"title": " Staff FullStack Engineer ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242227"
+},
+"gh8242296": {
+"dept": "SW Eng - Core Identity",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Manager, Engineering - Identity Threat Protection",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242296"
+},
+"gh8242386": {
+"dept": "Security Engineering",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"Top 10"
+],
+"themes": [
+"ai"
+],
+"title": "Staff Software Engineer - Advanced Threat Protection",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242386"
+},
+"gh8242443": {
+"dept": "Security Engineering",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"Top 10"
+],
+"themes": [
+"legal",
+"ai"
+],
+"title": "Senior Software Engineer - Advanced Threat Protection",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242443"
+},
+"gh8242975": {
+"dept": "SW Eng - Infrastructure",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"ArgoCD",
+"GitOps",
+"OpenSearch"
+],
+"themes": [],
+"title": "Staff Site Reliability Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242975"
+},
+"gh8242984": {
+"dept": "Tech Ops",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"GitOps",
+"OpenSearch"
+],
+"themes": [],
+"title": "Senior Site Reliability Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242984"
+},
+"gh8243128": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 202150.0,
+"terms": [
+"Abilities 5"
+],
+"themes": [],
+"title": "Senior Software Engineer, OIG",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8243128"
+},
+"gh8243981": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, Washington",
+"pay": 196000.0,
+"terms": [
+"Abilities 5"
+],
+"themes": [],
+"title": "Senior Software Engineer, OIG",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8243981"
+},
+"gh8243989": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, Washington",
+"pay": 230500.0,
+"terms": [
+"Abilities 8"
+],
+"themes": [],
+"title": "Staff Software Engineer, OIG",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8243989"
+},
+"gh8243997": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 239600.0,
+"terms": [
+"Abilities 8"
+],
+"themes": [],
+"title": "Staff Software Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8243997"
+},
+"gh8245298": {
+"dept": "Partner Success",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"Manager"
+],
+"themes": [],
+"title": "Partner Program Manager, APJ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8245298"
+},
+"gh8248427": {
+"dept": "Product Management",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, Washington; Chicago, Illinois; New York, New York; San Francisco, California; Washington, DC",
+"pay": 260000.0,
+"terms": [
+"SailPoint"
+],
+"themes": [],
+"title": "Staff Product Manager - Okta Identity Governance",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8248427"
+},
+"gh8248830": {
+"dept": "Enterprise Sales",
+"first_seen": "2026-12-17",
+"loc": "New Delhi, India",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Enterprise Account Executive, Delhi",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8248830"
+},
+"gh8250518": {
+"dept": "Developer Relations",
+"first_seen": "2026-12-17",
+"loc": "Canada",
+"pay": null,
+"terms": [
+"GenAI"
+],
+"themes": [
+"ai"
+],
+"title": "Technical Writer ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8250518"
+},
+"gh8255907": {
+"dept": "SW Eng - Infrastructure",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"ArgoCD",
+"CloudFormation",
+"GitOps",
+"HashiCorp",
+"OpenTelemetry"
+],
+"themes": [],
+"title": "Senior Site Reliability Engineer - Kubernetes & AWS",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8255907"
+},
+"gh8258366": {
+"dept": "SE Field",
+"first_seen": "2026-12-17",
+"loc": "London, United Kingdom",
+"pay": null,
+"terms": [
+"PreSales"
+],
+"themes": [],
+"title": "Senior Solutions Engineer, UK&I",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8258366"
+},
+"gh8258402": {
+"dept": "Product Acceleration Team",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 167300.0,
+"terms": [
+"CompTIA",
+"OpenID",
+"PowerShell",
+"SAML 2.0"
+],
+"themes": [],
+"title": "Product Acceleration Specialist",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8258402"
+},
+"gh8260950": {
+"dept": "BT Engineering Services",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"ArgoCD",
+"GitOps"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Site Reliability Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8260950"
+},
+"gh8260972": {
+"dept": "BT Workplace Technology",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"Analytics",
+"Governance",
+"KPIs",
+"Leadership",
+"Manager"
+],
+"themes": [],
+"title": "Senior Program Manager",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8260972"
+},
+"gh8262963": {
+"dept": "SW Eng - Core Identity",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 190000.0,
+"terms": [
+"FastPass",
+"ReactJS",
+"WebAuthn"
+],
+"themes": [],
+"title": "Staff Software Engineer - Core Identity ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8262963"
+},
+"gh8264443": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Toronto, Ontario, Canada",
+"pay": 161500.0,
+"terms": [
+"Abilities 5"
+],
+"themes": [],
+"title": "Senior Software Engineer, OIG",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8264443"
+},
+"gh8266577": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"ElasticSearch"
+],
+"themes": [
+"capacity"
+],
+"title": "Staff Software Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8266577"
+},
+"gh8267278": {
+"dept": "Total Rewards",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Digital Solutions Manager (Recruiting Tech & Learning Platforms) ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8267278"
+},
+"gh8267556": {
+"dept": "Security Engineering",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, Washington",
+"pay": 230500.0,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Staff Software Engineer, Security",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8267556"
+},
+"gh8268917": {
+"dept": "Tech Ops",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 195800.0,
+"terms": [
+"ArgoCD",
+"FedRAMP",
+"GitOps",
+"OpenSearch"
+],
+"themes": [],
+"title": "Senior Site Reliability Engineer  - EPG",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8268917"
+},
+"gh8269057": {
+"dept": "Enterprise Sales",
+"first_seen": "2026-12-17",
+"loc": "Tokyo, Japan",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Enterprise Account Executive, Auth0",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8269057"
+},
+"gh8281941": {
+"dept": "Digital Workers",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 239500.0,
+"terms": [
+"AgentCore",
+"ClickHouse",
+"FastAPI",
+"LangChain",
+"LangGraph",
+"McKinnon"
+],
+"themes": [
+"ai"
+],
+"title": "Staff Software Engineer, Applied AI",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8281941"
+},
+"gh8284216": {
+"dept": "Okta for Good",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, Washington; Chicago, Illinois; New York, New York; Washington, DC",
+"pay": 166700.0,
+"terms": [],
+"themes": [],
+"title": "Nonprofit GTM Strategy Manager",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8284216"
+},
+"gh8287639": {
+"dept": "HQ Engineering",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 344000.0,
+"terms": [
+"FinOps"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Director, R&D Planning & Operations",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8287639"
+},
+"gh8287671": {
+"dept": "Engineering Quality",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 142500.0,
+"terms": [
+"BiometricPrompt",
+"BrowserStack",
+"CircleCI",
+"Required 5",
+"StrongBox"
+],
+"themes": [],
+"title": "Senior Software Engineer in Test, Android",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8287671"
+},
+"gh8287809": {
+"dept": "Corporate Sales",
+"first_seen": "2026-12-17",
+"loc": "Sydney, New South Wales, Australia",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Commercial Account Executive",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8287809"
+},
+"gh8287817": {
+"dept": "Enterprise Sales",
+"first_seen": "2026-12-17",
+"loc": "Sydney, Australia",
+"pay": null,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Strategic Account Executive ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8287817"
+},
+"gh8288022": {
+"dept": "Enterprise Sales",
+"first_seen": "2026-12-17",
+"loc": "Sydney, Australia",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Strategic Account Executive, Auth0 ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8288022"
+},
+"gh8288476": {
+"dept": "Key Accounts Program (KAP)",
+"first_seen": "2026-12-17",
+"loc": "Tokyo, Japan",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Key Account Director, JP",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8288476"
+},
+"gh8288478": {
+"dept": "Key Accounts Program (KAP)",
+"first_seen": "2026-12-17",
+"loc": "Tokyo",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Key Account Director, Japan",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8288478"
+},
+"gh8289582": {
+"dept": "Strategic Accounts",
+"first_seen": "2026-12-17",
+"loc": "Chicago, Illinois, United States",
+"pay": 380000.0,
+"terms": [],
+"themes": [],
+"title": "Strategic Account Executive ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289582"
+},
+"gh8289589": {
+"dept": "Strategic Accounts",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, California",
+"pay": 380000.0,
+"terms": [],
+"themes": [],
+"title": "Strategic Account Executive",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289589"
+},
+"gh8289602": {
+"dept": "Strategic Accounts",
+"first_seen": "2026-12-17",
+"loc": "New York, New York, United States",
+"pay": 380000.0,
+"terms": [],
+"themes": [],
+"title": "Strategic Account Executive",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289602"
+},
+"gh8289604": {
+"dept": "Strategic Accounts",
+"first_seen": "2026-12-17",
+"loc": "Minnesota Remote",
+"pay": 380000.0,
+"terms": [],
+"themes": [],
+"title": "Strategic Account Executive",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289604"
+},
+"gh8289804": {
+"dept": "Public Sector",
+"first_seen": "2026-12-17",
+"loc": "Washington, DC",
+"pay": 342000.0,
+"terms": [
+"FedRAMP"
+],
+"themes": [],
+"title": "Federal Sales Manager, Intelligence Community ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289804"
+},
+"gh8289819": {
+"dept": "Public Sector",
+"first_seen": "2026-12-17",
+"loc": "Washington, DC",
+"pay": 309000.0,
+"terms": [],
+"themes": [],
+"title": "Federal Account Executive, FSI",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289819"
+},
+"gh8289887": {
+"dept": "Strategic Accounts",
+"first_seen": "2026-12-17",
+"loc": "Connecticut Remote; New Jersey Remote; New York, New York, United States; Pennsylvania Remote",
+"pay": 366000.0,
+"terms": [],
+"themes": [],
+"title": "Strategic Account Executive, Auth0",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289887"
+},
+"gh8289910": {
+"dept": "Strategic Accounts",
+"first_seen": "2026-12-17",
+"loc": "Texas",
+"pay": 366000.0,
+"terms": [],
+"themes": [],
+"title": "Strategic Account Executive, Auth0",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289910"
+},
+"gh8292718": {
+"dept": "Key Accounts Program (KAP)",
+"first_seen": "2026-12-17",
+"loc": "Michigan Remote",
+"pay": 445000.0,
+"terms": [],
+"themes": [],
+"title": "Key Accounts Director ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8292718"
+},
+"gh8293675": {
+"dept": "HQ Engineering",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA, United States",
+"pay": 306500.0,
+"terms": [
+"FinOps"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Director, R&D Planning & Operations",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8293675"
+},
+"gh8300291": {
+"dept": "Business Operations",
+"first_seen": "2026-12-17",
+"loc": "Dublin, Ireland",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Partner Strategy & Operations Manager - EMEA",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8300291"
+},
+"gh8300397": {
+"dept": "CAO Org",
+"first_seen": "2026-12-17",
+"loc": "Dublin, Ireland",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Sustainability Data, Reporting & Automation Sr Data Analyst",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8300397"
+},
+"gh8301847": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 142500.0,
+"terms": [
+"BigTable",
+"SpyCloud",
+"TestCafe"
+],
+"themes": [],
+"title": "Senior Software Engineer in Test",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8301847"
+},
+"gh8302473": {
+"dept": "Sales Development",
+"first_seen": "2026-12-17",
+"loc": "Tokyo, Japan",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Sales Development Representative",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8302473"
+},
+"gh8303054": {
+"dept": "Employee and Manager Experience",
+"first_seen": "2026-12-17",
+"loc": "Dublin, Ireland",
+"pay": null,
+"terms": [],
+"themes": [
+"quality"
+],
+"title": "Senior People Consultant EMEA",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8303054"
+},
+"gh8306620": {
+"dept": "BT Workplace Technology",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, California",
+"pay": 122500.0,
+"terms": [],
+"themes": [],
+"title": "Senior Technology Specialist, Executive Support",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8306620"
+},
+"gh8311018": {
+"dept": "Product Design & UXR",
+"first_seen": "2026-12-17",
+"loc": "Toronto, Ontario, Canada",
+"pay": 142500.0,
+"terms": [],
+"themes": [],
+"title": "Senior Product Designer - Enterprise Security",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8311018"
+},
+"gh8312605": {
+"dept": "Security Engineering",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"HashiCorp",
+"Top 10"
+],
+"themes": [
+"quality",
+"legal",
+"ai"
+],
+"title": "Manager, Customer Identity, Security Engineering",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8312605"
+},
+"gh8314936": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Toronto, Ontario, Canada",
+"pay": 194500.0,
+"terms": [
+"FullStack"
+],
+"themes": [
+"ai"
+],
+"title": "Staff FullStack Engineer, Secures AI ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8314936"
+},
+"gh8317558": {
+"dept": "Customer Success Management",
+"first_seen": "2026-12-17",
+"loc": "Warsaw, Poland",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Customer Success Manager",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8317558"
+},
+"gh8317731": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"Have 4",
+"NodeJS"
+],
+"themes": [],
+"title": "Senior Software Engineer - Full Stack",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8317731"
+},
+"gh8319247": {
+"dept": "Product Design & UXR",
+"first_seen": "2026-12-17",
+"loc": "Toronto, Ontario, Canada",
+"pay": 175500.0,
+"terms": [],
+"themes": [],
+"title": "Manager, Product Design - Okta Research & Development",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8319247"
+},
+"gh8323989": {
+"dept": "CAO Org",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"Finance 2",
+"SafeGuard"
+],
+"themes": [],
+"title": "Payroll Accountant",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8323989"
+},
+"gh8325962": {
+"dept": "Security Engineering",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"FedRAMP"
+],
+"themes": [],
+"title": "Staff Software Engineer, Security Engineering",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8325962"
+},
+"gh8329646": {
+"dept": "SW Eng - Infrastructure",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 161500.0,
+"terms": [
+"Abilities 5"
+],
+"themes": [
+"restructuring",
+"legal",
+"ai"
+],
+"title": "Senior Software Engineer, Platform Scalability ( Toronto) ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8329646"
+},
+"gh8331195": {
+"dept": "Strategic Accounts",
+"first_seen": "2026-12-17",
+"loc": "California Remote; San Francisco, CA, United States; Texas Remote",
+"pay": 380000.0,
+"terms": [],
+"themes": [],
+"title": "Strategic Account Executive, Auth0",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8331195"
+},
+"gh8331368": {
+"dept": "Leadership & Org Success",
+"first_seen": "2026-12-17",
+"loc": "Washington, DC",
+"pay": 143500.0,
+"terms": [
+"Requirements 5"
+],
+"themes": [],
+"title": "People Partner Specialist ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8331368"
+},
+"gh8332521": {
+"dept": "BT Engineering Services",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, California",
+"pay": 230500.0,
+"terms": [
+"BitLocker",
+"FedRAMP",
+"FileVault",
+"FleetDM",
+"Jamf Pro",
+"PowerShell",
+"Tier 3"
+],
+"themes": [],
+"title": "Staff Client Platform Engineer ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8332521"
+},
+"gh8333120": {
+"dept": "SE Field",
+"first_seen": "2026-12-17",
+"loc": "Singapore",
+"pay": null,
+"terms": [
+"OAuth 2.0",
+"OpenID"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Solutions Engineer - ASEAN",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8333120"
+},
+"gh8333990": {
+"dept": "SW Eng - Infrastructure",
+"first_seen": "2026-12-17",
+"loc": "Toronto, Ontario, Canada",
+"pay": 135650.0,
+"terms": [
+"Engineer II",
+"Have 3"
+],
+"themes": [
+"capacity",
+"winddown"
+],
+"title": "Software Engineer II, Platform Infrastructure - Control",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8333990"
+},
+"gh8335184": {
+"dept": "Web Marketing",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 202000.0,
+"terms": [
+"Bring 10"
+],
+"themes": [],
+"title": "Sr. Manager, Digital Product Owner",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8335184"
+},
+"gh8335959": {
+"dept": "BT People Legal and Finance Technology",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"OktaAt"
+],
+"themes": [
+"ai"
+],
+"title": "Sr. Product Analyst (Xactly)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8335959"
+},
+"gh8336713": {
+"dept": "Sales Development",
+"first_seen": "2026-12-17",
+"loc": "Dublin",
+"pay": null,
+"terms": [
+"Okta"
+],
+"themes": [],
+"title": "Business Development Representative - Dutch",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8336713"
+},
+"gh8336985": {
+"dept": "Web Marketing",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 143500.0,
+"terms": [],
+"themes": [],
+"title": "Executive Assistant",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8336985"
+},
+"gh8345801": {
+"dept": "CIAM Devex",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"OAuth 2.0",
+"OpenID"
+],
+"themes": [],
+"title": "Staff Software Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8345801"
+},
+"gh8346357": {
+"dept": "Enterprise Sales",
+"first_seen": "2026-12-17",
+"loc": "New Jersey; New York, New York; Pennsylvania",
+"pay": 356250.0,
+"terms": [],
+"themes": [],
+"title": "Enterprise Regional Sales Manager",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8346357"
+},
+"gh8347758": {
+"dept": "Partner Success",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, California",
+"pay": 207000.0,
+"terms": [
+"Manager"
+],
+"themes": [],
+"title": "Partner Services Senior Program Manager",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8347758"
+},
+"gh8351083": {
+"dept": "BT Workplace Technology",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 197400.0,
+"terms": [
+"Management",
+"Role 8"
+],
+"themes": [],
+"title": "Senior Manager, AV Operations & Events",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8351083"
+},
+"gh8351216": {
+"dept": "Corporate Sales",
+"first_seen": "2026-12-17",
+"loc": "Chicago, Illinois; San Francisco, California; Washington, DC",
+"pay": 456250.0,
+"terms": [],
+"themes": [],
+"title": "Area Sales Director, Corporate Sales- New Accounts (Auth0)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8351216"
+},
+"gh8351226": {
+"dept": "Corporate Sales",
+"first_seen": "2026-12-17",
+"loc": "Chicago, Illinois; San Francisco, California; Washington, DC",
+"pay": 456250.0,
+"terms": [],
+"themes": [],
+"title": "Area Sales Director, Corporate Sales- New Accounts (Okta)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8351226"
+},
+"gh8351304": {
+"dept": "Okta for Good",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 382650.0,
+"terms": [
+"Expertise 15"
+],
+"themes": [],
+"title": "Vice President, Global Affairs",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8351304"
+},
+"gh8351434": {
+"dept": "Product Management",
+"first_seen": "2026-12-17",
+"loc": "Chicago, Illinois; New York, New York; San Francisco, California; Seattle, Washington; Washington, DC",
+"pay": 224300.0,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Senior Product Manager, AI Products (Auth0)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8351434"
+},
+"gh8351641": {
+"dept": "Product Design & UXR",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Staff Product Designer ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8351641"
+},
+"gh8353207": {
+"dept": "BT Engineering Services",
+"first_seen": "2026-12-17",
+"loc": "Dublin, Ireland",
+"pay": null,
+"terms": [
+"ArgoCD",
+"GitOps"
+],
+"themes": [
+"quality",
+"ai"
+],
+"title": "Senior Manager, Site Reliability Engineering",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8353207"
+},
+"gh8354795": {
+"dept": "Enterprise Sales",
+"first_seen": "2026-12-17",
+"loc": "California Remote",
+"pay": 318250.0,
+"terms": [],
+"themes": [],
+"title": "Enterprise Account Executive, West",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8354795"
+},
+"gh8354829": {
+"dept": "Employee and Manager Experience",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Benefits Operations Specialist",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8354829"
+},
+"gh8354832": {
+"dept": "Employee and Manager Experience",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"Experience 3"
+],
+"themes": [
+"restructuring"
+],
+"title": "Global People Operations, Compliance & Mobility Specialist",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8354832"
+},
+"gh8356592": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Toronto, Ontario, Canada",
+"pay": 194750.0,
+"terms": [
+"OAuth 2.0"
+],
+"themes": [
+"quality",
+"ai"
+],
+"title": "Staff Software Engineer, Integration Network (OIN)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8356592"
+},
+"gh8358096": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Staff Software Engineer - Backend, Identity Threat Protection",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8358096"
+},
+"gh8358102": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Principal Software Engineer - Backend, Identity Threat Protection",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8358102"
+},
+"gh8358353": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"JetBlue",
+"OpenID",
+"Over 7"
+],
+"themes": [],
+"title": "Senior Software Engineer - Full Stack Developer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8358353"
+},
+"gh8359831": {
+"dept": "SW Eng - Core Identity",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 194500.0,
+"terms": [
+"FastPass",
+"ReactJS",
+"WebAuthn"
+],
+"themes": [],
+"title": "Staff Software Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359831"
+},
+"gh8359838": {
+"dept": "Engineering Quality",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 142500.0,
+"terms": [
+"CircleCI",
+"FedRAMP",
+"Role 5",
+"SOC 2",
+"SailPoint"
+],
+"themes": [],
+"title": "Senior Software Engineer in Test",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359838"
+},
+"gh8359853": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Toronto, Ontario, Canada",
+"pay": 195000.0,
+"terms": [
+"ReactJS"
+],
+"themes": [],
+"title": "Senior Full-Stack Engineer, Builder Platform ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359853"
+},
+"gh8359861": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 142500.0,
+"terms": [
+"CircleCI",
+"FedRAMP",
+"Role 5",
+"SOC 2",
+"SailPoint"
+],
+"themes": [],
+"title": "Senior Software Engineer in Test",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359861"
+},
+"gh8359871": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Washington, District of Columbia, United States",
+"pay": 213500.0,
+"terms": [
+"FedRAMP",
+"OpenTelemetry",
+"RabbitMQ"
+],
+"themes": [
+"restructuring",
+"quality"
+],
+"title": "Staff Software Engineer ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359871"
+},
+"gh8359921": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 166000.0,
+"terms": [
+"Requirements 5"
+],
+"themes": [],
+"title": "Senior Software Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359921"
+},
+"gh8359929": {
+"dept": "Tech Ops",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 244500.0,
+"terms": [
+"Minimum 3",
+"Minimum 5",
+"OpenTelemetry"
+],
+"themes": [],
+"title": "Staff Observability Infrastructure Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359929"
+},
+"gh8359934": {
+"dept": "SW Eng - Infrastructure",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA, United States",
+"pay": 213500.0,
+"terms": [
+"MongoDB"
+],
+"themes": [],
+"title": "Staff Software Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359934"
+},
+"gh8359941": {
+"dept": "SW Eng - Infrastructure",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 202150.0,
+"terms": [],
+"themes": [],
+"title": "Sr. Site Reliability Engineer, Kubernetes",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359941"
+},
+"gh8359949": {
+"dept": "SW Eng - Infrastructure",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 185500.0,
+"terms": [
+"MongoDB"
+],
+"themes": [],
+"title": "Senior Software Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359949"
+},
+"gh8359953": {
+"dept": "SW Eng - Infrastructure",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 166000.0,
+"terms": [],
+"themes": [],
+"title": "Senior Software Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359953"
+},
+"gh8360107": {
+"dept": "CIAM Devex",
+"first_seen": "2026-12-17",
+"loc": "Dublin",
+"pay": null,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Senior Engineer, Core Service Interfaces (Auth0)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8360107"
+},
+"gh8373834": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 230500.0,
+"terms": [
+"Abilities 8"
+],
+"themes": [],
+"title": "Staff Software Engineer - Okta Identity Governance",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8373834"
+},
+"gh8374832": {
+"dept": "FP&A",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, California",
+"pay": 170000.0,
+"terms": [],
+"themes": [],
+"title": "Finance Manager, People and Corp Dev.",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8374832"
+},
+"gh8377182": {
+"dept": "SE Leadership & Shared Services",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"OAuth 2.0"
+],
+"themes": [
+"restructuring",
+"ai"
+],
+"title": "Demo Engineering Developer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8377182"
+},
+"gh8378013": {
+"dept": "CIAM Devex",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"MongoDB",
+"NodeJS"
+],
+"themes": [],
+"title": "Engineering Manager  ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8378013"
+},
+"gh8379112": {
+"dept": "Sales Engineering",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [
+"BeyondTrust",
+"CyberArk",
+"IdPs",
+"PowerShell"
+],
+"themes": [],
+"title": "Senior Identity Specialist-Governance",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8379112"
+},
+"gh8384001": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA, United States",
+"pay": 196000.0,
+"terms": [
+"ElasticSearch",
+"GoLang"
+],
+"themes": [
+"capacity"
+],
+"title": "Senior Software Engineer, Data Platform",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8384001"
+},
+"gh8384022": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 190000.0,
+"terms": [
+"Abilities 8"
+],
+"themes": [],
+"title": "Staff Software Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8384022"
+},
+"gh8384032": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 166250.0,
+"terms": [
+"Abilities 5"
+],
+"themes": [],
+"title": "Senior Software Engineer ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8384032"
+},
+"gh8385692": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 194750.0,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Staff Software Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385692"
+},
+"gh8385706": {
+"dept": "SW Eng - Infrastructure",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA, United States",
+"pay": 213750.0,
+"terms": [
+"ArgoCD",
+"CircleCI",
+"FedRAMP",
+"GitOps",
+"MongoDB",
+"OpenSearch",
+"PagerDuty"
+],
+"themes": [],
+"title": "Staff Site Reliability Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385706"
+},
+"gh8385710": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Washington D.C.",
+"pay": 213750.0,
+"terms": [],
+"themes": [],
+"title": "Staff Software Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385710"
+},
+"gh8385852": {
+"dept": "Emerging Sales",
+"first_seen": "2026-12-17",
+"loc": "California Remote; Chicago, Illinois, United States; Colorado Remote; San Francisco, CA, United States; Texas Remote; Utah Remote",
+"pay": 170000.0,
+"terms": [],
+"themes": [],
+"title": "Senior SMB Customer Account Executive (West)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385852"
+},
+"gh8385863": {
+"dept": "Emerging Sales",
+"first_seen": "2026-12-17",
+"loc": "Chicago, Illinois, United States; Washington D.C.",
+"pay": 170000.0,
+"terms": [],
+"themes": [],
+"title": "Senior SMB Customer Account Executive (East)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385863"
+},
+"gh8385940": {
+"dept": "Emerging Sales",
+"first_seen": "2026-12-17",
+"loc": "Chicago, Illinois, United States; New York, New York, United States; Washington D.C.",
+"pay": 295000.0,
+"terms": [],
+"themes": [],
+"title": "SMB Customer, Senior Sales Manager",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385940"
+},
+"gh8395428": {
+"dept": "CIAM Devex",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"MongoDB",
+"NodeJS"
+],
+"themes": [],
+"title": "Engineering Manager  ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8395428"
+},
+"gh8395735": {
+"dept": "SW Eng - Core Identity",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 166250.0,
+"terms": [
+"ReactJS"
+],
+"themes": [],
+"title": "Senior Software Engineer, Identity Threat Protection",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8395735"
+},
+"gh8396146": {
+"dept": "SW Eng - Core Identity",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 194750.0,
+"terms": [
+"OpenSearch"
+],
+"themes": [
+"ai"
+],
+"title": "Staff Software Engineer - Privileged Access Management (PAM)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396146"
+},
+"gh8396674": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 166000.0,
+"terms": [],
+"themes": [],
+"title": "Senior Software Engineer (Frontend) - MFA, Assurance, Policies and Hybrid Access",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396674"
+},
+"gh8396710": {
+"dept": "Engineering Quality",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 218500.0,
+"terms": [
+"Kubernetes 5",
+"TestNG"
+],
+"themes": [],
+"title": "Staff Software Engineer in Test",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396710"
+},
+"gh8396722": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 142500.0,
+"terms": [
+"CircleCI",
+"FedRAMP",
+"Role 5",
+"SOC 2",
+"SailPoint"
+],
+"themes": [],
+"title": "Senior Software Development Engineer in Test - Okta Identity Governance",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396722"
+},
+"gh8396726": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 142500.0,
+"terms": [
+"CircleCI",
+"FedRAMP",
+"Role 5",
+"SOC 2",
+"SailPoint"
+],
+"themes": [],
+"title": "Senior Software Development Engineer in Test - Okta Identity Governance",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396726"
+},
+"gh8396761": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 166250.0,
+"terms": [
+"Abilities 5"
+],
+"themes": [],
+"title": "Senior Software Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396761"
+},
+"gh8397952": {
+"dept": "Strategic Accounts",
+"first_seen": "2026-12-17",
+"loc": "Texas Remote",
+"pay": 380000.0,
+"terms": [],
+"themes": [],
+"title": "Strategic Account Executive",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8397952"
+},
+"gh8397964": {
+"dept": "Sales Enablement",
+"first_seen": "2026-12-17",
+"loc": "Singapore Office",
+"pay": null,
+"terms": [
+"Day 30",
+"OAuth 2.0",
+"Role 5"
+],
+"themes": [
+"launch"
+],
+"title": "Technical Enablement Business Partner",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8397964"
+},
+"gh8398418": {
+"dept": "Enterprise Sales",
+"first_seen": "2026-12-17",
+"loc": "California Remote",
+"pay": 356250.0,
+"terms": [],
+"themes": [],
+"title": "Regional Sales Manager (Bay Area)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8398418"
+},
+"gh8398497": {
+"dept": "AI Acceleration",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 190000.0,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Staff Fullstack Engineer, Okta Secures AI",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8398497"
+},
+"gh8401257": {
+"dept": "SW Eng - Infrastructure",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 166000.0,
+"terms": [
+"MongoDB"
+],
+"themes": [],
+"title": "Senior Software Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8401257"
+},
+"gh8401259": {
+"dept": "Emerging Sales",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA, United States; California Remote; Colorado Remote; San Francisco, CA, United States",
+"pay": 170000.0,
+"terms": [],
+"themes": [],
+"title": "Senior SMB New Business Account Executive (West)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8401259"
+},
+"gh8401324": {
+"dept": "Emerging Sales",
+"first_seen": "2026-12-17",
+"loc": "Chicago, Illinois, United States; New York, New York, United States; Washington, District of Columbia, United States",
+"pay": 170000.0,
+"terms": [],
+"themes": [],
+"title": "Senior SMB New Business Account Executive (East/Central)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8401324"
+},
+"gh8401378": {
+"dept": "Sales Enablement",
+"first_seen": "2026-12-17",
+"loc": "Sydney, New South Wales, Australia",
+"pay": null,
+"terms": [
+"Day 30",
+"OAuth 2.0",
+"Role 5"
+],
+"themes": [
+"launch"
+],
+"title": "Technical Enablement Business Partner",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8401378"
+},
+"gh8403496": {
+"dept": "Corporate Communication",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 180500.0,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Manager, Enterprise Influencer Relations",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8403496"
+},
+"gh8404551": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 166250.0,
+"terms": [
+"OxygenXML"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8404551"
+},
+"gh8404658": {
+"dept": "CIAM Devex",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 166250.0,
+"terms": [],
+"themes": [],
+"title": "Senior Software Engineer, Acquisitions and Activation (Auth0)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8404658"
+},
+"gh8404911": {
+"dept": "Emerging Sales",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 131950.0,
+"terms": [],
+"themes": [],
+"title": "SMB Customer Account Executive",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8404911"
+},
+"gh8405177": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"JetBlue",
+"Over 7",
+"Top 5"
+],
+"themes": [],
+"title": "Manager, Engineering",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8405177"
+},
+"gh8405211": {
+"dept": "Employee and Manager Experience",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"NotebookLM",
+"Qualifications 2"
+],
+"themes": [],
+"title": "People Operations Specialist (Payroll & Compensation )",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8405211"
+},
+"gh8405220": {
+"dept": "BT People Legal and Finance Technology",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"GenAI"
+],
+"themes": [
+"erp",
+"ai"
+],
+"title": "Staff Product Manager - Finance (RTR)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8405220"
+},
+"gh8406600": {
+"dept": "Product Marketing",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States; Toronto, ON, Canada",
+"pay": 196500.0,
+"terms": [
+"ChromeOS",
+"ForgeRock",
+"OpenID"
+],
+"themes": [],
+"title": "Staff Product Marketing Manager - Comp Intel",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8406600"
+},
+"gh8407529": {
+"dept": "Corporate Communication",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 249500.0,
+"terms": [],
+"themes": [],
+"title": "Director, Corporate Reputation & Crisis Communications",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8407529"
+},
+"gh8407531": {
+"dept": "Product Marketing",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States; Toronto, ON, Canada",
+"pay": 292000.0,
+"terms": [
+"Minimum 3"
+],
+"themes": [],
+"title": "Director, Content Strategy & Messaging",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8407531"
+},
+"gh8407533": {
+"dept": "Product Marketing",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States; Toronto, ON, Canada",
+"pay": 229000.0,
+"terms": [],
+"themes": [],
+"title": "Principal Product Marketing Manager, Corporate Messaging",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8407533"
+},
+"gh8407547": {
+"dept": "Product Marketing",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 186500.0,
+"terms": [
+"DevRel",
+"Tier-1"
+],
+"themes": [],
+"title": "Staff Product Marketing Manager, Ecosystem",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8407547"
+},
+"gh8407829": {
+"dept": "BT People Legal and Finance Technology",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"RevPro",
+"SuiteScript"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Manager, Order to Cash & Revenue - Finance Technology",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8407829"
+},
+"gh8411574": {
+"dept": "BT People Legal and Finance Technology",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"LeanIX",
+"SuiteScript",
+"SuiteSuccess"
+],
+"themes": [
+"launch",
+"ai"
+],
+"title": "Principal Engineer, Finance Technology",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8411574"
+},
+"gh8411878": {
+"dept": "Eng Program Mgmt",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 166250.0,
+"terms": [
+"Management",
+"Manager",
+"Minimum 3",
+"Minimum 5"
+],
+"themes": [],
+"title": "Staff Technical Program Manager",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8411878"
+},
+"gh8415766": {
+"dept": "CIAM Devex",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA, United States; Chicago, Illinois, United States; New York, New York, United States; Washington, District of Columbia, United States",
+"pay": 180500.0,
+"terms": [
+"MongoDB"
+],
+"themes": [],
+"title": "Senior Software Engineer, Actions  (Auth0)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8415766"
+},
+"gh8416402": {
+"dept": "Customer Acceleration",
+"first_seen": "2026-12-17",
+"loc": "Tokyo",
+"pay": null,
+"terms": [
+"Operations"
+],
+"themes": [],
+"title": "Customer Acceleration Localization Coordinator",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8416402"
+},
+"gh8419201": {
+"dept": "Customer Success Management",
+"first_seen": "2026-12-17",
+"loc": "Tokyo",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Customer Success Manager (Tokyo)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8419201"
+},
+"gh8420184": {
+"dept": "Customer Success Management",
+"first_seen": "2026-12-17",
+"loc": "Tokyo",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Principal Customer Success Manager",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8420184"
+},
+"gh8420186": {
+"dept": "Corporate Sales",
+"first_seen": "2026-12-17",
+"loc": "Tokyo",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Corporate Account Executive, Okta",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8420186"
+},
+"gh8420238": {
+"dept": "BT People Legal and Finance Technology",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Sr Product Analyst - Procure to Pay",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8420238"
+},
+"gh8430603": {
+"dept": "Self Service",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 202150.0,
+"terms": [
+"Closing 1",
+"Directors",
+"Enrollment",
+"PitchBook",
+"Tier-1"
+],
+"themes": [
+"pricing",
+"ai"
+],
+"title": "VC Partner Manager, Startups (Auth0)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8430603"
+},
+"gh8430605": {
+"dept": "Product Marketing",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA, United States; New York, New York, United States; San Francisco, CA, United States",
+"pay": 353500.0,
+"terms": [],
+"themes": [
+"expansion",
+"ai"
+],
+"title": "Sr. Director, Product Marketing - Auth0",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8430605"
+},
+"gh8431497": {
+"dept": "Security-770",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 218500.0,
+"terms": [
+"Bring 10",
+"FedRAMP",
+"Manager"
+],
+"themes": [
+"restructuring",
+"quality",
+"ai"
+],
+"title": "Staff Technical Program Manager, Security",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8431497"
+},
+"gh8431562": {
+"dept": "Business Operations",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States",
+"pay": 140500.0,
+"terms": [],
+"themes": [],
+"title": "Customer Support Strategy & Operations Analyst",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8431562"
+},
+"gh8431564": {
+"dept": "Business Operations",
+"first_seen": "2026-12-17",
+"loc": "Chicago, Illinois, United States",
+"pay": 156750.0,
+"terms": [],
+"themes": [],
+"title": "Solution Architect, Revenue Strategy Planning (Anaplan)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8431564"
+},
+"gh8431566": {
+"dept": "Business Operations",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States",
+"pay": 176000.0,
+"terms": [],
+"themes": [],
+"title": "Renewals Strategy and Operations Manager",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8431566"
+},
+"gh8431725": {
+"dept": "Workplace Real Estate & Tech",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 133000.0,
+"terms": [],
+"themes": [],
+"title": "Workplace Sustainability Project Manager",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8431725"
+},
+"gh8432323": {
+"dept": "Security Engineering",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Manager, Site Reliability Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8432323"
+},
+"gh8432325": {
+"dept": "BT People Legal and Finance Technology",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"GenAI",
+"SuiteScript"
+],
+"themes": [
+"erp",
+"ai"
+],
+"title": "Senior Product Analyst - Finance (RTR)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8432325"
+},
+"gh8432329": {
+"dept": "SW Eng - Infrastructure",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"Bring 5",
+"MongoDB"
+],
+"themes": [],
+"title": "Senior Software Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8432329"
+},
+"gh8433250": {
+"dept": "Business Operations",
+"first_seen": "2026-12-17",
+"loc": "Singapore",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "APJ Senior Sales Strategy & Operations Manager",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8433250"
+},
+"gh8433252": {
+"dept": "Sales Enablement",
+"first_seen": "2026-12-17",
+"loc": "Dublin",
+"pay": null,
+"terms": [
+"Requirements 8"
+],
+"themes": [],
+"title": "Field Enablement Manager, EMEA",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8433252"
+},
+"gh8437968": {
+"dept": "Enterprise Sales",
+"first_seen": "2026-12-17",
+"loc": "Tokyo",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Enterprise Account Executive",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8437968"
+},
+"gh8438710": {
+"dept": "FP&A",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 139000.0,
+"terms": [],
+"themes": [],
+"title": "Senior Financial Analyst",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8438710"
+},
+"gh8439439": {
+"dept": "Enterprise Sales",
+"first_seen": "2026-12-17",
+"loc": "Texas Remote",
+"pay": 318250.0,
+"terms": [],
+"themes": [],
+"title": "Enterprise Account Executive",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8439439"
+},
+"gh8439442": {
+"dept": "Workplace Security Operations",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 133000.0,
+"terms": [
+"SOC 2",
+"Type II"
+],
+"themes": [],
+"title": "Physical Security System Program Manager",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8439442"
+},
+"gh8440095": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 194750.0,
+"terms": [
+"OpenAPI"
+],
+"themes": [],
+"title": "Staff Software Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8440095"
+},
+"gh8440097": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA, United States",
+"pay": 202150.0,
+"terms": [
+"OAuth 2.0"
+],
+"themes": [
+"quality",
+"ai"
+],
+"title": "Senior Software Engineer, OIN",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8440097"
+},
+"gh8441027": {
+"dept": "BT People Legal and Finance Technology",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"SageMaker",
+"SuiteCloud",
+"SuiteFlow",
+"SuiteScript",
+"SuiteScripts",
+"SuiteTalk"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8441027"
+},
+"gh8443645": {
+"dept": "SW Eng - Core Identity",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"FastPass",
+"WebAuthn"
+],
+"themes": [],
+"title": "Staff Software Engineer - Authentication",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8443645"
+},
+"gh8443723": {
+"dept": "SW Eng - Core Identity",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"FastPass",
+"WebAuthn"
+],
+"themes": [],
+"title": "Senior Software Engineer - Authentication",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8443723"
+},
+"gh8446246": {
+"dept": "SE Field",
+"first_seen": "2026-12-17",
+"loc": "London, United Kingdom",
+"pay": null,
+"terms": [
+"PoCs"
+],
+"themes": [
+"ai"
+],
+"title": "Solutions Engineer, Auth0",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8446246"
+},
+"gh8447261": {
+"dept": "Recruiting",
+"first_seen": "2026-12-17",
+"loc": "Washington, District of Columbia, United States",
+"pay": 175750.0,
+"terms": [
+"Bring 8",
+"ClearanceJobs",
+"ClearedJobs",
+"GovCon"
+],
+"themes": [],
+"title": "Lead Technical Recruiter, Federal ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8447261"
+},
+"gh8447941": {
+"dept": "SW Eng - Infrastructure",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 135650.0,
+"terms": [
+"DuckDB",
+"MongoDB"
+],
+"themes": [],
+"title": "Software Engineer II, Streaming Foundations",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8447941"
+},
+"gh8448771": {
+"dept": "Data & Insights",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States",
+"pay": 255450.0,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Senior Data Engineering Manager",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8448771"
+},
+"gh8450541": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"GraphDB",
+"JetBlue",
+"OpenID",
+"Over 7"
+],
+"themes": [],
+"title": "Staff Software Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8450541"
+},
+"gh8450545": {
+"dept": "SW Eng - Core Identity",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"FastPass",
+"WebAuthn"
+],
+"themes": [],
+"title": "Staff Software Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8450545"
+},
+"gh8450547": {
+"dept": "BT Go To Market Technology",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"JourneyMaps"
+],
+"themes": [],
+"title": "Senior Business Technology Analyst",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8450547"
+},
+"gh8456152": {
+"dept": "Business Operations",
+"first_seen": "2026-12-17",
+"loc": "London, United Kingdom",
+"pay": null,
+"terms": [
+"Requirements 8"
+],
+"themes": [],
+"title": "Sales Strategy & Operations Manager, WEMEA & CEE",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8456152"
+},
+"gh8458019": {
+"dept": "Key Accounts Program (KAP)",
+"first_seen": "2026-12-17",
+"loc": "Chicago, Illinois, United States",
+"pay": 551000.0,
+"terms": [],
+"themes": [],
+"title": "Area Vice President, Key Accounts",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458019"
+},
+"gh8458119": {
+"dept": "CIAM Devex",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 166250.0,
+"terms": [
+"Have 2",
+"Have 5",
+"MongoDB",
+"NodeJS"
+],
+"themes": [],
+"title": "Senior Software Engineer, Authn B2C Login - Social Connections (Auth0)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458119"
+},
+"gh8458121": {
+"dept": "Tech Ops",
+"first_seen": "2026-12-17",
+"loc": "Maryland Remote",
+"pay": 218500.0,
+"terms": [],
+"themes": [],
+"title": "Staff Site Reliability Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458121"
+},
+"gh8458365": {
+"dept": "Public Sector",
+"first_seen": "2026-12-17",
+"loc": "Washington D.C.",
+"pay": 356250.0,
+"terms": [],
+"themes": [],
+"title": "Federal Sales Manager - Civilian",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458365"
+},
+"gh8463503": {
+"dept": "CIAM Devex",
+"first_seen": "2026-12-17",
+"loc": "Canada Remote",
+"pay": 166250.0,
+"terms": [
+"MongoDB",
+"NodeJS"
+],
+"themes": [],
+"title": "Senior Software Engineer, Core Service Interfaces",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8463503"
+},
+"gh8463933": {
+"dept": "Corporate Sales",
+"first_seen": "2026-12-17",
+"loc": "Canada Remote",
+"pay": 268650.0,
+"terms": [],
+"themes": [],
+"title": "Corporate Account Executive",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8463933"
+},
+"gh8463935": {
+"dept": "Legal",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 411150.0,
+"terms": [],
+"themes": [
+"legal"
+],
+"title": "Vice President, Associate General Counsel and Chief Compliance Officer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8463935"
+},
+"gh8464073": {
+"dept": "Tech Ops",
+"first_seen": "2026-12-17",
+"loc": "Washington D.C.",
+"pay": 185250.0,
+"terms": [],
+"themes": [],
+"title": "Sr Site Reliability Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8464073"
+},
+"gh8464418": {
+"dept": "Tech Ops",
+"first_seen": "2026-12-17",
+"loc": "Washington D.C.",
+"pay": 218500.0,
+"terms": [],
+"themes": [],
+"title": "Staff Site Reliability Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8464418"
+},
+"gh8464946": {
+"dept": "Regional Alliances & GSI",
+"first_seen": "2026-12-17",
+"loc": "Mexico Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Regional Alliance Manager, Mexico",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8464946"
+},
+"gh8465389": {
+"dept": "Regional Alliances & GSI",
+"first_seen": "2026-12-17",
+"loc": "S.AMER",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Regional Alliance Manager, Brazil",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8465389"
+},
+"gh8468181": {
+"dept": "BT Engineering Services",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Senior Product Designer, AI",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8468181"
+},
+"gh8469066": {
+"dept": "Digital Workers",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 331450.0,
+"terms": [
+"McKinnon",
+"SOC 2",
+"Type II"
+],
+"themes": [],
+"title": "Security Software Architect, AI",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469066"
+},
+"gh8469071": {
+"dept": "Digital Workers",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 282000.0,
+"terms": [
+"McKinnon",
+"SOC 2",
+"Top 10",
+"Type II"
+],
+"themes": [
+"quality",
+"ai"
+],
+"title": "Principal Security Software Engineer, AI",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469071"
+},
+"gh8469232": {
+"dept": "Tech Ops",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 171000.0,
+"terms": [
+"ArgoCD",
+"GitOps",
+"OpenSearch"
+],
+"themes": [],
+"title": "Senior Site Reliability Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469232"
+},
+"gh8469682": {
+"dept": "Data & Insights",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"AgentOps",
+"DataOps",
+"GenAI",
+"SOC 2"
+],
+"themes": [
+"ai"
+],
+"title": "Principal Data Platform Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469682"
+},
+"gh8472498": {
+"dept": "Data & Insights",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"AgentOps",
+"DataOps",
+"GenAI"
+],
+"themes": [
+"ai"
+],
+"title": "Staff Data Platform Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8472498"
+},
+"gh8472712": {
+"dept": "Customer Success Management",
+"first_seen": "2026-12-17",
+"loc": "Germany",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Manager, Customer Success",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8472712"
+},
+"gh8474696": {
+"dept": "Business Operations",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 109250.0,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Systems Documentation Associate",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8474696"
+},
+"gh8474698": {
+"dept": "BT Workplace Technology",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 180500.0,
+"terms": [],
+"themes": [],
+"title": "Executive Technical Producer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8474698"
+},
+"gh8484338": {
+"dept": "Internal Audit",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"Big 4",
+"NotebookLM"
+],
+"themes": [
+"restructuring",
+"quality",
+"ai"
+],
+"title": "Internal Audit Manager",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8484338"
+},
+"gh8484344": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"ReactJS",
+"Requirements 7",
+"WebAuthn"
+],
+"themes": [],
+"title": "Staff Software Engineer, Backend",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8484344"
+},
+"gh8484346": {
+"dept": "SW Eng - Core Identity",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"Requirements 7"
+],
+"themes": [],
+"title": "Staff Software Engineer, Windows",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8484346"
+},
+"gh8484371": {
+"dept": "SW Eng - Core Identity",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"Requirements 7"
+],
+"themes": [],
+"title": "Staff Software Engineer, Apple",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8484371"
+},
+"gh8485354": {
+"dept": "Deal Strategy, Ops & Subs Compliance",
+"first_seen": "2026-12-17",
+"loc": "Dublin",
+"pay": null,
+"terms": [
+"Requirements 8"
+],
+"themes": [],
+"title": "Deal Strategy Manager EMEA ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8485354"
+},
+"gh8486261": {
+"dept": "Tech Ops",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA, United States; Chicago, Illinois, United States; New York, New York, United States; Washington, District of Columbia, United States",
+"pay": 180500.0,
+"terms": [
+"Have 5"
+],
+"themes": [],
+"title": "Senior Site Reliability Engineer (Auth0)",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486261"
+},
+"gh8486450": {
+"dept": "Regional Alliances & GSI",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA, United States; Colorado Remote; Oregon Remote; San Francisco, CA, United States",
+"pay": 266000.0,
+"terms": [],
+"themes": [],
+"title": "Regional Alliance Manager, Enterprise West",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486450"
+},
+"gh8486465": {
+"dept": "Regional Alliances & GSI",
+"first_seen": "2026-12-17",
+"loc": "Tokyo",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Regional Alliances Manager",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486465"
+},
+"gh8486467": {
+"dept": "Product Marketing",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 167300.0,
+"terms": [
+"Abilities 7"
+],
+"themes": [],
+"title": "Senior Product Marketing Specialist, Technical Marketing",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486467"
+},
+"gh8486469": {
+"dept": "Business Operations",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 111900.0,
+"terms": [
+"MarTech"
+],
+"themes": [
+"ai"
+],
+"title": "AI Operations Manager ",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486469"
+},
+"gh8486594": {
+"dept": "Okta for AI Agents",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA, United States; Chicago, Illinois, United States",
+"pay": 266000.0,
+"terms": [
+"OAuth 2.0",
+"Required 10"
+],
+"themes": [],
+"title": "Principal Blueprint Activation Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486594"
+},
+"gh8486741": {
+"dept": "Deal Ops & Subscription Compliance",
+"first_seen": "2026-12-17",
+"loc": "Philippines Remote",
+"pay": null,
+"terms": [
+"Execution",
+"Responsibilities 1"
+],
+"themes": [],
+"title": "Deal Operations Support",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486741"
+},
+"gh8487643": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"OnPrem",
+"SecurID",
+"TechLead",
+"WebAuthn",
+"WinDbg"
+],
+"themes": [],
+"title": "Staff Software Engineer - Windows",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8487643"
+},
+"gh8487716": {
+"dept": "SW Eng - Infrastructure",
+"first_seen": "2026-12-17",
+"loc": "Dublin",
+"pay": null,
+"terms": [
+"DataDog"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8487716"
+},
+"gh8487724": {
+"dept": "SW Eng - Applications",
+"first_seen": "2026-12-17",
+"loc": "Toronto, ON, Canada",
+"pay": 194750.0,
+"terms": [
+"ReactJS",
+"Requirements 7",
+"WebAuthn"
+],
+"themes": [],
+"title": "Staff Software Engineer",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8487724"
+},
+"gh8488025": {
+"dept": "Accounting Operations",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA, United States",
+"pay": 122500.0,
+"terms": [
+"ScoutRFP"
+],
+"themes": [],
+"title": "Category Manager, Marketing",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8488025"
+},
+"gh8488167": {
+"dept": "Accounting Operations",
+"first_seen": "2026-12-17",
+"loc": "Bellevue, WA, United States",
+"pay": 122500.0,
+"terms": [
+"ScoutRFP"
+],
+"themes": [],
+"title": "Category Manager, Marketing",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8488167"
+},
+"gh8488176": {
+"dept": "Strategic Accounts",
+"first_seen": "2026-12-17",
+"loc": "Massachusetts Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Strategic Account Executive",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8488176"
+},
+"gh8496426": {
+"dept": "Strategic Accounts",
+"first_seen": "2026-12-17",
+"loc": "Florida Remote",
+"pay": 380000.0,
+"terms": [],
+"themes": [],
+"title": "Strategic Account Executive",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8496426"
+}
+}

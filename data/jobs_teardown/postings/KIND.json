@@ -1,0 +1,367 @@
+{
+"gh2080930": {
+"dept": "Engineering",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA",
+"pay": 207500.0,
+"terms": [
+"OneMedical",
+"Team 5",
+"TeamNextdoor"
+],
+"themes": [],
+"title": "Senior Software Engineer - Backend",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=2080930"
+},
+"gh2345415": {
+"dept": "Engineering",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA",
+"pay": null,
+"terms": [
+"TeamNextdoor"
+],
+"themes": [],
+"title": "Didn't See What You Are Looking For? ",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=2345415"
+},
+"gh4980947": {
+"dept": "Engineering",
+"first_seen": "2026-12-17",
+"loc": "US Remote",
+"pay": 207500.0,
+"terms": [
+"OneMedical",
+"Team 6"
+],
+"themes": [],
+"title": "Senior Software Engineer - Backend",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=4980947"
+},
+"gh6005888": {
+"dept": "Engineering",
+"first_seen": "2026-12-17",
+"loc": "US Remote",
+"pay": 280000.0,
+"terms": [
+"OneMedical"
+],
+"themes": [],
+"title": "Machine Learning Engineer - Ads",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=6005888"
+},
+"gh8155015": {
+"dept": "Sales",
+"first_seen": "2026-12-17",
+"loc": "Chicago, IL",
+"pay": 215000.0,
+"terms": [
+"OneMedical",
+"Team 10"
+],
+"themes": [],
+"title": "Client Partner, Financial Services",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8155015"
+},
+"gh8164898": {
+"dept": "Sales",
+"first_seen": "2026-12-17",
+"loc": "Los Angeles, CA",
+"pay": 240000.0,
+"terms": [
+"OneMedical",
+"Team 10"
+],
+"themes": [],
+"title": "Client Partner, LA",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8164898"
+},
+"gh8165073": {
+"dept": "Sales",
+"first_seen": "2026-12-17",
+"loc": "New York, NY",
+"pay": 220000.0,
+"terms": [
+"OneMedical",
+"Team 10"
+],
+"themes": [],
+"title": "Client Partner, NY",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8165073"
+},
+"gh8198106": {
+"dept": "Data Science",
+"first_seen": "2026-12-17",
+"loc": "US Remote",
+"pay": 236500.0,
+"terms": [
+"OneMedical",
+"TeamNextdoor"
+],
+"themes": [
+"pricing"
+],
+"title": "Staff Data Scientist - Ads Marketplace",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8198106"
+},
+"gh8229367": {
+"dept": "Account Management",
+"first_seen": "2026-12-17",
+"loc": "New York, NY",
+"pay": 122500.0,
+"terms": [
+"OneMedical",
+"Team 2"
+],
+"themes": [],
+"title": "Account Manager",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8229367"
+},
+"gh8259381": {
+"dept": "Product Management",
+"first_seen": "2026-12-17",
+"loc": "US Remote",
+"pay": 267500.0,
+"terms": [
+"OneMedical",
+"Team 12"
+],
+"themes": [
+"pricing"
+],
+"title": "Principal Product Manager, Ads Marketplace & Optimization",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8259381"
+},
+"gh8259945": {
+"dept": "Marketing",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA",
+"pay": 200000.0,
+"terms": [
+"OneMedical",
+"TeamNextdoor"
+],
+"themes": [],
+"title": "Product Marketing Lead",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8259945"
+},
+"gh8268165": {
+"dept": "Product Design",
+"first_seen": "2026-12-17",
+"loc": "US Remote",
+"pay": 194575.0,
+"terms": [
+"OneMedical",
+"Team 8"
+],
+"themes": [
+"pricing"
+],
+"title": "Senior Designer, Monetization ",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8268165"
+},
+"gh8287351": {
+"dept": "Product Design",
+"first_seen": "2026-12-17",
+"loc": "US Remote",
+"pay": 182500.0,
+"terms": [
+"OneMedical",
+"Team 5"
+],
+"themes": [
+"pricing",
+"ai"
+],
+"title": "Designer, Search",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8287351"
+},
+"gh8302288": {
+"dept": "Marketing",
+"first_seen": "2026-12-17",
+"loc": "Los Angeles, CA",
+"pay": 200000.0,
+"terms": [
+"OneMedical",
+"TeamNextdoor"
+],
+"themes": [],
+"title": "Product Marketing Lead",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8302288"
+},
+"gh8350937": {
+"dept": "Engineering",
+"first_seen": "2026-12-17",
+"loc": "US Remote",
+"pay": 327500.0,
+"terms": [
+"OneMedical"
+],
+"themes": [
+"pricing"
+],
+"title": "Senior Staff Software Engineer - Monetization",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8350937"
+},
+"gh8356430": {
+"dept": "Information Technology",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX",
+"pay": 300000.0,
+"terms": [
+"MuleSoft",
+"OneMedical",
+"SOC 2"
+],
+"themes": [],
+"title": "Chief Information & Security Officer",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8356430"
+},
+"gh8370301": {
+"dept": "Sales",
+"first_seen": "2026-12-17",
+"loc": "US OH Remote",
+"pay": 210000.0,
+"terms": [
+"OneMedical",
+"Team 10"
+],
+"themes": [],
+"title": "Client Partner, Central ",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8370301"
+},
+"gh8397356": {
+"dept": "Sales",
+"first_seen": "2026-12-17",
+"loc": "US MN Remote",
+"pay": 210000.0,
+"terms": [
+"OneMedical",
+"Team 10"
+],
+"themes": [],
+"title": "Client Partner, Central ",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8397356"
+},
+"gh8397501": {
+"dept": "Engineering",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX",
+"pay": 192500.0,
+"terms": [
+"OneMedical",
+"Team 5",
+"TeamNextdoor"
+],
+"themes": [],
+"title": "Senior Software Engineer - Backend",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8397501"
+},
+"gh8399906": {
+"dept": "Engineering",
+"first_seen": "2026-12-17",
+"loc": "US Remote",
+"pay": 235500.0,
+"terms": [
+"OneMedical",
+"TeamNextdoor"
+],
+"themes": [],
+"title": "Senior Machine Learning Engineer - Search",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8399906"
+},
+"gh8399912": {
+"dept": "Engineering",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX",
+"pay": 235500.0,
+"terms": [
+"OneMedical",
+"TeamNextdoor"
+],
+"themes": [],
+"title": "Senior Machine Learning Engineer - Search",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8399912"
+},
+"gh8403785": {
+"dept": "Engineering",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX",
+"pay": 212500.0,
+"terms": [
+"ArgoCD",
+"CloudFormation",
+"OneMedical",
+"PagerDuty",
+"Team 7",
+"TeamNextdoor"
+],
+"themes": [],
+"title": "Senior Software Engineer, Cloud Engineering",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8403785"
+},
+"gh8403853": {
+"dept": "Engineering",
+"first_seen": "2026-12-17",
+"loc": "US Remote",
+"pay": 212500.0,
+"terms": [
+"ArgoCD",
+"CloudFormation",
+"OneMedical",
+"PagerDuty",
+"Team 7",
+"TeamNextdoor"
+],
+"themes": [],
+"title": "Senior Software Engineer, Cloud Engineering",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8403853"
+},
+"gh8403856": {
+"dept": "Engineering",
+"first_seen": "2026-12-17",
+"loc": "San Francisco, CA",
+"pay": 212500.0,
+"terms": [
+"ArgoCD",
+"CloudFormation",
+"OneMedical",
+"PagerDuty",
+"Team 7",
+"TeamNextdoor"
+],
+"themes": [],
+"title": "Senior Software Engineer, Cloud Engineering",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8403856"
+},
+"gh8407671": {
+"dept": "Sales",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX",
+"pay": 280000.0,
+"terms": [
+"OneMedical"
+],
+"themes": [
+"pricing"
+],
+"title": "Director, SMB Revenue",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8407671"
+},
+"gh8407672": {
+"dept": "Legal",
+"first_seen": "2026-12-17",
+"loc": "Dallas, TX",
+"pay": 115000.0,
+"terms": [
+"OneMedical",
+"Team 5"
+],
+"themes": [
+"restructuring",
+"ai"
+],
+"title": "Contracts Manager",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8407672"
+}
+}

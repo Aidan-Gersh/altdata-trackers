@@ -1,0 +1,63 @@
+{
+"gh7905050": {
+"dept": "Platform Security",
+"first_seen": "2026-12-17",
+"loc": "New York, New York; Miami, Florida; Remote (USA)",
+"pay": 204000.0,
+"terms": [],
+"themes": [
+"quality"
+],
+"title": "Staff Platform Security Engineer",
+"url": "https://boards.greenhouse.io/embed/job_app?for=gemini&token=7905050&gh_jid=7905050"
+},
+"gh7905301": {
+"dept": "Risk Engineering",
+"first_seen": "2026-12-17",
+"loc": "New York, New York; Miami, Florida; Remote (USA)",
+"pay": 135625.0,
+"terms": [
+"Development",
+"Management"
+],
+"themes": [],
+"title": "Senior Fraud Data Scientist (Credit Card)",
+"url": "https://boards.greenhouse.io/embed/job_app?for=gemini&token=7905301&gh_jid=7905301"
+},
+"gh8074982": {
+"dept": "Platform Security",
+"first_seen": "2026-12-17",
+"loc": "New York, New York; Miami, Florida; Remote (USA)",
+"pay": 247500.0,
+"terms": [
+"KPIs"
+],
+"themes": [],
+"title": "Senior Manager, Platform Security",
+"url": "https://boards.greenhouse.io/embed/job_app?for=gemini&token=8074982&gh_jid=8074982"
+},
+"gh8122744": {
+"dept": "Risk Engineering",
+"first_seen": "2026-12-17",
+"loc": "Scottsdale, Arizona",
+"pay": null,
+"terms": [],
+"themes": [
+"legal"
+],
+"title": "Associate, Fraud Operations (Contractor)",
+"url": "https://boards.greenhouse.io/embed/job_app?for=gemini&token=8122744&gh_jid=8122744"
+},
+"gh8328881": {
+"dept": "Risk Engineering",
+"first_seen": "2026-12-17",
+"loc": "New York, New York; Miami, Florida; Remote (USA)",
+"pay": null,
+"terms": [],
+"themes": [
+"legal"
+],
+"title": "Senior Associate, Fraud Operations",
+"url": "https://boards.greenhouse.io/embed/job_app?for=gemini&token=8328881&gh_jid=8328881"
+}
+}

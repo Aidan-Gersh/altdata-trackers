@@ -1,0 +1,3143 @@
+{
+"gh8530337002": {
+"dept": "Sales Development",
+"first_seen": "2026-12-17",
+"loc": "Remote, North America",
+"pay": 64000.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Sales Development Representative ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8530337002"
+},
+"gh8532272002": {
+"dept": "Sales Development",
+"first_seen": "2026-12-17",
+"loc": "Remote, North America",
+"pay": 71500.0,
+"terms": [
+"DevSecOps",
+"Stage 1",
+"Stage 3"
+],
+"themes": [],
+"title": "Business Development Representative ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8532272002"
+},
+"gh8532274002": {
+"dept": "Sales Development",
+"first_seen": "2026-12-17",
+"loc": "Remote, Ireland; Remote, Spain; Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps",
+"Stage 1",
+"Stage 3"
+],
+"themes": [],
+"title": "Business Development Representative ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8532274002"
+},
+"gh8556658002": {
+"dept": "Enterprise Applications",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 178800.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Applied AI Engineer, Enterprise AI",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8556658002"
+},
+"gh8586632002": {
+"dept": "Platforms Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Engineering Manager, Switchboard",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8586632002"
+},
+"gh8622433002": {
+"dept": "Consulting Delivery",
+"first_seen": "2026-12-17",
+"loc": "Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps",
+"Management",
+"Manager",
+"Managers"
+],
+"themes": [],
+"title": "Senior Professional Services Project Manager (EMEA)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8622433002"
+},
+"gh8623389002": {
+"dept": "Platforms Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, US",
+"pay": 220400.0,
+"terms": [
+"DevSecOps",
+"GitOps"
+],
+"themes": [],
+"title": "Site Reliability Engineer, Infrastructure Platforms \u2014(Intermediate to Staff)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8623389002"
+},
+"gh8627768002": {
+"dept": "SA",
+"first_seen": "2026-12-17",
+"loc": "Remote, Singapore",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Solutions Architect (Singapore) ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8627768002"
+},
+"gh8632446002": {
+"dept": "Sec Engineering",
+"first_seen": "2026-12-17",
+"loc": "Bangalore, India",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"quality",
+"capacity",
+"legal"
+],
+"title": "Staff Software Engineer, Security Foundations",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8632446002"
+},
+"gh8636648002": {
+"dept": "Platforms Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps",
+"Ensure 3"
+],
+"themes": [
+"ai"
+],
+"title": " Engineering Manager, Dedicated Integrations",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8636648002"
+},
+"gh8637995002": {
+"dept": "EMEA - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, KSA; Remote, UAE",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Strategic Account Executive - MENA",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8637995002"
+},
+"gh8640151002": {
+"dept": "APAC - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, Singapore",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Enterprise Account Executive - Singapore ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8640151002"
+},
+"gh8642786002": {
+"dept": "Procurement",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 187200.0,
+"terms": [
+"DevSecOps",
+"FinOps"
+],
+"themes": [],
+"title": "Principal Strategic Sourcing Lead - Technology",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8642786002"
+},
+"gh8646544002": {
+"dept": "Architecture Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada; Remote, United States",
+"pay": 206000.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"capacity",
+"ai"
+],
+"title": "Staff Backend Engineer, Architecture Engineering: Nonlinear Productivity",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8646544002"
+},
+"gh8687958002": {
+"dept": "DevOps Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 156600.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Backend Engineer, Core DevOps: Artifact Central",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8687958002"
+},
+"gh8688078002": {
+"dept": "Sec Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, Israel; Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"quality",
+"ai"
+],
+"title": "Intermediate Software Engineer, Security Factory: Vulnerability Management ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8688078002"
+},
+"gh8689236002": {
+"dept": "DevOps Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 206000.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"ai"
+],
+"title": "Staff Backend Engineer, Core DevOps: CI/CD Artifact Management (PST)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8689236002"
+},
+"gh8689243002": {
+"dept": "DevOps Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Backend Engineer, Core DevOps",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8689243002"
+},
+"gh8691382002": {
+"dept": "AMER - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 155300.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Strategic Account Executive - San Francisco",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8691382002"
+},
+"gh8691859002": {
+"dept": "Customer Success",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Manager, Customer Success",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8691859002"
+},
+"gh8692874002": {
+"dept": "Customer Support",
+"first_seen": "2026-12-17",
+"loc": "Bangalore, India",
+"pay": null,
+"terms": [
+"ChatOps",
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Support Engineer",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8692874002"
+},
+"gh8692880002": {
+"dept": "Customer Support",
+"first_seen": "2026-12-17",
+"loc": "Remote, South Korea",
+"pay": null,
+"terms": [
+"ChatOps",
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Support Engineer",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8692880002"
+},
+"gh8693068002": {
+"dept": "Office of the CTO",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada; Remote, United States",
+"pay": 274400.0,
+"terms": [
+"DevSecOps",
+"Management",
+"Manager",
+"Managers"
+],
+"themes": [],
+"title": "Principal Technical Program Manager",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8693068002"
+},
+"gh8698330002": {
+"dept": "AI Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada",
+"pay": null,
+"terms": [
+"DevSecOps",
+"Vue 3"
+],
+"themes": [],
+"title": "Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8698330002"
+},
+"gh8701290002": {
+"dept": "ASE",
+"first_seen": "2026-12-17",
+"loc": "Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Assigned Support Engineer (EMEA)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8701290002"
+},
+"gh8704363002": {
+"dept": "AI Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada; Remote, Poland; Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps",
+"LangChain",
+"LangGraph"
+],
+"themes": [
+"ai"
+],
+"title": "Backend Engineer (Python),AI Engineering: Agent Foundations",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8704363002"
+},
+"gh8706202002": {
+"dept": "AMER - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 155300.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Strategic Account Executive - Seattle ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8706202002"
+},
+"gh8709925002": {
+"dept": "Customer Support",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada; Remote, United States",
+"pay": 170000.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Assigned Support Engineer (AMER)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8709925002"
+},
+"gh8710061002": {
+"dept": "Dedicated Migrations",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 170000.0,
+"terms": [
+"DevSecOps",
+"PubSec"
+],
+"themes": [],
+"title": "Migration Engineer - GitLab Dedicated",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8710061002"
+},
+"gh8725981002": {
+"dept": "Practice Management",
+"first_seen": "2026-12-17",
+"loc": "Remote, Austria; Remote, Germany",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Engagement Manager, PS Sales - DACH ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8725981002"
+},
+"gh8737840002": {
+"dept": "PubSec - FED",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 163600.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Public Sector Strategic Account Executive, DoW",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8737840002"
+},
+"gh8738179002": {
+"dept": "Sec Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada; Remote, United States",
+"pay": 187200.0,
+"terms": [
+"DevSecOps",
+"Top 10"
+],
+"themes": [
+"quality",
+"ai"
+],
+"title": "Senior Software Engineer, Security Factory: Code Security",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8738179002"
+},
+"gh8742248002": {
+"dept": "AMER - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 143500.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Strategic Account Executive - California ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8742248002"
+},
+"gh8750842002": {
+"dept": "Platforms Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 196000.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Backend Engineer, Platform Enablement",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8750842002"
+},
+"gh8770702002": {
+"dept": "Data Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada; Remote, United States",
+"pay": 206000.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"capacity",
+"winddown",
+"ai"
+],
+"title": "Staff Backend Engineer, Database Automation (Go)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8770702002"
+},
+"gh8773028002": {
+"dept": "DevOps Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, Poland",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Intermediate Backend Engineer, Pipeline Authoring",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8773028002"
+},
+"gh8773546002": {
+"dept": "Platforms Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps",
+"GitOps"
+],
+"themes": [],
+"title": "Site Reliability Engineer, Infrastructure Platforms \u2014 UK (Intermediate to Staff)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8773546002"
+},
+"gh8782471002": {
+"dept": "Talent Acquisition",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Candidate Experience Specialist, Contractor (AMER)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8782471002"
+},
+"gh8783485002": {
+"dept": "SA",
+"first_seen": "2026-12-17",
+"loc": "Remote, South Korea",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Solutions Architect",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8783485002"
+},
+"gh8814596002": {
+"dept": "Enablement",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 179500.0,
+"terms": [
+"DevSecOps",
+"FedRAMP",
+"GitLabs",
+"PubSec"
+],
+"themes": [],
+"title": "Public Sector Enablement Lead",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8814596002"
+},
+"gh8826637002": {
+"dept": "SA",
+"first_seen": "2026-12-17",
+"loc": "Remote, Australia",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Solutions Architect- Sydney ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8826637002"
+},
+"gh8829837002": {
+"dept": "SA",
+"first_seen": "2026-12-17",
+"loc": "Remote, India",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Solutions Architect (Mumbai)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8829837002"
+},
+"gh8838202002": {
+"dept": "Developer Relations",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada; Remote, United States",
+"pay": 154800.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Developer Advocate",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8838202002"
+},
+"gh8838394002": {
+"dept": "Consulting Delivery",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 184060.0,
+"terms": [
+"DevSecOps",
+"Managers"
+],
+"themes": [],
+"title": "Senior Professional Services Engineer - PubSec - Reston, VA",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8838394002"
+},
+"gh8842171002": {
+"dept": "Customer Success",
+"first_seen": "2026-12-17",
+"loc": "Remote, Singapore",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Director of Success Architects",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8842171002"
+},
+"gh8842630002": {
+"dept": "Legal",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 226800.0,
+"terms": [
+"Bring 6",
+"DevSecOps"
+],
+"themes": [
+"winddown"
+],
+"title": "Lead Legal Counsel, Corporate",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8842630002"
+},
+"gh8845483002": {
+"dept": "Monetization & Analytics",
+"first_seen": "2026-12-17",
+"loc": "Remote, United Kingdom; Remote, United States",
+"pay": 187200.0,
+"terms": [
+"CustomersDot",
+"DevSecOps"
+],
+"themes": [
+"quality",
+"pricing",
+"legal"
+],
+"title": "Senior Product Manager, Billing Engine & Platforms Monetization",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8845483002"
+},
+"gh8853843002": {
+"dept": "Data Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada; Remote, United States",
+"pay": 288000.0,
+"terms": [
+"ClickHouse",
+"DevSecOps",
+"FinOps",
+"OpenSearch"
+],
+"themes": [],
+"title": "Director of Engineering, Database Excellence",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8853843002"
+},
+"gh8855883002": {
+"dept": "Enterprise Applications",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 140600.0,
+"terms": [
+"Bring 7",
+"DevSecOps",
+"EntApps",
+"MarTech",
+"RevOps",
+"Strategy"
+],
+"themes": [],
+"title": "Senior IT Product Manager, Salesforce CRM ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8855883002"
+},
+"gh8857335002": {
+"dept": "Consulting Delivery",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 166680.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Professional Services Technical Architect - West ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8857335002"
+},
+"gh8858174002": {
+"dept": "PubSec - FED",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 198200.0,
+"terms": [
+"DevSecOps",
+"FedRAMP"
+],
+"themes": [],
+"title": "Regional Sales Director, National Security Group",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8858174002"
+},
+"gh8858197002": {
+"dept": "AMER - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 148700.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Strategic Account Executive, Northeast",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8858197002"
+},
+"gh8859224002": {
+"dept": "Product Marketing",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada; Remote, United States",
+"pay": 226800.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"ai"
+],
+"title": "Principal Product Marketing Manager, Competitive",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8859224002"
+},
+"gh8859657002": {
+"dept": "Consulting Delivery",
+"first_seen": "2026-12-17",
+"loc": "Remote, Japan",
+"pay": null,
+"terms": [
+"DevSecOps",
+"Managers"
+],
+"themes": [],
+"title": "Senior Professional Services Engineer, Japan",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8859657002"
+},
+"gh8860093002": {
+"dept": "EMEA - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, Germany",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Major Account Executive ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8860093002"
+},
+"gh8860106002": {
+"dept": "EMEA - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, Germany",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Strategic Account Executive",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8860106002"
+},
+"gh8860183002": {
+"dept": "EMEA - Commercial",
+"first_seen": "2026-12-17",
+"loc": "Remote, Switzerland",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Account Executive ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8860183002"
+},
+"gh8860193002": {
+"dept": "EMEA - Commercial",
+"first_seen": "2026-12-17",
+"loc": "Remote, Austria",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Account Executive",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8860193002"
+},
+"gh8860196002": {
+"dept": "SA",
+"first_seen": "2026-12-17",
+"loc": "Remote, France; Remote, Germany; Remote, Netherlands; Remote, Spain; Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"ai"
+],
+"title": "Staff Solutions Architect, AI Subject Matter Expert",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8860196002"
+},
+"gh8860219002": {
+"dept": "EMEA - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, Germany",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Regional Sales Director",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8860219002"
+},
+"gh8860271002": {
+"dept": "EMEA - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Major Account Executive, UK Public Sector",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8860271002"
+},
+"gh8860273002": {
+"dept": "SA",
+"first_seen": "2026-12-17",
+"loc": "Remote, Germany; Remote, Poland; Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"legal"
+],
+"title": "Demo Architect, EMEA",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8860273002"
+},
+"gh8860275002": {
+"dept": "EMEA - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, Netherlands",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Major Account Executive Netherlands",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8860275002"
+},
+"gh8860287002": {
+"dept": "EMEA - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, France",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Major Account Executive, France",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8860287002"
+},
+"gh8861795002": {
+"dept": "ASE",
+"first_seen": "2026-12-17",
+"loc": "Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Manager, Assigned Support Engineering (EMEA)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8861795002"
+},
+"gh8863314002": {
+"dept": "Corporate Affairs",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada; Remote, India; Remote, United States",
+"pay": 206000.0,
+"terms": [
+"DevSecOps",
+"FinOps"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Partner Solutions Manager, Strategic Partnerships",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8863314002"
+},
+"gh8867649002": {
+"dept": "Sec Engineering",
+"first_seen": "2026-12-17",
+"loc": "Bangalore, India",
+"pay": null,
+"terms": [
+"DevSecOps",
+"LangChain",
+"LangGraph",
+"OpenTofu"
+],
+"themes": [
+"ai"
+],
+"title": "Threat Research Engineer",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8867649002"
+},
+"gh8869149002": {
+"dept": "Talent Acquisition",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 116400.0,
+"terms": [
+"DevSecOps",
+"SeekOut"
+],
+"themes": [],
+"title": "Recruiter,  Sales (AMER)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8869149002"
+},
+"gh8869167002": {
+"dept": "Talent Acquisition",
+"first_seen": "2026-12-17",
+"loc": "Remote, Poland; Remote, United Kingdom",
+"pay": 131400.0,
+"terms": [
+"DevSecOps",
+"SeekOut"
+],
+"themes": [],
+"title": "Recruiter, R&D (EMEA)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8869167002"
+},
+"gh8872259002": {
+"dept": "Corporate Affairs",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 226800.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"integration"
+],
+"title": "Corporate Development Director",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8872259002"
+},
+"gh8876823002": {
+"dept": "AMER - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, Brazil",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Public Sector Strategic Account Executive - Brazil",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8876823002"
+},
+"gh8877426002": {
+"dept": "Customer Success Architecture",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 126000.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Customer Success Architect",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8877426002"
+},
+"gh8877428002": {
+"dept": "AMER - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, Brazil",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Strategic Account Executive, Financial Services - Brazil",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8877428002"
+},
+"gh8877434002": {
+"dept": "AMER - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, Brazil",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Strategic Account Executive - Brazil",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8877434002"
+},
+"gh8877510002": {
+"dept": "Customer Support",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada; Remote, United States",
+"pay": 154800.0,
+"terms": [
+"ChatOps",
+"DevSecOps"
+],
+"themes": [],
+"title": "Manager, Support Engineering (AMER)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8877510002"
+},
+"gh8880947002": {
+"dept": "SA",
+"first_seen": "2026-12-17",
+"loc": "Remote, Singapore",
+"pay": null,
+"terms": [
+"DevSecOps",
+"Minimum 2"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Solutions Architect ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8880947002"
+},
+"gh8880999002": {
+"dept": "Customer Success",
+"first_seen": "2026-12-17",
+"loc": "Remote, Japan",
+"pay": null,
+"terms": [
+"DevSecOps",
+"GitFlow",
+"GitOps"
+],
+"themes": [
+"quality"
+],
+"title": "Customer Success Architect, Japan",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8880999002"
+},
+"gh8883078002": {
+"dept": "EMEA - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Regional Director - Public Sector, UK/I",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8883078002"
+},
+"gh8884627002": {
+"dept": "SA",
+"first_seen": "2026-12-17",
+"loc": "Remote, Singapore",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Field CTO ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8884627002"
+},
+"gh8886626002": {
+"dept": "SA",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Sr. Manager, Solutions Architect - SMB",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8886626002"
+},
+"gh8887241002": {
+"dept": "APAC - Commercial",
+"first_seen": "2026-12-17",
+"loc": "Remote, South Korea",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Commercial Account Executive - South Korea",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8887241002"
+},
+"gh8887322002": {
+"dept": "APAC - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, South Korea",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Enterprise Account Executive - South Korea",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8887322002"
+},
+"gh8887399002": {
+"dept": "APAC - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, Singapore",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Strategic Account Executive - Singapore",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8887399002"
+},
+"gh8887401002": {
+"dept": "APAC - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, India",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Strategic Account Executive - India ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8887401002"
+},
+"gh8890389002": {
+"dept": "SA",
+"first_seen": "2026-12-17",
+"loc": "Remote, Japan",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"expansion"
+],
+"title": "Senior Solutions Architect - Japan",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8890389002"
+},
+"gh8891673002": {
+"dept": "AMER - Commercial",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Commercial Account Executive - Mid-Market, Canada",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8891673002"
+},
+"gh8891698002": {
+"dept": "Sec Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, Israel; Remote, Poland; Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps",
+"LangChain",
+"LangGraph",
+"OpenTofu"
+],
+"themes": [
+"ai"
+],
+"title": "Threat Research Engineer, Security Factory: Threat Research",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8891698002"
+},
+"gh8891730002": {
+"dept": "AMER - Commercial",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Public Sector Account Executive, Canada - Local Governments",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8891730002"
+},
+"gh8891752002": {
+"dept": "AMER - Commercial",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 91700.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Commercial Account Executive - Mid-Market, East",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8891752002"
+},
+"gh8891827002": {
+"dept": "Digital Marketing",
+"first_seen": "2026-12-17",
+"loc": "Remote, Australia; Remote, Singapore",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Lead Customer Advocacy Manager, APJ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8891827002"
+},
+"gh8892561002": {
+"dept": "AMER - Commercial",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Regional Sales Director, Canada",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8892561002"
+},
+"gh8893938002": {
+"dept": "JAPAN - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, Japan",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"expansion"
+],
+"title": "Director, Regional Sales",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8893938002"
+},
+"gh8894806002": {
+"dept": "Platforms",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 187200.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"capacity"
+],
+"title": "Senior Product Manager, Switchboard",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8894806002"
+},
+"gh8895468002": {
+"dept": "Monetization Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada; Remote, United States",
+"pay": 270000.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"pricing",
+"ai"
+],
+"title": "Principal Engineer, Monetization Engineering ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8895468002"
+},
+"gh8895523002": {
+"dept": "AMER - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 155300.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Strategic Account Executive - AI, San Francisco   ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8895523002"
+},
+"gh8895531002": {
+"dept": "AMER - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 136300.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Strategic Account Executive -  San Francisco",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8895531002"
+},
+"gh8895702002": {
+"dept": "AMER - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 198200.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Regional Sales Director, Financial Services - NYC ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8895702002"
+},
+"gh8897529002": {
+"dept": "AMER - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 150700.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Major Account Executive, Financial Services - US East ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8897529002"
+},
+"gh8897543002": {
+"dept": "AMER - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 87500.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Commercial Account Executive, Financial Services - US Midwest",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8897543002"
+},
+"gh8897559002": {
+"dept": "AMER - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 150700.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Strategic Account Executive, Financial Services - US Central ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8897559002"
+},
+"gh8906915002": {
+"dept": "SA",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Solutions Architect - East Enterprise team",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8906915002"
+},
+"gh8909618002": {
+"dept": "Core DevOps",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 226800.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"ai"
+],
+"title": "Staff Product Manager, Agentic Planning",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8909618002"
+},
+"gh8912709002": {
+"dept": "DevOps Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Backend Engineer, Source Code: Repository Services (Ruby)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8912709002"
+},
+"gh8912969002": {
+"dept": "Talent Acquisition",
+"first_seen": "2026-12-17",
+"loc": "Remote Ireland; Remote, Netherlands; Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps",
+"SeekOut"
+],
+"themes": [],
+"title": "Sales Recruiter (EMEA)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8912969002"
+},
+"gh8913412002": {
+"dept": "Talent Acquisition",
+"first_seen": "2026-12-17",
+"loc": "Remote, Australia; Remote, Singapore",
+"pay": null,
+"terms": [
+"DevSecOps",
+"SeekOut"
+],
+"themes": [],
+"title": "Recruiter, Sales (APJ)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8913412002"
+},
+"gh8916753002": {
+"dept": "Consulting Delivery",
+"first_seen": "2026-12-17",
+"loc": "Remote Ireland; Remote, France; Remote, Germany; Remote, Spain; Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Manager, Professional Services Engineers, EMEA",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8916753002"
+},
+"gh8918853002": {
+"dept": "ASE",
+"first_seen": "2026-12-17",
+"loc": "Bangalore, India",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Assigned Support Engineer-(Designated / Premier Support)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8918853002"
+},
+"gh8920764002": {
+"dept": "Consulting Delivery",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 175500.0,
+"terms": [
+"DevSecOps",
+"Managers"
+],
+"themes": [],
+"title": "Senior Professional Services Engineer - Charlotte, NC",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8920764002"
+},
+"gh8920912002": {
+"dept": "Enablement",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 226800.0,
+"terms": [
+"DevSecOps",
+"GitLabs"
+],
+"themes": [],
+"title": "Customer Experience Enablement Lead",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8920912002"
+},
+"gh8921380002": {
+"dept": "Architecture Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, Poland; Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Engineering Manager, Architecture Engineering: Async",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8921380002"
+},
+"gh8921443002": {
+"dept": "EMEA - Commercial",
+"first_seen": "2026-12-17",
+"loc": "Remote, France; Remote, Netherlands",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Commercial Account Executive, Belux",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8921443002"
+},
+"gh8922013002": {
+"dept": "Data",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada; Remote, United States",
+"pay": 170000.0,
+"terms": [
+"DataOps",
+"DevSecOps",
+"LightGBM",
+"NumPy",
+"OpenCode"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Data Scientist, Enterprise Analytics",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8922013002"
+},
+"gh8922062002": {
+"dept": "Data",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada; Remote, United States",
+"pay": 206000.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Manager, Data Science",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8922062002"
+},
+"gh8922249002": {
+"dept": "Monetization Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada; Remote, United States",
+"pay": 154800.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"pricing"
+],
+"title": "Intermediate Fullstack Engineer, Subscription Lifecycle ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8922249002"
+},
+"gh8922427002": {
+"dept": "DevOps Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Backend Engineer, Source Code: Repository Services (Ruby) ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8922427002"
+},
+"gh8922693002": {
+"dept": "Product Marketing",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada; Remote, Poland; Remote, United Kingdom; Remote, United States",
+"pay": 187200.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"ai"
+],
+"title": "Staff Technical Writer ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8922693002"
+},
+"gh8922862002": {
+"dept": "Talent Acquisition",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 140600.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Manager, Sales Recruiting (AMER)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8922862002"
+},
+"gh8924789002": {
+"dept": "Talent Acquisition",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada; Remote, United States",
+"pay": 249600.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Principal Executive Recruiter, GTM",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8924789002"
+},
+"gh8926105002": {
+"dept": "Platforms Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, Poland",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Staff Backend Engineer, Performance Enablement",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8926105002"
+},
+"gh8926445002": {
+"dept": "Customer Success",
+"first_seen": "2026-12-17",
+"loc": "Remote, Singapore",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Customer Success Engineer, Singapore",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8926445002"
+},
+"gh8926449002": {
+"dept": "Customer Success",
+"first_seen": "2026-12-17",
+"loc": "Remote, Australia",
+"pay": null,
+"terms": [
+"DevSecOps",
+"GitFlow",
+"GitOps"
+],
+"themes": [
+"quality"
+],
+"title": "Customer Success Architect, Australia",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8926449002"
+},
+"gh8927560002": {
+"dept": "Customer Success",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 170000.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Journey Architect",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8927560002"
+},
+"gh8927630002": {
+"dept": "Security Assurance",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 244100.0,
+"terms": [
+"DevSecOps",
+"FedRAMP",
+"SOC 2"
+],
+"themes": [
+"quality"
+],
+"title": "Principal Security GRC Manager, Legal Assurance (USA)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8927630002"
+},
+"gh8928325002": {
+"dept": "Accounting",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada; Remote, India; Remote, United States",
+"pay": 154800.0,
+"terms": [
+"AuditBoard",
+"DevSecOps"
+],
+"themes": [
+"restructuring",
+"quality",
+"controls",
+"ai"
+],
+"title": "Manager, SOX PMO - Business Process ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8928325002"
+},
+"gh8928552002": {
+"dept": "Office of CFO",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 105800.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Executive Assistant, Office of the CFO",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8928552002"
+},
+"gh8929468002": {
+"dept": "Consulting Delivery",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 124440.0,
+"terms": [
+"Create",
+"DevSecOps",
+"Management",
+"Manager",
+"Managers"
+],
+"themes": [],
+"title": "Professional Services, Program Manager",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8929468002"
+},
+"gh8929514002": {
+"dept": "Renewals - PubSec",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 88200.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Renewals Manager, Public Sector",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8929514002"
+},
+"gh8930224002": {
+"dept": "Sec Engineering",
+"first_seen": "2026-12-17",
+"loc": "Bangalore, India",
+"pay": null,
+"terms": [
+"DevSecOps",
+"OAuth 2.0",
+"OmniAuth",
+"OpenID",
+"SAML 2.0"
+],
+"themes": [
+"ai"
+],
+"title": "Staff Software Engineer, Security Platform: Authentication",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8930224002"
+},
+"gh8931337002": {
+"dept": "Customer Success",
+"first_seen": "2026-12-17",
+"loc": "Remote, Brazil; Remote, Mexico",
+"pay": 126000.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Customer Success LATAM",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8931337002"
+},
+"gh8931347002": {
+"dept": "Customer Success",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 126000.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Customer Success Engineer",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8931347002"
+},
+"gh8932282002": {
+"dept": "Sales Development",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 79100.0,
+"terms": [
+"DevSecOps",
+"Stage 1",
+"Stage 3"
+],
+"themes": [],
+"title": "Business Development Representative, SLED - West",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8932282002"
+},
+"gh8932489002": {
+"dept": "Architecture Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 249600.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8932489002"
+},
+"gh8935315002": {
+"dept": "Platforms Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, Poland",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"capacity",
+"ai"
+],
+"title": "Backend Engineer, Trusted Agentic Development",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8935315002"
+},
+"gh8935860002": {
+"dept": "Field Operations",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 226800.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Principal Revenue Strategist ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8935860002"
+},
+"gh8936091002": {
+"dept": "Consulting Delivery",
+"first_seen": "2026-12-17",
+"loc": "Remote, France",
+"pay": null,
+"terms": [
+"DevSecOps",
+"Management",
+"Manager",
+"Managers"
+],
+"themes": [],
+"title": "Senior Professional Services Project Manager, Paris",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8936091002"
+},
+"gh8936142002": {
+"dept": "EMEA - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, Spain",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Strategic Account Executive - Spain",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8936142002"
+},
+"gh8936156002": {
+"dept": "EMEA - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, Spain",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Strategic Account Executive - Spain ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8936156002"
+},
+"gh8936715002": {
+"dept": "Engagement",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 154800.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"legal",
+"ai"
+],
+"title": "People Safety & Resilience Manager",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8936715002"
+},
+"gh8937275002": {
+"dept": "Sec Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, Israel; Remote, Poland; Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps",
+"LangChain",
+"LangGraph",
+"OpenTofu"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Threat Research Engineer, Security Factory: Threat Research",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8937275002"
+},
+"gh8937803002": {
+"dept": "Customer Success Architecture",
+"first_seen": "2026-12-17",
+"loc": "Remote, France",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Customer Success Architect, France",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8937803002"
+},
+"gh8937862002": {
+"dept": "Practice Management",
+"first_seen": "2026-12-17",
+"loc": "Remote Ireland; Remote, France; Remote, Germany; Remote, Spain; Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Engagement Manager - Professional Services Sales,  EMEA",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8937862002"
+},
+"gh8940485002": {
+"dept": "Solutions Architecture - PubSec",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 152550.0,
+"terms": [
+"DevSecOps",
+"FedRAMP"
+],
+"themes": [],
+"title": "Solutions Architect - Federal",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8940485002"
+},
+"gh8940610002": {
+"dept": "Consulting Delivery",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 278120.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Director, Professional Services Technical Architects",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8940610002"
+},
+"gh8940703002": {
+"dept": "Office of the CTO",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada; Remote, United States",
+"pay": 105800.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Executive Assistant, Office of the CTO ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8940703002"
+},
+"gh8940804002": {
+"dept": "APAC - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, Australia",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"ai"
+],
+"title": "Strategic Enterprise Account Executive (Sydney or Melbourne)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8940804002"
+},
+"gh8940898002": {
+"dept": "AI Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"ai"
+],
+"title": "Backend Engineer (Ruby), AI Engineering: AI Catalog ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8940898002"
+},
+"gh8940964002": {
+"dept": "Enterprise Applications",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 226800.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Manager, Enterprise Application Development Engineering",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8940964002"
+},
+"gh8940982002": {
+"dept": "Enterprise Applications",
+"first_seen": "2026-12-17",
+"loc": "Bangalore, India",
+"pay": null,
+"terms": [
+"DevSecOps",
+"Skills"
+],
+"themes": [
+"ai"
+],
+"title": "Enterprise Applications Developer, Enterprise AI",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8940982002"
+},
+"gh8941364002": {
+"dept": "Solutions Architecture - PubSec",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": null,
+"terms": [
+"DevSecOps",
+"GovRAMP"
+],
+"themes": [],
+"title": "Solutions Architect - SLED (East) ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8941364002"
+},
+"gh8943104002": {
+"dept": "SA",
+"first_seen": "2026-12-17",
+"loc": "Remote",
+"pay": 152000.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Solutions Architect",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8943104002"
+},
+"gh8943636002": {
+"dept": "Talent Acquisition",
+"first_seen": "2026-12-17",
+"loc": "Bangalore, India",
+"pay": null,
+"terms": [
+"DevSecOps",
+"ModernLoop"
+],
+"themes": [
+"restructuring"
+],
+"title": "Candidate Experience Specialist, Team Lead (APJ)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8943636002"
+},
+"gh8944779002": {
+"dept": "Customer Success - PubSec",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 170000.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Sr. Manager, Support Engineering (Public Sector) ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8944779002"
+},
+"gh8945026002": {
+"dept": "Renewals",
+"first_seen": "2026-12-17",
+"loc": "Remote, Brazil",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Renewals Manager - LATAM",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8945026002"
+},
+"gh8945942002": {
+"dept": "Field Operations",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 154800.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Revenue Technology Manager ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8945942002"
+},
+"gh8945959002": {
+"dept": "Field Operations",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 140600.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"erp",
+"ai"
+],
+"title": "Senior Global Process Owner Deal Desk",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8945959002"
+},
+"gh8945990002": {
+"dept": "Talent Acquisition",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 140600.0,
+"terms": [
+"ClearanceJobs",
+"DevSecOps",
+"SeekOut"
+],
+"themes": [
+"legal"
+],
+"title": "Senior Recruiter, Public Sector GTM",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8945990002"
+},
+"gh8948002002": {
+"dept": "Talent Acquisition",
+"first_seen": "2026-12-17",
+"loc": "Remote, Australia",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Candidate Experience Specialist, Contractor (AUS)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8948002002"
+},
+"gh8948050002": {
+"dept": "Talent Acquisition",
+"first_seen": "2026-12-17",
+"loc": "Remote Ireland; Remote, Poland; Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Candidate Experience Specialist, Contractor (EMEA)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8948050002"
+},
+"gh8948559002": {
+"dept": "Office of CPMO",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada; Remote, United States",
+"pay": 105800.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Executive Assistant, Product and Marketing",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8948559002"
+},
+"gh8948619002": {
+"dept": "Customer Success",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 170000.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Journey Architect ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8948619002"
+},
+"gh8949468002": {
+"dept": "Talent Acquisition",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 140600.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"ai"
+],
+"title": "Senior TA Operations Specialist",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8949468002"
+},
+"gh8949667002": {
+"dept": "New Business - EMEA",
+"first_seen": "2026-12-17",
+"loc": "Remote, Netherlands; Remote, Sweden; Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps",
+"Swedish 5",
+"ZoomInfo"
+],
+"themes": [
+"capacity"
+],
+"title": "New Business Account Executive - Nordics",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8949667002"
+},
+"gh8950024002": {
+"dept": "PubSec - FED",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 101700.0,
+"terms": [
+"DevSecOps",
+"GovWin",
+"ZoomInfo"
+],
+"themes": [],
+"title": "New Business Account Executive - DoW",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8950024002"
+},
+"gh8950027002": {
+"dept": "Security Operations",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 140100.0,
+"terms": [
+"Build",
+"DevSecOps",
+"FedRAMP"
+],
+"themes": [
+"legal"
+],
+"title": "Intermediate Security Engineer, Security Incident Response Team (SIRT)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8950027002"
+},
+"gh8950620002": {
+"dept": "Sec Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Intermediate Backend Engineer, Abuse Engineering",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8950620002"
+},
+"gh8950780002": {
+"dept": "AMER - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, Mexico",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Strategic Account Executive, Mexico",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8950780002"
+},
+"gh8950794002": {
+"dept": "Talent Acquisition",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 96200.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Junior Talent Operations Specialist",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8950794002"
+},
+"gh8950909002": {
+"dept": "Sales Development",
+"first_seen": "2026-12-17",
+"loc": "Remote, Japan",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Business Development Representative, Japan",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8950909002"
+},
+"gh8952867002": {
+"dept": "Engineering - Generalist",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada; Remote, United States",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Intermediate Backend Engineer",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8952867002"
+},
+"gh8952874002": {
+"dept": "Engineering - Generalist",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 187200.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Backend Engineer",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8952874002"
+},
+"gh8954207002": {
+"dept": "Field Operations",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 128000.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Executive Assistant, Office of the CRO (EST / CST)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8954207002"
+},
+"gh8955422002": {
+"dept": "Consulting Delivery",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 183060.0,
+"terms": [
+"DevSecOps",
+"Managers"
+],
+"themes": [],
+"title": "Senior Professional Services Engineer - PubSec - Chantilly, VA ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8955422002"
+},
+"gh8955470002": {
+"dept": "Engineering - Generalist",
+"first_seen": "2026-12-17",
+"loc": "Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Intermediate Backend Engineer",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8955470002"
+},
+"gh8955472002": {
+"dept": "Engineering - Generalist",
+"first_seen": "2026-12-17",
+"loc": "Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Backend Engineer",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8955472002"
+},
+"gh8955474002": {
+"dept": "Engineering - Generalist",
+"first_seen": "2026-12-17",
+"loc": "Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Associate Backend Engineer",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8955474002"
+},
+"gh8955478002": {
+"dept": "Engineering - Generalist",
+"first_seen": "2026-12-17",
+"loc": "Remote, Poland",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Intermediate Backend Engineer",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8955478002"
+},
+"gh8955480002": {
+"dept": "Engineering - Generalist",
+"first_seen": "2026-12-17",
+"loc": "Remote, Poland",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Backend Engineer",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8955480002"
+},
+"gh8955887002": {
+"dept": "Talent Acquisition",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 249600.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Principal Executive Recruiter, R&D",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8955887002"
+},
+"gh8956660002": {
+"dept": "Talent Acquisition",
+"first_seen": "2026-12-17",
+"loc": "Bangalore, India",
+"pay": null,
+"terms": [
+"DevSecOps",
+"SeekOut"
+],
+"themes": [],
+"title": "Recruiter, R&D (APJ)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8956660002"
+},
+"gh8957054002": {
+"dept": "Consulting Delivery",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Professional Services Technical Architect - West",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8957054002"
+},
+"gh8957093002": {
+"dept": "Consulting Delivery",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada",
+"pay": null,
+"terms": [
+"Create",
+"DevSecOps",
+"Management",
+"Manager",
+"Managers"
+],
+"themes": [],
+"title": "Professional Services, Program Manager",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8957093002"
+},
+"gh8957104002": {
+"dept": "Field Operations",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Principal Revenue Strategist",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8957104002"
+},
+"gh8957653002": {
+"dept": "Talent Acquisition",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 140600.0,
+"terms": [
+"DevSecOps",
+"SeekOut"
+],
+"themes": [],
+"title": "Senior Recruiter, Product",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8957653002"
+},
+"gh8957660002": {
+"dept": "Talent Acquisition",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 140600.0,
+"terms": [
+"DevSecOps",
+"SeekOut"
+],
+"themes": [],
+"title": "Senior Recruiter, Security",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8957660002"
+},
+"gh8959549002": {
+"dept": "Sales Development",
+"first_seen": "2026-12-17",
+"loc": "Remote, Australia",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Business Development Representative, Australia\t",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8959549002"
+},
+"gh8961873002": {
+"dept": "Consulting Delivery",
+"first_seen": "2026-12-17",
+"loc": "Remote, France; Remote, Spain",
+"pay": null,
+"terms": [
+"DevSecOps",
+"Managers"
+],
+"themes": [],
+"title": "Professional Services Technical Architect, EMEA",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8961873002"
+},
+"gh8962191002": {
+"dept": "Architecture Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, United Kingdom",
+"pay": null,
+"terms": [
+"AutoFlow",
+"DevSecOps"
+],
+"themes": [],
+"title": "Backend Engineer (Go), Primitives: Workflow Engine",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8962191002"
+},
+"gh8962373002": {
+"dept": "AMER - Commercial",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 122900.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Commercial Account Executive, Named - East",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8962373002"
+},
+"gh8963537002": {
+"dept": "Global Digital - EMEA",
+"first_seen": "2026-12-17",
+"loc": "Remote Ireland; Remote, France; Remote, Germany; Remote, Spain; Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Manager, SMB Regional Sales",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8963537002"
+},
+"gh8963786002": {
+"dept": "Data",
+"first_seen": "2026-12-17",
+"loc": "Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps",
+"LightGBM",
+"NumPy",
+"OpenCode"
+],
+"themes": [
+"ai"
+],
+"title": "Data Scientist, Enterprise Analytics",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8963786002"
+},
+"gh8965446002": {
+"dept": "Platforms Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada; Remote, United States",
+"pay": 203000.0,
+"terms": [
+"DevSecOps",
+"Theseus"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Engineering Manager, GitLab Delivery",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8965446002"
+},
+"gh8965449002": {
+"dept": "Data Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": null,
+"terms": [
+"ClickHouse",
+"DevSecOps",
+"OpenSearch"
+],
+"themes": [],
+"title": "Staff Backend Engineer, Unified Search and Query API",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8965449002"
+},
+"gh8965472002": {
+"dept": "AI Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"ai"
+],
+"title": "Staff Backend Engineer, SF Extensibility and Ecosystem",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8965472002"
+},
+"gh8966976002": {
+"dept": "Digital Marketing",
+"first_seen": "2026-12-17",
+"loc": "Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Account Based Marketing Manager ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8966976002"
+},
+"gh8967026002": {
+"dept": "Consulting Delivery",
+"first_seen": "2026-12-17",
+"loc": "Remote, KSA",
+"pay": null,
+"terms": [
+"DevSecOps",
+"Managers"
+],
+"themes": [],
+"title": "Professional Services Technical Architect - KSA",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8967026002"
+},
+"gh8968064002": {
+"dept": "ASE",
+"first_seen": "2026-12-17",
+"loc": "Remote, Australia",
+"pay": null,
+"terms": [
+"DevSecOps",
+"PagerDuty",
+"Severity 1"
+],
+"themes": [],
+"title": "Incident & Escalation Lead- Enterprise Customers   ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8968064002"
+},
+"gh8968272002": {
+"dept": "SA",
+"first_seen": "2026-12-17",
+"loc": "Remote, Germany",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Solutions Architect",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8968272002"
+},
+"gh8968436002": {
+"dept": "Customer Success",
+"first_seen": "2026-12-17",
+"loc": "Remote, KSA",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Customer Success Engineer, MEA",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8968436002"
+},
+"gh8970034002": {
+"dept": "Corporate Security",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada; Remote, United States",
+"pay": 203000.0,
+"terms": [
+"ConductorOne",
+"DevSecOps",
+"FedRAMP",
+"OpenTofu"
+],
+"themes": [
+"restructuring",
+"ai"
+],
+"title": "Staff Security Engineer, IAM",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8970034002"
+},
+"gh8970731002": {
+"dept": "SA",
+"first_seen": "2026-12-17",
+"loc": "Remote, Netherlands",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Solutions Architect - NL",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8970731002"
+},
+"gh8970747002": {
+"dept": "SA",
+"first_seen": "2026-12-17",
+"loc": "Remote, Sweden",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Solutions Architect - SWE",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8970747002"
+},
+"gh8970755002": {
+"dept": "SA",
+"first_seen": "2026-12-17",
+"loc": "Remote, Poland",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Solutions Architect - PL",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8970755002"
+},
+"gh8970783002": {
+"dept": "SA",
+"first_seen": "2026-12-17",
+"loc": "Remote, Brazil",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Manager, Solutions Architects LATAM ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8970783002"
+},
+"gh8970804002": {
+"dept": "Enterprise Applications",
+"first_seen": "2026-12-17",
+"loc": "Bangalore, India",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Quality Assurance Engineer",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002"
+},
+"gh8971670002": {
+"dept": "SA",
+"first_seen": "2026-12-17",
+"loc": "Remote, Brazil",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Solutions Architect, LATAM Multisector",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8971670002"
+},
+"gh8971680002": {
+"dept": "SA",
+"first_seen": "2026-12-17",
+"loc": "Remote, Brazil",
+"pay": null,
+"terms": [
+"DevSecOps",
+"Lei 13",
+"Lei 14"
+],
+"themes": [],
+"title": "Senior Solutions Architect, LATAM Public Sector",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8971680002"
+},
+"gh8972130002": {
+"dept": "EMEA - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, France",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Strategic Account Executive, France",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8972130002"
+},
+"gh8972492002": {
+"dept": "SA",
+"first_seen": "2026-12-17",
+"loc": "Remote, Netherlands",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Solutions Architect - NL",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8972492002"
+},
+"gh8972513002": {
+"dept": "SA",
+"first_seen": "2026-12-17",
+"loc": "Remote, Israel",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Solutions Architect - ISR",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8972513002"
+},
+"gh8973111002": {
+"dept": "Engineering - Generalist",
+"first_seen": "2026-12-17",
+"loc": "Remote, Israel",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Intermediate Backend Engineer",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8973111002"
+},
+"gh8973239002": {
+"dept": "Architecture Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8973239002"
+},
+"gh8973240002": {
+"dept": "Architecture Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8973240002"
+},
+"gh8973337002": {
+"dept": "Platforms Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada",
+"pay": null,
+"terms": [
+"DevSecOps",
+"GitOps"
+],
+"themes": [],
+"title": "Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8973337002"
+},
+"gh8974092002": {
+"dept": "Enterprise Applications",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 152700.0,
+"terms": [
+"DevSecOps",
+"Manager"
+],
+"themes": [],
+"title": "Senior Program Manager, Enterprise Technology & AI",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8974092002"
+},
+"gh8974592002": {
+"dept": "Data Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, United Kingdom",
+"pay": null,
+"terms": [
+"ClickHouse",
+"DevSecOps",
+"JetStream"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Backend Engineer, GitLab Orbit",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8974592002"
+},
+"gh8974924002": {
+"dept": "Corporate Events",
+"first_seen": "2026-12-17",
+"loc": "Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Manager, Global Events",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8974924002"
+},
+"gh8976511002": {
+"dept": "AMER - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 143500.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Strategic Account Executive - SoCal  ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8976511002"
+},
+"gh8976546002": {
+"dept": "Field Operations",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 226800.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"restructuring",
+"ai"
+],
+"title": "Director, Ecosystem Operations",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8976546002"
+},
+"gh8976711002": {
+"dept": "Solutions Architecture - PubSec",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": null,
+"terms": [
+"DevSecOps",
+"FedRAMP",
+"GovCloud",
+"PubSec"
+],
+"themes": [
+"ai"
+],
+"title": "Staff Solutions Architect AI Subject Matter Expert - Public Sector ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8976711002"
+},
+"gh8977003002": {
+"dept": "AMER - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 200800.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Regional Sales Director - California ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8977003002"
+},
+"gh8977490002": {
+"dept": "SA",
+"first_seen": "2026-12-17",
+"loc": "Remote, Japan",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"expansion"
+],
+"title": "Senior Solutions Architect (Japan)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8977490002"
+},
+"gh8977518002": {
+"dept": "SA",
+"first_seen": "2026-12-17",
+"loc": "Remote, Singapore",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"ai"
+],
+"title": "Solutions Architect (Singapore)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8977518002"
+},
+"gh8978340002": {
+"dept": "Platforms Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, Poland",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"ai"
+],
+"title": "Staff Backend Engineer, Trusted Agentic Development",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8978340002"
+},
+"gh8979205002": {
+"dept": "Monetization & Analytics",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 154800.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [
+"pricing",
+"ai"
+],
+"title": "Senior Pricing GTM Strategist",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8979205002"
+},
+"gh8979358002": {
+"dept": "Data Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, Poland",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Backend Engineer",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8979358002"
+},
+"gh8980155002": {
+"dept": "Consulting Delivery",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 216480.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Manager of Public Sector, Professional Services",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8980155002"
+},
+"gh8980159002": {
+"dept": "SA",
+"first_seen": "2026-12-17",
+"loc": "Remote, South Korea",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Solutions Architect (South Korea)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8980159002"
+},
+"gh8980289002": {
+"dept": "SA",
+"first_seen": "2026-12-17",
+"loc": "Remote, Australia",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Solutions Architect (Australia)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8980289002"
+},
+"gh8981301002": {
+"dept": "Legal",
+"first_seen": "2026-12-17",
+"loc": "Remote, Netherlands",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Counsel, Senior Compliance Specialist ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8981301002"
+},
+"gh8982284002": {
+"dept": "AI",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 222600.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Staff Product Manager, AI Custom Models",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8982284002"
+},
+"gh8983737002": {
+"dept": "AMER - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, United States",
+"pay": 150700.0,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Major Account Executive, Financial Services - Southeast",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8983737002"
+},
+"gh8985068002": {
+"dept": "EMEA - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, Netherlands",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Account Executive, Netherlands Public Sector",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8985068002"
+},
+"gh8985119002": {
+"dept": "Renewals",
+"first_seen": "2026-12-17",
+"loc": "Remote Ireland; Remote, France; Remote, Germany; Remote, Spain; Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Renewals Manager - Germany ",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8985119002"
+},
+"gh8985127002": {
+"dept": "Renewals",
+"first_seen": "2026-12-17",
+"loc": "Remote Ireland; Remote, France; Remote, Germany; Remote, Spain; Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior Renewals Manager - France",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8985127002"
+},
+"gh8986265002": {
+"dept": "Talent Acquisition",
+"first_seen": "2026-12-17",
+"loc": "Remote Ireland; Remote, Netherlands; Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps",
+"SeekOut"
+],
+"themes": [],
+"title": "Recruiter, Sales (EMEA) - German Speaking",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8986265002"
+},
+"gh8986627002": {
+"dept": "EMEA - Enterprise",
+"first_seen": "2026-12-17",
+"loc": "Remote, France; Remote, Spain; Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps"
+],
+"themes": [],
+"title": "Strategic Account Executive - Spain",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8986627002"
+},
+"gh8987324002": {
+"dept": "Security & Compliance",
+"first_seen": "2026-12-17",
+"loc": "Remote, United Kingdom",
+"pay": null,
+"terms": [
+"DevSecOps",
+"OAuth 2.0",
+"OpenID",
+"SAML 2.0"
+],
+"themes": [
+"ai"
+],
+"title": "Staff Product Manager, Authentication",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8987324002"
+},
+"gh8987667002": {
+"dept": "Digital Experience",
+"first_seen": "2026-12-17",
+"loc": "Remote, Canada; Remote, United States",
+"pay": 187200.0,
+"terms": [
+"ContentSquare",
+"DevSecOps"
+],
+"themes": [],
+"title": "Senior UX Designer, Marketing",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8987667002"
+},
+"gh8989026002": {
+"dept": "Platforms Engineering",
+"first_seen": "2026-12-17",
+"loc": "Remote, Poland",
+"pay": null,
+"terms": [
+"DevSecOps",
+"GitOps"
+],
+"themes": [],
+"title": "Site Reliability Engineer, Infrastructure Platforms \u2014 (Intermediate to Staff)",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8989026002"
+}
+}
