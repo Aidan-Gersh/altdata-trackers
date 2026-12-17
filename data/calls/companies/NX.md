@@ -1,6 +1,6 @@
 # NX: earnings call lie detector, FY2026 Q4 call (2026-12-11)
 
-_Quanex Building Products CORP. Why it's here: idea screen: Earnings drop. Updated 2026-12-15._
+_NX. Why it's here: idea screen: Earnings drop. Updated 2026-12-17._
 
 
 Shift score **94/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analysts re-asking up (7.1 vs usual 0.0); hedging in the script up (9.8 vs usual 7.9); negations in answers up (9.9 vs usual 8.2).

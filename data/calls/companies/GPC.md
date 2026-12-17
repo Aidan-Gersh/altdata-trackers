@@ -1,11 +1,11 @@
 # GPC: earnings call lie detector, FY2026 Q3 call (2026-10-20)
 
-_GENUINE PARTS CO. Why it's here: idea screen: Spinoff mention (8-K). Updated 2026-12-15._
+_GPC. Why it's here: idea screen: Spinoff mention (8-K). Updated 2026-12-17._
 
 
 Shift score **91/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analyst skepticism up (6.3 vs usual 2.9); script much rosier than Q&A up (5.53 vs usual -2.0); extreme-positive words in the script up (1.23 vs usual 0.4).
 
-Executives: Court Carruthers (CEO), Bert Nappier (CFO), Will Stengel (CEO). 11 questions from 5 analysts.
+Executives: Bert Nappier (CFO), Court Carruthers (CEO), Will Stengel (CEO). 11 questions from 5 analysts.
 
 ## Score history (oldest to newest)
 
@@ -17,7 +17,7 @@ Executives: Court Carruthers (CEO), Bert Nappier (CFO), Will Stengel (CEO). 11 q
 | FY2025 Q3 | 2025-10-21 | 65 | 21.18 | 11.8 | 5.9 | 2.11 | 1.3 | hedging in answers up (21.18 vs usual 17.3); "as you know / obviously" phrases up (3.83 vs usual 2.5); hedging in the script up (12.54 vs usual 9.7) |
 | FY2025 Q4 | 2026-02-17 | 83 | 17.57 | 25.0 | 0.0 | 5.54 | 2.66 | non-answers up (25 vs usual 9.9); analyst skepticism up (5.54 vs usual 2.2); script much rosier than Q&A up (2.66 vs usual -1.2) |
 | FY2026 Q1 | 2026-04-21 | 16 | 21.23 | 0.0 | 0.0 | 1.25 | -5.53 | "as you know / obviously" phrases up (4.18 vs usual 2.6); hedging in the script up (14.25 vs usual 10.3); hedging in answers up (21.23 vs usual 18.1) |
-| FY2026 Q2 | 2026-07-21 | 17 | 19.61 | 10.0 | 0.0 | 5.04 | -5.8 | analyst skepticism up (5.04 vs usual 2.6) |
+| FY2026 Q2 | 2026-07-21 | 18 | 19.61 | 10.0 | 0.0 | 5.04 | -5.8 | analyst skepticism up (5.04 vs usual 2.6) |
 | FY2026 Q3 | 2026-10-20 | 91 | 22.79 | 9.1 | 0.0 | 6.3 | 5.53 | analyst skepticism up (6.3 vs usual 2.9); script much rosier than Q&A up (5.53 vs usual -2.0); extreme-positive words in the script up (1.23 vs usual 0.4) |
 
 ## Most evasive answers on this call

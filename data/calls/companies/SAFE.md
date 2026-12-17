@@ -1,9 +1,9 @@
 # SAFE: earnings call lie detector, FY2026 Q3 call (2026-11-03)
 
-_Safehold Inc.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-15._
+_SAFE. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-17._
 
 
-Shift score **92/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analyst skepticism up (3.81 vs usual 1.2); "as you know / obviously" phrases up (6.61 vs usual 3.5); analyst tone down (-3.81 vs usual -0.0).
+Shift score **91/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analyst skepticism up (3.81 vs usual 1.2); "as you know / obviously" phrases up (6.61 vs usual 3.5); analyst tone down (-3.81 vs usual -0.0).
 
 Executives: Jay Sugarman (CEO), Brett Asnas (CFO). 17 questions from 6 analysts.
 
@@ -18,7 +18,7 @@ Executives: Jay Sugarman (CEO), Brett Asnas (CFO). 17 questions from 6 analysts.
 | FY2025 Q4 | 2026-02-12 | 19 | 12.04 | 6.7 | 0.0 | 1.16 | 0.48 | management tone in Q&A down (-0.48 vs usual 1.1) |
 | FY2026 Q1 | 2026-04-30 | 59 | 17.44 | 0.0 | 0.0 | 3.02 | -1.09 | analyst skepticism up (3.02 vs usual 1.0); answers that miss the question up (86.7 vs usual 52.1); negations in answers up (13.08 vs usual 8.8) |
 | FY2026 Q2 | 2026-07-30 | 56 | 19.43 | 5.6 | 0.0 | 0.0 | 2.0 | script much rosier than Q&A up (2 vs usual -1.2) |
-| FY2026 Q3 | 2026-11-03 | 92 | 19.82 | 5.9 | 0.0 | 3.81 | -2.2 | analyst skepticism up (3.81 vs usual 1.2); "as you know / obviously" phrases up (6.61 vs usual 3.5); analyst tone down (-3.81 vs usual -0.0) |
+| FY2026 Q3 | 2026-11-03 | 91 | 19.82 | 5.9 | 0.0 | 3.81 | -2.2 | analyst skepticism up (3.81 vs usual 1.2); "as you know / obviously" phrases up (6.61 vs usual 3.5); analyst tone down (-3.81 vs usual -0.0) |
 
 ## Most evasive answers on this call
 

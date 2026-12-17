@@ -1,6 +1,6 @@
 # LUNR: earnings call lie detector, FY2026 Q3 call (2026-11-12)
 
-_Intuitive Machines, Inc.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-15._
+_LUNR. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-17._
 
 
 Shift score **80/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analyst skepticism up (2.9 vs usual 1.5); script much rosier than Q&A up (9.28 vs usual 4.6); management tone in Q&A down (0 vs usual 2.1).
@@ -15,7 +15,7 @@ Executives: Steve Altemus (CFO). 29 questions from 11 analysts.
 | FY2025 Q2 | 2025-08-07 |  | 8.8 | 0.0 | 0.0 | 0.0 | 3.69 |  |
 | FY2025 Q3 | 2025-11-04 |  | 11.04 | 0.0 | 0.0 | 2.09 | 0.77 |  |
 | FY2025 Q4 | 2026-03-19 | 84 | 7.09 | 7.1 | 0.0 | 2.0 | 4.82 | analyst tone down (-1 vs usual 2.3); non-answers up (7.1 vs usual 2.2); script much rosier than Q&A up (4.82 vs usual 2.1) |
-| FY2026 Q1 | 2026-05-14 | 36 | 9.07 | 4.5 | 0.0 | 0.0 | 7.3 | script much rosier than Q&A up (7.3 vs usual 2.8) |
+| FY2026 Q1 | 2026-05-14 | 37 | 9.07 | 4.5 | 0.0 | 0.0 | 7.3 | script much rosier than Q&A up (7.3 vs usual 2.8) |
 | FY2026 Q2 | 2026-08-13 | 73 | 9.0 | 5.3 | 0.0 | 1.78 | 9.09 | script much rosier than Q&A up (9.09 vs usual 3.7); answers that miss the question up (63.2 vs usual 49.5); hedging in the script up (5.69 vs usual 3.7) |
 | FY2026 Q3 | 2026-11-12 | 80 | 10.63 | 3.4 | 0.0 | 2.9 | 9.28 | analyst skepticism up (2.9 vs usual 1.5); script much rosier than Q&A up (9.28 vs usual 4.6); management tone in Q&A down (0 vs usual 2.1) |
 

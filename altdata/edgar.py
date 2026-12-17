@@ -89,6 +89,10 @@ def full_text_search(query, forms=None, start=None, end=None, ciks=None, max_hit
                 "period": s.get("period_ending"),
                 "file": fname,
                 "exhibit": (s.get("file_type") or "").upper().startswith("EX"),
+                "file_type": s.get("file_type") or "",
+                "description": s.get("file_description") or "",
+                "items": ",".join(s.get("items") or []),
+                "accession": adsh,
                 "url": f"https://www.sec.gov/Archives/edgar/data/{cik}/{adsh.replace('-', '')}/{fname}" if cik else None,
             })
         frm += len(hits)

@@ -1,0 +1,68 @@
+# CONFERENCE vs EARNINGS CALL TONE (conf_watch.py). Free on GitHub's computers, no Claude credits.
+# Output: data/conferences/LATEST.md (also in the Monday digest email and Pitch HQ). Guide: CONFERENCES.md
+# To run it now: Actions tab > Conference vs earnings call tone > Run workflow.
+# To fill the "Did it work?" table: Run workflow with backfill_days = 365 (takes up to ~2 hours).
+name: Conference vs earnings call tone
+
+on:
+  schedule:
+    - cron: "40 12 * * 1"    # Monday 12:40 UTC = 7:40 AM Michigan time (before the 14:00 UTC digest)
+    - cron: "40 12 * * 4"    # Thursday too: conference weeks cluster (Sept, Nov-Dec, JPM in January, March)
+  workflow_dispatch:
+    inputs:
+      backfill_days:
+        description: "Also score this many past days (0 = normal run, 365 = fill a year of history)"
+        default: "0"
+  push:                      # also runs when Claude pushes changes to this tool on a test branch
+    branches: ["claude/**"]
+    paths: ["conf_watch.py", "altdata/conftone.py", "conferences.yaml", ".github/workflows/conferences.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: conferences
+  cancel-in-progress: false
+
+jobs:
+  conferences:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Offline self-test
+        run: python examples/test_conferences.py
+
+      - name: Compare conference remarks with the earnings call
+        env:
+          ALTDATA_CONTACT: ${{ secrets.ALTDATA_CONTACT }}
+          BACKFILL: ${{ github.event.inputs.backfill_days || '0' }}
+        run: python conf_watch.py --backfill "$BACKFILL"
+
+      - name: Add the "Why it matters" box
+        if: always()
+        run: python why.py || true
+
+      - name: Save the reports into the repo
+        if: always()
+        run: |
+          git config user.name "altdata-watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/conferences
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "Conference vs call tone $(date -u +%Y-%m-%d) [skip ci]"
+            for i in 1 2 3; do
+              git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin HEAD:"${GITHUB_REF_NAME}" && break
+              sleep 10
+            done
+          fi

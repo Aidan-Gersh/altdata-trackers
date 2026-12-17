@@ -1,6 +1,6 @@
 # ORA: earnings call lie detector, FY2026 Q3 call (2026-11-05)
 
-_ORMAT TECHNOLOGIES, INC.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-15._
+_ORA. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-17._
 
 
 Shift score **83/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: non-answers up (31.2 vs usual 9.3); "as you know / obviously" phrases up (4.46 vs usual 3.0); negations in answers up (12.03 vs usual 6.6).
@@ -14,10 +14,10 @@ Executives: Assi Ginzburg (CFO), Doron Blachar (CEO). 16 questions from 7 analys
 | FY2024 Q2 | 2024-08-07 |  | 10.81 | 0.0 | 5.0 | 0.84 | 14.24 |  |
 | FY2024 Q4 | 2025-02-27 |  | 8.33 | 13.3 | 0.0 | 0.0 | 10.13 |  |
 | FY2025 Q1 | 2025-05-08 |  | 10.9 | 0.0 | 0.0 | 0.0 | 9.89 |  |
-| FY2025 Q2 | 2025-08-09 | 40 | 5.88 | 6.7 | 0.0 | 3.23 | 9.54 | analyst skepticism up (3.23 vs usual 0.3); negations in answers up (9.04 vs usual 6.2) |
+| FY2025 Q2 | 2025-08-09 | 41 | 5.88 | 6.7 | 0.0 | 3.23 | 9.54 | analyst skepticism up (3.23 vs usual 0.3); negations in answers up (9.04 vs usual 6.2) |
 | FY2025 Q4 | 2026-02-26 | 81 | 9.61 | 8.3 | 0.0 | 1.96 | 12.16 | answers that miss the question up (75 vs usual 52.4); hedging in the script up (8.63 vs usual 5.4) |
 | FY2026 Q1 | 2026-05-07 | 78 | 9.17 | 20.0 | 0.0 | 0.0 | 7.6 | non-answers up (20 vs usual 5.7); "as you know / obviously" phrases up (3.93 vs usual 2.7); answers that miss the question up (70 vs usual 56.9) |
-| FY2026 Q2 | 2026-08-06 | 89 | 4.88 | 16.7 | 0.0 | 4.79 | 9.51 | analyst skepticism up (4.79 vs usual 1.0); analyst tone down (-2.4 vs usual 1.1); non-answers up (16.7 vs usual 8.0) |
+| FY2026 Q2 | 2026-08-06 | 88 | 4.88 | 16.7 | 0.0 | 4.79 | 9.51 | analyst skepticism up (4.79 vs usual 1.0); analyst tone down (-2.4 vs usual 1.1); non-answers up (16.7 vs usual 8.0) |
 | FY2026 Q3 | 2026-11-05 | 83 | 9.36 | 31.2 | 0.0 | 2.41 | 8.2 | non-answers up (31.2 vs usual 9.3); "as you know / obviously" phrases up (4.46 vs usual 3.0); negations in answers up (12.03 vs usual 6.6) |
 
 ## Most evasive answers on this call

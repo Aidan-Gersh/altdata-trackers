@@ -1,11 +1,11 @@
 # ORCL: earnings call lie detector, FY2027 Q2 call (2026-12-14)
 
-_ORACLE CORP. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-15._
+_ORCL. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-17._
 
 
 Shift score **84/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: non-answers up (28.6 vs usual 13.5); hedging in answers up (17.33 vs usual 9.3); analyst tone down (-2.56 vs usual 3.5).
 
-Executives: Mike Sicilia (CFO), Clay Magouyrk (CEO). 7 questions from 7 analysts.
+Executives: Clay Magouyrk (CEO), Mike Sicilia (CFO). 7 questions from 7 analysts.
 
 ## Score history (oldest to newest)
 

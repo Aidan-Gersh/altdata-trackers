@@ -1,6 +1,6 @@
 # SF: earnings call lie detector, FY2026 Q3 call (2026-10-21)
 
-_STIFEL FINANCIAL CORP. Why it's here: idea screen: Insider buying. Updated 2026-12-15._
+_SF. Why it's here: idea screen: Insider buying. Updated 2026-12-17._
 
 
 Shift score **82/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analysts re-asking up (12.5 vs usual 0.0); analyst tone down (-5.42 vs usual 3.0); management tone in Q&A down (-0.29 vs usual 0.9).
@@ -13,10 +13,10 @@ Executives: not identified. 16 questions from 6 analysts.
 |---|---|---|---|---|---|---|---|---|
 | FY2024 Q4 | 2025-01-29 |  | 21.91 | 9.5 | 0.0 | 1.49 | 7.16 |  |
 | FY2025 Q1 | 2025-04-23 |  | 21.07 | 23.1 | 0.0 | 0.0 | 0.21 |  |
-| FY2025 Q2 | 2025-07-30 | 43 | 13.77 | 20.0 | 0.0 | 0.95 | 8.73 | negations in answers up (13.77 vs usual 9.6) |
+| FY2025 Q2 | 2025-07-30 | 44 | 13.77 | 20.0 | 0.0 | 0.95 | 8.73 | negations in answers up (13.77 vs usual 9.6) |
 | FY2025 Q3 | 2025-10-22 | 29 | 15.25 | 18.2 | 0.0 | 0.0 | 22.9 | script much rosier than Q&A up (22.9 vs usual 6.5); "as you know / obviously" phrases up (4.54 vs usual 2.5); negations in answers up (15.25 vs usual 10.6) |
-| FY2025 Q4 | 2026-01-28 | 42 | 14.7 | 5.6 | 0.0 | 1.29 | 19.8 | script much rosier than Q&A up (19.8 vs usual 9.8) |
-| FY2026 Q1 | 2026-04-22 | 86 | 18.23 | 14.3 | 0.0 | 6.56 | 5.75 | analyst skepticism up (6.56 vs usual 0.9); analyst tone down (-4.38 vs usual 4.0); hedging in the script up (6.69 vs usual 5.3) |
+| FY2025 Q4 | 2026-01-28 | 43 | 14.7 | 5.6 | 0.0 | 1.29 | 19.8 | script much rosier than Q&A up (19.8 vs usual 9.8) |
+| FY2026 Q1 | 2026-04-22 | 85 | 18.23 | 14.3 | 0.0 | 6.56 | 5.75 | analyst skepticism up (6.56 vs usual 0.9); analyst tone down (-4.38 vs usual 4.0); hedging in the script up (6.69 vs usual 5.3) |
 | FY2026 Q2 | 2026-07-22 | 20 | 14.42 | 0.0 | 0.0 | 4.49 | 10.33 | analyst skepticism up (4.49 vs usual 1.7) |
 | FY2026 Q3 | 2026-10-21 | 82 | 13.78 | 0.0 | 12.5 | 3.1 | 9.87 | analysts re-asking up (12.5 vs usual 0.0); analyst tone down (-5.42 vs usual 3.0); management tone in Q&A down (-0.29 vs usual 0.9) |
 

@@ -1,6 +1,6 @@
 # GLPI: earnings call lie detector, FY2026 Q3 call (2026-10-30)
 
-_Gaming & Leisure Properties, Inc.. Why it's here: idea screen: Insider buying. Updated 2026-12-15._
+_GLPI. Why it's here: idea screen: Insider buying. Updated 2026-12-17._
 
 
 Shift score **92/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analyst skepticism up (4.55 vs usual 2.4); answers that miss the question up (58.6 vs usual 44.5); analyst tone down (-1.14 vs usual 1.1).
