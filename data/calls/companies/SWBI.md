@@ -1,6 +1,6 @@
 # SWBI: earnings call lie detector, FY2027 Q2 call (2026-12-10)
 
-_SMITH & WESSON BRANDS, INC.. Why it's here: top market-wide flag this week. Updated 2026-12-15._
+_SWBI. Why it's here: top market-wide flag this week. Updated 2026-12-17._
 
 
 Shift score **90/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: non-answers up (14.3 vs usual 0.0); script much rosier than Q&A up (7.75 vs usual -7.8); extreme-positive words in the script up (1.23 vs usual 0.5).

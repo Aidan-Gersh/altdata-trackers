@@ -35,3 +35,13 @@ run_date,step,status,note
 2026-12-15,save scores,OK,"1,656 calls in scores.csv"
 2026-12-15,deep dives,OK,31 company reports
 2026-12-15,write report,OK,data/calls/LATEST.md
+2026-12-17,universe,OK,"175 of your names: AA, ABTC, ABX, ACDC, ACHR, ACMR, ACP, ADBE, ADNT, AGXI, ALB, ALHC, ALKT, AMPX, AMRC, APLD, ARDX, ARKO, ASIX, ASND, ATEC, AUGO, AVTR, BALY, BFH, BH, BHVN, BKV, BLBD, BN, BORR, BROS, BULL, BUR, CAI, CALX, CAT, CBIO, CENX, CLF, CLS, CMI, COCO, COLL, CORZ, COUR, CRC, CRCL, CRDO, CRL, "
+2026-12-17,download,OK,2.31 GB in 7s
+2026-12-17,index,OK,"228,415 usable calls, 6,596 companies, latest 2026-12-18"
+2026-12-17,not in source,NOTE,"ACP, AGXI, DDS, FIZZ, FRHC, GAIIX, IESC, LKFN, PBT, THO, TXO, VVVV, XRPN"
+2026-12-17,to score,OK,437 calls (69 from the last 8 days)
+2026-12-17,scoring,OK,"72 scored, 365 stubs/no Q&A skipped, 5s"
+2026-12-17,save scores,OK,"1,686 calls in scores.csv"
+2026-12-17,company names,FAILED,403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers_exchange.json
+2026-12-17,deep dives,OK,30 company reports
+2026-12-17,write report,OK,data/calls/LATEST.md

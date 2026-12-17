@@ -1,6 +1,6 @@
 # ALKT: earnings call lie detector, FY2026 Q3 call (2026-10-28)
 
-_ALKAMI TECHNOLOGY, INC.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-15._
+_ALKT. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-17._
 
 
 Shift score **81/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analyst skepticism up (6.26 vs usual 1.6); analyst tone down (-2.09 vs usual 3.9); answers that miss the question up (52.9 vs usual 38.9).
@@ -16,7 +16,7 @@ Executives: Cassandra Hudson (CFO), Alex Shootman (CEO). 17 questions from 6 ana
 | FY2025 Q2 | 2025-07-31 |  | 10.82 | 0.0 | 0.0 | 1.15 | 6.33 |  |
 | FY2025 Q3 | 2025-10-31 | 66 | 2.9 | 5.6 | 0.0 | 2.19 | 8.98 | non-answers up (5.6 vs usual 1.5); script much rosier than Q&A up (8.98 vs usual 5.4); answers that miss the question up (55.6 vs usual 37.0) |
 | FY2025 Q4 | 2026-02-26 | 36 | 17.72 | 10.5 | 0.0 | 0.0 | 5.16 | non-answers up (10.5 vs usual 2.5); hedging in answers up (17.72 vs usual 6.8); hedging in the script up (6.19 vs usual 5.1) |
-| FY2026 Q1 | 2026-04-30 | 93 | 11.49 | 5.3 | 5.3 | 0.0 | 11.83 | analysts re-asking up (5.3 vs usual 1.1); script much rosier than Q&A up (11.83 vs usual 6.1); "as you know / obviously" phrases up (2.23 vs usual 1.4) |
+| FY2026 Q1 | 2026-04-30 | 92 | 11.49 | 5.3 | 5.3 | 0.0 | 11.83 | analysts re-asking up (5.3 vs usual 1.1); script much rosier than Q&A up (11.83 vs usual 6.1); "as you know / obviously" phrases up (2.23 vs usual 1.4) |
 | FY2026 Q2 | 2026-07-29 | 98 | 14.99 | 6.7 | 0.0 | 3.82 | 14.47 | analyst skepticism up (3.82 vs usual 1.3); script much rosier than Q&A up (14.47 vs usual 7.0); "as you know / obviously" phrases up (2.5 vs usual 1.5) |
 | FY2026 Q3 | 2026-10-28 | 81 | 10.67 | 5.9 | 0.0 | 6.26 | 9.89 | analyst skepticism up (6.26 vs usual 1.6); analyst tone down (-2.09 vs usual 3.9); answers that miss the question up (52.9 vs usual 38.9) |
 

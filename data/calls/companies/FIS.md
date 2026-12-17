@@ -1,6 +1,6 @@
 # FIS: earnings call lie detector, FY2026 Q3 call (2026-11-04)
 
-_Fidelity National Information Services, Inc.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-15._
+_FIS. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-17._
 
 
 Shift score **95/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: non-answers up (41.7 vs usual 11.2); analyst tone down (-9.16 vs usual 0.2); management tone in Q&A down (-3.19 vs usual 3.7).

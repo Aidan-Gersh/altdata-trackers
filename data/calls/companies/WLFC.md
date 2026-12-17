@@ -1,6 +1,6 @@
 # WLFC: earnings call lie detector, FY2026 Q3 call (2026-11-03)
 
-_WILLIS LEASE FINANCE CORP. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-15._
+_WLFC. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-17._
 
 
 Shift score **80/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analysts re-asking up (7.7 vs usual 0.0); negations in answers up (11.2 vs usual 7.4).
