@@ -36,6 +36,7 @@ def study(status="RECRUITING", pcd="2027-03", enroll=300, etype="ESTIMATED", pri
 
 cfg = T.yaml.safe_load(open(os.path.join(T.ROOT, "trials.yaml")))
 old = T.fields(study())
+check("html entities cleaned", T.clean("a &#x2F; b") == "a / b")
 check("fields read", old["nct_id"] == "NCT01234567" and old["enroll"] == 300 and old["phases"] == ["PHASE3"])
 
 new = T.fields(study(pcd="2027-12", enroll=420,
@@ -49,7 +50,7 @@ check("enrollment raise found", "Enrollment target raised" in signs)
 check("dropped arm found", "Arm dropped" in signs)
 
 wording = T.fields(study(primary=[{"measure": "Percentage of patients with serum urate < 6 mg/dL", "timeFrame": "Month 6"}]))
-check("small wording edit is not a swap", [f[1] for f in T.diff(old, wording, cfg)] == ["Endpoint wording edited"])
+check("small wording edit is ignored", T.diff(old, wording, cfg) == [])
 
 timing = T.fields(study(primary=[{"measure": "Percent of patients with serum urate < 6 mg/dL", "timeFrame": "Month 12"}]))
 check("time frame change", [f[1] for f in T.diff(old, timing, cfg)] == ["Endpoint timing changed"])

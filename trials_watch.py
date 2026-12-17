@@ -30,6 +30,7 @@ import csv
 import datetime as dt
 import difflib
 import gzip
+import html
 import json
 import os
 import re
@@ -65,7 +66,7 @@ COLS = ["run_date", "nct_id", "version", "changed_on", "ticker", "company", "spo
 # 1. Small helpers
 # ===========================================================================
 def clean(s):
-    return re.sub(r"\s+", " ", str(s or "")).strip()
+    return re.sub(r"\s+", " ", html.unescape(str(s or ""))).strip()
 
 
 def cell(s, n=120):
@@ -160,15 +161,22 @@ def load_tickers():
     elif ONLINE:
         try:
             r = SESSION.get("https://www.sec.gov/files/company_tickers.json", timeout=40,
-                            headers={"User-Agent": UA})
+                            headers={"User-Agent": sec_ua()})
             if r.status_code == 200:
                 data = r.json()
                 cache.parent.mkdir(parents=True, exist_ok=True)
                 cache.write_text(json.dumps(data))
         except requests.RequestException:
             pass
-    if data is None and cache.exists():
-        data = json.loads(cache.read_text())
+    if data is None:      # SEC refused (no contact secret?): borrow another tracker's saved copy
+        for c in [cache] + sorted(ROOT.glob("data/*/cache/company_tickers.json")):
+            if c.exists():
+                try:
+                    data = json.loads(c.read_text())
+                    print("company list from", c.relative_to(ROOT))
+                    break
+                except ValueError:
+                    pass
     for v in (data or {}).values():
         t = v["ticker"].upper()
         TICKERS.setdefault(t, (int(v["cik_str"]), v["title"]))
@@ -176,6 +184,14 @@ def load_tickers():
         if n and n not in NAME_TO_TICKER:          # first listed = main share class
             NAME_TO_TICKER[n] = t
     return bool(data)
+
+
+def sec_ua():
+    try:
+        from altdata import common
+        return common.user_agent()
+    except Exception:  # noqa: BLE001
+        return UA
 
 
 def word_in(words, text):
@@ -355,7 +371,11 @@ def diff(old, new, cfg):
     ec = endpoint_change(old["primary"], new["primary"])
     if ec:
         kind, detail = ec
-        pts = {"swapped": 4, "timing": 2, "wording": 1}[kind]
+        if kind == "wording":          # small rewording: housekeeping, not worth a flag
+            ec = None
+    if ec:
+        kind, detail = ec
+        pts = {"swapped": 4, "timing": 2}[kind]
         sign = {"swapped": "Primary endpoint changed", "timing": "Endpoint timing changed",
                 "wording": "Endpoint wording edited"}[kind]
         ob = "; ".join(o["measure"] for o in old["primary"])
@@ -453,7 +473,10 @@ def previous_version(nct, since):
     changes, err = history_index(nct)
     if changes is None:
         return "error", err
-    before = [c for c in changes if str(c.get("date", ""))[:10] < since.isoformat()]
+    # 'date' is when the sponsor submitted the edit; it is posted publicly a few days later, so look
+    # back an extra 10 days. A change already flagged in an earlier week is dropped later (merge()).
+    cut = (since - dt.timedelta(days=10)).isoformat()
+    before = [c for c in changes if str(c.get("date", ""))[:10] < cut]
     if not before:
         return "new", None
     v = max(before, key=lambda c: int(c.get("version", 0)))
@@ -483,7 +506,7 @@ def sec_mentions(t, terms, days=45):
         r = SESSION.get("https://efts.sec.gov/LATEST/search-index",
                         params={"q": q, "ciks": str(cik).zfill(10), "dateRange": "custom",
                                 "startdt": (TODAY - dt.timedelta(days=days)).isoformat(), "enddt": TODAY.isoformat()},
-                        headers={"User-Agent": UA}, timeout=30)
+                        headers={"User-Agent": sec_ua()}, timeout=30)
         time.sleep(0.3)
         if r.status_code != 200:
             return None
@@ -824,7 +847,7 @@ def main(argv=None):
         found, since = collect(cfg, status)
         enrich(found, cfg, status)
         new = merge(found)
-        this_week = found
+        this_week = new                  # only changes not reported in an earlier week
         print(f"{len(found)} flagged ({len(new)} not seen before)")
         if not status["errors"] or found:
             STATE.write_text(json.dumps({"last_run": TODAY.isoformat(), "status": status}, indent=1))
