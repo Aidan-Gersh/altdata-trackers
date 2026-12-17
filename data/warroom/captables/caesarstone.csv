@@ -1,0 +1,4 @@
+tranche,amount,amount_concept,maturity,seniority,rank,price,cum_debt,turns
+Long-term loan from related parties,13000.0,debt table (HTML),,1st lien / secured,2,,13000.0,
+Note,2025000.0,debt table (HTML),,Other debt,4,,2038000.0,
+Short-term bank credit and current maturities of long- term bank loan and other,7000.0,debt table (HTML),,Other debt,4,,2045000.0,

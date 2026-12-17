@@ -1,87 +1,225 @@
 {
  "slug": "optimum-communications",
  "name": "Optimum Communications",
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "docket": null,
  "one_look": [
-  "**Company side:** the company.",
-  "**Pushing back:** no court case yet. Out of court, watch for a creditor cooperation agreement, lenders left out of an exchange (uptier / drop-down) and lawsuits from them."
+  "**Company side:** the debtors, backed by Consenting Creditors, Ad Hoc Group, Steering Committee, Consenting Lenders (RSA support: 65% of Optimum\u2019s issued and outstanding common shares).",
+  "**Pushing back (from SEC EX-99.2):** \"Prepetition Litigation In November 2025, Optimum and CSC Holdings filed a complaint (the \u201c Antitrust Complaint \u201d) against certain members of the Ad Hoc Group (collectively, the \u201c Antitrust Defendants \u201d), in the United S\u2026\""
  ],
  "questions": [
-  "Read the first-day declaration for Optimum Communications: what went wrong, and who is lending the DIP?"
+  "The RSA has 65% of Optimum\u2019s issued and outstanding common shares. Who is NOT in the deal, and what leverage do they have?",
+  "The press says: \"Prepetition Litigation In November 2025, Optimum and CSC Holdings filed a complaint (the \u201c Antitrust Complaint \u201d) against certain members o\u2026\" Who wins that fight, and why? (Hint: it is a lawsuit / standing fight.)"
  ],
  "health": {
   "court": 0,
   "rss": 0,
-  "sec": 13,
-  "letters": 1,
-  "news": 3
+  "sec": 18,
+  "letters": 0,
+  "news": 7
  },
- "why": {},
- "parties": [],
+ "why": {
+  "adversary": "Lawsuits and standing motions usually mean the committee wants to sue the lenders or the sponsor (lien challenges, fraudulent transfers from an earlier LME or dividend)."
+ },
+ "parties": [
+  {
+   "name": "Consenting Creditors",
+   "side": "with the company",
+   "mentions": 6,
+   "fight": 0,
+   "support": 6,
+   "sources": [
+    "sec"
+   ]
+  },
+  {
+   "name": "Ad Hoc Group",
+   "side": "with the company",
+   "mentions": 6,
+   "fight": 1,
+   "support": 4,
+   "sources": [
+    "sec"
+   ]
+  },
+  {
+   "name": "Steering Committee",
+   "side": "with the company",
+   "mentions": 2,
+   "fight": 1,
+   "support": 1,
+   "sources": [
+    "sec"
+   ]
+  },
+  {
+   "name": "Consenting Lenders",
+   "side": "with the company",
+   "mentions": 1,
+   "fight": 0,
+   "support": 1,
+   "sources": [
+    "sec"
+   ]
+  }
+ ],
  "fights": [],
  "milestones": [],
  "dip": {},
- "support": [],
+ "support": [
+  {
+   "pct": 65.0,
+   "of": "Optimum\u2019s issued and outstanding common shares",
+   "quote": "The Restructuring Support Agreement (the \u201c RSA \u201d), entered into on December 16, 2026, has the support of holders of more than two-thirds of the nearly $22 billion of funded debt issued by Optimum\u2019s indirect subsidiary, CSC Holdings LLC ( \u201cCSC Holdings\u201d ) and holders of more than 65% of Optimum\u2019s issued and outstanding common shares.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-1.htm"
+  }
+ ],
  "votes": [],
- "vote_lines": [],
+ "vote_lines": [
+  {
+   "quote": "The Restructuring Support Agreement (the \u201c RSA \u201d), entered into on December 16, 2026, has the support of holders of more than two-thirds of the nearly $22 billion of funded debt issued by Optimum\u2019s indirect subsidiary, CSC Holdings LLC ( \u201cCSC Holdings\u201d ) and holders of more than 65% of Optimum\u2019s issued and outstanding common shares.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-1.htm",
+   "source": "SEC EX-99.1"
+  }
+ ],
  "quotes": [
   {
-   "quote": "CSC Holdings, Optimum Communications\u2019 wholly owned subsidiary, elected not to make approximately $102.5mm of interest payments due November 16, putting three series of notes into a 30-day grace period.",
-   "date": "2026-11-22",
-   "source": "Restructuring Course Pari Passu",
-   "url": "newsletters/library/restructuring-course-pari-passu/2026-11-22-jetblue-optimum-iheart-and-qualtrics.md",
+   "quote": "Over the following months, the Debtors, the Steering Committee, and their respective advisors held frequent meetings, exchanged restructuring proposals, and negotiated the financial, corporate, and litigation-related components of a potential global resolution.",
+   "date": "2026-12-17",
+   "source": "SEC EX-99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-2.htm",
    "tags": [
+    "fight",
+    "group"
+   ]
+  },
+  {
+   "quote": "Prepetition Litigation In November 2025, Optimum and CSC Holdings filed a complaint (the \u201c Antitrust Complaint \u201d) against certain members of the Ad Hoc Group (collectively, the \u201c Antitrust Defendants \u201d), in the United States District Court for the Southern District of New York (the \u201c Antitrust Litigation \u201d), alleging that the Cooperation Agreement violated the Sherman Act and New York law.",
+   "date": "2026-12-17",
+   "source": "SEC EX-99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-2.htm",
+   "tags": [
+    "fight",
+    "group"
+   ]
+  },
+  {
+   "quote": "The Parent Special Committees\u2019 mandates encompass acting on the Restructuring Support Agreement, related litigation settlements and releases, and commencement of chapter 11 cases for their respective entities, in each case to the extent the action constitutes a Parent Conflicts Matter.",
+   "date": "2026-12-17",
+   "source": "SEC EX-99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-2.htm",
+   "tags": [
+    "support",
+    "fight",
     "distress"
    ]
   },
   {
-   "quote": "Optimum Communications Stock Plunges as Much as 25% After Hours on a Chapter 11 Report",
-   "date": "2026-12-11",
-   "source": "24/7 Wall St.",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYXNZcWJWMEdyVEdjeU56SUxWSmNyNnRRUE96Ml9sNTVKMElaTE5kS3FMc0cwVTNBVnh2NW9OMC1ZTFhsVXA3NFhWOE9uNWEtT2pETmx1bGRWcTlyYThaT1VQMGNrNGFScWpuZ0ZyemJwWlk1T1FWb3FXdHc2Z2phSnJ1Z3NNMGhVbHg2OTU3YUp0WkZsV29UeHNFNWl3RkVIaHpJWXlsTkpqZHFEakluSUlYV3ZqZUI5N2t6bXJKcGpPSTdhdi1rZA?oc=5",
+   "quote": "The Company appreciates that the parties to the cooperation agreement were able to work with the company to achieve a market-clearing comprehensive restructuring transaction as detailed in the RSA, given the size and number of investors in the Company\u2019s capital structure.",
+   "date": "2026-12-17",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-1.htm",
    "tags": [
+    "support",
+    "group"
+   ]
+  },
+  {
+   "quote": "Optimum Communications reaches an agreement with its creditors to reduce its debt by $17.9 billion through prepackaged Chapter 11 cases",
+   "date": "2026-12-17",
+   "source": "marketscreener.com",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVUxFQ2k2dUowZnNYbFpXT3FzemthUVVPalRvSFNuYmhSVDgtaHBycDhUZUFSeUt6T012Mi1kamtuRHN4eWdYUDUwTlp3dEFkUVJWSWZZTUZ5ZHUxY1pUY3JCa0pqQmppZmJocVJyZnJwVkFfVTVZS3FRQ3k4VWR3UFNRWEN0T1N0UzlvbjdyWWE5a252RGhjUkRyWE83RENEeWQ3ZlhRZklVTUxGbGVzamkzaWIya29nSl8xTkJQUUtfQl9GZVY1SkN1ZjFjSmhneV9nZjVtSHRva2FfQWtmMEs1MTJMYTQ?oc=5",
+   "tags": [
+    "support",
     "distress"
    ]
   },
   {
-   "quote": "Exclusive | Optimum Communications Prepares for Bankruptcy to Implement Deal",
-   "date": "2026-10-22",
-   "source": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV29sTmdjeklwbFByeVVVaU1kSUticE9jVU15R3hKaDZrZ0RBWjRIV0xVMFlyYmQ1MHBhRkl3VU9GV01ERVpfWjhaZ1ZvOE9HeDJ4TGE1SEZCQjZ2M0VzMUlJeEtWRnE2ZGNsZlpreFZjSEQ4MVZVTXJ5WnVENUZiWXhHMTVkUEF0SDdSbmpqZEdfdWU1R21GWDVyX2wyX0M0dEZOZ0xxTjRhaEl5?oc=5",
+   "quote": "The CSC Lender Litigation Settlement Parties and the other signatories to the CSC Lender Litigation Settlement have entered into the CSC Lender Litigation Settlement, which is incorporated into this Agreement by reference.",
+   "date": "2026-12-17",
+   "source": "SEC EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex10-1.htm",
    "tags": [
-    "distress"
+    "support",
+    "fight"
    ]
   },
   {
-   "quote": "Exclusive | Optimum Communications Nears Debt Deal to Hand Control to Creditors",
-   "date": "2026-10-20",
-   "source": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWWJnbFAwcmpqYVBWNFB1YTk4MEZGZ0E0NnlYSk9fMWJaT2Z1WWxIOUNDcUxVSVdRWWdMZlJLd0R5QkxteW5QRlE1Y2JPM0pzcHBCdUZYWHItNFJ6X25HRTBZWnd2VUVIZ1dVQ294QUNwNVZ1Y2VVeGdyT1dyODlfV1NFNHZRRjdINi10eXlzekNzTWxhOHZMMFhHbFZqRm45T2lEekJxUlNJUVJmWUI1Uw?oc=5",
+   "quote": "Additional Information The Debtors intend to seek confirmation of the Plan as soon as possible after the completion of the formal solicitation of votes, which commenced prior to the filing of the Chapter 11 Cases.",
+   "date": "2026-12-17",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-1.htm",
    "tags": [
+    "vote",
+    "distress",
     "plan"
    ]
   },
   {
-   "quote": "The structure has the added benefit of insulating the Optimum East Cable business from any potential consequences of a future default under the CSC Holdings Debt documents or the failure to reach a consensual comprehensive resolution with the Co-Op Group, including reducing the possibility that the Unsub Topco Group would file for relief under chapter 11 if the Company determines that it would be prudent for CSC Holdings to do so.",
-   "date": "2026-06-01",
+   "quote": "(NYSE: OPTU) (\u201c Optimum \u201d), which, through its subsidiaries (collectively with Optimum, the \u201c Company \u201d) owns and operates one of the largest telecommunications businesses in the U.S., today announced that it has reached a landmark agreement with its creditors expected to reduce the Company\u2019s total funded debt from over $25 billion to $7.4 billion and establish a sustainable capital structure for long-term investment.",
+   "date": "2026-12-17",
    "source": "SEC EX-99.1",
-   "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026063161/ea029287101ex99-1.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-1.htm",
    "tags": [
-    "distress"
+    "support"
    ]
   },
   {
-   "quote": "Structuring flexibility for CSC Holdings in this manner would mitigate a potential multi-billion-dollar U.S. federal income tax liability for which Optimum and its subsidiaries would be jointly and severally liable and which would otherwise substantially diminish the value of creditor recoveries.",
-   "date": "2026-06-01",
-   "source": "SEC EX-99.1",
-   "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026063161/ea029287101ex99-1.htm",
+   "quote": "\u201c Antitrust Settlement Parties \u201d has the meaning set forth in the Antitrust Litigation Settlement.",
+   "date": "2026-12-17",
+   "source": "SEC EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex10-1.htm",
    "tags": [
-    "plan"
+    "fight"
+   ]
+  },
+  {
+   "quote": "\u201c Consenting Creditors \u201d has the meaning set forth in the preamble to this Agreement.",
+   "date": "2026-12-17",
+   "source": "SEC EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex10-1.htm",
+   "tags": [
+    "support"
    ]
   }
  ],
  "cause": [],
- "fight_lines": [],
+ "fight_lines": [
+  {
+   "quote": "Prepetition Litigation In November 2025, Optimum and CSC Holdings filed a complaint (the \u201c Antitrust Complaint \u201d) against certain members of the Ad Hoc Group (collectively, the \u201c Antitrust Defendants \u201d), in the United States District Court for the Southern District of New York (the \u201c Antitrust Litigation \u201d), alleging that the Cooperation Agreement violated the Sherman Act and New York law.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-2.htm",
+   "source": "SEC EX-99.2",
+   "date": "2026-12-17",
+   "about": "adversary"
+  },
+  {
+   "quote": "In connection with the execution of the Restructuring Support Agreement, the parties have agreed to settle and dismiss the Antitrust Litigation without prejudice (such settlement, the \u201c Antitrust Litigation Settlement \u201d).",
+   "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-2.htm",
+   "source": "SEC EX-99.2",
+   "date": "2026-12-17",
+   "about": "adversary"
+  },
+  {
+   "quote": "Specifically, it asserted claims for fraudulent transfer, breach of the Credit Agreement, and tortious interference, among other causes of action, and sought declaratory relief, avoidance and recovery of the challenged transactions, unspecified damages, and attorneys\u2019 fees and costs.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-2.htm",
+   "source": "SEC EX-99.2",
+   "date": "2026-12-17",
+   "about": "other"
+  },
+  {
+   "quote": "In connection with the execution of the Restructuring Support Agreement, the parties have agreed to settle and dismiss the CSC Lender Litigation without prejudice.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-2.htm",
+   "source": "SEC EX-99.2",
+   "date": "2026-12-17",
+   "about": "adversary"
+  },
+  {
+   "quote": "The breadth of the Restructuring Support Agreement is particularly notable in that the parties that had been engaged in significant prepetition litigation and had once advanced competing restructuring positions have now agreed upon a global framework designed to resolve such disputes, implement a comprehensive balance-sheet restructuring, and settle active litigation against one another.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-2.htm",
+   "source": "SEC EX-99.2",
+   "date": "2026-12-17",
+   "about": "adversary"
+  }
+ ],
  "cleansing": []
 }

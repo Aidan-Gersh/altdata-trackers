@@ -1,7 +1,7 @@
 {
  "slug": "brightspeed",
  "name": "Brightspeed",
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "docket": null,
  "one_look": [
   "**Company side:** the debtors.",
@@ -15,8 +15,8 @@
   "court": 0,
   "rss": 0,
   "sec": 0,
-  "letters": 6,
-  "news": 22
+  "letters": 0,
+  "news": 33
  },
  "why": {
   "rsa": "RSA fights are about who was left out: groups that did not sign often get worse terms and object to fees, backstop premiums or special treatment for the signers."
@@ -36,6 +36,18 @@
  "votes": [],
  "vote_lines": [],
  "quotes": [
+  {
+   "quote": "Brightspeed enters bankruptcy with RSA, USD 2.5bn DIP financing, and anticipated prepetition lender credit bid \u2013 Case Profile",
+   "date": "2026-12-15",
+   "source": "ION Analytics",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPX3JxT0xGb01ENWx1YTBYZjUtRHY1NlFQVHRkdWc5dExzdXg0UWJxZHhVYkxPcUp0MHAzdVJ0TXM4VTRoMURiQmRuamxMUDFnaFo4eWFQc0ZBbW95eXhQZURIcmZJVC1yQUhDTGs0d0RuMjhfRVRmTFBVVi00enljVzktZWZGNlRsck1rdlhUazVyTmlmQUNwbml2RVZ4U1E2YThlMmgzSmU5RlRlMXdVaVlYZU1aaUpISUJtTlZIb2tGbE1WU0Z5NlRvcVdFZkQ4RDRrb2RqR0tiU3NvR3hydDJIdWxJQ1NwSkh4MmNrbTdlVDRqQlo4Sg?oc=5",
+   "tags": [
+    "dip",
+    "support",
+    "sale",
+    "distress"
+   ]
+  },
   {
    "quote": "Brightspeed lenders face structural priming as ABS looms",
    "date": "2026-09-09",
@@ -76,37 +88,28 @@
    ]
   },
   {
-   "quote": "Brightspeed and its creditors have been in talks for a multibillion-dollar funding lifeline, as they are saddled with a $10bn debt pile amid their capital-intensive fiber internet rollout.",
-   "date": "2026-12-06",
-   "source": "Restructuring Course Pari Passu",
-   "url": "newsletters/library/restructuring-course-pari-passu/2026-12-06-car-mart-venezuela-altice-citgo-and-cable-one.md",
-   "tags": [
-    "distress"
-   ]
-  },
-  {
-   "quote": "Among its largest exposures is approximately $2bn in debt issued by Apollo-backed Brightspeed, which is preparing for a potential Chapter 11 filing.",
-   "date": "2026-11-08",
-   "source": "Restructuring Course Pari Passu",
-   "url": "newsletters/library/restructuring-course-pari-passu/2026-11-08-altice-arini-david-jones-and-mercer.md",
-   "tags": [
-    "distress"
-   ]
-  },
-  {
-   "quote": "Most of Brightspeed\u2019s securities are trading around distressed levels, with its $2.6bn delayed term loan quoted at 66 cents on the dollar and another $2.5bn loan quoted at 16 cents.",
-   "date": "2026-12-06",
-   "source": "Restructuring Course Pari Passu",
-   "url": "newsletters/library/restructuring-course-pari-passu/2026-12-06-car-mart-venezuela-altice-citgo-and-cable-one.md",
-   "tags": [
-    "market"
-   ]
-  },
-  {
    "quote": "Apollo $4 Billion Brightspeed Bet at Stake in Bankruptcy",
    "date": "2026-12-16",
    "source": "WSJ",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU053M09YbFdKZGdlVmZJcW5Jb1lFTG9Fd3hNWGEwQ2xMZVhlVzlpVENzTS02Rmh6TzlndnZCWEZvU2tTUkhvRDBVM3J6eFpXWkJ4b2RlaS1iWU51R3hfRGdhRTdOLXZVLWRidkNyMWp2VkZpa2ZCVE82Zkw4a19ZeUxPdkNKR2JsLURjWUtnVmF3d3hkYXk4ejVSM3gzcmFPc0pxLTNtT3FxaTdmVkhfb0xXb0pCQQ?oc=5",
+   "tags": [
+    "distress"
+   ]
+  },
+  {
+   "quote": "Brightspeed files for bankruptcy with $2.5 billion in lender financing",
+   "date": "2026-12-16",
+   "source": "Quartz",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWkNrV05oelVQZC1vaXoxMjBYM24yQWVEREozR3VHRXUyQXplT0hYTWdmZ1FvZU1nS3NBaFRKd0dvZVhOSzZsSEhDTjR1dHlXaWwybEJIQlVNMXIxaUUzYk9Cd19nWDM0c3NVSzdMaGZKYW1BTnYweDhJMzQyYS0tell3NWU?oc=5",
+   "tags": [
+    "distress"
+   ]
+  },
+  {
+   "quote": "Brightspeed's $12B Bankruptcy Leads 2026's Biggest Ch. 11s",
+   "date": "2026-12-16",
+   "source": "Law360",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYkl0dlJGM3N1ZnpLUXpJakFOWTNmaFFFSG9Sc2cxWENaUk94VnB2N0R2NzdrMlk3RUhCbXY1M1lQWU9wb0EyZzUwNERqV0V5dGx6ZzVQZjcyV2NOY3FEUmZhaWlFR0J3R1ZLNnktM0owcHIySDhFQ29nQjlzZHhQeGdVNGJza1BZRWlSMlR6cGo5WHpjLW1yalZHUUvSAXJBVV95cUxOaEc3NzA3c2JDOEFPM0FJNE02Rkh3Ni1YcTI5Mkp5dTBrT01BdXZLYnd6UjVRMnBJOVljX1BseklfT3FTZUFoTWNtenp4dEQ0VVRUNU5ZUldtUG9uM3VrVktQd0NoX3NRdTlTTWEzQnZ3OVE?oc=5",
    "tags": [
     "distress"
    ]
@@ -121,10 +124,10 @@
    ]
   },
   {
-   "quote": "Brightspeed files for Chapter 11, secures $2.5B financing commitment",
-   "date": "2026-12-15",
-   "source": "Telecompetitor",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUjJXOTlWejJVUmRwTUhtZVB2VlVXNXg1NHFBSjNyM0I3NHJQNF92NkgwS3V4X2FxczRSUHIzRkQtTXdILVYxR0JINmlvQ2xKLXA1M0p5TFViMUtWVHZWZExVa3o1b0hWMlM1TlF2Sm15b1Baa0lNY3NkQzRTb2RVb2hvSG5yVVlrbUJhV2ZaaUU5ZHpnRXBtN2w0M0NhU2c?oc=5",
+   "quote": "Brightspeed: $2.5 billion lender backing for Chapter 11",
+   "date": "2026-12-16",
+   "source": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fNXZIS2wzdzR1bWg3Z0VpVWdHaV84d3pIajNUUXNFY0U2WGdoRVpKUldXWUZoUndhQXN6TnlYa1lRcTFsb3FtUjRZQkp2Skw4SVFR?oc=5",
    "tags": [
     "distress"
    ]

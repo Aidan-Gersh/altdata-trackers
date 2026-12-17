@@ -1,8 +1,8 @@
-# Vivid Seats: restructuring case file (2026-12-16)
+# Vivid Seats: restructuring case file (2026-12-17)
 
 Stage: **RSA signed (deal agreed before court)** · Size: **$689m** · Ticker: **SEAT**
 
-_Built automatically from free sources: SEC 8-K, distress watcher, SEC XBRL. Check numbers against the filings before you use them._
+_Built automatically from free sources: LME tracker, SEC 8-K, distress watcher, SEC XBRL. Check numbers against the filings before you use them._
 
 ## Interview brief
 
@@ -39,6 +39,18 @@ No traded bond prices yet: work it out from the cap table and an EV estimate (EB
 - What I'd buy (DIP / 1L / 2L / unsecured / nothing) and why: ______
 - One thing the market may be missing: ______
 
+## Liability management (LME) history
+
+Out-of-court debt moves found by the LME tracker (data/lme/). Who got primed and who was left out is the first thing an interviewer will ask.
+
+| Date | Type | What the source says |
+|---|---|---|
+| 2026-12-11 | lender co-op / fight | [The Company expects to issue approximately 45.8 million shares of Class A common stock pursuant to such exchange, representing, in the aggr…](https://www.sec.gov/Archives/edgar/data/1856031/000119312526494647/seat-20261208.htm) (SEC 8-K) |
+
+**Lender co-op / fight:** Lenders sign a cooperation agreement to negotiate as one block so the company can't pick off a majority for an uptier, or excluded lenders sue after being primed. _Interview angle:_ A co-op is the defense against an LME: if 2/3+ of the debt is in the co-op, no non-pro-rata deal can pass. Optimum (Altice USA) sued its own lenders' co-op on antitrust grounds in 2025-26.
+
+Full primer with the landmark cases (Serta, Mitel, J.Crew, Incora, Trinseo...): LME.md in the repo.
+
 ## Capital structure
 
 Every debt line the company tagged in the debt note of the 10-Q filed 2026-11-09 ([document](https://www.sec.gov/Archives/edgar/data/1856031/000119312526452578/seat-20260930.htm)), balance at 2026-09-30. Seniority is read from the name, so check it against the credit agreements. Turns = debt down to and including that tranche / LTM EBITDA: where the turns pass a fair EV/EBITDA multiple is where value runs out.
@@ -69,17 +81,17 @@ _Period ends: income items 2026-09-30, balance sheet 2026-09-30._
 
 ## Stock
 
-Last **$1.05** (2026-12-14), 52-week range $1.05 to $9.96, 1-month change -16%, market cap ~$12m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$1.01** (2026-12-16), 52-week range $1.01 to $9.96, 1-month change -26%, market cap ~$12m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from SEC 8-Ks, headlines on 2026-12-16. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from SEC 8-Ks, headlines on 2026-12-17. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
 - **Company side:** the company.
-- **Pushing back (from Demokratis.co.id):** "Baltimore Sues Vivid Seats Over Hidden Ticket Fees"
+- **Pushing back (from Music Business Worldwide):** "City of Baltimore sues Vivid Seats over alleged ‘bait-and-switch’ ticket pricing"
 
 ### Cleansing materials (private offers made public)
 
@@ -91,29 +103,19 @@ Before creditors who signed NDAs can trade again, the company must publish what 
 ### In their own words
 
 - "(Nasdaq: SEAT) (“Vivid Seats”), a leading marketplace that utilizes its technology platform to connect millions of buyers with thousands of ticket sellers across hundreds of thousands of events each year, today announced that it has entered into a Transaction Support Agreement (the “TSA”) with an a…" ([SEC EX-99.1 2026-11-19](https://www.sec.gov/Archives/edgar/data/1856031/000114036126044808/ef20085996_ex99-1.htm))
-- "Baltimore Sues Vivid Seats Over Hidden Ticket Fees" ([Demokratis.co.id 2026-11-29](https://news.google.com/rss/articles/CBMibkFVX3lxTE1CUDFMb3ltcnNUOHpkX0hnUkhqcUgzX0xsY1VzZXFwS2xMS0dXU0FaQmdtOWZNaS1XbHdzR3RrLVZURjBITnJLdHZQT2NLVHBBR1QxTmQyS3prcnRzYjIybzlVQ3Z1ekROdE4wclNB?oc=5))
 - "City of Baltimore sues Vivid Seats over alleged ‘bait-and-switch’ ticket pricing" ([Music Business Worldwide 2026-11-25](https://news.google.com/rss/articles/CBMiugFBVV95cUxNX0tJVW40S1Rkb0otWGVIRnVISkRvOTRwQ3pfRHRMRUQyT01BTVMyUjE5QkdBaG9jX2JvNkpOSHdDYl81c3ZmUzFXR0NLWnIxbUVsRnVvQTFPRXc1Y2doeTBZV0d0X2pKVmRsSTA5OGxVYUNzTUgzdWdGdWhSYnB5Y2QxaXpEbEtkaEhCak5QajhKX29TMExxaDhrX21qTmNheWdjTjBXNnIzWWxST0RhSHc2N0tCMU5kR2c?oc=5))
 - "Baltimore sues Vivid Seats, alleging hidden fees drive up concert ticket prices" ([Baltimore Sun 2026-11-24](https://news.google.com/rss/articles/CBMijgFBVV95cUxQcHVZVW9UNUJVR2wxdFZ1Z1RCQldhRHpTaGN3NXliZURmVG1KNUxlRzJ5U3B0NTZpeDV3dDlNWFpjRGs3VmliVmpjdXRmUjluQll0Qnp2Mncwc1RtWFdTWi1fR0thRXdmZ2xvZFFDNEtVeEstRUs3WkZCSnRZTXZZU3ZBOFZCZDBqU3FhNG9n?oc=5))
 - "Ticket reseller Vivid Seats sued over alleged deceptive 'drip pricing' that misled fans on cost" ([Scripps News 2026-11-24](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYnlMTUlhM0JiT0hGNVZIX1pjdjlXajdCR00xTFI0d2F5QlhSUllKcGRFQ2wxNFBBWEFDUC1uS1MtcENxNkR1WkZoZ1lrc2hjS1ZLUXZEc3cwWmpZTmQ3VDZMbDNRbHctRnJROXQ2ZDlDMUNNVGtDZ19PM1lIcmZ5TTh6c3hHSEFWRHlHd1hRTjZ3OU9QREQzOU5Vajc3Z2J4aWR5Z2dMTWZ0UkpJMmx3cW5Mdlp0d1BqVFR0WUVHeU1wR2JTVnpDVWZxSE9QR2k0NTZYZmhxVmFicGs?oc=5))
 - "Baltimore City sues Vivid Seats, alleging hidden fees and deceptive ticket pricing" ([WMAR 2 News Baltimore 2026-11-24](https://news.google.com/rss/articles/CBMizwFBVV95cUxNam1ITXo2X0pNaGt6cV91QjNSSGItZTJOZy1VTHJVVmc0bWs1LXhXc19KOF9PeGEwNWJOaUl6NWl3WGRxRFltZEVmdGd6c0t3ZUxmM00xR21rQUtfZC13QkNmRWNiNktsTXA5d2FKOXFUbFJ2QmhPSmdKLVh1djg5QWxlQWFIcWZFbHNJczVSUXBmdFctcXRJNHNYUEJUa0tPVlVEbGpESkIwUnJGN0NZVTZial9qS203TVJhZVh0eFJlNFRtMUpncTBnWjdlcUU?oc=5))
-- "Baltimore City files lawsuit in Circuit Court accusing Vivid Seats of misleading pricing" ([WBFF 2026-11-23](https://news.google.com/rss/articles/CBMipwFBVV95cUxQNVJ4U0diMjBwc1RLOUFGMzR6cml4VW5scDJLR0dkRnlkQk5ZNnprWE4tWEplS0o4TmpaMENtY2R2LUJuMjZZN0FVQU80c25kZEJ4azN6T2FOTVVpYUJnOWFDcVdscFhMb24wREl0RzJXWGxuQVpLbDVBbzdUZ0I1b1Jzei1wN0hMQXBaRDlFM3RPZDJ0c3dLZkxSRzNGRmY2RkgwSS1CNA?oc=5))
+- "Baltimore Sues Vivid Seats Over Hidden Ticket Fees" ([Hoodline 2026-11-23](https://news.google.com/rss/articles/CBMilgFBVV95cUxNOEExT0JrX1c3RThsOW1QZU9qTEQ5ci1NTG9WWkVic3U2Zy0zZjEteUw5ODJnRlNFN2ZUWTJYUmRFaGpwOV9CTk5SUEZZWEZJN0pFWWRmbVE0RG5VZE50SHBhN29QT3RNeEZwbGxuLXl1SWlod0E3ZEFUc0hGLXhuQjR1dGVlWHpoRWZwMG1SRjZ1WTM1LUE?oc=5))
 - "A $156 J. Cole Ticket That Cost $238: Baltimore Sues Vivid Seats Over ‘Bait-and-Switch’ Pricing" ([The Hype Magazine 2026-11-23](https://news.google.com/rss/articles/CBMilgFBVV95cUxQaWY4amp5MHhIaGR3em9ROUNhQ2xlV1NPRHRkUTRQRVozU0Z0QnR2QWh3OWNtZzkwZ202Vk8wVTlrNnp5aVU2VGptTENsWnJZbHVnSFNPMmpKYlg1c3UzTzk0R1pBck0ySWp4em9PWk9BWS02ck9ldWJzcVpsajVDMWY1cFZoYl9xS1E3UXFLZGJSYks3UFE?oc=5))
+- "Private Securities Litigation Reform Act of 1995." ([SEC EX-99.1 2026-11-19](https://www.sec.gov/Archives/edgar/data/1856031/000114036126044808/ef20085996_ex99-1.htm))
 
 ### Interview questions from this fight
 
-1. The press says: "Baltimore Sues Vivid Seats Over Hidden Ticket Fees" Who wins that fight, and why? (Hint: it is a lawsuit / standing fight.)
+1. The press says: "City of Baltimore sues Vivid Seats over alleged ‘bait-and-switch’ ticket pricing" Who wins that fight, and why? (Hint: it is a lawsuit / standing fight.)
 
 <!-- docket:end -->
-
-<!-- claims:start -->
-## Claims trading: who is buying
-
-No claim transfer notices (Rule 3001(e)) found for this case yet.
-
-> Likely why: (1) a prepack that pays trade creditors in full (nothing worth selling); (2) the case is too new (claims trade after schedules or the bar date); (3) CourtListener has not copied the notices yet.
-> So what: no read-through. Check the plan's treatment of general unsecured claims: 'unimpaired' explains the silence.
-
-<!-- claims:end -->
 
 ## Timeline: the road to here (newest first)
 
@@ -122,6 +124,7 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 | Date | What happened | Source |
 |---|---|---|
 | 2026-12-11 | [8-K: restructuring support agreement](https://www.sec.gov/Archives/edgar/data/1856031/000119312526494647/seat-20261208.htm) | SEC 8-K |
+| 2026-12-11 | [LME: lender co-op / fight](https://www.sec.gov/Archives/edgar/data/1856031/000119312526494647/seat-20261208.htm) | LME tracker |
 | 2026-12-11 | [Transaction support agreement](https://www.sec.gov/Archives/edgar/data/1856031/000119312526494647/seat-20261208.htm) | SEC filing |
 | 2026-12-11 | [Exchange delisting notice](https://www.sec.gov/Archives/edgar/data/1856031/000119312526494647/seat-20261208.htm) | SEC filing |
 | 2026-12-11 | [Exchange delisting notice (8-K item 3.01)](https://www.sec.gov/Archives/edgar/data/1856031/000119312526494647/seat-20261208.htm) | SEC 8-K |

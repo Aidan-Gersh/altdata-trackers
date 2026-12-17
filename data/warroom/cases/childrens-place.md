@@ -1,8 +1,8 @@
-# Childrens Place: restructuring case file (2026-12-16)
+# Childrens Place: restructuring case file (2026-12-17)
 
-**FEATURED** · Stage: **In Chapter 11** · Size: **$881m** · Ticker: **PLCEQ** · Court: District of New Jersey
+Stage: **In Chapter 11** · Size: **$881m** · Ticker: **PLCEQ** · Court: District of New Jersey
 
-_Built automatically from free sources: SEC 8-K, newsletters, SEC XBRL. Check numbers against the filings before you use them._
+_Built automatically from free sources: SEC 8-K, SEC XBRL. Check numbers against the filings before you use them._
 
 ## Interview brief
 
@@ -73,12 +73,12 @@ _Period ends: income items 2026-08-01, balance sheet 2026-08-01._
 
 ## Stock
 
-Last **$0.17** (2026-12-14), 52-week range $0.17 to $7.35, 1-month change -61%, market cap ~$4m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$0.17** (2026-12-16), 52-week range $0.17 to $5.09, 1-month change -37%, market cap ~$4m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from CourtListener (free PACER archive), SEC 8-Ks on 2026-12-16. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from CourtListener (free PACER archive), SEC 8-Ks on 2026-12-17. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
@@ -120,6 +120,7 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 
 | Date | What happened | Source |
 |---|---|---|
+| 2026-12-16 | [Stock delisted from the exchange (Form 25)](https://www.sec.gov/Archives/edgar/data/1041859/000135445726001201/xslF25X02/primary_doc.xml) | SEC |
 | 2026-12-14 | [Late quarterly report (NT 10-Q)](https://www.sec.gov/Archives/edgar/data/1041859/000110465926136968/tm2631822d1_nt10q.htm) | SEC |
 | 2026-12-09 | [News: The Children’s Place seeks buyer in Chapter 11 sale](https://news.google.com/rss/articles/CBMihwFBVV95cUxNT2txTndNeGhuMjZTMXROamxIVWNmWWpXRzN0S21aYXZxOVY1LUpSQVpUc1ViaFhuV0RMS0VPTFpPREJyeFZ1djB1SU1IbTJKWkdVaVdndmtSMGFXQlVwYkIwdnJSXzVwMjZya0Fka1RPRl9DZXNPbG5NQ2RTb1NUTGdOSTF1ek0?oc=5) | Yahoo Finance |
 | 2026-12-09 | [News: Children’s Place to Close All Stores and Alabama DC in Bankruptcy](https://news.google.com/rss/articles/CBMiywFBVV95cUxNclpzTmt6TTlzZVgwSGVOdWw0eTU5d19hdnJKZlA1c3lfWE9BNm9SZUxSOW9lZ1BiVWpoUk8xYldRa21rV0VHSURkZnlNaGVtY3MxT2pYSkcyalZ2TlVTREcwdU5KSF9Ga0VKTWpzYUxHQVZKZ3pRUnZKY1JSZ3BoYVV4SkE1UVNjdGI0N1d1VWJJNUJSb2dnVEdwdFR1d3NqTG02a2F0RVR5djg4Y0RhclRaYy1VWlJDQmdlREp0QXJlU1htcDhNMUFRYw?oc=5) | WWD |
@@ -130,7 +131,6 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 | 2026-11-16 | [8-K: DIP financing](https://www.sec.gov/Archives/edgar/data/1041859/000110465926127669/tm2629801d1_8k.htm) | SEC 8-K |
 | 2026-11-16 | [Exchange delisting notice (8-K item 3.01)](https://www.sec.gov/Archives/edgar/data/1041859/000110465926127669/tm2629801d1_8k.htm) | SEC 8-K |
 | 2026-11-16 | [Material agreement signed (8-K item 1.01)](https://www.sec.gov/Archives/edgar/data/1041859/000110465926127669/tm2629801d1_8k.htm) | SEC 8-K |
-| 2026-11-15 | [Newsletter: Children's Place, Braskem, Thames Water, and Poundland](../../../newsletters/library/restructuring-course-pari-passu/2026-11-15-children-s-place-braskem-thames-water-and-poundland.md) | Restructuring Course Pari Pas… |
 | 2026-11-09 | [Bankruptcy filed (8-K item 1.03)](https://www.sec.gov/Archives/edgar/data/1041859/000110465926124175/tm2629319d1_8k.htm) | SEC 8-K |
 | 2026-11-09 | [Debt default / acceleration triggered (8-K item 2.04)](https://www.sec.gov/Archives/edgar/data/1041859/000110465926124175/tm2629319d1_8k.htm) | SEC 8-K |
 | 2026-11-09 | [Executive or director change (8-K item 5.02)](https://www.sec.gov/Archives/edgar/data/1041859/000110465926124175/tm2629319d1_8k.htm) | SEC 8-K |
@@ -152,10 +152,6 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 | 2025-07-03 | [Executive or director change (8-K item 5.02)](https://www.sec.gov/Archives/edgar/data/1041859/000110465925065797/tm2519810d1_8k.htm) | SEC 8-K |
 | 2025-03-17 | [Executive or director change (8-K item 5.02)](https://www.sec.gov/Archives/edgar/data/1041859/000110465925024228/tm259154d1_8k.htm) | SEC 8-K |
 | 2025-02-18 | [Executive or director change (8-K item 5.02)](https://www.sec.gov/Archives/edgar/data/1041859/000110465925014794/tm256918d1_8k.htm) | SEC 8-K |
-
-## Newsletter coverage (your library)
-
-- 2026-11-15 · Restructuring Course Pari Passu: [Children's Place, Braskem, Thames Water, and Poundland](../../../newsletters/library/restructuring-course-pari-passu/2026-11-15-children-s-place-braskem-thames-water-and-poundland.md)
 
 ## Headlines
 

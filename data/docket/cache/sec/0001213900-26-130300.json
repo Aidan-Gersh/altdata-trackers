@@ -1,0 +1,2274 @@
+{
+ "date": "2026-12-17",
+ "items": [
+  "1.01",
+  "1.03",
+  "2.04",
+  "5.02",
+  "7.01",
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "CURRENT REPORT",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1702780/000121390026130300/ea0315776-8k_optimum.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-10.1",
+   "desc": "RESTRUCTURING SUPPORT AGREEMENT, DATED AS OF DECEMBER 16, 2026, BY AND AMONG OPT",
+   "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex10-1.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "RESTRUCTURING SUPPORT AGREEMENT This RESTRUCTURING SUPPORT AGREEMENT (including all exhibits, annexes, and schedules hereto in accordance with Section 14.2, this \u201c Agreement \u201d) is made and entered into as of December 16, 2026 (the \u201c Execution Date \u201d) by and among the following parties (each of the following described in sub-clauses (i) through (vi) of this preamble, in their respective capacities as described in such sub-clauses, a \u201c Party \u201d and, collectively, the \u201c Parties \u201d): i.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "\u201c Antitrust Settlement Parties \u201d has the meaning set forth in the Antitrust Litigation Settlement.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "\u201c Commitment Parties \u201d has the meaning ascribed to such term in the Backstop Commitment Letter.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "\u201c Consenting Creditors \u201d has the meaning set forth in the preamble to this Agreement.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "\u201c Consenting Lenders \u201d has the meaning set forth in the preamble to this Agreement. 7 \u201c Consenting Senior Noteholders \u201d has the meaning set forth in the preamble to this Agreement.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "\u201c Consenting Stakeholders \u201d has the meaning set forth in the preamble to this Agreement.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "\u201c CSC Lender Litigation Settlement Parties \u201d has the meaning set forth in the CSC Lender Litigation Settlement.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "\u201c DIP Facility \u201d has the meaning set forth in Section 7.5 of this Agreement.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "\u201c Entity \u201d has the meaning set forth in section 101(15) of the Bankruptcy Code.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "\u201c Participating Creditor \u201d has the meaning set forth in the CSC Lender Litigation Settlement.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Commitments of the Consenting Stakeholders. 4.1.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "General Commitments, Forbearances, and Waivers .",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Commitments with Respect to the Chapter 11 Cases .",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Additional Provisions Regarding the Consenting Stakeholders\u2019 Commitments.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "The obligations in Sections 4.1(a)(viii), 6.1(a) through 6.1(d), 6.1(f) and 6.1(m) are obligations to use the specified efforts, not guarantees that an approval will be obtained, and do not require (i) a Company Party, to propose, agree to or implement a material Remedial Action without the prior written consent of the Required Consenting Creditors, not to be unreasonably withheld, conditioned or delayed, or (ii) a Consenting Creditor or its Affiliates or Related Funds to propose, agree to or implement a material Remedial Action in its sole discretion.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "The applicable Company Party may, upon written notice to the observer and Ad Hoc Group Counsel and a reasonable opportunity to cure, suspend an observer\u2019s access if it reasonably believes that the observer has breached the applicable undertakings or ceased to satisfy the eligibility requirements, pending resolution of the matter, and may require the replacement of an observer who breaches the applicable undertakings or ceases to satisfy the eligibility requirements.",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "The Antitrust Settlement Parties have entered into the Antitrust Litigation Settlement, which is incorporated into this Agreement by reference.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "The obligations under the Antitrust Litigation Settlement bind only the Antitrust Settlement Parties, and no other Party has any obligation or liability under it.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "The CSC Lender Litigation Settlement Parties and the other signatories to the CSC Lender Litigation Settlement have entered into the CSC Lender Litigation Settlement, which is incorporated into this Agreement by reference.",
+     "tags": [
+      "support",
+      "fight"
+     ]
+    },
+    {
+     "s": "Each Participating Creditor, by executing and delivering a signature page to this Agreement, a Joinder, or a Transfer Agreement by the Participation Deadline (as defined in the CSC Lender Litigation Settlement), elects to participate in, and agrees to be bound by, the CSC Lender Litigation Settlement as provided in that agreement.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Except as provided in Section 2(m) of the CSC Lender Litigation Settlement, no Party that is not bound by the CSC Lender Litigation Settlement has any obligation or liability under it. 8.3.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Representations and Warranties of Consenting Stakeholders.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Consenting Creditors Termination Events .",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "This Agreement may be terminated by the Required Consenting Shareholder as to all Consenting Shareholders by the delivery to counsel to the Company Parties and Ad Hoc Group Counsel of a written notice in accordance with Section 14.10 hereof upon the occurrence and/or continuation of the following events: (a) this Agreement is amended, waived, or modified, or any Definitive Document is amended, waived, modified, or entered into, without the consent of the Required Consenting Shareholder, to the extent such consent is required under Section 3 and Section 13;",
+     "tags": [
+      "group"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "EX-10.2",
+   "desc": "BACKSTOP COMMITMENT LETTER, DATED AS OF DECEMBER 16, 2026, BY AND AMONG THE UNSU",
+   "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex10-2.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "Sharing of Information, Absence of Fiduciary Relationship, Affiliate Activities You acknowledge that each Commitment Party (or an affiliate) may from time to time effect transactions, for its own or its affiliates\u2019 account or the account of customers, and hold positions in loans, securities or options on loans or securities of, or claims against, you, your affiliates and other third party companies that may be the subject of the transactions contemplated by this Backstop Commitment Letter.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "This Backstop Commitment Letter (and the Term Sheet, the Definitive Facility Documentation and the agreements referenced in this Backstop Commitment Letter) set forth the entire understanding of the parties with respect to the New Money Facilities, and replace and supersede all prior agreements and understandings (written or oral) related to the subject matter hereof.",
+     "tags": [
+      "dip",
+      "support"
+     ]
+    },
+    {
+     "s": "Cablevision Systems Dutchess Corporation Cablevision Systems Great Neck Corporation Cablevision Systems Huntington Corporation Cablevision Systems Islip Corporation Cablevision Systems Long Island Corporation Cablevision Systems New York City II LLC Cablevision Systems New York City LLC Cablevision Systems Suffolk Corporation By: /s/ Marc Sirota Name: Marc Sirota Title: Chief Financial Officer [Signature Page to Backstop Commitment Letter] Cablevision Systems Westchester Corporation Coram Route 112 Corp.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Holdings : The direct parent company of the Borrower that holds the equity interests of the Borrower and all other Post-Effective Date Company Parties (\u201c Holdings \u201d).",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Guarantees : The Term Facility will be guaranteed (the \u201c Guarantees \u201d) by Holdings and each of the Post-Effective Date Company Parties (other than the Borrower) (together with Holdings, each, a \u201c Guarantor \u201d and collectively, the \u201c Guarantors \u201d, and the Borrower and the Guarantors, collectively, the \u201c Loan Parties \u201d), subject to exclusions to be set forth in the Term Facility Documentation.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Term Facility Documentation will include \u201cMomentive\u201d language regarding payment of any prepayment premium (including any Term Loan Make-Whole Premium) upon acceleration.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "During the period from the date of the Backstop Commitment Letter to the Closing Date, the Required Commitment Parties may amend this Annex I (by provision of one (1) business day\u2019s prior written notice to the Borrower) to (i) increase the interest rate margins with respect to the Term Facility and Notes Facility and/or (ii) increase the aggregate Upfront Fee payable to the Term Lenders and Noteholders (such amendments, the \u201c Market Flex \u201d).",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Assigned Amount of Backstop Commitments: $[\u25cf] 4.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Assigned Amount of Backstop Premium: $[\u25cf] 5.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Effective Date of Subject Assignment: [Date] Assignor hereby consents to the amendment of its Backstop Commitments set forth in Annex I to reflect the Subject Assignment.",
+     "tags": [
+      "support",
+      "plan"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "PRESS RELEASE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-1.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "(NYSE: OPTU) (\u201c Optimum \u201d), which, through its subsidiaries (collectively with Optimum, the \u201c Company \u201d) owns and operates one of the largest telecommunications businesses in the U.S., today announced that it has reached a landmark agreement with its creditors expected to reduce the Company\u2019s total funded debt from over $25 billion to $7.4 billion and establish a sustainable capital structure for long-term investment.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "The Restructuring Support Agreement (the \u201c RSA \u201d), entered into on December 16, 2026, has the support of holders of more than two-thirds of the nearly $22 billion of funded debt issued by Optimum\u2019s indirect subsidiary, CSC Holdings LLC ( \u201cCSC Holdings\u201d ) and holders of more than 65% of Optimum\u2019s issued and outstanding common shares.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "The steering committee for the lenders has worked tirelessly with the Company for the last several months to achieve a value-maximizing transaction.",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "The Company appreciates that the parties to the cooperation agreement were able to work with the company to achieve a market-clearing comprehensive restructuring transaction as detailed in the RSA, given the size and number of investors in the Company\u2019s capital structure.",
+     "tags": [
+      "support",
+      "group"
+     ]
+    },
+    {
+     "s": "With substantially less debt, we expect to emerge a stronger, more financially resilient company with the ability to accelerate investment in our network, deliver best-in-class connectivity to more homes and businesses, and compete to win in every community we serve.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "I thank our creditors, shareholders, employees and advisors for helping us reach this milestone.\u201d In order to implement the proposed consensual restructuring of its balance sheet as efficiently as possible, Optimum, along with certain of its direct and indirect subsidiaries, including CSC Holdings and certain of its subsidiaries (collectively, the \u201c Debtors \u201d), have commenced voluntary prepackaged chapter 11 cases in the United States Bankruptcy Court for the Southern District of Texas (the \u201c Court \u201d).",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Company\u2019s mobile, media and advertising businesses and the Lightpath entities also remain outside the chapter 11 cases.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Customers will not experience changes to their plans, pricing, billing or support as a result of this process.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Lightpath, which is not a debtor in the Chapter 11 cases, will also continue to operate in the ordinary course.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Additional Information The Debtors intend to seek confirmation of the Plan as soon as possible after the completion of the formal solicitation of votes, which commenced prior to the filing of the Chapter 11 Cases.",
+     "tags": [
+      "vote",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Confirmation of the Plan is expected to be heard by late-January 2027, with emergence from chapter 11 to occur promptly after obtaining all required regulatory approvals and exit financing, which is anticipated in the middle of 2027.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Confirmation and emergence remain subject to applicable voting requirements, Court approval and the other conditions to the Plan\u2019s effectiveness.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The reorganized Company is expected to remain publicly listed, subject to applicable listing requirements.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Court filings and other information related to the chapter 11 cases are available on a separate website administered by the Company\u2019s claims agent, Epiq, at https://dm.epiq11.com/CSCHoldings.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Advisors White & Case LLP is serving as legal counsel, Evercore and Alvarez & Marsal are serving as financial advisors, and C Street Advisory Group is serving as strategic communications advisor to Optimum in connection with the Chapter 11 proceedings.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Optimum\u2019s ability to continue as a going concern; the effects of impairment losses; issues impacting the global supply chain and labor market; and risks associated with the use of social media and influencers.",
+     "tags": [
+      "cause"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "EX-99.2",
+   "desc": "DISCLOSURE STATEMENT",
+   "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-2.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "A complete list of each of the Debtors in these Chapter 11 Cases and the last four digits of their federal tax identification numbers may be obtained on the website of the Debtors\u2019 proposed Solicitation Agent at https://dm.epiq11.com/CSCHoldings.",
+     "tags": [
+      "vote",
+      "distress"
+     ]
+    },
+    {
+     "s": "Hedging transactions involving Reorganized Equity may not be conducted unless in compliance with the Securities Act and any applicable laws of other jurisdictions.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Competitive Landscape and Decline in Financial Performance 12 B.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Unsustainable Capital Structure and Liquidity Constraints 13 C.",
+     "tags": [
+      "cause",
+      "distress"
+     ]
+    },
+    {
+     "s": "Negotiations with Creditors and Emergence of Consensus 14 D.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Commencement of the Chapter 11 Cases and First Day Motions 19 B.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Procedures for Resolving Contingent, Unliquidated, and Disputed Claims 61 G.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Settlement, Release, Injunction, and Related Provisions 63 H.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Conditions Precedent to Confirmation and Consummation of the Plan 68 VII.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Distribution of the Solicitation Package 71 E.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Class 10 Beneficial Holder Release Opt-Out Form 73 VIII.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Requirements for Confirmation of the Plan 74 C.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Confirmation Without Acceptance by All Impaired Classes 75 G.",
+     "tags": [
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "Risks Related to Recoveries Under the Plan 83 C.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Risks Related to the Company\u2019s and the Reorganized Debtors\u2019 Businesses 86 D.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Issuance of Reorganized Equity Under the Plan. 97 C.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Federal Income Tax Consequences of the Plan to the Debtors and Reorganized Debtors. 103 C.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holders of Allowed CSC Funded Debt Claims, Allowed CSC Lender Litigation Settlement Claims and Allowed Optimum Common Equity Interests. 108 D.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Holders of Allowed CSC Funded Debt Claims, Allowed CSC Lender Litigation Settlement Claims and Allowed Optimum Common Equity Interests. 111 E.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "The Plan constitutes a separate chapter 11 plan for each of the Debtors.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Debtors\u2019 substantial debt, competitive pressures, and declining subscribers and revenue have reduced liquidity and impaired their ability to service their debt.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "In particular, the Debtors face an approximately $6.42 billion maturity wall in 2027, which they lack sufficient liquidity to address.",
+     "tags": [
+      "cause",
+      "distress"
+     ]
+    },
+    {
+     "s": "Following a thorough review of their financial condition and strategic alternatives conducted with the assistance of independent advisors, the Debtors determined it was prudent to engage with their key stakeholders regarding a comprehensive restructuring of their debt and that commencing voluntary cases under chapter 11 of the Bankruptcy Code (the \u201c Chapter 11 Cases \u201d) was necessary and in the best interests of the Debtors, their estates, and their stakeholders.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Debtors and members of the Ad Hoc Group, along with their respective advisors, engaged in several months of good faith, arm\u2019s-length negotiations, during which time the parties exchanged proposals and worked through substantial differences over the economic and structural terms of a comprehensive resolution.",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "Those efforts culminated in the Restructuring Support Agreement attached hereto as Exhibit B .",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "The Restructuring Support Agreement aligns the Company Parties and the Consenting Stakeholders, comprising the Consenting Creditors and the Consenting Shareholders, on a consensual restructuring.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "The Restructuring Support Agreement has the support of holders of more than two-thirds in amount and a majority in number of Claims entitled to vote in each Voting Class.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "The Restructuring Support Agreement and the Plan are structured to support the Company\u2019s ongoing commitment to its customers, business partners, and stakeholders while strengthening the business as a going concern.",
+     "tags": [
+      "support",
+      "cause"
+     ]
+    },
+    {
+     "s": "With the support of their lenders and other key stakeholders, the Debtors will seek to move through the chapter 11 process efficiently to enable the Debtors to maintain their relationships with customers, vendors, suppliers, and employees while minimizing restructuring costs and potential delays.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Debtors believe that the Restructuring Support Agreement and the Restructuring Transactions contemplated thereby are fair, reasonable, and in the best interests of each Debtor\u2019s estate, represent a fair and reasonable resolution of complex and disputed issues under the circumstances, and are preferable to all other available alternatives.",
+     "tags": [
+      "support",
+      "fight"
+     ]
+    },
+    {
+     "s": "CSC Holdings, along with its subsidiaries within the \u201cCSC Holdings Restricted Group\u201d (as defined below), that comprise the Debtors in these Chapter 11 Cases and are obligors in respect of the CSC Funded Debt Obligations, provide an integrated suite of high-speed broadband, video, and telephone services to residential and business customers across a range of states in the southern and western United States (the \u201c West Business \u201d), including Arkansas, Louisiana, Texas, and West Virginia, among others.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The entities that comprise the West Business, along with CSC Holdings, Optimum, and Cablevision Systems, are the Debtors in these Chapter 11 Cases.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "As such, this is not a situation with a \u201cGoodCo\u201d and a \u201cBadCo\u201d\u2014rather, there is one Company with certain entities (i.e., the Debtors) obligated on debt that is unsustainable and needs to be restructured.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Through Voice over Internet protocol (\u201c VoIP \u201d) telephone service, the Company offers unlimited local, regional, and long-distance calling, including popular calling features such as caller ID with name and number, call waiting, three-way calling, and enhanced emergency 911 dialing, within the United States, Canada, Puerto Rico, and the U.S.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "As a result of the July 2025 Designation and the November 2025 Designation, the designated entities ceased to be part of the CSC Holdings Restricted Group.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "The Lightpath Group is not a part of the CSC Holdings Restricted Group, and the entities that comprise that group are not Debtors in these Chapter 11 Cases.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "By the time the Debtors commence these Chapter 11 Cases, approximately $5.11 billion in aggregate principal amount will be outstanding under the CSC Holdings Debt.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Absent the commencement of the Chapter 11 Cases, the Debtors would have faced approximately $643.12 million in contractual debt service obligations during the five-month period from November 2026 through March 2027, including approximately $179 million of interest payments due on November 16 and December 1, 2026 that the Debtors elected not to make, in addition to the capital expenditures needed to maintain and improve their networks.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Despite substantial liquidity support from the Unsub Group, the Debtors project that cash generated by their operations will be insufficient to meet their upcoming debt service obligations and that their available liquidity will decline materially before the April 2027 maturities.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "As of October 30, 2026, the Debtors had total liquidity of approximately $35 million and projected 2027 Adjusted EBITDA of $641 million, a position that may be sufficient for near-term operations but is insufficient to satisfy the approximately $6.42 billion in upcoming debt maturities.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Competitive Landscape and Decline in Financial Performance The Debtors operate in a highly competitive, consumer-driven industry and compete against a variety of broadband, video, mobile, wireless, and telephone providers across essentially all of their product lines and their seventeen-state service territory.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Broadband coverage in the Debtors\u2019 footprint has expanded rapidly, driven by significant government subsidies and advances in deployment technologies, including fiber overbuild and fixed wireless access (\u201c FWA \u201d).",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "The Company\u2019s programming costs have risen approximately 35% since 2015, driven by contractual escalators and renewal increases.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "These competitive dynamics have produced a sustained decline in the Debtors\u2019 revenue and earnings.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "The decline in revenue has not been matched by a proportionate reduction in costs.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Unsustainable Capital Structure and Liquidity Constraints The CSC Funded Debt Obligations impose an unsustainable debt service burden on the Debtors, which has severely constrained the Debtors\u2019 liquidity and ability to invest in their businesses.",
+     "tags": [
+      "cause",
+      "distress"
+     ]
+    },
+    {
+     "s": "Despite that support and operating revenue, the Debtors are not generating sufficient cash flow to meet their debt service obligations in the coming months, and projected available liquidity declines materially before the April 2027 maturities.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "As a result of the Debtors\u2019 increasing liquidity constraints, on November 16, 2026, CSC Holdings elected not to make certain interest payments totaling approximately $102.5 million consisting of: (i) an approximately $56.25 million payment with respect to its 11.250% Senior Guaranteed Notes due 2028, (ii) an approximately $33.75 million payment with respect to its 4.500% Senior Guaranteed Notes due 2031 and (iii) an approximately $12.50 million payment with respect to its 5.000% Senior Notes due 2031.",
+     "tags": [
+      "cause",
+      "distress"
+     ]
+    },
+    {
+     "s": "The debt reduction contemplated by these Chapter 11 Cases, as set forth in the Plan, is a critical step in allowing the Debtors to build on those pillars by providing the financial flexibility necessary to make the investments required to compete effectively and deliver value to all stakeholders.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Debtors commenced these Chapter 11 Cases to right-size their capital structure and position themselves for long-term success.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Negotiations with Creditors and Emergence of Consensus The consensual restructuring set forth in the Plan addresses not only the Debtors\u2019 substantial debt burden but also resolves longstanding disputes among the Company and its major stakeholders, provides for a negotiated recovery for existing common shareholders, and eliminates a potential tax liability that threatened to burden certain Debtors and non-Debtors to the detriment of holders of CSC Funded Debt Obligations.",
+     "tags": [
+      "fight",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "On June 13, 2024, members of the Ad Hoc Group entered into a cooperation agreement (the \u201c Cooperation Agreement \u201d), to provide a coordinated framework for creditor negotiations.",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "With a majority of the holders of CSC Holdings Funded Debt Obligations aligned under the Cooperation Agreement both the Debtors and the Ad Hoc Group continued to consider alternatives for addressing the capital structure.",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "Structuring the transaction to mitigate the potential tax liability added complexity to the evaluation of restructuring alternatives and underscored the importance of arriving at a consensual resolution between Optimum CSC, CSC Holdings, the Consenting Shareholders, and the Ad Hoc Group.",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "Against this backdrop, discussions intensified in 2026, with the Debtors and the advisors of the Ad Hoc Group entering into confidentiality agreements in May 2026 and the Debtors executing fee letters with the Ad Hoc Group\u2019s advisors in June 2026.",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "On August 10, 2026, the Debtors and the members of the Steering Committee entered into additional confidentiality agreements.",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "Over the following months, the Debtors, the Steering Committee, and their respective advisors held frequent meetings, exchanged restructuring proposals, and negotiated the financial, corporate, and litigation-related components of a potential global resolution.",
+     "tags": [
+      "fight",
+      "group"
+     ]
+    },
+    {
+     "s": "The process was hard-fought, but negotiations continued even as the prepetition litigation described below proceeded in parallel. 14 2.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Prepetition Litigation In November 2025, Optimum and CSC Holdings filed a complaint (the \u201c Antitrust Complaint \u201d) against certain members of the Ad Hoc Group (collectively, the \u201c Antitrust Defendants \u201d), in the United States District Court for the Southern District of New York (the \u201c Antitrust Litigation \u201d), alleging that the Cooperation Agreement violated the Sherman Act and New York law.",
+     "tags": [
+      "fight",
+      "group"
+     ]
+    },
+    {
+     "s": "The Antitrust Complaint alleged that the Antitrust Defendants, who together held or controlled a substantial majority of CSC Holdings\u2019 outstanding debt and were otherwise direct competitors with each other, conspired to prevent one another from independently negotiating with the Company to refinance, repurchase, or exchange its respective debt, thereby foreclosing the Company\u2019s ability to restructure its balance sheet outside of bankruptcy on mutually beneficial terms.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Antitrust Defendants disputed these allegations.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "The Antitrust Litigation was styled as Optimum Communications, Inc. and CSC Holdings, LLC v.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "In connection with the execution of the Restructuring Support Agreement, the parties have agreed to settle and dismiss the Antitrust Litigation without prejudice (such settlement, the \u201c Antitrust Litigation Settlement \u201d).",
+     "tags": [
+      "support",
+      "fight"
+     ]
+    },
+    {
+     "s": "Separately, on September 28, 2026, 139 plaintiffs\u2014all holders of the Term Loan B-5 under the CSC Credit Agreement and a subset of the Ad Hoc Group\u2014filed a 24-count complaint (the \u201c CSC Holdings Lender Complaint \u201d) in the Supreme Court of the State of New York, New York County (Index No. 655437/2026) against certain of the Company entities, Patrick Drahi and his holding companies, seven of the nine Optimum directors, four Optimum officers, and certain independent managers of CSC Holdings and Optimum CSC (collectively, the \u201c CSC Lender Litigation Defendants \u201d) (the \u201c CSC Lender Litigation \u201d).",
+     "tags": [
+      "fight",
+      "group"
+     ]
+    },
+    {
+     "s": "The CSC Lender Complaint challenged certain transactions undertaken by the Company between April 2025 and July 2026.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Specifically, it asserted claims for fraudulent transfer, breach of the Credit Agreement, and tortious interference, among other causes of action, and sought declaratory relief, avoidance and recovery of the challenged transactions, unspecified damages, and attorneys\u2019 fees and costs.",
+     "tags": [
+      "fight",
+      "plan"
+     ]
+    },
+    {
+     "s": "The CSC Lender Litigation Defendants disputed these allegations.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "In connection with the execution of the Restructuring Support Agreement, the parties have agreed to settle and dismiss the CSC Lender Litigation without prejudice.",
+     "tags": [
+      "support",
+      "fight"
+     ]
+    },
+    {
+     "s": "Special Committees Prior to the filing of these Chapter 11 Cases, independent special committees were established at four separate entities: (i) CSC Holdings;",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "It concluded that, given the Debtors\u2019 unsustainable capital structure, the impending maturity walls described above, and the absence of a viable out-of-court path to right-size the Debtors\u2019 balance sheet, commencing these Chapter 11 Cases was necessary and in the best interests of the Debtors, their estates, and their stakeholders. 2.",
+     "tags": [
+      "cause",
+      "distress"
+     ]
+    },
+    {
+     "s": "The Parent Special Committees\u2019 mandates encompass acting on the Restructuring Support Agreement, related litigation settlements and releases, and commencement of chapter 11 cases for their respective entities, in each case to the extent the action constitutes a Parent Conflicts Matter.",
+     "tags": [
+      "support",
+      "fight",
+      "distress"
+     ]
+    },
+    {
+     "s": "Each concluded that, given the Debtors\u2019 unsustainable capital structure, the impending maturity walls described above, and the absence of a viable out-of-court path to right-size the Debtors\u2019 balance sheet, commencing these Chapter 11 Cases was necessary and in the best interests of the Debtors, their estates, and their stakeholders.",
+     "tags": [
+      "cause",
+      "distress"
+     ]
+    },
+    {
+     "s": "Following extensive arm\u2019s-length negotiations, the Debtors and their principal creditor and equity constituencies reached agreement on the terms of a comprehensive restructuring, culminating in the Restructuring Support Agreement and the restructuring term sheet attached thereto (the \u201c Restructuring Term Sheet \u201d), which align Optimum and certain of its direct and indirect subsidiaries, including the Debtors and Optimum CSC, the Consenting Creditors, 10 and the Company\u2019s controlling shareholder, Next Alt and its affiliate, Next Partner, L.P.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "As of the Petition Date, the Consenting Creditors represented approximately 77% in aggregate principal amount of the CSC Funded Debt Obligations (including at least 68% of each applicable Class (as defined in the Plan)).",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "The breadth of the Restructuring Support Agreement is particularly notable in that the parties that had been engaged in significant prepetition litigation and had once advanced competing restructuring positions have now agreed upon a global framework designed to resolve such disputes, implement a comprehensive balance-sheet restructuring, and settle active litigation against one another.",
+     "tags": [
+      "support",
+      "fight"
+     ]
+    },
+    {
+     "s": "This deleveraging is designed to address the Debtors\u2019 maturity wall and debt service burden, restore financial flexibility, and permit investment in the network, customer experience, and other initiatives needed to compete with traditional cable providers as well as fiber, fixed wireless, and other non-cable entrants.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "This treatment, which reflects a negotiated allocation of the reorganized enterprise\u2019s value among creditor constituencies, also preserves a recovery for holders of Optimum\u2019s existing common equity.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Although the Plan provides that the creditors\u2019 recovery will include substantially all of the Reorganized Equity value, the parties negotiated a recovery pool of 4.45% of the Reorganized Equity for existing shareholders (the \u201c Existing Shareholder Recovery Pool \u201d) including Optimum CSC, whose portion of the Existing Shareholder Recovery Pool will be allocated to holders of CSC Funded Debt Obligations who have agreed to allocate such portion to Next Alt.",
+     "tags": [
+      "support",
+      "plan"
+     ]
+    },
+    {
+     "s": "As part of the settlement of the CSC Lender Litigation, the Restructuring Support Agreement provides holders of Allowed CSC Funded Debt Claims with settlement claims against Optimum and Cablevision Systems in an aggregate amount of $50 million.",
+     "tags": [
+      "support",
+      "fight"
+     ]
+    },
+    {
+     "s": "Those settlement claims will be recognized for voting purposes, and the recovery on those claims will be included in, and will not be in addition to or separate from, the recovery on the related funded debt claims.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "As a further component of the settlement of the CSC Lender Litigation, the Restructuring Support Agreement provides that Optimum CSC and certain of its subsidiaries will jointly and severally pay fees to certain eligible recipients as part of the consideration for the negotiated resolution of the CSC Lender Litigation and the related releases, which payments will not constitute Plan distributions or reduce recoveries on the related funded debt claims.",
+     "tags": [
+      "support",
+      "fight",
+      "plan"
+     ]
+    },
+    {
+     "s": "The contemplated dismissals would bring these pending disputes into the broader negotiated settlement rather than require continued litigation while the Debtors seek to implement this restructuring.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Commencement of the Chapter 11 Cases and First Day Motions In accordance with the Restructuring Support Agreement, the Debtors intend to file voluntary petitions for relief under chapter 11 of the Bankruptcy Code in the United States Bankruptcy Court for the Southern District of Texas (the \u201c Bankruptcy Court \u201d).",
+     "tags": [
+      "support",
+      "distress"
+     ]
+    },
+    {
+     "s": "On or about the Petition Date, the Debtors intend to file various motions and applications seeking relief designed to ensure a seamless transition from prepetition to postpetition business operations and facilitate the administration of the Chapter 11 Cases and the Debtors\u2019 reorganization.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Debtors also intend to file the Declaration of Marc Sirota in Support of Chapter 11 Petition and Requests for First Day Relief in support of their voluntary petitions and first day motions.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Debtors intend to seek Bankruptcy Court approval of ownership disclosure and transfer procedures for certain transactions involving Optimum Common Equity Interests and CSC Funded Debt Claims.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "If approved, the procedures would require advance notice and review of potential dispositions of existing equity, as well as transfers of CSC Funded Debt Claims that meet specified prospective equity ownership thresholds at emergence, together with related reporting and disclosure requirements as required for regulatory applications.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The procedures would remain in effect until the earlier of the Effective Date or a further order of the Bankruptcy Court.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Holders should review the motion and any order approving the procedures for the applicable requirements. 20 Before commencing these Chapter 11 Cases, the Debtors commenced the solicitation of votes on the Plan.",
+     "tags": [
+      "vote",
+      "distress"
+     ]
+    },
+    {
+     "s": "Trustee convene a creditors\u2019 meeting and that the Debtors file schedules of assets and liabilities, statements of financial affairs and 2015.3 reports and, (g) granting related relief In addition, the Debtors intend to file applications seeking authority to retain professionals, including (a) White & Case, LLP as bankruptcy counsel, (b) Alvarez & Marsal North America LLC (\u201c A&M \u201d) as financial advisor, (c) Evercore Group L.L.C.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "(\u201c Evercore \u201d) as investment banker, (d) Mayer Brown LLP as tax counsel, (e) Quinn Emanuel Urquhart & Sullivan, LLP as special litigation counsel and (f) Milbank LLP as counsel to the Parent Special Committee.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Proposed Confirmation Schedule The Debtors intend to seek Confirmation of the Plan promptly to mitigate uncertainty among employees, customers, and vendors and minimize disruptions and administrative costs.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Expedited Confirmation, however, will not result in immediate emergence.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Debtors expect to remain in chapter 11 for an extended period following Confirmation while obtaining the regulatory approvals required for the Effective Date.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The proposed schedule below addresses the Confirmation process and does not assure the timing of regulatory approvals, Consummation, or emergence.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "(prevailing Central Time) 21 Event Date Objection Deadline January 19, 2027, at 4:00 p.m.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "(prevailing Central Time) Deadline to File Confirmation Brief, Reply, and Voting Report January 26, 2027 Combined Hearing January 29, 2027, subject to Court availability VI.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "(2) if such Administrative Expense Claim is not Allowed on or prior to the Effective Date, the first Business Day after the date such Administrative Expense Claim becomes Allowed or as soon as reasonably practicable thereafter (or, if not then due, when such Allowed Administrative Expense Claim is due or as soon as reasonably practicable thereafter);",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "(4) at such time and upon such terms as may be agreed upon by the Holder of such Allowed Administrative Expense Claim and the Debtors or the Reorganized Debtors, as applicable; or (5) at such time and upon such terms as set forth in a Final Order of the Bankruptcy Court.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Not Entitled to Vote 0% 15 Individual Class 10 Holder recoveries may vary depending on participation in the Third-Party Release and any potential ruling invalidating the condition that opting-out Holders receive no distribution. 16 As of December 14, 2026, Optimum had 164,719,691 shares of Class A common stock and 108,865,155 shares of Class B common stock outstanding, excluding the shares held by UnSub TopCo described below.",
+     "tags": [
+      "fight",
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "Class 4A \u2013 5.500% Guaranteed Notes Claims .",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Class 4B \u2013 5.375% Guaranteed Notes Claims .",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Class 4C \u2013 11.250% Guaranteed Notes Claims .",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Class 4D \u2013 6.500% Guaranteed Notes Claims .",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Class 4E \u2013 4.125% Guaranteed Notes Claims .",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Class 4F \u2013 3.375% Guaranteed Notes Claims .",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Class 4G \u2013 4.500% Guaranteed Notes Claims .",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Class 4H \u2013 11.750% Guaranteed Notes Claims .",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Class 5A \u2013 7.500% Senior Notes Claims (a) Classification : Class 5A consists of all 7.500% Senior Notes Claims.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Each Holder of an Allowed 7.500% Senior Notes Claim is entitled to vote to accept or reject the Plan. 35 Class 5B \u2013 5.750% Senior Notes Claims (a) Classification : Class 5B consists of all 5.750% Senior Notes Claims.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Class 5C \u2013 4.625% Senior Notes Claims (a) Classification : Class 5C consists of all 4.625% Senior Notes Claims.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Class 5D \u2013 5.000% Senior Notes Claims (a) Classification : Class 5D consists of all 5.000% Senior Notes Claims.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Class 7A \u2013 CSC Lender Litigation Settlement Claims Against Optimum.",
+     "tags": [
+      "fight",
+      "vote"
+     ]
+    },
+    {
+     "s": "Each Holder of an Allowed CSC Lender Litigation Settlement Claim Against Optimum is entitled to vote to accept or reject the Plan. 37 Class 7B \u2013 CSC Lender Litigation Settlement Claims Against Cablevision Systems (a) Classification : Class 7B consists of all CSC Lender Litigation Settlement Claims against Cablevision Systems, in accordance with Section 2(d) of the CSC Lender Litigation Settlement.",
+     "tags": [
+      "fight",
+      "vote"
+     ]
+    },
+    {
+     "s": "Each Holder of an Allowed CSC Lender Litigation Settlement Claim Against Cablevision Systems is entitled to vote to accept or reject the Plan.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Class 10 \u2013 Optimum Common Equity Interests.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "(3) issuing and distributing the Reorganized Equity;",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "(5) executing and delivering appropriate instruments of transfer, assignment, assumption, or delegation of any asset, property, right, liability, debt, or obligation on terms consistent with the terms of the Plan, the Plan Supplement, and the Confirmation Order and having other terms to which the applicable Debtors may agree;",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "If the New Financing Facility is implemented through the financing contemplated by the Backstop Commitment Letter, the New Financing Facility may consist of loans, notes, or other debt instruments, whether secured or unsecured, and bearing interest at a fixed or floating rate, subject to the consent of the Required Consenting Creditors and the Required Commitment Parties.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "On and after the Effective Date, except as otherwise provided in the Plan, in the Confirmation Order, or in any agreement, instrument, or other document incorporated in the Plan, each Reorganized Debtor may operate its business and may use, acquire, or dispose of property and compromise or settle any Claims, Interests, or Causes of Action without supervision or approval by the Bankruptcy Court and free of any restrictions of the Bankruptcy Code or the Bankruptcy Rules.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "(2) selection and appointment of the directors, officers, or managers for the Reorganized Debtors in accordance with the Plan;",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "(3) the issuance and distribution of Reorganized Equity;",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "After the Effective Date, each Reorganized Debtor may amend and restate its constituent and governing documents as permitted by the laws of its jurisdiction of formation and the terms of the New Governance Documents. 47 12.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "No Entity may rely on the absence of a specific reference in the Plan, the Plan Supplement, or the Disclosure Statement to any Cause of Action against it as any indication that the Debtors or the Reorganized Debtors, as applicable, will not pursue any and all available Causes of Action against it.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "(3) is the subject of a motion or notice to reject such Executory Contract or Unexpired Lease that is pending on the Effective Date; or (4) is identified on the Rejected Executory Contract and Unexpired Lease List.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Unless otherwise provided by a Final Order of the Bankruptcy Court, all Proofs of Claim with respect to Claims arising from the rejection of Executory Contracts or Unexpired Leases, pursuant hereto or the Confirmation Order must be Filed with the Solicitation Agent at the address specified in any notice of entry of the Confirmation Order and served on the Reorganized Debtors no later than thirty (30) days after the effective date of such rejection.",
+     "tags": [
+      "vote",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Unless otherwise agreed upon in writing by the parties to the applicable Executory Contract or Unexpired Lease, all requests for payment of Cure Claims that differ from the amounts paid or proposed to be paid by the Debtors or the Reorganized Debtors, as applicable, to a counterparty must be Filed with the Bankruptcy Court on or before thirty (30) days after the Effective Date.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Reorganized Debtors also may settle any Cure Claim without any further notice to or action, order, or approval of the Bankruptcy Court.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "In addition, any objection to the assumption of an Executory Contract or Unexpired Lease under the Plan must be Filed with the Bankruptcy Court on or before thirty (30) days after the Effective Date.",
+     "tags": [
+      "fight",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "To the extent that one or more of the Debtors\u2019 insurers agrees to satisfy in full or in part a Claim, whether pursuant to a settlement, adjudication, or otherwise, then upon the Holder\u2019s receipt of such payment, the applicable portion of such Claim may be expunged without a Claims objection having to be Filed and without any further notice to or action, order, or approval of the Bankruptcy Court.",
+     "tags": [
+      "fight",
+      "distress"
+     ]
+    },
+    {
+     "s": "Procedures for Resolving Contingent, Unliquidated, and Disputed Claims 1.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "The Debtor, with the consent of the Required Consenting Creditors, may affirmatively determine to deem Unimpaired Claims Allowed to the same extent such Claims would be allowed under applicable non-bankruptcy law. 3.",
+     "tags": [
+      "support",
+      "distress"
+     ]
+    },
+    {
+     "s": "In any action or proceeding to determine the existence, validity, or amount of any General Unsecured Claim, any and all claims or defenses that could have been asserted by the applicable Debtor(s) or the Holder of such General Unsecured Claim are preserved as if the Chapter 11 Cases had not been commenced. 61 4.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Adjustment to Claims Without Objection Any duplicate Claim or any Claim that has been paid, satisfied, amended, or superseded may be adjusted or expunged on the Claims Register by the Debtors or the Reorganized Debtors, as applicable, without having to File an application, motion, complaint, objection, or any other legal proceeding seeking to object to such Claim and without any further notice to or action, order, or approval of the Bankruptcy Court. 5.",
+     "tags": [
+      "fight",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "All of such objection, estimation, and resolution procedures are cumulative and not necessarily exclusive of one another. 62 8.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Settlement, Release, Injunction, and Related Provisions 1.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "(2) essential to the confirmation of the Plan;",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "(4) a good faith settlement and compromise of the Claims released by the Third-Party Release;",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "The Bankruptcy Court will have sole and exclusive jurisdiction to determine whether a Claim or Cause of Action is colorable to the extent such gatekeeping is authorized by applicable law.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Bankruptcy Court may adjudicate the underlying Claim or Cause of Action only if it has subject matter jurisdiction and statutory and constitutional authority to do so; otherwise the Claim or Cause of Action may proceed in a court of competent jurisdiction.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Conditions Precedent to Confirmation and Consummation of the Plan 1.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Consulting Agreement between Optimum and Next Alt, effective as of the December 15, 2026, and the Creditors\u2019 Incremental Allocation, and (y) to the extent any other proposed waiver would adversely impair the rights, interests, or recoveries of the Consenting Shareholders, in each case without notice, leave, or order of the Bankruptcy Court or any formal action other than proceedings to confirm or consummate the Plan. 3.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Solicitation Agent The Debtors will retain Epiq Corporate Restructuring, LLC to act as, among other things, the Solicitation Agent in connection with the solicitation of votes to accept or reject the Plan.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Solicitation Package The following materials constitute the solicitation package (the \u201c Solicitation Package \u201d): (a) a cover letter (the \u201c Cover Letter \u201d) from the Debtors, urging Holders of Claims or Interests to vote to accept the Plan;",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Distribution of the Solicitation Package Prior to filing these Chapter 11 Cases, Debtors commenced distribution of the Solicitation Package to holders of Claims and Interests in the Voting Classes entitled to vote as of the Voting Record Date.",
+     "tags": [
+      "vote",
+      "distress"
+     ]
+    },
+    {
+     "s": "The Solicitation Package (except the Ballots) may also be obtained from the Solicitation Agent by (i) emailing balloting@epiqglobal.com (with a reference to \u201cCSC Holdings Solicitation\u201d in the subject line), (ii) calling (971) 257-5853 (U.S./Canada toll free) or +1 (877) 369-0887 (International), or (iii) writing to CSC Holdings, LLC, c/o Ballot Processing, 10300 SW Allen Blvd., Beaverton, Oregon 97005.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Detailed instructions regarding how Holders of Claims or Interests in the Voting Classes can (i) vote to accept or reject the Plan and (ii) opt out of the Third-Party Release, as applicable, are provided in or with the ballots distributed to such Holders (the \u201c Ballots \u201d).",
+     "tags": [
+      "fight",
+      "vote"
+     ]
+    },
+    {
+     "s": "For your vote and opt-out election to be counted, your Ballot must be properly completed, executed, and submitted as directed on the Ballot, so that the Ballot is actually received by the Solicitation Agent on or before January 19, 2027, at 4:00 p.m.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Ballots Not Counted No Ballot will be counted toward Confirmation of the Plan if the Ballot, among other things: (i) is cast by an entity that is not entitled to vote on the Plan;",
+     "tags": [
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "Please refer to your Ballot and the Solicitation and Voting Procedures for additional requirements with respect to voting to accept or reject the Plan.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Notice of Non-Voting Status, and the Release Opt-Out Form, As Applicable Holders of Claims and Interests in Class 1 (Other Secured Claims), Class 2 (Other Priority Claims), Class 6 (General Unsecured Claims), Class 8 (Intercompany Claims), Class 9 (Intercompany Interests), and Class 11 (Other Equity Interests) ( i.e. , the Non-Voting Classes) will receive a notice (the \u201c Notice of Non-Voting Status \u201d) informing such Holders of their non-voting status and how they may obtain copies of the documents contained in the Solicitation Package (except for Ballots).",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "(prevailing Central Time) (the \u201c Opt-Out Deadline \u201d) to opt out of, or into, as applicable, the Third-Party Release. 17 The Debtors intend to request a waiver of any requirement to serve the Notice of Non-Voting Status and the Release Opt-Out Form, among other documents, with respect to Class 8 (Intercompany Claims) and Class 9 (Intercompany Interests) because the Holders of such Claims and Interests include the Debtors and their Affiliates. 72 H.",
+     "tags": [
+      "fight",
+      "vote"
+     ]
+    },
+    {
+     "s": "Class 10 Beneficial Holder Release Opt-Out Form Beneficial holders of Class 10 Interests (Optimum Common Equity Interests) (the \u201c Class 10 Interests \u201d) will have the opportunity to opt out of the Third-Party Release under the Plan, not on the Ballot, but through a separate release opt-out form (the \u201c Class 10 Beneficial Holder Release Opt-Out Form \u201d), which will be distributed to their respective Nominees (as defined in the Class 10 Beneficial Holder Release Opt-Out Form).",
+     "tags": [
+      "fight",
+      "vote"
+     ]
+    },
+    {
+     "s": "Consequence of Opting Out of Third-Party Release .",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "The Class 10 Beneficial Holder Release Opt-Out Form provides among other things, specific instructions for submitting such form and notice that any beneficial holder of an Optimum Common Equity Interest in Class 10 who elects to opt out of the Third-Party Release, in accordance with the procedures set forth in the Class 10 Beneficial Holder Release Opt-Out Form and any instructions from the Nominee, as applicable, will not receive any distribution under the Plan.",
+     "tags": [
+      "fight",
+      "vote"
+     ]
+    },
+    {
+     "s": "The Debtors believe that the Plan\u2019s provision conditioning distributions to Holders of Allowed Optimum Common Equity Interests on such Holders not opting out of the Third-Party Release is valid and enforceable.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "However, the Bankruptcy Court may determine that this condition is invalid or unenforceable, in which case Holders that elect to opt out may nevertheless be entitled to receive distributions under the Plan.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Although the aggregate Existing Shareholder Recovery Pool will remain fixed at 4.45% of the Reorganized Equity, subject to dilution by the MIP Equity, individual Holder recoveries may vary depending on the number of Interests eligible to participate in that pool, including as a result of opt-out elections and any such ruling.",
+     "tags": [
+      "cause",
+      "plan"
+     ]
+    },
+    {
+     "s": "Beneficial holders of Optimum Common Equity Interests in Class 10 that are held through DTC and who wish to opt out of the Third-Party Release must arrange for their Nominee to electronically deliver their instruction to opt out of the Third-Party Release (an \u201c Electronic Opt-Out \u201d) in accordance with DTC\u2019s procedures.",
+     "tags": [
+      "fight",
+      "vote"
+     ]
+    },
+    {
+     "s": "The Class 10 Beneficial Holder Release Opt-Out Form or other opt-out instruction must not be delivered to the Debtors or the Solicitation Agent.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "For an Electronic Opt-Out to be effective with respect to a beneficial holder\u2019s Class 10 Interests, such beneficial holder must arrange to have their Nominees: (1) electronically deliver the Electronic Opt-Out no later than January 19, 2027, at 4:00 p.m.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Upon delivery of an Electronic Opt-Out, such Class 10 Interests subject to such Electronic Opt-Out may not be transferred, unless withdrawn.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Effective Date of the Plan may not occur for several months after the Opt-Out Deadline.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Beneficial holders that make this opt-out election must instruct their Nominee to transfer all of their Class 10 Optimum Common Equity Interests through DTC\u2019s ATOP procedures into the segregated account and are not permitted to split their position.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Beneficial holders of Class 10 Interests should follow any and all directions provided by their Nominee. 18 Use of the ATOP system is subject to the DTC\u2019s agreement.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "If the ATOP system is not used, Nominees will be provided with alternative instructions for the submission of any holders of Class 10 Interests that have made the release opt-out election. 73 VIII.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Debtors will request, on or shortly after the Petition Date, that the Bankruptcy Court has set a hearing on Confirmation of the Plan and approval of the Disclosure Statement.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Combined Hearing may be continued or adjourned from time to time without further notice to parties in interest other than an adjournment announced in open court or a notice of adjournment Filed with the Bankruptcy Court and served in accordance with the Bankruptcy Rules.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "In the same motion requesting a date for the Combined Hearing, the Debtors will request that the Bankruptcy Court set a date and time for parties in interest that wish to object to Confirmation to File such objection.",
+     "tags": [
+      "fight",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Debtors believe that: (i) the Plan satisfies, or will satisfy, all of the necessary statutory requirements of chapter 11 for Confirmation;",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "As set forth in further detail in the Liquidation Analysis, the Debtors believe that liquidation of the Debtors\u2019 businesses under chapter 7 of the Bankruptcy Code would result in substantial diminution in the value to be realized by Holders of Claims or Interests as compared to distributions contemplated under the Plan.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Consequently, the Debtors and their management believe that Confirmation of the Plan will provide a substantially greater return to Holders of Claims or Interests than would a chapter 7 liquidation.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Based upon the Financial Projections, the Debtors believe that the Plan will meet the feasibility requirements of the Bankruptcy Code.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "A Class that is not Impaired under the Plan is deemed to have accepted the Plan and, therefore, solicitation of acceptances with respect to such Class is not required.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Thus, a Class of Claims will have voted to accept the Plan only if two-thirds in amount and a majority in number of the Allowed Claims in such Class that vote on the Plan actually cast their Ballots in favor of acceptance.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Thus, a Class of Interests will have voted to accept the Plan only if two-thirds in amount of the Allowed Interests in such Class that vote on the Plan actually cast their Ballots in favor of acceptance.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "If any Impaired Class rejects the Plan, the Debtors reserve the right to seek to confirm the Plan utilizing the \u201ccramdown\u201d provision of section 1129(b).",
+     "tags": [
+      "fight",
+      "vote"
+     ]
+    },
+    {
+     "s": "To the extent that any Impaired Class rejects the Plan or is deemed to have rejected the Plan, the Debtors may request Confirmation of the Plan, as it may be modified from time to time, under section 1129(b).",
+     "tags": [
+      "fight",
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "The test does not require that the treatment be the same or equivalent, but that treatment be \u201cfair.\u201d In general, the Bankruptcy Court considers whether the Plan discriminates unfairly in its treatment of Classes of Claims or Interests of equal rank (e.g ., Classes of the same legal character).",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "As set forth in the Valuation Analysis, the Reorganized Debtors\u2019 going concern value is substantially less than the aggregate amount of their funded debt obligations.",
+     "tags": [
+      "cause",
+      "plan"
+     ]
+    },
+    {
+     "s": "Accordingly, the Valuation Analysis further supports the Debtors\u2019 conclusion that the treatment of Classes under the Plan is fair and equitable and otherwise satisfies the requirements for confirmation under the Bankruptcy Code.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Bankruptcy Law Considerations The occurrence or non-occurrence of any or all of the following contingencies, and any others, could affect distributions available to Holders of Allowed Claims or Allowed Interests under the Plan but will not necessarily affect the validity of the vote of the Voting Classes to accept or reject the Plan or necessarily require a re-solicitation of the votes of Holders of Claims or Interests in such Voting Classes.",
+     "tags": [
+      "vote",
+      "distress"
+     ]
+    },
+    {
+     "s": "There Is a Risk of Termination of the Restructuring Support Agreement.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "The Restructuring Support Agreement contains provisions that give the parties thereto (collectively or individually, as applicable) the ability to terminate the Restructuring Support Agreement upon the occurrence of certain events or if certain conditions are not satisfied.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "To the extent that events giving rise to termination of the Restructuring Support Agreement occur, the Restructuring Support Agreement may terminate prior to the Confirmation or Consummation of the Plan, which could result in the loss of support for the Plan by important creditor constituencies.",
+     "tags": [
+      "support",
+      "plan"
+     ]
+    },
+    {
+     "s": "If the Restructuring Support Agreement is terminated, the Debtors may seek a non-consensual restructuring alternative, including a potential liquidation of their assets.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Regulatory delays following Confirmation could also extend the period during which the Debtors must maintain stakeholder support and comply with the Restructuring Support Agreement.",
+     "tags": [
+      "support",
+      "plan"
+     ]
+    },
+    {
+     "s": "Any termination during this period could leave the Debtors with a confirmed Plan that they cannot consummate on the agreed terms. 2.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Debtors Will Consider All Available Restructuring Alternatives if the Restructuring Transactions Are Not Implemented, and Such Alternatives May Result in Lower Recoveries for Holders of Claims Against and Interests in the Debtors.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Subject to the terms of the Restructuring Support Agreement, if the Restructuring Transactions are not implemented, the Debtors will consider all available restructuring alternatives, including filing an alternative chapter 11 plan, converting to chapter 7, commencing section 363 sales of the Debtors\u2019 assets, and any other transaction that would maximize the value of the Debtors\u2019 estates.",
+     "tags": [
+      "support",
+      "sale",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "If the required approvals cannot be obtained on terms consistent with the contemplated Restructuring Transactions, the Debtors may need to consider alternative restructuring arrangements, subject to the Plan and the Restructuring Support Agreement.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Any material delay in Confirmation or Consummation of the Plan, including during the period after Confirmation while required regulatory approvals are pursued, or the threat of rejection of the Plan by the Bankruptcy Court, may add substantial expense and uncertainty to the process.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The uncertainty surrounding a prolonged period in chapter 11, including after Confirmation, may have other adverse effects on the Debtors including: \u25cf the Debtors\u2019 ability to raise additional capital; \u25cf the Debtors\u2019 liquidity; \u25cf how the Debtors\u2019 business is viewed by regulators, investors, lenders, and credit ratings agencies; \u25cf the Debtors\u2019 enterprise value; and \u25cf the Debtors\u2019 business relationship with customers and vendors. 77 3.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Parties in Interest May Object to the Plan\u2019s Classification of Claims and Interests.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "The Debtors believe that the classification of the Claims and Interests under the Plan complies with the requirements set forth in the Bankruptcy Code because the Debtors created Classes of Claims and Interests each encompassing Claims or Interests, as applicable, that are substantially similar to the other Claims or Interests, as applicable, in each such Class.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Once the Chapter 11 Cases have commenced, parties could challenge the classification.",
+     "tags": [
+      "fight",
+      "distress"
+     ]
+    },
+    {
+     "s": "In such event, the cost of the Chapter 11 Cases and time needed to confirm the Plan may increase, and the Debtors cannot be certain that the Bankruptcy Court will agree with the Debtors\u2019 classification of Claims and Interests.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Conditions Precedent to the Effective Date of the Plan May Not Occur.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "If such conditions are not waived or not met, the Confirmation and Effective Date of the Plan will not occur.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "If the Effective Date does not occur, the Debtors may seek confirmation of a new plan.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "If the Debtors do not have, or cannot secure, sufficient working capital to continue their operations or if the new plan is not confirmed, the Debtors may be forced to liquidate their assets.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "In particular, entry of the Confirmation Order does not establish that the separate conditions to the Effective Date have been or will be satisfied.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Required regulatory approvals, financing, and other Consummation conditions may remain outstanding for an extended period following Confirmation. 5.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "If votes are received in number and amount sufficient to enable the Bankruptcy Court to confirm the Plan, the Debtors intend to seek Confirmation of the Plan as promptly as practicable thereafter.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "If sufficient votes are not received, the Debtors may need to seek to confirm an alternative chapter 11 plan or transaction.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "There can be no guarantee that the terms of any such alternative chapter 11 plan or other transaction would be similar or as favorable to the Holders of Allowed Claims or Allowed Interests as those proposed in the Plan. 6.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Debtors May Not Be Able to Secure Confirmation of the Plan.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Even if the requisite acceptances are received, there can be no guarantee that the Bankruptcy Court will confirm the Plan.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "If a chapter 11 plan of reorganization is not confirmed by the Bankruptcy Court, it is unclear whether the Debtors will be able to reorganize their business and what, if anything, Holders of Allowed Claims and Allowed Interests against them would ultimately receive.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Any such modifications could result in less favorable treatment of any non-accepting class of Claims or Interests, as well as any class junior to such non-accepting class, than the treatment currently provided in the Plan.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Debtors May Not Be Able to Secure Nonconsensual Confirmation Over Certain Impaired Non-Accepting Classes.",
+     "tags": [
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Debtors believe that the Plan satisfies these requirements, and the Debtors may request such nonconsensual Confirmation in accordance with subsection 1129(b) of the Bankruptcy Code.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Nevertheless, there can be no guarantee that the Bankruptcy Court will reach this conclusion.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "In addition, the pursuit of nonconsensual Confirmation or Consummation of the Plan may result in, among other things, increased expenses relating to professional compensation. 8.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The prospect or pursuit of an alternative plan could increase the costs and duration of the Chapter 11 Cases, disrupt negotiations with stakeholders, and delay or prevent Confirmation or Consummation of the Plan.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Any such development could materially adversely affect the Debtors\u2019 businesses, financial condition and ability to complete the Restructuring Transactions, as well as recoveries to Holders of Claims and Interests. 9.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Some of these concerns and effects typically become more acute when a case under the Bankruptcy Code continues for a protracted period without indication of how or when the case may be completed.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "As a result of these risks and others, there is no guarantee that a chapter 11 plan of reorganization reflecting the Plan will achieve the Debtors\u2019 stated goals.",
+     "tags": [
+      "cause",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Bankruptcy Court May Find the Solicitation of Acceptances Inadequate.",
+     "tags": [
+      "vote",
+      "distress"
+     ]
+    },
+    {
+     "s": "Usually, votes to accept or reject a plan of reorganization are solicited after the filing of a petition commencing a chapter 11 case.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Nevertheless, a debtor may solicit votes prior to the commencement of a chapter 11 case in accordance with section 1125(g) and 1126(b) of the Bankruptcy Code and Bankruptcy Rule 3018(b).",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Sections 1125(g) and 1126(b) of the Bankruptcy Code and Bankruptcy Rule 3018(b) require that: \u25cf solicitation comply with applicable nonbankruptcy law; \u25cf the plan of reorganization be transmitted to substantially all creditors and other interest holders entitled to vote; and \u25cf the time prescribed for voting is not unreasonably short under the circumstances.",
+     "tags": [
+      "vote",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "In addition, Bankruptcy Rule 3018(b) provides that a holder of a claim or interest who has accepted or rejected a plan before the commencement of the case under the Bankruptcy Code will not be deemed to have accepted or rejected the plan if the court finds after notice and a hearing that the plan was not transmitted in accordance with reasonable solicitation procedures.",
+     "tags": [
+      "fight",
+      "vote",
+      "distress"
+     ]
+    },
+    {
+     "s": "While the Debtors believe that the requirements of sections 1125(g) and 1126(b) of the Bankruptcy Code and Bankruptcy Rule 3018(b) will be met, there can be no guarantee that the Bankruptcy Court will reach the same conclusion. 11.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Chapter 11 Cases May Be Converted to Cases under Chapter 7 of the Bankruptcy Code.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "In such cases, a chapter 7 trustee is appointed or elected to liquidate the debtor\u2019s assets for distribution in accordance with the priorities established by the Bankruptcy Code.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "One or More of the Chapter 11 Cases May Be Dismissed.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "A prolonged period between Confirmation and the Effective Date while regulatory approvals are pursued could heighten the operational and liquidity pressures of remaining in chapter 11 and make consummation of the confirmed Plan more challenging. 80 13.",
+     "tags": [
+      "fight",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Risk of Non-Occurrence of the Effective Date.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Although the Debtors intend to seek Confirmation promptly following the Petition Date, they expect to remain in chapter 11 for an extended period after Confirmation while obtaining the required regulatory approvals.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Confirmation does not itself constitute regulatory approval or assure that the Effective Date will occur.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The timing and outcome of the regulatory processes are uncertain, and the Effective Date may be materially later than anticipated or may not occur at all.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Further, consummation of the Plan is subject to satisfaction or waiver of conditions relating to the Antitrust Litigation Settlement and the CSC Lender Litigation Settlement.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "If these conditions are not satisfied or waived in accordance with the Plan, the Effective Date may be delayed or may not occur. 14.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The prepackaged Plan is intended to facilitate an expedited Confirmation process, not to eliminate the time required to obtain regulatory approvals or otherwise satisfy the conditions to the Effective Date.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Debtors expect that the Chapter 11 Cases will continue for an extended period following Confirmation while the required regulatory approvals are pursued.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Accordingly, even timely Confirmation will not result in immediate emergence from chapter 11, implementation of the contemplated deleveraging, or the making of distributions that are conditioned on the Effective Date.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The risks of operating in chapter 11 will continue during the period between Confirmation and the Effective Date, including the incurrence of professional fees and other administrative expenses, diversion of management attention, pressure on liquidity, and potential disruption of relationships with customers, vendors, suppliers, and employees.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Challenges to Confirmation or the required approvals, or the need to modify the Restructuring Transactions, could cause further delay and impair the Debtors\u2019 ability to consummate the Plan on its current terms.",
+     "tags": [
+      "fight",
+      "plan"
+     ]
+    },
+    {
+     "s": "However, there can be no guarantee that the Debtors will be successful in obtaining the necessary approvals of the Bankruptcy Court for such arrangements or for every party in interest the Debtors may seek to treat in this manner, and, as a result, the Debtors\u2019 business might suffer. 81 16.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Debtors May Seek to Amend, Waive, Modify, or Withdraw the Plan at Any Time Prior to Its Confirmation.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "All Holders of Claims and Interests will receive notice of such amendments or waivers required by applicable law and the Bankruptcy Court.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "If, after receiving sufficient acceptances but prior to Confirmation of the Plan, the Debtors seek to modify the Plan, the previously solicited acceptances will be valid only if (a) all Classes of adversely affected creditors and interest Holders accept the modification in writing or (b) the Bankruptcy Court determines, after notice to designated parties, that such modification was de minimis or purely technical or otherwise did not adversely change the treatment of Holders accepting Claims and Interests or is otherwise permitted by the Bankruptcy Code. 17.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Taxing Authorities May Challenge the Debtors\u2019 Tax Positions with Respect to the Consequences of the Chapter 11 Cases and the Transactions Contemplated Thereby and, in the Event Such a Challenge Were Successful, It Could Result in a Material Current Tax Liability for Reorganized Debtors.",
+     "tags": [
+      "fight",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "It is the Company\u2019s position that certain potential tax liabilities, including potential tax liabilities relating to the excess loss account (\u201c ELA \u201d) in Cablevision Systems will not materialize into a current tax liability because of the application of certain tax rules applicable to companies under the protection of a Bankruptcy Court and because the transactions are intended to be structured so that the ELA is not triggered or otherwise taken into account.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "If a taxing authority were to successfully challenge this tax position, the Reorganized Debtors could incur a material current tax liability and significant costs in contesting or resolving any such challenge, which could adversely affect their liquidity and results of operations. 18.",
+     "tags": [
+      "fight",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Restructuring Support Agreement Is Subject to Significant Conditions and Milestones.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "There are material conditions and milestones under the Restructuring Support Agreement, and the ability to satisfy them on time is subject to risks and uncertainties, some of which are beyond the Debtors\u2019 control.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "An expedited Confirmation process does not assure satisfaction of milestones relating to Consummation or the Effective Date.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "In particular, regulatory review may continue after Confirmation and beyond the timetable contemplated by the Restructuring Support Agreement.",
+     "tags": [
+      "support",
+      "plan"
+     ]
+    },
+    {
+     "s": "Failure to obtain necessary relief could give rise to termination rights under the Restructuring Support Agreement, result in the loss of stakeholder support, and delay or prevent Consummation of the Plan. 19.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Releases, Injunctions, and Exculpation Provisions May Not be Approved.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "The releases, injunctions, and exculpations provided in the Plan are subject to objection by parties in interest and may not be approved by the Bankruptcy Court.",
+     "tags": [
+      "fight",
+      "distress"
+     ]
+    },
+    {
+     "s": "The Plan\u2019s release and exculpation provisions are an inextricable component of the Restructuring Support Agreement and Plan and the significant deleveraging and financial benefits that they embody. 82 B.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Risks Related to Recoveries Under the Plan 1.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Distributions under the Plan are subject to contingencies, including the timing of the Effective Date, the amount of Cash available for distribution, and resolution of Claims or Interests that are not fixed or Allowed under the Plan.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Plan fixes the allowance of specified funded debt Claims and provides a negotiated Intercreditor Allocation; accordingly, a change in other Claims does not necessarily change the recoveries of those Holders on a simple pro rata basis.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Whether any development requires supplemental disclosure or re-solicitation will depend on its nature and the applicable requirements of the Bankruptcy Code and orders of the Bankruptcy Court.",
+     "tags": [
+      "vote",
+      "distress"
+     ]
+    },
+    {
+     "s": "Differences could affect the timing and value of distributions and the Reorganized Debtors\u2019 liquidity.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Estimated recoveries should not be viewed as guarantees of the amount or value ultimately received 2.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Recovery to Holders of Allowed Optimum Common Equity Interests Cannot Be Stated with Absolute Certainty .",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Due to the inherent uncertainties associated with, among other things, the number and amount of Holders of Allowed Optimum Common Equity Interests that may elect to affirmatively opt out of the releases under the Plan (and as a result, be precluded from receiving any distributions under the Plan), the potential recovery to an individual Holder in Class 10 (Optimum Common Equity Interests) that does not make the opt-out election on account of its Allowed Optimum Common Equity may vary and cannot be predicted.",
+     "tags": [
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "Depending on the total number or amount of Holders of Class 10 Interests that make a valid opt-out election on the Class 10 Beneficial Holder Release Opt-Out Form, the distributions/recoveries to the remaining individual Holders of Allowed Optimum Equity Interests that do not make such an opt-out election may be higher or lower.",
+     "tags": [
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Bankruptcy Court may determine that the Plan\u2019s provision conditioning distributions to Holders of Allowed Optimum Common Equity Interests on such Holders not affirmatively opting out of the Third-Party Release is invalid or unenforceable.",
+     "tags": [
+      "fight",
+      "distress"
+     ]
+    },
+    {
+     "s": "The Debtors believe that this condition is valid and enforceable and will withstand any challenge. 3.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "The Reorganized Debtors May Not Be Able to Achieve Their Projected Financial Results.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Reorganized Debtors may not be able to achieve their projected financial results.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "If the Debtors do not achieve the projected financial results, the value of the Reorganized Equity may be negatively affected and the Debtors may lack sufficient liquidity to continue operating as planned after the Effective Date.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Moreover, the financial condition and results of operations of the Reorganized Debtors from and after the Effective Date may not be comparable to the financial condition or results of operations reflected in the Debtors\u2019 historical financial statements. 83 4.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Among other things, estimates will fluctuate based on general economic and business conditions, capital market conditions, and industry-specific and Company-specific factors (including the ability of the Reorganized Debtors to achieve strategic goals, objectives, and targets over applicable periods).",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Financial Projections also depend on assumptions regarding the timing of emergence, restructuring expenses, capital expenditures, and available liquidity.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "A longer-than-assumed period between Confirmation and the Effective Date, or costs and commitments imposed in connection with regulatory approvals, could cause material deviations from projected results and reduce the value of recoveries under the Plan. 5.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Debtors May Object to the Amount or Classification of a Claim or Interest.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Except as otherwise provided in the Plan, and subject to the Restructuring Support Agreement, the Debtors reserve the right to object to the amount or classification of Claims or Interests.",
+     "tags": [
+      "support",
+      "fight"
+     ]
+    },
+    {
+     "s": "This reservation does not override provisions of the Plan fixing the allowance of specified funded debt Claims or the treatment of CSC Lender Litigation Settlement Claims.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "A dispute may delay a distribution, reduce the amount received, or result in no distribution on account of the disputed Claim or Interest. 6.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "The Reorganized Equity Is Subject to Dilution.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The ownership percentage represented by the Reorganized Equity distributed to Holders of CSC Secured Debt Claims, Guaranteed Notes Claims, Senior Notes Claims, and Optimum Common Equity Interests, as applicable, on the Effective Date under the Plan will be subject to dilution by the MIP Equity.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Reorganized Equity may also be diluted by any other equity interests that may be issued in connection with the Plan or after consummation of the Plan in accordance with the terms of the New Governance Documents, and the conversion of any options, warrants, convertible securities, exercisable securities, or other securities that may be issued after consummation of the Plan. 7.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Reorganized Optimum\u2019s Charter and Bylaws Could Deter Takeover Attempts.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Various provisions of Reorganized Optimum\u2019s certificate of incorporation and by-laws, and applicable law, could make acquiring control of Reorganized Optimum without the requisite support of the board of directors difficult for a third party, even if the change of control would be beneficial to a recipient of Reorganized Equity.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The existence of these provisions could deprive certain recipients of Reorganized Equity of an opportunity to sell their shares of Reorganized Equity at a premium over the prevailing market price.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The potential inability of holders of Reorganized Equity to obtain a control premium could, in certain instances, depress any future trading prices of Reorganized Equity. 84 8.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Reorganized Equity Will Be Subordinated to the Reorganized Debtors\u2019 Indebtedness.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "In any subsequent reorganization, liquidation, dissolution, or winding up of the Reorganized Debtors, the Reorganized Equity will rank below all debt claims against the Reorganized Optimum.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "As a result, holders of the Reorganized Equity will not be entitled to receive any payment or other distribution upon the reorganization, liquidation, dissolution, or winding up of Reorganized Optimum, on of account of such Reorganized Equity, until after all Reorganized Optimum\u2019s obligations to its creditors have been satisfied. 9.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Pursuant to the Plan, the recovery of holders of CSC Secured Debt Claims, Guaranteed Notes Claims, and Senior Notes Claims is expected to include the vast majority of Reorganized Equity, subject to dilution on account of the MIP Equity.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "If such holders of Reorganized Equity were to agree to act as a group, such holders would be in a position to control actions requiring stockholder approval, including the election of directors, without the approval of other stockholders.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "This concentration of ownership could also facilitate or hinder a negotiated restructuring of the Reorganized Debtors and, consequently, have an impact upon the value of the Interests in Reorganized Optimum. 10.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Terms of the New Governance Documents Are Subject to Change Based on Negotiations and the Approval of the Bankruptcy Court.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Holders of Claims that are not the Consenting Stakeholders will not participate in these negotiations and the results of such negotiations may affect the rights of equity holders in Reorganized Debtors following the Effective Date. 11.",
+     "tags": [
+      "support",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Terms of the New Debt Documents Are Subject to Change Based on Negotiations and the Approval of the Bankruptcy Court.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The terms of the New Debt Documents are subject to change based on negotiations between the Debtors and the Consenting Stakeholders.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Holders of Claims that are not the Consenting Stakeholders will not participate in these negotiations and the results of such negotiations may affect the rights of equity holders in Reorganized Debtors following the Effective Date. 12.",
+     "tags": [
+      "support",
+      "plan"
+     ]
+    },
+    {
+     "s": "These effects could increase future cash taxes and reduce liquidity.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Challenges to Reinstatement or Unimpaired Treatment Could Increase Costs or Affect Consummation.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Holders or other parties in interest may dispute whether the proposed treatment leaves their rights Unimpaired or whether applicable defaults have been cured.",
+     "tags": [
+      "fight",
+      "distress"
+     ]
+    },
+    {
+     "s": "If such objections are sustained, the Debtors could be required to make additional payments, provide different treatment, amend the Plan, or seek additional acceptances.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Any such development could increase the cost or duration of the Chapter 11 Cases, reduce available liquidity, or delay or prevent Consummation.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Some competitors have greater resources, less regulatory burdens, stronger brand recognition, and more flexibility to offer promotional pricing below the Debtors\u2019, creating pressure on the Debtors\u2019 pricing and adversely affecting their ability to add and retain customers, which in turn could adversely affect their business, financial condition, results of operations, and liquidity, including their ability to service their debt.",
+     "tags": [
+      "distress"
+     ]
+    }
+   ]
+  }
+ ]
+}

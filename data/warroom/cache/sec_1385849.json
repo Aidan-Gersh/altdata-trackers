@@ -1,0 +1,207 @@
+{
+ "events": [
+  {
+   "date": "2026-11-09",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326005841/form8k.htm"
+  },
+  {
+   "date": "2026-10-13",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326005306/form8k.htm"
+  },
+  {
+   "date": "2026-05-15",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326002713/form8k.htm"
+  },
+  {
+   "date": "2026-04-17",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326002047/form8k.htm"
+  },
+  {
+   "date": "2026-03-03",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326001257/form8k.htm"
+  },
+  {
+   "date": "2025-10-28",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1385849/000106299325016337/form8k.htm"
+  },
+  {
+   "date": "2025-09-25",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1385849/000106299325015791/form8k.htm"
+  },
+  {
+   "date": "2025-08-29",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1385849/000106299325015102/form8k.htm"
+  },
+  {
+   "date": "2025-08-04",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1385849/000106299325013493/form8k.htm"
+  },
+  {
+   "date": "2025-07-22",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1385849/000106299325013046/form8k.htm"
+  },
+  {
+   "date": "2025-06-13",
+   "what": "Material contract terminated (8-K item 1.02)",
+   "weight": 2,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1385849/000106299325011671/form8k.htm"
+  },
+  {
+   "date": "2025-06-12",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1385849/000106299325011536/form8k.htm"
+  },
+  {
+   "date": "2025-04-25",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1385849/000106299325007962/form8k.htm"
+  }
+ ],
+ "profile": {
+  "name": "ENERGY FUELS INC",
+  "sic": "Mining & Quarrying of  Nonmetallic Minerals (No Fuels)",
+  "tickers": [
+   "UUUU"
+  ],
+  "exchanges": [
+   "NYSE"
+  ],
+  "state": "A6",
+  "fiscal_year_end": "1231"
+ },
+ "periodic": {
+  "form": "10-Q",
+  "filed": "2026-11-04",
+  "accession": "0001385849-26-000037",
+  "doc": "efr-20260930.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm",
+  "period": "2026-09-30"
+ },
+ "totals": {
+  "revenue": 77392000,
+  "revenue_end": "2026-09-30",
+  "op_income": -99802000,
+  "op_income_end": "2026-09-30",
+  "da": 6715000,
+  "da_end": "2026-09-30",
+  "interest": 48000,
+  "interest_end": "2022-06-30",
+  "cfo": -54671000,
+  "cfo_end": "2026-09-30",
+  "capex": 19261000,
+  "capex_end": "2025-12-31",
+  "net_income": -121104000,
+  "net_income_end": "2026-09-30",
+  "impair_all": 0,
+  "impair_all_end": "2025-12-31",
+  "impair_gw": 0,
+  "impair_gw_end": "2017-12-31",
+  "cash": 76421000,
+  "cash_end": "2026-09-30",
+  "debt": 678694000,
+  "debt_end": "2026-09-30",
+  "debt_c": 0,
+  "debt_c_end": "2020-12-31",
+  "liabilities": 757807000,
+  "liabilities_end": "2026-09-30",
+  "assets": 1724729000,
+  "assets_end": "2026-09-30",
+  "equity": 962058000,
+  "equity_end": "2026-09-30",
+  "shares": 264828000,
+  "impairments": 0,
+  "ebitda": -93087000,
+  "fcf": -73932000
+ },
+ "tranches": [
+  {
+   "tranche": "Commitment Letter / Secured Debt",
+   "member": "efr:CommitmentLetterMember / us-gaap:SecuredDebtMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "face_issued": 250000000.0,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Korean Won-Denominated Loan Facility",
+   "member": "efr:KoreanWonDenominatedLoanFacilityMember / us-gaap:UnsecuredDebtMember",
+   "amount": 3000000000.0,
+   "amount_concept": "DebtInstrumentCarryingAmount",
+   "maturity": "",
+   "rate": 4.03,
+   "spread": 1.03,
+   "capacity": 3000000000.0,
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "Convertible Senior Notes Due 2031",
+   "member": "efr:ConvertibleSeniorNotesDue2031Member / us-gaap:ConvertibleDebtMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "2031",
+   "face_issued": 700000000.0,
+   "rate": 0.75,
+   "eff_rate": 0.0138,
+   "conv_price": 20.34,
+   "seniority": "Convertible",
+   "rank": 5
+  }
+ ],
+ "bs_date": "2026-09-30",
+ "diag": {
+  "DebtInstrumentFaceAmount | DebtInstrumentAxis + LongtermDebtTypeAxis": 3,
+  "DebtInstrumentInterestRateStatedPercentage | DebtInstrumentAxis + LongtermDebtTypeAxis": 3,
+  "MarketableSecuritiesDebtAndEquityFVNI | (no axis)": 2,
+  "ShortTermBorrowings | (no axis)": 2,
+  "SeniorLongTermNotes | (no axis)": 2,
+  "DebtInstrumentCarryingAmount | DebtInstrumentAxis + LongtermDebtTypeAxis": 2,
+  "DebtInstrumentConvertibleConversionRatio1 | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "ProceedsFromConvertibleDebt | (no axis)": 1,
+  "DebtInstrumentConvertibleConversionPrice1 | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentConvertibleThresholdPercentageOfStockPriceTrigger | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentRedemptionPricePercentage | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentInterestRateEffectivePercentage | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "LineOfCreditFacilityMaximumBorrowingCapacity | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentBasisSpreadOnVariableRate1 | DebtInstrumentAxis + LongtermDebtTypeAxis": 1
+ },
+ "captable_source": "XBRL tags",
+ "parser": 5
+}

@@ -1,0 +1,97 @@
+{
+ "events": [],
+ "profile": {
+  "name": "Caesarstone Ltd.",
+  "sic": "Cut Stone & Stone Products",
+  "tickers": [
+   "CSTE"
+  ],
+  "exchanges": [
+   "Nasdaq"
+  ],
+  "state": "",
+  "fiscal_year_end": null
+ },
+ "periodic": {
+  "form": "20-F",
+  "filed": "2026-03-04",
+  "accession": "0001178913-26-000732",
+  "doc": "zk2634462.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1504379/000117891326000732/zk2634462.htm",
+  "period": "2025-12-31"
+ },
+ "totals": {
+  "revenue": 397228000,
+  "revenue_end": "2025-12-31",
+  "op_income": -125709000,
+  "op_income_end": "2025-12-31",
+  "da": 14199000,
+  "da_end": "2025-12-31",
+  "interest": 69000,
+  "interest_end": "2025-12-31",
+  "cfo": -38029000,
+  "cfo_end": "2025-12-31",
+  "capex": 9036000,
+  "capex_end": "2025-12-31",
+  "net_income": -137467000,
+  "net_income_end": "2025-12-31",
+  "impair_all": 26429000,
+  "impair_all_end": "2022-12-31",
+  "impair_gw": 44829000,
+  "impair_gw_end": "2023-12-31",
+  "cash": 58440000,
+  "cash_end": "2025-12-31",
+  "debt": 11182000,
+  "debt_end": "2020-12-31",
+  "debt_nc": 5405000,
+  "debt_nc_end": "2011-12-31",
+  "debt_c": 1639000,
+  "debt_c_end": "2020-12-31",
+  "assets": 398442000,
+  "assets_end": "2025-12-31",
+  "equity": 139213000,
+  "equity_end": "2025-12-31",
+  "shares": 34573899,
+  "impairments": 44829000,
+  "ebitda": -66681000,
+  "fcf": -47065000
+ },
+ "tranches": [
+  {
+   "tranche": "Long-term loan from related parties",
+   "member": "",
+   "amount": 13000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Note",
+   "member": "",
+   "amount": 2025000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "Short-term bank credit and current maturities of long- term bank loan and other",
+   "member": "",
+   "amount": 7000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Other debt",
+   "rank": 4
+  }
+ ],
+ "bs_date": "",
+ "diag": {
+  "ProceedsFromRepaymentsOfShortTermDebt | (no axis)": 3,
+  "ShortTermBankLoansAndNotesPayable | (no axis)": 2,
+  "OtherLoansFromRelatedPartyNonCurrent | (no axis)": 2,
+  "DebtInstrumentThirdPartyCreditEnhancementAmount | (no axis)": 1
+ },
+ "captable_source": "debt table in the filing (HTML)",
+ "parser": 5
+}

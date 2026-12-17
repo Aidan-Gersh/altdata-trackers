@@ -1,4 +1,4 @@
-# Innventure: restructuring case file (2026-12-16)
+# Innventure: restructuring case file (2026-12-17)
 
 Stage: **In Chapter 11** · Size: **$74m** · Ticker: **INVVQ** · Court: District of Delaware · [Case website (free docket + first-day declaration)](https://restructuring.ra.kroll.com/Innventure/)
 
@@ -75,17 +75,7 @@ _Period ends: income items 2026-09-30, balance sheet 2026-09-30._
 
 ## Stock
 
-Last **$0.12** (2026-12-14), 52-week range $0.05 to $7.32, 1-month change -26%, market cap ~$12m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
-
-<!-- claims:start -->
-## Claims trading: who is buying
-
-No claim transfer notices (Rule 3001(e)) found for this case yet.
-
-> Likely why: (1) a prepack that pays trade creditors in full (nothing worth selling); (2) the case is too new (claims trade after schedules or the bar date); (3) CourtListener has not copied the notices yet.
-> So what: no read-through. Check the plan's treatment of general unsecured claims: 'unimpaired' explains the silence.
-
-<!-- claims:end -->
+Last **$0.19** (2026-12-16), 52-week range $0.05 to $7.32, 1-month change +60%, market cap ~$20m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 ## Timeline: the road to here (newest first)
 

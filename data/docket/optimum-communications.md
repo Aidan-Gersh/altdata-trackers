@@ -1,23 +1,43 @@
-# Optimum Communications: docket brief (2026-12-16)
+# Optimum Communications: docket brief (2026-12-17)
 
-_Read automatically from SEC 8-Ks, your newsletters, headlines on 2026-12-16. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from SEC 8-Ks, headlines on 2026-12-17. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
-- **Company side:** the company.
-- **Pushing back:** no court case yet. Out of court, watch for a creditor cooperation agreement, lenders left out of an exchange (uptier / drop-down) and lawsuits from them.
+- **Company side:** the debtors, backed by Consenting Creditors, Ad Hoc Group, Steering Committee, Consenting Lenders (RSA support: 65% of Optimum’s issued and outstanding common shares).
+- **Pushing back (from SEC EX-99.2):** "Prepetition Litigation In November 2025, Optimum and CSC Holdings filed a complaint (the “ Antitrust Complaint ”) against certain members of the Ad Hoc Group (collectively, the “ Antitrust Defendants ”), in the United S…"
+
+### Who's who
+
+| Party | Side (machine guess) | Seen in |
+|---|---|---|
+| Consenting Creditors | with the company | sec |
+| Ad Hoc Group | with the company | sec |
+| Steering Committee | with the company | sec |
+| Consenting Lenders | with the company | sec |
+
+### Who signed up (RSA / support levels)
+
+- **65%** of Optimum’s issued and outstanding common shares: [The Restructuring Support Agreement (the “ RSA ”), entered into on December 16, 2026, has the support of holders of more than two-thirds of the nearly $22 bill…](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-1.htm)
+
+### Plan votes
+
+- [The Restructuring Support Agreement (the “ RSA ”), entered into on December 16, 2026, has the support of holders of more than two-thirds of the nearly $22 bill…](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-1.htm)
 
 ### In their own words
 
-- "CSC Holdings, Optimum Communications’ wholly owned subsidiary, elected not to make approximately $102.5mm of interest payments due November 16, putting three series of notes into a 30-day grace period." ([Restructuring Course Pari Passu 2026-11-22](../../../newsletters/library/restructuring-course-pari-passu/2026-11-22-jetblue-optimum-iheart-and-qualtrics.md))
-- "Optimum Communications Stock Plunges as Much as 25% After Hours on a Chapter 11 Report" ([24/7 Wall St. 2026-12-11](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYXNZcWJWMEdyVEdjeU56SUxWSmNyNnRRUE96Ml9sNTVKMElaTE5kS3FMc0cwVTNBVnh2NW9OMC1ZTFhsVXA3NFhWOE9uNWEtT2pETmx1bGRWcTlyYThaT1VQMGNrNGFScWpuZ0ZyemJwWlk1T1FWb3FXdHc2Z2phSnJ1Z3NNMGhVbHg2OTU3YUp0WkZsV29UeHNFNWl3RkVIaHpJWXlsTkpqZHFEakluSUlYV3ZqZUI5N2t6bXJKcGpPSTdhdi1rZA?oc=5))
-- "Exclusive / Optimum Communications Prepares for Bankruptcy to Implement Deal" ([WSJ 2026-10-22](https://news.google.com/rss/articles/CBMirAFBVV95cUxQV29sTmdjeklwbFByeVVVaU1kSUticE9jVU15R3hKaDZrZ0RBWjRIV0xVMFlyYmQ1MHBhRkl3VU9GV01ERVpfWjhaZ1ZvOE9HeDJ4TGE1SEZCQjZ2M0VzMUlJeEtWRnE2ZGNsZlpreFZjSEQ4MVZVTXJ5WnVENUZiWXhHMTVkUEF0SDdSbmpqZEdfdWU1R21GWDVyX2wyX0M0dEZOZ0xxTjRhaEl5?oc=5))
-- "Exclusive / Optimum Communications Nears Debt Deal to Hand Control to Creditors" ([WSJ 2026-10-20](https://news.google.com/rss/articles/CBMisAFBVV95cUxNWWJnbFAwcmpqYVBWNFB1YTk4MEZGZ0E0NnlYSk9fMWJaT2Z1WWxIOUNDcUxVSVdRWWdMZlJLd0R5QkxteW5QRlE1Y2JPM0pzcHBCdUZYWHItNFJ6X25HRTBZWnd2VUVIZ1dVQ294QUNwNVZ1Y2VVeGdyT1dyODlfV1NFNHZRRjdINi10eXlzekNzTWxhOHZMMFhHbFZqRm45T2lEekJxUlNJUVJmWUI1Uw?oc=5))
-- "The structure has the added benefit of insulating the Optimum East Cable business from any potential consequences of a future default under the CSC Holdings Debt documents or the failure to reach a consensual comprehensive resolution with the Co-Op Group, including reducing the possibility that the…" ([SEC EX-99.1 2026-06-01](https://www.sec.gov/Archives/edgar/data/1702780/000121390026063161/ea029287101ex99-1.htm))
-- "Structuring flexibility for CSC Holdings in this manner would mitigate a potential multi-billion-dollar U.S. federal income tax liability for which Optimum and its subsidiaries would be jointly and severally liable and which would otherwise substantially diminish the value of creditor recoveries." ([SEC EX-99.1 2026-06-01](https://www.sec.gov/Archives/edgar/data/1702780/000121390026063161/ea029287101ex99-1.htm))
+- "Over the following months, the Debtors, the Steering Committee, and their respective advisors held frequent meetings, exchanged restructuring proposals, and negotiated the financial, corporate, and litigation-related components of a potential global resolution." ([SEC EX-99.2 2026-12-17](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-2.htm))
+- "Prepetition Litigation In November 2025, Optimum and CSC Holdings filed a complaint (the “ Antitrust Complaint ”) against certain members of the Ad Hoc Group (collectively, the “ Antitrust Defendants ”), in the United States District Court for the Southern District of New York (the “ Antitrust Liti…" ([SEC EX-99.2 2026-12-17](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-2.htm))
+- "The Parent Special Committees’ mandates encompass acting on the Restructuring Support Agreement, related litigation settlements and releases, and commencement of chapter 11 cases for their respective entities, in each case to the extent the action constitutes a Parent Conflicts Matter." ([SEC EX-99.2 2026-12-17](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-2.htm))
+- "The Company appreciates that the parties to the cooperation agreement were able to work with the company to achieve a market-clearing comprehensive restructuring transaction as detailed in the RSA, given the size and number of investors in the Company’s capital structure." ([SEC EX-99.1 2026-12-17](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-1.htm))
+- "Optimum Communications reaches an agreement with its creditors to reduce its debt by $17.9 billion through prepackaged Chapter 11 cases" ([marketscreener.com 2026-12-17](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVUxFQ2k2dUowZnNYbFpXT3FzemthUVVPalRvSFNuYmhSVDgtaHBycDhUZUFSeUt6T012Mi1kamtuRHN4eWdYUDUwTlp3dEFkUVJWSWZZTUZ5ZHUxY1pUY3JCa0pqQmppZmJocVJyZnJwVkFfVTVZS3FRQ3k4VWR3UFNRWEN0T1N0UzlvbjdyWWE5a252RGhjUkRyWE83RENEeWQ3ZlhRZklVTUxGbGVzamkzaWIya29nSl8xTkJQUUtfQl9GZVY1SkN1ZjFjSmhneV9nZjVtSHRva2FfQWtmMEs1MTJMYTQ?oc=5))
+- "The CSC Lender Litigation Settlement Parties and the other signatories to the CSC Lender Litigation Settlement have entered into the CSC Lender Litigation Settlement, which is incorporated into this Agreement by reference." ([SEC EX-10.1 2026-12-17](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex10-1.htm))
+- "Additional Information The Debtors intend to seek confirmation of the Plan as soon as possible after the completion of the formal solicitation of votes, which commenced prior to the filing of the Chapter 11 Cases." ([SEC EX-99.1 2026-12-17](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-1.htm))
+- "(NYSE: OPTU) (“ Optimum ”), which, through its subsidiaries (collectively with Optimum, the “ Company ”) owns and operates one of the largest telecommunications businesses in the U.S., today announced that it has reached a landmark agreement with its creditors expected to reduce the Company’s total…" ([SEC EX-99.1 2026-12-17](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-1.htm))
 
 ### Interview questions from this fight
 
-1. Read the first-day declaration for Optimum Communications: what went wrong, and who is lending the DIP?
+1. The RSA has 65% of Optimum’s issued and outstanding common shares. Who is NOT in the deal, and what leverage do they have?
+2. The press says: "Prepetition Litigation In November 2025, Optimum and CSC Holdings filed a complaint (the “ Antitrust Complaint ”) against certain members o…" Who wins that fight, and why? (Hint: it is a lawsuit / standing fight.)
 
 Full case file: [data/warroom/cases/optimum-communications.md](../warroom/cases/optimum-communications.md)

@@ -1,4 +1,4 @@
-# Pyxus International: restructuring case file (2026-12-16)
+# Pyxus International: restructuring case file (2026-12-17)
 
 Stage: **RSA signed (deal agreed before court)** · Size: **$1.9bn** · Ticker: **PYYX**
 
@@ -74,7 +74,7 @@ _Period ends: income items 2026-09-30, balance sheet 2026-09-30._
 
 ## Stock
 
-Last **$2.20** (2026-12-14), 52-week range $2.20 to $3.88, 1-month change -13%, market cap ~$54m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$2.20** (2026-12-16), 52-week range $2.20 to $3.88, 1-month change -13%, market cap ~$54m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 ## Bonds (FINRA TRACE, latest weekly prices)
 
@@ -87,7 +87,7 @@ Price = cents on the dollar. Rule of thumb: 90+ = expected to be paid; 70-90 = s
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from SEC 8-Ks, headlines on 2026-12-16. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from SEC 8-Ks, headlines on 2026-12-17. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
@@ -117,22 +117,14 @@ Before creditors who signed NDAs can trade again, the company must publish what 
 
 <!-- docket:end -->
 
-<!-- claims:start -->
-## Claims trading: who is buying
-
-No claim transfer notices (Rule 3001(e)) found for this case yet.
-
-> Likely why: (1) a prepack that pays trade creditors in full (nothing worth selling); (2) the case is too new (claims trade after schedules or the bar date); (3) CourtListener has not copied the notices yet.
-> So what: no read-through. Check the plan's treatment of general unsecured claims: 'unimpaired' explains the silence.
-
-<!-- claims:end -->
-
 ## Timeline: the road to here (newest first)
 
 Read it bottom-up: the early warnings (going concern, late filings, executive exits, auditor changes, forbearance, grace periods) usually come 3-12 months before the filing. That lead time is the forensic edge.
 
 | Date | What happened | Source |
 |---|---|---|
+| 2026-12-17 | [Material contract terminated (8-K item 1.02)](https://www.sec.gov/Archives/edgar/data/939930/000119312526500402/d166316d8k.htm) | SEC 8-K |
+| 2026-12-17 | [Material agreement signed (8-K item 1.01)](https://www.sec.gov/Archives/edgar/data/939930/000119312526500402/d166316d8k.htm) | SEC 8-K |
 | 2026-12-15 | [Deregistered with the SEC (Form 15)](https://www.sec.gov/Archives/edgar/data/939930/000093993026000069/form15-december152026.htm) | SEC |
 | 2026-12-11 | [8-K: restructuring support agreement, debt exchange](https://www.sec.gov/Archives/edgar/data/939930/000093993026000063/exhibit991pressreleaseford.htm) | SEC 8-K |
 | 2026-12-03 | [8-K: restructuring support agreement, debt exchange](https://www.sec.gov/Archives/edgar/data/939930/000093993026000058/exhibit991pressreleaseford.htm) | SEC 8-K |

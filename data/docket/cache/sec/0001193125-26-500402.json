@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-17",
+ "items": [
+  "1.01",
+  "1.02",
+  "2.03",
+  "3.02",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/939930/000119312526500402/d166316d8k.htm",
+   "cleansing": false,
+   "sentences": []
+  }
+ ]
+}

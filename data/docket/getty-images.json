@@ -1,7 +1,7 @@
 {
  "slug": "getty-images",
  "name": "Getty Images Holdings",
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "docket": {
   "id": 74995165,
   "name": "Getty Images, Inc.",
@@ -13,22 +13,20 @@
  },
  "one_look": [
   "**Company side:** the debtors, backed by Ad Hoc Group, Consenting Creditors.",
-  "**Pushing back (from Restructuring Course Pari Passu):** \"Getty Images and a shareholder are $900mm apart on value, and Getty\u2019s plan wipes out existing equity ahead of the December 16 confirmation hearing.\"",
-  "**Money:** $143m DIP.",
+  "**Pushing back (from ElevenFlo):** \"Getty Images Holdings plan heads to Dec. 16\u201317 confirmation hearing over shareholder and warrant-holder objections\"",
   "**Docket:** [Getty Images, Inc. (26-11646, deb)](https://www.courtlistener.com/docket/74995165/getty-images-inc/), free on CourtListener."
  ],
  "questions": [
-  "The press says: \"Getty Images and a shareholder are $900mm apart on value, and Getty\u2019s plan wipes out existing equity ahead of the December 16 confirmation\u2026\" Who wins that fight, and why? (Hint: it is a valuation fight.)"
+  "The press says: \"Getty Images Holdings plan heads to Dec. 16\u201317 confirmation hearing over shareholder and warrant-holder objections\" Who wins that fight, and why? (Hint: it is a plan / disclosure statement fight.)"
  ],
  "health": {
   "court": 7,
   "rss": 0,
   "sec": 28,
-  "letters": 9,
-  "news": 8
+  "letters": 0,
+  "news": 9
  },
  "why": {
-  "valuation": "Valuation fights decide who is 'in the money': juniors and shareholders argue the company is worth more (so they get something); seniors argue it is worth less (so they take all the new equity).",
   "plan": "Plan fights are about who gets the value: recoveries by class, third-party releases, and whether a junior class gets something while a senior class is not paid in full (absolute priority)."
  },
  "parties": [
@@ -66,23 +64,11 @@
  "fights": [],
  "milestones": [],
  "dip": {
-  "Size": {
-   "value": "$143m",
-   "quote": "Koch will also provide up to $143mm in bankruptcy financing.",
-   "url": "newsletters/library/restructuring-course-pari-passu/2026-10-25-jetblue-braskem-getty-images-and-optimum.md",
-   "source": "Restructuring Course Pari Passu"
-  },
   "Fees": {
    "value": "",
    "quote": "\"DIP Exit Fee\" has the meaning set forth in the DIP Term Sheet.",
    "url": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026108700/ea030834301ex10-1.htm",
    "source": "SEC EX-10.1"
-  },
-  "Lenders": {
-   "value": "",
-   "quote": "Koch will also provide up to $143mm in bankruptcy financing.",
-   "url": "newsletters/library/restructuring-course-pari-passu/2026-10-25-jetblue-braskem-getty-images-and-optimum.md",
-   "source": "Restructuring Course Pari Passu"
   }
  },
  "support": [],
@@ -130,16 +116,6 @@
    "tags": [
     "support",
     "group"
-   ]
-  },
-  {
-   "quote": "Getty Images and a shareholder are $900mm apart on value, and Getty\u2019s plan wipes out existing equity ahead of the December 16 confirmation hearing.",
-   "date": "2026-12-13",
-   "source": "Restructuring Course Pari Passu",
-   "url": "newsletters/library/restructuring-course-pari-passu/2026-12-13-getty-images-livewire-volkswagen-and-icahn.md",
-   "tags": [
-    "fight",
-    "plan"
    ]
   },
   {
@@ -191,17 +167,21 @@
    "tags": [
     "vote"
    ]
+  },
+  {
+   "quote": "The Company has launched a solicitation process for formal approval of the prepackaged plan of reorganization and, to implement the plan in the most efficient manner, has commenced voluntary Chapter 11 proceedings in the U.S.",
+   "date": "2026-10-21",
+   "source": "SEC EX-99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026111193/ea030922501ex99-2.htm",
+   "tags": [
+    "vote",
+    "distress",
+    "plan"
+   ]
   }
  ],
  "cause": [],
  "fight_lines": [
-  {
-   "quote": "Getty Images and a shareholder are $900mm apart on value, and Getty\u2019s plan wipes out existing equity ahead of the December 16 confirmation hearing.",
-   "url": "newsletters/library/restructuring-course-pari-passu/2026-12-13-getty-images-livewire-volkswagen-and-icahn.md",
-   "source": "Restructuring Course Pari Passu",
-   "date": "2026-12-13",
-   "about": "valuation"
-  },
   {
    "quote": "Getty Images Holdings plan heads to Dec. 16\u201317 confirmation hearing over shareholder and warrant-holder objections",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11aXdaWnk0aTk4dlpMLVFLUjRSZG5yaEY5UGFmekFCczdIZUJoby11UUR0OXFTa096ckt3dWpoM3BGYTVEVnBXcTl6UEVURC1hc2RmMGtVUktDS0hYZ0RoVGhCa0IxMzBiU05QVnplNTFycTVKc1dj?oc=5",

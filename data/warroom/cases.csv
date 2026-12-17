@@ -1,34 +1,41 @@
 key,slug,name,ticker,cik,stage,size_usd,dip_usd,court,case_site,last_event,score,featured,sources,bond_names,first_seen,last_seen
-getty images,getty-images,Getty Images Holdings,GETYQ,1898496,ch11,1938131000.0,533000000.0,District of Delaware,https://restructuring.ra.kroll.com/GettyImages,2026-12-15,118.7,True,SEC 8-K; bond prices; newsletters,Getty Images Holdings,2026-12-15,2026-12-16
-brightspeed,brightspeed,Brightspeed,,,ch11,2500000000.0,2500000000.0,,,2026-12-15,117.8,True,headlines; newsletters,Brightspeed,2026-12-15,2026-12-16
-childrens place,childrens-place,Childrens Place,PLCEQ,1041859,ch11,881279000.0,166000000.0,District of New Jersey,,2026-12-09,106.4,True,SEC 8-K; newsletters,Childrens Place; The Children's Place,2026-12-15,2026-12-16
-livewire,livewire,LiveWire Group,LVWR,1898795,ch11,109357000.0,9000000.0,Northern District of Texas,https://www.veritaglobal.net/livewire,2026-12-14,102.1,False,SEC 8-K; distress watcher; headlines; newsletters,LiveWire Group; LiveWire,2026-12-15,2026-12-16
-major broadband,major-broadband,Major Broadband Provider,,,ch11,50000000000.0,0.0,,,2026-12-15,101.8,False,headlines,Major Broadband Provider,2026-12-15,2026-12-16
-csc,optimum-communications,Optimum Communications,OPTU,1702780,stressed,31495101000.0,0.0,,,2026-12-11,86.7,False,bond prices; distressed bonds; newsletters,Optimum Communications; Altice USA; CSC Holdings; CSC HLDGS; Cablevision,2026-12-15,2026-12-16
-pyxus,pyxus,Pyxus International,PYYX,939930,rsa,1869505000.0,0.0,,,2026-12-11,85.4,False,SEC 8-K; bond prices,Pyxus International,2026-12-15,2026-12-16
-community health,community-health,Community Health Systems,CYH,1108109,lme,13045000000.0,0.0,,,2026-12-14,84.9,False,SEC 8-K; distress watcher,Community Health Systems; CHS/Community Health Systems; CHS Community Health,2026-12-15,2026-12-16
-vivid seats,vivid-seats,Vivid Seats,SEAT,1856031,rsa,689106000.0,0.0,,,2026-12-11,81.1,False,SEC 8-K; distress watcher,Vivid Seats,2026-12-15,2026-12-16
-karyopharm therapeutics,karyopharm-therapeutics,Karyopharm Therapeutics,KPTIQ,1503802,ch11,441485000.0,110000000.0,Southern District of Texas,,2026-12-04,75.6,False,SEC 8-K,Karyopharm Therapeutics,2026-12-15,2026-12-16
-cable one,cable-one,Cable One,CABO,1632127,stressed,4794432000.0,0.0,,,2026-12-07,74.1,False,bond prices; distress watcher; newsletters,Cable One,2026-12-15,2026-12-16
-innventure,innventure,Innventure,INVVQ,2001557,ch11,74442000.0,0.0,District of Delaware,https://restructuring.ra.kroll.com/Innventure/,2026-12-03,73.2,False,SEC 8-K,Innventure,2026-12-15,2026-12-16
-jeld wen,jeld-wen,JELD-WEN Holding,JELD,1674335,lme,2109993000.0,0.0,,,2026-12-01,72.5,False,bond prices; distress watcher,JELD-WEN Holding,2026-12-15,2026-12-16
-sangamo therapeutics,sangamo-therapeutics,Sangamo Therapeutics,SGMOQ,1001233,ch11,78920000.0,25000000.0,District of Delaware,,2026-11-30,71.6,False,SEC 8-K,Sangamo Therapeutics,2026-12-15,2026-12-16
-dream finders,dream-finders,Dream Finders Homes,DFH,1825088,lme,2518291000.0,0.0,,,2026-11-23,69.4,False,bond prices; distress watcher,Dream Finders Homes,2026-12-15,2026-12-16
-xerox,xerox,Xerox,XRX,1770450,stressed,9095000000.0,0.0,,,2026-11-23,68.9,False,bond prices; distressed bonds; newsletters,Xerox,2026-12-15,2026-12-16
-americas carmart,americas-carmart,Americas Carmart,CRMTQ,799850,confirmed,829259000.0,0.0,Southern District of Texas,https://omniagentsolutions.com/ACM,2026-12-03,61.6,False,SEC 8-K,Americas Carmart,2026-12-15,2026-12-16
-innovate,innovate,INNOVATE,VATE,1006837,stressed,1216300000.0,0.0,,,2026-12-01,56.1,False,bond prices; distress watcher,INNOVATE,2026-12-15,2026-12-16
-luxfer,luxfer,Luxfer Holdings,,1096056,confirmed,161400000.0,0.0,,,2026-11-19,48.0,False,SEC 8-K,Luxfer Holdings,2026-12-15,2026-12-16
-mediaco,mediaco,Mediaco Holding,MDIA,1784254,stressed,249088000.0,0.0,,,2026-12-04,45.1,False,distress watcher,Mediaco Holding,2026-12-15,2026-12-16
-discovery communications,discovery-communications,Discovery Communications Llc,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Discovery Communications Llc,2026-12-15,2026-12-16
-raizen fuels,raizen-fuels,Raizen Fuels Fin S A,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Raizen Fuels Fin S A,2026-12-15,2026-12-16
-braskem neth,braskem-neth,Braskem Neth Fin B V,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Braskem Neth Fin B V,2026-12-15,2026-12-16
-whirlpool,whirlpool,Whirlpool,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Whirlpool,2026-12-15,2026-12-16
-viacom new,viacom-new,Viacom Inc New,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Viacom Inc New,2026-12-15,2026-12-16
-vmed o2,vmed-o2,Vmed O2 Uk Fing I Plc,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Vmed O2 Uk Fing I Plc,2026-12-15,2026-12-16
-iheartcommunications,iheartcommunications,Iheartcommunications,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Iheartcommunications,2026-12-15,2026-12-16
-warnermedia,warnermedia,Warnermedia Hldgs,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Warnermedia Hldgs,2026-12-15,2026-12-16
-arbor rlty,arbor-rlty,Arbor Rlty Sr,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Arbor Rlty Sr,2026-12-15,2026-12-16
-time warner,time-warner,Time Warner Inc New,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Time Warner Inc New,2026-12-15,2026-12-16
+csc,optimum-communications,Optimum Communications,OPTU,1702780,ch11,31495101000.0,0.0,,,2026-12-17,119.0,True,bond prices; distressed bonds,Optimum Communications; Altice USA; CSC Holdings; CSC HLDGS; Cablevision,2026-12-15,2026-12-17
+brightspeed,brightspeed,Brightspeed,,,ch11,12000000000.0,2500000000.0,,,2026-12-17,117.8,True,headlines,Brightspeed,2026-12-15,2026-12-17
+getty images,getty-images,Getty Images Holdings,GETYQ,1898496,ch11,1938131000.0,533000000.0,District of Delaware,https://restructuring.ra.kroll.com/GettyImages,2026-12-16,111.7,True,SEC 8-K; bond prices; headlines,Getty Images Holdings,2026-12-15,2026-12-17
+optimum,optimum,Optimum,,,ch11,17900000000.0,0.0,,,2026-12-17,107.5,False,headlines,Optimum,2026-12-17,2026-12-17
+major broadband,major-broadband,Major Broadband Provider,,,ch11,50000000000.0,0.0,,,2026-12-15,100.7,False,headlines,Major Broadband Provider,2026-12-15,2026-12-17
+childrens place,childrens-place,Childrens Place,PLCEQ,1041859,ch11,881279000.0,166000000.0,District of New Jersey,,2026-12-09,97.5,False,SEC 8-K,Childrens Place; The Children's Place,2026-12-15,2026-12-17
+brightspeed hits,brightspeed-hits,Brightspeed Hits,,,ch11,12000000000.0,0.0,,,2026-12-16,95.6,False,headlines,Brightspeed Hits,2026-12-17,2026-12-17
+livewire,livewire,LiveWire Group,LVWR,1898795,ch11,109357000.0,9000000.0,Northern District of Texas,https://www.veritaglobal.net/livewire,2026-12-16,95.2,False,SEC 8-K; distress watcher; headlines,LiveWire Group; LiveWire,2026-12-15,2026-12-17
+pyxus,pyxus,Pyxus International,PYYX,939930,rsa,1869505000.0,0.0,,,2026-12-11,84.5,False,SEC 8-K; bond prices,Pyxus International,2026-12-15,2026-12-17
+caesarstone,caesarstone,Caesarstone,CSTE,1504379,ch11,35000000.0,0.0,,,2026-12-16,84.3,False,headlines,Caesarstone,2026-12-17,2026-12-17
+community health,community-health,Community Health Systems,CYH,1108109,lme,13045000000.0,0.0,,,2026-12-14,83.8,False,SEC 8-K; distress watcher,Community Health Systems; CHS/Community Health Systems; CHS Community Health,2026-12-15,2026-12-17
+vivid seats,vivid-seats,Vivid Seats,SEAT,1856031,rsa,689106000.0,0.0,,,2026-12-11,80.2,False,LME tracker; SEC 8-K; distress watcher,Vivid Seats,2026-12-15,2026-12-17
+karyopharm therapeutics,karyopharm-therapeutics,Karyopharm Therapeutics,KPTIQ,1503802,ch11,441485000.0,110000000.0,Southern District of Texas,,2026-12-04,74.9,False,SEC 8-K,Karyopharm Therapeutics,2026-12-15,2026-12-17
+energy fuels,energy-fuels,Energy Fuels,UUUU,1385849,lme,757807000.0,0.0,,,2026-12-16,73.6,False,LME tracker,Energy Fuels,2026-12-17,2026-12-17
+innventure,innventure,Innventure,INVVQ,2001557,ch11,74442000.0,0.0,District of Delaware,https://restructuring.ra.kroll.com/Innventure/,2026-12-03,72.6,False,SEC 8-K,Innventure,2026-12-15,2026-12-17
+jeld wen,jeld-wen,JELD-WEN Holding,JELD,1674335,lme,2109993000.0,0.0,,,2026-12-01,71.9,False,bond prices; distress watcher,JELD-WEN Holding,2026-12-15,2026-12-17
+sangamo therapeutics,sangamo-therapeutics,Sangamo Therapeutics,SGMOQ,1001233,ch11,78920000.0,25000000.0,District of Delaware,,2026-11-30,71.1,False,SEC 8-K,Sangamo Therapeutics,2026-12-15,2026-12-17
+dream finders,dream-finders,Dream Finders Homes,DFH,1825088,lme,2518291000.0,0.0,,,2026-11-23,69.0,False,bond prices; distress watcher,Dream Finders Homes,2026-12-15,2026-12-17
+cable one,cable-one,Cable One,CABO,1632127,stressed,4794432000.0,0.0,,,2026-12-07,65.3,False,bond prices; distress watcher,Cable One,2026-12-15,2026-12-17
+americas carmart,americas-carmart,Americas Carmart,CRMTQ,799850,confirmed,829259000.0,0.0,Southern District of Texas,https://omniagentsolutions.com/ACM,2026-12-03,61.0,False,SEC 8-K,Americas Carmart,2026-12-15,2026-12-17
+innovate,innovate,INNOVATE,VATE,1006837,stressed,1216300000.0,0.0,,,2026-12-01,55.5,False,bond prices; distress watcher,INNOVATE,2026-12-15,2026-12-17
+china vanke,china-vanke,China Vanke,,,lme,0.0,0.0,,,2026-12-17,51.0,False,LME tracker,China Vanke,2026-12-17,2026-12-17
+moldovas largest,moldovas-largest,Moldova’s largest agribusiness group Trans-Oil,,,lme,0.0,0.0,,,2026-12-16,49.8,False,LME tracker,Moldova’s largest agribusiness group Trans-Oil,2026-12-17,2026-12-17
+luxfer,luxfer,Luxfer Holdings,,1096056,confirmed,161400000.0,0.0,,,2026-11-19,47.7,False,SEC 8-K,Luxfer Holdings,2026-12-15,2026-12-17
+wesco aircraft,wesco-aircraft,Wesco Aircraft (Incora),,,lme,0.0,0.0,,,2026-12-14,47.7,False,LME tracker,Wesco Aircraft (Incora),2026-12-17,2026-12-17
+mediaco,mediaco,Mediaco Holding,MDIA,1784254,stressed,249088000.0,0.0,,,2026-12-04,44.4,False,distress watcher,Mediaco Holding,2026-12-15,2026-12-17
+xerox,xerox,Xerox,XRX,1770450,stressed,0.0,0.0,,,,23.0,False,bond prices; distressed bonds,Xerox,2026-12-15,2026-12-17
+discovery communications,discovery-communications,Discovery Communications Llc,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Discovery Communications Llc,2026-12-15,2026-12-17
+raizen fuels,raizen-fuels,Raizen Fuels Fin S A,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Raizen Fuels Fin S A,2026-12-15,2026-12-17
+braskem neth,braskem-neth,Braskem Neth Fin B V,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Braskem Neth Fin B V,2026-12-15,2026-12-17
+whirlpool,whirlpool,Whirlpool,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Whirlpool,2026-12-15,2026-12-17
+viacom new,viacom-new,Viacom Inc New,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Viacom Inc New,2026-12-15,2026-12-17
+vmed o2,vmed-o2,Vmed O2 Uk Fing I Plc,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Vmed O2 Uk Fing I Plc,2026-12-15,2026-12-17
+iheartcommunications,iheartcommunications,Iheartcommunications,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Iheartcommunications,2026-12-15,2026-12-17
+warnermedia,warnermedia,Warnermedia Hldgs,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Warnermedia Hldgs,2026-12-15,2026-12-17
+arbor rlty,arbor-rlty,Arbor Rlty Sr,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Arbor Rlty Sr,2026-12-15,2026-12-17
+time warner,time-warner,Time Warner Inc New,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Time Warner Inc New,2026-12-15,2026-12-17
 owens brockway,owens-brockway,Owens-Brockway Glass Container,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Owens-Brockway Glass Container,2026-12-15,2026-12-15
 apollo backed,apollo-backed,Apollo-Backed Brightspeed,,,ch11,2500000000.0,0.0,,,2026-12-15,90.0,False,headlines,Apollo-Backed Brightspeed,2026-12-15,2026-12-15
 crh public,crh-public,CRH Public Ltd,CRH,849395,lme,34922000000.0,0.0,,,2026-11-19,79.7,False,distress watcher,CRH Public Ltd,2026-12-15,2026-12-15

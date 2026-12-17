@@ -110,7 +110,7 @@ Last **$88.22** (2026-12-14), 52-week range $79.20 to $131.38, 1-month change -6
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from SEC 8-Ks on 2026-12-16. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from SEC 8-Ks on 2026-12-17. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 

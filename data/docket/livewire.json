@@ -1,7 +1,7 @@
 {
  "slug": "livewire",
  "name": "LiveWire Group",
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "docket": {
   "id": 75489294,
   "name": "LiveWire Group, Inc.",
@@ -23,9 +23,9 @@
  "health": {
   "court": 60,
   "rss": 1,
-  "sec": 9,
-  "letters": 5,
-  "news": 11
+  "sec": 10,
+  "letters": 0,
+  "news": 12
  },
  "why": {},
  "parties": [
@@ -202,20 +202,23 @@
    ]
   },
   {
-   "quote": "Harley-Davidson, which owns 88% of the company, has committed to $9mm in debtor-in-possession financing.",
-   "date": "2026-12-13",
-   "source": "Restructuring Course Pari Passu",
-   "url": "newsletters/library/restructuring-course-pari-passu/2026-12-13-getty-images-livewire-volkswagen-and-icahn.md",
+   "quote": "EX-99.1 3 lvwrexhibit99112-09x2026.htm EX-99.1 Document LiveWire Group Commences Voluntary Chapter 11 Cases to Conduct Court-Supervised Sale Process Harley-Davidson Agrees to Provide DIP Financing and Serve as Stalking Horse Bidder to Support Orderly Sale Process STACYC Continues to Operate as Usual MILWAUKEE, December 10, 2026 \u2014 LiveWire Group, Inc.",
+   "date": "2026-12-10",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/lvwrexhibit99112-09x2026.htm",
    "tags": [
-    "dip"
+    "dip",
+    "sale",
+    "distress"
    ]
   },
   {
-   "quote": "LiveWire and American Healthcare Systems filed for Chapter 11, while Icahn Enterprises turned to White & Case with a $1.4bn bond due in May.",
-   "date": "2026-12-13",
-   "source": "Restructuring Course Pari Passu",
-   "url": "newsletters/library/restructuring-course-pari-passu/2026-12-13-getty-images-livewire-volkswagen-and-icahn.md",
+   "quote": "Subject to court approval, the DIP Financing, together with cash from operations, is expected to provide sufficient liquidity to support the Company through the Chapter 11 process.",
+   "date": "2026-12-10",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/lvwrexhibit99112-09x2026.htm",
    "tags": [
+    "dip",
     "distress"
    ]
   }

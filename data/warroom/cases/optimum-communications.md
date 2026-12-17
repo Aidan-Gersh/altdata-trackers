@@ -1,14 +1,14 @@
-# Optimum Communications: restructuring case file (2026-12-16)
+# Optimum Communications: restructuring case file (2026-12-17)
 
-Stage: **Stressed (warning signs)** · Size: **$31.5bn** · Ticker: **OPTU**
+**FEATURED** · Stage: **In Chapter 11** · Size: **$31.5bn** · Ticker: **OPTU**
 
-_Built automatically from free sources: bond prices, distressed bonds, newsletters, SEC XBRL. Check numbers against the filings before you use them._
+_Built automatically from free sources: bond prices, distressed bonds, SEC XBRL. Check numbers against the filings before you use them._
 
 ## Interview brief
 
 ### The 30-second version
 
-**Optimum Communications** (OPTU), a cable & other pay television services company, shows distress signals (bond prices, filings) but has not restructured yet. It came in with about **$27.6bn** of debt, **$1.3bn** of LTM EBITDA (**21.5x** leverage), **$1.1bn** of cash. Latest headline: "Optimum Communications Stock Plunges as Much as 25% After Hours on a Chapter 11 Report" (24/7 Wall St., 2026-12-11).
+**Optimum Communications** (OPTU), a cable & other pay television services company, filed for Chapter 11. It came in with about **$27.6bn** of debt, **$1.3bn** of LTM EBITDA (**21.5x** leverage), **$1.1bn** of cash. Latest headline: "Optimum Communications Files for Chapter 11 Bankruptcy" (WSJ, 2026-12-17).
 
 ### Numbers to know cold
 
@@ -22,7 +22,7 @@ The company's bonds trade from **16** to **97**: a wide spread like that means t
 
 1. Walk me through what went wrong at Optimum Communications. (Cause: operations, the capital structure, or both?)
 2. What is the fulcrum security at Optimum Communications, and how would you value it?
-3. How much runway does it have, and what is the next maturity or covenant test?
+3. Would you rather own the DIP or the NYC ABS receivables facility loan? Why?
 4. Why this court / why now? What did the company try before filing (or before this deal)?
 5. What recovery would you expect for unsecured creditors, and what drives it?
 
@@ -78,7 +78,7 @@ _Period ends: income items 2026-09-30, balance sheet 2026-09-30._
 
 ## Stock
 
-Last **$0.46** (2026-12-14), 52-week range $0.46 to $1.94, 1-month change -28%, market cap ~$126m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$0.43** (2026-12-16), 52-week range $0.42 to $1.94, 1-month change -32%, market cap ~$117m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 ## Bonds (FINRA TRACE, latest weekly prices)
 
@@ -116,27 +116,57 @@ Price = cents on the dollar. Rule of thumb: 90+ = expected to be paid; 70-90 = s
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from SEC 8-Ks, your newsletters, headlines on 2026-12-16. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from SEC 8-Ks, headlines on 2026-12-17. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
-- **Company side:** the company.
-- **Pushing back:** no court case yet. Out of court, watch for a creditor cooperation agreement, lenders left out of an exchange (uptier / drop-down) and lawsuits from them.
+- **Company side:** the debtors, backed by Consenting Creditors, Ad Hoc Group, Steering Committee, Consenting Lenders (RSA support: 65% of Optimum’s issued and outstanding common shares).
+- **Pushing back (from SEC EX-99.2):** "Prepetition Litigation In November 2025, Optimum and CSC Holdings filed a complaint (the “ Antitrust Complaint ”) against certain members of the Ad Hoc Group (collectively, the “ Antitrust Defendants ”), in the United S…"
+
+### Who's who
+
+| Party | Side (machine guess) | Seen in |
+|---|---|---|
+| Consenting Creditors | with the company | sec |
+| Ad Hoc Group | with the company | sec |
+| Steering Committee | with the company | sec |
+| Consenting Lenders | with the company | sec |
+
+### Who signed up (RSA / support levels)
+
+- **65%** of Optimum’s issued and outstanding common shares: [The Restructuring Support Agreement (the “ RSA ”), entered into on December 16, 2026, has the support of holders of more than two-thirds of the nearly $22 bill…](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-1.htm)
+
+### Plan votes
+
+- [The Restructuring Support Agreement (the “ RSA ”), entered into on December 16, 2026, has the support of holders of more than two-thirds of the nearly $22 bill…](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-1.htm)
 
 ### In their own words
 
-- "CSC Holdings, Optimum Communications’ wholly owned subsidiary, elected not to make approximately $102.5mm of interest payments due November 16, putting three series of notes into a 30-day grace period." ([Restructuring Course Pari Passu 2026-11-22](../../../newsletters/library/restructuring-course-pari-passu/2026-11-22-jetblue-optimum-iheart-and-qualtrics.md))
-- "Optimum Communications Stock Plunges as Much as 25% After Hours on a Chapter 11 Report" ([24/7 Wall St. 2026-12-11](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYXNZcWJWMEdyVEdjeU56SUxWSmNyNnRRUE96Ml9sNTVKMElaTE5kS3FMc0cwVTNBVnh2NW9OMC1ZTFhsVXA3NFhWOE9uNWEtT2pETmx1bGRWcTlyYThaT1VQMGNrNGFScWpuZ0ZyemJwWlk1T1FWb3FXdHc2Z2phSnJ1Z3NNMGhVbHg2OTU3YUp0WkZsV29UeHNFNWl3RkVIaHpJWXlsTkpqZHFEakluSUlYV3ZqZUI5N2t6bXJKcGpPSTdhdi1rZA?oc=5))
-- "Exclusive / Optimum Communications Prepares for Bankruptcy to Implement Deal" ([WSJ 2026-10-22](https://news.google.com/rss/articles/CBMirAFBVV95cUxQV29sTmdjeklwbFByeVVVaU1kSUticE9jVU15R3hKaDZrZ0RBWjRIV0xVMFlyYmQ1MHBhRkl3VU9GV01ERVpfWjhaZ1ZvOE9HeDJ4TGE1SEZCQjZ2M0VzMUlJeEtWRnE2ZGNsZlpreFZjSEQ4MVZVTXJ5WnVENUZiWXhHMTVkUEF0SDdSbmpqZEdfdWU1R21GWDVyX2wyX0M0dEZOZ0xxTjRhaEl5?oc=5))
-- "Exclusive / Optimum Communications Nears Debt Deal to Hand Control to Creditors" ([WSJ 2026-10-20](https://news.google.com/rss/articles/CBMisAFBVV95cUxNWWJnbFAwcmpqYVBWNFB1YTk4MEZGZ0E0NnlYSk9fMWJaT2Z1WWxIOUNDcUxVSVdRWWdMZlJLd0R5QkxteW5QRlE1Y2JPM0pzcHBCdUZYWHItNFJ6X25HRTBZWnd2VUVIZ1dVQ294QUNwNVZ1Y2VVeGdyT1dyODlfV1NFNHZRRjdINi10eXlzekNzTWxhOHZMMFhHbFZqRm45T2lEekJxUlNJUVJmWUI1Uw?oc=5))
-- "The structure has the added benefit of insulating the Optimum East Cable business from any potential consequences of a future default under the CSC Holdings Debt documents or the failure to reach a consensual comprehensive resolution with the Co-Op Group, including reducing the possibility that the…" ([SEC EX-99.1 2026-06-01](https://www.sec.gov/Archives/edgar/data/1702780/000121390026063161/ea029287101ex99-1.htm))
-- "Structuring flexibility for CSC Holdings in this manner would mitigate a potential multi-billion-dollar U.S. federal income tax liability for which Optimum and its subsidiaries would be jointly and severally liable and which would otherwise substantially diminish the value of creditor recoveries." ([SEC EX-99.1 2026-06-01](https://www.sec.gov/Archives/edgar/data/1702780/000121390026063161/ea029287101ex99-1.htm))
+- "Over the following months, the Debtors, the Steering Committee, and their respective advisors held frequent meetings, exchanged restructuring proposals, and negotiated the financial, corporate, and litigation-related components of a potential global resolution." ([SEC EX-99.2 2026-12-17](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-2.htm))
+- "Prepetition Litigation In November 2025, Optimum and CSC Holdings filed a complaint (the “ Antitrust Complaint ”) against certain members of the Ad Hoc Group (collectively, the “ Antitrust Defendants ”), in the United States District Court for the Southern District of New York (the “ Antitrust Liti…" ([SEC EX-99.2 2026-12-17](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-2.htm))
+- "The Parent Special Committees’ mandates encompass acting on the Restructuring Support Agreement, related litigation settlements and releases, and commencement of chapter 11 cases for their respective entities, in each case to the extent the action constitutes a Parent Conflicts Matter." ([SEC EX-99.2 2026-12-17](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-2.htm))
+- "The Company appreciates that the parties to the cooperation agreement were able to work with the company to achieve a market-clearing comprehensive restructuring transaction as detailed in the RSA, given the size and number of investors in the Company’s capital structure." ([SEC EX-99.1 2026-12-17](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-1.htm))
+- "Optimum Communications reaches an agreement with its creditors to reduce its debt by $17.9 billion through prepackaged Chapter 11 cases" ([marketscreener.com 2026-12-17](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVUxFQ2k2dUowZnNYbFpXT3FzemthUVVPalRvSFNuYmhSVDgtaHBycDhUZUFSeUt6T012Mi1kamtuRHN4eWdYUDUwTlp3dEFkUVJWSWZZTUZ5ZHUxY1pUY3JCa0pqQmppZmJocVJyZnJwVkFfVTVZS3FRQ3k4VWR3UFNRWEN0T1N0UzlvbjdyWWE5a252RGhjUkRyWE83RENEeWQ3ZlhRZklVTUxGbGVzamkzaWIya29nSl8xTkJQUUtfQl9GZVY1SkN1ZjFjSmhneV9nZjVtSHRva2FfQWtmMEs1MTJMYTQ?oc=5))
+- "The CSC Lender Litigation Settlement Parties and the other signatories to the CSC Lender Litigation Settlement have entered into the CSC Lender Litigation Settlement, which is incorporated into this Agreement by reference." ([SEC EX-10.1 2026-12-17](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex10-1.htm))
+- "Additional Information The Debtors intend to seek confirmation of the Plan as soon as possible after the completion of the formal solicitation of votes, which commenced prior to the filing of the Chapter 11 Cases." ([SEC EX-99.1 2026-12-17](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-1.htm))
+- "(NYSE: OPTU) (“ Optimum ”), which, through its subsidiaries (collectively with Optimum, the “ Company ”) owns and operates one of the largest telecommunications businesses in the U.S., today announced that it has reached a landmark agreement with its creditors expected to reduce the Company’s total…" ([SEC EX-99.1 2026-12-17](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-1.htm))
 
 ### Interview questions from this fight
 
-1. Read the first-day declaration for Optimum Communications: what went wrong, and who is lending the DIP?
+1. The RSA has 65% of Optimum’s issued and outstanding common shares. Who is NOT in the deal, and what leverage do they have?
+2. The press says: "Prepetition Litigation In November 2025, Optimum and CSC Holdings filed a complaint (the “ Antitrust Complaint ”) against certain members o…" Who wins that fight, and why? (Hint: it is a lawsuit / standing fight.)
 
 <!-- docket:end -->
+
+<!-- claims:start -->
+## Claims trading: who is buying
+
+No claim transfer notices (Rule 3001(e)) found for this case yet.
+
+> Likely why: (1) a prepack that pays trade creditors in full (nothing worth selling); (2) the case is too new (claims trade after schedules or the bar date); (3) CourtListener has not copied the notices yet.
+> So what: no read-through. Check the plan's treatment of general unsecured claims: 'unimpaired' explains the silence.
+
+<!-- claims:end -->
 
 ## Timeline: the road to here (newest first)
 
@@ -144,11 +174,18 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 
 | Date | What happened | Source |
 |---|---|---|
-| 2026-12-11 | [News: Optimum Communications Stock Plunges as Much as 25% After Hours on a Chapter 11 Report](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYXNZcWJWMEdyVEdjeU56SUxWSmNyNnRRUE96Ml9sNTVKMElaTE5kS3FMc0cwVTNBVnh2NW9OMC1ZTFhsVXA3NFhWOE9uNWEtT2pETmx1bGRWcTlyYThaT1VQMGNrNGFScWpuZ0ZyemJwWlk1T1FWb3FXdHc2Z2phSnJ1Z3NNMGhVbHg2OTU3YUp0WkZsV29UeHNFNWl3RkVIaHpJWXlsTkpqZHFEakluSUlYV3ZqZUI5N2t6bXJKcGpPSTdhdi1rZA?oc=5) | 24/7 Wall St. |
-| 2026-12-06 | [Newsletter: Car-Mart, Venezuela, Altice, Citgo, and Cable One](../../../newsletters/library/restructuring-course-pari-passu/2026-12-06-car-mart-venezuela-altice-citgo-and-cable-one.md) | Restructuring Course Pari Pas… |
+| 2026-12-17 | [News: Optimum Communications Files for Chapter 11 Bankruptcy](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcTdQb1ctWER4QzFrcUsxUkVYVVhGbk92bHdWSzJHOFNMeEJfcjNHSEU5RzdGcDVzemdZNWQ1aklPb09nUUszTDZfUzVLcDdFNmItdDlBXzY5REtWblVnUWNzZDdVeG05U1JacFdDMXl2QUp0V3k3MldIMndQd0FSV1lJOUxESEFzZ3lTS1VTWFlVSC1QQ3c?oc=5) | WSJ |
+| 2026-12-17 | [News: Drahi's Optimum Communications files for bankruptcy](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMG1JMHB5YjBXVGx0cXQ2a0V2T05OV3VJZmg4R1VtSDFvQUlVTDIxa20wM0hrSG9WeWJKNHJBNlFENHVORWFrV19pci1OZW02dXlRVUtYSnFpakhkRU55QklmcFFHS09JNV9lYWw3RW5ra21FODIyR2F2MmhaNU16dXkxejM1VkFXWGRxUm4xNWJ0SUNfNEl2c1NrckE1YWZUNTluWnJVX2s1ZVBmcDJRcU9WLXozd0hia1VJ0gHAAUFVX3lxTFBYdmtzQmxkbmVJNDI4WTZ4Qmc5c0hScTdiZ1QxM29Tc3ZpWl9TaUx0NFVscUZQVFdrYk5iQXZzMXk0cUFFeG9RRXdjZ2pWakEzWnNaNXhSMzQwc21DZ2U2U01PZDFYb0FIVTFyTEpoWGR3bWhWbzQ1Zi1tLTNIQjF4dFUwOEN2WDAyU0hxLTU1cjMzVkh3dkwtd2hFNkRjQmV6YXJtNUVqc01TeHRkWDJBXzlqRXphYzI0SzRFLUVRdQ?oc=5) | ET Telecom |
+| 2026-12-17 | [News: Billionaire Drahi’s Optimum Communications Files for Bankruptcy](https://news.google.com/rss/articles/CBMitAFBVV95cUxPVE1XNWtlbXlGU3VpQVBRWFEzVmlkMVBFcTBjNm9maWlDTVpRVzBxZEFjalRQZ3BiT05XdmV3SGVuM29rSDNXS2JxQ1dZNlhvOTVPUURNMWVONzJXWU1XaGdYWlhuRHZla29fZXV6MW1RSEZ4RDlfLUR4TWRUWjVsMHU4emk2emlKVDRoSGgyVWU3UDdvOXF0SVYtVTR5SGhCMGlGRVhmMlNIYkZzUHJDSndOWFo?oc=5) | Bloomberg.com |
+| 2026-12-17 | [News: Optimum Communications Enters Restructuring Support Agreement; To Reduce Debt By 70%](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUERBeURhSDdnX2ctdEhlS0dEVWxaYklmN1A1WloweTRRdDMzV1VXVnVRWV8wQUYxSDBTRnRSUlZ3dDA0QjA0YjhlWXFyOElhN3h5UEpyT3JnZ3d5bDM5NlU2eXZwNU9RY2h3dXUyZlhBSExNTmJxdG5PQW1XTWdldmpKN2NjWnB3aTZfTzRRZUZRQjQweVZzcVJ3SUV4MWlWbHpFR2RNN2JYNnln?oc=5) | Nasdaq |
+| 2026-12-17 | [News: Optimum Communications reaches an agreement with its creditors to reduce its debt by $17.9 billion through prepackaged Chapter 11 cas…](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVUxFQ2k2dUowZnNYbFpXT3FzemthUVVPalRvSFNuYmhSVDgtaHBycDhUZUFSeUt6T012Mi1kamtuRHN4eWdYUDUwTlp3dEFkUVJWSWZZTUZ5ZHUxY1pUY3JCa0pqQmppZmJocVJyZnJwVkFfVTVZS3FRQ3k4VWR3UFNRWEN0T1N0UzlvbjdyWWE5a252RGhjUkRyWE83RENEeWQ3ZlhRZklVTUxGbGVzamkzaWIya29nSl8xTkJQUUtfQl9GZVY1SkN1ZjFjSmhneV9nZjVtSHRva2FfQWtmMEs1MTJMYTQ?oc=5) | marketscreener.com |
+| 2026-12-17 | [News: Optimum Communications, Inc. (OPTU) Expects Debt Cut to $7.4B in Chapter 11 Plan](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTU9uXzByQnhvWEFBYmZwUHpTOGZLTXRROFVhOGp0WmszSlowXzJTNHA2Ump5RXNFTF9OUGxKSTJld0RwWWdsOC10U1lSaGVJODQtRUJIVTF3bTY3NWhSU3JXQXJQcjBpYS1jSHZ1TTBQd1pkWUlyZXgwQ1NmemZKclJ1LVkxR0N3WkZJYjZnYkw1VlRjN3FHWGdjYWc1M2FzSUh2WUVidVB0TUE2QWVCUlR2aFIxNXoxX2ZLbHZ0b25SRFkwa2lteVhERFBJRklnWjdv?oc=5) | TradingView |
+| 2026-12-17 | [Bankruptcy filed (8-K item 1.03)](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea0315776-8k_optimum.htm) | SEC 8-K |
+| 2026-12-17 | [Debt default / acceleration triggered (8-K item 2.04)](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea0315776-8k_optimum.htm) | SEC 8-K |
+| 2026-12-17 | [Executive or director change (8-K item 5.02)](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea0315776-8k_optimum.htm) | SEC 8-K |
+| 2026-12-17 | [Material agreement signed (8-K item 1.01)](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea0315776-8k_optimum.htm) | SEC 8-K |
 | 2026-12-01 | [Debt default / acceleration triggered (8-K item 2.04)](https://www.sec.gov/Archives/edgar/data/1702780/000170278026000080/optu-20261201.htm) | SEC 8-K |
 | 2026-11-16 | [Debt default / acceleration triggered (8-K item 2.04)](https://www.sec.gov/Archives/edgar/data/1702780/000170278026000077/optu-20261116.htm) | SEC 8-K |
-| 2026-11-08 | [Newsletter: Altice, Arini, David Jones, and Mercer](../../../newsletters/library/restructuring-course-pari-passu/2026-11-08-altice-arini-david-jones-and-mercer.md) | Restructuring Course Pari Pas… |
 | 2026-11-03 | [Executive or director change (8-K item 5.02)](https://www.sec.gov/Archives/edgar/data/1702780/000170278026000059/optu-20261028.htm) | SEC 8-K |
 | 2026-09-21 | [Past financials can't be relied on (8-K item 4.02)](https://www.sec.gov/Archives/edgar/data/1702780/000170278026000057/optu-20260916.htm) | SEC 8-K |
 | 2026-08-14 | [Exchange delisting notice (8-K item 3.01)](https://www.sec.gov/Archives/edgar/data/1702780/000170278026000052/optu-20260813.htm) | SEC 8-K |
@@ -159,17 +196,22 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 | 2025-02-10 | [Executive or director change (8-K item 5.02)](https://www.sec.gov/Archives/edgar/data/1702780/000162828025004691/atus-20250204.htm) | SEC 8-K |
 | 2024-12-20 | [Executive or director change (8-K item 5.02)](https://www.sec.gov/Archives/edgar/data/1702780/000162828024052246/atus-20241218.htm) | SEC 8-K |
 
-## Newsletter coverage (your library)
-
-- 2026-12-06 · Restructuring Course Pari Passu: [Car-Mart, Venezuela, Altice, Citgo, and Cable One](../../../newsletters/library/restructuring-course-pari-passu/2026-12-06-car-mart-venezuela-altice-citgo-and-cable-one.md)
-- 2026-11-08 · Restructuring Course Pari Passu: [Altice, Arini, David Jones, and Mercer](../../../newsletters/library/restructuring-course-pari-passu/2026-11-08-altice-arini-david-jones-and-mercer.md)
-
 ## Headlines
 
+- 2026-12-17 · WSJ: [Optimum Communications Files for Chapter 11 Bankruptcy](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcTdQb1ctWER4QzFrcUsxUkVYVVhGbk92bHdWSzJHOFNMeEJfcjNHSEU5RzdGcDVzemdZNWQ1aklPb09nUUszTDZfUzVLcDdFNmItdDlBXzY5REtWblVnUWNzZDdVeG05U1JacFdDMXl2QUp0V3k3MldIMndQd0FSV1lJOUxESEFzZ3lTS1VTWFlVSC1QQ3c?oc=5)
+- 2026-12-17 · ET Telecom: [Drahi's Optimum Communications files for bankruptcy](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMG1JMHB5YjBXVGx0cXQ2a0V2T05OV3VJZmg4R1VtSDFvQUlVTDIxa20wM0hrSG9WeWJKNHJBNlFENHVORWFrV19pci1OZW02dXlRVUtYSnFpakhkRU55QklmcFFHS09JNV9lYWw3RW5ra21FODIyR2F2MmhaNU16dXkxejM1VkFXWGRxUm4xNWJ0SUNfNEl2c1NrckE1YWZUNTluWnJVX2s1ZVBmcDJRcU9WLXozd0hia1VJ0gHAAUFVX3lxTFBYdmtzQmxkbmVJNDI4WTZ4Qmc5c0hScTdiZ1QxM29Tc3ZpWl9TaUx0NFVscUZQVFdrYk5iQXZzMXk0cUFFeG9RRXdjZ2pWakEzWnNaNXhSMzQwc21DZ2U2U01PZDFYb0FIVTFyTEpoWGR3bWhWbzQ1Zi1tLTNIQjF4dFUwOEN2WDAyU0hxLTU1cjMzVkh3dkwtd2hFNkRjQmV6YXJtNUVqc01TeHRkWDJBXzlqRXphYzI0SzRFLUVRdQ?oc=5)
+- 2026-12-17 · Bloomberg.com: [Billionaire Drahi’s Optimum Communications Files for Bankruptcy](https://news.google.com/rss/articles/CBMitAFBVV95cUxPVE1XNWtlbXlGU3VpQVBRWFEzVmlkMVBFcTBjNm9maWlDTVpRVzBxZEFjalRQZ3BiT05XdmV3SGVuM29rSDNXS2JxQ1dZNlhvOTVPUURNMWVONzJXWU1XaGdYWlhuRHZla29fZXV6MW1RSEZ4RDlfLUR4TWRUWjVsMHU4emk2emlKVDRoSGgyVWU3UDdvOXF0SVYtVTR5SGhCMGlGRVhmMlNIYkZzUHJDSndOWFo?oc=5)
+- 2026-12-17 · Nasdaq: [Optimum Communications Enters Restructuring Support Agreement; To Reduce Debt By 70%](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUERBeURhSDdnX2ctdEhlS0dEVWxaYklmN1A1WloweTRRdDMzV1VXVnVRWV8wQUYxSDBTRnRSUlZ3dDA0QjA0YjhlWXFyOElhN3h5UEpyT3JnZ3d5bDM5NlU2eXZwNU9RY2h3dXUyZlhBSExNTmJxdG5PQW1XTWdldmpKN2NjWnB3aTZfTzRRZUZRQjQweVZzcVJ3SUV4MWlWbHpFR2RNN2JYNnln?oc=5)
+- 2026-12-17 · marketscreener.com: [Optimum Communications reaches an agreement with its creditors to reduce its debt by $17.9 billion through prepackaged Chapter 11…](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVUxFQ2k2dUowZnNYbFpXT3FzemthUVVPalRvSFNuYmhSVDgtaHBycDhUZUFSeUt6T012Mi1kamtuRHN4eWdYUDUwTlp3dEFkUVJWSWZZTUZ5ZHUxY1pUY3JCa0pqQmppZmJocVJyZnJwVkFfVTVZS3FRQ3k4VWR3UFNRWEN0T1N0UzlvbjdyWWE5a252RGhjUkRyWE83RENEeWQ3ZlhRZklVTUxGbGVzamkzaWIya29nSl8xTkJQUUtfQl9GZVY1SkN1ZjFjSmhneV9nZjVtSHRva2FfQWtmMEs1MTJMYTQ?oc=5)
+- 2026-12-17 · TradingView: [Optimum Communications, Inc. (OPTU) Expects Debt Cut to $7.4B in Chapter 11 Plan](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTU9uXzByQnhvWEFBYmZwUHpTOGZLTXRROFVhOGp0WmszSlowXzJTNHA2Ump5RXNFTF9OUGxKSTJld0RwWWdsOC10U1lSaGVJODQtRUJIVTF3bTY3NWhSU3JXQXJQcjBpYS1jSHZ1TTBQd1pkWUlyZXgwQ1NmemZKclJ1LVkxR0N3WkZJYjZnYkw1VlRjN3FHWGdjYWc1M2FzSUh2WUVidVB0TUE2QWVCUlR2aFIxNXoxX2ZLbHZ0b25SRFkwa2lteVhERFBJRklnWjdv?oc=5)
+- 2026-12-17 · TipRanks: [Optimum Communications commences prepackaged chapter 11 cases, enters RSA](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVUM2T2diQXFyeklhT0RrZDM4X295X1FGNlp5b2paekFoMXEweExvYVNFSHdNOHd0S0VuN25EVmdYbmsyZEZwN1ktaF9XZ294NzEzMWR0WmMtV1lGRHpiNjFWYTJnUWZ1WDRMaUJ6Zk1FMHZpaXdBSnBGVGUzRXNYdm54OWlWcUU5WWVHbm1VY1MydWUtWVZUSHlMempUazdaaHJIV2RoMkhRTGlCZmVKdWV0Y3NOS2FKNnRScE5OMA?oc=5)
 - 2026-12-11 · 24/7 Wall St.: [Optimum Communications Stock Plunges as Much as 25% After Hours on a Chapter 11 Report](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYXNZcWJWMEdyVEdjeU56SUxWSmNyNnRRUE96Ml9sNTVKMElaTE5kS3FMc0cwVTNBVnh2NW9OMC1ZTFhsVXA3NFhWOE9uNWEtT2pETmx1bGRWcTlyYThaT1VQMGNrNGFScWpuZ0ZyemJwWlk1T1FWb3FXdHc2Z2phSnJ1Z3NNMGhVbHg2OTU3YUp0WkZsV29UeHNFNWl3RkVIaHpJWXlsTkpqZHFEakluSUlYV3ZqZUI5N2t6bXJKcGpPSTdhdi1rZA?oc=5)
 
 ## What to watch next (typical timing, not a schedule)
 
-- Next 10-Q/10-K: going-concern language? covenant headroom?
-- Advisors hired (Kirkland, PJT, Houlihan...) = a deal is coming
-- Interest payment dates: a missed coupon starts a 30-day grace period
+- First-day hearing: interim DIP + cash collateral + wages approved
+- U.S. Trustee forms the unsecured creditors' committee (UCC)
+- Second-day hearing: FINAL DIP order (challenge period for liens starts)
+- Claims bar date (deadline for creditors to file claims)
+- Disclosure statement hearing, then solicitation of votes
+- Plan confirmation hearing (pre-packs: 30-60 days; free-fall: 6-18 months)

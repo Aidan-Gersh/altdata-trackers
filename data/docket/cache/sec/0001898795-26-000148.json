@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-16",
+ "items": [
+  "1.01",
+  "2.03",
+  "3.01",
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1898795/000189879526000148/lvwr-20261210.htm",
+   "cleansing": false,
+   "sentences": []
+  }
+ ]
+}
