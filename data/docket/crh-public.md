@@ -1,6 +1,6 @@
-# CRH Public Ltd: docket brief (2026-12-17)
+# CRH Public Ltd: docket brief (2026-12-18)
 
-_Read automatically from SEC 8-Ks on 2026-12-17. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from SEC 8-Ks on 2026-12-18. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 

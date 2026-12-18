@@ -1,4 +1,4 @@
-# Pyxus International: restructuring case file (2026-12-17)
+# Pyxus International: restructuring case file (2026-12-18)
 
 Stage: **RSA signed (deal agreed before court)** · Size: **$1.9bn** · Ticker: **PYYX**
 
@@ -74,7 +74,7 @@ _Period ends: income items 2026-09-30, balance sheet 2026-09-30._
 
 ## Stock
 
-Last **$2.20** (2026-12-16), 52-week range $2.20 to $3.88, 1-month change -13%, market cap ~$54m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$2.20** (2026-12-17), 52-week range $2.20 to $3.88, 1-month change -9%, market cap ~$54m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 ## Bonds (FINRA TRACE, latest weekly prices)
 
@@ -87,7 +87,7 @@ Price = cents on the dollar. Rule of thumb: 90+ = expected to be paid; 70-90 = s
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from SEC 8-Ks, headlines on 2026-12-17. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from SEC 8-Ks, headlines on 2026-12-18. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 

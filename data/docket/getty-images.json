@@ -1,7 +1,7 @@
 {
  "slug": "getty-images",
  "name": "Getty Images Holdings",
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "docket": {
   "id": 74995165,
   "name": "Getty Images, Inc.",
@@ -13,21 +13,21 @@
  },
  "one_look": [
   "**Company side:** the debtors, backed by Ad Hoc Group, Consenting Creditors.",
-  "**Pushing back (from ElevenFlo):** \"Getty Images Holdings plan heads to Dec. 16\u201317 confirmation hearing over shareholder and warrant-holder objections\"",
+  "**Pushing back (from Reuters):** \"US judge approves Getty Images bankruptcy loan over shareholder objections\"",
   "**Docket:** [Getty Images, Inc. (26-11646, deb)](https://www.courtlistener.com/docket/74995165/getty-images-inc/), free on CourtListener."
  ],
  "questions": [
-  "The press says: \"Getty Images Holdings plan heads to Dec. 16\u201317 confirmation hearing over shareholder and warrant-holder objections\" Who wins that fight, and why? (Hint: it is a plan / disclosure statement fight.)"
+  "The press says: \"US judge approves Getty Images bankruptcy loan over shareholder objections\" Who wins that fight, and why?"
  ],
  "health": {
   "court": 7,
   "rss": 0,
   "sec": 28,
   "letters": 0,
-  "news": 9
+  "news": 6
  },
  "why": {
-  "plan": "Plan fights are about who gets the value: recoveries by class, third-party releases, and whether a junior class gets something while a senior class is not paid in full (absolute priority)."
+  "valuation": "Valuation fights decide who is 'in the money': juniors and shareholders argue the company is worth more (so they get something); seniors argue it is worth less (so they take all the new equity)."
  },
  "parties": [
   {
@@ -140,16 +140,6 @@
    ]
   },
   {
-   "quote": "Getty Images Holdings plan heads to Dec. 16\u201317 confirmation hearing over shareholder and warrant-holder objections",
-   "date": "2026-12-15",
-   "source": "ElevenFlo",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11aXdaWnk0aTk4dlpMLVFLUjRSZG5yaEY5UGFmekFCczdIZUJoby11UUR0OXFTa096ckt3dWpoM3BGYTVEVnBXcTl6UEVURC1hc2RmMGtVUktDS0hYZ0RoVGhCa0IxMzBiU05QVnplNTFycTVKc1dj?oc=5",
-   "tags": [
-    "fight",
-    "plan"
-   ]
-  },
-  {
    "quote": "Getty Images Holdings reaches deal with lenders, shareholders and noteholders to take company private and wipe out warrant litigation claims through Chapter 11 \u2013 Legal Analysis",
    "date": "2026-10-13",
    "source": "ION Analytics",
@@ -178,17 +168,20 @@
     "distress",
     "plan"
    ]
+  },
+  {
+   "quote": "No Solicitation or Offer Any new securities to be issued pursuant to the restructuring transactions may not be registered under the Securities Act of 1933, as amended (the \u201cSecurities Act\u201d), or any state securities laws but may be issued pursuant to an exemption from such registration provided in the U.S. bankruptcy code and/or another exemption under the Securities Act and any state securities laws.",
+   "date": "2026-10-13",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026108700/ea030834301ex99-1.htm",
+   "tags": [
+    "vote",
+    "distress"
+   ]
   }
  ],
  "cause": [],
  "fight_lines": [
-  {
-   "quote": "Getty Images Holdings plan heads to Dec. 16\u201317 confirmation hearing over shareholder and warrant-holder objections",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11aXdaWnk0aTk4dlpMLVFLUjRSZG5yaEY5UGFmekFCczdIZUJoby11UUR0OXFTa096ckt3dWpoM3BGYTVEVnBXcTl6UEVURC1hc2RmMGtVUktDS0hYZ0RoVGhCa0IxMzBiU05QVnplNTFycTVKc1dj?oc=5",
-   "source": "ElevenFlo",
-   "date": "2026-12-15",
-   "about": "plan"
-  },
   {
    "quote": "US judge approves Getty Images bankruptcy loan over shareholder objections",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS3VPOFg2WEh1M0d3NVJSQUxNUzlXNTB3Y3lTRW5Ga1hqOXZnWXdHeDNoWWRNdEFzaFRDRGpNMGdmSzJDa3RfbkdERk1RNWxUcUM5WjMwQmNtak4tNDNYbVVFTk0wYWNLRlNONHNLNjUxb0tXeldBX21hNENOWXlabk1JY2gweG5PWmZNcWctNjdWQWp5UnlmeHBMV1hoV19FN1d3S05Sd3NYTDY5VHNPdEtISlpTWmV3YTNUNndVWkppQlMxNEE?oc=5",

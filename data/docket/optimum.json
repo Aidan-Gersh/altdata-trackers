@@ -1,21 +1,21 @@
 {
  "slug": "optimum",
  "name": "Optimum",
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "docket": null,
  "one_look": [
   "**Company side:** the debtors.",
-  "**Pushing back (from Broadband Breakfast):** \"Debt-Plagued ISP Optimum Close to Handing the Keys to Lenders, Resolving Litigation\""
+  "**Pushing back (from Bloomberg Law News):** \"Drahi\u2019s Optimum Files Chapter 11 After Long Creditor Fight (1)\""
  ],
  "questions": [
-  "The press says: \"Debt-Plagued ISP Optimum Close to Handing the Keys to Lenders, Resolving Litigation\" Who wins that fight, and why? (Hint: it is a lawsuit / standing fight.)"
+  "The press says: \"Drahi\u2019s Optimum Files Chapter 11 After Long Creditor Fight (1)\" Who wins that fight, and why?"
  ],
  "health": {
   "court": 0,
   "rss": 0,
   "sec": 0,
   "letters": 0,
-  "news": 22
+  "news": 25
  },
  "why": {
   "adversary": "Lawsuits and standing motions usually mean the committee wants to sue the lenders or the sponsor (lien challenges, fraudulent transfers from an earlier LME or dividend)."
@@ -29,12 +29,12 @@
  "vote_lines": [],
  "quotes": [
   {
-   "quote": "Optimum Communications reaches an agreement with its creditors to reduce its debt by $17.9 billion through prepackaged Chapter 11 cases",
+   "quote": "Drahi\u2019s Optimum Files Chapter 11 After Long Creditor Fight (1)",
    "date": "2026-12-17",
-   "source": "marketscreener.com",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVUxFQ2k2dUowZnNYbFpXT3FzemthUVVPalRvSFNuYmhSVDgtaHBycDhUZUFSeUt6T012Mi1kamtuRHN4eWdYUDUwTlp3dEFkUVJWSWZZTUZ5ZHUxY1pUY3JCa0pqQmppZmJocVJyZnJwVkFfVTVZS3FRQ3k4VWR3UFNRWEN0T1N0UzlvbjdyWWE5a252RGhjUkRyWE83RENEeWQ3ZlhRZklVTUxGbGVzamkzaWIya29nSl8xTkJQUUtfQl9GZVY1SkN1ZjFjSmhneV9nZjVtSHRva2FfQWtmMEs1MTJMYTQ?oc=5",
+   "source": "Bloomberg Law News",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMW5XcERkVEZPVFNvUjc4a3F4YTg4SDVmV3ZqUWZJWTVDSktDV3FieU1VWHhXUXBuQjRLZEZLSDc3M296aDJhWlhUSUlHamZnVnNUWkhEcTgycWl0dU9jZDlOd3ZsUnRhQ3ctZUhwRTlHc285T0dpV3Y0MEx0eXVnV0lBb1g5cEpYbDR2c1pHQ1dMM0FrS2t1eWpWVEZUbUt3N00xTDJYRklmUQ?oc=5",
    "tags": [
-    "support",
+    "fight",
     "distress"
    ]
   },
@@ -43,15 +43,6 @@
    "date": "2026-10-21",
    "source": "Broadband Breakfast",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMWxaak1CR3hGbUQtZEJ4VmdYZThUbDZPZFMtUmpUVzFEeFVacHVSTTFLNDR0UzJPX2oyM1YxcG92TU1aV0JoVENlRURJXzZkd05ZN2hDSjZPbEVhanE1UHBxMktENGVtcUdlTWw1bl9LRkptQ3pxa0pWbkg3MGlGcTJyalNxTGZEYmdJVWNfT0ZCMUFwcnBFYkJOdllMQTI2RVJSXzZNd21OM0hvWm52RHJ5RzI?oc=5",
-   "tags": [
-    "fight"
-   ]
-  },
-  {
-   "quote": "Drahi, Optimum Lenders Clash Over Equity Split in Restructuring",
-   "date": "2026-10-14",
-   "source": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbFFqeEVrTFVpZkJ5bm5hTnFsR0FpZHpUZlFTd2VZYXRuYk5aVFFXNXJpLVA3RWx4aUNzeVI5V0J0TXlsZ3B2MGxCeWZxcng5RmVSOVJCaG1yYmRZUnlQNFREZ3VROS1STGpmOWtmUkpsYy01SFRTTVJTdnQtX3dWRGZFR0xKRDAwVkMwNUZVZXlld1JGb1dyWk5qb1NUUjlIZi03QU1MNjRZa1Y4b3h0bDNTZw?oc=5",
    "tags": [
     "fight"
    ]
@@ -102,19 +93,28 @@
    ]
   },
   {
-   "quote": "Optimum risks default after missing a $76 million payment",
-   "date": "2026-12-03",
-   "source": "Newsday",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85Y21HMnlGaGpmZVJBbmo4WXh5MlNSdEkxM3RmcUVtMkdXZ01TeUZUVHd0LVNKZDFwbXJaX1V5WnprX1J5UjBPMmxXenBsU1IzaHdmcXhsdzlzdGg3YWJRaGNpZ0gzaWR5a2ZlMUNnYTV5UUE3UGdoOHdXSQ?oc=5",
+   "quote": "Optimum files for Chapter 11 bankruptcy in effort to cut $18bn debt",
+   "date": "2026-12-18",
+   "source": "Data Center Dynamics",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRk1ZVzFyQkZGd3R6WE12bXB0LXdVemM1TER4UFV0YjNFUlVVbG1YODZxMThUWTNzMTB4UTRNcFhjZlJuOXFPbzVpWGpWQlZYZVZPamhldFI5Ti05NTFZTlJUSWxMMjZsbzJFVFhqOUM5VnNIQTQ0TTl3ck1TdnFpcUJTUDZJaUlGMk1tZWhtdHZ5SUdQblBReGhraVU0U1o0Q25rZ2RMM3ZZTTlEZzV3?oc=5",
    "tags": [
     "distress"
    ]
   },
   {
-   "quote": "Long Island cable giant Optimum misses $76M bill as default looms",
-   "date": "2026-12-02",
-   "source": "New York Post",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYzI2Z2FZWXBIVWhtWFlSNmFGZEt1eFA2TzF1ak1xSmNORFlMeklKVUFnTVVZejJrQnVpVXJfeEFzWTB5bXZoalpKb0lfbk5mUWhFbDFUcmVsX004d0x5aDlZSnVXS3JXSmlaQ0FTS0M4RDhrakFxcndlQUJUZUN2QU82d3hMcHRtQ1lsS3V4X1NQWHIzQlVRRFNTallDbmxzYkhST1Q5OA?oc=5",
+   "quote": "Drahi\u2019s Optimum Communications Files for Bankruptcy to Cut Debt by $18 Billion",
+   "date": "2026-12-17",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONWZ4MVc2QTEwbEExaUJSOEV3UGMwQ0c3dm1VWEdnOXMwZzZMMFdsTXIyRU1sOXdlWGNWWVJ5MmI3RG9wTVZvSjhwemVJRjhRVFJyaXB5d1hxckFYRXJBSmdHWjU4YWI0Z3dfVjZZWDBtWUNyYnJ5SEdnOFNrRnFCaUhZRFZnSS1LWWliVjIyTTJ2RDhKMzVNUk91WHNVdkU?oc=5",
+   "tags": [
+    "distress"
+   ]
+  },
+  {
+   "quote": "Optimum files Chapter 11 with plan to slash debt by $18B",
+   "date": "2026-12-17",
+   "source": "Light Reading",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZVNkNVlmSE5tUl8zSUZKd0lGbHBCRy1SS0k5SFVlWW4xZDVTbTJBSFZYeXpOaGZsX1dVSURRcTliX2c1Uy1TTnlCbjVGUDAwTjFxc0RQMFdaV1FLa3JRaVY1RlR1dkx1UFhHQ3FXM3FWdHVIODJEYVpzanpkVC0xOU9ZSy1hakwzc016Z2VTVTNUaXZKZlRF?oc=5",
    "tags": [
     "distress"
    ]
@@ -123,18 +123,18 @@
  "cause": [],
  "fight_lines": [
   {
+   "quote": "Drahi\u2019s Optimum Files Chapter 11 After Long Creditor Fight (1)",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMW5XcERkVEZPVFNvUjc4a3F4YTg4SDVmV3ZqUWZJWTVDSktDV3FieU1VWHhXUXBuQjRLZEZLSDc3M296aDJhWlhUSUlHamZnVnNUWkhEcTgycWl0dU9jZDlOd3ZsUnRhQ3ctZUhwRTlHc285T0dpV3Y0MEx0eXVnV0lBb1g5cEpYbDR2c1pHQ1dMM0FrS2t1eWpWVEZUbUt3N00xTDJYRklmUQ?oc=5",
+   "source": "Bloomberg Law News",
+   "date": "2026-12-17",
+   "about": "other"
+  },
+  {
    "quote": "Debt-Plagued ISP Optimum Close to Handing the Keys to Lenders, Resolving Litigation",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMWxaak1CR3hGbUQtZEJ4VmdYZThUbDZPZFMtUmpUVzFEeFVacHVSTTFLNDR0UzJPX2oyM1YxcG92TU1aV0JoVENlRURJXzZkd05ZN2hDSjZPbEVhanE1UHBxMktENGVtcUdlTWw1bl9LRkptQ3pxa0pWbkg3MGlGcTJyalNxTGZEYmdJVWNfT0ZCMUFwcnBFYkJOdllMQTI2RVJSXzZNd21OM0hvWm52RHJ5RzI?oc=5",
    "source": "Broadband Breakfast",
    "date": "2026-10-21",
    "about": "adversary"
-  },
-  {
-   "quote": "Drahi, Optimum Lenders Clash Over Equity Split in Restructuring",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbFFqeEVrTFVpZkJ5bm5hTnFsR0FpZHpUZlFTd2VZYXRuYk5aVFFXNXJpLVA3RWx4aUNzeVI5V0J0TXlsZ3B2MGxCeWZxcng5RmVSOVJCaG1yYmRZUnlQNFREZ3VROS1STGpmOWtmUkpsYy01SFRTTVJTdnQtX3dWRGZFR0xKRDAwVkMwNUZVZXlld1JGb1dyWk5qb1NUUjlIZi03QU1MNjRZa1Y4b3h0bDNTZw?oc=5",
-   "source": "Bloomberg.com",
-   "date": "2026-10-14",
-   "about": "other"
   },
   {
    "quote": "Creditors sue Optimum, Patrick Drahi over its US restructuring",

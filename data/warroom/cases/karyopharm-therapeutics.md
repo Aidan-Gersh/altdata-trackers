@@ -1,4 +1,4 @@
-# Karyopharm Therapeutics: restructuring case file (2026-12-17)
+# Karyopharm Therapeutics: restructuring case file (2026-12-18)
 
 Stage: **In Chapter 11** · Size: **$441m** · Ticker: **KPTIQ** · Court: Southern District of Texas
 
@@ -72,7 +72,7 @@ _Period ends: income items 2026-06-30, balance sheet 2026-06-30._
 
 ## Stock
 
-Last **$0.01** (2026-12-16), 52-week range $0.01 to $10.67, 1-month change -72%, market cap ~$181k. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$0.01** (2026-12-17), 52-week range $0.01 to $10.67, 1-month change -80%, market cap ~$159k. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 ## Timeline: the road to here (newest first)
 

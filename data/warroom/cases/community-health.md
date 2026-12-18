@@ -1,4 +1,4 @@
-# Community Health Systems: restructuring case file (2026-12-17)
+# Community Health Systems: restructuring case file (2026-12-18)
 
 Stage: **Out-of-court LME / exchange** · Size: **$13.0bn** · Ticker: **CYH**
 
@@ -81,12 +81,12 @@ _Period ends: income items 2026-09-30, balance sheet 2026-09-30._
 
 ## Stock
 
-Last **$1.33** (2026-12-16), 52-week range $1.09 to $3.90, 1-month change -38%, market cap ~$188m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$1.37** (2026-12-17), 52-week range $1.09 to $3.90, 1-month change -32%, market cap ~$193m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from SEC 8-Ks, headlines on 2026-12-17. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from SEC 8-Ks, headlines on 2026-12-18. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 

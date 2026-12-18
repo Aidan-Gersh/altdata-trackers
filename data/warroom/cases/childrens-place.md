@@ -1,4 +1,4 @@
-# Childrens Place: restructuring case file (2026-12-17)
+# Childrens Place: restructuring case file (2026-12-18)
 
 Stage: **In Chapter 11** · Size: **$881m** · Ticker: **PLCEQ** · Court: District of New Jersey
 
@@ -73,12 +73,12 @@ _Period ends: income items 2026-08-01, balance sheet 2026-08-01._
 
 ## Stock
 
-Last **$0.17** (2026-12-16), 52-week range $0.17 to $5.09, 1-month change -37%, market cap ~$4m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$0.16** (2026-12-17), 52-week range $0.16 to $5.09, 1-month change -58%, market cap ~$4m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from CourtListener (free PACER archive), SEC 8-Ks on 2026-12-17. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from CourtListener (free PACER archive), SEC 8-Ks on 2026-12-18. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
@@ -103,16 +103,6 @@ _Read automatically from CourtListener (free PACER archive), SEC 8-Ks on 2026-12
 1. Read the first-day declaration for Childrens Place: what went wrong, and who is lending the DIP?
 
 <!-- docket:end -->
-
-<!-- claims:start -->
-## Claims trading: who is buying
-
-No claim transfer notices (Rule 3001(e)) found for this case yet.
-
-> Likely why: (1) a prepack that pays trade creditors in full (nothing worth selling); (2) the case is too new (claims trade after schedules or the bar date); (3) CourtListener has not copied the notices yet.
-> So what: no read-through. Check the plan's treatment of general unsecured claims: 'unimpaired' explains the silence.
-
-<!-- claims:end -->
 
 ## Timeline: the road to here (newest first)
 

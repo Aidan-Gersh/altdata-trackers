@@ -1,6 +1,6 @@
-# Brightspeed: docket brief (2026-12-17)
+# Brightspeed: docket brief (2026-12-18)
 
-_Read automatically from headlines on 2026-12-17. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from headlines on 2026-12-18. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
@@ -22,8 +22,8 @@ _Read automatically from headlines on 2026-12-17. Quotes are verbatim; the sorti
 - "Brightspeed Gets $2.5 Billion Bankruptcy Loan as It Files for Chapter 11" ([WSJ 2026-12-15](https://news.google.com/rss/articles/CBMirAFBVV95cUxQekVYTEQ4UFpJYmVlVDBLRlQ3YVJDb3g3MU1GelBkemdVY2dZNXB0LXpLSlowMzBXTXdJdEFCeTVhWkJHc3YtN1Z1SDM3SjVkNTdQNzVQVEpzYWUyM1FEWTkxbDd0QjBPbTRwVG1xR0diZ1FmN0VkRlA3MEF2S2lRUWtGWDBrNjlJenhtWmg2aVR0MTJrbmZBRnRaNDVjRTRFTGk2enJ1TnZLRmgx?oc=5))
 - "Brightspeed files for Chapter 11 with $2.5B DIP financing By Investing.com" ([Investing.com Nigeria 2026-12-15](https://news.google.com/rss/articles/CBMitwFBVV95cUxPOHZ4cVI4LTdmZUhMYlhKU0tUdnZMcFdlY2pGUnZ3Y0t4bzdPVV9DZ3VHdFR6bkdfcm5UUkQ4bkJJeXdZWE5LQXZLQkx0UFpGV3paYlQyajg3Z2M5UEpPWHN6RnNiQndCNmVBUDgzYmVIZUU2VXpCTnBXd09IUXZ4VzZCSGM3bDhNUnQtbmlZZGhoODd4UTlNMUEzcDE5bHdXWFFKNFpJcXZWRFNiRm1mcXlIaDdlbDA?oc=5))
 - "Apollo $4 Billion Brightspeed Bet at Stake in Bankruptcy" ([WSJ 2026-12-16](https://news.google.com/rss/articles/CBMitgFBVV95cUxOU053M09YbFdKZGdlVmZJcW5Jb1lFTG9Fd3hNWGEwQ2xMZVhlVzlpVENzTS02Rmh6TzlndnZCWEZvU2tTUkhvRDBVM3J6eFpXWkJ4b2RlaS1iWU51R3hfRGdhRTdOLXZVLWRidkNyMWp2VkZpa2ZCVE82Zkw4a19ZeUxPdkNKR2JsLURjWUtnVmF3d3hkYXk4ejVSM3gzcmFPc0pxLTNtT3FxaTdmVkhfb0xXb0pCQQ?oc=5))
+- "Brightspeed files Chapter 11 with $2.5B lifeline" ([Light Reading 2026-12-16](https://news.google.com/rss/articles/CBMijwFBVV95cUxOd0tqLUJ0cGRCQk02UkFwa1JIN2Vtdlpvay1GU042UEpuY3FId0JpMVZtYmNSODdDcHVPbDFEMG4ydzBBVkRuTE95OHhrOFpzQk9ZMTdBMmxfOFdocG81WUs5dFd5OF9ldkV6QmY0bUVoQUY4UEdGRTg4U0JYR19YODRqdFhVT1dvSThPRTZoZw?oc=5))
 - "Brightspeed files for bankruptcy with $2.5 billion in lender financing" ([Quartz 2026-12-16](https://news.google.com/rss/articles/CBMihAFBVV95cUxPWkNrV05oelVQZC1vaXoxMjBYM24yQWVEREozR3VHRXUyQXplT0hYTWdmZ1FvZU1nS3NBaFRKd0dvZVhOSzZsSEhDTjR1dHlXaWwybEJIQlVNMXIxaUUzYk9Cd19nWDM0c3NVSzdMaGZKYW1BTnYweDhJMzQyYS0tell3NWU?oc=5))
-- "Brightspeed's $12B Bankruptcy Leads 2026's Biggest Ch. 11s" ([Law360 2026-12-16](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYkl0dlJGM3N1ZnpLUXpJakFOWTNmaFFFSG9Sc2cxWENaUk94VnB2N0R2NzdrMlk3RUhCbXY1M1lQWU9wb0EyZzUwNERqV0V5dGx6ZzVQZjcyV2NOY3FEUmZhaWlFR0J3R1ZLNnktM0owcHIySDhFQ29nQjlzZHhQeGdVNGJza1BZRWlSMlR6cGo5WHpjLW1yalZHUUvSAXJBVV95cUxOaEc3NzA3c2JDOEFPM0FJNE02Rkh3Ni1YcTI5Mkp5dTBrT01BdXZLYnd6UjVRMnBJOVljX1BseklfT3FTZUFoTWNtenp4dEQ0VVRUNU5ZUldtUG9uM3VrVktQd0NoX3NRdTlTTWEzQnZ3OVE?oc=5))
 
 ### Interview questions from this fight
 

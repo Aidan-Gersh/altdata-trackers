@@ -1,4 +1,4 @@
-# Energy Fuels: restructuring case file (2026-12-17)
+# Energy Fuels: restructuring case file (2026-12-18)
 
 Stage: **Out-of-court LME / exchange** · Size: **$758m** · Ticker: **UUUU**
 
@@ -48,7 +48,7 @@ Full primer with the landmark cases (Serta, Mitel, J.Crew, Incora, Trinseo...): 
 
 ## Capital structure
 
-Every debt line the company tagged in the debt note of the 10-Q filed 2026-11-04 (read from the XBRL tags) ([document](https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm)), balance at 2026-09-30. Seniority is read from the name, so check it against the credit agreements. Turns = debt down to and including that tranche / LTM EBITDA: where the turns pass a fair EV/EBITDA multiple is where value runs out.
+Every debt line the company tagged in the debt note of the 10-Q filed 2026-11-04 ([document](https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm)), balance at 2026-09-30. Seniority is read from the name, so check it against the credit agreements. Turns = debt down to and including that tranche / LTM EBITDA: where the turns pass a fair EV/EBITDA multiple is where value runs out.
 
 | Tranche | Ranks as | Amount | Coupon | Maturity | Turns thru | Bond price | Fair value (filing) |
 |---|---|---|---|---|---|---|---|
@@ -79,7 +79,7 @@ _Period ends: income items 2026-09-30, balance sheet 2026-09-30._
 
 ## Stock
 
-Last **$5.14** (2026-12-16), 52-week range $4.96 to $27.72, 1-month change -15%, market cap ~$1.4bn. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$5.58** (2026-12-17), 52-week range $4.96 to $27.72, 1-month change -6%, market cap ~$1.5bn. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 ## Timeline: the road to here (newest first)
 

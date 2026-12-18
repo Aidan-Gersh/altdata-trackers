@@ -1,4 +1,4 @@
-# Brightspeed Hits: restructuring case file (2026-12-17)
+# Brightspeed Hits: restructuring case file (2026-12-18)
 
 Stage: **In Chapter 11** · Size: **$12.0bn**
 
@@ -47,10 +47,12 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 | Date | What happened | Source |
 |---|---|---|
 | 2026-12-16 | [News: Brightspeed Hits Chapter 11 With Nearly $12 Billion in Debt, Sets Course for Court-Supervised Sale](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU0FhUndjMTdaRkZER3pMNXlNanljdjd5U2JILVhMSE1Sb2E2UzVSb29Zd3VRQVc0NGJmSVcySnRUNURteS1jV1pmVzE2TElSN1cybkp0YUtWMHl3ZHhJeU5NQUluYWpuR1UxQmVsS3h3ZVNVQ28wVzhXNVFFOUZxYnQ5a0F0SDNUeDFERnhQQ25iNUVOMzlRUzlURnB4cnliUDRuQWpWQmlzc2tvYl84MGRVcE9xTG52X21j?oc=5) | USA Herald |
+| 2026-12-15 | [News: Broadband Provider Brightspeed Hits Ch. 11 With $12B Debt](https://news.google.com/rss/articles/CBMixAFBVV95cUxPOWcxbUVxM09mOFR3WVpFRTVLTWNtZHpwZnptUmFyVEQ5MUs5Y0R1SFhyZGE3VjUtc3l4a3BhX0lvT3FyUkFGVGNoa2t2WVZKLW1RV29wLTViWkNBVFZjT2NFUEJncHZ4bmtmS09ENHJHU3AyeVdhM1dEdDJrWHhsTURsb3lhRnA0OTZmNmlkSEZPSmNXSE5uZ19ZblF4eXlWYndUbG40eFR2enVOam45UmJzbWhYSGhUQ19rUFNEZUtTNi1n0gFyQVVfeXFMUGhSbm8zZmlnbnpQbWpqYXUtRGhybEJYdnBpNHc3VmJlNU5NUy1aMlk4blozYVVpMERwVEpDQjNrT1Y4NEJaZm9jaGpjNXdwRk1mcU9rdDByVXoyZmV3cS1uQjZhQXR0WjFrdGNvbE95YmxB?oc=5) | Law360 |
 
 ## Headlines
 
 - 2026-12-16 · USA Herald: [Brightspeed Hits Chapter 11 With Nearly $12 Billion in Debt, Sets Course for Court-Supervised Sale](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU0FhUndjMTdaRkZER3pMNXlNanljdjd5U2JILVhMSE1Sb2E2UzVSb29Zd3VRQVc0NGJmSVcySnRUNURteS1jV1pmVzE2TElSN1cybkp0YUtWMHl3ZHhJeU5NQUluYWpuR1UxQmVsS3h3ZVNVQ28wVzhXNVFFOUZxYnQ5a0F0SDNUeDFERnhQQ25iNUVOMzlRUzlURnB4cnliUDRuQWpWQmlzc2tvYl84MGRVcE9xTG52X21j?oc=5)
+- 2026-12-15 · Law360: [Broadband Provider Brightspeed Hits Ch. 11 With $12B Debt](https://news.google.com/rss/articles/CBMixAFBVV95cUxPOWcxbUVxM09mOFR3WVpFRTVLTWNtZHpwZnptUmFyVEQ5MUs5Y0R1SFhyZGE3VjUtc3l4a3BhX0lvT3FyUkFGVGNoa2t2WVZKLW1RV29wLTViWkNBVFZjT2NFUEJncHZ4bmtmS09ENHJHU3AyeVdhM1dEdDJrWHhsTURsb3lhRnA0OTZmNmlkSEZPSmNXSE5uZ19ZblF4eXlWYndUbG40eFR2enVOam45UmJzbWhYSGhUQ19rUFNEZUtTNi1n0gFyQVVfeXFMUGhSbm8zZmlnbnpQbWpqYXUtRGhybEJYdnBpNHc3VmJlNU5NUy1aMlk4blozYVVpMERwVEpDQjNrT1Y4NEJaZm9jaGpjNXdwRk1mcU9rdDByVXoyZmV3cS1uQjZhQXR0WjFrdGNvbE95YmxB?oc=5)
 
 ## What to watch next (typical timing, not a schedule)
 

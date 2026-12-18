@@ -1,4 +1,4 @@
-# Caesarstone: restructuring case file (2026-12-17)
+# Caesarstone: restructuring case file (2026-12-18)
 
 Stage: **In Chapter 11** · Size: **$35m** · Ticker: **CSTE**
 
@@ -8,7 +8,7 @@ _Built automatically from free sources: headlines, SEC XBRL. Check numbers again
 
 ### The 30-second version
 
-**Caesarstone** (CSTE), a cut stone & stone products company, filed for Chapter 11. It came in with about **$11m** of debt, **-$67m** of LTM EBITDA, **$58m** of cash. Latest headline: "Caesarstone Files for Chapter 11 Bankruptcy, Secures Up to $35 Million in Financing and Warns of Limited Shareholder Recovery" (Yahoo Finance, 2026-12-16).
+**Caesarstone** (CSTE), a cut stone & stone products company, filed for Chapter 11. It came in with about **$11m** of debt, **-$67m** of LTM EBITDA, **$58m** of cash. Latest headline: "Case Summary: Caesarstone Chapter 11" (Bondoro, 2026-12-17).
 
 ### Numbers to know cold
 
@@ -36,7 +36,7 @@ No traded bond prices yet: work it out from the cap table and an EV estimate (EB
 
 ## Capital structure
 
-Every debt line the company tagged in the debt note of the 20-F filed 2026-03-04 (read from the debt table in the filing (HTML)) ([document](https://www.sec.gov/Archives/edgar/data/1504379/000117891326000732/zk2634462.htm)). Seniority is read from the name, so check it against the credit agreements. Turns = debt down to and including that tranche / LTM EBITDA: where the turns pass a fair EV/EBITDA multiple is where value runs out.
+Every debt line the company tagged in the debt note of the 20-F filed 2026-03-04 ([document](https://www.sec.gov/Archives/edgar/data/1504379/000117891326000732/zk2634462.htm)). Seniority is read from the name, so check it against the credit agreements. Turns = debt down to and including that tranche / LTM EBITDA: where the turns pass a fair EV/EBITDA multiple is where value runs out.
 
 | Tranche | Ranks as | Amount | Coupon | Maturity | Turns thru | Bond price | Fair value (filing) |
 |---|---|---|---|---|---|---|---|
@@ -69,12 +69,12 @@ _Period ends: income items 2025-12-31, balance sheet 2025-12-31._
 
 ## Stock
 
-Last **$0.19** (2026-12-16), 52-week range $0.19 to $3.56, 1-month change -80%, market cap ~$7m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$0.22** (2026-12-17), 52-week range $0.19 to $3.56, 1-month change -79%, market cap ~$8m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from court RSS, headlines on 2026-12-17. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from court RSS, headlines on 2026-12-18. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
@@ -95,9 +95,9 @@ _Read automatically from court RSS, headlines on 2026-12-17. Quotes are verbatim
 - "Caesarstone (CSTE) Files Chapter 11, Secures Up to $35M in DIP Financing" ([GuruFocus 2026-12-16](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNjBreTFmMmZjUVhDdXhHMGZWSE40eU14WFdvMm1SUS1JM2hjeFdVZmNZLW1HWGl2Qm9QQnVBeDZLZ0ZuajY0T1hEcDZVcHA2Uks5ZjJuSmZFVGtMcURzaXAtVk81OTdMcm80NFF6dkVVcXhQRTR4TmNhQjY5X3BObzFBRk9STDg5Mlh5OWZrdEJwNTEwQ1p5aWdUVDlMTXRrZ1UwWDVVaVNIbG8?oc=5))
 - "Caesarstone Files for Chapter 11 Bankruptcy, Secures Up to $35 Million in Financing and Warns of Limited Shareholder Recovery" ([Yahoo Finance 2026-12-16](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUTRGN2JNSXM4M0pPSE5ENG5fNGJfNTNWZnI4TjU1RHpURUJ6ZlltMV9FTUVVNDF0ZEFLZ2kxbGphdEsydTBiN2NZZ3FfWFR4QmpQMkt0VXJzeE5xQ1JBM3RLRVYtcG5aWHlyMHBWYk1WekZ3dTFpY0xIZlZ3aW1ad0RhaTZPLXg2NUI1amljTFNMaG1UTWpVVGdQX2xZYzQxN0JTQTFaaw?oc=5))
 - "Caesarstone Ltd. Files Voluntary Chapter 11 Petitions and Secures DIP Financing" ([Nasdaq 2026-12-16](https://news.google.com/rss/articles/CBMirwFBVV95cUxQcndFV3p0V1BkSy0tVXJNR0ZmSDl4djFHVTZ1djlMWmFrVWFkVmFxa2RtNE8wTnFrLWdLU21JRWkyNU1Yc0h0X0tWY0RIX3UtTjg4N0JSOVU0Mzc2RDh1ZHAtRWlMR1dybWtqSFNXS1R1WllISzJMeVVYWGVFZ3ZaTTdKaWY1Mkhhck1tVkNlbmJwbmpTSlM0NFpmRDdKSmNNRUFSUlZJYlQxYS1lbmxz?oc=5))
+- "Case Summary: Caesarstone Chapter 11" ([Bondoro 2026-12-17](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5veHpqZFA5a3puamI3bTZ6MUx0V09DNkVVSW5DV2FRSUJxNFZlY3FTOXJDYXpJMUtvVTFsaFN2YVJ1X1kzaHhZ?oc=5))
 - "Caesarstone files for Chapter 11 protection in US" ([Globes - Israel Business News 2026-12-16](https://news.google.com/rss/articles/CBMimwFBVV95cUxNUk56VDFfTWdiZElsRWtWZmZfQm5UNDZCN01xeUktbEVCQmZISERxaWtXajU2Z3lyaXJiTVBWcW9aa0czekxkREV6N1R1YzNkVXQ0UkdiNmdkQnlYVkREYkJocENmRl9NWTgzSnVGWWoyUnVJZEpuTURKY0NyOTJYVTAwVktQekZBMzl4bkRnWUtodkdITzQzRjhnRQ?oc=5))
 - "Caesarstone Files Voluntary Chapter 11 in the U.S. in Support of Ongoing Operations and to Facilitate Sale Process" ([Quantisnow 2026-12-16](https://news.google.com/rss/articles/CBMipAFBVV95cUxOcEpqZTR2YTF1TlE3aHhIdXB3cnptakNKbnkxbEVVcFQtYUNlVzFHWC0tSkI4eWJ5Nkw1d1ZmdklWOGRMLTNxWnVUS2lqbllFY2NyVmt5X2NnSFZWR1F6OVVXaTlXZ3pfV1hJT2YxR211LUNBdEpxNVRVeGR5Z0M4a2kxdVo5all5YU50djg4Wi1wUVhCdExaT0JsNmVkd3FRbml6WQ?oc=5))
-- "Caesarstone stock faces reported Chapter 11 filing" ([AD HOC NEWS 2026-12-16](https://news.google.com/rss/articles/CBMirgFBVV95cUxOT1RWeUVTcVNSc3l6cmdyUWo1SWhVOUdNWXRST2FOdTllVDVFWDFRSm5STUVxMlZtY1VCSDVFbHRTOVJvQXEyS3piUGJINW1xYWRvdHZDSEhXYkp1cmtyRklJUVEyczdmRU5lNHMzbU91VGdOdDRQSmtBeGw2bUI1eER0eXY3TXN4LUIyV19VWV9pem4xYVN6OVlMY1pmOG1DLXd5RGNRUWlZMHE5ZUE?oc=5))
 
 ### Interview questions from this fight
 
@@ -111,16 +111,17 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 
 | Date | What happened | Source |
 |---|---|---|
+| 2026-12-17 | [News: Case Summary: Caesarstone Chapter 11](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5veHpqZFA5a3puamI3bTZ6MUx0V09DNkVVSW5DV2FRSUJxNFZlY3FTOXJDYXpJMUtvVTFsaFN2YVJ1X1kzaHhZ?oc=5) | Bondoro |
 | 2026-12-16 | [Docket: DIP loan motion](https://ecf.deb.uscourts.gov/cgi-bin/DktRpt.pl?203617) | court (deb) |
 | 2026-12-16 | [News: Caesarstone Files for Chapter 11 Bankruptcy, Secures Up to $35 Million in Financing and Warns of Limited Shareholder Recovery](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUTRGN2JNSXM4M0pPSE5ENG5fNGJfNTNWZnI4TjU1RHpURUJ6ZlltMV9FTUVVNDF0ZEFLZ2kxbGphdEsydTBiN2NZZ3FfWFR4QmpQMkt0VXJzeE5xQ1JBM3RLRVYtcG5aWHlyMHBWYk1WekZ3dTFpY0xIZlZ3aW1ad0RhaTZPLXg2NUI1amljTFNMaG1UTWpVVGdQX2xZYzQxN0JTQTFaaw?oc=5) | Yahoo Finance |
 | 2026-12-16 | [News: Caesarstone files for Chapter 11 protection in US](https://news.google.com/rss/articles/CBMimwFBVV95cUxNUk56VDFfTWdiZElsRWtWZmZfQm5UNDZCN01xeUktbEVCQmZISERxaWtXajU2Z3lyaXJiTVBWcW9aa0czekxkREV6N1R1YzNkVXQ0UkdiNmdkQnlYVkREYkJocENmRl9NWTgzSnVGWWoyUnVJZEpuTURKY0NyOTJYVTAwVktQekZBMzl4bkRnWUtodkdITzQzRjhnRQ?oc=5) | Globes - Israel Business News |
 | 2026-12-16 | [News: Caesarstone files Chapter 11, secures $35 million](https://news.google.com/rss/articles/CBMirAFBVV95cUxQVWhwVVFCTkRQb1JBa2UwRFRlVjZtYkhSQVh5RXZSaEk3WTBZQU4yT3VhYmtBalFuaUdkVk9WYjVOVS1mRUlZUUFMcVlCR00zbHAycmJDUDJVWEYtaWF2SnhqZ09YTFVWcEQwazZpd3Z3SVJEdEVsZldDMUxmM3Y5T1g4aG54WEZFTXhld2piWTNNMW9pMGEyZjhoT3dLU0xYZU9iQ3F4N2dfS2hu?oc=5) | grafa.com |
 | 2026-12-16 | [News: Caesarstone Ltd. (CSTE) Files for Chapter 11, Expects Shareholders Little or No Recovery](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPXy1ab3FHR042eGVkdDRRZkJhbHRFeEFDVmZZMDdOMk1zeUxLRDBQSjdpbXVwVmxWSzFSb3U0ekxseEpLRGNPUlM0WTVRQl82WTdjTjBiSkxtaEpXS09UTkU5ckNGOEdfVTVFWE1ubzhBZW1UbTFmNm53N1RXOHZHcHNLaXZDdk5SX2dQaWRoa3ByLUZJd0lxME5xcEZtRV9UVVdpNFZDS0t5S2p0Y0swb3N6SUhzbmdKZWh5S0M3b1E3ZnFBRGtKV3lmTUI3ZHBnZTdhNnZWUE1sWHdtLW5r?oc=5) | TradingView |
 | 2026-12-16 | [News: Caesarstone Files for Chapter 11 Bankruptcy to Seek Sale](https://news.google.com/rss/articles/CBMiugFBVV95cUxPaE44UFNjMmcwc0oycV80NWtKMWgydTlNbF92aHhJcXU1RjVkOG9CRmhMMl9NOGVDOWFOelA1REVJWEU5S2pUNHZpcXMwd2dUZDhZd3FYdFFsbzVLMFpiLXJXLTBQMl9DcURRUmJ4d0VObkZSQ0xMWHBtUVVWUG52YUFZb0R3dWxSazduYnFDYkdwRDNOSFIzTWVBelJDalNMaTFQckdVdU5BTDI2RWJsdXJ6dWR6aDdxQmc?oc=5) | StockTitan |
-| 2026-12-16 | [News: Caesarstone Files for Chapter 11 to Pursue a Sale / CSTE SEC Filing - Form 6-K](https://news.google.com/rss/articles/CBMisAFBVV95cUxONWV4VU1XUk11aTRXR1l0VDNiT0szR2ttYU1Nem9RaVVicm5wdUZkb0tZNEkxRlV5VnQ2QTdnblJWaUEwWGdadDVsNjZESDVsVmxmclVzYVdWY3pyRTFRY0xoUk5RWnhTWTFLMUUtdmlGT2dwOEF5V3BCWkw0UDNfdm5CTzlfa2hHOTE4dEZNRzNaQWxqSlRPNXVHdGt1Vi1QTWxQNTZrR1hBOGo0cUhiMQ?oc=5) | StockTitan |
 
 ## Headlines
 
+- 2026-12-17 · Bondoro: [Case Summary: Caesarstone Chapter 11](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5veHpqZFA5a3puamI3bTZ6MUx0V09DNkVVSW5DV2FRSUJxNFZlY3FTOXJDYXpJMUtvVTFsaFN2YVJ1X1kzaHhZ?oc=5)
 - 2026-12-16 · Yahoo Finance: [Caesarstone Files for Chapter 11 Bankruptcy, Secures Up to $35 Million in Financing and Warns of Limited Shareholder Recovery](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUTRGN2JNSXM4M0pPSE5ENG5fNGJfNTNWZnI4TjU1RHpURUJ6ZlltMV9FTUVVNDF0ZEFLZ2kxbGphdEsydTBiN2NZZ3FfWFR4QmpQMkt0VXJzeE5xQ1JBM3RLRVYtcG5aWHlyMHBWYk1WekZ3dTFpY0xIZlZ3aW1ad0RhaTZPLXg2NUI1amljTFNMaG1UTWpVVGdQX2xZYzQxN0JTQTFaaw?oc=5)
 - 2026-12-16 · Globes - Israel Business News: [Caesarstone files for Chapter 11 protection in US](https://news.google.com/rss/articles/CBMimwFBVV95cUxNUk56VDFfTWdiZElsRWtWZmZfQm5UNDZCN01xeUktbEVCQmZISERxaWtXajU2Z3lyaXJiTVBWcW9aa0czekxkREV6N1R1YzNkVXQ0UkdiNmdkQnlYVkREYkJocENmRl9NWTgzSnVGWWoyUnVJZEpuTURKY0NyOTJYVTAwVktQekZBMzl4bkRnWUtodkdITzQzRjhnRQ?oc=5)
 - 2026-12-16 · grafa.com: [Caesarstone files Chapter 11, secures $35 million](https://news.google.com/rss/articles/CBMirAFBVV95cUxQVWhwVVFCTkRQb1JBa2UwRFRlVjZtYkhSQVh5RXZSaEk3WTBZQU4yT3VhYmtBalFuaUdkVk9WYjVOVS1mRUlZUUFMcVlCR00zbHAycmJDUDJVWEYtaWF2SnhqZ09YTFVWcEQwazZpd3Z3SVJEdEVsZldDMUxmM3Y5T1g4aG54WEZFTXhld2piWTNNMW9pMGEyZjhoT3dLU0xYZU9iQ3F4N2dfS2hu?oc=5)

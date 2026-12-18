@@ -1,4 +1,4 @@
-# Innventure: restructuring case file (2026-12-17)
+# Innventure: restructuring case file (2026-12-18)
 
 Stage: **In Chapter 11** · Size: **$74m** · Ticker: **INVVQ** · Court: District of Delaware · [Case website (free docket + first-day declaration)](https://restructuring.ra.kroll.com/Innventure/)
 
@@ -75,7 +75,7 @@ _Period ends: income items 2026-09-30, balance sheet 2026-09-30._
 
 ## Stock
 
-Last **$0.19** (2026-12-16), 52-week range $0.05 to $7.32, 1-month change +60%, market cap ~$20m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$0.32** (2026-12-18), 52-week range $0.05 to $7.32, 1-month change +153%, market cap ~$34m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 ## Timeline: the road to here (newest first)
 
@@ -83,6 +83,7 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 
 | Date | What happened | Source |
 |---|---|---|
+| 2026-12-17 | [Exchange delisting notice (8-K item 3.01)](https://www.sec.gov/Archives/edgar/data/2001557/000200155726000214/innv-20261217.htm) | SEC 8-K |
 | 2026-12-04 | [Exchange delisting notice (8-K item 3.01)](https://www.sec.gov/Archives/edgar/data/2001557/000200155726000211/innv-20261204.htm) | SEC 8-K |
 | 2026-12-03 | [8-K: Chapter 11 filing](https://www.sec.gov/Archives/edgar/data/2001557/000200155726000209/innv-20261202.htm) | SEC 8-K |
 | 2026-12-03 | [Bankruptcy filed (8-K item 1.03)](https://www.sec.gov/Archives/edgar/data/2001557/000200155726000209/innv-20261202.htm) | SEC 8-K |
