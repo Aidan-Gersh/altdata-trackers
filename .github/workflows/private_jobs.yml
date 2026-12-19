@@ -1,0 +1,68 @@
+# PRIVATE JOBS. Public repos get unlimited free GitHub minutes; private repos don't. So once a
+# day this borrows a copy of the owner's PRIVATE repo, runs its run_private.sh there (newsletter
+# library, Pitch HQ rebuild, alert + best-lead emails, Monday digest) and pushes the results back
+# to the private repo.
+#
+# PRIVACY: nothing private is ever printed on this public run page or saved as an artifact.
+# Every line the private jobs print goes into a log file inside the private repo. This page
+# only shows "All private steps OK" or which step failed. Secrets used (set in Settings >
+# Secrets and variables > Actions; GitHub hides their values even from the logs):
+#   PRIVATE_REPO_TOKEN     fine-grained token that can read + push the private repo only
+#   DIGEST_EMAIL_FROM / DIGEST_EMAIL_PASSWORD / DIGEST_EMAIL_TO   the Gmail that sends the emails
+# Fork pull requests never get these secrets, and this workflow never runs on pull requests.
+name: Private jobs
+
+on:
+  schedule:
+    - cron: "0 14 * * *"      # every day 14:00 UTC = 9 AM Michigan time (after the morning trackers)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "daily = usual run (digest only on Mondays); digest = also send the digest now"
+        type: choice
+        options: ["daily", "digest"]
+        default: "daily"
+
+permissions:
+  contents: read
+  actions: read               # lets the alerts check whether a tracker run here failed
+
+concurrency:
+  group: private-jobs
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Get the public tracker data
+        uses: actions/checkout@v4
+        with:
+          path: pub
+
+      - name: Borrow the private repo (contents stay off this page)
+        uses: actions/checkout@v4
+        with:
+          repository: aidan-gersh/altdata-watchers
+          token: ${{ secrets.PRIVATE_REPO_TOKEN }}
+          path: priv
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run the private jobs (all output goes to a private log)
+        env:
+          DIGEST_EMAIL_FROM: ${{ secrets.DIGEST_EMAIL_FROM }}
+          DIGEST_EMAIL_PASSWORD: ${{ secrets.DIGEST_EMAIL_PASSWORD }}
+          DIGEST_EMAIL_TO: ${{ secrets.DIGEST_EMAIL_TO }}
+          ALTDATA_CONTACT: ${{ secrets.ALTDATA_CONTACT }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TRACKERS_REPO: ${{ github.repository }}
+          MODE: ${{ github.event.inputs.mode || 'daily' }}
+        run: |
+          # report links in the emails should point at the private repo, where the files are
+          export GITHUB_REPOSITORY=aidan-gersh/altdata-watchers
+          bash priv/run_private.sh "$GITHUB_WORKSPACE/pub" "$MODE" 2>/dev/null | tail -n 1
+          exit ${PIPESTATUS[0]}
