@@ -488,58 +488,86 @@ def backfill(cfg, daily_today, log):
                         + (f"; {'; '.join(errs[:2])}" if errs else "")})
 
 
-def ratings_vs_revenue(resolved, log):
+def ratings_vs_revenue(resolved, log, cfg=None):
     """Per company: new App Store ratings in the latest 12 months vs the 12 months before,
-    next to revenue growth over the same window from SEC filings."""
+    next to revenue growth over the same window from SEC filings.
+    If traffic.yaml gives a company a clean_from date (a one-off wave before it, like an app
+    launch or existing users switching phones), only data after that date is used; when that
+    leaves under two years, it compares the last 6 months with the 6 months before instead."""
     bf = read("backfill_apple.csv")
     daily = read("apps_daily.csv")
     if bf.empty and daily.empty:
         return pd.DataFrame()
+    comp = {c["ticker"]: c for c in (cfg or {}).get("companies", [])}
     pts = []
     if len(bf):
-        pts.append(bf[["ticker", "app_id", "date", "rating_count"]])
+        pts.append(bf[["ticker", "app_id", "date", "rating_count"]].assign(src="wayback"))
     if len(daily):
         d = daily[daily["store"] == "apple"]
-        pts.append(d[["ticker", "app_id", "date", "rating_count"]])
+        pts.append(d[["ticker", "app_id", "date", "rating_count"]].assign(src="daily"))
     allp = pd.concat(pts, ignore_index=True)
     allp["date"] = pd.to_datetime(allp["date"])
     allp["rating_count"] = pd.to_numeric(allp["rating_count"], errors="coerce")
-    allp = allp.dropna().sort_values("date")
+    allp = allp.dropna(subset=["rating_count"]).sort_values("date")
     rows = []
     for t, g in allp.groupby("ticker"):
+        c = comp.get(t, {})
+        clean = pd.Timestamp(str(c["clean_from"])) if c.get("clean_from") else None
         end = g["date"].max()
-        flows_by_app, notes = [], []
+        notes = []
+        if c.get("caveat"):
+            notes.append(str(c["caveat"]).strip())
+        # Old App Store pages round big counts ("1.9K"), so flows from them carry about +/-100 of error
+        if ((g["src"] == "wayback") & (g["rating_count"] >= 1000)).any():
+            notes.append("old App Store pages round big counts (1.9K, 1.1M), so a change smaller than ~15% here is noise")
+        window = 365
+        if clean is not None and (end - clean).days < 730:
+            window = 182
+        series = []
         for app_id, a in g.groupby("app_id"):
             s = a.set_index("date")["rating_count"].groupby(level=0).last().resample("D").last().interpolate(limit_area="inside")
             # Apple lets developers reset the rating count; a big drop breaks the series
             if (s.pct_change() < -0.3).any():
                 notes.append("ratings reset seen")
                 s = s[s.index > s[s.pct_change() < -0.3].index[-1]]
+            if clean is not None:
+                s = s[s.index >= clean]
+            series.append(s)
 
-            def at(day):
-                v = s[(s.index <= day) & (s.index > day - pd.Timedelta(days=75))]
-                return v.iloc[-1] if len(v) else None
+        def flows_for(w):
+            out = []
+            for s in series:
+                def at(day):
+                    v = s[(s.index <= day) & (s.index > day - pd.Timedelta(days=75))]
+                    return v.iloc[-1] if len(v) else None
+                a0, a1, a2 = at(end), at(end - pd.Timedelta(days=w)), at(end - pd.Timedelta(days=2 * w))
+                if None not in (a0, a1, a2):
+                    out.append((a0 - a1, a1 - a2))
+            return out
 
-            a0, a1, a2 = at(end), at(end - pd.Timedelta(days=365)), at(end - pd.Timedelta(days=730))
-            if None in (a0, a1, a2):
-                continue
-            flows_by_app.append((a0 - a1, a1 - a2))
-        if not flows_by_app:
+        fl = flows_for(window)
+        if not fl and window == 365 and clean is None:
             continue
-        cur, prev = sum(f[0] for f in flows_by_app), sum(f[1] for f in flows_by_app)
+        if not fl:
+            continue
+        cur, prev = sum(f[0] for f in fl), sum(f[1] for f in fl)
+        nq = 4 if window == 365 else 2
         rev_g = None
         try:
             rev = edgar.financial_series(t, "Revenues")
             rev["end"] = pd.to_datetime(rev["end"])
-            rev = rev.sort_values("end").tail(8)
-            if len(rev) == 8:
-                rev_g = pct(rev["Revenues"].tail(4).sum(), rev["Revenues"].head(4).sum())
+            rev = rev.sort_values("end").tail(2 * nq)
+            if len(rev) == 2 * nq:
+                rev_g = pct(rev["Revenues"].tail(nq).sum(), rev["Revenues"].head(nq).sum())
         except Exception as e:
             log.append({"step": f"SEC revenue {t}", "ok": True, "note": f"skipped: {str(e)[:80]}"})
-        rows.append({"ticker": t, "apps": len(flows_by_app), "new_ratings_12m": cur, "new_ratings_prior_12m": prev,
+        if clean is not None:
+            notes.insert(0, f"uses data from {clean.date()} on")
+        rows.append({"ticker": t, "apps": len(fl), "window_months": 12 if window == 365 else 6,
+                     "new_ratings_12m": cur, "new_ratings_prior_12m": prev,
                      "ratings_growth": pct(cur, prev), "revenue_growth_ttm": rev_g,
                      "gap_pts": None if rev_g is None or pct(cur, prev) is None else round(pct(cur, prev) - rev_g, 1),
-                     "as_of": end.date(), "note": "; ".join(sorted(set(notes)))})
+                     "as_of": end.date(), "note": "; ".join(dict.fromkeys(notes))})
     out = pd.DataFrame(rows)
     if len(out):
         out.to_csv(p("ratings_vs_revenue.csv"), index=False)
@@ -708,13 +736,15 @@ def report(cfg, resolved, today, log):
     L.append("\n## Downloads vs revenue (Wayback back-history)\n")
     L.append("New App Store ratings in the last 12 months vs the 12 months before (rebuilt from old App Store pages), "
              "next to trailing-12-month revenue growth from SEC filings. Gap = ratings growth minus revenue growth.\n")
-    rvr = ratings_vs_revenue(resolved, log)
+    rvr = ratings_vs_revenue(resolved, log, cfg)
     if len(rvr):
         for _, r in rvr.sort_values("ticker").iterrows():
-            s = (f"- **{r['ticker']}**: new ratings {fmt_n(r['new_ratings_12m'])} last 12 months vs {fmt_n(r['new_ratings_prior_12m'])} "
-                 f"({fmt_pct(r['ratings_growth'])} YoY)")
+            m = int(r.get("window_months", 12) or 12)
+            vs = "YoY" if m == 12 else "vs the 6 months before"
+            s = (f"- **{r['ticker']}**: new ratings {fmt_n(r['new_ratings_12m'])} last {m} months vs {fmt_n(r['new_ratings_prior_12m'])} "
+                 f"({fmt_pct(r['ratings_growth'])} {vs})")
             if r["revenue_growth_ttm"] is not None and pd.notna(r["revenue_growth_ttm"]):
-                s += f"; revenue {fmt_pct(r['revenue_growth_ttm'])} YoY; gap {r['gap_pts']:+.0f} pts"
+                s += f"; revenue {fmt_pct(r['revenue_growth_ttm'])} {vs if m == 6 else 'YoY'}; gap {r['gap_pts']:+.0f} pts"
             if r.get("note"):
                 s += f" ({r['note']})"
             L.append(s)

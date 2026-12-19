@@ -15,7 +15,9 @@
 #
 # To add a company: copy a block, change the values. "apple"/"play" find the app by its
 # store search name; "developer" must be part of the developer's name (stops look-alike apps
-# from matching). Leave out any part you don't need. peer_of: marks a control group (is it the
+# from matching). clean_from: (optional) a date; ratings before it are ignored in the
+# downloads-vs-revenue comparison (use it after a one-off wave such as an app launch).
+# caveat: (optional) a short warning printed next to that comparison. Leave out any part you don't need. peer_of: marks a control group (is it the
 # company, or the whole category?).
 # =============================================================================
 
@@ -24,6 +26,11 @@ companies:
   - ticker: PODD
     apps:
       - {apple: "Omnipod 5", play: "Omnipod 5", developer: Insulet}
+    # The iPhone app launched fully in the US on 29 Oct 2024 and opened to Dexcom G7 users on
+    # 10 Jun 2025. Both brought a one-off wave of EXISTING users moving from the Insulet controller
+    # to their iPhone, so ratings before July 2025 aren't new patients. Compare only after that.
+    clean_from: 2025-07-01
+    caveat: "existing users still move from the controller to iPhone as new sensors are supported, so this overstates new patient starts"
     domains: [omnipod.com, insulet.com]
   - ticker: TNDM
     peer_of: PODD

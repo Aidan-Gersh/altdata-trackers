@@ -30,6 +30,12 @@ check(tw.ticker_for("Hinge, Inc.", {"Hinge, Inc.": "MTCH"}, {}) == "MTCH", "manu
 check(tw.ticker_for("DoorDash, Inc.", {}, {"doordash": "DASH"}) == "DASH", "automatic SEC name match")
 
 cfg = tw.load(str(ROOT / "traffic.yaml"))
+real_podd = next(c for c in cfg["companies"] if c["ticker"] == "PODD")
+assert real_podd.get("clean_from"), "PODD should skip the iPhone launch wave (clean_from)"
+cfg_clean = {"companies": [dict(c) for c in cfg["companies"]]}
+for c in cfg["companies"]:      # main test: plain 12-month comparison
+    c.pop("clean_from", None)
+    c.pop("caveat", None)
 tmp = tempfile.mkdtemp()
 old_cwd = os.getcwd()
 os.chdir(tmp)
@@ -95,6 +101,10 @@ try:
     check("Public-company app surging on Top Grossing" in box, "why box: market screen")
     check("Website traffic rising" in box, "why box: web")
     check("Downloads growing faster than revenue" in box, "why box: ratings vs revenue")
+    rc = tw.ratings_vs_revenue(resolved, [], cfg_clean)
+    podd = rc[rc["ticker"] == "PODD"].iloc[0]
+    check(int(podd["window_months"]) == 6 and "uses data from 2025-07-01" in podd["note"],
+          "clean_from: PODD switches to a 6-month comparison after the launch wave")
     print("\nAll traffic tests passed.")
 finally:
     os.chdir(old_cwd)
