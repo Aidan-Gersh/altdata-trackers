@@ -1,8 +1,8 @@
-# Corporate jet tracker: 2026-12-18
+# Corporate jet tracker: 2026-12-19
 
 Where company-owned jets flew, from free open flight data (adsb.lol). A company jet landing again and again near ANOTHER company's headquarters is a classic early sign of deal talks (M&A, partnerships, activist or financing meetings). Only company-registered planes; planes on the FAA privacy lists are skipped.
 
-Data through 2026-12-17 (11 days in this report, 11 days of history). 51 company planes from 20 companies made 1013 flights.
+Data through 2026-12-18 (12 days in this report, 12 days of history). 51 company planes from 20 companies made 1102 flights.
 
 ## Deal trips (a company's jet landed near another company's HQ)
 
@@ -31,12 +31,12 @@ Data through 2026-12-17 (11 days in this report, 11 days of history). 51 company
 | Cummins (CMI) | Erie Indemnity (ERIE) | 1 | 2026-12-17 | Erie International Tom Ridge Field (KERI) | too early to tell | 0 | N804CE |
 | Jack Henry & Associates (JKHY) | Mosaic Company (The) (MOS) | 1 | 2026-12-16 | Tampa Executive Airport (KVDF) | too early to tell | 0 | N897JH |
 | Huntington Bancshares (HBAN) | Darden Restaurants (DRI) | 1 | 2026-12-13 | Orlando International Airport (KMCO) | too early to tell | 0 | N866HB |
-| Chevron Corporation (CVX) | Entergy (ETR) | 1 | 2026-12-11 | Amax Metals Recovery Inc. Heliport (LS73) | too early to tell | 0 | N639NA |
-| Williams-Sonoma, Inc. (WSM) | Palantir Technologies (PLTR) | 1 | 2026-12-11 | Fort Lauderdale Hollywood International Airport (KFLL) | too early to tell | 0 | N956WS |
 | Amazon (AMZN) | Air Products (APD) | 1 | 2026-12-17 | Lehigh Valley International Airport (KABE) | too early to tell | 1 | N661AZ |
 | Amazon (AMZN) | PPL Corporation (PPL) | 1 | 2026-12-17 | Lehigh Valley International Airport (KABE) | too early to tell | 1 | N661AZ |
 | Cummins (CMI) | Nordson Corporation (NDSN) | 1 | 2026-12-16 | Denton Enterprise Airport (KDTO) | too early to tell | 1 | N282CE |
 | Cummins (CMI) | Charles Schwab Corporation (SCHW) | 1 | 2026-12-16 | Denton Enterprise Airport (KDTO) | too early to tell | 1 | N282CE |
+| Chevron Corporation (CVX) | Entergy (ETR) | 1 | 2026-12-11 | Amax Metals Recovery Inc. Heliport (LS73) | too early to tell | 0 | N639NA |
+| Williams-Sonoma, Inc. (WSM) | Palantir Technologies (PLTR) | 1 | 2026-12-11 | Fort Lauderdale Hollywood International Airport (KFLL) | too early to tell | 0 | N956WS |
 | Cummins (CMI) | Nike, Inc. (NKE) | 1 | 2026-12-10 | Portland Hillsboro Airport (KHIO) | too early to tell | 0 | N281CE |
 | Cummins (CMI) | Alliant Energy (LNT) | 1 | 2026-12-09 | Dane County Regional Truax Field (KMSN) | too early to tell | 0 | N804CE |
 | Jack Henry & Associates (JKHY) | Palantir Technologies (PLTR) | 1 | 2026-12-08 | Fort Lauderdale Hollywood International Airport (KFLL) | too early to tell | 0 | N897JH |
@@ -54,7 +54,7 @@ No company jets owned by or visiting your watchlist names this period (many smal
 
 ## Flying much more than usual
 
-Needs 5+ weeks of history to compare (have 11 days).
+Needs 5+ weeks of history to compare (have 12 days).
 
 ## Trips abroad (last 7 days)
 
@@ -76,17 +76,14 @@ Landings near 4+ headquarters (New York, Chicago, Bay Area...): bankers, lawyers
 
 ## Fleet followed
 
-20 companies with a jet seen flying this period. Busiest: Quest Diagnostics (16 planes, 641 flights), Jack Henry & Associates (6 planes, 97 flights), Micron Technology (3 planes, 50 flights), Chevron Corporation (6 planes, 37 flights), Cummins (4 planes, 35 flights), ConocoPhillips (1 planes, 32 flights), Weyerhaeuser (1 planes, 22 flights), Quanta Services (1 planes, 15 flights), Huntington Bancshares (1 planes, 14 flights), Brown & Brown (2 planes, 12 flights), Amazon (1 planes, 11 flights), O'Reilly Automotive (1 planes, 8 flights)
+20 companies with a jet seen flying this period. Busiest: Quest Diagnostics (16 planes, 714 flights), Jack Henry & Associates (6 planes, 104 flights), Micron Technology (3 planes, 50 flights), Chevron Corporation (6 planes, 39 flights), Cummins (4 planes, 35 flights), ConocoPhillips (1 planes, 33 flights), Weyerhaeuser (1 planes, 22 flights), Quanta Services (1 planes, 16 flights), Huntington Bancshares (1 planes, 14 flights), Amazon (1 planes, 14 flights), Brown & Brown (2 planes, 12 flights), O'Reilly Automotive (1 planes, 8 flights)
 
 Full flight log: `data/jets/flights/`. Owner names matched to each ticker: `data/jets/owners_seen.csv` (spot a wrong match? add the word to skip_owner_words in jets.yaml).
 
 ## Run status
 
-5 steps worked, 0 failed.
+2 steps worked, 0 failed.
 - companies: 506 companies; HQ found for 481 (no US map spot, mostly based abroad: ACN, ALLE, AMCR, AON, APTV, ACGL, XYZ, CB, CRH, ETN, EG, GRMN)
-- archive 2026-12-07: 57,580 planes read (3.5 GB), 30,935 with an owner name, 21 company planes kept, 53 skipped for FAA privacy (LADD/PIA)
-- archive 2026-12-08: 64,119 planes read (3.6 GB), 36,124 with an owner name, 32 company planes kept, 60 skipped for FAA privacy (LADD/PIA)
-- archive 2026-12-09: 63,497 planes read (3.6 GB), 35,504 with an owner name, 35 company planes kept, 62 skipped for FAA privacy (LADD/PIA)
-- archive 2026-12-17: 64,541 planes read (3.8 GB), 34,686 with an owner name, 30 company planes kept, 42 skipped for FAA privacy (LADD/PIA)
+- archive 2026-12-18: 56,492 planes read (3.0 GB), 29,529 with an owner name, 25 company planes kept, 33 skipped for FAA privacy (LADD/PIA)
 
 Sources: adsb.lol open flight archive (github.com/adsblol, ODbL 1.0); owner names from the FAA registry as carried in that archive; S&P 500 list + HQ cities (github.com/datasets); airports (OurAirports); SEC company names. Caveats: executives also fly charter and fractional jets (invisible here), many companies own jets through trusts, and a trip can be a customer, a board seat, a banker, or a vacation.
