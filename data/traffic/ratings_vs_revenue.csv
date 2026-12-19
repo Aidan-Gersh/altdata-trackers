@@ -1,4 +1,4 @@
-ticker,apps,new_ratings_12m,new_ratings_prior_12m,ratings_growth,revenue_growth_ttm,gap_pts,as_of,note
-MTCH,2,300000.0,411280.22412949684,-27.1,0.5,-27.6,2026-12-18,
-PODD,1,830.2325581395348,782.2674418604652,6.1,26.5,-20.4,2026-12-18,
-TNDM,1,359.0270737327189,361.0051843317972,-0.5,6.8,-7.3,2026-12-18,
+ticker,apps,window_months,new_ratings_12m,new_ratings_prior_12m,ratings_growth,revenue_growth_ttm,gap_pts,as_of,note
+MTCH,2,12,300000.0,411280.22412949684,-27.1,,,2026-12-18,"old-page counts rounded to the nearest 100, so treat small changes as noise"
+PODD,1,6,521.7391304347825,306.9430401078532,70.0,,,2026-12-18,"uses data from 2025-07-01 on; existing users still move from the controller to iPhone as new sensors are supported, so this overstates new patient starts; old-page counts rounded to the nearest 100, so treat small changes as noise"
+TNDM,1,12,359.0270737327189,361.0051843317972,-0.5,,,2026-12-18,"old-page counts rounded to the nearest 100, so treat small changes as noise"
