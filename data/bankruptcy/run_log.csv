@@ -130,3 +130,13 @@ run_date,source,result
 2026-12-18,Court feed: Georgia Middle,"ok: 572 entries, 2 kept"
 2026-12-18,Court feed: Missouri Eastern (St. Louis),"ok: 909 entries, 0 kept"
 2026-12-18,Google News,"5/5 searches ok, 227 headlines"
+2026-12-19,Court feed: Delaware,"ok: 666 entries, 3 kept"
+2026-12-19,Court feed: New Jersey,"ok: 1398 entries, 4 kept"
+2026-12-19,Court feed: New York Southern (Manhattan),"ok: 1019 entries, 1 kept"
+2026-12-19,Court feed: Virginia Eastern (Richmond),"ok: 1455 entries, 1 kept"
+2026-12-19,Court feed: Texas Northern (Dallas),"ok: 1664 entries, 7 kept"
+2026-12-19,Court feed: Illinois Northern (Chicago),"ok: 3167 entries, 3 kept"
+2026-12-19,Court feed: Florida Southern (Miami),FAILED (ReadTimeout)
+2026-12-19,Court feed: Georgia Middle,"ok: 514 entries, 0 kept"
+2026-12-19,Court feed: Missouri Eastern (St. Louis),"ok: 777 entries, 0 kept"
+2026-12-19,Google News,"5/5 searches ok, 231 headlines"
