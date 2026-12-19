@@ -710,3 +710,493 @@ run_date,store,ticker,variant_id,product,variant,core,event,old,new
 2026-12-18,Stanley,private,53975033774440,The IceFlow® Flip Straw Tumbler | 14 OZ,Smokey Taupe,True,new_item,,8.0
 2026-12-18,Stanley,private,53975033839976,The IceFlow® Flip Straw Tumbler | 14 OZ,Dream Green,True,new_item,,8.0
 2026-12-18,Stanley,private,53975050748264,The Café-To-Go Travel Mug | 16 OZ,Pale Tide,True,list_up,25.0,28.0
+2026-12-19,Vita Coco,COCO,42532817895612,Farmers Organic,Original / 16.9oz (12pk),True,restock,,
+2026-12-19,Harmless Harvest,private,47895133585643,Shelf Stable 100% Coconut Water,12oz,False,sold_out,,
+2026-12-19,Harmless Harvest,private,47895133651179,Shelf Stable 100% Coconut Water,32oz,False,sold_out,,
+2026-12-19,Harmless Harvest,private,49122390474987,Shelf Stable 100% Coconut Water,12oz / 6pk,True,sold_out,,
+2026-12-19,Olipop,private,44438423208095,Ginger Ale,12 Pack,True,restock,,
+2026-12-19,Liquid Death,private,39616933888131,Thrashed to Death Kids Hoodie,Black / Youth 7/8,False,removed_item,24.0,
+2026-12-19,Liquid Death,private,39616933920899,Thrashed to Death Kids Hoodie,Black / Youth 9/10,False,removed_item,24.0,
+2026-12-19,Liquid Death,private,40866995437777,Thrashed to Death Kids Hoodie,Black / Toddler 2T,False,removed_item,24.0,
+2026-12-19,Liquid Death,private,40866995470545,Thrashed to Death Kids Hoodie,Black / Toddler 3T,False,removed_item,24.0,
+2026-12-19,Liquid Death,private,40866995503313,Thrashed to Death Kids Hoodie,Black / Toddler 4T,False,removed_item,24.0,
+2026-12-19,Liquid Death,private,40866995536081,Thrashed to Death Kids Hoodie,Black / Toddler 5/6,False,removed_item,24.0,
+2026-12-19,Liquid Death,private,42433394507985,Swordface Tee,Vintage Black / M,False,sold_out,,
+2026-12-19,Liquid Death,private,43206596133073,Après Death Sweatshirt,Black / 2X,False,sold_out,,
+2026-12-19,Ghost,KDP,46434061418673,GHOST® ORNAMENT | OG,1 Ornament / OG,True,sold_out,,
+2026-12-19,Ghost,KDP,46700788809905,GHOST® INSPO HOODIE | BLACK,XL / Black,False,sold_out,,
+2026-12-19,Ghost,KDP,47740297871537,GHOST® PROTEIN DRINK CASE x YOO-HOO® | YOO-HOO®,12 Cans / YOO-HOO®,True,sold_out,,
+2026-12-19,Black Rifle Coffee,BRCB,42684862922848,Shirt Club,XS,True,removed_item,30.0,
+2026-12-19,Black Rifle Coffee,BRCB,42684862955616,Shirt Club,S,True,restock,,
+2026-12-19,Black Rifle Coffee,BRCB,42684862988384,Shirt Club,M,True,restock,,
+2026-12-19,Black Rifle Coffee,BRCB,42684863021152,Shirt Club,L,True,restock,,
+2026-12-19,Black Rifle Coffee,BRCB,42684863053920,Shirt Club,XL,True,restock,,
+2026-12-19,Black Rifle Coffee,BRCB,42684863119456,Shirt Club,3XL,True,restock,,
+2026-12-19,Black Rifle Coffee,BRCB,42684890775648,Join Or Die Tank Top,XL,True,sold_out,,
+2026-12-19,Black Rifle Coffee,BRCB,42684899426400,Camo Jackalope T-Shirt 2.0,M,False,sold_out,,
+2026-12-19,Black Rifle Coffee,BRCB,42684924952672,Finest Roast Premium Cross-Grain Pullover Hoodie,Black / M,False,restock,,
+2026-12-19,Black Rifle Coffee,BRCB,42684926263392,Vintage Logo Pullover Hoodie,Charcoal / 2XL,False,restock,,
+2026-12-19,Black Rifle Coffee,BRCB,42884012114016,AR Flag RWB Patch Hat - Black,Default Title,False,restock,,
+2026-12-19,Black Rifle Coffee,BRCB,43034089488480,Black Multicam AR Flag Trucker Hat,Default Title,False,restock,,
+2026-12-19,Black Rifle Coffee,BRCB,67660906758240,Carhartt x BRCC Reaper Long Sleeve T-Shirt,L,False,sold_out,,
+2026-12-19,Black Rifle Coffee,BRCB,67678896488544,"Grizzly Handcrafted Mug, 12oz",Red,True,restock,,
+2026-12-19,Black Rifle Coffee,BRCB,67679985467488,Cartel Christmas Vest,S,True,restock,,
+2026-12-19,Black Rifle Coffee,BRCB,67691623481440,Coffee Cozy Bundle,XS,True,restock,,
+2026-12-19,Allbirds,BIRD,40207967551568,Women's Soft Merino Tee - Medium Grey,XS,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40207967584336,Women's Soft Merino Tee - Medium Grey,S,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40207967617104,Women's Soft Merino Tee - Medium Grey,M,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40207967649872,Women's Soft Merino Tee - Medium Grey,L,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40207967682640,Women's Soft Merino Tee - Medium Grey,XL,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40207967715408,Women's Soft Merino Tee - Medium Grey,XXL,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40207967748176,Women's Soft Merino Tee - Medium Grey,XXXL,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40208006479952,Women's Soft Merino Tee - Natural White,XS,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40208006512720,Women's Soft Merino Tee - Natural White,S,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40208006545488,Women's Soft Merino Tee - Natural White,M,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40208006578256,Women's Soft Merino Tee - Natural White,L,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40208006611024,Women's Soft Merino Tee - Natural White,XL,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40208006643792,Women's Soft Merino Tee - Natural White,XXL,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40208006676560,Women's Soft Merino Tee - Natural White,XXXL,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40208019718224,Women's Soft Merino Long Sleeve Tee - Natural White,XS,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40208019750992,Women's Soft Merino Long Sleeve Tee - Natural White,S,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40208019783760,Women's Soft Merino Long Sleeve Tee - Natural White,M,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40208019816528,Women's Soft Merino Long Sleeve Tee - Natural White,L,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40208019849296,Women's Soft Merino Long Sleeve Tee - Natural White,XL,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40208019882064,Women's Soft Merino Long Sleeve Tee - Natural White,XXL,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40208019914832,Women's Soft Merino Long Sleeve Tee - Natural White,XXXL,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40208086466640,Women's Soft Merino Long Sleeve Tee - Medium Grey,XS,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40208086499408,Women's Soft Merino Long Sleeve Tee - Medium Grey,S,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40208086532176,Women's Soft Merino Long Sleeve Tee - Medium Grey,M,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40208086564944,Women's Soft Merino Long Sleeve Tee - Medium Grey,L,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40208086597712,Women's Soft Merino Long Sleeve Tee - Medium Grey,XL,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40208086630480,Women's Soft Merino Long Sleeve Tee - Medium Grey,XXL,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40208086663248,Women's Soft Merino Long Sleeve Tee - Medium Grey,XXXL,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40239471886416,Men's Soft Merino Tee - Medium Grey,XS,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40239471919184,Men's Soft Merino Tee - Medium Grey,S,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40239471951952,Men's Soft Merino Tee - Medium Grey,M,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40239471984720,Men's Soft Merino Tee - Medium Grey,L,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40239472017488,Men's Soft Merino Tee - Medium Grey,XL,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40239472050256,Men's Soft Merino Tee - Medium Grey,XXL,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40239472083024,Men's Soft Merino Tee - Medium Grey,XXXL,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40239472115792,Men's Soft Merino Tee - Natural White,XS,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40239472148560,Men's Soft Merino Tee - Natural White,S,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40239472181328,Men's Soft Merino Tee - Natural White,M,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40239472214096,Men's Soft Merino Tee - Natural White,L,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40239472246864,Men's Soft Merino Tee - Natural White,XL,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40239472279632,Men's Soft Merino Tee - Natural White,XXL,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40239472312400,Men's Soft Merino Tee - Natural White,XXXL,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40239476408400,Men's Soft Merino Long Sleeve Tee - Medium Grey,XS,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40239476441168,Men's Soft Merino Long Sleeve Tee - Medium Grey,S,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40239476473936,Men's Soft Merino Long Sleeve Tee - Medium Grey,M,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40239476506704,Men's Soft Merino Long Sleeve Tee - Medium Grey,L,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40239476539472,Men's Soft Merino Long Sleeve Tee - Medium Grey,XL,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40239476572240,Men's Soft Merino Long Sleeve Tee - Medium Grey,XXL,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40239476605008,Men's Soft Merino Long Sleeve Tee - Medium Grey,XXXL,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40239476637776,Men's Soft Merino Long Sleeve Tee - Natural White,XS,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40239476670544,Men's Soft Merino Long Sleeve Tee - Natural White,S,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40239476703312,Men's Soft Merino Long Sleeve Tee - Natural White,M,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40239476736080,Men's Soft Merino Long Sleeve Tee - Natural White,L,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40239476768848,Men's Soft Merino Long Sleeve Tee - Natural White,XL,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40239476801616,Men's Soft Merino Long Sleeve Tee - Natural White,XXL,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40239476834384,Men's Soft Merino Long Sleeve Tee - Natural White,XXXL,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40286658330704,Women's Tree Pipers - Natural White/True Navy (Blizzard Sole),5,True,removed_item,84.0,
+2026-12-19,Allbirds,BIRD,40286658363472,Women's Tree Pipers - Natural White/True Navy (Blizzard Sole),6,True,removed_item,84.0,
+2026-12-19,Allbirds,BIRD,40286658396240,Women's Tree Pipers - Natural White/True Navy (Blizzard Sole),7,True,removed_item,84.0,
+2026-12-19,Allbirds,BIRD,40286658429008,Women's Tree Pipers - Natural White/True Navy (Blizzard Sole),8,True,removed_item,84.0,
+2026-12-19,Allbirds,BIRD,40286658461776,Women's Tree Pipers - Natural White/True Navy (Blizzard Sole),9,True,removed_item,84.0,
+2026-12-19,Allbirds,BIRD,40286658494544,Women's Tree Pipers - Natural White/True Navy (Blizzard Sole),10,True,removed_item,84.0,
+2026-12-19,Allbirds,BIRD,40286658527312,Women's Tree Pipers - Natural White/True Navy (Blizzard Sole),11,True,removed_item,84.0,
+2026-12-19,Allbirds,BIRD,40722642862160,Men's Soft Merino Long Sleeve Tee - True Black - New Edition,XS,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40722642894928,Men's Soft Merino Long Sleeve Tee - True Black - New Edition,S,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40722642927696,Men's Soft Merino Long Sleeve Tee - True Black - New Edition,M,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40722642960464,Men's Soft Merino Long Sleeve Tee - True Black - New Edition,L,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40722642993232,Men's Soft Merino Long Sleeve Tee - True Black - New Edition,XL,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40722643026000,Men's Soft Merino Long Sleeve Tee - True Black - New Edition,XXL,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40722643058768,Men's Soft Merino Long Sleeve Tee - True Black - New Edition,XXXL,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40722697617488,Men's Soft Merino Tee - True Black,XS,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40722697650256,Men's Soft Merino Tee - True Black,S,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40722697683024,Men's Soft Merino Tee - True Black,M,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40722697715792,Men's Soft Merino Tee - True Black,L,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40722697748560,Men's Soft Merino Tee - True Black,XL,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40722697781328,Men's Soft Merino Tee - True Black,XXL,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40722697814096,Men's Soft Merino Tee - True Black,XXXL,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40723166625872,Women's Soft Merino Tee - True Black,XS,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40723166658640,Women's Soft Merino Tee - True Black,S,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40723166691408,Women's Soft Merino Tee - True Black,M,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40723166724176,Women's Soft Merino Tee - True Black,L,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40723166756944,Women's Soft Merino Tee - True Black,XL,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40723166789712,Women's Soft Merino Tee - True Black,XXL,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40723166822480,Women's Soft Merino Tee - True Black,XXXL,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,40723174129744,Women's Soft Merino Long Sleeve Tee - True Black,XS,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40723174162512,Women's Soft Merino Long Sleeve Tee - True Black,S,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40723174195280,Women's Soft Merino Long Sleeve Tee - True Black,M,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40723174228048,Women's Soft Merino Long Sleeve Tee - True Black,L,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40723174260816,Women's Soft Merino Long Sleeve Tee - True Black,XL,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40723174293584,Women's Soft Merino Long Sleeve Tee - True Black,XXL,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40723174326352,Women's Soft Merino Long Sleeve Tee - True Black,XXXL,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,40941137035344,Recycled Shoe Bag - True Black,One Size,True,new_item,,20.0
+2026-12-19,Allbirds,BIRD,40941939556432,Unisex Organic Cotton Graphic Tee - Natural White/Stony Beige - CA,XS,True,new_item,,35.0
+2026-12-19,Allbirds,BIRD,40941939589200,Unisex Organic Cotton Graphic Tee - Natural White/Stony Beige - CA,S,True,new_item,,35.0
+2026-12-19,Allbirds,BIRD,40941939621968,Unisex Organic Cotton Graphic Tee - Natural White/Stony Beige - CA,M,True,new_item,,35.0
+2026-12-19,Allbirds,BIRD,40941939654736,Unisex Organic Cotton Graphic Tee - Natural White/Stony Beige - CA,L,True,new_item,,35.0
+2026-12-19,Allbirds,BIRD,40941939687504,Unisex Organic Cotton Graphic Tee - Natural White/Stony Beige - CA,XL,True,new_item,,35.0
+2026-12-19,Allbirds,BIRD,40942591574096,Unisex Organic Cotton Graphic Tee - Medium Grey/Light Grey - Shoes,XS,True,new_item,,35.0
+2026-12-19,Allbirds,BIRD,40942591606864,Unisex Organic Cotton Graphic Tee - Medium Grey/Light Grey - Shoes,S,True,new_item,,35.0
+2026-12-19,Allbirds,BIRD,40942591639632,Unisex Organic Cotton Graphic Tee - Medium Grey/Light Grey - Shoes,M,True,new_item,,35.0
+2026-12-19,Allbirds,BIRD,40942591672400,Unisex Organic Cotton Graphic Tee - Medium Grey/Light Grey - Shoes,L,True,new_item,,35.0
+2026-12-19,Allbirds,BIRD,40942591705168,Unisex Organic Cotton Graphic Tee - Medium Grey/Light Grey - Shoes,XL,True,new_item,,35.0
+2026-12-19,Allbirds,BIRD,40942594031696,Unisex Organic Cotton Graphic Tee - Natural White/Rugged Green - NZ,XS,True,new_item,,35.0
+2026-12-19,Allbirds,BIRD,40942594064464,Unisex Organic Cotton Graphic Tee - Natural White/Rugged Green - NZ,S,True,new_item,,35.0
+2026-12-19,Allbirds,BIRD,40942594097232,Unisex Organic Cotton Graphic Tee - Natural White/Rugged Green - NZ,M,True,new_item,,35.0
+2026-12-19,Allbirds,BIRD,40942594130000,Unisex Organic Cotton Graphic Tee - Natural White/Rugged Green - NZ,L,True,new_item,,35.0
+2026-12-19,Allbirds,BIRD,40942594162768,Unisex Organic Cotton Graphic Tee - Natural White/Rugged Green - NZ,XL,True,new_item,,35.0
+2026-12-19,Allbirds,BIRD,41019289206864,Unisex Merino Blend Hoodie - Natural Grey Heather,S,True,new_item,,98.0
+2026-12-19,Allbirds,BIRD,41019289239632,Unisex Merino Blend Hoodie - Natural Grey Heather,M,True,new_item,,98.0
+2026-12-19,Allbirds,BIRD,41019289272400,Unisex Merino Blend Hoodie - Natural Grey Heather,L,True,new_item,,98.0
+2026-12-19,Allbirds,BIRD,41019289305168,Unisex Merino Blend Hoodie - Natural Grey Heather,XL,True,new_item,,98.0
+2026-12-19,Allbirds,BIRD,41019289337936,Unisex Merino Blend Hoodie - Natural Grey Heather,XXL,True,new_item,,98.0
+2026-12-19,Allbirds,BIRD,41019290517584,Women's Merino Blend Sweatshirt - True Black,XS,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41019290550352,Women's Merino Blend Sweatshirt - True Black,S,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41019290583120,Women's Merino Blend Sweatshirt - True Black,M,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41019290615888,Women's Merino Blend Sweatshirt - True Black,L,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41019290648656,Women's Merino Blend Sweatshirt - True Black,XL,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41019291238480,Women's Merino Blend Sweatpant - True Black,XS,True,new_item,,95.0
+2026-12-19,Allbirds,BIRD,41019291271248,Women's Merino Blend Sweatpant - True Black,S,True,new_item,,95.0
+2026-12-19,Allbirds,BIRD,41019291304016,Women's Merino Blend Sweatpant - True Black,M,True,new_item,,95.0
+2026-12-19,Allbirds,BIRD,41019291336784,Women's Merino Blend Sweatpant - True Black,L,True,new_item,,95.0
+2026-12-19,Allbirds,BIRD,41019291369552,Women's Merino Blend Sweatpant - True Black,XL,True,new_item,,95.0
+2026-12-19,Allbirds,BIRD,41019291926608,Men's Merino Blend Sweatshirt - Natural Grey Heather,S,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41019291959376,Men's Merino Blend Sweatshirt - Natural Grey Heather,M,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41019291992144,Men's Merino Blend Sweatshirt - Natural Grey Heather,L,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41019292024912,Men's Merino Blend Sweatshirt - Natural Grey Heather,XL,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41019292057680,Men's Merino Blend Sweatshirt - Natural Grey Heather,XXL,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41019296383056,Women's Merino Blend Sweatpant - Natural Grey Heather,XS,True,new_item,,95.0
+2026-12-19,Allbirds,BIRD,41019296415824,Women's Merino Blend Sweatpant - Natural Grey Heather,S,True,new_item,,95.0
+2026-12-19,Allbirds,BIRD,41019296448592,Women's Merino Blend Sweatpant - Natural Grey Heather,M,True,new_item,,95.0
+2026-12-19,Allbirds,BIRD,41019296481360,Women's Merino Blend Sweatpant - Natural Grey Heather,L,True,new_item,,95.0
+2026-12-19,Allbirds,BIRD,41019296514128,Women's Merino Blend Sweatpant - Natural Grey Heather,XL,True,new_item,,95.0
+2026-12-19,Allbirds,BIRD,41019299102800,Men's Merino Blend Sweatpant - Natural Grey Heather,S,True,new_item,,95.0
+2026-12-19,Allbirds,BIRD,41019299135568,Men's Merino Blend Sweatpant - Natural Grey Heather,M,True,new_item,,95.0
+2026-12-19,Allbirds,BIRD,41019299168336,Men's Merino Blend Sweatpant - Natural Grey Heather,L,True,new_item,,95.0
+2026-12-19,Allbirds,BIRD,41019299201104,Men's Merino Blend Sweatpant - Natural Grey Heather,XL,True,new_item,,95.0
+2026-12-19,Allbirds,BIRD,41019299233872,Men's Merino Blend Sweatpant - Natural Grey Heather,XXL,True,new_item,,95.0
+2026-12-19,Allbirds,BIRD,41019301920848,Unisex Merino Blend Hoodie - Deep Navy,S,True,new_item,,98.0
+2026-12-19,Allbirds,BIRD,41019301953616,Unisex Merino Blend Hoodie - Deep Navy,M,True,new_item,,98.0
+2026-12-19,Allbirds,BIRD,41019301986384,Unisex Merino Blend Hoodie - Deep Navy,L,True,new_item,,98.0
+2026-12-19,Allbirds,BIRD,41019302019152,Unisex Merino Blend Hoodie - Deep Navy,XL,True,new_item,,98.0
+2026-12-19,Allbirds,BIRD,41019302051920,Unisex Merino Blend Hoodie - Deep Navy,XXL,True,new_item,,98.0
+2026-12-19,Allbirds,BIRD,41019302903888,Women's Merino Blend Sweatshirt - Natural Grey Heather,XS,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41019302936656,Women's Merino Blend Sweatshirt - Natural Grey Heather,S,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41019302969424,Women's Merino Blend Sweatshirt - Natural Grey Heather,M,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41019303002192,Women's Merino Blend Sweatshirt - Natural Grey Heather,L,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41019303034960,Women's Merino Blend Sweatshirt - Natural Grey Heather,XL,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41019304771664,Women's Merino Blend Sweatshirt - Deep Navy,XS,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41019304804432,Women's Merino Blend Sweatshirt - Deep Navy,S,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41019304837200,Women's Merino Blend Sweatshirt - Deep Navy,M,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41019304869968,Women's Merino Blend Sweatshirt - Deep Navy,L,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41019304902736,Women's Merino Blend Sweatshirt - Deep Navy,XL,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41044402896976,Men's Merino Blend Sweatpant - True Black,S,True,new_item,,95.0
+2026-12-19,Allbirds,BIRD,41044402929744,Men's Merino Blend Sweatpant - True Black,M,True,new_item,,95.0
+2026-12-19,Allbirds,BIRD,41044402962512,Men's Merino Blend Sweatpant - True Black,L,True,new_item,,95.0
+2026-12-19,Allbirds,BIRD,41044402995280,Men's Merino Blend Sweatpant - True Black,XL,True,new_item,,95.0
+2026-12-19,Allbirds,BIRD,41044403028048,Men's Merino Blend Sweatpant - True Black,XXL,True,new_item,,95.0
+2026-12-19,Allbirds,BIRD,41044510310480,Men's Merino Blend Sweatshirt - True Black,S,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41044510343248,Men's Merino Blend Sweatshirt - True Black,M,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41044510376016,Men's Merino Blend Sweatshirt - True Black,L,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41044510408784,Men's Merino Blend Sweatshirt - True Black,XL,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41044510441552,Men's Merino Blend Sweatshirt - True Black,XXL,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41044515881040,Unisex Merino Blend Hoodie - True Black,S,True,new_item,,98.0
+2026-12-19,Allbirds,BIRD,41044515913808,Unisex Merino Blend Hoodie - True Black,M,True,new_item,,98.0
+2026-12-19,Allbirds,BIRD,41044515946576,Unisex Merino Blend Hoodie - True Black,L,True,new_item,,98.0
+2026-12-19,Allbirds,BIRD,41044515979344,Unisex Merino Blend Hoodie - True Black,XL,True,new_item,,98.0
+2026-12-19,Allbirds,BIRD,41044516012112,Unisex Merino Blend Hoodie - True Black,XXL,True,new_item,,98.0
+2026-12-19,Allbirds,BIRD,41243612348496,Women's Wool Cruiser Slip On - Medium Grey (Blizzard Sole),7.5,True,restock,,
+2026-12-19,Allbirds,BIRD,41243687125072,Men's Soft Merino Long Sleeve Tee - Deep Navy,XS,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,41243687157840,Men's Soft Merino Long Sleeve Tee - Deep Navy,S,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,41243687190608,Men's Soft Merino Long Sleeve Tee - Deep Navy,M,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,41243687223376,Men's Soft Merino Long Sleeve Tee - Deep Navy,L,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,41243687256144,Men's Soft Merino Long Sleeve Tee - Deep Navy,XL,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,41243687288912,Men's Soft Merino Long Sleeve Tee - Deep Navy,XXL,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,41243687321680,Men's Soft Merino Long Sleeve Tee - Deep Navy,XXXL,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,41243744567376,Men's Soft Merino Long Sleeve Tee - Thunder Green,XS,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,41243744600144,Men's Soft Merino Long Sleeve Tee - Thunder Green,S,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,41243744632912,Men's Soft Merino Long Sleeve Tee - Thunder Green,M,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,41243744665680,Men's Soft Merino Long Sleeve Tee - Thunder Green,L,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,41243744698448,Men's Soft Merino Long Sleeve Tee - Thunder Green,XL,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,41243744731216,Men's Soft Merino Long Sleeve Tee - Thunder Green,XXL,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,41243744763984,Men's Soft Merino Long Sleeve Tee - Thunder Green,XXXL,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,41243755577424,Women's Soft Merino Long Sleeve Tee - Sienna Blush,XS,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,41243755610192,Women's Soft Merino Long Sleeve Tee - Sienna Blush,S,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,41243755642960,Women's Soft Merino Long Sleeve Tee - Sienna Blush,M,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,41243755675728,Women's Soft Merino Long Sleeve Tee - Sienna Blush,L,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,41243755708496,Women's Soft Merino Long Sleeve Tee - Sienna Blush,XL,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,41243755741264,Women's Soft Merino Long Sleeve Tee - Sienna Blush,XXL,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,41243755774032,Women's Soft Merino Long Sleeve Tee - Sienna Blush,XXXL,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,41243784675408,Men's Soft Merino Tee - Deep Navy,XS,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,41243784708176,Men's Soft Merino Tee - Deep Navy,S,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,41243784740944,Men's Soft Merino Tee - Deep Navy,M,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,41243784773712,Men's Soft Merino Tee - Deep Navy,L,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,41243784806480,Men's Soft Merino Tee - Deep Navy,XL,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,41243784839248,Men's Soft Merino Tee - Deep Navy,XXL,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,41243784872016,Men's Soft Merino Tee - Deep Navy,XXXL,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,41243785986128,Women's Soft Merino Tee - Deep Navy,XS,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,41243786018896,Women's Soft Merino Tee - Deep Navy,S,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,41243786051664,Women's Soft Merino Tee - Deep Navy,M,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,41243786084432,Women's Soft Merino Tee - Deep Navy,L,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,41243786117200,Women's Soft Merino Tee - Deep Navy,XL,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,41243786149968,Women's Soft Merino Tee - Deep Navy,XXL,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,41243786182736,Women's Soft Merino Tee - Deep Navy,XXXL,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,41243833892944,Women's Soft Merino Long Sleeve Tee - Deep Navy,XS,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,41243833925712,Women's Soft Merino Long Sleeve Tee - Deep Navy,S,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,41243833958480,Women's Soft Merino Long Sleeve Tee - Deep Navy,M,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,41243833991248,Women's Soft Merino Long Sleeve Tee - Deep Navy,L,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,41243834024016,Women's Soft Merino Long Sleeve Tee - Deep Navy,XL,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,41243834056784,Women's Soft Merino Long Sleeve Tee - Deep Navy,XXL,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,41243834089552,Women's Soft Merino Long Sleeve Tee - Deep Navy,XXXL,True,new_item,,50.0
+2026-12-19,Allbirds,BIRD,41243871510608,Women's Merino Blend Sweatshirt - Natural White,XS,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41243871543376,Women's Merino Blend Sweatshirt - Natural White,S,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41243871576144,Women's Merino Blend Sweatshirt - Natural White,M,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41243871608912,Women's Merino Blend Sweatshirt - Natural White,L,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41243871641680,Women's Merino Blend Sweatshirt - Natural White,XL,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41243871674448,Women's Merino Blend Sweatshirt - Natural White,XXL,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41268090306640,Allbirds Wool Slipper - Light Tan,W4.5/M3,True,removed_item,30.0,
+2026-12-19,Allbirds,BIRD,41268090339408,Allbirds Wool Slipper - Light Tan,W5.5/M4,True,removed_item,30.0,
+2026-12-19,Allbirds,BIRD,41268090372176,Allbirds Wool Slipper - Light Tan,W6.5/M5,True,removed_item,30.0,
+2026-12-19,Allbirds,BIRD,41268090404944,Allbirds Wool Slipper - Light Tan,W7.5/M6,True,removed_item,30.0,
+2026-12-19,Allbirds,BIRD,41268090437712,Allbirds Wool Slipper - Light Tan,W8.5/M7,True,removed_item,30.0,
+2026-12-19,Allbirds,BIRD,41268090470480,Allbirds Wool Slipper - Light Tan,W9.5/M8,True,removed_item,30.0,
+2026-12-19,Allbirds,BIRD,41268090503248,Allbirds Wool Slipper - Light Tan,W10.5/M9,True,removed_item,30.0,
+2026-12-19,Allbirds,BIRD,41268090536016,Allbirds Wool Slipper - Light Tan,W11.5/M10,True,removed_item,30.0,
+2026-12-19,Allbirds,BIRD,41268090568784,Allbirds Wool Slipper - Light Tan,W12.5/M11,True,removed_item,30.0,
+2026-12-19,Allbirds,BIRD,41268090601552,Allbirds Wool Slipper - Light Tan,W13.5/M12,True,removed_item,30.0,
+2026-12-19,Allbirds,BIRD,41268090634320,Allbirds Wool Slipper - Light Tan,W14.5/M13,True,removed_item,30.0,
+2026-12-19,Allbirds,BIRD,41268090667088,Allbirds Wool Slipper - Light Tan,W15.5/M14,True,removed_item,30.0,
+2026-12-19,Allbirds,BIRD,41271031431248,Men's Merino Blend Sweatshirt - Mushroom,XS,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41271031464016,Men's Merino Blend Sweatshirt - Mushroom,S,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41271031496784,Men's Merino Blend Sweatshirt - Mushroom,M,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41271031529552,Men's Merino Blend Sweatshirt - Mushroom,L,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41271031562320,Men's Merino Blend Sweatshirt - Mushroom,XL,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41271031595088,Men's Merino Blend Sweatshirt - Mushroom,XXL,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41271032250448,Men's Merino Blend Sweatshirt - Rugged Beige,S,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41271032283216,Men's Merino Blend Sweatshirt - Rugged Beige,M,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41271032315984,Men's Merino Blend Sweatshirt - Rugged Beige,L,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41271032348752,Men's Merino Blend Sweatshirt - Rugged Beige,XL,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41271032381520,Men's Merino Blend Sweatshirt - Rugged Beige,XXL,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41271036837968,Women's Soft Merino Tee - Spice,XS,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,41271036870736,Women's Soft Merino Tee - Spice,S,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,41271036903504,Women's Soft Merino Tee - Spice,M,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,41271036936272,Women's Soft Merino Tee - Spice,L,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,41271036969040,Women's Soft Merino Tee - Spice,XL,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,41271037001808,Women's Soft Merino Tee - Spice,XXL,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,41271037034576,Women's Soft Merino Tee - Spice,XXXL,True,new_item,,45.0
+2026-12-19,Allbirds,BIRD,41271037821008,Unisex Merino Blend Hoodie - Burnt Olive,XS,True,new_item,,98.0
+2026-12-19,Allbirds,BIRD,41271037853776,Unisex Merino Blend Hoodie - Burnt Olive,S,True,new_item,,98.0
+2026-12-19,Allbirds,BIRD,41271037886544,Unisex Merino Blend Hoodie - Burnt Olive,M,True,new_item,,98.0
+2026-12-19,Allbirds,BIRD,41271037919312,Unisex Merino Blend Hoodie - Burnt Olive,L,True,new_item,,98.0
+2026-12-19,Allbirds,BIRD,41271037952080,Unisex Merino Blend Hoodie - Burnt Olive,XL,True,new_item,,98.0
+2026-12-19,Allbirds,BIRD,41271037984848,Unisex Merino Blend Hoodie - Burnt Olive,XXL,True,new_item,,98.0
+2026-12-19,Allbirds,BIRD,41271078682704,Women's Merino Blend Sweatshirt - Mushroom,XS,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41271078715472,Women's Merino Blend Sweatshirt - Mushroom,S,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41271078748240,Women's Merino Blend Sweatshirt - Mushroom,M,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41271078781008,Women's Merino Blend Sweatshirt - Mushroom,L,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41271078813776,Women's Merino Blend Sweatshirt - Mushroom,XL,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41271078846544,Women's Merino Blend Sweatshirt - Mushroom,XXL,True,new_item,,90.0
+2026-12-19,Allbirds,BIRD,41271176757328,Men's Dasher NZ - Anthracite (Dark Anthracite Sole),8,True,removed_item,112.0,
+2026-12-19,Allbirds,BIRD,41271176790096,Men's Dasher NZ - Anthracite (Dark Anthracite Sole),8.5,True,removed_item,112.0,
+2026-12-19,Allbirds,BIRD,41271176822864,Men's Dasher NZ - Anthracite (Dark Anthracite Sole),9,True,removed_item,112.0,
+2026-12-19,Allbirds,BIRD,41271176855632,Men's Dasher NZ - Anthracite (Dark Anthracite Sole),9.5,True,removed_item,112.0,
+2026-12-19,Allbirds,BIRD,41271176888400,Men's Dasher NZ - Anthracite (Dark Anthracite Sole),10,True,removed_item,112.0,
+2026-12-19,Allbirds,BIRD,41271176921168,Men's Dasher NZ - Anthracite (Dark Anthracite Sole),10.5,True,removed_item,112.0,
+2026-12-19,Allbirds,BIRD,41271176953936,Men's Dasher NZ - Anthracite (Dark Anthracite Sole),11,True,removed_item,112.0,
+2026-12-19,Allbirds,BIRD,41271176986704,Men's Dasher NZ - Anthracite (Dark Anthracite Sole),11.5,True,removed_item,112.0,
+2026-12-19,Allbirds,BIRD,41271177019472,Men's Dasher NZ - Anthracite (Dark Anthracite Sole),12,True,removed_item,112.0,
+2026-12-19,Allbirds,BIRD,41271177052240,Men's Dasher NZ - Anthracite (Dark Anthracite Sole),12.5,True,removed_item,112.0,
+2026-12-19,Allbirds,BIRD,41271177085008,Men's Dasher NZ - Anthracite (Dark Anthracite Sole),13,True,removed_item,112.0,
+2026-12-19,Allbirds,BIRD,41271177150544,Men's Dasher NZ - Anthracite (Dark Anthracite Sole),14,True,removed_item,112.0,
+2026-12-19,Allbirds,BIRD,41271177183312,Men's Dasher NZ - Anthracite (Dark Anthracite Sole),15,True,removed_item,112.0,
+2026-12-19,Allbirds,BIRD,41271206674512,Women's Cruiser Canvas - Blizzard (Blizzard Sole),11,True,sold_out,,
+2026-12-19,Allbirds,BIRD,41271231283280,Men's Runner NZ Slip On - Light Grey (Light Grey Sole),10,True,sold_out,,
+2026-12-19,Allbirds,BIRD,41271280205904,Men's Cruiser Slip On - Natural Black (Blizzard Sole),8,True,removed_item,80.0,
+2026-12-19,Allbirds,BIRD,41271280238672,Men's Cruiser Slip On - Natural Black (Blizzard Sole),8.5,True,removed_item,80.0,
+2026-12-19,Allbirds,BIRD,41271280271440,Men's Cruiser Slip On - Natural Black (Blizzard Sole),9,True,removed_item,80.0,
+2026-12-19,Allbirds,BIRD,41271280304208,Men's Cruiser Slip On - Natural Black (Blizzard Sole),9.5,True,removed_item,80.0,
+2026-12-19,Allbirds,BIRD,41271280336976,Men's Cruiser Slip On - Natural Black (Blizzard Sole),10,True,removed_item,80.0,
+2026-12-19,Allbirds,BIRD,41271280369744,Men's Cruiser Slip On - Natural Black (Blizzard Sole),10.5,True,removed_item,80.0,
+2026-12-19,Allbirds,BIRD,41271280402512,Men's Cruiser Slip On - Natural Black (Blizzard Sole),11,True,removed_item,80.0,
+2026-12-19,Allbirds,BIRD,41271280435280,Men's Cruiser Slip On - Natural Black (Blizzard Sole),11.5,True,removed_item,80.0,
+2026-12-19,Allbirds,BIRD,41271280468048,Men's Cruiser Slip On - Natural Black (Blizzard Sole),12,True,removed_item,80.0,
+2026-12-19,Allbirds,BIRD,41271280500816,Men's Cruiser Slip On - Natural Black (Blizzard Sole),12.5,True,removed_item,80.0,
+2026-12-19,Allbirds,BIRD,41271280533584,Men's Cruiser Slip On - Natural Black (Blizzard Sole),13,True,removed_item,80.0,
+2026-12-19,Allbirds,BIRD,41271280566352,Men's Cruiser Slip On - Natural Black (Blizzard Sole),13.5,True,removed_item,80.0,
+2026-12-19,Allbirds,BIRD,41271280599120,Men's Cruiser Slip On - Natural Black (Blizzard Sole),14,True,removed_item,80.0,
+2026-12-19,Allbirds,BIRD,41271615357008,Unisex Merino Blend Hoodie - True Black,XS,True,new_item,,98.0
+2026-12-19,Allbirds,BIRD,41271617028176,Unisex Merino Blend Hoodie - Deep Navy,XS,True,new_item,,98.0
+2026-12-19,Allbirds,BIRD,41271623942224,Unisex Merino Blend Hoodie - Natural Grey Heather,XS,True,new_item,,98.0
+2026-12-19,Allbirds,BIRD,41301555937360,Women's Wool Cruiser - Light Grey (Natural White Sole),7,True,sold_out,,
+2026-12-19,Allbirds,BIRD,41315548233808,Women's Canvas Cruiser - Port (Natural White Sole),11,True,sold_out,,
+2026-12-19,Allbirds,BIRD,41315630579792,Men's Wool Cruiser Slip On - Shadow Blue (Natural White Sole),11,True,sold_out,,
+2026-12-19,Allbirds,BIRD,41325624033360,Men's Wool Cruiser Waterproof - Dark Grey (Light Grey Sole),8,True,removed_item,112.0,
+2026-12-19,Allbirds,BIRD,41325624066128,Men's Wool Cruiser Waterproof - Dark Grey (Light Grey Sole),8.5,True,removed_item,112.0,
+2026-12-19,Allbirds,BIRD,41325624098896,Men's Wool Cruiser Waterproof - Dark Grey (Light Grey Sole),9,True,removed_item,112.0,
+2026-12-19,Allbirds,BIRD,41325624131664,Men's Wool Cruiser Waterproof - Dark Grey (Light Grey Sole),9.5,True,removed_item,112.0,
+2026-12-19,Allbirds,BIRD,41325624164432,Men's Wool Cruiser Waterproof - Dark Grey (Light Grey Sole),10,True,removed_item,112.0,
+2026-12-19,Allbirds,BIRD,41325624197200,Men's Wool Cruiser Waterproof - Dark Grey (Light Grey Sole),10.5,True,removed_item,112.0,
+2026-12-19,Allbirds,BIRD,41325624229968,Men's Wool Cruiser Waterproof - Dark Grey (Light Grey Sole),11,True,removed_item,112.0,
+2026-12-19,Allbirds,BIRD,41325624262736,Men's Wool Cruiser Waterproof - Dark Grey (Light Grey Sole),11.5,True,removed_item,112.0,
+2026-12-19,Allbirds,BIRD,41325624295504,Men's Wool Cruiser Waterproof - Dark Grey (Light Grey Sole),12,True,removed_item,112.0,
+2026-12-19,Allbirds,BIRD,41325624328272,Men's Wool Cruiser Waterproof - Dark Grey (Light Grey Sole),12.5,True,removed_item,112.0,
+2026-12-19,Allbirds,BIRD,41325624361040,Men's Wool Cruiser Waterproof - Dark Grey (Light Grey Sole),13,True,removed_item,112.0,
+2026-12-19,Allbirds,BIRD,41325624393808,Men's Wool Cruiser Waterproof - Dark Grey (Light Grey Sole),13.5,True,removed_item,112.0,
+2026-12-19,Allbirds,BIRD,41325624426576,Men's Wool Cruiser Waterproof - Dark Grey (Light Grey Sole),14,True,removed_item,112.0,
+2026-12-19,Allbirds,BIRD,41366765109328,Men's Featherbed Insole - Runner - Medium Grey,8,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41366765142096,Men's Featherbed Insole - Runner - Medium Grey,9,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41366765174864,Men's Featherbed Insole - Runner - Medium Grey,10,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41366765207632,Men's Featherbed Insole - Runner - Medium Grey,11,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41366765240400,Men's Featherbed Insole - Runner - Medium Grey,12,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41366765273168,Men's Featherbed Insole - Runner - Medium Grey,13,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41366765305936,Men's Featherbed Insole - Runner - Medium Grey,14,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41376577618000,Women's Featherbed Insole - Runner - Medium Grey,5,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41376577650768,Women's Featherbed Insole - Runner - Medium Grey,6,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41376577683536,Women's Featherbed Insole - Runner - Medium Grey,7,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41376577716304,Women's Featherbed Insole - Runner - Medium Grey,8,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41376577749072,Women's Featherbed Insole - Runner - Medium Grey,9,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41376577781840,Women's Featherbed Insole - Runner - Medium Grey,10,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41376577814608,Women's Featherbed Insole - Runner - Medium Grey,11,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41376589054032,Women's Featherbed Insole - Cruiser - Medium Grey,5,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41376589086800,Women's Featherbed Insole - Cruiser - Medium Grey,5.5,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41376589119568,Women's Featherbed Insole - Cruiser - Medium Grey,6,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41376589152336,Women's Featherbed Insole - Cruiser - Medium Grey,6.5,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41376589185104,Women's Featherbed Insole - Cruiser - Medium Grey,7,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41376589217872,Women's Featherbed Insole - Cruiser - Medium Grey,7.5,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41376589250640,Women's Featherbed Insole - Cruiser - Medium Grey,8,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41376589283408,Women's Featherbed Insole - Cruiser - Medium Grey,8.5,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41376589316176,Women's Featherbed Insole - Cruiser - Medium Grey,9,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41376589348944,Women's Featherbed Insole - Cruiser - Medium Grey,9.5,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41376589381712,Women's Featherbed Insole - Cruiser - Medium Grey,10,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41376589414480,Women's Featherbed Insole - Cruiser - Medium Grey,10.5,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41376589447248,Women's Featherbed Insole - Cruiser - Medium Grey,11,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41401699827792,Allbirds Laces - Blizzard - Flat,51 in. (M7-M9.5) (W5-W11),False,new_item,,8.0
+2026-12-19,Allbirds,BIRD,41401699860560,Allbirds Laces - Blizzard - Flat,55 in. (M10-M15) (W12),False,new_item,,8.0
+2026-12-19,Allbirds,BIRD,41411368321104,Allbirds Laces - Blizzard - Round,43 in. (M7-M9.5) (W5-W11),False,new_item,,8.0
+2026-12-19,Allbirds,BIRD,41411368353872,Allbirds Laces - Blizzard - Round,47 in. (M10-M15) (W12),False,new_item,,8.0
+2026-12-19,Allbirds,BIRD,41884537978960,Women's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole),6.5,True,restock,,
+2026-12-19,Allbirds,BIRD,41979757527120,Women's Featherbed Insole - Dasher NZ - Medium Grey,5,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41979757559888,Women's Featherbed Insole - Dasher NZ - Medium Grey,5.5,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41979757592656,Women's Featherbed Insole - Dasher NZ - Medium Grey,6,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41979757625424,Women's Featherbed Insole - Dasher NZ - Medium Grey,6.5,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41979757658192,Women's Featherbed Insole - Dasher NZ - Medium Grey,7,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41979757690960,Women's Featherbed Insole - Dasher NZ - Medium Grey,7.5,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41979757723728,Women's Featherbed Insole - Dasher NZ - Medium Grey,8,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41979757756496,Women's Featherbed Insole - Dasher NZ - Medium Grey,8.5,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41979757789264,Women's Featherbed Insole - Dasher NZ - Medium Grey,9,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41979757822032,Women's Featherbed Insole - Dasher NZ - Medium Grey,9.5,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41979757854800,Women's Featherbed Insole - Dasher NZ - Medium Grey,10,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41979757887568,Women's Featherbed Insole - Dasher NZ - Medium Grey,10.5,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,41979757920336,Women's Featherbed Insole - Dasher NZ - Medium Grey,11,False,new_item,,20.0
+2026-12-19,Allbirds,BIRD,43382876242000,Men's Merino Blend Sweatpant - True Black,XS,True,new_item,,95.0
+2026-12-19,Allbirds,BIRD,43382915170384,Men's Merino Blend Sweatshirt - True Black,XS,True,new_item,,90.0
+2026-12-19,Vuori,private,https://vuoriclothing.com/products/aim-pant-khaki#V431KHK030,Aim Pant - Khaki - 30,,True,restock,,
+2026-12-19,Vuori,private,https://vuoriclothing.com/products/aim-pant-moonlight#V431MNL030,Aim Pant - Moonlight - 30,,True,restock,,
+2026-12-19,Vuori,private,https://vuoriclothing.com/products/aim-short-8-bay-blue-linen-texture#V3130YLT033,"Aim Short 8"" - Bay Blue Linen Texture - 33",,True,sold_out,,
+2026-12-19,Vuori,private,https://vuoriclothing.com/products/aim-short-8-oregano-linen-texture#V3130ORX036,"Aim Short 8"" - Oregano Linen Texture - 36",,True,sold_out,,
+2026-12-19,Vuori,private,https://vuoriclothing.com/products/aim-short-khaki#V368KHK030,Aim Short - Khaki - 30,,True,restock,,
+2026-12-19,Vuori,private,https://vuoriclothing.com/products/aim-short-navy#V368NVY036,Aim Short - Navy - 36,,True,restock,,
+2026-12-19,Vuori,private,https://vuoriclothing.com/products/aim-short-sky-grey#V368SDG034,Aim Short - Sky Grey - 34,,True,restock,,
+2026-12-19,Skims,private,https://skims.com/products/airy-cashmere-v-neck-pullover-dark-heather-grey#TP-LSL-12503W-DHG-XS,AIRY CASHMERE V-NECK PULLOVER | DARK HEATHER GREY | XS,,True,sold_out,,
+2026-12-19,Skims,private,https://skims.com/products/airy-cashmere-v-neck-pullover-toffee#TP-LSL-12503W-TFE-M,AIRY CASHMERE V-NECK PULLOVER | TOFFEE | M,,True,sold_out,,
+2026-12-19,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-currant-rugby-stripe#TP-LSL-12306W-CURR-2X,BOYFRIEND FLEECE OVERSIZED POLO | CURRANT RUGBY STRIPE | 2X,,True,sold_out,,
+2026-12-19,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-mini-boxer-set-snow-holiday-animal-print#ST-SET-12932W-SWHA-XS,BOYFRIEND LONG SLEEVE AND MINI BOXER SET | SNOW HOLIDAY ANIMAL PRINT | XS,,True,sold_out,,
+2026-12-19,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-mini-boxer-set-snow-holiday-animal-print#ST-SET-12932W-SWHA-XXS,BOYFRIEND LONG SLEEVE AND MINI BOXER SET | SNOW HOLIDAY ANIMAL PRINT | XXS,,True,sold_out,,
+2026-12-19,Rhode,ELF,47010531082478,peptide eye prep rhode logo,Default Title,True,restock,,
+2026-12-19,Naturium,ELF,40141062570039,Body Wash Pump,Default Title,True,restock,,
+2026-12-19,Naturium,ELF,42091216240695,The Multi-Peptide Advanced Body Wash,Default Title,True,restock,,
+2026-12-19,Kylie Cosmetics,COTY,43927621959922,Matte Lip Kit,hollyberry,True,restock,,
+2026-12-19,Kylie Cosmetics,COTY,44817832902898,Rose Quartz Roller,Default Title,False,restock,,
+2026-12-19,Kylie Cosmetics,COTY,47270369165554,Chrome Makeup Bag,Default Title,False,restock,,
+2026-12-19,Glossier,private,43781987598581,Deodorant Refill Stick,Orange Blossom Neroli,True,restock,,
+2026-12-19,Glossier,private,43884795166965,Limited Edition Embroidered Cream Hoodie,M,False,sold_out,,
+2026-12-19,Stanley,private,44559859679359,The Quencher® H2.0 Flowstate™ Tumbler | 40 OZ,Stone,True,restock,,
+2026-12-19,Stanley,private,44559895724159,The Quick Flip Go Bottle | 24 OZ,Black 2.0,True,sold_out,,
+2026-12-19,Stanley,private,44559900803199,The IceFlow® Bottle with Flip Straw Lid | 50 OZ,Black 2.0,True,sold_out,,
+2026-12-19,Stanley,private,44560027877503,The Wildfare Pro Fold & Go Utensil Set | 2-piece set,Pale Pebble,True,restock,,
+2026-12-19,Stanley,private,44560048390271,The Stanley Cross Bottle | 23 OZ,Cream,True,restock,,
+2026-12-19,Stanley,private,44560130375807,The Quencher® H2.O FlowState™ Tumbler | 20 OZ,Rose Quartz 2.0,True,sold_out,,
+2026-12-19,Stanley,private,44560158031999,The IceFlow® Flip Straw Tumbler | 30 OZ,Ash,True,restock,,
+2026-12-19,Stanley,private,53972718813544,The Quencher® H2.0 Flowstate™ Tumbler | 30 OZ,Toast,True,restock,,
+2026-12-19,Stanley,private,53972719010152,The Quencher® H2.0 Flowstate™ Tumbler | 40 OZ,Twilight,True,restock,,
+2026-12-19,Stanley,private,53972769374568,The IceFlow® Flip Straw Tumbler | 14 OZ,Rose Quartz,True,sold_out,,
+2026-12-19,Stanley,private,53972772487528,The IceFlow® Flip Straw Tumbler | 40 OZ,Rose Quartz,True,restock,,
+2026-12-19,Stanley,private,53972878328168,IceFlow® Bottle with Fast Flow Lid | 36 OZ,Black 2.0,True,sold_out,,
+2026-12-19,Stanley,private,53973369880936,The Lifted Spirits Prismatic™ Craft Cocktail Set | 6 OZ & 12 OZ,Default Title,True,new_item,,50.0
+2026-12-19,Stanley,private,53973479096680,The Quencher® H2.0 Flowstate™ Tumbler | 30 OZ,Cream Moon,True,restock,,
+2026-12-19,Stanley,private,53973541355880,The Cheers & Cheer Quencher® ProTour Flip Straw Tumbler | 40 OZ,Holly Berry Gloss,True,new_item,,32.5
+2026-12-19,Stanley,private,53973541388648,The Cheers & Cheer Quencher® ProTour Flip Straw Tumbler | 40 OZ,Holiday Botanical,True,new_item,,50.0
+2026-12-19,Stanley,private,53973541421416,The Cheers & Cheer Quencher® ProTour Flip Straw Tumbler | 40 OZ,Birch Woodgrain,True,new_item,,25.0
+2026-12-19,Stanley,private,53973541454184,The Cheers & Cheer Quencher® ProTour Flip Straw Tumbler | 40 OZ,Redwood Woodgrain,True,new_item,,50.0
+2026-12-19,Stanley,private,53973541486952,The Cheers & Cheer Quencher® ProTour Flip Straw Tumbler | 40 OZ,Prosecco Shimmer,True,new_item,,32.5
+2026-12-19,Stanley,private,53973661745512,The Quencher® ProTour Flip Straw Tumbler | 30 OZ,Mocha Latte,True,restock,,
+2026-12-19,Stanley,private,53973661811048,The Quencher® ProTour Flip Straw Tumbler | 40 OZ,Mocha Latte,True,restock,,
+2026-12-19,Stanley,private,53973663318376,The Valentine’s Day Transit Surround Mug | 16 OZ,Pink Velvet Gloss,True,restock,,
+2026-12-19,Stanley,private,53973684322664,The IceFlow® Flip Straw Tumbler | 14 OZ,Dark Blossom,True,sold_out,,
+2026-12-19,Stanley,private,53973687959912,The IceFlow® Flip Straw Tumbler | 30 OZ,Soft Orchid,True,sold_out,,
+2026-12-19,Stanley,private,53973701820776,The Quencher® H2.0 Flowstate™ Tumbler | 30 OZ,Daffodil,True,restock,,
+2026-12-19,Stanley,private,53973781938536,The Stanley Pet Bowl | 3-cup | 24 OZ,Rose Quartz,True,markdown_start,30.0,22.5
+2026-12-19,Stanley,private,53973781971304,The Stanley Pet Bowl | 3-cup | 24 OZ,Cream,True,markdown_start,30.0,22.5
+2026-12-19,Stanley,private,53973782004072,The Stanley Pet Bowl | 3-cup | 24 OZ,Blue Sky,True,markdown_start,30.0,22.5
+2026-12-19,Stanley,private,53973782036840,The Stanley Pet Bowl | 3-cup | 24 OZ,Black 2.0,True,markdown_start,30.0,22.5
+2026-12-19,Stanley,private,53973782200680,The Stanley Pet Bowl | 6-cup | 48 OZ,Rose Quartz,True,markdown_start,40.0,30.0
+2026-12-19,Stanley,private,53973782233448,The Stanley Pet Bowl | 6-cup | 48 OZ,Cream,True,markdown_start,40.0,30.0
+2026-12-19,Stanley,private,53973782266216,The Stanley Pet Bowl | 6-cup | 48 OZ,Blue Sky,True,markdown_start,40.0,30.0
+2026-12-19,Stanley,private,53973782298984,The Stanley Pet Bowl | 6-cup | 48 OZ,Black 2.0,True,markdown_start,40.0,30.0
+2026-12-19,Stanley,private,53973911273832,The Quencher® H2.O FlowState™ Tumbler | 20 OZ,Pomelo,True,new_item,,14.0
+2026-12-19,Stanley,private,53973911535976,The Quencher® H2.O FlowState™ Tumbler | 20 OZ,Lilac,True,new_item,,14.0
+2026-12-19,Stanley,private,53973911568744,The Quencher® H2.O FlowState™ Tumbler | 20 OZ,Peony,True,new_item,,14.0
+2026-12-19,Stanley,private,53973917335912,The Quencher® H2.0 Flowstate™ Tumbler | 40 OZ,Cranberry,True,new_item,,45.0
+2026-12-19,Stanley,private,53973917466984,The Quencher® H2.0 Flowstate™ Tumbler | 40 OZ,Hot Coral,True,new_item,,18.0
+2026-12-19,Stanley,private,53973917499752,The Quencher® H2.0 Flowstate™ Tumbler | 40 OZ,Hydrangea,True,new_item,,18.0
+2026-12-19,Stanley,private,53973917532520,The Quencher® H2.0 Flowstate™ Tumbler | 40 OZ,Pomelo,True,new_item,,18.0
+2026-12-19,Stanley,private,53973918253416,The Quencher® H2.0 Flowstate™ Tumbler | 40 OZ,Lilac,True,new_item,,18.0
+2026-12-19,Stanley,private,53973919465832,The Quencher® H2.0 Flowstate™ Tumbler | 40 OZ,Azure Reverb,True,new_item,,18.0
+2026-12-19,Stanley,private,53973974352232,The Quencher® ProTour Flip Straw Tumbler | 20 OZ,Sunrise Spiral,True,restock,,
+2026-12-19,Stanley,private,53973995716968,The IceFlow® Flip Straw Tumbler | 30 OZ,Daffodil,True,sold_out,,
+2026-12-19,Stanley,private,53973995946344,The Quencher® ProTour Flip Straw Tumbler | 40 OZ,Chartreuse,True,restock,,
+2026-12-19,Stanley,private,53973997125992,The Quencher® ProTour Flip Straw Tumbler | 30 OZ,Orange Sherbet,True,restock,,
+2026-12-19,Stanley,private,53974000796008,The Quencher® ProTour Flip Straw Tumbler | 30 OZ,Cashmere,True,restock,,
+2026-12-19,Stanley,private,53974001025384,The IceFlow® Flip Straw Tumbler | 14 OZ,Soft Orchid,True,sold_out,,
+2026-12-19,Stanley,private,53974315565416,Classic Legendary Bottle | 1.1 QT,Hammertone Ash,True,sold_out,,
+2026-12-19,Stanley,private,53974317367656,Everyday Camp Cup | 12 OZ,Hammertone Green,True,restock,,
+2026-12-19,Stanley,private,53974318776680,The Easy Carry Outdoor Cooler + Strap | 24 QT,Black,True,restock,,
+2026-12-19,Stanley,private,53974344532328,The Quencher® H2.0 FlowState™ Tumbler  | 14 OZ,Peony,True,restock,,
+2026-12-19,Stanley,private,53974350987624,The Country Collection IceFlow® Tumbler | 30 OZ,Team Dark Green Red,True,sold_out,,
+2026-12-19,Stanley,private,53974383526248,The IceFlow® Bottle with Flip Straw Lid | 24 OZ,Cobalt Chartreuse,True,sold_out,,
+2026-12-19,Stanley,private,53974452109672,Classic Legendary Food Jar + Spork | 14 OZ,Blue Dream Stone,True,sold_out,,
+2026-12-19,Stanley,private,53974460760424,The IceFlow® Flip Straw Tumbler | 30 OZ,Atomic Gradient,True,restock,,
+2026-12-19,Stanley,private,53974460989800,The IceFlow® Flip Straw Tumbler | 20 OZ,Atomic Gradient,True,restock,,
+2026-12-19,Stanley,private,53974462300520,The Quencher® ProTour Flip Straw Tumbler | 40 OZ,Blue Dream Gradient,True,restock,,
+2026-12-19,Stanley,private,53974463349096,The Quencher® ProTour Flip Straw Tumbler | 30 OZ,Blue Dream Gradient,True,restock,,
+2026-12-19,Stanley,private,53974479765864,The Quencher® H2.0 Flowstate™ Tumbler | 30 OZ,Sorbet Wildflower,True,restock,,
+2026-12-19,Stanley,private,53974484910440,Classic Legendary Bottle | 2 QT,Dark Navy,True,restock,,
+2026-12-19,Stanley,private,53974485107048,The Quencher® H2.0 Flowstate™ Tumbler | 30 OZ,Champagne,True,restock,,
+2026-12-19,Stanley,private,53974504866152,The IceFlow® Flip Straw Tumbler | 20 OZ,Sorbet Daisies,True,sold_out,,
+2026-12-19,Stanley,private,53974510436712,The Quencher® ProTour Flip Straw Tumbler | 30 OZ,Peat Moss Plaid,True,restock,,
+2026-12-19,Stanley,private,53974592029032,The Quencher® H2.0 FlowState™ Tumbler  | 40 OZ,Champagne,True,restock,,
+2026-12-19,Stanley,private,53974593143144,The Stay-Hot Camp Mug | 24 OZ,Coffee,True,restock,,
+2026-12-19,Stanley,private,53974834413928,The IceFlow® Flip Straw Tumbler | 20 OZ,Twilight,True,sold_out,,
+2026-12-19,Stanley,private,53974837002600,The Quencher® H2.0 Fluted Tumbler | 30 OZ,Pale Gold Shine,True,restock,,
+2026-12-19,Stanley,private,53974837559656,The Quencher® H2.0 Flowstate™ Tumbler | 30 OZ,Peony,True,restock,,
+2026-12-19,Stanley,private,53974855549288,The Quencher® ProTour Flip Straw Tumbler | 30 OZ,Salt Papel Picado,True,restock,,
+2026-12-19,Stanley,private,53974869868904,Adventure Quencher® Travel Tumbler Straws | 40 OZ | 4-Pack,Red/Orange Straws,True,restock,,
+2026-12-19,Stanley,private,53974873473384,The Quencher® H2.0 Flowstate™ Tumbler | 40 OZ,Cherry Blossom,True,restock,,
+2026-12-19,Stanley,private,53974907355496,The Quencher® H2.0 Flowstate™ Tumbler | 40 OZ,Admiral Blue,True,sold_out,,
+2026-12-19,Stanley,private,53974907814248,The Quencher® H2.0 Flowstate™ Tumbler | 40 OZ,Ocean Spray Green,True,sold_out,,
+2026-12-19,Stanley,private,53974927737192,Stay-Hot Stacking Cups Gift Set | 10 OZ,Salt Bows/Rouge Bows,True,restock,,
+2026-12-19,Stanley,private,53974928327016,Classic Legendary Camp Mug | 12 OZ,Coffee,True,restock,,
+2026-12-19,Stanley,private,53974976102760,The Transit Flip Top Mug | 16 OZ,Dried Pine,True,sold_out,,
+2026-12-19,Stanley,private,53974976332136,The Transit Flip Top Mug | 16 OZ,Cypress,True,restock,,
+2026-12-19,Stanley,private,53974978167144,The Transit Flip Top Mug | 20 OZ,Cypress,True,restock,,
+2026-12-19,Stanley,private,53974993404264,The Transit Flip Top Mug | 20 OZ,Juniper,True,restock,,
+2026-12-19,Stanley,private,53975029612904,The Everyday Can Cooler Cup | 10 OZ,Starry Sparkle,True,new_item,,12.0
+2026-12-19,Stanley,private,53975057498472,The IceFlow® Bottle with Flip Straw Lid | 24 OZ,Desert Rose,True,new_item,,35.0
+2026-12-19,Stanley,private,53975057531240,The IceFlow® Bottle with Flip Straw Lid | 24 OZ,Honeycomb,True,new_item,,35.0
+2026-12-19,Stanley,private,53975057564008,The IceFlow® Bottle with Flip Straw Lid | 24 OZ,Mellow Melon,True,new_item,,35.0
+2026-12-19,Stanley,private,53975057596776,The IceFlow® Bottle with Flip Straw Lid | 24 OZ,Pale Tide,True,new_item,,35.0
+2026-12-19,Stanley,private,53975058022760,The Café-To-Go Travel Mug | 16 OZ,Tart Berry Love Bomb,True,new_item,,28.0
