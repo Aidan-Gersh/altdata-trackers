@@ -1,8 +1,8 @@
-# Corporate jet tracker: 2026-12-19
+# Corporate jet tracker: 2026-12-20
 
 Where company-owned jets flew, from free open flight data (adsb.lol). A company jet landing again and again near ANOTHER company's headquarters is a classic early sign of deal talks (M&A, partnerships, activist or financing meetings). Only company-registered planes; planes on the FAA privacy lists are skipped.
 
-Data through 2026-12-18 (12 days in this report, 12 days of history). 51 company planes from 20 companies made 1102 flights.
+Data through 2026-12-19 (13 days in this report, 13 days of history). 51 company planes from 20 companies made 1189 flights.
 
 ## Deal trips (a company's jet landed near another company's HQ)
 
@@ -54,7 +54,7 @@ No company jets owned by or visiting your watchlist names this period (many smal
 
 ## Flying much more than usual
 
-Needs 5+ weeks of history to compare (have 12 days).
+Needs 5+ weeks of history to compare (have 13 days).
 
 ## Trips abroad (last 7 days)
 
@@ -71,12 +71,12 @@ Landings near 4+ headquarters (New York, Chicago, Bay Area...): bankers, lawyers
 - Kimberly-Clark (KMB): 2 landings near Teterboro (48 HQs nearby)
 - Williams-Sonoma, Inc. (WSM): 2 landings near Miami (5 HQs nearby)
 - Jack Henry & Associates (JKHY): 2 landings near Bedford (20 HQs nearby)
+- Amazon (AMZN): 2 landings near New York (43 HQs nearby)
 - O'Reilly Automotive (ORLY): 1 landings near Houston (20 HQs nearby)
-- Micron Technology (MU): 1 landings near San Diego (7 HQs nearby)
 
 ## Fleet followed
 
-20 companies with a jet seen flying this period. Busiest: Quest Diagnostics (16 planes, 714 flights), Jack Henry & Associates (6 planes, 104 flights), Micron Technology (3 planes, 50 flights), Chevron Corporation (6 planes, 39 flights), Cummins (4 planes, 35 flights), ConocoPhillips (1 planes, 33 flights), Weyerhaeuser (1 planes, 22 flights), Quanta Services (1 planes, 16 flights), Huntington Bancshares (1 planes, 14 flights), Amazon (1 planes, 14 flights), Brown & Brown (2 planes, 12 flights), O'Reilly Automotive (1 planes, 8 flights)
+20 companies with a jet seen flying this period. Busiest: Quest Diagnostics (16 planes, 790 flights), Jack Henry & Associates (6 planes, 107 flights), Micron Technology (3 planes, 50 flights), Chevron Corporation (6 planes, 41 flights), Cummins (4 planes, 35 flights), ConocoPhillips (1 planes, 33 flights), Weyerhaeuser (1 planes, 22 flights), Amazon (1 planes, 16 flights), Quanta Services (1 planes, 16 flights), Huntington Bancshares (1 planes, 15 flights), Brown & Brown (2 planes, 12 flights), O'Reilly Automotive (1 planes, 8 flights)
 
 Full flight log: `data/jets/flights/`. Owner names matched to each ticker: `data/jets/owners_seen.csv` (spot a wrong match? add the word to skip_owner_words in jets.yaml).
 
@@ -84,6 +84,6 @@ Full flight log: `data/jets/flights/`. Owner names matched to each ticker: `data
 
 2 steps worked, 0 failed.
 - companies: 506 companies; HQ found for 481 (no US map spot, mostly based abroad: ACN, ALLE, AMCR, AON, APTV, ACGL, XYZ, CB, CRH, ETN, EG, GRMN)
-- archive 2026-12-18: 56,492 planes read (3.0 GB), 29,529 with an owner name, 25 company planes kept, 33 skipped for FAA privacy (LADD/PIA)
+- archive 2026-12-19: 59,277 planes read (3.6 GB), 33,567 with an owner name, 20 company planes kept, 22 skipped for FAA privacy (LADD/PIA)
 
 Sources: adsb.lol open flight archive (github.com/adsblol, ODbL 1.0); owner names from the FAA registry as carried in that archive; S&P 500 list + HQ cities (github.com/datasets); airports (OurAirports); SEC company names. Caveats: executives also fly charter and fractional jets (invisible here), many companies own jets through trusts, and a trip can be a customer, a board seat, a banker, or a vacation.
