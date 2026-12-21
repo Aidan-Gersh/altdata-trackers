@@ -110,3 +110,26 @@ FRED HTRUCKSSAAR,True,,2026-12-16
 FRED RAILFRTCARLOADSD11,True,,2026-12-16
 FRED ISRATIO,True,,2026-12-16
 Yahoo prices,True,23 tickers,2026-12-16
+FMCSA Motus authorities granted,True,1604 rows,2026-12-21
+FMCSA legacy revocation notices (to May 2026),True,1663 rows,2026-12-21
+FMCSA Motus involuntary suspension notices,True,1326 rows,2026-12-21
+FMCSA Motus authorities ended,True,751 rows,2026-12-21
+FMCSA Motus liability insurance cancellations,True,1097 rows,2026-12-21
+FMCSA new DOT registrations,True,1093 rows,2026-12-21
+FMCSA out-of-service orders,True,3157 rows,2026-12-21
+FMCSA roadside inspections,True,1093 rows,2026-12-21
+FMCSA crashes,True,1093 rows,2026-12-21
+FMCSA English-proficiency violations,True,1259 rows,2026-12-21
+FMCSA inspections of public carriers,True,15109 rows,2026-12-21
+FMCSA registered fleets,True,23 rows,2026-12-21
+FRED FRGSHPUSM649NCIS,False,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=FRGSHPUSM649NCIS&cosd=2022-12-21,2026-12-21
+FRED FRGEXPUSM649NCIS,False,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=FRGEXPUSM649NCIS&cosd=2022-12-21,2026-12-21
+FRED TRUCKD11,False,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=TRUCKD11&cosd=2022-12-21,2026-12-21
+FRED TSIFRGHT,False,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=TSIFRGHT&cosd=2022-12-21,2026-12-21
+FRED PCU484121484121,False,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCU484121484121&cosd=2022-12-21,2026-12-21
+FRED CES4348400001,False,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CES4348400001&cosd=2022-12-21,2026-12-21
+FRED GASDESW,False,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASDESW&cosd=2022-12-21,2026-12-21
+FRED HTRUCKSSAAR,False,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=HTRUCKSSAAR&cosd=2022-12-21,2026-12-21
+FRED RAILFRTCARLOADSD11,False,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=RAILFRTCARLOADSD11&cosd=2022-12-21,2026-12-21
+FRED ISRATIO,False,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=ISRATIO&cosd=2022-12-21,2026-12-21
+Yahoo prices,True,23 tickers,2026-12-21
