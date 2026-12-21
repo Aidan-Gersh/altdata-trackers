@@ -1,4 +1,4 @@
-# Supply chain map: PODD (INSULET CORP), 2026-12-15
+# Supply chain map: PODD (INSULET CORP), 2026-12-21
 
 Built from SEC filings. Concentration numbers come from the company's own XBRL tags (reliable). Named customers/suppliers/competitors are pulled from 10-K wording, so check the evidence sentence before using one. Tickers are matched from the SEC's list of listed companies.
 
@@ -73,7 +73,7 @@ Often a customer, supplier, distributor or rival describing the relationship fro
 | PDS Biotechnology Corp | PDSB | 1 | 10-K | 2026-03-30 |  | [link](https://www.sec.gov/Archives/edgar/data/1472091/000114036126012030/ef20060644_10k.htm) |
 | Glucotrack, Inc. | GCTK | 1 | 10-K | 2026-03-30 |  | [link](https://www.sec.gov/Archives/edgar/data/1506983/000149315226013656/form10-k.htm) |
 | Eikon Therapeutics, Inc. | EIKN | 1 | 10-K | 2026-03-30 |  | [link](https://www.sec.gov/Archives/edgar/data/1861123/000119312526130395/eikn_form_10-k_2025.htm) |
-| Dermata Therapeutics, Inc. | DRMA | 1 | 10-K | 2026-03-26 |  | [link](https://www.sec.gov/Archives/edgar/data/1853816/000149315226012992/form10-k.htm) |
+| Dermata Therapeutics, Inc. | DRMAQ | 1 | 10-K | 2026-03-26 |  | [link](https://www.sec.gov/Archives/edgar/data/1853816/000149315226012992/form10-k.htm) |
 | SMITH & NEPHEW PLC | SNN | 1 | 20-F | 2026-03-16 |  | [link](https://www.sec.gov/Archives/edgar/data/845982/000110465926028258/snn-20251231x20f.htm) |
 | Solventum Corp | SOLV | 1 | 10-K | 2026-02-27 |  | [link](https://www.sec.gov/Archives/edgar/data/1964738/000196473826000007/solv-20251231.htm) |
 | Atrium Therapeutics, Inc. | RNA | 1 | 8-K | 2026-02-26 | yes | [link](https://www.sec.gov/Archives/edgar/data/2093101/000119312526077105/d14901dex991.htm) |

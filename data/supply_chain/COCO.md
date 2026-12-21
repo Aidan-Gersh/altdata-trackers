@@ -1,4 +1,4 @@
-# Supply chain map: COCO (Vita Coco Company, Inc.), 2026-12-15
+# Supply chain map: COCO (Vita Coco Company, Inc.), 2026-12-21
 
 Built from SEC filings. Concentration numbers come from the company's own XBRL tags (reliable). Named customers/suppliers/competitors are pulled from 10-K wording, so check the evidence sentence before using one. Tickers are matched from the SEC's list of listed companies.
 
