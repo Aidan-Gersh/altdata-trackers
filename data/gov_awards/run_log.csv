@@ -1,0 +1,8 @@
+run_date,step,ok,note
+2026-12-21,Pentagon list (https://www.war.gov),False,HTTP 403
+2026-12-21,Pentagon list (https://www.defense.gov),False,HTTP 403
+2026-12-21,Pentagon awards parsed,False,nothing parsed
+2026-12-21,USAspending new awards,True,13 new awards of $25m+ since 2026-12-07
+2026-12-21,USAspending 12-month trend,True,"1000 contractors, 2025-09-22 to 2026-09-22 vs 2024-09-22 to 2025-09-21"
+2026-12-21,SEC ticker list,True,"6,009 listed companies"
+2026-12-21,Yahoo company size,True,revenue found for 49 of 49
