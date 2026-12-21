@@ -2,3 +2,6 @@ run_date,ticker,url,chars,text_hash,prices,count: price,count: per pod,count: pe
 2026-12-15,PODD,https://www.omnipod.com/en-au/omnipod-5-price-made-simple,13571,4c0db83df2b8,"35.3, 185",2.0,0.0,0.0,3.0,5.0,True,,,,,,,,,,
 2026-12-15,PODD,https://www.omnipod.com/is-omnipod-right-for-me/coverage/pharmacy,25807,fcfcddf2ba18,"30, 200",,,,,,True,18.0,35.0,22.0,13.0,2.0,,,,,
 2026-12-15,207940.KS,https://samsungbiologics.com/media/company-news,8145,0c68e8a25142,,,,,,,True,,,,,,0.0,0.0,0.0,0.0,4.0
+2026-12-21,PODD,https://www.omnipod.com/en-au/omnipod-5-price-made-simple,13571,4c0db83df2b8,"35.3, 185",2.0,0.0,0.0,3.0,5.0,False,,,,,,,,,,
+2026-12-21,PODD,https://www.omnipod.com/is-omnipod-right-for-me/coverage/pharmacy,25807,fcfcddf2ba18,"30, 200",,,,,,False,18.0,35.0,22.0,13.0,2.0,,,,,
+2026-12-21,207940.KS,https://samsungbiologics.com/media/company-news,8145,0c68e8a25142,,,,,,,False,,,,,,0.0,0.0,0.0,0.0,4.0
