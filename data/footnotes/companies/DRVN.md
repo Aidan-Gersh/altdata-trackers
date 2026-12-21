@@ -1,4 +1,4 @@
-# DRVN: footnote changes, 2026-12-17
+# DRVN: footnote changes, 2026-12-21
 
 Comparing **10-Q for period 2026-06-27 (filed 2026-08-06)** with **10-Q for period 2026-03-28 (filed 2026-06-11)** (same form, so like for like). [Open the filing](https://www.sec.gov/Archives/edgar/data/1804745/000180474526000075/drvn-20260627.htm). 18 tagged footnotes/policies read; 15 changed at all; 3 scored 12+.
 

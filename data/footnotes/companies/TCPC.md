@@ -1,4 +1,4 @@
-# TCPC: footnote changes, 2026-12-17
+# TCPC: footnote changes, 2026-12-21
 
 Comparing **10-Q for period 2026-09-30 (filed 2026-11-05)** with **10-Q for period 2026-06-30 (filed 2026-08-06)** (same form, so like for like). [Open the filing](https://www.sec.gov/Archives/edgar/data/1370755/000119312526448640/tcpc-20260930.htm). 28 tagged footnotes/policies read; 16 changed at all; 7 scored 12+.
 

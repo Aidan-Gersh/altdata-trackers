@@ -1,4 +1,4 @@
-# UUUU: footnote changes, 2026-12-17
+# UUUU: footnote changes, 2026-12-21
 
 Comparing **10-Q for period 2026-09-30 (filed 2026-11-04)** with **10-Q for period 2026-06-30 (filed 2026-08-05)** (same form, so like for like). [Open the filing](https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm). 26 tagged footnotes/policies read; 18 changed at all; 10 scored 12+.
 

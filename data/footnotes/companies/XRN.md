@@ -1,4 +1,4 @@
-# XRN: footnote changes, 2026-12-17
+# XRN: footnote changes, 2026-12-21
 
 Comparing **10-Q for period 2026-09-30 (filed 2026-11-06)** with **10-Q for period 2026-06-30 (filed 2026-08-10)** (same form, so like for like). [Open the filing](https://www.sec.gov/Archives/edgar/data/1533615/000162828026071748/xrn-20260930.htm). 25 tagged footnotes/policies read; 25 changed at all; 14 scored 12+.
 

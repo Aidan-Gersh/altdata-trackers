@@ -1,4 +1,4 @@
-# TRIP: footnote changes, 2026-12-17
+# TRIP: footnote changes, 2026-12-21
 
 Comparing **10-Q for period 2026-09-30 (filed 2026-11-05)** with **10-Q for period 2026-06-30 (filed 2026-08-06)** (same form, so like for like). [Open the filing](https://www.sec.gov/Archives/edgar/data/1526520/000119312526448566/trip-20260930.htm). 22 tagged footnotes/policies read; 16 changed at all; 4 scored 12+.
 

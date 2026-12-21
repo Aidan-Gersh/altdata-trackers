@@ -1,4 +1,4 @@
-# APLD: footnote changes, 2026-12-17
+# APLD: footnote changes, 2026-12-21
 
 Comparing **10-Q for period 2026-08-31 (filed 2026-10-07)** with **10-Q for period 2026-02-28 (filed 2026-04-08)** (same form, so like for like). [Open the filing](https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm). 31 tagged footnotes/policies read; 32 changed at all; 27 scored 12+.
 

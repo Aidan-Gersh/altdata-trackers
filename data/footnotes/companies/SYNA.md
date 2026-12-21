@@ -1,4 +1,4 @@
-# SYNA: footnote changes, 2026-12-17
+# SYNA: footnote changes, 2026-12-21
 
 Comparing **10-Q for period 2026-09-26 (filed 2026-11-05)** with **10-Q for period 2026-03-28 (filed 2026-05-07)** (same form, so like for like). [Open the filing](https://www.sec.gov/Archives/edgar/data/817720/000081772026000106/syna-20260926.htm). 18 tagged footnotes/policies read; 17 changed at all; 9 scored 12+.
 

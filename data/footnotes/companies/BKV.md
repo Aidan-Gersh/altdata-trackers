@@ -1,4 +1,4 @@
-# BKV: footnote changes, 2026-12-17
+# BKV: footnote changes, 2026-12-21
 
 Comparing **10-Q for period 2026-09-30 (filed 2026-11-05)** with **10-Q for period 2026-06-30 (filed 2026-08-06)** (same form, so like for like). [Open the filing](https://www.sec.gov/Archives/edgar/data/1838406/000162828026070977/bkv-20260930.htm). 23 tagged footnotes/policies read; 17 changed at all; 11 scored 12+.
 

@@ -1,4 +1,4 @@
-# EQBK: footnote changes, 2026-12-17
+# EQBK: footnote changes, 2026-12-21
 
 Comparing **10-Q for period 2026-09-30 (filed 2026-11-06)** with **10-Q for period 2026-06-30 (filed 2026-08-07)** (same form, so like for like). [Open the filing](https://www.sec.gov/Archives/edgar/data/1227500/000119312526451860/eqbk-20260930.htm). 21 tagged footnotes/policies read; 14 changed at all; 3 scored 12+.
 

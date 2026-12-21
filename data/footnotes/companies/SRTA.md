@@ -1,4 +1,4 @@
-# SRTA: footnote changes, 2026-12-17
+# SRTA: footnote changes, 2026-12-21
 
 Comparing **10-Q for period 2026-09-30 (filed 2026-11-03)** with **10-Q for period 2026-06-30 (filed 2026-08-04)** (same form, so like for like). [Open the filing](https://www.sec.gov/Archives/edgar/data/1779128/000162828026069265/srta-20260930.htm). 22 tagged footnotes/policies read; 15 changed at all; 8 scored 12+.
 

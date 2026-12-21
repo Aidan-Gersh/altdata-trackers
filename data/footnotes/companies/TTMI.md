@@ -1,4 +1,4 @@
-# TTMI: footnote changes, 2026-12-17
+# TTMI: footnote changes, 2026-12-21
 
 Comparing **10-Q for period 2026-09-28 (filed 2026-10-28)** with **10-Q for period 2026-06-29 (filed 2026-08-05)** (same form, so like for like). [Open the filing](https://www.sec.gov/Archives/edgar/data/1116942/000119312526435875/ttmi-20260928.htm). 17 tagged footnotes/policies read; 14 changed at all; 5 scored 12+.
 

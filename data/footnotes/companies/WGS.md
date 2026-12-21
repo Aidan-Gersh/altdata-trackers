@@ -1,4 +1,4 @@
-# WGS: footnote changes, 2026-12-17
+# WGS: footnote changes, 2026-12-21
 
 Comparing **10-Q for period 2026-09-30 (filed 2026-11-09)** with **10-Q for period 2026-06-30 (filed 2026-08-03)** (same form, so like for like). [Open the filing](https://www.sec.gov/Archives/edgar/data/1818331/000162828026072203/wgs-20260930.htm). 19 tagged footnotes/policies read; 13 changed at all; 3 scored 12+.
 

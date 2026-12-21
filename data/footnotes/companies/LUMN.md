@@ -1,4 +1,4 @@
-# LUMN: footnote changes, 2026-12-17
+# LUMN: footnote changes, 2026-12-21
 
 Comparing **10-Q for period 2026-09-30 (filed 2026-11-04)** with **10-Q for period 2026-06-30 (filed 2026-08-04)** (same form, so like for like). [Open the filing](https://www.sec.gov/Archives/edgar/data/18926/000001892626000073/lumn-20260930.htm). 18 tagged footnotes/policies read; 9 changed at all; 4 scored 12+.
 
