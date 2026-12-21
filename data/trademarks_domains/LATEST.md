@@ -1,15 +1,6 @@
-# Trademark and domain filings: 2026-12-16
+# Trademark and domain filings: 2026-12-21
 
 New trademark filings, new HTTPS subdomains and newly registered brand domains: the paper trail a company leaves before it announces a product, a market or a campaign.
-
-<!-- why:start -->
-> **Why it matters** (what the flags below usually mean, the likely reasons, and what each one means for you. Rule-based and free; edit `why.yaml` to change it.)
->
-> **How this data works:** Companies leave a paper trail before they announce anything: a trademark for the product name (often "intent to use", months before launch), an HTTPS certificate for a new web address (every certificate is logged publicly), and new domain names. None of this is in a press release or the consensus model, so it can tell you about a launch, a new market or a new category early. Most weeks are quiet; one filing in a NEW goods class or a company-registered product domain is the signal.
->
-> - **New subdomains appeared in certificate logs**. 0 new web address(es) under your companies' domains got their first HTTPS certificate. _Likely why:_ (1) a new product, app or campaign site being built (test/beta/staging names come first); (2) a new country site (international expansion); (3) IT housekeeping (new vendor tools, email, VPN, single sign-on), which is the most common and means nothing. _What it means for you:_ A subdomain named after an unannounced product, a new country, or a store/checkout site is a launch or channel shift you can see before the company says it. _Check next:_ Read the "What it may mean" column; visit the address (it may still be password-locked); check Wayback for when it went live.
-> - **New brand domains registered**. 0 new domain(s) with your brand words; 0 look registered by the company itself. _Likely why:_ (1) the company reserving a product or campaign name before launch (same registrar or name servers as its main site); (2) squatters reacting to news; (3) phishing/scam sites, common after a product goes viral or during a recall. _What it means for you:_ Company-registered domains are launch tells. A wave of squatter domains usually follows attention (news, a viral product), not leads it. _Check next:_ Look at the name itself; if it names a product the company hasn't announced, check trademarks and job posts for the same word.
-<!-- why:end -->
 
 ## Headlines
 
@@ -59,9 +50,8 @@ Internal IT machines and email-marketing hosts are left out. Dates from Cert Spo
 | PODD | ccms-test.omnipod.com | 2026-09-03 | test/dev environment: something being built that isn't public yet |
 | PODD | supportintl.omnipod.com | 2026-09-02 | international: a country or region site (expansion) |
 | PODD | ccms-dev.omnipod.com | 2026-08-26 | test/dev environment: something being built that isn't public yet |
-| PODD | speakerprograms.omnipod.com | 2026-08-18 | healthcare / doctor program: a commercial or clinical push to prescribers |
 
-Names on file: insulet.com 543, omnipod.com 62, samsungbiologics.com 9, samsungbioepis.com 8, vitacoco.com 34, thevitacococompany.com 10.
+Names on file: insulet.com 543, omnipod.com 62, samsungbiologics.com 17, samsungbioepis.com 8, vitacoco.com 34, thevitacococompany.com 10.
 
 ## New domains with your brand words
 
@@ -73,7 +63,7 @@ None this week.
 - USPTO trademarks: skipped: needs the free USPTO_API_KEY secret (steps in TRADEMARKS_DOMAINS.md)
 - Certificates insulet.com: worked (543 names, crt.sh)
 - Certificates omnipod.com: worked (62 names, crt.sh)
-- Certificates samsungbiologics.com: worked (9 names, Cert Spotter (crt.sh was down))
+- Certificates samsungbiologics.com: worked (17 names, crt.sh)
 - Certificates samsungbioepis.com: worked (8 names, crt.sh)
 - Certificates vitacoco.com: worked (34 names, crt.sh)
 - Certificates thevitacococompany.com: worked (10 names, crt.sh)
