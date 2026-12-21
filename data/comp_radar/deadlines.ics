@@ -3,32 +3,8 @@ VERSION:2.0
 PRODID:-//altdata-watchers//comp radar//EN
 X-WR-CALNAME:Competition deadlines
 BEGIN:VEVENT
-UID:38d5304c655f2d3e03aadb83d6303177@comp-radar
-DTSTAMP:20261215T025911Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:DUE: Young Investors Society Stock Pitch Competition: Should You Apply?
-DESCRIPTION:or U.S. events (no refunds)  international fee not specified Registration opens December 15  2026 Submission deadline February https://www.youngfounderslab.org/blog/young-investors-society-stock-pitch-competition-should-you-apply
-END:VEVENT
-BEGIN:VEVENT
-UID:999da26da2eb6ce985c4b7f5c0948661@comp-radar
-DTSTAMP:20261215T025911Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:DUE: Churchill Investment Competition 2026
-DESCRIPTION:Guidelines First-round submissions have closed. Final-round submissions are due December 17  2026  at 11:59 p.m. EST. Important https://churchillinvestmentcompetition.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:9d371cf833303af813ae36fa4b288108@comp-radar
-DTSTAMP:20261215T025911Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:DUE: Bianca Caragliano Stock Pitch (William & Mary)
-DESCRIPTION:for Team registration Friday  December 18  2026: Target date for notifying ac https://mason.wm.edu/boehly-center/events-news/bianca-caragliano-stock-pitch/
-END:VEVENT
-BEGIN:VEVENT
 UID:af9215d4e0a79a0b30dafba20ef21c1d@comp-radar
-DTSTAMP:20261215T025911Z
+DTSTAMP:20261221T134422Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:DUE: 2027 CFA Institute Research Challenge Kicks Off with 27 Teams and ...
@@ -36,7 +12,7 @@ DESCRIPTION:Wealthfront Subject Company Call  4:30 PM ET January 5  2027 Deadlin
 END:VEVENT
 BEGIN:VEVENT
 UID:dd16b7d3c8c13b75ddc5dba142abf0a3@comp-radar
-DTSTAMP:20261215T025911Z
+DTSTAMP:20261221T134422Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:DUE: McGill Global Stock Pitch
@@ -44,7 +20,7 @@ DESCRIPTION:registration (deck due Mar 11  pitch day Mar 20) https://www.mcgilli
 END:VEVENT
 BEGIN:VEVENT
 UID:44edea7b36adfcb94798c8190a91ba04@comp-radar
-DTSTAMP:20261215T025911Z
+DTSTAMP:20261221T134422Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:DUE: UK & Europe Restructuring Competition 2027 (Warwick Finance Societies  Pari Passu)
@@ -52,7 +28,7 @@ DESCRIPTION:registration closes 23:59 UK time (form forms.gle/8MG3AYa9MBgrupXNA)
 END:VEVENT
 BEGIN:VEVENT
 UID:f9fb2bdd3b2ce01509f086d241471947@comp-radar
-DTSTAMP:20261215T025911Z
+DTSTAMP:20261221T134422Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:DUE: Ben Graham Centre's 2027 International MBA Stock Picking Competition
@@ -60,7 +36,7 @@ DESCRIPTION:. Teams  consisting of up to three students  must register by 11:59 
 END:VEVENT
 BEGIN:VEVENT
 UID:960169035c3846257f70d69a5e9a249c@comp-radar
-DTSTAMP:20261215T025911Z
+DTSTAMP:20261221T134422Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:DUE: Bianca Caragliano Stock Pitch (William & Mary)
@@ -68,7 +44,7 @@ DESCRIPTION:: Target date for notifying accepted Teams Friday  January 15  2027:
 END:VEVENT
 BEGIN:VEVENT
 UID:5ad048f17906116b3981dc51d8d2f17e@comp-radar
-DTSTAMP:20261215T025911Z
+DTSTAMP:20261221T134422Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:DUE: Overview — John Molson Investment Society (JMIS)
@@ -76,7 +52,7 @@ DESCRIPTION:Applications open Jan 17  2027 Submission deadline at 11:59 https://
 END:VEVENT
 BEGIN:VEVENT
 UID:fa0c819fb3359f14e6b2ad0969ca2233@comp-radar
-DTSTAMP:20261215T025911Z
+DTSTAMP:20261221T134422Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:DUE: Apex Investment Stock Pitch Competition
@@ -84,7 +60,7 @@ DESCRIPTION:take part. The entry fee is $20 . You can register now. Registration
 END:VEVENT
 BEGIN:VEVENT
 UID:af260adcd7ea71623b863bebc804589d@comp-radar
-DTSTAMP:20261215T025911Z
+DTSTAMP:20261221T134422Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:DUE: UChicago Distressed Bond Pitch + Citadel Intercollegiate Stock Pitch (UChicago finance competitions page)
@@ -92,7 +68,7 @@ DESCRIPTION:enerous gift from Ian Somaiya (P'28). First-Year Investment Pitch Co
 END:VEVENT
 BEGIN:VEVENT
 UID:a81c4fd939362d4e15aab27f990c6468@comp-radar
-DTSTAMP:20261215T025911Z
+DTSTAMP:20261221T134422Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:DUE: UChicago Distressed Bond Pitch + Citadel Intercollegiate Stock Pitch (UChicago finance competitions page)
@@ -100,7 +76,7 @@ DESCRIPTION:orship of DeeDee and Gilbert Garcia (P'29). D.E. Shaw Mental Math Co
 END:VEVENT
 BEGIN:VEVENT
 UID:b3a9d47e656e12a6da7bb67e0c1d6527@comp-radar
-DTSTAMP:20261215T025911Z
+DTSTAMP:20261221T134422Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:DUE: Stock Pitch Report - Young Investors Society
@@ -108,7 +84,7 @@ DESCRIPTION:ssion Guidelines: 2027 GLOBAL STOCK PITCH COMPETITION DEADLINE: 11:5
 END:VEVENT
 BEGIN:VEVENT
 UID:92fd5d11b6a34cf54d0bf67fbb1bacfd@comp-radar
-DTSTAMP:20261215T025911Z
+DTSTAMP:20261221T134422Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:DUE: McGill Global Stock Pitch
@@ -116,7 +92,7 @@ DESCRIPTION:e titled “TEAM NAME” - GSP Competition”. Late submissions will
 END:VEVENT
 BEGIN:VEVENT
 UID:1c691a17d3261769b544fd01ed4e202c@comp-radar
-DTSTAMP:20261215T025911Z
+DTSTAMP:20261221T134422Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:DUE: Princeton Stock Pitch
@@ -124,7 +100,7 @@ DESCRIPTION:submission due (finals on Zoom Mar 15) https://princetonstockpitch.v
 END:VEVENT
 BEGIN:VEVENT
 UID:3981cad224bc258baad045446d3ca0ba@comp-radar
-DTSTAMP:20261215T025911Z
+DTSTAMP:20261221T134422Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:DUE: McGill Global Stock Pitch (deck)
@@ -132,7 +108,7 @@ DESCRIPTION:deck due https://www.mcgillinvestmentclub.ca/global-stock-pitch
 END:VEVENT
 BEGIN:VEVENT
 UID:8fda95e34a4cb2996968e93f70e6ab70@comp-radar
-DTSTAMP:20261215T025911Z
+DTSTAMP:20261221T134422Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:DUE: McGill Global Stock Pitch
@@ -140,7 +116,7 @@ DESCRIPTION:aged to attend. The Zoom link will be posted closer to the Informati
 END:VEVENT
 BEGIN:VEVENT
 UID:50fa0c7138caed18bda188a0552435de@comp-radar
-DTSTAMP:20261215T025911Z
+DTSTAMP:20261221T134422Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:DUE: Princeton Stock Pitch
@@ -148,7 +124,7 @@ DESCRIPTION:adline Memo  presentation  and model due by the end of the first wee
 END:VEVENT
 BEGIN:VEVENT
 UID:cdea551238527dea372793358662d2be@comp-radar
-DTSTAMP:20261215T025911Z
+DTSTAMP:20261221T134422Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:DUE: McGill Global Stock Pitch
@@ -156,7 +132,7 @@ DESCRIPTION:a publicly traded company from any industry or exchange. As of marke
 END:VEVENT
 BEGIN:VEVENT
 UID:3c1d66d4e91b5135c7c1a53ebff5596f@comp-radar
-DTSTAMP:20261215T025911Z
+DTSTAMP:20261221T134422Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:DUE: UChicago Distressed Bond Pitch + Citadel Intercollegiate Stock Pitch (UChicago finance competitions page)
@@ -164,7 +140,7 @@ DESCRIPTION:Distressed Bond Pitch Competition date https://careeradvancement.uch
 END:VEVENT
 BEGIN:VEVENT
 UID:a9dd4ec96a1a97b4901c43cdff0846ca@comp-radar
-DTSTAMP:20261215T025911Z
+DTSTAMP:20261221T134422Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:DUE: UChicago Distressed Bond Pitch + Citadel Intercollegiate Stock Pitch (UChicago finance competitions page)
@@ -172,7 +148,7 @@ DESCRIPTION:nerous sponsorship of Andrew Milgram (P'29). BGC Finance Strategy Co
 END:VEVENT
 BEGIN:VEVENT
 UID:1f8389b64a645be85d84482c4f5ddce5@comp-radar
-DTSTAMP:20261215T025911Z
+DTSTAMP:20261221T134422Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:DUE: UChicago Distressed Bond Pitch + Citadel Intercollegiate Stock Pitch (UChicago finance competitions page)
@@ -180,7 +156,7 @@ DESCRIPTION:ts from Don Wilson (AB'88  P'29  University Trustee). Stock Pitch Co
 END:VEVENT
 BEGIN:VEVENT
 UID:8272284ff6abefd9d8168d5570e7ceda@comp-radar
-DTSTAMP:20261215T025911Z
+DTSTAMP:20261221T134422Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:DUE: UChicago Distressed Bond Pitch + Citadel Intercollegiate Stock Pitch (UChicago finance competitions page)
@@ -188,7 +164,7 @@ DESCRIPTION:ll class years. Brevan Howard and UChicago Digital Assets Trading Co
 END:VEVENT
 BEGIN:VEVENT
 UID:f1732f2215cb52d9928a1b31f25f76e0@comp-radar
-DTSTAMP:20261215T025911Z
+DTSTAMP:20261221T134422Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:DUE: UChicago Distressed Bond Pitch + Citadel Intercollegiate Stock Pitch (UChicago finance competitions page)
@@ -196,7 +172,7 @@ DESCRIPTION:nsorship of Jason Cummins (P'28) and Brevan Howard. PE Deal Pitch Co
 END:VEVENT
 BEGIN:VEVENT
 UID:4527d04ceb08539189c37a96599f3772@comp-radar
-DTSTAMP:20261215T025911Z
+DTSTAMP:20261221T134422Z
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270918
 SUMMARY:DUE: UChicago Distressed Bond Pitch + Citadel Intercollegiate Stock Pitch (UChicago finance competitions page)
