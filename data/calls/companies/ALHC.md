@@ -1,6 +1,6 @@
 # ALHC: earnings call lie detector, FY2026 Q3 call (2026-10-29)
 
-_Alignment Healthcare, Inc.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-17._
+_Alignment Healthcare, Inc.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-21._
 
 
 Shift score **80/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analysts re-asking up (12 vs usual 2.9); non-answers up (20 vs usual 9.9); analyst tone down (-2.87 vs usual 2.2).
@@ -15,7 +15,7 @@ Executives: not identified. 25 questions from 10 analysts.
 | FY2024 Q4 | 2025-02-28 |  | 36.62 | 7.1 | 0.0 | 6.11 | 15.95 |  |
 | FY2025 Q2 | 2025-07-31 |  | 28.53 | 15.4 | 0.0 | 4.99 | 15.69 |  |
 | FY2025 Q3 | 2025-10-30 | 65 | 24.73 | 15.8 | 0.0 | 6.05 | 11.58 | non-answers up (15.8 vs usual 9.1); analyst tone down (2.02 vs usual 3.1); hedging in the script up (10.5 vs usual 6.9) |
-| FY2025 Q4 | 2026-02-27 | 75 | 36.57 | 12.0 | 4.0 | 3.24 | 8.68 | analysts re-asking up (4 vs usual 1.2); hedging in answers up (36.57 vs usual 29.5); analyst tone down (1.95 vs usual 2.8) |
+| FY2025 Q4 | 2026-02-27 | 76 | 36.57 | 12.0 | 4.0 | 3.24 | 8.68 | analysts re-asking up (4 vs usual 1.2); hedging in answers up (36.57 vs usual 29.5); analyst tone down (1.95 vs usual 2.8) |
 | FY2026 Q1 | 2026-05-01 | 69 | 24.24 | 4.3 | 8.7 | 3.11 | 12.55 | analysts re-asking up (8.7 vs usual 1.8); analyst tone down (0 vs usual 2.7) |
 | FY2026 Q3 | 2026-10-29 | 80 | 22.44 | 20.0 | 12.0 | 2.15 | 1.27 | analysts re-asking up (12 vs usual 2.9); non-answers up (20 vs usual 9.9); analyst tone down (-2.87 vs usual 2.2) |
 

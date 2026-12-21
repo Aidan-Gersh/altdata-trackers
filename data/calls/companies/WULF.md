@@ -1,6 +1,6 @@
 # WULF: earnings call lie detector, FY2026 Q3 call (2026-11-06)
 
-_TERAWULF INC.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-17._
+_TERAWULF INC.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-21._
 
 
 Shift score **90/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: non-answers up (12.5 vs usual 5.4); analyst tone down (0 vs usual 2.5); answers that miss the question up (62.5 vs usual 45.1).
@@ -14,7 +14,7 @@ Executives: Nazar Khan (CFO). 16 questions from 10 analysts.
 | FY2024 Q3 | 2024-11-12 |  | 22.82 | 5.3 | 0.0 | 0.89 | -4.56 |  |
 | FY2025 Q2 | 2025-08-17 |  | 23.56 | 0.0 | 0.0 | 0.9 | 3.62 |  |
 | FY2025 Q3 | 2025-11-10 |  | 23.49 | 11.1 | 11.1 | 1.97 | 0.62 |  |
-| FY2025 Q4 | 2026-02-27 | 12 | 23.61 | 0.0 | 0.0 | 3.46 | -2.99 | analyst skepticism up (3.46 vs usual 1.3); management tone in Q&A down (0.59 vs usual 2.5); hedging in the script up (7.62 vs usual 4.5) |
+| FY2025 Q4 | 2026-02-27 | 13 | 23.61 | 0.0 | 0.0 | 3.46 | -2.99 | analyst skepticism up (3.46 vs usual 1.3); management tone in Q&A down (0.59 vs usual 2.5); hedging in the script up (7.62 vs usual 4.5) |
 | FY2026 Q1 | 2026-05-08 | 68 | 19.15 | 7.1 | 0.0 | 7.78 | -2.77 | analyst skepticism up (7.78 vs usual 1.8); analyst tone down (1.11 vs usual 3.5) |
 | FY2026 Q2 | 2026-08-05 | 56 | 22.57 | 9.1 | 0.0 | 1.22 | -0.66 | analyst tone down (0 vs usual 3.0); hedging in the script up (9.1 vs usual 5.4) |
 | FY2026 Q3 | 2026-11-06 | 90 | 17.55 | 12.5 | 6.2 | 4.6 | 0.67 | non-answers up (12.5 vs usual 5.4); analyst tone down (0 vs usual 2.5); answers that miss the question up (62.5 vs usual 45.1) |

@@ -1,6 +1,6 @@
 # WLFC: earnings call lie detector, FY2026 Q3 call (2026-11-03)
 
-_WILLIS LEASE FINANCE CORP. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-17._
+_WILLIS LEASE FINANCE CORP. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-21._
 
 
 Shift score **81/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analysts re-asking up (7.7 vs usual 0.0); negations in answers up (11.2 vs usual 7.4).
@@ -14,7 +14,7 @@ Executives: Scott Flaherty (CFO). 13 questions from 3 analysts.
 | FY2024 Q3 | 2024-11-04 |  | 16.71 | 10.0 | 0.0 | 0.83 | 5.19 |  |
 | FY2024 Q4 | 2025-03-10 |  | 14.48 | 16.7 | 0.0 | 3.51 | 0.82 |  |
 | FY2025 Q1 | 2025-05-07 |  | 12.06 | 16.7 | 0.0 | 1.76 | 0.89 |  |
-| FY2025 Q2 | 2025-08-05 | 38 | 19.53 | 0.0 | 0.0 | 6.48 | 5.23 | analyst skepticism up (6.48 vs usual 2.0); hedging in answers up (19.53 vs usual 14.4); management tone in Q&A down (-0.75 vs usual 0.2) |
+| FY2025 Q2 | 2025-08-05 | 40 | 19.53 | 0.0 | 0.0 | 6.48 | 5.23 | analyst skepticism up (6.48 vs usual 2.0); hedging in answers up (19.53 vs usual 14.4); management tone in Q&A down (-0.75 vs usual 0.2) |
 | FY2026 Q3 | 2026-11-03 | 81 | 14.56 | 7.7 | 7.7 | 0.0 | 0.3 | analysts re-asking up (7.7 vs usual 0.0); negations in answers up (11.2 vs usual 7.4) |
 
 ## Most evasive answers on this call

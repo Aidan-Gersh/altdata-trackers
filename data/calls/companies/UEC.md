@@ -1,6 +1,6 @@
 # UEC: earnings call lie detector, FY2027 Q1 call (2026-12-10)
 
-_URANIUM ENERGY CORP. Why it's here: idea screen: Insider buying. Updated 2026-12-17._
+_URANIUM ENERGY CORP. Why it's here: idea screen: Insider buying. Updated 2026-12-21._
 
 
 Shift score **86/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analysts re-asking up (6.7 vs usual 0.0); non-answers up (13.3 vs usual 3.2).

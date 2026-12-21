@@ -1,6 +1,6 @@
 # GPC: earnings call lie detector, FY2026 Q3 call (2026-10-20)
 
-_GENUINE PARTS CO. Why it's here: idea screen: Spinoff mention (8-K). Updated 2026-12-17._
+_GENUINE PARTS CO. Why it's here: idea screen: Spinoff mention (8-K). Updated 2026-12-21._
 
 
 Shift score **91/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analyst skepticism up (6.3 vs usual 2.9); script much rosier than Q&A up (5.53 vs usual -2.0); extreme-positive words in the script up (1.23 vs usual 0.4).

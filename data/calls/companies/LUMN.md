@@ -1,6 +1,6 @@
 # LUMN: earnings call lie detector, FY2026 Q3 call (2026-11-04)
 
-_Lumen Technologies, Inc.. Why it's here: idea screen: Insider buying. Updated 2026-12-17._
+_Lumen Technologies, Inc.. Why it's here: idea screen: Insider buying. Updated 2026-12-21._
 
 
 Shift score **100/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analysts re-asking up (7.1 vs usual 0.0); non-answers up (28.6 vs usual 11.9); script much rosier than Q&A up (5.88 vs usual -0.7).
@@ -14,9 +14,9 @@ Executives: not identified. 14 questions from 8 analysts.
 | FY2024 Q3 | 2024-11-05 |  | 11.6 | 11.1 | 0.0 | 1.22 | -3.45 |  |
 | FY2024 Q4 | 2025-02-04 |  | 16.08 | 0.0 | 0.0 | 6.39 | 0.71 |  |
 | FY2025 Q2 | 2025-08-01 |  | 12.41 | 20.0 | 0.0 | 1.08 | -2.64 |  |
-| FY2025 Q3 | 2025-10-31 | 11 | 7.74 | 7.1 | 0.0 | 0.94 | -1.5 | hedging in the script up (8.7 vs usual 6.1) |
-| FY2025 Q4 | 2026-02-03 | 61 | 10.48 | 16.7 | 0.0 | 0.0 | 3.2 | script much rosier than Q&A up (3.2 vs usual -1.7) |
-| FY2026 Q1 | 2026-05-05 | 46 | 13.31 | 16.7 | 0.0 | 0.0 | -0.63 | negations in answers up (12.61 vs usual 10.0) |
+| FY2025 Q3 | 2025-10-31 | 12 | 7.74 | 7.1 | 0.0 | 0.94 | -1.5 | hedging in the script up (8.7 vs usual 6.1) |
+| FY2025 Q4 | 2026-02-03 | 62 | 10.48 | 16.7 | 0.0 | 0.0 | 3.2 | script much rosier than Q&A up (3.2 vs usual -1.7) |
+| FY2026 Q1 | 2026-05-05 | 47 | 13.31 | 16.7 | 0.0 | 0.0 | -0.63 | negations in answers up (12.61 vs usual 10.0) |
 | FY2026 Q3 | 2026-11-04 | 100 | 10.11 | 28.6 | 7.1 | 3.21 | 5.88 | analysts re-asking up (7.1 vs usual 0.0); non-answers up (28.6 vs usual 11.9); script much rosier than Q&A up (5.88 vs usual -0.7) |
 
 ## Most evasive answers on this call

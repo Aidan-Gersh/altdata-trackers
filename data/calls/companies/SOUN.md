@@ -1,9 +1,9 @@
 # SOUN: earnings call lie detector, FY2026 Q3 call (2026-11-05)
 
-_SOUNDHOUND AI, INC.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-17._
+_SOUNDHOUND AI, INC.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-21._
 
 
-Shift score **85/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: answers that miss the question up (85.7 vs usual 35.7); management tone in Q&A down (-2.66 vs usual 3.3); analyst skepticism up (7.25 vs usual 3.1).
+Shift score **86/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: answers that miss the question up (85.7 vs usual 35.7); management tone in Q&A down (-2.66 vs usual 3.3); analyst skepticism up (7.25 vs usual 3.1).
 
 Executives: Keyvan Mohajer (CFO). 7 questions from 3 analysts.
 
@@ -14,10 +14,10 @@ Executives: Keyvan Mohajer (CFO). 7 questions from 3 analysts.
 | FY2024 Q3 | 2024-11-12 |  | 18.57 | 0.0 | 0.0 | 2.69 | 7.43 |  |
 | FY2025 Q2 | 2025-08-08 |  | 21.91 | 16.7 | 0.0 | 0.0 | 9.32 |  |
 | FY2025 Q3 | 2025-11-07 |  | 18.39 | 0.0 | 0.0 | 2.49 | 5.46 |  |
-| FY2025 Q4 | 2026-02-26 | 35 | 17.24 | 0.0 | 0.0 | 0.0 | 9.54 | script much rosier than Q&A up (9.54 vs usual 7.4) |
+| FY2025 Q4 | 2026-02-26 | 37 | 17.24 | 0.0 | 0.0 | 0.0 | 9.54 | script much rosier than Q&A up (9.54 vs usual 7.4) |
 | FY2026 Q1 | 2026-05-07 | 17 | 4.49 | 0.0 | 0.0 | 6.59 | 2.38 | analyst skepticism up (6.59 vs usual 1.3); negations in answers up (8.28 vs usual 5.6) |
 | FY2026 Q2 | 2026-08-05 | 89 | 9.38 | 20.0 | 0.0 | 6.97 | 6.81 | non-answers up (20 vs usual 3.3); analyst skepticism up (6.97 vs usual 2.4); answers that miss the question up (60 vs usual 30.9) |
-| FY2026 Q3 | 2026-11-05 | 85 | 7.09 | 0.0 | 0.0 | 7.25 | 9.97 | answers that miss the question up (85.7 vs usual 35.7); management tone in Q&A down (-2.66 vs usual 3.3); analyst skepticism up (7.25 vs usual 3.1) |
+| FY2026 Q3 | 2026-11-05 | 86 | 7.09 | 0.0 | 0.0 | 7.25 | 9.97 | answers that miss the question up (85.7 vs usual 35.7); management tone in Q&A down (-2.66 vs usual 3.3); analyst skepticism up (7.25 vs usual 3.1) |
 
 ## Most evasive answers on this call
 

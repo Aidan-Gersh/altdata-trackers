@@ -1,6 +1,6 @@
 # FSBC: earnings call lie detector, FY2026 Q3 call (2026-10-27)
 
-_FIVE STAR BANCORP. Why it's here: idea screen: Insider buying. Updated 2026-12-17._
+_FIVE STAR BANCORP. Why it's here: idea screen: Insider buying. Updated 2026-12-21._
 
 
 Shift score **97/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: non-answers up (15.4 vs usual 4.4); script much rosier than Q&A up (9.37 vs usual -2.8); hedging in answers up (24 vs usual 18.5).
@@ -13,11 +13,11 @@ Executives: Heather Luck (CFO). 13 questions from 4 analysts.
 |---|---|---|---|---|---|---|---|---|
 | FY2024 Q3 | 2024-10-29 |  | 19.25 | 0.0 | 0.0 | 2.65 | -6.45 |  |
 | FY2024 Q4 | 2025-01-28 |  | 16.92 | 0.0 | 0.0 | 1.26 | -8.24 |  |
-| FY2025 Q1 | 2025-04-29 | 98 | 12.2 | 10.0 | 0.0 | 4.57 | -6.04 | non-answers up (10 vs usual 0.0); analyst skepticism up (4.57 vs usual 1.3); analyst tone down (-4.57 vs usual 2.5) |
-| FY2025 Q2 | 2025-07-24 | 23 | 23.22 | 0.0 | 0.0 | 1.43 | 3.92 | script much rosier than Q&A up (3.92 vs usual -7.8); hedging in answers up (23.22 vs usual 17.5) |
+| FY2025 Q1 | 2025-04-29 | 99 | 12.2 | 10.0 | 0.0 | 4.57 | -6.04 | non-answers up (10 vs usual 0.0); analyst skepticism up (4.57 vs usual 1.3); analyst tone down (-4.57 vs usual 2.5) |
+| FY2025 Q2 | 2025-07-24 | 24 | 23.22 | 0.0 | 0.0 | 1.43 | 3.92 | script much rosier than Q&A up (3.92 vs usual -7.8); hedging in answers up (23.22 vs usual 17.5) |
 | FY2025 Q3 | 2025-10-28 | 99 | 15.87 | 12.5 | 0.0 | 7.02 | 5.91 | non-answers up (12.5 vs usual 2.0); analyst skepticism up (7.02 vs usual 2.0); extreme-positive words in the script up (4.43 vs usual 0.2) |
-| FY2025 Q4 | 2026-01-27 | 67 | 20.02 | 0.0 | 0.0 | 1.32 | 0.78 | "as you know / obviously" phrases up (1.67 vs usual 0.6); extreme-positive words in the script up (3.35 vs usual 0.9); management tone in Q&A down (0.56 vs usual 3.8) |
-| FY2026 Q1 | 2026-04-28 | 76 | 18.59 | 12.5 | 0.0 | 0.0 | -1.57 | non-answers up (12.5 vs usual 3.2); "as you know / obviously" phrases up (3.83 vs usual 0.8); hedging in the script up (9.32 vs usual 4.9) |
+| FY2025 Q4 | 2026-01-27 | 68 | 20.02 | 0.0 | 0.0 | 1.32 | 0.78 | "as you know / obviously" phrases up (1.67 vs usual 0.6); extreme-positive words in the script up (3.35 vs usual 0.9); management tone in Q&A down (0.56 vs usual 3.8) |
+| FY2026 Q1 | 2026-04-28 | 77 | 18.59 | 12.5 | 0.0 | 0.0 | -1.57 | non-answers up (12.5 vs usual 3.2); "as you know / obviously" phrases up (3.83 vs usual 0.8); hedging in the script up (9.32 vs usual 4.9) |
 | FY2026 Q3 | 2026-10-27 | 97 | 24.0 | 15.4 | 0.0 | 4.59 | 9.37 | non-answers up (15.4 vs usual 4.4); script much rosier than Q&A up (9.37 vs usual -2.8); hedging in answers up (24 vs usual 18.5) |
 
 ## Most evasive answers on this call

@@ -1,6 +1,6 @@
 # KMTS: earnings call lie detector, FY2027 Q2 call (2026-12-14)
 
-_KESTRA MEDICAL TECHNOLOGIES, LTD.. Why it's here: top market-wide flag this week. Updated 2026-12-17._
+_KESTRA MEDICAL TECHNOLOGIES, LTD.. Why it's here: idea screen: Earnings drop. Updated 2026-12-21._
 
 
 Shift score **94/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analyst skepticism up (6.28 vs usual 2.1); script much rosier than Q&A up (12.1 vs usual 4.6); non-answers up (15.8 vs usual 7.4).
@@ -15,7 +15,7 @@ Executives: Brian Webster (CEO), Vaseem Mahboob (CFO). 19 questions from 9 analy
 | FY2026 Q2 | 2025-12-11 |  | 15.15 | 8.3 | 8.3 | 2.98 | 3.69 |  |
 | FY2026 Q3 | 2026-03-17 |  | 8.57 | 0.0 | 0.0 | 2.32 | 3.03 |  |
 | FY2026 Q4 | 2026-07-14 | 97 | 14.52 | 14.3 | 0.0 | 2.42 | 7.9 | non-answers up (14.3 vs usual 2.8); script much rosier than Q&A up (7.9 vs usual 4.1); answers that miss the question up (64.3 vs usual 38.9) |
-| FY2027 Q1 | 2026-09-14 | 6 | 11.31 | 14.3 | 0.0 | 0.81 | 3.07 | non-answers up (14.3 vs usual 5.7); extreme-positive words in the script up (1.19 vs usual 0.4) |
+| FY2027 Q1 | 2026-09-14 | 7 | 11.31 | 14.3 | 0.0 | 0.81 | 3.07 | non-answers up (14.3 vs usual 5.7); extreme-positive words in the script up (1.19 vs usual 0.4) |
 | FY2027 Q2 | 2026-12-14 | 94 | 10.92 | 15.8 | 0.0 | 6.28 | 12.1 | analyst skepticism up (6.28 vs usual 2.1); script much rosier than Q&A up (12.1 vs usual 4.6); non-answers up (15.8 vs usual 7.4) |
 
 ## Most evasive answers on this call

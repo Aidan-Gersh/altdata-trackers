@@ -1,6 +1,6 @@
 # ORCL: earnings call lie detector, FY2027 Q2 call (2026-12-14)
 
-_ORACLE CORP. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-17._
+_ORACLE CORP. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-21._
 
 
 Shift score **85/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: non-answers up (28.6 vs usual 13.5); hedging in answers up (17.33 vs usual 9.3); analyst tone down (-2.56 vs usual 3.5).
@@ -14,9 +14,9 @@ Executives: Clay Magouyrk (CEO), Mike Sicilia (CFO). 7 questions from 7 analysts
 | FY2025 Q2 | 2024-12-09 |  | 5.63 | 14.3 | 0.0 | 0.0 | 1.07 |  |
 | FY2025 Q4 | 2025-06-11 |  | 5.15 | 16.7 | 16.7 | 3.74 | 7.3 |  |
 | FY2026 Q1 | 2025-09-09 |  | 9.67 | 14.3 | 0.0 | 1.9 | 1.96 |  |
-| FY2026 Q2 | 2025-12-10 | 42 | 11.5 | 14.3 | 0.0 | 0.0 | 4.04 | "as you know / obviously" phrases up (3.7 vs usual 2.4); hedging in answers up (11.5 vs usual 6.8); extreme-positive words in the script up (1.99 vs usual 1.5) |
-| FY2026 Q3 | 2026-03-10 | 6 | 9.76 | 0.0 | 0.0 | 3.96 | 5.88 | analyst skepticism up (3.96 vs usual 1.4) |
-| FY2026 Q4 | 2026-06-10 | 64 | 11.9 | 25.0 | 0.0 | 0.0 | 2.61 | non-answers up (25 vs usual 11.9); "as you know / obviously" phrases up (4.09 vs usual 2.8); hedging in answers up (11.9 vs usual 8.3) |
+| FY2026 Q2 | 2025-12-10 | 44 | 11.5 | 14.3 | 0.0 | 0.0 | 4.04 | "as you know / obviously" phrases up (3.7 vs usual 2.4); hedging in answers up (11.5 vs usual 6.8); extreme-positive words in the script up (1.99 vs usual 1.5) |
+| FY2026 Q3 | 2026-03-10 | 7 | 9.76 | 0.0 | 0.0 | 3.96 | 5.88 | analyst skepticism up (3.96 vs usual 1.4) |
+| FY2026 Q4 | 2026-06-10 | 65 | 11.9 | 25.0 | 0.0 | 0.0 | 2.61 | non-answers up (25 vs usual 11.9); "as you know / obviously" phrases up (4.09 vs usual 2.8); hedging in answers up (11.9 vs usual 8.3) |
 | FY2027 Q1 | 2026-09-10 | 86 | 11.71 | 10.0 | 0.0 | 4.19 | 9.92 | script much rosier than Q&A up (9.92 vs usual 3.8); analyst skepticism up (4.19 vs usual 1.6); analyst tone down (0 vs usual 4.1) |
 | FY2027 Q2 | 2026-12-14 | 85 | 17.33 | 28.6 | 0.0 | 1.28 | 4.2 | non-answers up (28.6 vs usual 13.5); hedging in answers up (17.33 vs usual 9.3); analyst tone down (-2.56 vs usual 3.5) |
 

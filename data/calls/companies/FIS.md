@@ -1,6 +1,6 @@
 # FIS: earnings call lie detector, FY2026 Q3 call (2026-11-04)
 
-_Fidelity National Information Services, Inc.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-17._
+_Fidelity National Information Services, Inc.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-21._
 
 
 Shift score **95/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: non-answers up (41.7 vs usual 11.2); analyst tone down (-9.16 vs usual 0.2); management tone in Q&A down (-3.19 vs usual 3.7).
@@ -14,9 +14,9 @@ Executives: Stephanie Ferris (CFO). 12 questions from 9 analysts.
 | FY2024 Q3 | 2024-11-04 |  | 13.29 | 10.5 | 0.0 | 2.24 | 17.8 |  |
 | FY2024 Q4 | 2025-02-11 |  | 14.91 | 6.2 | 0.0 | 1.96 | 15.13 |  |
 | FY2025 Q2 | 2025-08-05 |  | 16.88 | 16.7 | 0.0 | 9.24 | 20.56 |  |
-| FY2025 Q3 | 2025-11-05 | 43 | 12.12 | 7.1 | 0.0 | 5.42 | 22.17 | script much rosier than Q&A up (22.17 vs usual 17.8); "as you know / obviously" phrases up (3.96 vs usual 2.8) |
+| FY2025 Q3 | 2025-11-05 | 45 | 12.12 | 7.1 | 0.0 | 5.42 | 22.17 | script much rosier than Q&A up (22.17 vs usual 17.8); "as you know / obviously" phrases up (3.96 vs usual 2.8) |
 | FY2025 Q4 | 2026-02-24 | 25 | 14.49 | 10.0 | 0.0 | 2.74 | 12.32 | hedging in the script up (3.74 vs usual 2.7) |
-| FY2026 Q1 | 2026-05-08 | 39 | 14.16 | 10.0 | 0.0 | 5.87 | 12.99 | negations in answers up (12.98 vs usual 8.4) |
+| FY2026 Q1 | 2026-05-08 | 40 | 14.16 | 10.0 | 0.0 | 5.87 | 12.99 | negations in answers up (12.98 vs usual 8.4) |
 | FY2026 Q2 | 2026-08-04 | 68 | 13.63 | 17.6 | 0.0 | 4.65 | 6.87 | non-answers up (17.6 vs usual 10.1); "as you know / obviously" phrases up (4.06 vs usual 3.1); negations in answers up (14.5 vs usual 9.2) |
 | FY2026 Q3 | 2026-11-04 | 95 | 15.33 | 41.7 | 0.0 | 4.07 | 6.54 | non-answers up (41.7 vs usual 11.2); analyst tone down (-9.16 vs usual 0.2); management tone in Q&A down (-3.19 vs usual 3.7) |
 

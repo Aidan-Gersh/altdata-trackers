@@ -54,3 +54,12 @@ run_date,step,status,note
 2026-12-17,save scores,OK,"1,760 calls in scores.csv"
 2026-12-17,deep dives,OK,33 company reports
 2026-12-17,write report,OK,data/calls/LATEST.md
+2026-12-21,universe,OK,"250 of your names: (NEW) QUALSTAR CORP, (NEW) SANDMAN CORP, AA, ABSI, ABTC, ABX, ACDC, ACHR, ACMR, ACP, AD, ADBE, ADNT, AGXI, ALB, ALHC, ALKT, AMAC, AMPX, AMRC, ANGX, APA, API, APLD, ARDX, ARKO, ARWR, ASIX, ASND, ATEC, AUGO, AVTR, AXSM, BALY, BFH, BH, BHVN, BKV, BLBD, BN, BORR, BROS, BRSL, BSM, BULL"
+2026-12-21,download,OK,2.31 GB in 6s
+2026-12-21,index,OK,"228,455 usable calls, 6,600 companies, latest 2026-12-25"
+2026-12-21,not in source,NOTE,"(NEW) QUALSTAR CORP, (NEW) SANDMAN CORP, ACP, AGXI, AMAC, CHMG, DDS, FBYD, FIZZ, FRHC, GAIIX, IACQ, IESC, LIS, LKFN, LOGC, LTGO, LYCA, NEWP, PBT, RBCAA, SMDS, SPTX, THO, TLWR, TRLN, TXO, VLGEA, VVVV, XRPN"
+2026-12-21,to score,OK,890 calls (50 from the last 8 days)
+2026-12-21,scoring,OK,"506 scored, 384 stubs/no Q&A skipped, 23s"
+2026-12-21,save scores,OK,"2,247 calls in scores.csv"
+2026-12-21,deep dives,OK,45 company reports
+2026-12-21,write report,OK,data/calls/LATEST.md

@@ -1,6 +1,6 @@
 # COCO: earnings call lie detector, FY2026 Q3 call (2026-10-22)
 
-_Vita Coco Company, Inc.. Why it's here: watchlist. Updated 2026-12-17._
+_Vita Coco Company, Inc.. Why it's here: watchlist. Updated 2026-12-21._
 
 
 Shift score **88/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analyst skepticism up (5.12 vs usual 2.1); non-answers up (21.7 vs usual 14.9); script much rosier than Q&A up (12.73 vs usual 8.1).
@@ -15,9 +15,9 @@ Executives: Martin Roper (CEO), Mike Kirban (CEO), Corey Baker (CFO). 23 questio
 | FY2024 Q3 | 2024-10-30 |  | 25.67 | 29.6 | 0.0 | 2.12 | 1.95 |  |
 | FY2025 Q2 | 2025-07-30 |  | 25.01 | 15.8 | 0.0 | 2.57 | 11.59 |  |
 | FY2025 Q3 | 2025-10-29 | 97 | 22.57 | 9.5 | 4.8 | 4.21 | 9.54 | analysts re-asking up (4.8 vs usual 0.0); analyst skepticism up (4.21 vs usual 2.2); analyst tone down (-3.68 vs usual -0.4) |
-| FY2025 Q4 | 2026-02-18 | 0 | 24.27 | 11.1 | 0.0 | 0.0 | 9.58 |  |
-| FY2026 Q1 | 2026-04-29 | 34 | 21.87 | 12.5 | 0.0 | 1.28 | 12.1 | extreme-positive words in the script up (1.16 vs usual 0.5); "as you know / obviously" phrases up (6.76 vs usual 4.7); script much rosier than Q&A up (12.1 vs usual 6.8) |
-| FY2026 Q2 | 2026-07-23 | 85 | 27.22 | 13.0 | 8.7 | 2.48 | 10.13 | analysts re-asking up (8.7 vs usual 0.8); extreme-positive words in the script up (1.64 vs usual 0.6); hedging in the script up (9.49 vs usual 7.3) |
+| FY2025 Q4 | 2026-02-18 | 1 | 24.27 | 11.1 | 0.0 | 0.0 | 9.58 |  |
+| FY2026 Q1 | 2026-04-29 | 35 | 21.87 | 12.5 | 0.0 | 1.28 | 12.1 | extreme-positive words in the script up (1.16 vs usual 0.5); "as you know / obviously" phrases up (6.76 vs usual 4.7); script much rosier than Q&A up (12.1 vs usual 6.8) |
+| FY2026 Q2 | 2026-07-23 | 86 | 27.22 | 13.0 | 8.7 | 2.48 | 10.13 | analysts re-asking up (8.7 vs usual 0.8); extreme-positive words in the script up (1.64 vs usual 0.6); hedging in the script up (9.49 vs usual 7.3) |
 | FY2026 Q3 | 2026-10-22 | 88 | 28.1 | 21.7 | 0.0 | 5.12 | 12.73 | analyst skepticism up (5.12 vs usual 2.1); non-answers up (21.7 vs usual 14.9); script much rosier than Q&A up (12.73 vs usual 8.1) |
 
 ## Most evasive answers on this call

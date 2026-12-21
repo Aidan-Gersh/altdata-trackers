@@ -1,11 +1,11 @@
 # HUBS: earnings call lie detector, FY2026 Q3 call (2026-11-04)
 
-_HUBSPOT INC. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-17._
+_HUBSPOT INC. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-21._
 
 
 Shift score **98/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: non-answers up (21.4 vs usual 4.6); analyst skepticism up (7.36 vs usual 2.1); analyst tone down (-6.31 vs usual 3.7).
 
-Executives: Yamini Rangan (CEO), Kate Bueker (CFO). 14 questions from 13 analysts.
+Executives: Kate Bueker (CFO), Yamini Rangan (CEO). 14 questions from 13 analysts.
 
 ## Score history (oldest to newest)
 
@@ -15,8 +15,8 @@ Executives: Yamini Rangan (CEO), Kate Bueker (CFO). 14 questions from 13 analyst
 | FY2025 Q1 | 2025-05-08 |  | 10.19 | 0.0 | 0.0 | 1.3 | 4.92 |  |
 | FY2025 Q2 | 2025-08-06 | 7 | 11.81 | 0.0 | 0.0 | 1.21 | 4.97 | script much rosier than Q&A up (4.97 vs usual 4.1); hedging in answers up (11.81 vs usual 10.3) |
 | FY2025 Q3 | 2025-11-05 | 5 | 5.92 | 6.7 | 0.0 | 3.07 | 0.99 | analyst skepticism up (3.07 vs usual 1.6) |
-| FY2025 Q4 | 2026-02-11 | 22 | 8.08 | 0.0 | 0.0 | 3.0 | 5.8 | script much rosier than Q&A up (5.8 vs usual 3.6) |
-| FY2026 Q1 | 2026-05-07 | 34 | 9.67 | 0.0 | 0.0 | 0.0 | 7.71 | "as you know / obviously" phrases up (2.9 vs usual 1.2); script much rosier than Q&A up (7.71 vs usual 4.0) |
+| FY2025 Q4 | 2026-02-11 | 23 | 8.08 | 0.0 | 0.0 | 3.0 | 5.8 | script much rosier than Q&A up (5.8 vs usual 3.6) |
+| FY2026 Q1 | 2026-05-07 | 36 | 9.67 | 0.0 | 0.0 | 0.0 | 7.71 | "as you know / obviously" phrases up (2.9 vs usual 1.2); script much rosier than Q&A up (7.71 vs usual 4.0) |
 | FY2026 Q2 | 2026-08-05 | 90 | 5.53 | 11.1 | 0.0 | 4.46 | 4.27 | analyst skepticism up (4.46 vs usual 1.8); non-answers up (11.1 vs usual 3.7); analyst tone down (0 vs usual 4.2) |
 | FY2026 Q3 | 2026-11-04 | 98 | 4.88 | 21.4 | 0.0 | 7.36 | 4.43 | non-answers up (21.4 vs usual 4.6); analyst skepticism up (7.36 vs usual 2.1); analyst tone down (-6.31 vs usual 3.7) |
 
