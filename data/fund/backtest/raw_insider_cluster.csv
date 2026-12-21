@@ -1922,26 +1922,35 @@ date,ticker,signal,strength,company,detail,link,source,month
 2026-12-01 00:00:00,BHR,insider_cluster,0.65,Braemar Hotels & Resorts Inc.,2 insiders bought $0.33M (CEO/CFO: yes).,http://openinsider.com/BHR,history,2026-12
 2026-12-01 00:00:00,BKD,insider_cluster,0.65,Brookdale Senior Living Inc.,2 insiders bought $0.56M (CEO/CFO: yes).,http://openinsider.com/BKD,history,2026-12
 2026-12-10 00:00:00,BKV,insider_cluster,0.75,Bkv Corp,2 insiders bought $1.08M (CEO/CFO: yes).,http://openinsider.com/BKV,history,2026-12
+2026-12-18 00:00:00,BORR,insider_cluster,0.75,Borr Drilling Ltd,2 insiders bought $1.08M (CEO/CFO: yes).,http://openinsider.com/BORR,history,2026-12
 2026-12-08 00:00:00,BZUN,insider_cluster,0.65,Baozun Inc.,2 insiders bought $0.23M (CEO/CFO: yes).,http://openinsider.com/BZUN,history,2026-12
 2026-12-15 00:00:00,CAPL,insider_cluster,0.6,Crossamerica Partners LP,3 insiders bought $0.38M (CEO/CFO: no).,http://openinsider.com/CAPL,history,2026-12
 2026-12-10 00:00:00,CLF,insider_cluster,0.75,Cleveland-Cliffs Inc.,2 insiders bought $2.22M (CEO/CFO: yes).,http://openinsider.com/CLF,history,2026-12
+2026-12-17 00:00:00,CMCL,insider_cluster,0.6,Caledonia Mining Corp Plc,3 insiders bought $0.39M (CEO/CFO: no).,http://openinsider.com/CMCL,history,2026-12
 2026-12-09 00:00:00,CTRN,insider_cluster,0.75,Citi Trends Inc,4 insiders bought $0.33M (CEO/CFO: no).,http://openinsider.com/CTRN,history,2026-12
 2026-12-09 00:00:00,DEI,insider_cluster,0.75,Douglas Emmett Inc,2 insiders bought $2.00M (CEO/CFO: yes).,http://openinsider.com/DEI,history,2026-12
+2026-12-18 00:00:00,ELUT,insider_cluster,0.65,Elutia Inc.,2 insiders bought $0.39M (CEO/CFO: yes).,http://openinsider.com/ELUT,history,2026-12
 2026-12-15 00:00:00,EQBK,insider_cluster,0.65,Equity Bancshares Inc,2 insiders bought $0.23M (CEO/CFO: yes).,http://openinsider.com/EQBK,history,2026-12
 2026-12-03 00:00:00,FIVN,insider_cluster,0.75,"Five9, Inc.",2 insiders bought $1.78M (CEO/CFO: yes).,http://openinsider.com/FIVN,history,2026-12
 2026-12-15 00:00:00,FRME,insider_cluster,0.65,First Merchants Corp,2 insiders bought $0.43M (CEO/CFO: yes).,http://openinsider.com/FRME,history,2026-12
 2026-12-03 00:00:00,GPRE,insider_cluster,0.8,Green Plains Inc.,3 insiders bought $0.22M (CEO/CFO: yes).,http://openinsider.com/GPRE,history,2026-12
 2026-12-02 00:00:00,IESC,insider_cluster,0.9,"Ies Holdings, Inc.",3 insiders bought $1.18M (CEO/CFO: yes).,http://openinsider.com/IESC,history,2026-12
+2026-12-16 00:00:00,LFMD,insider_cluster,0.95,"Lifemd, Inc.",4 insiders bought $0.29M (CEO/CFO: yes).,http://openinsider.com/LFMD,history,2026-12
+2026-12-18 00:00:00,LIS,insider_cluster,0.65,Lis Technologies Inc,2 insiders bought $0.49M (CEO/CFO: yes).,http://openinsider.com/LIS,history,2026-12
 2026-12-14 00:00:00,LOGC,insider_cluster,0.75,Contextlogic Holdings Inc.,2 insiders bought $2.29M (CEO/CFO: yes).,http://openinsider.com/LOGC,history,2026-12
 2026-12-09 00:00:00,LUMN,insider_cluster,0.65,"Lumen Technologies, Inc.",2 insiders bought $0.30M (CEO/CFO: yes).,http://openinsider.com/LUMN,history,2026-12
 2026-12-10 00:00:00,MTDR,insider_cluster,0.65,Matador Resources Co,2 insiders bought $0.45M (CEO/CFO: yes).,http://openinsider.com/MTDR,history,2026-12
+2026-12-16 00:00:00,NKLR,insider_cluster,0.75,Terra Innovatum Global N.V.,2 insiders bought $1.48M (CEO/CFO: yes).,http://openinsider.com/NKLR,history,2026-12
 2026-12-07 00:00:00,NTRP,insider_cluster,0.75,"Nexttrip, Inc.",2 insiders bought $1.42M (CEO/CFO: yes).,http://openinsider.com/NTRP,history,2026-12
 2026-12-07 00:00:00,PRFX,insider_cluster,0.65,Prf Technologies Ltd.,2 insiders bought $0.22M (CEO/CFO: yes).,http://openinsider.com/PRFX,history,2026-12
 2026-12-09 00:00:00,REI,insider_cluster,0.8,"Ring Energy, Inc.",3 insiders bought $0.21M (CEO/CFO: yes).,http://openinsider.com/REI,history,2026-12
 2026-12-04 00:00:00,RELY,insider_cluster,0.75,"Remitly Global, Inc.",2 insiders bought $1.19M (CEO/CFO: yes).,http://openinsider.com/RELY,history,2026-12
+2026-12-18 00:00:00,SPTX,insider_cluster,0.6,"Seaport Therapeutics, Inc.",3 insiders bought $0.75M (CEO/CFO: no).,http://openinsider.com/SPTX,history,2026-12
 2026-12-07 00:00:00,TISI,insider_cluster,0.75,Team Inc,2 insiders bought $1.09M (CEO/CFO: yes).,http://openinsider.com/TISI,history,2026-12
 2026-12-07 00:00:00,TMC,insider_cluster,0.8,Tmc the Metals Co Inc.,3 insiders bought $0.95M (CEO/CFO: yes).,http://openinsider.com/TMC,history,2026-12
+2026-12-17 00:00:00,TMCR,insider_cluster,0.65,Metals Royalty Co Inc.,2 insiders bought $0.27M (CEO/CFO: yes).,http://openinsider.com/TMCR,history,2026-12
 2026-12-01 00:00:00,TMS,insider_cluster,1.0,Teamshares Inc,4 insiders bought $1.70M (CEO/CFO: yes).,http://openinsider.com/TMS,history,2026-12
 2026-12-11 00:00:00,UEC,insider_cluster,0.8,Uranium Energy Corp,3 insiders bought $0.25M (CEO/CFO: yes).,http://openinsider.com/UEC,history,2026-12
 2026-12-02 00:00:00,UVV,insider_cluster,0.65,Universal Corp /Va/,2 insiders bought $0.53M (CEO/CFO: yes).,http://openinsider.com/UVV,history,2026-12
+2026-12-17 00:00:00,XPRO,insider_cluster,0.65,Expro Ltd,2 insiders bought $0.36M (CEO/CFO: yes).,http://openinsider.com/XPRO,history,2026-12
 2026-12-04 00:00:00,XRN,insider_cluster,0.75,Chiron Real Estate Inc.,2 insiders bought $1.40M (CEO/CFO: yes).,http://openinsider.com/XRN,history,2026-12

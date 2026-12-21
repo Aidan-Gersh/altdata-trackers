@@ -15674,142 +15674,162 @@ date,ticker,signal,strength,company,detail,link,source,month
 2026-11-30,AAME,distress,2.0,ATLANTIC AMERICAN CORP,delisting_notice,https://www.sec.gov/Archives/edgar/data/8177/000114036126046110/0001140361-26-046110-index.htm,history,2026-11
 2026-11-30,ABX,distress,2.0,"Abacus Global Management, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1814287/000162828026076124/0001628280-26-076124-index.htm,history,2026-11
 2026-11-30,QSPC,distress,2.0,"Quantum Space, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/2145371/000121390026124660/0001213900-26-124660-index.htm,history,2026-11
-2026-12-01 00:00:00,TPCS,distress,2.0,TECHPRECISION CORP,delisting_notice,https://www.sec.gov/Archives/edgar/data/1328792/000110465926133426/0001104659-26-133426-index.htm,history,2026-12
-2026-12-01 00:00:00,JELD,distress,5.0,"JELD-WEN Holding, Inc.",exchange_offer,https://www.sec.gov/Archives/edgar/data/1674335/000167433526000146/0001674335-26-000146-index.htm,history,2026-12
-2026-12-01 00:00:00,VGAS,distress,3.0,"Verde Clean Fuels, Inc.",strategic_alternatives,https://www.sec.gov/Archives/edgar/data/1841425/000162828026076490/0001628280-26-076490-index.htm,history,2026-12
-2026-12-01 00:00:00,ALF,distress,2.0,Centurion Acquisition Corp.,delisting_notice,https://www.sec.gov/Archives/edgar/data/2010930/000121390026125518/0001213900-26-125518-index.htm,history,2026-12
-2026-12-01 00:00:00,BREZ,distress,2.0,Breeze Acquisition Corp. II,delisting_notice,https://www.sec.gov/Archives/edgar/data/2095443/000121390026125564/0001213900-26-125564-index.htm,history,2026-12
-2026-12-01 00:00:00,OPTU,distress,8.0,"Optimum Communications, Inc.",acceleration,https://www.sec.gov/Archives/edgar/data/1702780/000170278026000080/0001702780-26-000080-index.htm,history,2026-12
 2026-12-01 00:00:00,SRTM,distress,3.0,Stratum Holdings Corp.,going_concern,https://www.sec.gov/Archives/edgar/data/1879403/000143774926038491/0001437749-26-038491-index.htm,history,2026-12
-2026-12-01 00:00:00,VATE,distress,8.0,INNOVATE Corp.,grace_period,https://www.sec.gov/Archives/edgar/data/1006837/000100683726000144/0001006837-26-000144-index.htm,history,2026-12
+2026-12-01 00:00:00,OPTU,distress,8.0,"Optimum Communications, Inc.",acceleration,https://www.sec.gov/Archives/edgar/data/1702780/000170278026000080/0001702780-26-000080-index.htm,history,2026-12
+2026-12-01 00:00:00,JELD,distress,5.0,"JELD-WEN Holding, Inc.",exchange_offer,https://www.sec.gov/Archives/edgar/data/1674335/000167433526000146/0001674335-26-000146-index.htm,history,2026-12
+2026-12-01 00:00:00,BREZ,distress,2.0,Breeze Acquisition Corp. II,delisting_notice,https://www.sec.gov/Archives/edgar/data/2095443/000121390026125564/0001213900-26-125564-index.htm,history,2026-12
+2026-12-01 00:00:00,TPCS,distress,2.0,TECHPRECISION CORP,delisting_notice,https://www.sec.gov/Archives/edgar/data/1328792/000110465926133426/0001104659-26-133426-index.htm,history,2026-12
+2026-12-01 00:00:00,ALF,distress,2.0,Centurion Acquisition Corp.,delisting_notice,https://www.sec.gov/Archives/edgar/data/2010930/000121390026125518/0001213900-26-125518-index.htm,history,2026-12
 2026-12-01 00:00:00,PTIV,distress,3.0,Pineapple Financial Inc.,late_filing,https://www.sec.gov/Archives/edgar/data/1938109/000149315226054841/0001493152-26-054841-index.htm,history,2026-12
+2026-12-01 00:00:00,VATE,distress,8.0,INNOVATE Corp.,grace_period,https://www.sec.gov/Archives/edgar/data/1006837/000100683726000144/0001006837-26-000144-index.htm,history,2026-12
 2026-12-01 00:00:00,BEEM,distress,2.0,Beam Global,delisting_notice,https://www.sec.gov/Archives/edgar/data/1398805/000143774926038587/0001437749-26-038587-index.htm,history,2026-12
-2026-12-02 00:00:00,BTBT,distress,2.0,"Bit Digital, Inc",delisting_notice,https://www.sec.gov/Archives/edgar/data/1710350/000121390026126026/0001213900-26-126026-index.htm,history,2026-12
+2026-12-01 00:00:00,VGAS,distress,3.0,"Verde Clean Fuels, Inc.",strategic_alternatives,https://www.sec.gov/Archives/edgar/data/1841425/000162828026076490/0001628280-26-076490-index.htm,history,2026-12
 2026-12-02 00:00:00,EYPT,distress,2.0,"EyePoint, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1314102/000119312526485186/0001193125-26-485186-index.htm,history,2026-12
-2026-12-02 00:00:00,UPXI,distress,2.0,"UPEXI, INC.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1775194/000147793226007375/0001477932-26-007375-index.htm,history,2026-12
-2026-12-02 00:00:00,AOMC,distress,2.0,ODYSSEY MARINE EXPLORATION INC,delisting_notice,https://www.sec.gov/Archives/edgar/data/798528/000119312526485080/0001193125-26-485080-index.htm,history,2026-12
+2026-12-02 00:00:00,NPWR,distress,2.0,Net Power Inc.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1845437/000110465926133820/0001104659-26-133820-index.htm,history,2026-12
+2026-12-02 00:00:00,BTBT,distress,2.0,"Bit Digital, Inc",delisting_notice,https://www.sec.gov/Archives/edgar/data/1710350/000121390026126026/0001213900-26-126026-index.htm,history,2026-12
+2026-12-02 00:00:00,REBN,distress,2.0,"Reborn Coffee, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1707910/000121390026126063/0001213900-26-126063-index.htm,history,2026-12
 2026-12-02 00:00:00,BZAI,distress,2.0,"Blaize Holdings, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1871638/000187163826000095/0001871638-26-000095-index.htm,history,2026-12
 2026-12-02 00:00:00,XCUR,distress,3.0,"EXICURE, INC.",strategic_alternatives,https://www.sec.gov/Archives/edgar/data/1698530/000119312526484116/0001193125-26-484116-index.htm,history,2026-12
+2026-12-02 00:00:00,UPXI,distress,2.0,"UPEXI, INC.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1775194/000147793226007375/0001477932-26-007375-index.htm,history,2026-12
 2026-12-02 00:00:00,CETY,distress,2.0,"Clean Energy Technologies, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1329606/000149315226054872/0001493152-26-054872-index.htm,history,2026-12
-2026-12-02 00:00:00,NPWR,distress,2.0,Net Power Inc.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1845437/000110465926133820/0001104659-26-133820-index.htm,history,2026-12
-2026-12-02 00:00:00,REBN,distress,2.0,"Reborn Coffee, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1707910/000121390026126063/0001213900-26-126063-index.htm,history,2026-12
-2026-12-03 00:00:00,VHUB,distress,2.0,"VenHub Global, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1972234/000121390026126506/0001213900-26-126506-index.htm,history,2026-12
-2026-12-03 00:00:00,AFJK,distress,2.0,"Aimei Health Technology Co., Ltd.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1979005/000149315226055253/0001493152-26-055253-index.htm,history,2026-12
-2026-12-03 00:00:00,BMEA,distress,2.0,"Biomea Fusion, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1840439/000119312526486680/0001193125-26-486680-index.htm,history,2026-12
-2026-12-03 00:00:00,FACT,distress,2.0,FACT II Acquisition Corp.,delisting_notice,https://www.sec.gov/Archives/edgar/data/2028935/000121390026126467/0001213900-26-126467-index.htm,history,2026-12
-2026-12-03 00:00:00,NORD,distress,3.0,Nordicus Partners Corp,going_concern,https://www.sec.gov/Archives/edgar/data/1011060/000149315226055234/0001493152-26-055234-index.htm,history,2026-12
+2026-12-03 00:00:00,INV,distress,8.0,"Innventure, Inc.",acceleration,https://www.sec.gov/Archives/edgar/data/2001557/000200155726000209/0002001557-26-000209-index.htm,history,2026-12
 2026-12-03 00:00:00,TPCS,distress,3.0,TECHPRECISION CORP,going_concern,https://www.sec.gov/Archives/edgar/data/1328792/000110465926134346/0001104659-26-134346-index.htm,history,2026-12
 2026-12-03 00:00:00,INV,bankrupt,1.0,"Innventure, Inc.",chapter11,https://www.sec.gov/Archives/edgar/data/2001557/000200155726000209/0002001557-26-000209-index.htm,history,2026-12
-2026-12-03 00:00:00,INV,distress,8.0,"Innventure, Inc.",acceleration,https://www.sec.gov/Archives/edgar/data/2001557/000200155726000209/0002001557-26-000209-index.htm,history,2026-12
-2026-12-03 00:00:00,LE,distress,3.0,"LANDS' END, INC.",strategic_alternatives,https://www.sec.gov/Archives/edgar/data/799288/000119312526485898/0001193125-26-485898-index.htm,history,2026-12
 2026-12-03 00:00:00,VSXY,distress,3.0,Victoria's Secret & Co.,strategic_alternatives,https://www.sec.gov/Archives/edgar/data/1856437/000185643726000029/0001856437-26-000029-index.htm,history,2026-12
-2026-12-04 00:00:00,GUTS,distress,2.0,"FRACTYL HEALTH, INC.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1572616/000119312526488409/0001193125-26-488409-index.htm,history,2026-12
-2026-12-04 00:00:00,INV,distress,2.0,"Innventure, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/2001557/000200155726000211/0002001557-26-000211-index.htm,history,2026-12
-2026-12-04 00:00:00,NVDA,distress,3.0,NVIDIA CORP,late_filing,https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm,history,2026-12
-2026-12-04 00:00:00,GROV,distress,2.0,"Grove Collaborative Holdings, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1841761/000184176126000131/0001841761-26-000131-index.htm,history,2026-12
-2026-12-04 00:00:00,WKSP,distress,2.0,Worksport Ltd,delisting_notice,https://www.sec.gov/Archives/edgar/data/1096275/000143774926038945/0001437749-26-038945-index.htm,history,2026-12
-2026-12-04 00:00:00,AREC,distress,3.0,American Resources Corp,going_concern,https://www.sec.gov/Archives/edgar/data/1590715/000147793226007420/0001477932-26-007420-index.htm,history,2026-12
-2026-12-04 00:00:00,CNTY,distress,2.0,CENTURY CASINOS INC /CO/,delisting_notice,https://www.sec.gov/Archives/edgar/data/911147/000091114726000061/0000911147-26-000061-index.htm,history,2026-12
-2026-12-04 00:00:00,PECE,distress,7.0,Peace Acquisition Corp.,tsa,https://www.sec.gov/Archives/edgar/data/2088626/000149315226055344/0001493152-26-055344-index.htm,history,2026-12
+2026-12-03 00:00:00,LE,distress,3.0,"LANDS' END, INC.",strategic_alternatives,https://www.sec.gov/Archives/edgar/data/799288/000119312526485898/0001193125-26-485898-index.htm,history,2026-12
+2026-12-03 00:00:00,FACT,distress,2.0,FACT II Acquisition Corp.,delisting_notice,https://www.sec.gov/Archives/edgar/data/2028935/000121390026126467/0001213900-26-126467-index.htm,history,2026-12
+2026-12-03 00:00:00,VHUB,distress,2.0,"VenHub Global, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1972234/000121390026126506/0001213900-26-126506-index.htm,history,2026-12
+2026-12-03 00:00:00,BMEA,distress,2.0,"Biomea Fusion, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1840439/000119312526486680/0001193125-26-486680-index.htm,history,2026-12
+2026-12-03 00:00:00,AFJK,distress,2.0,"Aimei Health Technology Co., Ltd.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1979005/000149315226055253/0001493152-26-055253-index.htm,history,2026-12
+2026-12-03 00:00:00,NORD,distress,3.0,Nordicus Partners Corp,going_concern,https://www.sec.gov/Archives/edgar/data/1011060/000149315226055234/0001493152-26-055234-index.htm,history,2026-12
 2026-12-04 00:00:00,CETY,distress,3.0,"Clean Energy Technologies, Inc.",going_concern,https://www.sec.gov/Archives/edgar/data/1329606/000149315226055325/0001493152-26-055325-index.htm,history,2026-12
+2026-12-04 00:00:00,SHPH,distress,2.0,"Shuttle Pharmaceuticals Holdings, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1757499/000149315226055421/0001493152-26-055421-index.htm,history,2026-12
+2026-12-04 00:00:00,CNTY,distress,2.0,CENTURY CASINOS INC /CO/,delisting_notice,https://www.sec.gov/Archives/edgar/data/911147/000091114726000061/0000911147-26-000061-index.htm,history,2026-12
+2026-12-04 00:00:00,FFAI,distress,2.0,FARADAY FUTURE INTELLIGENT ELECTRIC INC.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1805521/000121390026126904/0001213900-26-126904-index.htm,history,2026-12
+2026-12-04 00:00:00,GROV,distress,2.0,"Grove Collaborative Holdings, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1841761/000184176126000131/0001841761-26-000131-index.htm,history,2026-12
+2026-12-04 00:00:00,GUTS,distress,2.0,"FRACTYL HEALTH, INC.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1572616/000119312526488409/0001193125-26-488409-index.htm,history,2026-12
+2026-12-04 00:00:00,AIRE,distress,2.0,reAlpha Tech Corp.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1859199/000121390026126938/0001213900-26-126938-index.htm,history,2026-12
+2026-12-04 00:00:00,EFTY,distress,2.0,"ETOILES CAPITAL GROUP CO., LTD",delisting_notice,https://www.sec.gov/Archives/edgar/data/2058349/000121390026126662/0001213900-26-126662-index.htm,history,2026-12
+2026-12-04 00:00:00,NVDA,distress,3.0,NVIDIA CORP,late_filing,https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm,history,2026-12
+2026-12-04 00:00:00,BCDA,distress,2.0,"BioCardia, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/925741/000143774926038937/0001437749-26-038937-index.htm,history,2026-12
+2026-12-04 00:00:00,WETH,distress,2.0,Wetouch Technology Inc.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1826660/000121390026126901/0001213900-26-126901-index.htm,history,2026-12
+2026-12-04 00:00:00,FTCI,distress,2.0,"FTC Solar, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1828161/000119312526488410/0001193125-26-488410-index.htm,history,2026-12
+2026-12-04 00:00:00,SKYX,distress,2.0,SKYX Platforms Corp.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1598981/000149315226055451/0001493152-26-055451-index.htm,history,2026-12
+2026-12-04 00:00:00,AREC,distress,3.0,American Resources Corp,going_concern,https://www.sec.gov/Archives/edgar/data/1590715/000147793226007420/0001477932-26-007420-index.htm,history,2026-12
+2026-12-04 00:00:00,ASPC,distress,2.0,ASPAC III Acquisition Corp.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1890361/000121390026126874/0001213900-26-126874-index.htm,history,2026-12
+2026-12-04 00:00:00,COPR,distress,3.0,Idaho Copper Corp,going_concern,https://www.sec.gov/Archives/edgar/data/1263364/000149315226055444/0001493152-26-055444-index.htm,history,2026-12
+2026-12-04 00:00:00,FLL,distress,2.0,FULL HOUSE RESORTS INC,delisting_notice,https://www.sec.gov/Archives/edgar/data/891482/000089148226000053/0000891482-26-000053-index.htm,history,2026-12
+2026-12-04 00:00:00,PECE,distress,7.0,Peace Acquisition Corp.,tsa,https://www.sec.gov/Archives/edgar/data/2088626/000149315226055344/0001493152-26-055344-index.htm,history,2026-12
+2026-12-04 00:00:00,INV,distress,2.0,"Innventure, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/2001557/000200155726000211/0002001557-26-000211-index.htm,history,2026-12
+2026-12-04 00:00:00,WKSP,distress,2.0,Worksport Ltd,delisting_notice,https://www.sec.gov/Archives/edgar/data/1096275/000143774926038945/0001437749-26-038945-index.htm,history,2026-12
 2026-12-04 00:00:00,MDIA,distress,8.0,Mediaco Holding Inc.,acceleration,https://www.sec.gov/Archives/edgar/data/1784254/000178425426000059/0001784254-26-000059-index.htm,history,2026-12
 2026-12-04 00:00:00,NMTC,distress,2.0,NEUROONE MEDICAL TECHNOLOGIES Corp,delisting_notice,https://www.sec.gov/Archives/edgar/data/1500198/000121390026126922/0001213900-26-126922-index.htm,history,2026-12
-2026-12-04 00:00:00,SHPH,distress,2.0,"Shuttle Pharmaceuticals Holdings, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1757499/000149315226055421/0001493152-26-055421-index.htm,history,2026-12
-2026-12-04 00:00:00,FLL,distress,2.0,FULL HOUSE RESORTS INC,delisting_notice,https://www.sec.gov/Archives/edgar/data/891482/000089148226000053/0000891482-26-000053-index.htm,history,2026-12
-2026-12-04 00:00:00,ASPC,distress,2.0,ASPAC III Acquisition Corp.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1890361/000121390026126874/0001213900-26-126874-index.htm,history,2026-12
-2026-12-04 00:00:00,FFAI,distress,2.0,FARADAY FUTURE INTELLIGENT ELECTRIC INC.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1805521/000121390026126904/0001213900-26-126904-index.htm,history,2026-12
-2026-12-04 00:00:00,SKYX,distress,2.0,SKYX Platforms Corp.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1598981/000149315226055451/0001493152-26-055451-index.htm,history,2026-12
-2026-12-04 00:00:00,FTCI,distress,2.0,"FTC Solar, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1828161/000119312526488410/0001193125-26-488410-index.htm,history,2026-12
-2026-12-04 00:00:00,WETH,distress,2.0,Wetouch Technology Inc.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1826660/000121390026126901/0001213900-26-126901-index.htm,history,2026-12
-2026-12-04 00:00:00,BCDA,distress,2.0,"BioCardia, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/925741/000143774926038937/0001437749-26-038937-index.htm,history,2026-12
-2026-12-04 00:00:00,EFTY,distress,2.0,"ETOILES CAPITAL GROUP CO., LTD",delisting_notice,https://www.sec.gov/Archives/edgar/data/2058349/000121390026126662/0001213900-26-126662-index.htm,history,2026-12
-2026-12-04 00:00:00,AIRE,distress,2.0,reAlpha Tech Corp.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1859199/000121390026126938/0001213900-26-126938-index.htm,history,2026-12
-2026-12-04 00:00:00,COPR,distress,3.0,Idaho Copper Corp,going_concern,https://www.sec.gov/Archives/edgar/data/1263364/000149315226055444/0001493152-26-055444-index.htm,history,2026-12
-2026-12-07 00:00:00,GDC,distress,2.0,GD Culture Group Ltd,delisting_notice,https://www.sec.gov/Archives/edgar/data/1641398/000121390026127306/0001213900-26-127306-index.htm,history,2026-12
-2026-12-07 00:00:00,AIAI,distress,2.0,AIAI Holdings Corp,delisting_notice,https://www.sec.gov/Archives/edgar/data/2096362/000149315226055665/0001493152-26-055665-index.htm,history,2026-12
-2026-12-07 00:00:00,BRTX,distress,2.0,"BioRestorative Therapies, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1505497/000121390026127055/0001213900-26-127055-index.htm,history,2026-12
-2026-12-07 00:00:00,CABR,distress,2.0,"Caring Brands, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/2020737/000149315226055516/0001493152-26-055516-index.htm,history,2026-12
 2026-12-07 00:00:00,CABO,distress,8.0,"Cable One, Inc.",grace_period,https://www.sec.gov/Archives/edgar/data/1632127/000095015726001319/0000950157-26-001319-index.htm,history,2026-12
+2026-12-07 00:00:00,AIAI,distress,2.0,AIAI Holdings Corp,delisting_notice,https://www.sec.gov/Archives/edgar/data/2096362/000149315226055665/0001493152-26-055665-index.htm,history,2026-12
 2026-12-07 00:00:00,AZIO,distress,2.0,"AZIO AI HOLDINGS, INC.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1563568/000143774926038976/0001437749-26-038976-index.htm,history,2026-12
 2026-12-07 00:00:00,CAPN,distress,2.0,Cayson Acquisition Corp,delisting_notice,https://www.sec.gov/Archives/edgar/data/2024203/000149315226055485/0001493152-26-055485-index.htm,history,2026-12
-2026-12-08 00:00:00,BZFD,distress,2.0,"BuzzFeed, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1828972/000182897226000186/0001828972-26-000186-index.htm,history,2026-12
-2026-12-08 00:00:00,AMST,distress,2.0,Amesite Inc.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1807166/000121390026127690/0001213900-26-127690-index.htm,history,2026-12
-2026-12-08 00:00:00,UROY,distress,3.0,Uranium Royalty Corp.,going_concern,https://www.sec.gov/Archives/edgar/data/2143673/000119312526490027/0001193125-26-490027-index.htm,history,2026-12
-2026-12-08 00:00:00,VECA,distress,3.0,Vernal Capital Acquisition Corp.,going_concern,https://www.sec.gov/Archives/edgar/data/2081690/000121390026127691/0001213900-26-127691-index.htm,history,2026-12
+2026-12-07 00:00:00,BRTX,distress,2.0,"BioRestorative Therapies, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1505497/000121390026127055/0001213900-26-127055-index.htm,history,2026-12
+2026-12-07 00:00:00,GDC,distress,2.0,GD Culture Group Ltd,delisting_notice,https://www.sec.gov/Archives/edgar/data/1641398/000121390026127306/0001213900-26-127306-index.htm,history,2026-12
+2026-12-07 00:00:00,CABR,distress,2.0,"Caring Brands, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/2020737/000149315226055516/0001493152-26-055516-index.htm,history,2026-12
+2026-12-08 00:00:00,GLOO,distress,3.0,"Gloo Holdings, Inc.",going_concern,https://www.sec.gov/Archives/edgar/data/2069785/000119312526491062/0001193125-26-491062-index.htm,history,2026-12
 2026-12-08 00:00:00,FBLG,distress,2.0,"FibroBiologics, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1958777/000119312526489977/0001193125-26-489977-index.htm,history,2026-12
+2026-12-08 00:00:00,BZFD,distress,2.0,"BuzzFeed, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1828972/000182897226000186/0001828972-26-000186-index.htm,history,2026-12
 2026-12-08 00:00:00,BRLS,distress,2.0,Borealis Foods Inc.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1852973/000121390026127668/0001213900-26-127668-index.htm,history,2026-12
+2026-12-08 00:00:00,AMST,distress,2.0,Amesite Inc.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1807166/000121390026127690/0001213900-26-127690-index.htm,history,2026-12
 2026-12-08 00:00:00,IMUX,distress,3.0,"IMMUNIC, INC.",strategic_alternatives,https://www.sec.gov/Archives/edgar/data/1280776/000119380526001583/0001193805-26-001583-index.htm,history,2026-12
 2026-12-08 00:00:00,NTRB,distress,3.0,NutriBand Inc.,going_concern,https://www.sec.gov/Archives/edgar/data/1676047/000121390026127694/0001213900-26-127694-index.htm,history,2026-12
 2026-12-08 00:00:00,ITP,distress,3.0,"IT TECH PACKAGING, INC.",going_concern,https://www.sec.gov/Archives/edgar/data/1358190/000121390026127672/0001213900-26-127672-index.htm,history,2026-12
-2026-12-08 00:00:00,GLOO,distress,3.0,"Gloo Holdings, Inc.",going_concern,https://www.sec.gov/Archives/edgar/data/2069785/000119312526491062/0001193125-26-491062-index.htm,history,2026-12
+2026-12-08 00:00:00,UROY,distress,3.0,Uranium Royalty Corp.,going_concern,https://www.sec.gov/Archives/edgar/data/2143673/000119312526490027/0001193125-26-490027-index.htm,history,2026-12
+2026-12-08 00:00:00,VECA,distress,3.0,Vernal Capital Acquisition Corp.,going_concern,https://www.sec.gov/Archives/edgar/data/2081690/000121390026127691/0001213900-26-127691-index.htm,history,2026-12
+2026-12-09 00:00:00,VERU,distress,3.0,VERU INC.,going_concern,https://www.sec.gov/Archives/edgar/data/863894/000143774926039188/0001437749-26-039188-index.htm,history,2026-12
 2026-12-09 00:00:00,UPLD,distress,2.0,"Upland Software, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1505155/000150515526000089/0001505155-26-000089-index.htm,history,2026-12
-2026-12-09 00:00:00,ALZN,distress,3.0,"Alzamend Neuro, Inc.",going_concern,https://www.sec.gov/Archives/edgar/data/1677077/000121465926015286/0001214659-26-015286-index.htm,history,2026-12
-2026-12-09 00:00:00,POLA,distress,2.0,"Polar Power, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1622345/000149315226055998/0001493152-26-055998-index.htm,history,2026-12
 2026-12-09 00:00:00,BLND,distress,2.0,"Blend Labs, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1855747/000185574726000077/0001855747-26-000077-index.htm,history,2026-12
 2026-12-09 00:00:00,CJMB,distress,2.0,CALLAN JMB INC.,delisting_notice,https://www.sec.gov/Archives/edgar/data/2032545/000149315226056027/0001493152-26-056027-index.htm,history,2026-12
-2026-12-09 00:00:00,VERU,distress,3.0,VERU INC.,going_concern,https://www.sec.gov/Archives/edgar/data/863894/000143774926039188/0001437749-26-039188-index.htm,history,2026-12
-2026-12-09 00:00:00,RPID,distress,2.0,"RAPID MICRO BIOSYSTEMS, INC.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1380106/000110465926135829/0001104659-26-135829-index.htm,history,2026-12
 2026-12-09 00:00:00,DRMA,distress,2.0,"Dermata Therapeutics, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1853816/000149315226055965/0001493152-26-055965-index.htm,history,2026-12
 2026-12-09 00:00:00,VERU,distress,7.0,VERU INC.,forbearance,https://www.sec.gov/Archives/edgar/data/863894/000143774926039188/0001437749-26-039188-index.htm,history,2026-12
-2026-12-10 00:00:00,ACTU,distress,2.0,"ACTUATE THERAPEUTICS, INC.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1652935/000168316826009417/0001683168-26-009417-index.htm,history,2026-12
-2026-12-10 00:00:00,AHT,distress,2.0,ASHFORD HOSPITALITY TRUST INC,delisting_notice,https://www.sec.gov/Archives/edgar/data/1232582/000123258226000232/0001232582-26-000232-index.htm,history,2026-12
-2026-12-10 00:00:00,VS,distress,2.0,Versus Systems Inc.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1701963/000121390026128404/0001213900-26-128404-index.htm,history,2026-12
-2026-12-10 00:00:00,SCQC,distress,3.0,SPACCircle Acquisition Corp.,going_concern,https://www.sec.gov/Archives/edgar/data/2131303/000118518526005938/0001185185-26-005938-index.htm,history,2026-12
+2026-12-09 00:00:00,POLA,distress,2.0,"Polar Power, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1622345/000149315226055998/0001493152-26-055998-index.htm,history,2026-12
+2026-12-09 00:00:00,ALZN,distress,3.0,"Alzamend Neuro, Inc.",going_concern,https://www.sec.gov/Archives/edgar/data/1677077/000121465926015286/0001214659-26-015286-index.htm,history,2026-12
 2026-12-10 00:00:00,RNAQ,distress,7.0,Rainier Acquisition Corp,tsa,https://www.sec.gov/Archives/edgar/data/2147219/000110465926136116/0001104659-26-136116-index.htm,history,2026-12
-2026-12-10 00:00:00,CMTL,distress,4.0,COMTECH TELECOMMUNICATIONS CORP /DE/,covenant_waiver,https://www.sec.gov/Archives/edgar/data/23197/000002319726000134/0000023197-26-000134-index.htm,history,2026-12
-2026-12-10 00:00:00,IBAC,distress,3.0,IB Acquisition Corp.,going_concern,https://www.sec.gov/Archives/edgar/data/1998781/000149315226056241/0001493152-26-056241-index.htm,history,2026-12
-2026-12-10 00:00:00,OXBR,distress,2.0,OXBRIDGE RE HOLDINGS Ltd,delisting_notice,https://www.sec.gov/Archives/edgar/data/1584831/000149315226056225/0001493152-26-056225-index.htm,history,2026-12
 2026-12-10 00:00:00,CMTL,distress,3.0,COMTECH TELECOMMUNICATIONS CORP /DE/,going_concern,https://www.sec.gov/Archives/edgar/data/23197/000002319726000133/0000023197-26-000133-index.htm,history,2026-12
-2026-12-10 00:00:00,LVWR,bankrupt,1.0,"LiveWire Group, Inc.",chapter11,https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/0001898795-26-000141-index.htm,history,2026-12
+2026-12-10 00:00:00,IBAC,distress,3.0,IB Acquisition Corp.,going_concern,https://www.sec.gov/Archives/edgar/data/1998781/000149315226056241/0001493152-26-056241-index.htm,history,2026-12
+2026-12-10 00:00:00,VS,distress,2.0,Versus Systems Inc.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1701963/000121390026128404/0001213900-26-128404-index.htm,history,2026-12
 2026-12-10 00:00:00,BNED,distress,2.0,"Barnes & Noble Education, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1634117/000163411726000129/0001634117-26-000129-index.htm,history,2026-12
+2026-12-10 00:00:00,ACTU,distress,2.0,"ACTUATE THERAPEUTICS, INC.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1652935/000168316826009417/0001683168-26-009417-index.htm,history,2026-12
+2026-12-10 00:00:00,SCQC,distress,3.0,SPACCircle Acquisition Corp.,going_concern,https://www.sec.gov/Archives/edgar/data/2131303/000118518526005938/0001185185-26-005938-index.htm,history,2026-12
+2026-12-10 00:00:00,LVWR,bankrupt,1.0,"LiveWire Group, Inc.",chapter11,https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/0001898795-26-000141-index.htm,history,2026-12
 2026-12-10 00:00:00,TYGO,distress,2.0,"TIGO ENERGY, INC.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1855447/000121390026128431/0001213900-26-128431-index.htm,history,2026-12
+2026-12-10 00:00:00,CMTL,distress,4.0,COMTECH TELECOMMUNICATIONS CORP /DE/,covenant_waiver,https://www.sec.gov/Archives/edgar/data/23197/000002319726000134/0000023197-26-000134-index.htm,history,2026-12
+2026-12-10 00:00:00,OXBR,distress,2.0,OXBRIDGE RE HOLDINGS Ltd,delisting_notice,https://www.sec.gov/Archives/edgar/data/1584831/000149315226056225/0001493152-26-056225-index.htm,history,2026-12
 2026-12-10 00:00:00,HUCK,distress,3.0,"Huckleberry.ai, Inc.",late_filing,https://www.sec.gov/Archives/edgar/data/1505952/000162828026078393/0001628280-26-078393-index.htm,history,2026-12
-2026-12-10 00:00:00,LVWR,distress,8.0,"LiveWire Group, Inc.",acceleration,https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/0001898795-26-000141-index.htm,history,2026-12
-2026-12-11 00:00:00,REBN,distress,3.0,"Reborn Coffee, Inc.",going_concern,https://www.sec.gov/Archives/edgar/data/1707910/000121390026128751/0001213900-26-128751-index.htm,history,2026-12
-2026-12-11 00:00:00,OGN,distress,2.0,Organon & Co.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1821825/000119312526493929/0001193125-26-493929-index.htm,history,2026-12
-2026-12-11 00:00:00,CLDI,distress,2.0,"Calidi Biotherapeutics, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1855485/000149315226056433/0001493152-26-056433-index.htm,history,2026-12
-2026-12-11 00:00:00,MYSZ,distress,2.0,"My Size, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1211805/000149315226056471/0001493152-26-056471-index.htm,history,2026-12
-2026-12-11 00:00:00,AVD,distress,2.0,AMERICAN VANGUARD CORP,delisting_notice,https://www.sec.gov/Archives/edgar/data/5981/000119312526494044/0001193125-26-494044-index.htm,history,2026-12
-2026-12-11 00:00:00,BFRI,distress,2.0,Biofrontera Inc.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1858685/000149315226056426/0001493152-26-056426-index.htm,history,2026-12
-2026-12-11 00:00:00,PFX,distress,3.0,PhenixFIN Corp,going_concern,https://www.sec.gov/Archives/edgar/data/1490349/000121390026128651/0001213900-26-128651-index.htm,history,2026-12
-2026-12-11 00:00:00,IMNN,distress,2.0,"Imunon, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/749647/000149315226056430/0001493152-26-056430-index.htm,history,2026-12
-2026-12-11 00:00:00,KAPA,distress,2.0,"Kairos Pharma, LTD.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1962011/000149315226056466/0001493152-26-056466-index.htm,history,2026-12
-2026-12-11 00:00:00,ELWT,distress,2.0,"Elauwit Connection, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/2063863/000110465926136599/0001104659-26-136599-index.htm,history,2026-12
-2026-12-11 00:00:00,REBN,distress,7.0,"Reborn Coffee, Inc.",forbearance,https://www.sec.gov/Archives/edgar/data/1707910/000121390026128751/0001213900-26-128751-index.htm,history,2026-12
-2026-12-11 00:00:00,OPTT,distress,3.0,"Ocean Power Technologies, Inc.",late_filing,https://www.sec.gov/Archives/edgar/data/1378140/000149315226056492/0001493152-26-056492-index.htm,history,2026-12
-2026-12-11 00:00:00,OTAI,distress,3.0,Starlink AI Acquisition Corp,going_concern,https://www.sec.gov/Archives/edgar/data/2094076/000149315226056381/0001493152-26-056381-index.htm,history,2026-12
-2026-12-11 00:00:00,SEAT,distress,7.0,Vivid Seats Inc.,tsa,https://www.sec.gov/Archives/edgar/data/1856031/000119312526494647/0001193125-26-494647-index.htm,history,2026-12
-2026-12-11 00:00:00,TEAD,distress,2.0,Teads Holding Co.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1454938/000145493826000084/0001454938-26-000084-index.htm,history,2026-12
-2026-12-11 00:00:00,SEAT,distress,2.0,Vivid Seats Inc.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1856031/000119312526494647/0001193125-26-494647-index.htm,history,2026-12
 2026-12-11 00:00:00,SMRT,distress,4.0,"SmartRent, Inc.",covenant_waiver,https://www.sec.gov/Archives/edgar/data/1837014/000119312526494548/0001193125-26-494548-index.htm,history,2026-12
-2026-12-11 00:00:00,CNET,distress,2.0,ZW Data Action Technologies Inc.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1376321/000117184326008009/0001171843-26-008009-index.htm,history,2026-12
-2026-12-11 00:00:00,OLOX,distress,2.0,OLENOX INDUSTRIES INC.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1023994/000121390026128974/0001213900-26-128974-index.htm,history,2026-12
+2026-12-11 00:00:00,IMNN,distress,2.0,"Imunon, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/749647/000149315226056430/0001493152-26-056430-index.htm,history,2026-12
+2026-12-11 00:00:00,OPTT,distress,3.0,"Ocean Power Technologies, Inc.",late_filing,https://www.sec.gov/Archives/edgar/data/1378140/000149315226056492/0001493152-26-056492-index.htm,history,2026-12
+2026-12-11 00:00:00,CYAB,distress,2.0,"CYABRA, INC.",delisting_notice,https://www.sec.gov/Archives/edgar/data/2032341/000121390026128917/0001213900-26-128917-index.htm,history,2026-12
 2026-12-11 00:00:00,BNAI,distress,2.0,Brand Engagement Network Inc.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1838163/000149315226056491/0001493152-26-056491-index.htm,history,2026-12
 2026-12-11 00:00:00,CELU,distress,2.0,Celularity Inc,delisting_notice,https://www.sec.gov/Archives/edgar/data/1752828/000149315226056475/0001493152-26-056475-index.htm,history,2026-12
-2026-12-11 00:00:00,CYAB,distress,2.0,"CYABRA, INC.",delisting_notice,https://www.sec.gov/Archives/edgar/data/2032341/000121390026128917/0001213900-26-128917-index.htm,history,2026-12
-2026-12-14 00:00:00,STEM,distress,2.0,"STEM, INC.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1758766/000175876626000100/0001758766-26-000100-index.htm,history,2026-12
-2026-12-14 00:00:00,STEM,distress,3.0,"STEM, INC.",strategic_alternatives,https://www.sec.gov/Archives/edgar/data/1758766/000175876626000100/0001758766-26-000100-index.htm,history,2026-12
-2026-12-14 00:00:00,TLWR,distress,2.0,Talawar Tx Inc.,delisting_notice,https://www.sec.gov/Archives/edgar/data/2140859/000119312526496157/0001193125-26-496157-index.htm,history,2026-12
+2026-12-11 00:00:00,TEAD,distress,2.0,Teads Holding Co.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1454938/000145493826000084/0001454938-26-000084-index.htm,history,2026-12
+2026-12-11 00:00:00,CLDI,distress,2.0,"Calidi Biotherapeutics, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1855485/000149315226056433/0001493152-26-056433-index.htm,history,2026-12
+2026-12-11 00:00:00,OTAI,distress,3.0,Starlink AI Acquisition Corp,going_concern,https://www.sec.gov/Archives/edgar/data/2094076/000149315226056381/0001493152-26-056381-index.htm,history,2026-12
+2026-12-11 00:00:00,SEAT,distress,2.0,Vivid Seats Inc.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1856031/000119312526494647/0001193125-26-494647-index.htm,history,2026-12
+2026-12-11 00:00:00,OLOX,distress,2.0,OLENOX INDUSTRIES INC.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1023994/000121390026128974/0001213900-26-128974-index.htm,history,2026-12
+2026-12-11 00:00:00,AVD,distress,2.0,AMERICAN VANGUARD CORP,delisting_notice,https://www.sec.gov/Archives/edgar/data/5981/000119312526494044/0001193125-26-494044-index.htm,history,2026-12
+2026-12-11 00:00:00,ELWT,distress,2.0,"Elauwit Connection, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/2063863/000110465926136599/0001104659-26-136599-index.htm,history,2026-12
+2026-12-11 00:00:00,REBN,distress,7.0,"Reborn Coffee, Inc.",forbearance,https://www.sec.gov/Archives/edgar/data/1707910/000121390026128751/0001213900-26-128751-index.htm,history,2026-12
+2026-12-11 00:00:00,REBN,distress,3.0,"Reborn Coffee, Inc.",going_concern,https://www.sec.gov/Archives/edgar/data/1707910/000121390026128751/0001213900-26-128751-index.htm,history,2026-12
+2026-12-11 00:00:00,MYSZ,distress,2.0,"My Size, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1211805/000149315226056471/0001493152-26-056471-index.htm,history,2026-12
+2026-12-11 00:00:00,BFRI,distress,2.0,Biofrontera Inc.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1858685/000149315226056426/0001493152-26-056426-index.htm,history,2026-12
+2026-12-11 00:00:00,SEAT,distress,7.0,Vivid Seats Inc.,tsa,https://www.sec.gov/Archives/edgar/data/1856031/000119312526494647/0001193125-26-494647-index.htm,history,2026-12
+2026-12-11 00:00:00,PFX,distress,3.0,PhenixFIN Corp,going_concern,https://www.sec.gov/Archives/edgar/data/1490349/000121390026128651/0001213900-26-128651-index.htm,history,2026-12
+2026-12-11 00:00:00,KAPA,distress,2.0,"Kairos Pharma, LTD.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1962011/000149315226056466/0001493152-26-056466-index.htm,history,2026-12
+2026-12-11 00:00:00,CNET,distress,2.0,ZW Data Action Technologies Inc.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1376321/000117184326008009/0001171843-26-008009-index.htm,history,2026-12
+2026-12-14 00:00:00,GOAI,distress,2.0,Eva Live Inc,delisting_notice,https://www.sec.gov/Archives/edgar/data/1983736/000149315226056668/0001493152-26-056668-index.htm,history,2026-12
 2026-12-14 00:00:00,RFL,distress,2.0,"Rafael Holdings, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1713863/000121390026129319/0001213900-26-129319-index.htm,history,2026-12
+2026-12-14 00:00:00,STEM,distress,2.0,"STEM, INC.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1758766/000175876626000100/0001758766-26-000100-index.htm,history,2026-12
+2026-12-14 00:00:00,KYNB,distress,2.0,"KYNTRA BIO, INC.",delisting_notice,https://www.sec.gov/Archives/edgar/data/921299/000119312526496026/0001193125-26-496026-index.htm,history,2026-12
+2026-12-14 00:00:00,STEM,distress,3.0,"STEM, INC.",strategic_alternatives,https://www.sec.gov/Archives/edgar/data/1758766/000175876626000100/0001758766-26-000100-index.htm,history,2026-12
+2026-12-14 00:00:00,TSQ,distress,2.0,"Townsquare Media, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1499832/000143774926039548/0001437749-26-039548-index.htm,history,2026-12
+2026-12-14 00:00:00,FLEX,distress,3.0,FLEX LTD.,strategic_alternatives,https://www.sec.gov/Archives/edgar/data/866374/000119312526495915/0001193125-26-495915-index.htm,history,2026-12
+2026-12-14 00:00:00,BHAI,distress,3.0,BHAV Acquisition Corp II,going_concern,https://www.sec.gov/Archives/edgar/data/2142627/000118518526006014/0001185185-26-006014-index.htm,history,2026-12
 2026-12-14 00:00:00,USAU,distress,3.0,U.S. GOLD CORP.,going_concern,https://www.sec.gov/Archives/edgar/data/27093/000149315226056505/0001493152-26-056505-index.htm,history,2026-12
 2026-12-14 00:00:00,QRED,distress,3.0,QuasarEdge Acquisition Corp,going_concern,https://www.sec.gov/Archives/edgar/data/2085177/000182912626013417/0001829126-26-013417-index.htm,history,2026-12
-2026-12-14 00:00:00,RFL,distress,3.0,"Rafael Holdings, Inc.",going_concern,https://www.sec.gov/Archives/edgar/data/1713863/000121390026129343/0001213900-26-129343-index.htm,history,2026-12
 2026-12-14 00:00:00,RAC,distress,3.0,Rithm Acquisition Corp.,going_concern,https://www.sec.gov/Archives/edgar/data/2047497/000110465926137006/0001104659-26-137006-index.htm,history,2026-12
-2026-12-14 00:00:00,FLEX,distress,3.0,FLEX LTD.,strategic_alternatives,https://www.sec.gov/Archives/edgar/data/866374/000119312526495915/0001193125-26-495915-index.htm,history,2026-12
-2026-12-14 00:00:00,TSQ,distress,2.0,"Townsquare Media, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1499832/000143774926039548/0001437749-26-039548-index.htm,history,2026-12
-2026-12-14 00:00:00,KYNB,distress,2.0,"KYNTRA BIO, INC.",delisting_notice,https://www.sec.gov/Archives/edgar/data/921299/000119312526496026/0001193125-26-496026-index.htm,history,2026-12
-2026-12-14 00:00:00,GOAI,distress,2.0,Eva Live Inc,delisting_notice,https://www.sec.gov/Archives/edgar/data/1983736/000149315226056668/0001493152-26-056668-index.htm,history,2026-12
-2026-12-14 00:00:00,BHAI,distress,3.0,BHAV Acquisition Corp II,going_concern,https://www.sec.gov/Archives/edgar/data/2142627/000118518526006014/0001185185-26-006014-index.htm,history,2026-12
+2026-12-14 00:00:00,RFL,distress,3.0,"Rafael Holdings, Inc.",going_concern,https://www.sec.gov/Archives/edgar/data/1713863/000121390026129343/0001213900-26-129343-index.htm,history,2026-12
 2026-12-14 00:00:00,CYH,distress,5.0,COMMUNITY HEALTH SYSTEMS INC,exchange_offer,https://www.sec.gov/Archives/edgar/data/1108109/000119312526496043/0001193125-26-496043-index.htm,history,2026-12
-2026-12-15 00:00:00,HUCK,distress,7.0,"Huckleberry.ai, Inc.",forbearance,https://www.sec.gov/Archives/edgar/data/1505952/000162828026079360/0001628280-26-079360-index.htm,history,2026-12
-2026-12-15 00:00:00,LIVE,distress,7.0,LIVE VENTURES Inc,forbearance,https://www.sec.gov/Archives/edgar/data/1045742/000143774926039854/0001437749-26-039854-index.htm,history,2026-12
 2026-12-15 00:00:00,HSCS,distress,3.0,HeartSciences Inc.,going_concern,https://www.sec.gov/Archives/edgar/data/1468492/000143774926039781/0001437749-26-039781-index.htm,history,2026-12
 2026-12-15 00:00:00,ATHR,distress,3.0,"Aether Holdings, Inc.",going_concern,https://www.sec.gov/Archives/edgar/data/2026353/000149315226056873/0001493152-26-056873-index.htm,history,2026-12
-2026-12-15 00:00:00,JELD,distress,2.0,"JELD-WEN Holding, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1674335/000167433526000149/0001674335-26-000149-index.htm,history,2026-12
+2026-12-15 00:00:00,BCTX,distress,3.0,BriaCell Therapeutics Corp.,going_concern,https://www.sec.gov/Archives/edgar/data/1610820/000149315226056857/0001493152-26-056857-index.htm,history,2026-12
+2026-12-15 00:00:00,RFAM,distress,3.0,RF Acquisition Corp III,going_concern,https://www.sec.gov/Archives/edgar/data/2091712/000182912626013462/0001829126-26-013462-index.htm,history,2026-12
+2026-12-15 00:00:00,CNSY,distress,2.0,"CERENOME, INC.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1095981/000119312526497578/0001193125-26-497578-index.htm,history,2026-12
 2026-12-15 00:00:00,YYAI,distress,3.0,AIRWA INC.,late_filing,https://www.sec.gov/Archives/edgar/data/1674440/000149315226056905/0001493152-26-056905-index.htm,history,2026-12
+2026-12-15 00:00:00,JELD,distress,2.0,"JELD-WEN Holding, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1674335/000167433526000149/0001674335-26-000149-index.htm,history,2026-12
 2026-12-15 00:00:00,MSS,distress,3.0,Maison Solutions Inc.,late_filing,https://www.sec.gov/Archives/edgar/data/1892292/000121390026129690/0001213900-26-129690-index.htm,history,2026-12
 2026-12-15 00:00:00,HUCK,distress,3.0,"Huckleberry.ai, Inc.",going_concern,https://www.sec.gov/Archives/edgar/data/1505952/000162828026079360/0001628280-26-079360-index.htm,history,2026-12
 2026-12-15 00:00:00,MWYN,distress,3.0,"Marwynn Holdings, Inc.",going_concern,https://www.sec.gov/Archives/edgar/data/2030522/000121390026129747/0001213900-26-129747-index.htm,history,2026-12
-2026-12-15 00:00:00,CNSY,distress,2.0,"CERENOME, INC.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1095981/000119312526497578/0001193125-26-497578-index.htm,history,2026-12
-2026-12-15 00:00:00,RFAM,distress,3.0,RF Acquisition Corp III,going_concern,https://www.sec.gov/Archives/edgar/data/2091712/000182912626013462/0001829126-26-013462-index.htm,history,2026-12
-2026-12-15 00:00:00,BCTX,distress,3.0,BriaCell Therapeutics Corp.,going_concern,https://www.sec.gov/Archives/edgar/data/1610820/000149315226056857/0001493152-26-056857-index.htm,history,2026-12
+2026-12-16 00:00:00,IHT,distress,3.0,INNSUITES HOSPITALITY TRUST,late_filing,https://www.sec.gov/Archives/edgar/data/82473/000149315226057078/0001493152-26-057078-index.htm,history,2026-12
+2026-12-16 00:00:00,DBGI,distress,2.0,"Digital Brands Group, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1668010/000149315226057035/0001493152-26-057035-index.htm,history,2026-12
+2026-12-16 00:00:00,CHRS,distress,2.0,"Coherus Oncology, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1512762/000110465926137651/0001104659-26-137651-index.htm,history,2026-12
+2026-12-16 00:00:00,SEGG,distress,3.0,Sports Entertainment Gaming Global Corp,going_concern,https://www.sec.gov/Archives/edgar/data/1673481/000149315226056963/0001493152-26-056963-index.htm,history,2026-12
+2026-12-16 00:00:00,LHAI,distress,2.0,Linkhome Holdings Inc.,delisting_notice,https://www.sec.gov/Archives/edgar/data/2017758/000121390026130120/0001213900-26-130120-index.htm,history,2026-12
+2026-12-16 00:00:00,RR,distress,2.0,RICHTECH ROBOTICS INC.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1963685/000121390026130133/0001213900-26-130133-index.htm,history,2026-12
+2026-12-17 00:00:00,OPTU,distress,8.0,"Optimum Communications, Inc.",rsa,https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/0001213900-26-130300-index.htm,history,2026-12
+2026-12-17 00:00:00,OPTU,distress,9.0,"Optimum Communications, Inc.",elected_not_to_pay,https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/0001213900-26-130300-index.htm,history,2026-12
+2026-12-17 00:00:00,OPTU,distress,7.0,"Optimum Communications, Inc.",tsa,https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/0001213900-26-130300-index.htm,history,2026-12
+2026-12-17 00:00:00,OPTU,bankrupt,1.0,"Optimum Communications, Inc.",chapter11,https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/0001213900-26-130300-index.htm,history,2026-12
+2026-12-17 00:00:00,FVN,distress,2.0,Future Vision II Acquisition Corp.,delisting_notice,https://www.sec.gov/Archives/edgar/data/2010653/000182912626013531/0001829126-26-013531-index.htm,history,2026-12
+2026-12-17 00:00:00,OPTU,distress,8.0,"Optimum Communications, Inc.",grace_period,https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/0001213900-26-130300-index.htm,history,2026-12
+2026-12-17 00:00:00,GIPR,distress,2.0,"GENERATION INCOME PROPERTIES, INC.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1651721/000119312526501466/0001193125-26-501466-index.htm,history,2026-12
+2026-12-17 00:00:00,QSEA,distress,2.0,Quartzsea Acquisition Corp,delisting_notice,https://www.sec.gov/Archives/edgar/data/2047455/000182912626013564/0001829126-26-013564-index.htm,history,2026-12
+2026-12-17 00:00:00,EXYN,distress,2.0,"Exyn Technologies, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1960355/000168316826009615/0001683168-26-009615-index.htm,history,2026-12
+2026-12-17 00:00:00,NMTC,distress,3.0,NEUROONE MEDICAL TECHNOLOGIES Corp,going_concern,https://www.sec.gov/Archives/edgar/data/1500198/000121390026130265/0001213900-26-130265-index.htm,history,2026-12
+2026-12-18 00:00:00,OTLK,distress,3.0,"Outlook Therapeutics, Inc.",going_concern,https://www.sec.gov/Archives/edgar/data/1649989/000110465926139146/0001104659-26-139146-index.htm,history,2026-12
+2026-12-18 00:00:00,FWDI,distress,3.0,"Forward Industries, Inc.",going_concern,https://www.sec.gov/Archives/edgar/data/38264/000168316826009669/0001683168-26-009669-index.htm,history,2026-12
+2026-12-18 00:00:00,IHT,distress,3.0,INNSUITES HOSPITALITY TRUST,going_concern,https://www.sec.gov/Archives/edgar/data/82473/000149315226057506/0001493152-26-057506-index.htm,history,2026-12
+2026-12-18 00:00:00,VATE,distress,8.0,INNOVATE Corp.,acceleration,https://www.sec.gov/Archives/edgar/data/1006837/000100683726000147/0001006837-26-000147-index.htm,history,2026-12
+2026-12-18 00:00:00,INAB,distress,2.0,"IN8BIO, INC.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1740279/000119312526502173/0001193125-26-502173-index.htm,history,2026-12
+2026-12-18 00:00:00,ABOS,distress,2.0,"Acumen Pharmaceuticals, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1576885/000162828026080412/0001628280-26-080412-index.htm,history,2026-12
+2026-12-18 00:00:00,TELO,distress,2.0,"Telomir Pharmaceuticals, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1971532/000149315226057437/0001493152-26-057437-index.htm,history,2026-12
+2026-12-18 00:00:00,LGCY,distress,2.0,Legacy Education Inc.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1836754/000149315226057455/0001493152-26-057455-index.htm,history,2026-12
+2026-12-18 00:00:00,FFR,distress,2.0,FF EAI Robotics Ecosystem Inc.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1460702/000149315226057420/0001493152-26-057420-index.htm,history,2026-12
+2026-12-18 00:00:00,SSM,distress,2.0,Sono Group N.V.,delisting_notice,https://www.sec.gov/Archives/edgar/data/1840416/000117184326008167/0001171843-26-008167-index.htm,history,2026-12
+2026-12-21 00:00:00,LVLU,distress,2.0,"Lulu's Fashion Lounge Holdings, Inc.",delisting_notice,https://www.sec.gov/Archives/edgar/data/1780201/000110465926139427/0001104659-26-139427-index.htm,history,2026-12
+2026-12-21 00:00:00,CRIS,distress,2.0,CURIS INC,delisting_notice,https://www.sec.gov/Archives/edgar/data/1108205/000110465926139431/0001104659-26-139431-index.htm,history,2026-12
