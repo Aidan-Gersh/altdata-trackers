@@ -1,6 +1,6 @@
 # COCO: what changed in management's wording
 
-_Updated 2026-12-14. How to read: similarity under ~90% means real rewriting; look first at guidance language, red-flag terms, and phrases they stopped using._
+_Updated 2026-12-21. How to read: similarity under ~90% means real rewriting; look first at guidance language, red-flag terms, and phrases they stopped using._
 
 ## Earnings press release (quarter vs. prior quarter)
 
