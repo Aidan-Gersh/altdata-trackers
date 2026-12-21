@@ -1,3 +1,5 @@
-first_seen,company,cik,form,filed,period,file,exhibit,url,phrase,last_seen
-2026-12-14,BOSTON SCIENTIFIC CORP  (BSX)  (CIK 0000885725),885725,8-K,2026-11-17 00:00:00,2026-11-17,ex102-2027tsrplan.htm,True,https://www.sec.gov/Archives/edgar/data/885725/000088572526000073/ex102-2027tsrplan.htm,"""Insulet""",2026-12-14
-2026-12-14,"Atrium Therapeutics, Inc.  (RNA)  (CIK 0002093101)",2093101,S-1,2026-11-27 00:00:00,,d163655ds1.htm,False,https://www.sec.gov/Archives/edgar/data/2093101/000119312526480175/d163655ds1.htm,"""Insulet""",2026-12-14
+first_seen,company,cik,form,filed,period,file,exhibit,url,phrase,last_seen,file_type,description,items,accession
+2026-12-14,BOSTON SCIENTIFIC CORP  (BSX)  (CIK 0000885725),885725,8-K,2026-11-17 00:00:00,2026-11-17,ex102-2027tsrplan.htm,True,https://www.sec.gov/Archives/edgar/data/885725/000088572526000073/ex102-2027tsrplan.htm,"""Insulet""",2026-12-14,,,,
+2026-12-21,Embecta Corp.  (EMBC)  (CIK 0001872789),1872789,DEF 14A,2026-12-18 00:00:00,2027-02-11,ny20084047x1_def14a.htm,False,https://www.sec.gov/Archives/edgar/data/1872789/000114036126048857/ny20084047x1_def14a.htm,"""Insulet""",2026-12-21,DEF 14A,DEF 14A,,0001140361-26-048857
+2026-12-21,BECTON DICKINSON & CO  (BDX)  (CIK 0000010795),10795,DEF 14A,2026-12-17 00:00:00,2026-09-30,bdx-20261217.htm,False,https://www.sec.gov/Archives/edgar/data/10795/000162828026079990/bdx-20261217.htm,"""Insulet""",2026-12-21,DEF 14A,DEF 14A,,0001628280-26-079990
+2026-12-14,"Atrium Therapeutics, Inc.  (RNA)  (CIK 0002093101)",2093101,S-1,2026-11-27 00:00:00,,d163655ds1.htm,False,https://www.sec.gov/Archives/edgar/data/2093101/000119312526480175/d163655ds1.htm,"""Insulet""",2026-12-21,S-1,S-1,,0001193125-26-480175

@@ -17,3 +17,30 @@ run_date,subreddit,keyword,posts_7d,mentions_7d
 2026-12-14,diabetes_t1,insurance,192,6
 2026-12-14,diabetes_t1,pharmacy,192,1
 2026-12-14,diabetes_t1,switch,192,10
+2026-12-21,Omnipod,(all posts),14,14
+2026-12-21,Omnipod,omnipod,14,8
+2026-12-21,Omnipod,tandem,14,0
+2026-12-21,Omnipod,mobi,14,0
+2026-12-21,Omnipod,occlusion,14,0
+2026-12-21,Omnipod,pod failure,14,0
+2026-12-21,Omnipod,insurance,14,1
+2026-12-21,Omnipod,pharmacy,14,1
+2026-12-21,Omnipod,switch,14,1
+2026-12-21,diabetes_t1,(all posts),110,110
+2026-12-21,diabetes_t1,omnipod,110,9
+2026-12-21,diabetes_t1,tandem,110,6
+2026-12-21,diabetes_t1,mobi,110,5
+2026-12-21,diabetes_t1,occlusion,110,1
+2026-12-21,diabetes_t1,pod failure,110,0
+2026-12-21,diabetes_t1,insurance,110,2
+2026-12-21,diabetes_t1,pharmacy,110,1
+2026-12-21,diabetes_t1,switch,110,7
+2026-12-21,Type1Diabetes,(all posts),59,59
+2026-12-21,Type1Diabetes,omnipod,59,3
+2026-12-21,Type1Diabetes,tandem,59,3
+2026-12-21,Type1Diabetes,mobi,59,1
+2026-12-21,Type1Diabetes,occlusion,59,0
+2026-12-21,Type1Diabetes,pod failure,59,0
+2026-12-21,Type1Diabetes,insurance,59,2
+2026-12-21,Type1Diabetes,pharmacy,59,0
+2026-12-21,Type1Diabetes,switch,59,3
