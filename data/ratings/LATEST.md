@@ -1,6 +1,6 @@
-# Credit rating changes: 2026-12-20
+# Credit rating changes: 2026-12-21
 
-Rating actions from 2026-12-13 to 2026-12-20. Downgrades and negative watches come first. **FLAG** = on your watchlist or this week's distressed list.
+Rating actions from 2026-12-14 to 2026-12-21. Downgrades and negative watches come first. **FLAG** = on your watchlist or this week's distressed list.
 
 ## From bond data (exact Moody's / S&P changes)
 
@@ -49,10 +49,12 @@ Issuers whose bonds' rating changed since last week, per FINRA's bond data.
 | STAPLES INC | Moody's | Caa2 | B3 | Upgrade | 96.2 |
 | TRIVIUM PACKAGING FIN B V | Moody's | B2 | Caa2 | Downgrade | 107.2 |
 
-## Downgrades and negative watches (31)
+## Downgrades and negative watches (34)
 
 | Date | Agency | Action | Company | New rating | Headline |
 |---|---|---|---|---|---|
+| 2026-12-20 | Fitch | Downgrade |  |  | [BMCI stock: Fitch cuts rating after Holmarcom ownership change](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNFBEdDRidC12N1VZQmVtTjh5cFNTNGRCbzB2V195S1pEQ1lGX0FheHBURFR4WllJYzhUMnpuNnhyamNXX0h2SURYTUoxUlFJaE95ZENfUEpabVU3YVhlRF9ER0lXWjh4Z3U0VHlzMzNodDZ3cGZ0UDBfS3ZiMWtOR2NVZGo0WXdBaEw0SUpkSFZLU2cxTFF1MklYcDAxTnhHWE5ROW5nelFmb3R4V0hxaFEta0JkaU9EaXRZcg?oc=5) |
+| 2026-12-19 | Fitch | Downgrade | Kenya |  | [Fitch downgrades Kenya’s credit rating citing tax U-turn](https://news.google.com/rss/articles/CBMibEFVX3lxTFBQMGR2dGk3N3ZGVGdHNFNVN1JvbmlvMmlqOHowcFhQZ1h2cC1ZRTVKUE1acTJDR09GWVNzc2xDR2g4ZU1Sdk9jU0RuWDRBZlU4Y0NOMFZ5a2tENGR1d2ZtZHExaUwxLS1KOGtJVw?oc=5) |
 | 2026-12-18 | Fitch | Downgrade | EquiTrust |  | [Fitch Downgrades EquiTrust, the Insurer Sold by Magic Johnson](https://news.google.com/rss/articles/CBMisAFBVV95cUxOTUUyenJqb3JCcHNyWWRVY1lWdkFnb2RNSEJFaGhSS3lWSC1QeTd6MUViaXY3RUNETUVvcVhpQXZUbDBKc1FLX3pQMnNmQ0t0RFVSb0l4Yk43cFQxUDVUVlBIbm9YdjlBVnZEWWdWelFoMTRvTUl6RHN3X3VtS0t5RkFmMEZzN2lYUWMwVDFPd3VJX1FMc08xQUllYmtaWU50Z3BEZmsxcXFub3FCNnRvag?oc=5) |
 | 2026-12-18 | Fitch | Downgrade | China Vanke |  | [Fitch Downgrades China Vanke to Restricted Default After Missed Bond Payment](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeXVBWjZlS01iOVRGOWotMjk2WUhrYTFpUzBGZ2ZQUVZuZ3lqcm42akF0aDhqek1ySXJaY0NzcXB2ZHM4bXJiRHpsZEFTTzFBcENiRF9vckZkZ3puWllvSzB5MDNuVnVxU0JVekI0QlRRQUgxUXl5Q0wxUU5wNUxGWWRGbmpQV2JIamJ1dXhqVHJkZ2NkWGZwQlZoQlBpQXFzaDlGZV9HYndtckt2U0QwclM3amE3QkJ2Wnh3aEtBdlJzdGhiM3BZSg?oc=5) |
 | 2026-12-18 | Fitch | Downgrade | BMCI |  | [Morocco: Fitch Downgrades BMCI Rating Following BNP Paribas Exit](https://news.google.com/rss/articles/CBMirgFBVV95cUxPQUR0eDRETEM3ajdGQmljZW5aY0NVWnc3Z1dBd0VsLVdJcjhJZXp3d3JKanNsa2dvbFJCMU9wVVVQYjlQaUd0TXg5SUJOaldvV1lTVmQxZlhLRlpkLWQ5cGtnNVR5UHpmWEdpQ3ExWFpMNzdPZ2UwY3FUSHdkVC1qc0dTMmtfYjJYZVBPMmgzRzYwNDNkX1NGVXBtcU1iNHdERXBaQUE2aHBXSTNwLWc?oc=5) |
@@ -75,6 +77,7 @@ Issuers whose bonds' rating changed since last week, per FINRA's bond data.
 | 2026-12-18 | KBRA | Outlook to negative | Enterprise Financial Services |  | [KBRA affirms Enterprise Financial Services ratings, cuts outlook to negative](https://news.google.com/rss/articles/CBMirAFBVV95cUxNLVgxLTlOaGdXRHlpVllMQzFIX0pMY3B6QkJ3WjBtRFNqdzR6R2FTQ29vWmFVYUNKLVU3X3BSR1o2U3VHTjg3WXAtaGd4WkNsa2pXdXpXdFAyRGtBY3p6TzVVMkRnU1RpWHNiUnJnR3pzTkp1SzRBZzBHNlhGNmdHMkF4dkZ3a2JYTUZvZzJpSjBrcUlQQTIxNUJ1aGZraXlhQzZoT0U0ZlVmOTZK?oc=5) |
 | 2026-12-18 | Fitch | Outlook to negative | Claranet | B- | [Fitch cuts Claranet’s outlook to negative, affirms B- rating](https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTBUVHNmMk1zTDlwZU4yQ21pRkJ6ZU4wLXlrM3ljTU5JZUtLbjR6OWpIZWlfX3lUM29uRkdZQ0VYRXBkZ1AxWE9mWE45aFB5RldwSUZhLXRpLXlvVTlVT2M1YWFRMGRKd0FXSmdreWpPcXFKWEVkbGtlSU1BQWZtbDUzYkk3TVQ3MnllejdOdEw3M3lwUENEWjhuc1YyVFAx?oc=5) |
 | 2026-12-18 | Fitch | Outlook to negative | Martin Midstream |  | [Fitch cuts Martin Midstream’s outlook to negative](https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0hIVmgyVzB6Ui0zTTBvS0J6OGlweWJIUV8ydWE2eXJFYk5GQUFPN2lCZlZSaVlJMkF2cVI0YUhJUUlOeVZsOTF3ZjZNY3FtOVBTeERlU0MwN3dWdnFHUTBid1NQNE00OHQ1bnRTWlN5R3ZoTk4wUzF3ZG5Lc1dMbWlPVjUzVThjQkZGVlpnRHJuNy1Mb01jVg?oc=5) |
+| 2026-12-18 | Fitch | Outlook to negative | Georgia’s |  | [Georgia’s outlook cut to negative by Fitch](https://news.google.com/rss/articles/CBMidkFVX3lxTE0zejRXRzlxY25KbnZqc2VJZXJuUkRRNzNzNmZmak84ejJTYVFyd21ORDgwZlNLSlN0NTBQeG91NWd5SS01RVA1dUJjYnFIX19ESFFCTnRIa3dlNnByaGxScHpWSTFwYi01dDZIREJURG15dVFlTHc?oc=5) |
 | 2026-12-17 | Fitch | Outlook to negative |  |  | [Fitch Moves Down KUAISHOU-W Outlook to Negative](https://news.google.com/rss/articles/CBMilgFBVV95cUxPVHpKYTJnempyZ21HS0RnYmtyZTNKZ1JqbXp0UWhyWm5fakpsMy1SV3Q2LW1Pek9mRjV4NnlEYjd0amF5MnNHVlVlUU84Q3RndU8xc0Rld0NxVkE1YzdPa2hONXRkenE1Y1VXcC02aVd0cmp6b3V3dDd0Rzd3S2paSTBHS0M2bGxsU1FSTTBENmJsWHVENlE?oc=5) |
 | 2026-12-17 | Moody's | Outlook to negative | Baa3 |  | [Moody's Ratings Changes Colombia's Outlook To Negative From Stable Affirms Baa3 Ratings](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOR2hBcHJ6NHNvSi1HNHQyNmhrcGN1enRLN3dFMlZ1aGp6V3JnTXA3cXNONmxqMWxXVlhoX0lkZU1GM0NYemF5RWcydllSWVQ3WWZRVk1salNYc3o4VmVmcjRwOVBWNllJU3h5WTZqRUlwWjM5ZHExWm5SdzBmbTY0SGUtS1lXd0w3MWF1aDZNNVBPajFnY1NKbFF2Rlg0aUZuQWwzajZLYktlT2p3VGUyYWtiLVBRbVVZQXRaWi1hZ0xMNmdBTzhkVGo3VGlzblBhYnhDbmVKZ0JUSzNTTE04bXZUOFdhb0FDSEgzanRR?oc=5) |
 | 2026-12-17 | Fitch | Outlook to negative | Roehm |  | [Fitch cuts Roehm’s outlook to negative as Texas plant ramp-up lags](https://news.google.com/rss/articles/CBMimAFBVV95cUxOUzhtYzFLNWtXS2Uwdk1IR0RwczJBUHBRN2dwUVVRckE5a0RTNWxRODVvQ3Rnd0ltSHFaS3ZkUWhieXZvZFdKb1Z0R2VoVGlQWlVIZjRmQVpyekJEMXZJc2tEVTRWZzFvOEJlSGs0MzIwNHZKSjViNjMzRHVnY0VTWGNZMVpZT0RYUm92VGFzTE5wbXoxcXVJdg?oc=5) |
@@ -85,14 +88,18 @@ Issuers whose bonds' rating changed since last week, per FINRA's bond data.
 | 2026-12-14 | Fitch | Outlook to negative | Nuclearelectrica | BBB- | [Fitch affirms Nuclearelectrica’s BBB- rating, with a negative outlook](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObnpxYUI4MldKaklxWXVqV2lEcXRMcTJZM2xBcEwyT1VHSS0tNnB4MFBRVjVJWTVGbzJleHBSRkFTeUVISGtfLWJIUTU1YUs3NnB6SEZTdlI4X3prRUJVd1BwUXlsX1E0bExuQ09BTW1tYVB4dXl3Q0dueVRGbHJEb01DWlQ4cjVySXNtZmJxZk9MbmlLWnNrRU5abnVHbTFxbFpPOHZlZHY?oc=5) |
 | 2026-12-14 | S&P | Outlook to negative | Dhaka |  | [S&P downgrades Dhaka’s credit rating outlook to Negative](https://news.google.com/rss/articles/CBMidkFVX3lxTFBqZDNPNEd4TVItdW52QUhKdTRLQTlrdVpBdnN4ZTNhOTNuaXJiQ0J5b05hTlhQa0VJZ3Iwc1lFRG1vNzh2UWduX0FtREloMXl0Z20wT0k0YVBJOElRaFUyVlVRbDNsMDdhbHNTZURSdHBkUVdrMlE?oc=5) |
 
-## Upgrades and positive moves (31)
+## Upgrades and positive moves (35)
 
 | Date | Agency | Action | Company | New rating | Headline |
 |---|---|---|---|---|---|
+| 2026-12-21 | S&P | Upgrade | Saipem |  | [S&P upgrades Saipem’s long-term credit rating to investment grade](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TdjkwaDV4TE1hakFZM3VqamFFeFVYa1RBU2VqNWhHMHpEakpvSEFGeXJfbTBpYW9YTFN1V0FvTC03Q3ByMFJZdE8wR1lvV3A4akZRa3NxN0Rkdw?oc=5) |
+| 2026-12-21 | S&P | Upgrade | its long-term issuer | BB+ | [Saipem: S&P upgrades its long-term issuer credit rating to BBB- from BB+](https://news.google.com/rss/articles/CBMivwFBVV95cUxNam1EOFlKalhtUXZIUnNORnhPeXc3M29Ya2ExVFc0RlB6MVBkSkpXbUd2ekxhNmx1ejZtMlh2a2lmUlI1di0zS3h2WWRZMmNBenZFRTMtZkJXQUV4eVdOYU1TMmNLVlJ6VWZNXzVfZXFSSW5ydFFpWjkwY29xRlVjclh4VzJ3VF9EODJqenpOUWYxTVZzWGRPajR6cWptU1N2WGdQYWYyVEdxbjVXd3NxUk94TXZCclpmTVJQQVo1SQ?oc=5) |
+| 2026-12-21 | S&P | Upgrade |  | A | [Weekly Recap: UniCredit secures de facto Commerzbank control and receives S&P upgrade to A](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMURMUDlxaXoyZ2dBbm1Xam4yTmlGTm81U0VvNmd3TlgtZXhoZWxQaUg1U0xrSzdOR1BTTE9aUC12VzIwQmJnSlhWTGhpczZWb0V0YUJSekFyT1JTR0N5YWdPcXhzM3NzRzkwVjdITGdOYmR4d1IwUXktR2lPUkdvclo4aV9TdkJfcmxrdFlPRk9MQkRrcEhfcVVnXzdNRkIxNF9JX1N6TEEzLTgtOFRWNE9qVnhHbzZkZW94VzE3dk1vel8yMkZuelZVeUZmd3JfQXBZdXNBY1JkWFhDcGU4WXhvLVRsZw?oc=5) |
 | 2026-12-19 | Fitch | Upgrade | Vestel | CCC | [Fitch upgrades Vestel's credit rating to CCC after $500M debt restructuring](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWmR3YUR4WmctcDZ5WHZmdjVJVHdHMEQwVWRHX3Rna2I5RlM5alFLcUFybmI2THA0ZkM3aUE5OVRqY2dpcV92OGNMa1g0TXZQNlVnSS1oVmVQWWF2N3VXQk1VelFrSm14bzdvOTNKOTVab2l6QW1BMVpJRUNZeFBzZVotNnRqdnJ5R0ZtWW5RNUgwV18tVFV4bk5xU2o3dWZaZzBackZtelpaV1ktZzNUMWFxZGZyZjd1WmlV?oc=5) |
 | 2026-12-19 | Fitch | Upgrade |  | CCC+ | [Fitch lifts Ethiopia from restricted default to CCC+ after Moody’s and S&P upgrades](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5JQlZlRTF3cHpBTG5kOURzSXlWczJKaFV2NGhSaEtwY08zMko0TWJIM2FjRXRxTU05SGJyY200a0hKRHVxaFE?oc=5) |
 | 2026-12-19 | Fitch | Upgrade |  | CCC+ | [Ethiopia exits default as Fitch upgrades rating to CCC+, completing big-three Sweep](https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ2xJYk4wMjhxUFhWeUctd19WMUJaRG9kVGdKcVBDa1VDb3pRRjJaM0hsSWFLWGxYbDFHaWY4bThyNVpJblkzV2d5UEFselZoSmU5VVRrdDJaSF8zN3dORFF4Y3R6ZGh2aUdDcTNNN0cyZ1ZORDlIUlFCYUV2Mldxd0dvTnhiMU52ZWN5VkMwMXpuX3IxZnZrMjRJQjZ0bHdfSFdIMk5yaUVGZ2plUFpiM1FlQ0xJNlhLZGF4SDFR?oc=5) |
 | 2026-12-19 | Fitch | Upgrade | Ethiopia |  | [Fitch Upgrades Ethiopia’s Credit Rating as Three Global Agencies Recognize Debt Deal](https://news.google.com/rss/articles/CBMivwFBVV95cUxPM1ZfdWdRMlZYYURycnZCTnJ5WFAycWV6eXBRUWIteC11WWtoaFRTaTk2cmI3Znk2VDZuRXdGSi05cGxxZm53U0M2LXpTd1NEVDRpTEVaMElrLXpEbm5yb2RlZndNdHplOWdDa3JPVXhrUC1kbjNLSk10Y3hmWHFydmNaNExfZms3OFJCNlY4NEZnQU1FUFdtV3FKcnRFV3pQMXo2SnphU3lFSGlLMkV3WWFnOTIwLXA2ZWYxN0tCSQ?oc=5) |
+| 2026-12-19 | Moody's | Upgrade | Turkey |  | [Moody's upgrades Turkey's GDP outlook](https://news.google.com/rss/articles/CBMiggFBVV95cUxQZnlMcUxEUlh1YThiQXpnRlA3TnNHQTgxdTcyZS0yT0xsUGdnTnVVRndUSW5kRG8wNFV0STdmQkxSOExycExJZ0dyaTNROUp2bXNMWm0waHZYOVpTN0ZYc05uS2JPUVRqOXROUjJaNGxWNEdUOWZvOENFV3B1OVRPVkR3?oc=5) |
 | 2026-12-18 | Fitch | Upgrade | News Corp | BBB+ | [Fitch upgrades News Corp rating to BBB+ on strong cash flow outlook](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1SMkU2dllRLXJCc3YxMVlzUTlodGEtMkN4U2VscnNjNzhpbjhQUHZ4YkQ5MUtfR3M2Qm1uckx0YVpwZE1pQ25TeFlKWmpjT3VR?oc=5) |
 | 2026-12-18 | Moody's | Upgrade | Ethiopia as Eurobond Swap Nears Settlement |  | [Moody's Upgrades Ethiopia as Eurobond Swap Nears Settlement](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVlZtSUQ2TlJRT1E3d0FNVW1pUFB3QVBxcENmMWNEWG00S1B0UGtRWDlNTVdhVlR4eXlpcjBLXzVsanp2Y1UwMjI3MlFtTjRBbVB1SFBFRklKckZ5UnJ6REpQV25zWnF0S2xXMWRmZHlnQklyaFRJNXhDNng3ZFRmNzd4RmNvMlZkX2RJV2w5bjZGUW9CV0I2enlaLUNTRkI0Sm9BdU9uTGhHeGs?oc=5) |
 | 2026-12-18 | S&P | Upgrade | SOCAR | BB+ | [S&P upgrades SOCAR's rating to BB+](https://news.google.com/rss/articles/CBMibkFVX3lxTFBNODRyeElfRU9CbGM2OWFtRllqTlRLdUloaW95YnFvWUFPMDJkMkhPY2ZJY2d0Qkd4SE5KTUlFZHNFQm1HUEJUdEdIOS1QeFBZVEdBM3dRWHJxS0pzU1Npd0xVMGtSbkhhSnE3TFhn?oc=5) |
@@ -121,7 +128,7 @@ Issuers whose bonds' rating changed since last week, per FINRA's bond data.
 | 2026-12-14 | S&P | Upgrade | Newa | A+ | [Tokio Marine stock: S&P upgrades Newa ratings to A+](https://news.google.com/rss/articles/CBMitwFBVV95cUxQT3ZyTnI5WFY1aVFXQUxVbGFITGFxVFZzY3p6MmpnaE5ULUtPWGNyeFRqMElKeFVBZEtPUW5xaGdQY1ZidTBoY0s3OGo4Tm9lSU0tRGEyTWFHbk1SaXM0NVlKMTdsZG41S09DLXh6cy1xaU5oLTU5M2U3dU05VlpMWFRJa1QwS3dKWmd4NjcwbmVRVDR5elczdk51T2E4bC1BX1RkV1lwLWppcXR0RHR2SVNVMS1XSms?oc=5) |
 | 2026-12-14 | Fitch | Upgrade | Banco Compartamos |  | [Fitch Upgrades Banco Compartamos Ratings; Stable Outlook Maintained](https://news.google.com/rss/articles/CBMiugFBVV95cUxQQXJkYVJxRWpTYmVyNWNkT25YSjRlZ3NKNVlWNUVLWUR0QzJoTEFiR1JoelIycWk2clNmNWdPRThDVGU5Q2wxZ3NmZnRqRWhCcFVPZi1SSWViRVNrcGctY0xBQkM5OVVSbW9jOXBfR0ZhTl80dkxuN3Etd0hLM3pxYU9JY3lNaFhQSTVreFBZSmVJNTkwZV9fN1VvWGpDdENFWnlVazBmWklxTW9jZTFSQ1BaWEo4ajlCaUE?oc=5) |
 
-Left out: 10 structured-finance actions (CMBS / CLO / ABS classes) and 5 government / municipal actions. They're in actions.csv.
+Left out: 10 structured-finance actions (CMBS / CLO / ABS classes) and 4 government / municipal actions. They're in actions.csv.
 
 ## How to read this
 
@@ -134,5 +141,5 @@ Left out: 10 structured-finance actions (CMBS / CLO / ABS classes) and 5 governm
 
 | Source | Result |
 |---|---|
-| Google News | 15/15 searches ok, 71 rating headlines |
-| Bond data rating changes | 54 issuer rating changes |
+| Google News | 15/15 searches ok, 74 rating headlines |
+| Bond data rating changes | 133 issuer rating changes |

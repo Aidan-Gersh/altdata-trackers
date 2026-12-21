@@ -1,6 +1,6 @@
-# Bankruptcy docket watch: 2026-12-20
+# Bankruptcy docket watch: 2026-12-21
 
-New Chapter 11 cases, first-day filings, DIP loans and plan milestones from 2026-12-13 to 2026-12-20, read from the free public docket feeds of 9 bankruptcy courts, plus bankruptcy headlines and public companies' bankruptcy 8-Ks. Court feeds only show the last day or so, so this runs daily and builds its own history (docket.csv). People's personal cases are left out. **PUBLIC** = listed company; **BIG** = several affiliates filed together or jointly administered.
+New Chapter 11 cases, first-day filings, DIP loans and plan milestones from 2026-12-14 to 2026-12-21, read from the free public docket feeds of 9 bankruptcy courts, plus bankruptcy headlines and public companies' bankruptcy 8-Ks. Court feeds only show the last day or so, so this runs daily and builds its own history (docket.csv). People's personal cases are left out. **PUBLIC** = listed company; **BIG** = several affiliates filed together or jointly administered.
 
 ## New cases
 
@@ -77,6 +77,11 @@ RSAs, asset sales, plans, committees: where each case is heading.
 | Case | Court | What | Date |
 |---|---|---|---|
 | **PUBLIC (BTAIQ)** [BX Liquidation, Inc.](https://ecf.deb.uscourts.gov/cgi-bin/DktRpt.pl?202431) (26-11360) | Delaware | Plan / disclosure statement filed | 2026-12-17 |
+| [Custom Pet LLC](https://ecf.flsb.uscourts.gov/cgi-bin/DktRpt.pl?848443) (26-17431) | Florida Southern (Miami) | Plan confirmed | 2026-12-21 |
+| [Bound Logistics, LLC](https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1140974) (26-14399) | New Jersey | Converted / dismissed | 2026-12-21 |
+| [Cimino RE Holdings, LLC](https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1143698) (26-17016) | New Jersey | Converted / dismissed | 2026-12-21 |
+| [Hawthorne PS Invest Group LLC](https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1148444) (26-21577) | New Jersey | Converted / dismissed | 2026-12-21 |
+| [Jorge Torres LLC](https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1150183) (26-23127) | New Jersey | Converted / dismissed | 2026-12-21 |
 | [232 Old River Edge NJ LLC](https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1150199) (26-23142) | New Jersey | Converted / dismissed | 2026-12-19 |
 | [Davija Builders LLC](https://ecf.flsb.uscourts.gov/cgi-bin/DktRpt.pl?857664) (26-26322) | Florida Southern (Miami) | Converted / dismissed | 2026-12-18 |
 | [Senior Services Center of Will County, Inc.](https://ecf.ilnb.uscourts.gov/cgi-bin/DktRpt.pl?1638936) (26-09222) | Illinois Northern (Chicago) | Plan / disclosure statement filed | 2026-12-18 |
@@ -101,10 +106,7 @@ RSAs, asset sales, plans, committees: where each case is heading.
 | [AG Group Investments LLC](https://ecf.flsb.uscourts.gov/cgi-bin/DktRpt.pl?850278) (26-19146) | Florida Southern (Miami) | Plan / disclosure statement filed | 2026-12-14 |
 | [Yong Taekwondo, LLC](https://ecf.ilnb.uscourts.gov/cgi-bin/DktRpt.pl?1645675) (26-15224) | Illinois Northern (Chicago) | Plan / disclosure statement filed | 2026-12-14 |
 | [1029 Kipling Rd, LLC](https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1140051) (26-13508) | New Jersey | Plan / disclosure statement filed | 2026-12-14 |
-| [230 Bond St LLC](https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1141323) (26-14742) | New Jersey | Plan / disclosure statement filed | 2026-12-14 |
-| [153 Inslee Place LLC](https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1144330) (26-17627) | New Jersey | Plan / disclosure statement filed | 2026-12-14 |
-| [East 115th Street Associates](https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?332608) (25-12749) | New York Southern (Manhattan) | Converted / dismissed | 2026-12-14 |
-| [CDx Diagnostics Inc.](https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?336888) (26-22836) | New York Southern (Manhattan) | 363 asset sale / bidding procedures | 2026-12-14 |
+| ...and 4 more in docket.csv | | | |
 
 ## In the news (bankruptcy filings)
 
@@ -112,40 +114,40 @@ Headlines that say a company filed. Catches private companies and other courts.
 
 | Date | Headline | Outlet |
 |---|---|---|
+| 2026-12-21 | [Auburn-based Knee Deep Brewing Company files for Chapter 11 bankruptcy](https://news.google.com/rss/articles/CBMikgFBVV95cUxNNzg2MkloeWd4Y2hEU09QVTF0a3JUeGRycWMxN2l6YmItZGxTU1dDYTNJR3VFVFZldWloT2R2TEdvMGtucFZjWEQ0SFZSNEpfUE9lRDAwVmdFR1BaUE5CUmpRZXdseXBBZGp1NHlXZTBMSEZxQVFUaHhBaXdpalMySWtHN2s4dHI2QXN5cTlTbGk4QQ?oc=5) | The Business Journals |
 | 2026-12-20 | [Who Is Patrick Drahi? Altice Founder as Optimum Files for Chapter 11](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBleXRSNG02NzZpZkNzdHZzMDVQdnlxRlBWVWxsNGt1V25URXZXNWpULUZSUzFVNnlUeDRKZ0lucjZOYlZ6VXhZV3NaZTZXVkFCNU05eGUzTnpfbElrOXNqNFVlVQ?oc=5) | The Profile / Polina Pompliano |
 | 2026-12-19 | [Milwaukee restaurants, DanDan and EsterEv, file for bankruptcy](https://news.google.com/rss/articles/CBMilAFBVV95cUxQbEMwMDREb0k1cUVWV1VXS3FFX0lySXl4cWVFd3ByUnAyTDFOWU4xYlNHSmZwWFBsWTlyanhvcm1KSFlNQU1HMEo2ZnItb002Y2VTWXhaUzV3cmt4UVVFWkN3TU0wMm9LSmJuTDNBSUl4VTdqeDF0OFNwek9SMUhoZ0JqZFk4TkZLUlhsM2ttdklBbFlE?oc=5) | WISN |
 | 2026-12-19 | [Favorite doughnut chain closes shops, files Chapter 11 bankruptcy](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZHVJYzVEN1h1MHJpQnNZOVdfN3BVc2R1OERyOFVzUk4wR0FZT0VXSXU2RGZEcUg0OUZ2STZjU19naE9TOGNMVDhtR1gwekgwMzFLeFZSRUgzTEtPTlpHVzBkY3ZKRUNpNEdFMFFrM1k0Szcyb0xhWnM4VzlEUDhwZ2FFeTFZdjNna1UxMHd1QzhCblhkTnc4?oc=5) | TheStreet |
 | 2026-12-18 | [Innventure files for Chapter 11 to pursue court-supervised sale](https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ1A0aUtwM1d1VUxkekgtTXEyNHd0MHNKSFJrTV8yRlNPN25FN3ZEeUpVNFRoYnFDWE85dy1fcHJCc19LalMtN1ppVm1MN1ZocHBuZWctVjhkQktsUWprR0ZuM05RMWkzSkdQU1pBM0p3cDRHWHN5RDZqbUVNRjltajctdGJiRDNzOVp0ZEwwRXNLRUNybnRkN0RkcVNoSEFKWnpRQjkwXzJOZ1RMc2xMRml6Zw?oc=5) | scanx.trade |
-| 2026-12-18 | [Optimum files for Chapter 11 bankruptcy in effort to cut $18bn debt](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRk1ZVzFyQkZGd3R6WE12bXB0LXdVemM1TER4UFV0YjNFUlVVbG1YODZxMThUWTNzMTB4UTRNcFhjZlJuOXFPbzVpWGpWQlZYZVZPamhldFI5Ti05NTFZTlJUSWxMMjZsbzJFVFhqOUM5VnNIQTQ0TTl3ck1TdnFpcUJTUDZJaUlGMk1tZWhtdHZ5SUdQblBReGhraVU0U1o0Q25rZ2RMM3ZZTTlEZzV3?oc=5) | Data Center Dynamics |
 | 2026-12-18 | [Giant cable TV and internet provider files Chapter 11 bankruptcy](https://news.google.com/rss/articles/CBMiowFBVV95cUxOd2pUSHBydGk1ZXBMdmg5Y3JOZ0Zick9JaWZ0R0dxOUVXYWdESlZlbEI3cGZjOG5ERzB3NnZyUm9TdnhEWm5YN0J2UFVfaTVtTW1xMkNla0cwVk1CSGQtNm5WSzRwNHVOZ0x6UGVnZHktbVFHXzRYQkkxWUxvbEd3N2ZhV3hsUElZcnhqRWszZzlVWlVCNVBhMTlWSERzNFVLVU5n?oc=5) | TheStreet |
-| 2026-12-18 | [Healthy fast-food chain files for Chapter 11 bankruptcy](https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3d2SjNMQlJubFd0WDVXSW10cGZVZEN2cHlhUUVRNTd2ODJNeUNJZDUtUnpfRHpZLXFEVTBJNHl3YTZ5SmZ1RjVTa3RJLUY2ZWV2S0RGRERfWW5Wb2tYMW9lMDd1NmNpcmlRaEg2XzI4T2gyZWgwMmRtdl9wWk9SMTl4bzlpN1FuM3JpdENiUVZ4d0J5N21ISHVKSDhoMHl2ME1B?oc=5) | TheStreet |
+| 2026-12-18 | [Optimum files for Chapter 11 bankruptcy in effort to cut $18bn debt](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRk1ZVzFyQkZGd3R6WE12bXB0LXdVemM1TER4UFV0YjNFUlVVbG1YODZxMThUWTNzMTB4UTRNcFhjZlJuOXFPbzVpWGpWQlZYZVZPamhldFI5Ti05NTFZTlJUSWxMMjZsbzJFVFhqOUM5VnNIQTQ0TTl3ck1TdnFpcUJTUDZJaUlGMk1tZWhtdHZ5SUdQblBReGhraVU0U1o0Q25rZ2RMM3ZZTTlEZzV3?oc=5) | Data Center Dynamics |
 | 2026-12-18 | [Drahi’s Optimum files for Chapter 11 bankruptcy protection (OPTU)](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWXlkMXRzRkhEYXFkS2xSdUdBVHhTVmNqQjROS2VNc2pQa1R4azVMYWFScktjVjRtbEZMeld2Q28xbXNNWXVjMURQQ2Y5dUNIVWpoQTRfOE1NYXZsaHAxSDdFN3VFcDdHM0lPeG1RT1ZrSDJjTnMzdmFaQTM3bkdCQnhuMFpzbkktT3JFc0NnOHVNTDM0LVVsODZmSQ?oc=5) | Seeking Alpha |
+| 2026-12-18 | [Healthy fast-food chain files for Chapter 11 bankruptcy](https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3d2SjNMQlJubFd0WDVXSW10cGZVZEN2cHlhUUVRNTd2ODJNeUNJZDUtUnpfRHpZLXFEVTBJNHl3YTZ5SmZ1RjVTa3RJLUY2ZWV2S0RGRERfWW5Wb2tYMW9lMDd1NmNpcmlRaEg2XzI4T2gyZWgwMmRtdl9wWk9SMTl4bzlpN1FuM3JpdENiUVZ4d0J5N21ISHVKSDhoMHl2ME1B?oc=5) | TheStreet |
 | 2026-12-18 | [21 freight carriers file for bankruptcy in Q3](https://news.google.com/rss/articles/CBMioAFBVV95cUxObVEzVlJhd1hqNngzS0cydml1UjctWXhUNGI3NkNnNkZVV1lsQXVtbzdpMEJNRVNVSV9NVEMwUnEtc0lmSWF3RlFyTjZmaEpEUVdXSTQ5N2pCMWFNdklSenBBUWJEMHh5VmVnS0FaWmlsblY3LW1pNGc0MUtpdkl2ZGRiUkVnUk44UTVUdEM2Q1prT1ZaR2Vkck1jX3J4bU54?oc=5) | Equipment Finance News |
-| 2026-12-18 | [Internet providers Brightspeed, Optimum file for Chapter 11 bankruptcy](https://news.google.com/rss/articles/CBMimgFBVV95cUxOblVHTFJaUHVBa3M3XzM5RUxjb2ZIQXpaMXZtWUtma2Q0UFQ3LWJsWFJlVlR6QzJCUUpCbm56aWYtbXFEbHZ4aUpuWmFGWXZ2VlE5SEIycXFSQ2JTZFYzeW1yaFR0Z0NLMHJUUENFUnpiX0RpZ01uSDNPZmlnZVB5cmpwVEs2NEQ4NE1rRmgzaVJsaXFVMmZRNnhn?oc=5) | WWAYTV3 |
 | 2026-12-18 | [Owners of DanDan and EsterEv file Chapter 11 after flood leaves them leaning on cash advances](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ21lTUgyeVZ1SFAyY2VkWGhRRUhrVmtFejFwZkxHNG4tVUVHbDJ1N1pIQ3NLM3dZTVNlNF82U3VvZWhWNWF1YU1tVUp6U1I5QUFKMUcyMUhWQ1ZJQjhsNkdJN2d2ZWpId29yTlplbWNnRm84X1NmQTY4NDZqajlScGJkbi1Hd2h2M3o0Ug?oc=5) | The Business Journals |
-| 2026-12-18 | [Company behind DanDan, EsterEv restaurants files for bankruptcy](https://news.google.com/rss/articles/CBMijgFBVV95cUxNazk4MTd3OWNaLXNXVGs4Z3lhOVc5b1hmRXFYcmVnNnRWNVdsbm9MaGVPYk5wakt3bGRfX2hwYzA3QjljZnA0MXowbE5vWmNId04wMno2UHg1ZnpvTFlYU2xoUUVhRy1PNEJYRkN1NHNJOEtlUEtBdTlHdU5EOEhCUmJEM3REcW5SOHBzUTNB?oc=5) | AOL.com |
 | 2026-12-18 | [Caesarstone files for bankruptcy](https://news.google.com/rss/articles/CBMid0FVX3lxTE9OQl9ma2xMWVpaWjJ2bFBQRTd6dTN0b0hITjE5ZEpwUlU0ZDlUM0xOMDJrWjViUWdvd29RMlV1eXlEcURFZlJBQ2NXTG05UzN5RUhPVjhGcjQ3eWE5ckF2ZUpZN3d5RmU5VkJreGZza3JvRkRBWllj?oc=5) | Business of Home |
 | 2026-12-18 | [Company behind DanDan, EsterEv files for bankruptcy](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdlF4NTRyejljMERvSnA1dDFqWXZCVEZjM3JTYUZ5ek81SVp5NXZWRHVTLUgtcVM1UnZaT3IwUzl6MGdaTE13T1A2WWFOUkNDcVgzV013bW8wZWQxMXVjNEd6amVhZ0J5NGRDMFl3a1cycUV6WGlja0xqSVFfeXNTWEE3Rmp5eG9yZGMwQktLZWliVk9YWHg0dTFuX08wNUU5MFd6MkVRYTRVSDE1cVNEdHJyOG9hVW5BYzBfbw?oc=5) | Milwaukee Journal Sentinel |
+| 2026-12-18 | [Internet providers Brightspeed, Optimum file for Chapter 11 bankruptcy](https://news.google.com/rss/articles/CBMimgFBVV95cUxOblVHTFJaUHVBa3M3XzM5RUxjb2ZIQXpaMXZtWUtma2Q0UFQ3LWJsWFJlVlR6QzJCUUpCbm56aWYtbXFEbHZ4aUpuWmFGWXZ2VlE5SEIycXFSQ2JTZFYzeW1yaFR0Z0NLMHJUUENFUnpiX0RpZ01uSDNPZmlnZVB5cmpwVEs2NEQ4NE1rRmgzaVJsaXFVMmZRNnhn?oc=5) | WWAYTV3 |
+| 2026-12-18 | [Company behind DanDan, EsterEv restaurants files for bankruptcy](https://news.google.com/rss/articles/CBMijgFBVV95cUxNazk4MTd3OWNaLXNXVGs4Z3lhOVc5b1hmRXFYcmVnNnRWNVdsbm9MaGVPYk5wakt3bGRfX2hwYzA3QjljZnA0MXowbE5vWmNId04wMno2UHg1ZnpvTFlYU2xoUUVhRy1PNEJYRkN1NHNJOEtlUEtBdTlHdU5EOEhCUmJEM3REcW5SOHBzUTNB?oc=5) | AOL.com |
 | 2026-12-17 | [Cable operator Optimum files for Chapter 11 bankruptcy](https://news.google.com/rss/articles/CBMilgFBVV95cUxQN3hOX0ZEQnIxUnJEMlVMSnJ1LUZKRVhVNWtVZlZINlJZUWcwckRfaXdWSEVVSEJaaEN6emR3YUtwM3ktVXRqNTJCM1psaHJEbWVKcnVjcmZ1M1NjSmduYVBubVZiVzRKbVpXQ2hpVms1RHRod1doQ2hkamtGTzhFTk8wWVBlMk1mMlNHdVB4UjJacHBhbEE?oc=5) | Fierce Network |
 | 2026-12-17 | [Israel’s Caesarstone files for bankruptcy, seeks sale as silicosis health suits mount](https://news.google.com/rss/articles/CBMitAFBVV95cUxORkxKanNWUEhBNHdVMHdHUVVmcnFlMFQ0LVNOeEZRREc0S1dGeEVObEJJZkpCc1dkcVdGRm9JZmFPMVItUlhqeUFwR2pEcEhEWWtfWjBJNS1HY1dVQnVrTWZGRnRUbjgzZlllNUV4MjNTN1Fjczc3QjRZWnZMemZfd0VtWlBJUDA3OFZsMURENDBzYXgySmNlbnNRMGUxa05UQXhGN2x1N2oyODE1QmozcjlYOUfSAboBQVVfeXFMTUpLZ2FOeFpqYndhbC05RFNON0Y1cllBenZ1dDBMTDlac3c1dzdjbHJ3YWJjWEVOLXpiRTRVWWJ4Z2ZVbTdIOGVmMktrMHFaQmJsMGlQd1Q4Sk1NdDN4TmtzZzR2TlEwUDJRLUw1aWdjaGh2S0VCU1NDeFdhYTk2anRpNzVWakRhR3NOejkyRXptT3pCOUZnZGtQRGhxYWJibGg1MUdRdlJGNnVlZ3NobXpEOVFESFlkbjNn?oc=5) | The Times of Israel |
 | 2026-12-17 | [Optimum Communications files for bankruptcy to cut $17.9 billion in debt](https://news.google.com/rss/articles/CBMigAFBVV95cUxONTdmMmFqNVdCVFdrTnJEbldfYnlQbjcxRHlMN3l5d3VKQTJXaHRDUG1IR2hFTFRERzU3TERDcFpNYXZEWkxKYzhraDVuUWdjc3dmTXdoLUI4azRUQjVlZXk2R2Z0cy10NXh0RUpLV0VSTnpsaHdFaEY4RUd5NDFKYw?oc=5) | Quartz |
 | 2026-12-17 | [Optimum is not the first cable or telecom company to file Chapter 11](https://news.google.com/rss/articles/CBMihAFBVV95cUxNc0hpZ2h5RTBmSlRNTjB3YkNIaElnYTltalY4anZsVFFtbXAwRlRTY3JzQ0p0V0NhbVZ0OGZNS3NxMzBBOEtNMWhXd0pITGhadXVCTVVyYUNPVHBRaldOd2djUW5IU3RmWmc3ZkU5WFN3S2F3UWVqLUY4QnJIUDJlcGtyZHc?oc=5) | qz.com |
 | 2026-12-17 | [8 trucking, logistics firms file for bankruptcy ahead of holidays](https://news.google.com/rss/articles/CBMinwFBVV95cUxQYlhqZjQtSUNmT1cwNWRkYVNJQXRsM1Z6MTlWbWxabHN3LTZTMTBXeWI4cEQyQ2xvMjhTSVhQZ2pnNFlTS29LaTFJN2tTRXQxQkRPQTlDemlyNFUtaUxnejFNUlJXSU5VMzgxNnBfTmNkMDR0ZE1GOUp2THZuMzZac2NwbG93YmFUZG10Vlo3dHJYVGhsVlIyRTEzRVh4UGc?oc=5) | FreightWaves |
-| 2026-12-17 | [Drahi's Optimum Communications files for bankruptcy](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMG1JMHB5YjBXVGx0cXQ2a0V2T05OV3VJZmg4R1VtSDFvQUlVTDIxa20wM0hrSG9WeWJKNHJBNlFENHVORWFrV19pci1OZW02dXlRVUtYSnFpakhkRU55QklmcFFHS09JNV9lYWw3RW5ra21FODIyR2F2MmhaNU16dXkxejM1VkFXWGRxUm4xNWJ0SUNfNEl2c1NrckE1YWZUNTluWnJVX2s1ZVBmcDJRcU9WLXozd0hia1VJ0gHAAUFVX3lxTFBYdmtzQmxkbmVJNDI4WTZ4Qmc5c0hScTdiZ1QxM29Tc3ZpWl9TaUx0NFVscUZQVFdrYk5iQXZzMXk0cUFFeG9RRXdjZ2pWakEzWnNaNXhSMzQwc21DZ2U2U01PZDFYb0FIVTFyTEpoWGR3bWhWbzQ1Zi1tLTNIQjF4dFUwOEN2WDAyU0hxLTU1cjMzVkh3dkwtd2hFNkRjQmV6YXJtNUVqc01TeHRkWDJBXzlqRXphYzI0SzRFLUVRdQ?oc=5) | ET Telecom |
 
 ## How the scan went
 
 | Source | Result |
 |---|---|
-| Court feed: Delaware | ok: 49 entries, 0 kept |
-| Court feed: New Jersey | ok: 672 entries, 0 kept |
-| Court feed: New York Southern (Manhattan) | ok: 93 entries, 0 kept |
-| Court feed: Virginia Eastern (Richmond) | ok: 512 entries, 0 kept |
-| Court feed: Texas Northern (Dallas) | ok: 375 entries, 0 kept |
-| Court feed: Illinois Northern (Chicago) | ok: 506 entries, 0 kept |
-| Court feed: Florida Southern (Miami) | ok: 407 entries, 0 kept |
-| Court feed: Georgia Middle | ok: 245 entries, 0 kept |
-| Court feed: Missouri Eastern (St. Louis) | ok: 154 entries, 0 kept |
-| Google News | 5/5 searches ok, 233 headlines |
+| Court feed: Delaware | ok: 63 entries, 0 kept |
+| Court feed: New Jersey | ok: 712 entries, 5 kept |
+| Court feed: New York Southern (Manhattan) | ok: 152 entries, 0 kept |
+| Court feed: Virginia Eastern (Richmond) | ok: 592 entries, 0 kept |
+| Court feed: Texas Northern (Dallas) | ok: 307 entries, 0 kept |
+| Court feed: Illinois Northern (Chicago) | ok: 850 entries, 0 kept |
+| Court feed: Florida Southern (Miami) | ok: 743 entries, 1 kept |
+| Court feed: Georgia Middle | ok: 254 entries, 0 kept |
+| Court feed: Missouri Eastern (St. Louis) | ok: 230 entries, 0 kept |
+| Google News | 5/5 searches ok, 225 headlines |
 
 How to use it: pick a big case, open its first-day declaration (linked in the docket), then ask Claude to run the restructuring-analysis or restructuring-case-sim skill on it. Rating moves are in data/ratings/LATEST.md.
