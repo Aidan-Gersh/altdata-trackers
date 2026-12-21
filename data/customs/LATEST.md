@@ -1,14 +1,6 @@
-# US customs imports: 2026-12-15
+# US customs imports: 2026-12-21
 
 Official monthly US import data (US Census): liters, price paid, freight + insurance, and duty. Per-liter cost of product, freight and tariff is the category's gross-margin weather report.
-
-<!-- why:start -->
-> **Why it matters** (what the flags below usually mean, the likely reasons, and what each one means for you. Rule-based and free; edit `why.yaml` to change it.)
->
-> **How this data works:** Coconut water is all imported, so US customs data is the whole category's supply and cost bill, monthly, weeks before Vita Coco reports. Per-liter value = what packers charge (coconut prices, El Nino), per-liter import charges = ocean freight, per-liter duty = tariffs. Those three are most of the swing in Vita Coco's gross margin.
->
-> - Nothing in this report matched a known signal this week.
-<!-- why:end -->
 
 ## Coconut water (COCO)
 
