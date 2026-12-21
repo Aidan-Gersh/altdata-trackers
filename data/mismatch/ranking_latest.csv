@@ -1,358 +1,359 @@
 ticker,company,public_float,score,count,sides,mismatches,new
-CEG,Constellation Energy Corp,100560269473.0,9,3,"restructuring, short",Capacity growing much faster than sales; Bad-debt reserve shrinking vs receivables; Debt growing while operating income doesn't,True
-RIOT,"Riot Platforms, Inc.",2100000000.0,9,3,"long, restructuring, short",Unbilled revenue piling up; Prepaid revenue growing faster than sales; Debt growing while operating income doesn't,True
-OUST,"Ouster, Inc.",1309700000.0,9,3,short,Capacity growing much faster than sales; Unbilled revenue piling up; Prepaid revenue shrinking while sales grow,True
-UUUU,Energy Fuels Inc,1130000000.0,8,3,short,Capacity growing much faster than sales; Unbilled revenue piling up; Paying suppliers much later,True
-HOS,"Hornbeck Offshore Services, Inc.",855200000.0,8,3,"restructuring, short",Capacity growing much faster than sales; Debt growing while operating income doesn't; Spending less than its assets wear out,True
-RCUS,"Arcus Biosciences, Inc.",565882788.0,8,3,"restructuring, short",Prepaid revenue shrinking while sales grow; Rate paid on debt jumped; R&D cut while sales grow,True
-MNKD,Mannkind Corp,1131550191.0,7,3,"restructuring, short",Rate paid on debt jumped; Debt growing while operating income doesn't; Overhead growing much faster than sales,True
-BTBT,"Bit Digital, Inc",609761505.0,7,3,"either, long, short",Capacity growing much faster than sales; Prepaid revenue growing faster than sales; Capex far above depreciation,True
-META,"Meta Platforms, Inc.",1600000000000.0,6,3,"either, restructuring, short",Debt growing while operating income doesn't; Paying suppliers much later; Capex far above depreciation,True
-WULF,Terawulf Inc.,1272261399.0,6,3,"either, short",Capacity growing much faster than sales; Paying suppliers much later; Capex far above depreciation,True
-VOYG,"Voyager Technologies, Inc./Tx",2030000000.0,7,2,"long, short","Plants growing, contracted work not (Samsung Bio pattern); Prepaid revenue growing faster than sales",True
-TGLS,Tecnoglass Holdings Inc.,1972055163.0,7,2,"restructuring, short","Plants growing, contracted work not (Samsung Bio pattern); Debt growing while operating income doesn't",True
-GEV,Ge Vernova Inc.,144000000000.0,6,2,"long, short",Prepaid revenue growing faster than sales; Bad-debt reserve shrinking vs receivables,True
-MLM,Martin Marietta Materials Inc,28822918628.0,6,2,"restructuring, short",Capacity growing much faster than sales; Debt growing while operating income doesn't,True
-FLEX,Flex Ltd.,21100000000.0,6,2,short,Unbilled revenue piling up; Bad-debt reserve shrinking vs receivables,True
-TLN,Talen Energy Corp,13300000000.0,6,2,"restructuring, short",Capacity growing much faster than sales; Debt growing while operating income doesn't,True
-CXT,"Crane Nxt, Co.",2639200410.0,6,2,"long, restructuring",Prepaid revenue growing faster than sales; Debt growing while operating income doesn't,True
-AMSC,American Superconductor Corp /De/,2581300000.0,6,2,"long, short",Capacity growing much faster than sales; Prepaid revenue growing faster than sales,True
-KGS,"Kodiak Gas Services, Inc.",1900000000.0,6,2,"long, short",Prepaid revenue growing faster than sales; Bad-debt reserve shrinking vs receivables,True
-AORT,"Artivion, Inc.",1393778346.0,6,2,"restructuring, short",Capacity growing much faster than sales; Debt growing while operating income doesn't,True
-DCO,Ducommun Inc /De/,1200000000.0,6,2,"long, short",Prepaid revenue growing faster than sales; Bad-debt reserve shrinking vs receivables,True
-PDFS,Pdf Solutions Inc,641000000.0,6,2,"long, short",Unbilled revenue piling up; Prepaid revenue growing faster than sales,True
-HNRG,Hallador Energy Co,520726758.0,6,2,"restructuring, short",Capacity growing much faster than sales; Debt growing while operating income doesn't,True
-AMAT,Applied Materials Inc /De,330127436472.0,5,2,"either, short","Plants growing, contracted work not (Samsung Bio pattern); Capex far above depreciation",True
-BA,Boeing Co,158300000000.0,5,2,short,Capacity growing much faster than sales; Paying suppliers much later,True
-AVAV,Aerovironment Inc,18333500000.0,5,2,"long, short",Prepaid revenue growing faster than sales; R&D cut while sales grow,True
-SMCI,"Super Micro Computer, Inc.",15104749459.0,5,2,"long, short",Prepaid revenue growing faster than sales; Warranty reserve shrinking vs sales,True
-IREN,Iren Ltd,11900000000.0,5,2,"long, short",Prepaid revenue growing faster than sales; Paying suppliers much later,True
-MRNA,"Moderna, Inc.",9900000000.0,5,2,"long, short",Prepaid revenue growing faster than sales; R&D cut while sales grow,True
-U,Unity Software Inc.,9000000000.0,5,2,short,Bad-debt reserve shrinking vs receivables; Spending less than its assets wear out,True
-ARW,"Arrow Electronics, Inc.",6525264346.0,5,2,short,Bad-debt reserve shrinking vs receivables; Paying suppliers much later,True
-GH,"Guardant Health, Inc.",6200000000.0,5,2,short,Prepaid revenue shrinking while sales grow; Paying suppliers much later,True
-SOUN,"Soundhound Ai, Inc.",3580200000.0,5,2,"long, short",Prepaid revenue growing faster than sales; Paying suppliers much later,True
-SYM,Symbotic Inc.,3500000000.0,5,2,"long, short",Prepaid revenue growing faster than sales; R&D cut while sales grow,True
-WHD,"Cactus, Inc.",3000000000.0,5,2,short,Bad-debt reserve shrinking vs receivables; Paying suppliers much later,True
-PLUG,Plug Power Inc,1463243116.0,5,2,short,Prepaid revenue shrinking while sales grow; R&D cut while sales grow,True
-RDW,Redwire Corp,895600000.0,5,2,short,Unbilled revenue piling up; Paying suppliers much later,True
-AEHR,Aehr Test Systems,671378691.0,5,2,"long, short",Prepaid revenue growing faster than sales; Paying suppliers much later,True
-HLIT,Harmonic Inc.,654600000.0,5,2,short,Prepaid revenue shrinking while sales grow; Paying suppliers much later,True
-GOLD,"Gold.Com, Inc.",639100000.0,5,2,"long, short",Prepaid revenue growing faster than sales; Paying suppliers much later,True
-RXST,"Rxsight, Inc.",503800000.0,5,2,"long, short",Prepaid revenue growing faster than sales; Paying suppliers much later,True
-ASPN,Aspen Aerogels Inc,480000000.0,5,2,"long, short",Prepaid revenue growing faster than sales; Paying suppliers much later,True
-BFLY,"Butterfly Network, Inc.",383800000.0,5,2,short,Bad-debt reserve shrinking vs receivables; Paying suppliers much later,True
-KIDS,Orthopediatrics Corp,362500000.0,5,2,"restructuring, short",Rate paid on debt jumped; Paying suppliers much later,True
-ONTO,Onto Innovation Inc.,4817275689000.0,4,2,short,Paying suppliers much later; Warranty reserve shrinking vs sales,True
-ORCL,Oracle Corp,346760150000.0,4,2,"either, short",Capacity growing much faster than sales; Capex far above depreciation,True
-ALGN,Align Technology Inc,11100000000.0,4,2,short,Warranty reserve shrinking vs sales; Spending less than its assets wear out,True
-APLD,Applied Digital Corp.,6900000000.0,4,2,"either, short",Capacity growing much faster than sales; Capex far above depreciation,True
-CORZ,"Core Scientific, Inc./Tx",4250000000.0,4,2,"either, long",Prepaid revenue growing faster than sales; Capex far above depreciation,True
-LEU,Centrus Energy Corp,3200000000.0,4,2,short,Capacity growing much faster than sales; Overhead growing much faster than sales,True
-IRDM,Iridium Communications Inc.,2643200000.0,4,2,short,Prepaid revenue shrinking while sales grow; Overhead growing much faster than sales,True
-NAVN,"Navan, Inc.",1400000000.0,4,2,short,Spending less than its assets wear out; R&D cut while sales grow,True
-GRND,Grindr Inc.,1380000000.0,4,2,"restructuring, short",Debt growing while operating income doesn't; Overhead growing much faster than sales,True
-INVA,"Innoviva, Inc.",1260000000.0,4,2,"restructuring, short",Rate paid on debt jumped; Overhead growing much faster than sales,True
-GSAT,"Globalstar, Inc.",1100000000.0,4,2,short,Capacity growing much faster than sales; Overhead growing much faster than sales,True
-SEI,"Solaris Energy Infrastructure, Inc.",959438489.0,4,2,"either, long",Prepaid revenue growing faster than sales; Capex far above depreciation,True
-TH,Target Hospitality Corp.,227771256.0,4,2,"long, short",Prepaid revenue growing faster than sales; Overhead growing much faster than sales,True
-GOOGL,Alphabet Inc.,1900000000000.0,3,2,"either, short",Paying suppliers much later; Capex far above depreciation,True
-VG,"Venture Global, Inc.",7100000000.0,3,2,"either, short",R&D cut while sales grow; Capex far above depreciation,True
-CDNS,Cadence Design Systems Inc,83968000000.0,4,1,short,"Plants growing, contracted work not (Samsung Bio pattern)",True
-PEN,Penumbra Inc,9700000000.0,4,1,short,"Plants growing, contracted work not (Samsung Bio pattern)",True
-WES,"Western Midstream Partners, Lp",8300000000.0,4,1,short,"Plants growing, contracted work not (Samsung Bio pattern)",True
-OTEX,Open Text Corp,8100000000.0,4,1,short,"Plants growing, contracted work not (Samsung Bio pattern)",True
-BKSY,Blacksky Technology Inc.,698196072.0,4,1,short,"Plants growing, contracted work not (Samsung Bio pattern)",True
-CDRE,"Cadre Holdings, Inc.",577497860.0,4,1,short,"Plants growing, contracted work not (Samsung Bio pattern)",True
-LEGH,Legacy Housing Corp,247297780.0,4,1,short,"Plants growing, contracted work not (Samsung Bio pattern)",True
-OLED,Universal Display Corp \Pa\,6792425456000.0,3,1,long,Prepaid revenue growing faster than sales,True
-MSFT,Microsoft Corp,3600000000000.0,3,1,restructuring,Rate paid on debt jumped,True
-NOVT,Novanta Inc,3496559430000.0,3,1,restructuring,Debt growing while operating income doesn't,True
-THRM,Gentherm Inc,853967174000.0,3,1,restructuring,Debt growing while operating income doesn't,True
-RPAY,Repay Holdings Corp,399708338000.0,3,1,restructuring,Rate paid on debt jumped,True
-ABT,Abbott Laboratories,232169255381.0,3,1,restructuring,Debt growing while operating income doesn't,True
-CAT,Caterpillar Inc,180900000000.0,3,1,long,Prepaid revenue growing faster than sales,True
-PANW,Palo Alto Networks Inc,123400000000.0,3,1,short,Bad-debt reserve shrinking vs receivables,True
-MELI,Mercadolibre Inc,122884971142.0,3,1,restructuring,Debt growing while operating income doesn't,True
-CB,Chubb Ltd,115000000000.0,3,1,long,Prepaid revenue growing faster than sales,True
-APH,Amphenol Corp /De/,106029000000.0,3,1,short,Bad-debt reserve shrinking vs receivables,True
-AON,Aon Plc,76965213677.0,3,1,restructuring,Debt growing while operating income doesn't,True
-HOOD,"Robinhood Markets, Inc.",71300000000.0,3,1,long,Prepaid revenue growing faster than sales,True
-ABNB,"Airbnb, Inc.",56200000000.0,3,1,short,Prepaid revenue shrinking while sales grow,True
-PWR,"Quanta Services, Inc.",55800000000.0,3,1,long,Prepaid revenue growing faster than sales,True
-MPC,Marathon Petroleum Corp,50600000000.0,3,1,short,Bad-debt reserve shrinking vs receivables,True
-VRT,Vertiv Holdings Co,48225235174.0,3,1,long,Prepaid revenue growing faster than sales,True
-LHX,"L3Harris Technologies, Inc. /De/",46020545333.0,3,1,long,Prepaid revenue growing faster than sales,True
-BKR,Baker Hughes Co,37733037083.0,3,1,long,Prepaid revenue growing faster than sales,True
-CRCL,"Circle Internet Group, Inc.",37600000000.0,3,1,long,Prepaid revenue growing faster than sales,True
-TTD,"Trade Desk, Inc.",32045240502.0,3,1,short,Capacity growing much faster than sales,True
-HUM,Humana Inc,29182689695.0,3,1,restructuring,Rate paid on debt jumped,True
-HBAN,Huntington Bancshares Inc /Md/,24100000000.0,3,1,short,Capacity growing much faster than sales,True
-CPAY,"Corpay, Inc.",22608739528.0,3,1,long,Prepaid revenue growing faster than sales,True
-NTRA,"Natera, Inc.",21830000000.0,3,1,short,Bad-debt reserve shrinking vs receivables,True
-WAT,Waters Corp /De/,20973515517.0,3,1,restructuring,Debt growing while operating income doesn't,True
-DVN,Devon Energy Corp/De,20200000000.0,3,1,short,Capacity growing much faster than sales,True
-MKC,Mccormick & Co Inc,19353507870.0,3,1,restructuring,Rate paid on debt jumped,True
-GPN,Global Payments Inc,19310238934.0,3,1,restructuring,Debt growing while operating income doesn't,True
-HPQ,Hp Inc,19075759613.0,3,1,short,Bad-debt reserve shrinking vs receivables,True
-FIX,Comfort Systems Usa Inc,18640000000.0,3,1,long,Prepaid revenue growing faster than sales,True
-ZS,"Zscaler, Inc.",18500000000.0,3,1,short,Capacity growing much faster than sales,True
-ROL,Rollins Inc,15803310776.0,3,1,restructuring,Rate paid on debt jumped,True
-WST,West Pharmaceutical Services Inc,15700000000.0,3,1,restructuring,Rate paid on debt jumped,True
-L,Loews Corp,15362000000.0,3,1,short,Prepaid revenue shrinking while sales grow,True
-CF,"Cf Industries Holdings, Inc.",14796888341.0,3,1,restructuring,Rate paid on debt jumped,True
-OMC,Omnicom Group Inc.,13815889740.0,3,1,short,Bad-debt reserve shrinking vs receivables,True
-QXO,"Qxo, Inc.",13730000000.0,3,1,restructuring,Debt growing while operating income doesn't,True
-BWXT,"Bwx Technologies, Inc.",13200000000.0,3,1,long,Prepaid revenue growing faster than sales,True
-APG,Api Group Corp,12700000000.0,3,1,short,Bad-debt reserve shrinking vs receivables,True
-ASTS,"Ast Spacemobile, Inc.",11664700000.0,3,1,short,Prepaid revenue shrinking while sales grow,True
-CACI,Caci International Inc /De/,11655273629.0,3,1,short,Unbilled revenue piling up,True
-IONQ,"Ionq, Inc.",11500000000.0,3,1,short,Capacity growing much faster than sales,True
-LECO,Lincoln Electric Holdings Inc,11267215663.0,3,1,short,Bad-debt reserve shrinking vs receivables,True
-WMS,"Advanced Drainage Systems, Inc.",10679000000.0,3,1,short,Bad-debt reserve shrinking vs receivables,True
-MTZ,Mastec Inc,10300000000.0,3,1,short,Bad-debt reserve shrinking vs receivables,True
-WING,Wingstop Inc.,9700000000.0,3,1,short,Capacity growing much faster than sales,True
-RRX,Regal Rexnord Corp,9500000000.0,3,1,short,Bad-debt reserve shrinking vs receivables,True
-MOG-A,Moog Inc.,9097000000.0,3,1,long,Prepaid revenue growing faster than sales,True
-GME,Gamestop Corp.,9000000000.0,3,1,long,Prepaid revenue growing faster than sales,True
-FLR,Fluor Corp,8200000000.0,3,1,short,Prepaid revenue shrinking while sales grow,True
-ESAB,Esab Corp,7614000000.0,3,1,restructuring,Debt growing while operating income doesn't,True
-ARWR,"Arrowhead Pharmaceuticals, Inc.",7400000000.0,3,1,long,Prepaid revenue growing faster than sales,True
-BFAM,Bright Horizons Family Solutions Inc.,7100000000.0,3,1,restructuring,Debt growing while operating income doesn't,True
-MSA,Msa Safety Inc,6500000000.0,3,1,restructuring,Debt growing while operating income doesn't,True
-JBTM,Jbt Marel Corp,6184278020.0,3,1,short,Unbilled revenue piling up,True
-WH,"Wyndham Hotels & Resorts, Inc.",6120000000.0,3,1,long,Prepaid revenue growing faster than sales,True
-IDCC,"Interdigital, Inc.",5717601306.0,3,1,short,Unbilled revenue piling up,True
-CDE,"Coeur Mining, Inc.",5605534558.0,3,1,short,Capacity growing much faster than sales,True
-CHRD,Chord Energy Corp,5544699884.0,3,1,restructuring,Rate paid on debt jumped,True
-IONS,Ionis Pharmaceuticals Inc,5275488712.0,3,1,short,Unbilled revenue piling up,True
-CCC,Ccc Intelligent Solutions Holdings Inc.,5261000000.0,3,1,short,Prepaid revenue shrinking while sales grow,True
-ORA,"Ormat Technologies, Inc.",5086197847.0,3,1,short,Unbilled revenue piling up,True
-MP,Mp Materials Corp. / De,5000000000.0,3,1,short,Prepaid revenue shrinking while sales grow,True
-AAON,"Aaon, Inc.",4993400000.0,3,1,short,Bad-debt reserve shrinking vs receivables,True
-MIR,"Mirion Technologies, Inc.",4800000000.0,3,1,short,Bad-debt reserve shrinking vs receivables,True
-LSTR,Landstar System Inc,4792022000.0,3,1,short,Bad-debt reserve shrinking vs receivables,True
-KNF,Knife River Corp,4626062431.0,3,1,short,Unbilled revenue piling up,True
-FCN,"Fti Consulting, Inc",4600000000.0,3,1,restructuring,Debt growing while operating income doesn't,True
-POWL,Powell Industries Inc,4500000000.0,3,1,long,Prepaid revenue growing faster than sales,True
-SARO,"Standardaero, Inc.",4465333414.0,3,1,short,Bad-debt reserve shrinking vs receivables,True
-IESC,"Ies Holdings, Inc.",4370000000.0,3,1,long,Prepaid revenue growing faster than sales,True
-GVA,Granite Construction Inc,4100000000.0,3,1,restructuring,Rate paid on debt jumped,True
-MGY,Magnolia Oil & Gas Corp,4100000000.0,3,1,short,Unbilled revenue piling up,True
-OSIS,Osi Systems Inc,4020393452.0,3,1,restructuring,Debt growing while operating income doesn't,True
-VRRM,Verra Mobility Corp,4018079851.0,3,1,short,Capacity growing much faster than sales,True
-ESI,Element Solutions Inc,3940000000.0,3,1,short,Bad-debt reserve shrinking vs receivables,True
-EEFT,"Euronet Worldwide, Inc.",3900000000.0,3,1,restructuring,Debt growing while operating income doesn't,True
-VSAT,Viasat Inc,3893760718.0,3,1,short,Bad-debt reserve shrinking vs receivables,True
-NSIT,Insight Enterprises Inc,3881353490.0,3,1,short,Bad-debt reserve shrinking vs receivables,True
-CRC,California Resources Corp,3803313982.0,3,1,restructuring,Debt growing while operating income doesn't,True
-HGV,Hilton Grand Vacations Inc.,3607000000.0,3,1,short,Prepaid revenue shrinking while sales grow,True
-ASO,"Academy Sports & Outdoors, Inc.",3200000000.0,3,1,short,Bad-debt reserve shrinking vs receivables,True
-GPOR,Gulfport Energy Corp,3100000000.0,3,1,restructuring,Debt growing while operating income doesn't,True
-ENPH,"Enphase Energy, Inc.",3000000000.0,3,1,long,Prepaid revenue growing faster than sales,True
-LBTYA,Liberty Global Ltd.,3000000000.0,3,1,short,Unbilled revenue piling up,True
-PBH,Prestige Consumer Healthcare Inc.,2970200000.0,3,1,restructuring,Debt growing while operating income doesn't,True
-KFY,Korn Ferry,2929744000.0,3,1,restructuring,Debt growing while operating income doesn't,True
-BDC,Belden Inc.,2797374091.0,3,1,restructuring,Debt growing while operating income doesn't,True
-LCID,"Lucid Group, Inc.",2700000000.0,3,1,restructuring,Rate paid on debt jumped,True
-PRGS,Progress Software Corp /Ma,2605000000.0,3,1,short,Unbilled revenue piling up,True
-KRMN,Karman Holdings Inc.,2600000000.0,3,1,long,Prepaid revenue growing faster than sales,True
-VERX,"Vertex, Inc.",2551796149.0,3,1,short,Bad-debt reserve shrinking vs receivables,True
-ECG,"Everus Construction Group, Inc.",2520000000.0,3,1,long,Prepaid revenue growing faster than sales,True
-BBAI,"Bigbear.Ai Holdings, Inc.",2500000000.0,3,1,long,Prepaid revenue growing faster than sales,True
-HCC,"Warrior Met Coal, Inc.",2500000000.0,3,1,restructuring,Rate paid on debt jumped,True
-DEI,Douglas Emmett Inc,2420000000.0,3,1,long,Prepaid revenue growing faster than sales,True
-HURN,Huron Consulting Group Inc.,2326000000.0,3,1,short,Unbilled revenue piling up,True
-HAE,Haemonetics Corp,2226588933.0,3,1,short,Bad-debt reserve shrinking vs receivables,True
-AMBA,Ambarella Inc,2200000000.0,3,1,short,Prepaid revenue shrinking while sales grow,True
-WAY,Waystar Holding Corp.,2106581546.0,3,1,short,Bad-debt reserve shrinking vs receivables,True
-TDW,Tidewater Inc,2100000000.0,3,1,restructuring,Debt growing while operating income doesn't,True
-KNTK,Kinetik Holdings Inc.,1970000000.0,3,1,short,Bad-debt reserve shrinking vs receivables,True
-UTI,Universal Technical Institute Inc,1865000000.0,3,1,restructuring,Debt growing while operating income doesn't,True
-HE,Hawaiian Electric Industries Inc,1834863997.0,3,1,restructuring,Rate paid on debt jumped,True
-JOE,St Joe Co,1800000000.0,3,1,short,Unbilled revenue piling up,True
-PRDO,Perdoceo Education Corp,1775000000.0,3,1,long,Prepaid revenue growing faster than sales,True
-DGII,Digi International Inc,1770000000.0,3,1,long,Prepaid revenue growing faster than sales,True
-RUM,Rum Group Inc.,1725500000.0,3,1,short,Capacity growing much faster than sales,True
-DOCN,"Digitalocean Holdings, Inc.",1680000000.0,3,1,short,Capacity growing much faster than sales,True
-LION,Lionsgate Studios Corp.,1664728093.0,3,1,short,Prepaid revenue shrinking while sales grow,True
-JBLU,Jetblue Airways Corp,1500000000.0,3,1,short,Bad-debt reserve shrinking vs receivables,True
-AAOI,"Applied Optoelectronics, Inc.",1491234829.0,3,1,short,Capacity growing much faster than sales,True
-LNN,Lindsay Corp,1400294729.0,3,1,short,Capacity growing much faster than sales,True
-SMPL,Simply Good Foods Co,1400000000.0,3,1,restructuring,Debt growing while operating income doesn't,True
-VITL,"Vital Farms, Inc.",1400000000.0,3,1,short,Capacity growing much faster than sales,True
-HLMN,Hillman Solutions Corp.,1398000000.0,3,1,restructuring,Debt growing while operating income doesn't,True
-ADPT,Adaptive Biotechnologies Corp,1385000000.0,3,1,long,Prepaid revenue growing faster than sales,True
-ACMR,"Acm Research, Inc.",1371200000.0,3,1,short,Prepaid revenue shrinking while sales grow,True
-MBC,"Masterbrand, Inc.",1336014734.0,3,1,restructuring,Debt growing while operating income doesn't,True
-LUNR,"Intuitive Machines, Inc.",1300000000.0,3,1,short,Unbilled revenue piling up,True
-EOSE,"Eos Energy Enterprises, Inc.",1283000000.0,3,1,restructuring,Rate paid on debt jumped,True
-VECO,Veeco Instruments Inc,1205043869.0,3,1,long,Prepaid revenue growing faster than sales,True
-COUR,"Coursera, Inc.",1200000000.0,3,1,long,Prepaid revenue growing faster than sales,True
-IMAX,Imax Corp,1200000000.0,3,1,short,Prepaid revenue shrinking while sales grow,True
-LASR,"Nlight, Inc.",953500000.0,3,1,short,Unbilled revenue piling up,True
-ASTE,Astec Industries Inc,947900000.0,3,1,long,Prepaid revenue growing faster than sales,True
-AMRC,"Ameresco, Inc.",919337629.0,3,1,short,Prepaid revenue shrinking while sales grow,True
-IDT,Idt Corp,915300000.0,3,1,short,Bad-debt reserve shrinking vs receivables,True
-FLNC,"Fluence Energy, Inc.",904600000.0,3,1,short,Unbilled revenue piling up,True
-XPEL,"Xpel, Inc.",900884616.0,3,1,short,Capacity growing much faster than sales,True
-NHC,National Healthcare Corp,900600000.0,3,1,short,Capacity growing much faster than sales,True
-DAKT,Daktronics Inc /Sd/,867125359.0,3,1,short,Unbilled revenue piling up,True
-KOS,Kosmos Energy Ltd.,790254200.0,3,1,short,Prepaid revenue shrinking while sales grow,True
-USPH,U S Physical Therapy Inc /Nv,736600000.0,3,1,restructuring,Debt growing while operating income doesn't,True
-PSIX,"Power Solutions International, Inc.",717900000.0,3,1,short,Unbilled revenue piling up,True
-YEXT,"Yext, Inc.",714700000.0,3,1,restructuring,Debt growing while operating income doesn't,True
-ADTN,"Adtran Holdings, Inc.",706155805.0,3,1,long,Prepaid revenue growing faster than sales,True
-DLX,Deluxe Corp,701668516.0,3,1,restructuring,Debt growing while operating income doesn't,True
-BLND,"Blend Labs, Inc.",696500000.0,3,1,short,Unbilled revenue piling up,True
-FG,"F&G Annuities & Life, Inc.",667849667.0,3,1,long,Prepaid revenue growing faster than sales,True
-KE,"Kimball Electronics, Inc.",667300000.0,3,1,restructuring,Debt growing while operating income doesn't,True
-CRI,Carters Inc,659550682.0,3,1,restructuring,Rate paid on debt jumped,True
-BBW,Build-A-Bear Workshop Inc,649500000.0,3,1,short,Capacity growing much faster than sales,True
-JBSS,Sanfilippo John B & Son Inc,646700554.0,3,1,short,Capacity growing much faster than sales,True
-MITK,Mitek Systems Inc,598016331.0,3,1,short,Bad-debt reserve shrinking vs receivables,True
-RYZ,Ryerson Holding Corp,585167390.0,3,1,short,Bad-debt reserve shrinking vs receivables,True
-WLFC,Willis Lease Finance Corp,576900000.0,3,1,short,Prepaid revenue shrinking while sales grow,True
-UAN,"Cvr Partners, Lp",565700000.0,3,1,long,Prepaid revenue growing faster than sales,True
-CTO,"Cto Realty Growth, Inc.",545448000.0,3,1,long,Prepaid revenue growing faster than sales,True
-SHLS,"Shoals Technologies Group, Inc.",501500000.0,3,1,long,Prepaid revenue growing faster than sales,True
-AVO,"Mission Produce, Inc.",496000000.0,3,1,restructuring,Debt growing while operating income doesn't,True
-EVGO,Evgo Inc.,464900000.0,3,1,short,Unbilled revenue piling up,True
-FTRE,Fortrea Holdings Inc.,448400000.0,3,1,long,Prepaid revenue growing faster than sales,True
-WNC,Wabash National Corp,427551493.0,3,1,restructuring,Debt growing while operating income doesn't,True
-BKV,Bkv Corp,424900000.0,3,1,restructuring,Debt growing while operating income doesn't,True
-MNR,Mach Natural Resources Lp,423800000.0,3,1,restructuring,Rate paid on debt jumped,True
-TTI,Tetra Technologies Inc,423781136.0,3,1,short,Capacity growing much faster than sales,True
-NXH,"Neighborhood Intelligence, Inc.",400000000.0,3,1,short,Bad-debt reserve shrinking vs receivables,True
-ORN,Orion Group Holdings Inc,360400000.0,3,1,short,Unbilled revenue piling up,True
-NWPX,"Nwpx Infrastructure, Inc.",345346358.0,3,1,long,Prepaid revenue growing faster than sales,True
-MPAA,Motorcar Parts Of America Inc,300342000.0,3,1,short,Unbilled revenue piling up,True
-ORGO,Organogenesis Holdings Inc.,299400000.0,3,1,short,Capacity growing much faster than sales,True
-TASK,"Taskus, Inc.",289600000.0,3,1,restructuring,Debt growing while operating income doesn't,True
-PAYS,"Paysign, Inc.",276377168.0,3,1,long,Prepaid revenue growing faster than sales,True
-BH-A,Biglari Holdings Inc.,267698652.0,3,1,restructuring,Rate paid on debt jumped,True
-ASUR,Asure Software Inc,250308366.0,3,1,short,Unbilled revenue piling up,True
-RMR,Rmr Group Inc.,240800000.0,3,1,short,Capacity growing much faster than sales,True
-LFCR,"Lifecore Biomedical, Inc. De",222965066.0,3,1,short,Unbilled revenue piling up,True
-GLUE,"Monte Rosa Therapeutics, Inc.",212000000.0,3,1,short,Prepaid revenue shrinking while sales grow,True
-AVGO,Broadcom Inc.,939200000000.0,2,1,short,Paying suppliers much later,True
-MCFT,"Mastercraft Boat Holdings, Inc.",238500000000.0,2,1,short,Warranty reserve shrinking vs sales,True
-AMD,Advanced Micro Devices Inc,232300000000.0,2,1,short,Paying suppliers much later,True
-INTU,Intuit Inc.,135600000000.0,2,1,short,Spending less than its assets wear out,True
-AXON,"Axon Enterprise, Inc.",62200000000.0,2,1,short,Paying suppliers much later,True
-SNDK,Sandisk Corp,40500000000.0,2,1,short,Warranty reserve shrinking vs sales,True
-NET,"Cloudflare, Inc.",35700000000.0,2,1,short,Paying suppliers much later,True
-COHR,Coherent Corp.,34498305389.0,2,1,short,Paying suppliers much later,True
-PODD,Insulet Corp,22100000000.0,2,1,short,Paying suppliers much later,True
-HUBB,Hubbell Inc,21586750695.0,2,1,short,Warranty reserve shrinking vs sales,True
-CLS,Celestica Inc,17900000000.0,2,1,short,Paying suppliers much later,True
-P,"Everpure, Inc.",17000000000.0,2,1,short,Paying suppliers much later,True
-FFIV,"F5, Inc.",15784718557.0,2,1,short,Paying suppliers much later,True
-ZG,"Zillow Group, Inc.",14900000000.0,2,1,short,Paying suppliers much later,True
-RIVN,"Rivian Automotive, Inc. / De",14300000000.0,2,1,short,Warranty reserve shrinking vs sales,True
-SGI,Somnigroup International Inc.,13757330408.0,2,1,short,Paying suppliers much later,True
-DD,"Dupont De Nemours, Inc.",12000000000.0,2,1,short,R&D cut while sales grow,True
-PAYC,"Paycom Software, Inc.",11900000000.0,2,1,short,R&D cut while sales grow,True
-ROIV,Roivant Sciences Ltd.,9800000000.0,2,1,short,R&D cut while sales grow,True
-CELH,"Celsius Holdings, Inc.",9700000000.0,2,1,short,Paying suppliers much later,True
-KMX,Carmax Inc,9059759286.0,2,1,short,Warranty reserve shrinking vs sales,True
-ENTG,Entegris Inc,8500000000.0,2,1,short,Paying suppliers much later,True
-BBIO,"Bridgebio Pharma, Inc.",7300000000.0,2,1,short,Paying suppliers much later,True
-ELAN,Elanco Animal Health Inc,7000000000.0,2,1,short,Spending less than its assets wear out,True
-BMRN,Biomarin Pharmaceutical Inc,6700000000.0,2,1,short,R&D cut while sales grow,True
-FSS,Federal Signal Corp /De/,6305527709.0,2,1,short,Spending less than its assets wear out,True
-CORT,Corcept Therapeutics Inc,6107076423.0,2,1,short,R&D cut while sales grow,True
-MDGL,"Madrigal Pharmaceuticals, Inc.",5600000000.0,2,1,short,R&D cut while sales grow,True
-CGNX,Cognex Corp,5267183673.0,2,1,short,Paying suppliers much later,True
-ELF,"E.L.F. Beauty, Inc.",5200000000.0,2,1,short,Spending less than its assets wear out,True
-S,"Sentinelone, Inc.",5100000000.0,2,1,short,Spending less than its assets wear out,True
-CRUS,"Cirrus Logic, Inc.",5001900563.0,2,1,short,Spending less than its assets wear out,True
-PEGA,Pegasystems Inc,5000000000.0,2,1,short,Paying suppliers much later,True
-LIF,"Life360, Inc.",4840000000.0,2,1,short,Paying suppliers much later,True
-BILL,"Bill Holdings, Inc.",4800000000.0,2,1,short,R&D cut while sales grow,True
-ADMA,"Adma Biologics, Inc.",4229956395.0,2,1,short,Paying suppliers much later,True
-BGC,"Bgc Group, Inc.",3770519808.0,2,1,short,Spending less than its assets wear out,True
-CLF,Cleveland-Cliffs Inc.,3695647401.0,2,1,short,Spending less than its assets wear out,True
-CNR,"Core Natural Resources, Inc.",3514239816.0,2,1,short,Spending less than its assets wear out,True
-RARE,Ultragenyx Pharmaceutical Inc.,3400000000.0,2,1,short,R&D cut while sales grow,True
-ATMU,Atmus Filtration Technologies Inc.,2992200000.0,2,1,short,Warranty reserve shrinking vs sales,True
-PTON,"Peloton Interactive, Inc.",2500000000.0,2,1,short,Spending less than its assets wear out,True
-RIG,Transocean Ltd.,2340000000.0,2,1,short,Spending less than its assets wear out,True
-ACAD,Acadia Pharmaceuticals Inc,2300000000.0,2,1,short,R&D cut while sales grow,True
-WRBY,Warby Parker Inc.,2174041230.0,2,1,short,Paying suppliers much later,True
-CALX,"Calix, Inc",2101000000.0,2,1,short,Paying suppliers much later,True
-BHC,Bausch Health Companies Inc.,2004729038.0,2,1,short,R&D cut while sales grow,True
-AGIO,"Agios Pharmaceuticals, Inc.",1914339201.0,2,1,short,R&D cut while sales grow,True
-NTCT,Netscout Systems Inc,1798552586.0,2,1,short,Paying suppliers much later,True
-CIFR,Cipher Digital Inc.,1796700000.0,2,1,short,Paying suppliers much later,True
-COCO,"Vita Coco Company, Inc.",1700000000.0,2,1,short,Paying suppliers much later,True
-PHR,"Phreesia, Inc.",1541348304.0,2,1,short,R&D cut while sales grow,True
-CLMT,"Calumet, Inc. /De",1400000000.0,2,1,short,Spending less than its assets wear out,True
-ATEC,"Alphatec Holdings, Inc.",1300000000.0,2,1,short,Paying suppliers much later,True
-KMT,Kennametal Inc,1173200000.0,2,1,short,Paying suppliers much later,True
-SDGR,"Schrodinger, Inc.",1124429157.0,2,1,short,R&D cut while sales grow,True
-CXM,"Sprinklr, Inc.",1100000000.0,2,1,short,Paying suppliers much later,True
-PENG,"Penguin Solutions, Inc.",1060000000.0,2,1,short,Paying suppliers much later,True
-EVLV,"Evolv Technologies Holdings, Inc.",999000000.0,2,1,short,Paying suppliers much later,True
-ARDX,"Ardelyx, Inc.",923706456.0,2,1,short,Paying suppliers much later,True
-GERN,Geron Corp,860500000.0,2,1,short,R&D cut while sales grow,True
-AMN,Amn Healthcare Services Inc,787746040.0,2,1,short,Spending less than its assets wear out,True
-TRLV,Trulieve Cannabis Corp.,600000000.0,2,1,short,Spending less than its assets wear out,True
-LYTS,Lsi Industries Inc,570002673.0,2,1,short,Warranty reserve shrinking vs sales,True
-EOLS,"Evolus, Inc.",560400000.0,2,1,short,Paying suppliers much later,True
-PHAT,"Phathom Pharmaceuticals, Inc.",555500000.0,2,1,short,Paying suppliers much later,True
-PTRN,Pattern Group Inc.,550000000.0,2,1,short,R&D cut while sales grow,True
-IOVA,"Iovance Biotherapeutics, Inc.",534800000.0,2,1,short,R&D cut while sales grow,True
-LFMD,"Lifemd, Inc.",512472017.0,2,1,short,Paying suppliers much later,True
-ARVN,"Arvinas, Inc.",469000000.0,2,1,short,R&D cut while sales grow,True
-GDRX,"Goodrx Holdings, Inc.",423200000.0,2,1,short,R&D cut while sales grow,True
-SWBI,"Smith & Wesson Brands, Inc.",420089386.0,2,1,short,Paying suppliers much later,True
-GPRE,Green Plains Inc.,388800000.0,2,1,short,Spending less than its assets wear out,True
-XPER,Xperi Inc.,357900000.0,2,1,short,R&D cut while sales grow,True
-CLNE,Clean Energy Fuels Corp.,336172900.0,2,1,short,Spending less than its assets wear out,True
-OM,"Outset Medical, Inc.",334700000.0,2,1,short,Paying suppliers much later,True
-NCMI,"National Cinemedia, Inc.",322262565.0,2,1,short,Paying suppliers much later,True
-ZIP,"Ziprecruiter, Inc.",313400000.0,2,1,short,R&D cut while sales grow,True
-WW,"Ww International, Inc.",301346714.0,2,1,short,Paying suppliers much later,True
-GOSS,"Gossamer Bio, Inc.",270800000.0,2,1,short,R&D cut while sales grow,True
-BCYC,Bicycle Therapeutics Plc,266666552.0,2,1,short,R&D cut while sales grow,True
-OOMA,Ooma Inc,256000000.0,2,1,short,Paying suppliers much later,True
-LOVE,Lovesac Co,241847507.0,2,1,short,Paying suppliers much later,True
-TTGT,"Techtarget, Inc.",221000000.0,2,1,short,Paying suppliers much later,True
-CHPT,"Chargepoint Holdings, Inc.",212100000.0,2,1,short,R&D cut while sales grow,True
-UNH,Unitedhealth Group Inc,281907836350.0,1,1,either,Capex far above depreciation,True
-VRTX,Vertex Pharmaceuticals Inc / Ma,113400000000.0,1,1,short,Overhead growing much faster than sales,True
-ELV,"Elevance Health, Inc.",87349478366.0,1,1,either,Capex far above depreciation,True
-APD,"Air Products & Chemicals, Inc.",63400000000.0,1,1,either,Capex far above depreciation,True
-MAR,Marriott International Inc /Md/,61232412426.0,1,1,either,Capex far above depreciation,True
-FTNT,"Fortinet, Inc.",56846175983.0,1,1,either,Capex far above depreciation,True
-SRE,Sempra,49400000000.0,1,1,either,Capex far above depreciation,True
-GWW,"W.W. Grainger, Inc.",41053116330.0,1,1,either,Capex far above depreciation,True
-CRWV,"Coreweave, Inc.",39600000000.0,1,1,either,Capex far above depreciation,True
-CSGP,"Costar Group, Inc.",33900000000.0,1,1,either,Capex far above depreciation,True
-ATO,Atmos Energy Corp,30662144969.0,1,1,either,Capex far above depreciation,True
-NRG,"Nrg Energy, Inc.",26643647974.0,1,1,either,Capex far above depreciation,True
-IQV,Iqvia Holdings Inc.,26500000000.0,1,1,either,Capex far above depreciation,True
-CNP,Centerpoint Energy Inc,23867105630.0,1,1,either,Capex far above depreciation,True
-AWK,"American Water Works Company, Inc.",23779400000.0,1,1,either,Capex far above depreciation,True
-FN,Fabrinet,17100000000.0,1,1,either,Capex far above depreciation,True
-LITE,Lumentum Holdings Inc.,16469000000.0,1,1,either,Capex far above depreciation,True
-UTHR,United Therapeutics Corp,11233042523.0,1,1,either,Capex far above depreciation,True
-WTRG,"Essential Utilities, Inc.",10396206999.0,1,1,either,Capex far above depreciation,True
-HIMS,"Hims & Hers Health, Inc.",10100000000.0,1,1,either,Capex far above depreciation,True
-STWD,"Starwood Property Trust, Inc.",6400000000.0,1,1,either,Capex far above depreciation,True
-IDA,Idacorp Inc,6209260280.0,1,1,either,Capex far above depreciation,True
-TREX,Trex Co Inc,5800000000.0,1,1,either,Capex far above depreciation,True
-GLXY,Galaxy Digital Inc.,3600000000.0,1,1,either,Capex far above depreciation,True
-MDU,Mdu Resources Group Inc,3394621007.0,1,1,either,Capex far above depreciation,True
-AWR,American States Water Co,2924564166.0,1,1,either,Capex far above depreciation,True
-CPK,Chesapeake Utilities Corp,2800000000.0,1,1,either,Capex far above depreciation,True
-ALIT,"Alight, Inc. / Delaware",2703242376.0,1,1,short,Overhead growing much faster than sales,True
-GBX,Greenbrier Companies Inc,1703351082.0,1,1,either,Capex far above depreciation,True
-TPB,"Turning Point Brands, Inc.",1310000000.0,1,1,short,Overhead growing much faster than sales,True
-CLVT,Clarivate Plc,1300000000.0,1,1,either,Capex far above depreciation,True
-UNIT,Uniti Group Inc.,1034749382.0,1,1,short,Overhead growing much faster than sales,True
-DRVN,Driven Brands Holdings Inc.,1000000000.0,1,1,either,Capex far above depreciation,True
-VRDN,"Viridian Therapeutics, Inc.\De",943000000.0,1,1,short,Overhead growing much faster than sales,True
-COLL,"Collegium Pharmaceutical, Inc",926400000.0,1,1,short,Overhead growing much faster than sales,True
-ARQ,"Arq, Inc.",213400000.0,1,1,short,Overhead growing much faster than sales,True
+CEG,Constellation Energy Corp,100560269473.0,9,3,"restructuring, short",Capacity growing much faster than sales; Bad-debt reserve shrinking vs receivables; Debt growing while operating income doesn't,False
+RIOT,"Riot Platforms, Inc.",2100000000.0,9,3,"long, restructuring, short",Unbilled revenue piling up; Prepaid revenue growing faster than sales; Debt growing while operating income doesn't,False
+OUST,"Ouster, Inc.",1309700000.0,9,3,short,Capacity growing much faster than sales; Unbilled revenue piling up; Prepaid revenue shrinking while sales grow,False
+UUUU,Energy Fuels Inc,1130000000.0,8,3,short,Capacity growing much faster than sales; Unbilled revenue piling up; Paying suppliers much later,False
+HOS,"Hornbeck Offshore Services, Inc.",855200000.0,8,3,"restructuring, short",Capacity growing much faster than sales; Debt growing while operating income doesn't; Spending less than its assets wear out,False
+RCUS,"Arcus Biosciences, Inc.",565882788.0,8,3,"restructuring, short",Prepaid revenue shrinking while sales grow; Rate paid on debt jumped; R&D cut while sales grow,False
+MNKD,Mannkind Corp,1131550191.0,7,3,"restructuring, short",Rate paid on debt jumped; Debt growing while operating income doesn't; Overhead growing much faster than sales,False
+BTBT,"Bit Digital, Inc",609761505.0,7,3,"either, long, short",Capacity growing much faster than sales; Prepaid revenue growing faster than sales; Capex far above depreciation,False
+META,"Meta Platforms, Inc.",1600000000000.0,6,3,"either, restructuring, short",Debt growing while operating income doesn't; Paying suppliers much later; Capex far above depreciation,False
+WULF,Terawulf Inc.,1272261399.0,6,3,"either, short",Capacity growing much faster than sales; Paying suppliers much later; Capex far above depreciation,False
+VOYG,"Voyager Technologies, Inc./Tx",2030000000.0,7,2,"long, short","Plants growing, contracted work not (Samsung Bio pattern); Prepaid revenue growing faster than sales",False
+TGLS,Tecnoglass Holdings Inc.,1972055163.0,7,2,"restructuring, short","Plants growing, contracted work not (Samsung Bio pattern); Debt growing while operating income doesn't",False
+GEV,Ge Vernova Inc.,144000000000.0,6,2,"long, short",Prepaid revenue growing faster than sales; Bad-debt reserve shrinking vs receivables,False
+MLM,Martin Marietta Materials Inc,28822918628.0,6,2,"restructuring, short",Capacity growing much faster than sales; Debt growing while operating income doesn't,False
+FLEX,Flex Ltd.,21100000000.0,6,2,short,Unbilled revenue piling up; Bad-debt reserve shrinking vs receivables,False
+TLN,Talen Energy Corp,13300000000.0,6,2,"restructuring, short",Capacity growing much faster than sales; Debt growing while operating income doesn't,False
+CXT,"Crane Nxt, Co.",2639200410.0,6,2,"long, restructuring",Prepaid revenue growing faster than sales; Debt growing while operating income doesn't,False
+AMSC,American Superconductor Corp /De/,2581300000.0,6,2,"long, short",Capacity growing much faster than sales; Prepaid revenue growing faster than sales,False
+KGS,"Kodiak Gas Services, Inc.",1900000000.0,6,2,"long, short",Prepaid revenue growing faster than sales; Bad-debt reserve shrinking vs receivables,False
+AORT,"Artivion, Inc.",1393778346.0,6,2,"restructuring, short",Capacity growing much faster than sales; Debt growing while operating income doesn't,False
+DCO,Ducommun Inc /De/,1200000000.0,6,2,"long, short",Prepaid revenue growing faster than sales; Bad-debt reserve shrinking vs receivables,False
+FCEL,Fuelcell Energy Inc,824226897.0,6,2,"long, short",Unbilled revenue piling up; Prepaid revenue growing faster than sales,True
+PDFS,Pdf Solutions Inc,641000000.0,6,2,"long, short",Unbilled revenue piling up; Prepaid revenue growing faster than sales,False
+HNRG,Hallador Energy Co,520726758.0,6,2,"restructuring, short",Capacity growing much faster than sales; Debt growing while operating income doesn't,False
+AMAT,Applied Materials Inc /De,330127436472.0,5,2,"either, short","Plants growing, contracted work not (Samsung Bio pattern); Capex far above depreciation",False
+BA,Boeing Co,158300000000.0,5,2,short,Capacity growing much faster than sales; Paying suppliers much later,False
+AVAV,Aerovironment Inc,18333500000.0,5,2,"long, short",Prepaid revenue growing faster than sales; R&D cut while sales grow,False
+SMCI,"Super Micro Computer, Inc.",15104749459.0,5,2,"long, short",Prepaid revenue growing faster than sales; Warranty reserve shrinking vs sales,False
+IREN,Iren Ltd,11900000000.0,5,2,"long, short",Prepaid revenue growing faster than sales; Paying suppliers much later,False
+MRNA,"Moderna, Inc.",9900000000.0,5,2,"long, short",Prepaid revenue growing faster than sales; R&D cut while sales grow,False
+U,Unity Software Inc.,9000000000.0,5,2,short,Bad-debt reserve shrinking vs receivables; Spending less than its assets wear out,False
+ARW,"Arrow Electronics, Inc.",6525264346.0,5,2,short,Bad-debt reserve shrinking vs receivables; Paying suppliers much later,False
+GH,"Guardant Health, Inc.",6200000000.0,5,2,short,Prepaid revenue shrinking while sales grow; Paying suppliers much later,False
+SOUN,"Soundhound Ai, Inc.",3580200000.0,5,2,"long, short",Prepaid revenue growing faster than sales; Paying suppliers much later,False
+SYM,Symbotic Inc.,3500000000.0,5,2,"long, short",Prepaid revenue growing faster than sales; R&D cut while sales grow,False
+WHD,"Cactus, Inc.",3000000000.0,5,2,short,Bad-debt reserve shrinking vs receivables; Paying suppliers much later,False
+PLUG,Plug Power Inc,1463243116.0,5,2,short,Prepaid revenue shrinking while sales grow; R&D cut while sales grow,False
+RDW,Redwire Corp,895600000.0,5,2,short,Unbilled revenue piling up; Paying suppliers much later,False
+AEHR,Aehr Test Systems,671378691.0,5,2,"long, short",Prepaid revenue growing faster than sales; Paying suppliers much later,False
+HLIT,Harmonic Inc.,654600000.0,5,2,short,Prepaid revenue shrinking while sales grow; Paying suppliers much later,False
+GOLD,"Gold.Com, Inc.",639100000.0,5,2,"long, short",Prepaid revenue growing faster than sales; Paying suppliers much later,False
+RXST,"Rxsight, Inc.",503800000.0,5,2,"long, short",Prepaid revenue growing faster than sales; Paying suppliers much later,False
+ASPN,Aspen Aerogels Inc,480000000.0,5,2,"long, short",Prepaid revenue growing faster than sales; Paying suppliers much later,False
+BFLY,"Butterfly Network, Inc.",383800000.0,5,2,short,Bad-debt reserve shrinking vs receivables; Paying suppliers much later,False
+KIDS,Orthopediatrics Corp,362500000.0,5,2,"restructuring, short",Rate paid on debt jumped; Paying suppliers much later,False
+ONTO,Onto Innovation Inc.,4817275689000.0,4,2,short,Paying suppliers much later; Warranty reserve shrinking vs sales,False
+ORCL,Oracle Corp,346760150000.0,4,2,"either, short",Capacity growing much faster than sales; Capex far above depreciation,False
+ALGN,Align Technology Inc,11100000000.0,4,2,short,Warranty reserve shrinking vs sales; Spending less than its assets wear out,False
+APLD,Applied Digital Corp.,6900000000.0,4,2,"either, short",Capacity growing much faster than sales; Capex far above depreciation,False
+CORZ,"Core Scientific, Inc./Tx",4250000000.0,4,2,"either, long",Prepaid revenue growing faster than sales; Capex far above depreciation,False
+LEU,Centrus Energy Corp,3200000000.0,4,2,short,Capacity growing much faster than sales; Overhead growing much faster than sales,False
+IRDM,Iridium Communications Inc.,2643200000.0,4,2,short,Prepaid revenue shrinking while sales grow; Overhead growing much faster than sales,False
+NAVN,"Navan, Inc.",1400000000.0,4,2,short,Spending less than its assets wear out; R&D cut while sales grow,False
+GRND,Grindr Inc.,1380000000.0,4,2,"restructuring, short",Debt growing while operating income doesn't; Overhead growing much faster than sales,False
+INVA,"Innoviva, Inc.",1260000000.0,4,2,"restructuring, short",Rate paid on debt jumped; Overhead growing much faster than sales,False
+GSAT,"Globalstar, Inc.",1100000000.0,4,2,short,Capacity growing much faster than sales; Overhead growing much faster than sales,False
+SEI,"Solaris Energy Infrastructure, Inc.",959438489.0,4,2,"either, long",Prepaid revenue growing faster than sales; Capex far above depreciation,False
+TH,Target Hospitality Corp.,227771256.0,4,2,"long, short",Prepaid revenue growing faster than sales; Overhead growing much faster than sales,False
+GOOGL,Alphabet Inc.,1900000000000.0,3,2,"either, short",Paying suppliers much later; Capex far above depreciation,False
+VG,"Venture Global, Inc.",7100000000.0,3,2,"either, short",R&D cut while sales grow; Capex far above depreciation,False
+CDNS,Cadence Design Systems Inc,83968000000.0,4,1,short,"Plants growing, contracted work not (Samsung Bio pattern)",False
+PEN,Penumbra Inc,9700000000.0,4,1,short,"Plants growing, contracted work not (Samsung Bio pattern)",False
+WES,"Western Midstream Partners, Lp",8300000000.0,4,1,short,"Plants growing, contracted work not (Samsung Bio pattern)",False
+OTEX,Open Text Corp,8100000000.0,4,1,short,"Plants growing, contracted work not (Samsung Bio pattern)",False
+BKSY,Blacksky Technology Inc.,698196072.0,4,1,short,"Plants growing, contracted work not (Samsung Bio pattern)",False
+CDRE,"Cadre Holdings, Inc.",577497860.0,4,1,short,"Plants growing, contracted work not (Samsung Bio pattern)",False
+LEGH,Legacy Housing Corp,247297780.0,4,1,short,"Plants growing, contracted work not (Samsung Bio pattern)",False
+OLED,Universal Display Corp Pa,6792425456000.0,3,1,long,Prepaid revenue growing faster than sales,False
+MSFT,Microsoft Corp,3600000000000.0,3,1,restructuring,Rate paid on debt jumped,False
+NOVT,Novanta Inc,3496559430000.0,3,1,restructuring,Debt growing while operating income doesn't,False
+THRM,Gentherm Inc,853967174000.0,3,1,restructuring,Debt growing while operating income doesn't,False
+RPAY,Repay Holdings Corp,399708338000.0,3,1,restructuring,Rate paid on debt jumped,False
+ABT,Abbott Laboratories,232169255381.0,3,1,restructuring,Debt growing while operating income doesn't,False
+CAT,Caterpillar Inc,180900000000.0,3,1,long,Prepaid revenue growing faster than sales,False
+PANW,Palo Alto Networks Inc,123400000000.0,3,1,short,Bad-debt reserve shrinking vs receivables,False
+MELI,Mercadolibre Inc,122884971142.0,3,1,restructuring,Debt growing while operating income doesn't,False
+CB,Chubb Ltd,115000000000.0,3,1,long,Prepaid revenue growing faster than sales,False
+APH,Amphenol Corp /De/,106029000000.0,3,1,short,Bad-debt reserve shrinking vs receivables,False
+AON,Aon Plc,76965213677.0,3,1,restructuring,Debt growing while operating income doesn't,False
+HOOD,"Robinhood Markets, Inc.",71300000000.0,3,1,long,Prepaid revenue growing faster than sales,False
+ABNB,"Airbnb, Inc.",56200000000.0,3,1,short,Prepaid revenue shrinking while sales grow,False
+PWR,"Quanta Services, Inc.",55800000000.0,3,1,long,Prepaid revenue growing faster than sales,False
+MPC,Marathon Petroleum Corp,50600000000.0,3,1,short,Bad-debt reserve shrinking vs receivables,False
+VRT,Vertiv Holdings Co,48225235174.0,3,1,long,Prepaid revenue growing faster than sales,False
+LHX,"L3Harris Technologies, Inc. /De/",46020545333.0,3,1,long,Prepaid revenue growing faster than sales,False
+BKR,Baker Hughes Co,37733037083.0,3,1,long,Prepaid revenue growing faster than sales,False
+CRCL,"Circle Internet Group, Inc.",37600000000.0,3,1,long,Prepaid revenue growing faster than sales,False
+TTD,"Trade Desk, Inc.",32045240502.0,3,1,short,Capacity growing much faster than sales,False
+HUM,Humana Inc,29182689695.0,3,1,restructuring,Rate paid on debt jumped,False
+HBAN,Huntington Bancshares Inc /Md/,24100000000.0,3,1,short,Capacity growing much faster than sales,False
+CPAY,"Corpay, Inc.",22608739528.0,3,1,long,Prepaid revenue growing faster than sales,False
+NTRA,"Natera, Inc.",21830000000.0,3,1,short,Bad-debt reserve shrinking vs receivables,False
+WAT,Waters Corp /De/,20973515517.0,3,1,restructuring,Debt growing while operating income doesn't,False
+DVN,Devon Energy Corp/De,20200000000.0,3,1,short,Capacity growing much faster than sales,False
+MKC,Mccormick & Co Inc,19353507870.0,3,1,restructuring,Rate paid on debt jumped,False
+GPN,Global Payments Inc,19310238934.0,3,1,restructuring,Debt growing while operating income doesn't,False
+HPQ,Hp Inc,19075759613.0,3,1,short,Bad-debt reserve shrinking vs receivables,False
+FIX,Comfort Systems Usa Inc,18640000000.0,3,1,long,Prepaid revenue growing faster than sales,False
+ZS,"Zscaler, Inc.",18500000000.0,3,1,short,Capacity growing much faster than sales,False
+ROL,Rollins Inc,15803310776.0,3,1,restructuring,Rate paid on debt jumped,False
+WST,West Pharmaceutical Services Inc,15700000000.0,3,1,restructuring,Rate paid on debt jumped,False
+L,Loews Corp,15362000000.0,3,1,short,Prepaid revenue shrinking while sales grow,False
+CF,"Cf Industries Holdings, Inc.",14796888341.0,3,1,restructuring,Rate paid on debt jumped,False
+OMC,Omnicom Group Inc.,13815889740.0,3,1,short,Bad-debt reserve shrinking vs receivables,False
+QXO,"Qxo, Inc.",13730000000.0,3,1,restructuring,Debt growing while operating income doesn't,False
+BWXT,"Bwx Technologies, Inc.",13200000000.0,3,1,long,Prepaid revenue growing faster than sales,False
+APG,Api Group Corp,12700000000.0,3,1,short,Bad-debt reserve shrinking vs receivables,False
+ASTS,"Ast Spacemobile, Inc.",11664700000.0,3,1,short,Prepaid revenue shrinking while sales grow,False
+CACI,Caci International Inc /De/,11655273629.0,3,1,short,Unbilled revenue piling up,False
+IONQ,"Ionq, Inc.",11500000000.0,3,1,short,Capacity growing much faster than sales,False
+LECO,Lincoln Electric Holdings Inc,11267215663.0,3,1,short,Bad-debt reserve shrinking vs receivables,False
+WMS,"Advanced Drainage Systems, Inc.",10679000000.0,3,1,short,Bad-debt reserve shrinking vs receivables,False
+MTZ,Mastec Inc,10300000000.0,3,1,short,Bad-debt reserve shrinking vs receivables,False
+WING,Wingstop Inc.,9700000000.0,3,1,short,Capacity growing much faster than sales,False
+RRX,Regal Rexnord Corp,9500000000.0,3,1,short,Bad-debt reserve shrinking vs receivables,False
+MOG-A,Moog Inc.,9097000000.0,3,1,long,Prepaid revenue growing faster than sales,False
+GME,Gamestop Corp.,9000000000.0,3,1,long,Prepaid revenue growing faster than sales,False
+FLR,Fluor Corp,8200000000.0,3,1,short,Prepaid revenue shrinking while sales grow,False
+ESAB,Esab Corp,7614000000.0,3,1,restructuring,Debt growing while operating income doesn't,False
+ARWR,"Arrowhead Pharmaceuticals, Inc.",7400000000.0,3,1,long,Prepaid revenue growing faster than sales,False
+BFAM,Bright Horizons Family Solutions Inc.,7100000000.0,3,1,restructuring,Debt growing while operating income doesn't,False
+MSA,Msa Safety Inc,6500000000.0,3,1,restructuring,Debt growing while operating income doesn't,False
+JBTM,Jbt Marel Corp,6184278020.0,3,1,short,Unbilled revenue piling up,False
+WH,"Wyndham Hotels & Resorts, Inc.",6120000000.0,3,1,long,Prepaid revenue growing faster than sales,False
+IDCC,"Interdigital, Inc.",5717601306.0,3,1,short,Unbilled revenue piling up,False
+CDE,"Coeur Mining, Inc.",5605534558.0,3,1,short,Capacity growing much faster than sales,False
+CHRD,Chord Energy Corp,5544699884.0,3,1,restructuring,Rate paid on debt jumped,False
+IONS,Ionis Pharmaceuticals Inc,5275488712.0,3,1,short,Unbilled revenue piling up,False
+CCC,Ccc Intelligent Solutions Holdings Inc.,5261000000.0,3,1,short,Prepaid revenue shrinking while sales grow,False
+ORA,"Ormat Technologies, Inc.",5086197847.0,3,1,short,Unbilled revenue piling up,False
+MP,Mp Materials Corp. / De,5000000000.0,3,1,short,Prepaid revenue shrinking while sales grow,False
+AAON,"Aaon, Inc.",4993400000.0,3,1,short,Bad-debt reserve shrinking vs receivables,False
+MIR,"Mirion Technologies, Inc.",4800000000.0,3,1,short,Bad-debt reserve shrinking vs receivables,False
+LSTR,Landstar System Inc,4792022000.0,3,1,short,Bad-debt reserve shrinking vs receivables,False
+KNF,Knife River Corp,4626062431.0,3,1,short,Unbilled revenue piling up,False
+FCN,"Fti Consulting, Inc",4600000000.0,3,1,restructuring,Debt growing while operating income doesn't,False
+POWL,Powell Industries Inc,4500000000.0,3,1,long,Prepaid revenue growing faster than sales,False
+SARO,"Standardaero, Inc.",4465333414.0,3,1,short,Bad-debt reserve shrinking vs receivables,False
+IESC,"Ies Holdings, Inc.",4370000000.0,3,1,long,Prepaid revenue growing faster than sales,False
+GVA,Granite Construction Inc,4100000000.0,3,1,restructuring,Rate paid on debt jumped,False
+MGY,Magnolia Oil & Gas Corp,4100000000.0,3,1,short,Unbilled revenue piling up,False
+OSIS,Osi Systems Inc,4020393452.0,3,1,restructuring,Debt growing while operating income doesn't,False
+VRRM,Verra Mobility Corp,4018079851.0,3,1,short,Capacity growing much faster than sales,False
+ESI,Element Solutions Inc,3940000000.0,3,1,short,Bad-debt reserve shrinking vs receivables,False
+EEFT,"Euronet Worldwide, Inc.",3900000000.0,3,1,restructuring,Debt growing while operating income doesn't,False
+VSAT,Viasat Inc,3893760718.0,3,1,short,Bad-debt reserve shrinking vs receivables,False
+NSIT,Insight Enterprises Inc,3881353490.0,3,1,short,Bad-debt reserve shrinking vs receivables,False
+CRC,California Resources Corp,3803313982.0,3,1,restructuring,Debt growing while operating income doesn't,False
+HGV,Hilton Grand Vacations Inc.,3607000000.0,3,1,short,Prepaid revenue shrinking while sales grow,False
+ASO,"Academy Sports & Outdoors, Inc.",3200000000.0,3,1,short,Bad-debt reserve shrinking vs receivables,False
+GPOR,Gulfport Energy Corp,3100000000.0,3,1,restructuring,Debt growing while operating income doesn't,False
+ENPH,"Enphase Energy, Inc.",3000000000.0,3,1,long,Prepaid revenue growing faster than sales,False
+LBTYA,Liberty Global Ltd.,3000000000.0,3,1,short,Unbilled revenue piling up,False
+PBH,Prestige Consumer Healthcare Inc.,2970200000.0,3,1,restructuring,Debt growing while operating income doesn't,False
+KFY,Korn Ferry,2929744000.0,3,1,restructuring,Debt growing while operating income doesn't,False
+BDC,Belden Inc.,2797374091.0,3,1,restructuring,Debt growing while operating income doesn't,False
+LCID,"Lucid Group, Inc.",2700000000.0,3,1,restructuring,Rate paid on debt jumped,False
+PRGS,Progress Software Corp /Ma,2605000000.0,3,1,short,Unbilled revenue piling up,False
+KRMN,Karman Holdings Inc.,2600000000.0,3,1,long,Prepaid revenue growing faster than sales,False
+VERX,"Vertex, Inc.",2551796149.0,3,1,short,Bad-debt reserve shrinking vs receivables,False
+ECG,"Everus Construction Group, Inc.",2520000000.0,3,1,long,Prepaid revenue growing faster than sales,False
+BBAI,"Bigbear.Ai Holdings, Inc.",2500000000.0,3,1,long,Prepaid revenue growing faster than sales,False
+HCC,"Warrior Met Coal, Inc.",2500000000.0,3,1,restructuring,Rate paid on debt jumped,False
+DEI,Douglas Emmett Inc,2420000000.0,3,1,long,Prepaid revenue growing faster than sales,False
+HURN,Huron Consulting Group Inc.,2326000000.0,3,1,short,Unbilled revenue piling up,False
+HAE,Haemonetics Corp,2226588933.0,3,1,short,Bad-debt reserve shrinking vs receivables,False
+AMBA,Ambarella Inc,2200000000.0,3,1,short,Prepaid revenue shrinking while sales grow,False
+WAY,Waystar Holding Corp.,2106581546.0,3,1,short,Bad-debt reserve shrinking vs receivables,False
+TDW,Tidewater Inc,2100000000.0,3,1,restructuring,Debt growing while operating income doesn't,False
+KNTK,Kinetik Holdings Inc.,1970000000.0,3,1,short,Bad-debt reserve shrinking vs receivables,False
+UTI,Universal Technical Institute Inc,1865000000.0,3,1,restructuring,Debt growing while operating income doesn't,False
+HE,Hawaiian Electric Industries Inc,1834863997.0,3,1,restructuring,Rate paid on debt jumped,False
+JOE,St Joe Co,1800000000.0,3,1,short,Unbilled revenue piling up,False
+PRDO,Perdoceo Education Corp,1775000000.0,3,1,long,Prepaid revenue growing faster than sales,False
+DGII,Digi International Inc,1770000000.0,3,1,long,Prepaid revenue growing faster than sales,False
+RUM,Rum Group Inc.,1725500000.0,3,1,short,Capacity growing much faster than sales,False
+DOCN,"Digitalocean Holdings, Inc.",1680000000.0,3,1,short,Capacity growing much faster than sales,False
+LION,Lionsgate Studios Corp.,1664728093.0,3,1,short,Prepaid revenue shrinking while sales grow,False
+JBLU,Jetblue Airways Corp,1500000000.0,3,1,short,Bad-debt reserve shrinking vs receivables,False
+AAOI,"Applied Optoelectronics, Inc.",1491234829.0,3,1,short,Capacity growing much faster than sales,False
+LNN,Lindsay Corp,1400294729.0,3,1,short,Capacity growing much faster than sales,False
+SMPL,Simply Good Foods Co,1400000000.0,3,1,restructuring,Debt growing while operating income doesn't,False
+VITL,"Vital Farms, Inc.",1400000000.0,3,1,short,Capacity growing much faster than sales,False
+HLMN,Hillman Solutions Corp.,1398000000.0,3,1,restructuring,Debt growing while operating income doesn't,False
+ADPT,Adaptive Biotechnologies Corp,1385000000.0,3,1,long,Prepaid revenue growing faster than sales,False
+ACMR,"Acm Research, Inc.",1371200000.0,3,1,short,Prepaid revenue shrinking while sales grow,False
+MBC,"Masterbrand, Inc.",1336014734.0,3,1,restructuring,Debt growing while operating income doesn't,False
+LUNR,"Intuitive Machines, Inc.",1300000000.0,3,1,short,Unbilled revenue piling up,False
+EOSE,"Eos Energy Enterprises, Inc.",1283000000.0,3,1,restructuring,Rate paid on debt jumped,False
+VECO,Veeco Instruments Inc,1205043869.0,3,1,long,Prepaid revenue growing faster than sales,False
+COUR,"Coursera, Inc.",1200000000.0,3,1,long,Prepaid revenue growing faster than sales,False
+IMAX,Imax Corp,1200000000.0,3,1,short,Prepaid revenue shrinking while sales grow,False
+LASR,"Nlight, Inc.",953500000.0,3,1,short,Unbilled revenue piling up,False
+ASTE,Astec Industries Inc,947900000.0,3,1,long,Prepaid revenue growing faster than sales,False
+AMRC,"Ameresco, Inc.",919337629.0,3,1,short,Prepaid revenue shrinking while sales grow,False
+IDT,Idt Corp,915300000.0,3,1,short,Bad-debt reserve shrinking vs receivables,False
+FLNC,"Fluence Energy, Inc.",904600000.0,3,1,short,Unbilled revenue piling up,False
+XPEL,"Xpel, Inc.",900884616.0,3,1,short,Capacity growing much faster than sales,False
+NHC,National Healthcare Corp,900600000.0,3,1,short,Capacity growing much faster than sales,False
+DAKT,Daktronics Inc /Sd/,867125359.0,3,1,short,Unbilled revenue piling up,False
+KOS,Kosmos Energy Ltd.,790254200.0,3,1,short,Prepaid revenue shrinking while sales grow,False
+USPH,U S Physical Therapy Inc /Nv,736600000.0,3,1,restructuring,Debt growing while operating income doesn't,False
+PSIX,"Power Solutions International, Inc.",717900000.0,3,1,short,Unbilled revenue piling up,False
+YEXT,"Yext, Inc.",714700000.0,3,1,restructuring,Debt growing while operating income doesn't,False
+ADTN,"Adtran Holdings, Inc.",706155805.0,3,1,long,Prepaid revenue growing faster than sales,False
+DLX,Deluxe Corp,701668516.0,3,1,restructuring,Debt growing while operating income doesn't,False
+BLND,"Blend Labs, Inc.",696500000.0,3,1,short,Unbilled revenue piling up,False
+FG,"F&G Annuities & Life, Inc.",667849667.0,3,1,long,Prepaid revenue growing faster than sales,False
+KE,"Kimball Electronics, Inc.",667300000.0,3,1,restructuring,Debt growing while operating income doesn't,False
+CRI,Carters Inc,659550682.0,3,1,restructuring,Rate paid on debt jumped,False
+BBW,Build-A-Bear Workshop Inc,649500000.0,3,1,short,Capacity growing much faster than sales,False
+JBSS,Sanfilippo John B & Son Inc,646700554.0,3,1,short,Capacity growing much faster than sales,False
+MITK,Mitek Systems Inc,598016331.0,3,1,short,Bad-debt reserve shrinking vs receivables,False
+RYZ,Ryerson Holding Corp,585167390.0,3,1,short,Bad-debt reserve shrinking vs receivables,False
+WLFC,Willis Lease Finance Corp,576900000.0,3,1,short,Prepaid revenue shrinking while sales grow,False
+AVO,"Mission Produce, Inc.",568000000.0,3,1,restructuring,Debt growing while operating income doesn't,False
+UAN,"Cvr Partners, Lp",565700000.0,3,1,long,Prepaid revenue growing faster than sales,False
+CTO,"Cto Realty Growth, Inc.",545448000.0,3,1,long,Prepaid revenue growing faster than sales,False
+SHLS,"Shoals Technologies Group, Inc.",501500000.0,3,1,long,Prepaid revenue growing faster than sales,False
+EVGO,Evgo Inc.,464900000.0,3,1,short,Unbilled revenue piling up,False
+FTRE,Fortrea Holdings Inc.,448400000.0,3,1,long,Prepaid revenue growing faster than sales,False
+WNC,Wabash National Corp,427551493.0,3,1,restructuring,Debt growing while operating income doesn't,False
+BKV,Bkv Corp,424900000.0,3,1,restructuring,Debt growing while operating income doesn't,False
+MNR,Mach Natural Resources Lp,423800000.0,3,1,restructuring,Rate paid on debt jumped,False
+TTI,Tetra Technologies Inc,423781136.0,3,1,short,Capacity growing much faster than sales,False
+NXH,"Neighborhood Intelligence, Inc.",400000000.0,3,1,short,Bad-debt reserve shrinking vs receivables,False
+ORN,Orion Group Holdings Inc,360400000.0,3,1,short,Unbilled revenue piling up,False
+NWPX,"Nwpx Infrastructure, Inc.",345346358.0,3,1,long,Prepaid revenue growing faster than sales,False
+MPAA,Motorcar Parts Of America Inc,300342000.0,3,1,short,Unbilled revenue piling up,False
+ORGO,Organogenesis Holdings Inc.,299400000.0,3,1,short,Capacity growing much faster than sales,False
+TASK,"Taskus, Inc.",289600000.0,3,1,restructuring,Debt growing while operating income doesn't,False
+PAYS,"Paysign, Inc.",276377168.0,3,1,long,Prepaid revenue growing faster than sales,False
+BH-A,Biglari Holdings Inc.,267698652.0,3,1,restructuring,Rate paid on debt jumped,False
+ASUR,Asure Software Inc,250308366.0,3,1,short,Unbilled revenue piling up,False
+RMR,Rmr Group Inc.,240800000.0,3,1,short,Capacity growing much faster than sales,False
+LFCR,"Lifecore Biomedical, Inc. \De\",222965066.0,3,1,short,Unbilled revenue piling up,False
+GLUE,"Monte Rosa Therapeutics, Inc.",212000000.0,3,1,short,Prepaid revenue shrinking while sales grow,False
+AVGO,Broadcom Inc.,2000000000000.0,2,1,short,Paying suppliers much later,False
+MCFT,"Mastercraft Boat Holdings, Inc.",238500000000.0,2,1,short,Warranty reserve shrinking vs sales,False
+AMD,Advanced Micro Devices Inc,232300000000.0,2,1,short,Paying suppliers much later,False
+INTU,Intuit Inc.,135600000000.0,2,1,short,Spending less than its assets wear out,False
+AXON,"Axon Enterprise, Inc.",62200000000.0,2,1,short,Paying suppliers much later,False
+SNDK,Sandisk Corp,40500000000.0,2,1,short,Warranty reserve shrinking vs sales,False
+NET,"Cloudflare, Inc.",35700000000.0,2,1,short,Paying suppliers much later,False
+COHR,Coherent Corp.,34498305389.0,2,1,short,Paying suppliers much later,False
+PODD,Insulet Corp,22100000000.0,2,1,short,Paying suppliers much later,False
+HUBB,Hubbell Inc,21586750695.0,2,1,short,Warranty reserve shrinking vs sales,False
+CLS,Celestica Inc,17900000000.0,2,1,short,Paying suppliers much later,False
+P,"Everpure, Inc.",17000000000.0,2,1,short,Paying suppliers much later,False
+FFIV,"F5, Inc.",15784718557.0,2,1,short,Paying suppliers much later,False
+ZG,"Zillow Group, Inc.",14900000000.0,2,1,short,Paying suppliers much later,False
+RIVN,"Rivian Automotive, Inc. / De",14300000000.0,2,1,short,Warranty reserve shrinking vs sales,False
+SGI,Somnigroup International Inc.,13757330408.0,2,1,short,Paying suppliers much later,False
+DD,"Dupont De Nemours, Inc.",12000000000.0,2,1,short,R&D cut while sales grow,False
+PAYC,"Paycom Software, Inc.",11900000000.0,2,1,short,R&D cut while sales grow,False
+ROIV,Roivant Sciences Ltd.,9800000000.0,2,1,short,R&D cut while sales grow,False
+CELH,"Celsius Holdings, Inc.",9700000000.0,2,1,short,Paying suppliers much later,False
+KMX,Carmax Inc,9059759286.0,2,1,short,Warranty reserve shrinking vs sales,False
+ENTG,Entegris Inc,8500000000.0,2,1,short,Paying suppliers much later,False
+BBIO,"Bridgebio Pharma, Inc.",7300000000.0,2,1,short,Paying suppliers much later,False
+ELAN,Elanco Animal Health Inc,7000000000.0,2,1,short,Spending less than its assets wear out,False
+BMRN,Biomarin Pharmaceutical Inc,6700000000.0,2,1,short,R&D cut while sales grow,False
+FSS,Federal Signal Corp /De/,6305527709.0,2,1,short,Spending less than its assets wear out,False
+CORT,Corcept Therapeutics Inc,6107076423.0,2,1,short,R&D cut while sales grow,False
+MDGL,"Madrigal Pharmaceuticals, Inc.",5600000000.0,2,1,short,R&D cut while sales grow,False
+CGNX,Cognex Corp,5267183673.0,2,1,short,Paying suppliers much later,False
+ELF,"E.L.F. Beauty, Inc.",5200000000.0,2,1,short,Spending less than its assets wear out,False
+S,"Sentinelone, Inc.",5100000000.0,2,1,short,Spending less than its assets wear out,False
+CRUS,"Cirrus Logic, Inc.",5001900563.0,2,1,short,Spending less than its assets wear out,False
+PEGA,Pegasystems Inc,5000000000.0,2,1,short,Paying suppliers much later,False
+LIF,"Life360, Inc.",4840000000.0,2,1,short,Paying suppliers much later,False
+BILL,"Bill Holdings, Inc.",4800000000.0,2,1,short,R&D cut while sales grow,False
+ADMA,"Adma Biologics, Inc.",4229956395.0,2,1,short,Paying suppliers much later,False
+BGC,"Bgc Group, Inc.",3770519808.0,2,1,short,Spending less than its assets wear out,False
+CLF,Cleveland-Cliffs Inc.,3695647401.0,2,1,short,Spending less than its assets wear out,False
+CNR,"Core Natural Resources, Inc.",3514239816.0,2,1,short,Spending less than its assets wear out,False
+RARE,Ultragenyx Pharmaceutical Inc.,3400000000.0,2,1,short,R&D cut while sales grow,False
+ATMU,Atmus Filtration Technologies Inc.,2992200000.0,2,1,short,Warranty reserve shrinking vs sales,False
+PTON,"Peloton Interactive, Inc.",2500000000.0,2,1,short,Spending less than its assets wear out,False
+RIG,Transocean Ltd.,2340000000.0,2,1,short,Spending less than its assets wear out,False
+ACAD,Acadia Pharmaceuticals Inc,2300000000.0,2,1,short,R&D cut while sales grow,False
+WRBY,Warby Parker Inc.,2174041230.0,2,1,short,Paying suppliers much later,False
+CALX,"Calix, Inc",2101000000.0,2,1,short,Paying suppliers much later,False
+BHC,Bausch Health Companies Inc.,2004729038.0,2,1,short,R&D cut while sales grow,False
+AGIO,"Agios Pharmaceuticals, Inc.",1914339201.0,2,1,short,R&D cut while sales grow,False
+NTCT,Netscout Systems Inc,1798552586.0,2,1,short,Paying suppliers much later,False
+CIFR,Cipher Digital Inc.,1796700000.0,2,1,short,Paying suppliers much later,False
+COCO,"Vita Coco Company, Inc.",1700000000.0,2,1,short,Paying suppliers much later,False
+PHR,"Phreesia, Inc.",1541348304.0,2,1,short,R&D cut while sales grow,False
+CLMT,"Calumet, Inc. /De",1400000000.0,2,1,short,Spending less than its assets wear out,False
+ATEC,"Alphatec Holdings, Inc.",1300000000.0,2,1,short,Paying suppliers much later,False
+KMT,Kennametal Inc,1173200000.0,2,1,short,Paying suppliers much later,False
+SDGR,"Schrodinger, Inc.",1124429157.0,2,1,short,R&D cut while sales grow,False
+CXM,"Sprinklr, Inc.",1100000000.0,2,1,short,Paying suppliers much later,False
+PENG,"Penguin Solutions, Inc.",1060000000.0,2,1,short,Paying suppliers much later,False
+EVLV,"Evolv Technologies Holdings, Inc.",999000000.0,2,1,short,Paying suppliers much later,False
+ARDX,"Ardelyx, Inc.",923706456.0,2,1,short,Paying suppliers much later,False
+GERN,Geron Corp,860500000.0,2,1,short,R&D cut while sales grow,False
+AMN,Amn Healthcare Services Inc,787746040.0,2,1,short,Spending less than its assets wear out,False
+TRLV,Trulieve Cannabis Corp.,600000000.0,2,1,short,Spending less than its assets wear out,False
+LYTS,Lsi Industries Inc,570002673.0,2,1,short,Warranty reserve shrinking vs sales,False
+EOLS,"Evolus, Inc.",560400000.0,2,1,short,Paying suppliers much later,False
+PHAT,"Phathom Pharmaceuticals, Inc.",555500000.0,2,1,short,Paying suppliers much later,False
+PTRN,Pattern Group Inc.,550000000.0,2,1,short,R&D cut while sales grow,False
+IOVA,"Iovance Biotherapeutics, Inc.",534800000.0,2,1,short,R&D cut while sales grow,False
+LFMD,"Lifemd, Inc.",512472017.0,2,1,short,Paying suppliers much later,False
+ARVN,"Arvinas, Inc.",469000000.0,2,1,short,R&D cut while sales grow,False
+GDRX,"Goodrx Holdings, Inc.",423200000.0,2,1,short,R&D cut while sales grow,False
+SWBI,"Smith & Wesson Brands, Inc.",420089386.0,2,1,short,Paying suppliers much later,False
+GPRE,Green Plains Inc.,388800000.0,2,1,short,Spending less than its assets wear out,False
+XPER,Xperi Inc.,357900000.0,2,1,short,R&D cut while sales grow,False
+CLNE,Clean Energy Fuels Corp.,336172900.0,2,1,short,Spending less than its assets wear out,False
+OM,"Outset Medical, Inc.",334700000.0,2,1,short,Paying suppliers much later,False
+NCMI,"National Cinemedia, Inc.",322262565.0,2,1,short,Paying suppliers much later,False
+ZIP,"Ziprecruiter, Inc.",313400000.0,2,1,short,R&D cut while sales grow,False
+WW,"Ww International, Inc.",301346714.0,2,1,short,Paying suppliers much later,False
+GOSS,"Gossamer Bio, Inc.",270800000.0,2,1,short,R&D cut while sales grow,False
+BCYC,Bicycle Therapeutics Plc,266666552.0,2,1,short,R&D cut while sales grow,False
+OOMA,Ooma Inc,256000000.0,2,1,short,Paying suppliers much later,False
+LOVE,Lovesac Co,241847507.0,2,1,short,Paying suppliers much later,False
+TTGT,"Techtarget, Inc.",221000000.0,2,1,short,Paying suppliers much later,False
+CHPT,"Chargepoint Holdings, Inc.",212100000.0,2,1,short,R&D cut while sales grow,False
+UNH,Unitedhealth Group Inc,281907836350.0,1,1,either,Capex far above depreciation,False
+VRTX,Vertex Pharmaceuticals Inc / Ma,113400000000.0,1,1,short,Overhead growing much faster than sales,False
+ELV,"Elevance Health, Inc.",87349478366.0,1,1,either,Capex far above depreciation,False
+APD,"Air Products & Chemicals, Inc.",63400000000.0,1,1,either,Capex far above depreciation,False
+MAR,Marriott International Inc /Md/,61232412426.0,1,1,either,Capex far above depreciation,False
+FTNT,"Fortinet, Inc.",56846175983.0,1,1,either,Capex far above depreciation,False
+SRE,Sempra,49400000000.0,1,1,either,Capex far above depreciation,False
+GWW,"W.W. Grainger, Inc.",41053116330.0,1,1,either,Capex far above depreciation,False
+CRWV,"Coreweave, Inc.",39600000000.0,1,1,either,Capex far above depreciation,False
+CSGP,"Costar Group, Inc.",33900000000.0,1,1,either,Capex far above depreciation,False
+ATO,Atmos Energy Corp,30662144969.0,1,1,either,Capex far above depreciation,False
+NRG,"Nrg Energy, Inc.",26643647974.0,1,1,either,Capex far above depreciation,False
+IQV,Iqvia Holdings Inc.,26500000000.0,1,1,either,Capex far above depreciation,False
+CNP,Centerpoint Energy Inc,23867105630.0,1,1,either,Capex far above depreciation,False
+AWK,"American Water Works Company, Inc.",23779400000.0,1,1,either,Capex far above depreciation,False
+FN,Fabrinet,17100000000.0,1,1,either,Capex far above depreciation,False
+LITE,Lumentum Holdings Inc.,16469000000.0,1,1,either,Capex far above depreciation,False
+UTHR,United Therapeutics Corp,11233042523.0,1,1,either,Capex far above depreciation,False
+WTRG,"Essential Utilities, Inc.",10396206999.0,1,1,either,Capex far above depreciation,False
+HIMS,"Hims & Hers Health, Inc.",10100000000.0,1,1,either,Capex far above depreciation,False
+STWD,"Starwood Property Trust, Inc.",6400000000.0,1,1,either,Capex far above depreciation,False
+IDA,Idacorp Inc,6209260280.0,1,1,either,Capex far above depreciation,False
+TREX,Trex Co Inc,5800000000.0,1,1,either,Capex far above depreciation,False
+GLXY,Galaxy Digital Inc.,3600000000.0,1,1,either,Capex far above depreciation,False
+MDU,Mdu Resources Group Inc,3394621007.0,1,1,either,Capex far above depreciation,False
+AWR,American States Water Co,2924564166.0,1,1,either,Capex far above depreciation,False
+CPK,Chesapeake Utilities Corp,2800000000.0,1,1,either,Capex far above depreciation,False
+ALIT,"Alight, Inc. / Delaware",2703242376.0,1,1,short,Overhead growing much faster than sales,False
+GBX,Greenbrier Companies Inc,1703351082.0,1,1,either,Capex far above depreciation,False
+TPB,"Turning Point Brands, Inc.",1310000000.0,1,1,short,Overhead growing much faster than sales,False
+CLVT,Clarivate Plc,1300000000.0,1,1,either,Capex far above depreciation,False
+UNIT,Uniti Group Inc.,1034749382.0,1,1,short,Overhead growing much faster than sales,False
+DRVN,Driven Brands Holdings Inc.,1000000000.0,1,1,either,Capex far above depreciation,False
+VRDN,"Viridian Therapeutics, Inc.\De",943000000.0,1,1,short,Overhead growing much faster than sales,False
+COLL,"Collegium Pharmaceutical, Inc",926400000.0,1,1,short,Overhead growing much faster than sales,False
+ARQ,"Arq, Inc.",213400000.0,1,1,short,Overhead growing much faster than sales,False
