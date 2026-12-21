@@ -4,62 +4,8 @@ PRODID:-//altdata-watchers//catalyst calendar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Market events
 BEGIN:VEVENT
-UID:bb71810d7e6ab27359cbe23874e845f8@altdata-watchers
-DTSTAMP:20261215T075636Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:FRBT: 180-day lock-up ends: Forbright\, Inc. (BELOW IPO PRICE)
-DESCRIPTION:estimated. IPO priced Jun 11\, 2026 raising ~$142M\; now -1% v
- s IPO price $18.00. Lock-up length: assumed 180 days. Pre-IPO holders can
-  sell from this date\; check the prospectus for early-release triggers.\n
- Source: Nasdaq IPO calendar + 180 days https://finance.yahoo.com/quote/FR
- BT
-URL:https://finance.yahoo.com/quote/FRBT
-END:VEVENT
-BEGIN:VEVENT
-UID:cc56102edd03d19d3e9c11c6486bca2a@altdata-watchers
-DTSTAMP:20261215T075636Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:KARD: 180-day lock-up ends: Kardigan\, Inc. (BELOW IPO PRICE)
-DESCRIPTION:estimated. IPO priced Jun 18\, 2026 raising ~$400M\; now -20% 
- vs IPO price $16.00. Lock-up length: assumed 180 days. Pre-IPO holders ca
- n sell from this date\; check the prospectus for early-release triggers.\
- nSource: Nasdaq IPO calendar + 180 days https://finance.yahoo.com/quote/K
- ARD
-URL:https://finance.yahoo.com/quote/KARD
-END:VEVENT
-BEGIN:VEVENT
-UID:9f4684c06cd31fec3ff4e2a6aa7b17bb@altdata-watchers
-DTSTAMP:20261215T075636Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:FCBM: 180-day lock-up ends: First Carolina Financial Services\, In
- c. (BELOW IPO PRICE)
-DESCRIPTION:estimated. IPO priced Jun 18\, 2026 raising ~$69M\; now -2% vs
-  IPO price $12.50. Lock-up length: assumed 180 days. Pre-IPO holders can 
- sell from this date\; check the prospectus for early-release triggers.\nS
- ource: Nasdaq IPO calendar + 180 days https://finance.yahoo.com/quote/FCB
- M
-URL:https://finance.yahoo.com/quote/FCBM
-END:VEVENT
-BEGIN:VEVENT
-UID:eb056303616d8573af0b7a50fc485b0e@altdata-watchers
-DTSTAMP:20261215T075636Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:AIN: Investor day: ALBANY INTERNATIONAL CORP /DE/
-DESCRIPTION:exact. (the "Company") issued a press release reaffirming its 
- outlook for the fourth quarter 2026 and providing preliminary guidance fo
- r 2027\, while also announcing that it will hold an Investor Day on Decem
- ber 15\, 2026.\nSource: 8-K filed 2026-12-14 https://www.sec.gov/Archives
- /edgar/data/819793/000162828026078896/ain-20261214.htm
-URL:https://www.sec.gov/Archives/edgar/data/819793/000162828026078896/ain-
- 20261214.htm
-END:VEVENT
-BEGIN:VEVENT
 UID:52d3a48f8702be7ca313f4e6ee8aa86a@altdata-watchers
-DTSTAMP:20261215T075636Z
+DTSTAMP:20261221T143024Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:FLEX: Spinoff: FLEX LTD.: record date
@@ -71,116 +17,37 @@ URL:https://www.sec.gov/Archives/edgar/data/866374/000086637426000048/axfl
  exx121126_sporexhcappr.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:cec72f55b9f93832cc5676d4d0285d30@altdata-watchers
-DTSTAMP:20261215T075636Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:DPC: 180-day lock-up ends: DPC Holdings PLC
-DESCRIPTION:estimated. IPO priced Jun 25\, 2026 raising ~$919M\; now +5% v
- s IPO price $33.00. Lock-up length: prospectus. Pre-IPO holders can sell 
- from this date\; check the prospectus for early-release triggers.\nSource
- : prospectus https://www.sec.gov/Archives/edgar/data/2107018/000110465926
- 077968/tm269965-19_424b4.htm
-URL:https://www.sec.gov/Archives/edgar/data/2107018/000110465926077968/tm2
- 69965-19_424b4.htm
-END:VEVENT
-BEGIN:VEVENT
-UID:cb1d7411de49ab66abd1d132372de1e6@altdata-watchers
-DTSTAMP:20261215T075636Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:DSC: 180-day lock-up ends: DSC Holdings Ltd. (BELOW IPO PRICE)
-DESCRIPTION:estimated. IPO priced Jun 25\, 2026 raising ~$51M\; now -90% v
- s IPO price $17.00. Lock-up length: assumed 180 days. Pre-IPO holders can
-  sell from this date\; check the prospectus for early-release triggers.\n
- Source: Nasdaq IPO calendar + 180 days https://finance.yahoo.com/quote/DS
- C
-URL:https://finance.yahoo.com/quote/DSC
-END:VEVENT
-BEGIN:VEVENT
-UID:a56ba7ee556aeac7e6a171ff0c4bfbb0@altdata-watchers
-DTSTAMP:20261215T075636Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:SIND: 180-day lock-up ends: Sinda Ltd. (BELOW IPO PRICE)
-DESCRIPTION:estimated. IPO priced Jun 26\, 2026 raising ~$213M\; now -18% 
- vs IPO price $12.00. Lock-up length: prospectus. Pre-IPO holders can sell
-  from this date\; check the prospectus for early-release triggers.\nSourc
- e: prospectus https://www.sec.gov/Archives/edgar/data/2096861/00011403612
- 6026625/ny20063495x12_424b4.htm
-URL:https://www.sec.gov/Archives/edgar/data/2096861/000114036126026625/ny2
- 0063495x12_424b4.htm
-END:VEVENT
-BEGIN:VEVENT
-UID:62bb2b3da66bdf42e3d7fba536408e6a@altdata-watchers
-DTSTAMP:20261215T075636Z
+UID:0c1111660b9f38baca32796ae095db6a@altdata-watchers
+DTSTAMP:20261221T143024Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:BSP: 180-day lock-up ends: Bending Spoons S.p.A.
-DESCRIPTION:estimated. IPO priced Jul 01\, 2026 raising ~$1\,681M\; now +4
- 1% vs IPO price $29.00. Lock-up length: prospectus. Pre-IPO holders can s
- ell from this date\; check the prospectus for early-release triggers.\nSo
- urce: prospectus https://www.sec.gov/Archives/edgar/data/2004711/00011046
- 5926079884/tm2613674-14_424b4.htm
-URL:https://www.sec.gov/Archives/edgar/data/2004711/000110465926079884/tm2
- 613674-14_424b4.htm
+SUMMARY:PRAX: FDA decision (PDUFA): Praxis Precision Medicines\, Inc.\, SC
+ N2A
+DESCRIPTION:exact. 56 D E V E L O P M E N T A L & E P I L E P T I C E N C 
+ E P H A L O P A T H I E S Relutrigine First medicine designed for SCN2A a
+ nd SCN8A DEEs Dec 27\, 2026 PDUFA date\nSource: 8-K filed 2026-11-12 http
+ s://www.sec.gov/Archives/edgar/data/1689548/000168954826000091/praxis_inv
+ estorxdayx2026.htm
+URL:https://www.sec.gov/Archives/edgar/data/1689548/000168954826000091/pra
+ xis_investorxdayx2026.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:9cf3e9ffb3b97f35b8ad36f8aadcf7fa@altdata-watchers
-DTSTAMP:20261215T075636Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:PRAX: FDA decision (PDUFA): Praxis Precision Medicines\, Inc.
-DESCRIPTION:exact. FDA reviews of relutrigine\, with PDUFA target action d
- ate of December 27\, 2026\, and ulixacaltamide HCI\, with PDUFA target ac
- tion date of January 29\, 2027\, are ongoing\nSource: 8-K filed 2026-11-0
- 9 https://www.sec.gov/Archives/edgar/data/1689548/000168954826000086/prax
- isq32026pr.htm
-URL:https://www.sec.gov/Archives/edgar/data/1689548/000168954826000086/pra
- xisq32026pr.htm
-END:VEVENT
-BEGIN:VEVENT
-UID:774703278ae88acb61f8979db7d60957@altdata-watchers
-DTSTAMP:20261215T075636Z
+UID:cb4d82cc8a622ea6ca5473f40d45d3c9@altdata-watchers
+DTSTAMP:20261221T143024Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:ITG: 180-day lock-up ends: ITG\, Inc./DE/ (BELOW IPO PRICE)
-DESCRIPTION:estimated. IPO priced Jul 01\, 2026 raising ~$312M\; now -61% 
- vs IPO price $16.00. Lock-up length: assumed 180 days. Pre-IPO holders ca
- n sell from this date\; check the prospectus for early-release triggers.\
- nSource: Nasdaq IPO calendar + 180 days https://finance.yahoo.com/quote/I
- TG
-URL:https://finance.yahoo.com/quote/ITG
-END:VEVENT
-BEGIN:VEVENT
-UID:09b5f20a7848643db5de43496ebd9667@altdata-watchers
-DTSTAMP:20261215T075636Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:LIME: 180-day lock-up ends: Neutron Holdings\, Inc. (BELOW IPO PRI
- CE)
-DESCRIPTION:estimated. IPO priced Jul 01\, 2026 raising ~$174M\; now -36% 
- vs IPO price $25.00. Lock-up length: assumed 180 days. Pre-IPO holders ca
- n sell from this date\; check the prospectus for early-release triggers.\
- nSource: Nasdaq IPO calendar + 180 days https://finance.yahoo.com/quote/L
- IME
-URL:https://finance.yahoo.com/quote/LIME
-END:VEVENT
-BEGIN:VEVENT
-UID:188b53936fd4bc7ed8190e05f98816a6@altdata-watchers
-DTSTAMP:20261215T075636Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:COGT: FDA decision (PDUFA): Cogent Biosciences\, Inc.
-DESCRIPTION:exact. NonAdvSM PDUFA target action date December 30\, 2026\;\
- nSource: 8-K filed 2026-11-05 https://www.sec.gov/Archives/edgar/data/162
- 2229/000119312526449926/cogt-ex99_1.htm
-URL:https://www.sec.gov/Archives/edgar/data/1622229/000119312526449926/cog
- t-ex99_1.htm
+SUMMARY:TZIC: Spinoff: Trinzic\, Inc.: record date
+DESCRIPTION:exact. For every two shares of KBR common stock held of record
+  by you as of the close of business on December 28\, 2026\, the record da
+ te for the distribution\, you will receive one share of Trinzic common st
+ ock.\nSource: 8-K filed 2026-12-16 https://www.sec.gov/Archives/edgar/dat
+ a/2101664/000114036126048341/ny20061458x14_ex99-1.htm
+URL:https://www.sec.gov/Archives/edgar/data/2101664/000114036126048341/ny2
+ 0061458x14_ex99-1.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:ad0a6b5b9827616d4ec9fa92354faab6@altdata-watchers
-DTSTAMP:20261215T075636Z
+DTSTAMP:20261221T143024Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:~CRMD: FDA decision (PDUFA): CorMedix Inc. (window to Mar 31)
@@ -192,7 +59,7 @@ URL:https://www.sec.gov/Archives/edgar/data/1410098/000121390026120016/ea0
 END:VEVENT
 BEGIN:VEVENT
 UID:ccd0ccb112d0de6bbf293d5fc0f4e10e@altdata-watchers
-DTSTAMP:20261215T075636Z
+DTSTAMP:20261221T143024Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:~ANAB: FDA decision (PDUFA): ANAPTYSBIO\, INC\, Quimilza (window t
@@ -208,7 +75,7 @@ URL:https://www.sec.gov/Archives/edgar/data/1370053/000119312526458461/ana
 END:VEVENT
 BEGIN:VEVENT
 UID:77476738ba8174c5e367119551808152@altdata-watchers
-DTSTAMP:20261215T075636Z
+DTSTAMP:20261221T143024Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:~BSEM: Investor day: BioStem Technologies\, Inc. (window to Mar 31
@@ -221,74 +88,35 @@ URL:https://www.sec.gov/Archives/edgar/data/1658678/000119312526489704/bse
  m-ex99_1.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:e2f0d2f35d4172263c13b6a20fd6867c@altdata-watchers
-DTSTAMP:20261215T075636Z
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
-SUMMARY:SKHY: 180-day lock-up ends: SK hynix Inc. (BELOW IPO PRICE)
-DESCRIPTION:estimated. IPO priced Jul 10\, 2026 raising ~$26\,507M\; now -
- 17% vs IPO price $149.00. Lock-up length: assumed 180 days. Pre-IPO holde
- rs can sell from this date\; check the prospectus for early-release trigg
- ers.\nSource: Nasdaq IPO calendar + 180 days https://finance.yahoo.com/qu
- ote/SKHY
-URL:https://finance.yahoo.com/quote/SKHY
+UID:78278d5b1e4dd68ac866c4c8aae1465c@altdata-watchers
+DTSTAMP:20261221T143024Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:KBR: Spinoff: KBR\, INC.: distribution
+DESCRIPTION:exact. Following the Spin-Off\, Trinzic common stock is expect
+ ed to begin “regular way” trading on the NYSE on Monday\, January 4\,
+  2027\, under the symbol “TZIC.”\nSource: 8-K filed 2026-12-16 https:
+ //www.sec.gov/Archives/edgar/data/1357615/000114036126048343/ef20087755_e
+ x99-1.htm
+URL:https://www.sec.gov/Archives/edgar/data/1357615/000114036126048343/ef2
+ 0087755_ex99-1.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:4803e9ad81710e06f1bfb20cf015d67f@altdata-watchers
-DTSTAMP:20261215T075636Z
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
-SUMMARY:CSQR: 180-day lock-up ends: Csquare\, Inc. (BELOW IPO PRICE)
-DESCRIPTION:estimated. IPO priced Jul 16\, 2026 raising ~$1\,050M\; now -2
- 9% vs IPO price $21.00. Lock-up length: assumed 180 days. Pre-IPO holders
-  can sell from this date\; check the prospectus for early-release trigger
- s.\nSource: Nasdaq IPO calendar + 180 days https://finance.yahoo.com/quot
- e/CSQR
-URL:https://finance.yahoo.com/quote/CSQR
-END:VEVENT
-BEGIN:VEVENT
-UID:713f95b6e2002043c26e95d5aba4886d@altdata-watchers
-DTSTAMP:20261215T075636Z
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
-SUMMARY:STDN: 180-day lock-up ends: Standard Nuclear\, Inc. (BELOW IPO PRI
- CE)
-DESCRIPTION:estimated. IPO priced Jul 16\, 2026 raising ~$150M\; now -49% 
- vs IPO price $15.00. Lock-up length: assumed 180 days. Pre-IPO holders ca
- n sell from this date\; check the prospectus for early-release triggers.\
- nSource: Nasdaq IPO calendar + 180 days https://finance.yahoo.com/quote/S
- TDN
-URL:https://finance.yahoo.com/quote/STDN
-END:VEVENT
-BEGIN:VEVENT
-UID:25a11c67a4ad656f2c3776195d9d7ab8@altdata-watchers
-DTSTAMP:20261215T075636Z
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
-SUMMARY:SCTX: 180-day lock-up ends: Scribe Therapeutics\, Inc. (BELOW IPO 
- PRICE)
-DESCRIPTION:estimated. IPO priced Jul 24\, 2026 raising ~$129M\; now -19% 
- vs IPO price $15.00. Lock-up length: assumed 180 days. Pre-IPO holders ca
- n sell from this date\; check the prospectus for early-release triggers.\
- nSource: Nasdaq IPO calendar + 180 days https://finance.yahoo.com/quote/S
- CTX
-URL:https://finance.yahoo.com/quote/SCTX
-END:VEVENT
-BEGIN:VEVENT
-UID:267543d83435f0ed718e3bdedf1b552d@altdata-watchers
-DTSTAMP:20261215T075636Z
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
-SUMMARY:DYN: FDA decision (PDUFA): Dyne Therapeutics\, Inc.
-DESCRIPTION:exact. PDUFA target action date of January 21\, 2027\nSource: 
- 8-K filed 2026-11-05 https://www.sec.gov/Archives/edgar/data/1818794/0001
- 81879426000013/dyn-ex99_1.htm
-URL:https://www.sec.gov/Archives/edgar/data/1818794/000181879426000013/dyn
- -ex99_1.htm
+UID:a8bb978267721ffada2be2333e0ecba5@altdata-watchers
+DTSTAMP:20261221T143024Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:TZIC: Spinoff: Trinzic\, Inc.: distribution
+DESCRIPTION:exact. Following the Spin-Off\, Company common stock is expect
+ ed to begin “regular way” trading on the NYSE on January 4\, 2027 und
+ er the symbol “TZIC”.\nSource: 8-K filed 2026-12-16 https://www.sec.g
+ ov/Archives/edgar/data/2101664/000114036126048341/ny20061458x14_8k.htm
+URL:https://www.sec.gov/Archives/edgar/data/2101664/000114036126048341/ny2
+ 0061458x14_8k.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:fc4d3b5ec79e2b5a359ab84dda2d3ec3@altdata-watchers
-DTSTAMP:20261215T075636Z
+DTSTAMP:20261221T143024Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:FDA: Tobacco Products Scientific Advisory Committee
@@ -306,92 +134,20 @@ URL:https://www.federalregister.gov/documents/2026/11/23/2026-23750/tobacc
  of-a-public-docket
 END:VEVENT
 BEGIN:VEVENT
-UID:aa7a680ed330b2ff4426b0be2a7f0337@altdata-watchers
-DTSTAMP:20261215T075636Z
-DTSTART;VALUE=DATE:20270125
-DTEND;VALUE=DATE:20270126
-SUMMARY:REF: 180-day lock-up ends: Reformation Inc.
-DESCRIPTION:estimated. IPO priced Jul 30\, 2026 raising ~$211M\; now +20% 
- vs IPO price $15.00. Lock-up length: prospectus. Pre-IPO holders can sell
-  from this date\; check the prospectus for early-release triggers.\nSourc
- e: prospectus https://www.sec.gov/Archives/edgar/data/1787117/00011046592
- 6088733/tm2513004-17_424b4.htm
-URL:https://www.sec.gov/Archives/edgar/data/1787117/000110465926088733/tm2
- 513004-17_424b4.htm
-END:VEVENT
-BEGIN:VEVENT
-UID:fa57c45c5ea254488d72d380ab50be66@altdata-watchers
-DTSTAMP:20261215T075636Z
-DTSTART;VALUE=DATE:20270126
-DTEND;VALUE=DATE:20270127
-SUMMARY:JMKE: 180-day lock-up ends: Jersey Mike's Subs Inc. (BELOW IPO PRI
- CE)
-DESCRIPTION:estimated. IPO priced Jul 30\, 2026 raising ~$1\,000M\; now -1
- 9% vs IPO price $23.00. Lock-up length: assumed 180 days. Pre-IPO holders
-  can sell from this date\; check the prospectus for early-release trigger
- s.\nSource: Nasdaq IPO calendar + 180 days https://finance.yahoo.com/quot
- e/JMKE
-URL:https://finance.yahoo.com/quote/JMKE
-END:VEVENT
-BEGIN:VEVENT
-UID:d7f6302884888fe1a82530fa718905d8@altdata-watchers
-DTSTAMP:20261215T075636Z
-DTSTART;VALUE=DATE:20270126
-DTEND;VALUE=DATE:20270127
-SUMMARY:APMD: 180-day lock-up ends: Apnimed\, Inc.
-DESCRIPTION:estimated. IPO priced Jul 31\, 2026 raising ~$192M\; now +12% 
- vs IPO price $16.00. Lock-up length: prospectus. Pre-IPO holders can sell
-  from this date\; check the prospectus for early-release triggers.\nSourc
- e: prospectus https://www.sec.gov/Archives/edgar/data/1745648/00011931252
- 6328422/apmd_424b4.htm
-URL:https://www.sec.gov/Archives/edgar/data/1745648/000119312526328422/apm
- d_424b4.htm
-END:VEVENT
-BEGIN:VEVENT
-UID:de1ce00d82638d44001aa009581e8b01@altdata-watchers
-DTSTAMP:20261215T075636Z
+UID:27b9329233357ab6c66a51f373ffeb80@altdata-watchers
+DTSTAMP:20261221T143024Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:PRAX: FDA decision (PDUFA): Praxis Precision Medicines\, Inc.
-DESCRIPTION:exact. 19 E S S E N T I A L T R E M O R Ulixacaltamide The fir
- st medicine designed for essential tremor Jan 29\, 2027 PDUFA date\nSourc
- e: 8-K filed 2026-11-12 https://www.sec.gov/Archives/edgar/data/1689548/0
- 00168954826000091/praxis_investorxdayx2026.htm
-URL:https://www.sec.gov/Archives/edgar/data/1689548/000168954826000091/pra
- xis_investorxdayx2026.htm
-END:VEVENT
-BEGIN:VEVENT
-UID:becc98284aa1bde44e7c91296cf4a565@altdata-watchers
-DTSTAMP:20261215T075636Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-SUMMARY:ATTO: 180-day lock-up ends: Attovia Therapeutics\, Inc. (BELOW IPO
-  PRICE)
-DESCRIPTION:estimated. IPO priced Aug 05\, 2026 raising ~$289M\; now -6% v
- s IPO price $17.00. Lock-up length: prospectus. Pre-IPO holders can sell 
- from this date\; check the prospectus for early-release triggers.\nSource
- : prospectus https://www.sec.gov/Archives/edgar/data/2058707/000119312526
- 334997/d40469d424b4.htm
-URL:https://www.sec.gov/Archives/edgar/data/2058707/000119312526334997/d40
- 469d424b4.htm
-END:VEVENT
-BEGIN:VEVENT
-UID:f1c9897391429c79663605eb090648cd@altdata-watchers
-DTSTAMP:20261215T075636Z
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270202
-SUMMARY:BRVE: 180-day lock-up ends: Braveheart Bio\, Inc.
-DESCRIPTION:estimated. IPO priced Aug 06\, 2026 raising ~$382M\; now +90% 
- vs IPO price $18.00. Lock-up length: prospectus. Pre-IPO holders can sell
-  from this date\; check the prospectus for early-release triggers.\nSourc
- e: prospectus https://www.sec.gov/Archives/edgar/data/2131524/00016282802
- 6054354/braveheartbioinc-sx1a2.htm
-URL:https://www.sec.gov/Archives/edgar/data/2131524/000162828026054354/bra
- veheartbioinc-sx1a2.htm
+DESCRIPTION:exact. The FDA target action date remains January 29\, 2027.\n
+ Source: 8-K filed 2026-12-21 https://www.sec.gov/Archives/edgar/data/1689
+ 548/000168954826000101/prax-20261221.htm
+URL:https://www.sec.gov/Archives/edgar/data/1689548/000168954826000101/pra
+ x-20261221.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:5eb2d3a7564c11546c05f94483c22aab@altdata-watchers
-DTSTAMP:20261215T075636Z
+DTSTAMP:20261221T143024Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:~RFL: FDA decision (PDUFA): Rafael Holdings\, Inc. (window to Feb 
@@ -409,7 +165,7 @@ URL:https://www.sec.gov/Archives/edgar/data/1713863/000121390026117552/ea0
 END:VEVENT
 BEGIN:VEVENT
 UID:74c79141cceca84958fd728bf72c21ad@altdata-watchers
-DTSTAMP:20261215T075636Z
+DTSTAMP:20261221T143024Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:AGIO: FDA decision (PDUFA): AGIOS PHARMACEUTICALS\, INC.
@@ -422,64 +178,28 @@ URL:https://www.sec.gov/Archives/edgar/data/1439222/000143922226000131/agi
  o-20260930.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:a0ac8a725a9658bd430037fc8bac66b8@altdata-watchers
-DTSTAMP:20261215T075636Z
-DTSTART;VALUE=DATE:20270202
-DTEND;VALUE=DATE:20270203
-SUMMARY:LTGO: 180-day lock-up ends: Latigo Biotherapeutics\, Inc. (BELOW I
- PO PRICE)
-DESCRIPTION:estimated. IPO priced Aug 07\, 2026 raising ~$346M\; now -31% 
- vs IPO price $18.00. Lock-up length: prospectus. Pre-IPO holders can sell
-  from this date\; check the prospectus for early-release triggers.\nSourc
- e: prospectus https://www.sec.gov/Archives/edgar/data/2056611/00011931252
- 6340329/d38775d424b4.htm
-URL:https://www.sec.gov/Archives/edgar/data/2056611/000119312526340329/d38
- 775d424b4.htm
-END:VEVENT
-BEGIN:VEVENT
-UID:c63ed7243a619cbbc14e314dcacd0c21@altdata-watchers
-DTSTAMP:20261215T075636Z
-DTSTART;VALUE=DATE:20270203
-DTEND;VALUE=DATE:20270204
-SUMMARY:BLSM: 180-day lock-up ends: BlossomHill Therapeutics\, Inc. (BELOW
-  IPO PRICE)
-DESCRIPTION:estimated. IPO priced Aug 07\, 2026 raising ~$150M\; now -35% 
- vs IPO price $16.00. Lock-up length: assumed 180 days. Pre-IPO holders ca
- n sell from this date\; check the prospectus for early-release triggers.\
- nSource: Nasdaq IPO calendar + 180 days https://finance.yahoo.com/quote/B
- LSM
-URL:https://finance.yahoo.com/quote/BLSM
-END:VEVENT
-BEGIN:VEVENT
-UID:a21b070b096f1e3e9706f39bf4fbd22e@altdata-watchers
-DTSTAMP:20261215T075636Z
+UID:051d4d467366ea04535efefd9f980d75@altdata-watchers
+DTSTAMP:20261221T143024Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
-SUMMARY:FOIL: 180-day lock-up ends: Londian Wason New Energy Tech Inc. (BE
- LOW IPO PRICE)
-DESCRIPTION:estimated. IPO priced Aug 12\, 2026 raising ~$94M\; now -29% v
- s IPO price $22.00. Lock-up length: assumed 180 days. Pre-IPO holders can
-  sell from this date\; check the prospectus for early-release triggers.\n
- Source: Nasdaq IPO calendar + 180 days https://finance.yahoo.com/quote/FO
- IL
-URL:https://finance.yahoo.com/quote/FOIL
-END:VEVENT
-BEGIN:VEVENT
-UID:fb9d11677bde2e2423517fd6dc76e6dd@altdata-watchers
-DTSTAMP:20261215T075636Z
-DTSTART;VALUE=DATE:20270208
-DTEND;VALUE=DATE:20270209
-SUMMARY:VOGX: 180-day lock-up ends: Vogenx\, Inc.
-DESCRIPTION:estimated. IPO priced Aug 12\, 2026 raising ~$81M\; now +13% v
- s IPO price $13.00. Lock-up length: assumed 180 days. Pre-IPO holders can
-  sell from this date\; check the prospectus for early-release triggers.\n
- Source: Nasdaq IPO calendar + 180 days https://finance.yahoo.com/quote/VO
- GX
-URL:https://finance.yahoo.com/quote/VOGX
+SUMMARY:FDA: Peripheral and Central Nervous System Drugs Advisory Committe
+ e
+DESCRIPTION:exact. The Food and Drug Administration (FDA) announces a fort
+ hcoming public advisory committee meeting of the Peripheral and Central N
+ ervous System Drugs Advisory Committee (the Committee). The general funct
+ ion of the Committee is to provide advice and recommendations to FDA on t
+ he safety and effectivenes... (Outside experts vote\; the FDA usually\, n
+ ot always\, follows the vote.)\nSource: Federal Register notice https://w
+ ww.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-cen
+ tral-nervous-system-drugs-advisory-committee-notice-of-meeting-establishm
+ ent-of-a
+URL:https://www.federalregister.gov/documents/2026/12/15/2026-25515/periph
+ eral-and-central-nervous-system-drugs-advisory-committee-notice-of-meetin
+ g-establishment-of-a
 END:VEVENT
 BEGIN:VEVENT
 UID:d4b8614d99338bc533ad2718b1922738@altdata-watchers
-DTSTAMP:20261215T075636Z
+DTSTAMP:20261221T143024Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:BLTE: FDA decision (PDUFA): BELITE BIO\, INC
@@ -490,22 +210,8 @@ URL:https://www.sec.gov/Archives/edgar/data/1889109/000110465926125573/tm2
  629321d1_ex99-1.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:3e789e4efff102ef390fc54b6aee72da@altdata-watchers
-DTSTAMP:20261215T075636Z
-DTSTART;VALUE=DATE:20270214
-DTEND;VALUE=DATE:20270215
-SUMMARY:LYNX: 180-day lock-up ends: Lyntris Inc. (BELOW IPO PRICE)
-DESCRIPTION:estimated. IPO priced Aug 19\, 2026 raising ~$298M\; now -20% 
- vs IPO price $17.50. Lock-up length: prospectus. Pre-IPO holders can sell
-  from this date\; check the prospectus for early-release triggers.\nSourc
- e: prospectus https://www.sec.gov/Archives/edgar/data/2132582/00011931252
- 6356916/d23330d424b4.htm
-URL:https://www.sec.gov/Archives/edgar/data/2132582/000119312526356916/d23
- 330d424b4.htm
-END:VEVENT
-BEGIN:VEVENT
 UID:4bb8d7c9995d6dbfd88bc7adc377da3b@altdata-watchers
-DTSTAMP:20261215T075636Z
+DTSTAMP:20261221T143024Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:CGEM: FDA decision (PDUFA): Cullinan Therapeutics\, Inc.
@@ -519,7 +225,7 @@ URL:https://www.sec.gov/Archives/edgar/data/1789972/000119312526454408/cge
 END:VEVENT
 BEGIN:VEVENT
 UID:bd7643a47c21ca9c62631cb507cc2aaa@altdata-watchers
-DTSTAMP:20261215T075636Z
+DTSTAMP:20261221T143024Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:AVBP: FDA decision (PDUFA): ArriVent BioPharma\, Inc.
@@ -535,8 +241,23 @@ URL:https://www.sec.gov/Archives/edgar/data/1868279/000110465926124513/avb
  p-20260930x10q.htm
 END:VEVENT
 BEGIN:VEVENT
+UID:5d9c48e664c4c739ca9800d226058980@altdata-watchers
+DTSTAMP:20261221T143024Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:PVLA: FDA decision (PDUFA): PALVELLA THERAPEUTICS\, INC.
+DESCRIPTION:exact. Subject to potential FDA approval in microcystic lympha
+ tic malformations (PDUFA target action date of February 28\, 2027) and th
+ e results from VIRTA\, Palvella plans to pursue approval under the 505(b)
+ (2) regulatory pathway through a supplemental NDA (sNDA) for QTORIN™ ra
+ pamycin in cutaneous VMs.\nSource: 8-K filed 2026-12-15 https://www.sec.g
+ ov/Archives/edgar/data/1583648/000119312526496727/pvla-ex99_1.htm
+URL:https://www.sec.gov/Archives/edgar/data/1583648/000119312526496727/pvl
+ a-ex99_1.htm
+END:VEVENT
+BEGIN:VEVENT
 UID:c10f45989556ff3d3ca1f1d3d429e131@altdata-watchers
-DTSTAMP:20261215T075636Z
+DTSTAMP:20261221T143024Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:APMD: FDA decision (PDUFA): Apnimed\, Inc.
@@ -549,7 +270,7 @@ URL:https://www.sec.gov/Archives/edgar/data/1745648/000119312526462171/apm
 END:VEVENT
 BEGIN:VEVENT
 UID:7a95ea0cd1d166a90f9c0f7f7e38fc72@altdata-watchers
-DTSTAMP:20261215T075636Z
+DTSTAMP:20261221T143024Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:TRDA: FDA decision (PDUFA): Entrada Therapeutics\, Inc.\, AMONDYS
@@ -562,7 +283,7 @@ URL:https://www.sec.gov/Archives/edgar/data/1689375/000168937526000064/trd
 END:VEVENT
 BEGIN:VEVENT
 UID:00080fa62178e7c3836e4e22294a1f44@altdata-watchers
-DTSTAMP:20261215T075636Z
+DTSTAMP:20261221T143024Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:SRPT: FDA decision (PDUFA): Sarepta Therapeutics\, Inc.
@@ -575,7 +296,7 @@ URL:https://www.sec.gov/Archives/edgar/data/873303/000119312526449721/srpt
 END:VEVENT
 BEGIN:VEVENT
 UID:7c0db4cb89d012f0b6361ab9484e79ff@altdata-watchers
-DTSTAMP:20261215T075636Z
+DTSTAMP:20261221T143024Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:NTLA: FDA decision (PDUFA): Intellia Therapeutics\, Inc.
@@ -590,7 +311,7 @@ URL:https://www.sec.gov/Archives/edgar/data/1652130/000119312526458422/ntl
 END:VEVENT
 BEGIN:VEVENT
 UID:1b0662b689db64f41e4bc4b11115a736@altdata-watchers
-DTSTAMP:20261215T075636Z
+DTSTAMP:20261221T143024Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:WLY: Investor day: JOHN WILEY & SONS\, INC.
@@ -604,7 +325,7 @@ URL:https://www.sec.gov/Archives/edgar/data/107140/000162828026077832/q227
 END:VEVENT
 BEGIN:VEVENT
 UID:5b608622d2087fa97bfe985384509ea5@altdata-watchers
-DTSTAMP:20261215T075636Z
+DTSTAMP:20261221T143024Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:AQST: FDA decision (PDUFA): Aquestive Therapeutics\, Inc.
@@ -621,7 +342,7 @@ URL:https://www.sec.gov/Archives/edgar/data/1398733/000139873326000079/jef
 END:VEVENT
 BEGIN:VEVENT
 UID:0dbe56b57752f13485bcbe074506fe06@altdata-watchers
-DTSTAMP:20261215T075636Z
+DTSTAMP:20261221T143024Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:UNCY: FDA decision (PDUFA): Unicycive Therapeutics\, Inc.
@@ -633,7 +354,7 @@ URL:https://www.sec.gov/Archives/edgar/data/1766140/000121390026120261/ea0
 END:VEVENT
 BEGIN:VEVENT
 UID:30a5239c069cf8b2038da776b2aee818@altdata-watchers
-DTSTAMP:20261215T075636Z
+DTSTAMP:20261221T143024Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:ATRA: FDA decision (PDUFA): Atara Biotherapeutics\, Inc.
@@ -644,33 +365,21 @@ URL:https://www.sec.gov/Archives/edgar/data/1604464/000110465926125171/tmb
  -ex99d1.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:0ae74ef69dc9f4694b50aa54d8ab4622@altdata-watchers
-DTSTAMP:20261215T075636Z
+UID:1d72f1db4e5f704ce250ac06d9a7c7f7@altdata-watchers
+DTSTAMP:20261221T143024Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:PHVS: FDA decision (PDUFA): Pharvaris N.V.
-DESCRIPTION:exact. Deucrictibant IR NDA under review by the FDA with PDUFA
-  date of April 23\, 2027\nSource: 6-K filed 2026-11-12 https://www.sec.go
- v/Archives/edgar/data/1830487/000119312526456847/phvs-ex99_1.htm
+DESCRIPTION:exact. Food and Drug Administration (FDA) with a Prescription 
+ Drug User Fee Act (PDUFA) target action date of April 23\, 2027.\nSource:
+  6-K filed 2026-11-12 https://www.sec.gov/Archives/edgar/data/1830487/000
+ 119312526456847/phvs-ex99_2.htm
 URL:https://www.sec.gov/Archives/edgar/data/1830487/000119312526456847/phv
- s-ex99_1.htm
-END:VEVENT
-BEGIN:VEVENT
-UID:1d2b94b0e09735151539c79c8bd28cf2@altdata-watchers
-DTSTAMP:20261215T075636Z
-DTSTART;VALUE=DATE:20270424
-DTEND;VALUE=DATE:20270425
-SUMMARY:ORGO: FDA decision (PDUFA): Organogenesis Holdings Inc.
-DESCRIPTION:exact. Accordingly\, the PDUFA target action date is expected 
- to be extended from April 24\, 2027.\nSource: 10-Q filed 2026-11-05 https
- ://www.sec.gov/Archives/edgar/data/1661181/000119312526449888/orgo-202609
- 30.htm
-URL:https://www.sec.gov/Archives/edgar/data/1661181/000119312526449888/org
- o-20260930.htm
+ s-ex99_2.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:f22a7fd8b2c309fa2d378e64efdbbe1b@altdata-watchers
-DTSTAMP:20261215T075636Z
+DTSTAMP:20261221T143024Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:IMNM: FDA decision (PDUFA): Immunome Inc.
@@ -682,7 +391,7 @@ URL:https://www.sec.gov/Archives/edgar/data/1472012/000119312526453556/imn
 END:VEVENT
 BEGIN:VEVENT
 UID:fada6a493f448d0ede13e3a31912d8c1@altdata-watchers
-DTSTAMP:20261215T075636Z
+DTSTAMP:20261221T143024Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
 SUMMARY:BLTE: FDA decision (PDUFA): BELITE BIO\, INC
@@ -694,21 +403,33 @@ URL:https://www.sec.gov/Archives/edgar/data/1889109/000110465926130425/tm2
  630348d1_ex99-1.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:ef394c3bee9cb2bd4666436fea6ee08d@altdata-watchers
-DTSTAMP:20261215T075636Z
+UID:ac9bf2012246830c4b426482b32d9aba@altdata-watchers
+DTSTAMP:20261221T143024Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:ZBIO: FDA decision (PDUFA): Zenas BioPharma\, Inc.
-DESCRIPTION:exact. BLA accepted for r evi ew by FDA in August 2026 and gra
- nted May 27\, 2027\, PDUFA date.\nSource: 8-K filed 2026-11-30 https://ww
- w.sec.gov/Archives/edgar/data/1953926/000110465926132606/tm2630810d1_ex99
- -2.htm
+DESCRIPTION:exact. (BLA) for obexelimab in IgG4-RD is under FDA review\, w
+ ith a Prescription Drug User Fee Act (PDUFA) target action date of May 27
+ \,\nSource: 8-K filed 2026-11-30 https://www.sec.gov/Archives/edgar/data/
+ 1953926/000110465926132606/tm2630810d1_ex99-1.htm
 URL:https://www.sec.gov/Archives/edgar/data/1953926/000110465926132606/tm2
- 630810d1_ex99-2.htm
+ 630810d1_ex99-1.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:b030fd714e923cc08f1686e681844d6b@altdata-watchers
+DTSTAMP:20261221T143024Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:KYTX: FDA decision (PDUFA): Kyverna Therapeutics\, Inc.
+DESCRIPTION:exact. PDUFA target action date set for June 15\, 2027\nSource
+ : 8-K filed 2026-12-15 https://www.sec.gov/Archives/edgar/data/1994702/00
+ 0119312526496751/kytx-ex99_1.htm
+URL:https://www.sec.gov/Archives/edgar/data/1994702/000119312526496751/kyt
+ x-ex99_1.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:09b13d72c997b564bdeeb1d7ce784045@altdata-watchers
-DTSTAMP:20261215T075636Z
+DTSTAMP:20261221T143024Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270625
 SUMMARY:LQDA: FDA decision (PDUFA): Liquidia Corp
@@ -721,7 +442,7 @@ URL:https://www.sec.gov/Archives/edgar/data/1819576/000110465926124752/lqd
 END:VEVENT
 BEGIN:VEVENT
 UID:40d56065adf4a62d8d9a86beb5aacbb7@altdata-watchers
-DTSTAMP:20261215T075636Z
+DTSTAMP:20261221T143024Z
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270918
 SUMMARY:GOSS: FDA decision (PDUFA): Gossamer Bio\, Inc.
@@ -735,7 +456,7 @@ URL:https://www.sec.gov/Archives/edgar/data/1728117/000172811726000129/gos
 END:VEVENT
 BEGIN:VEVENT
 UID:0786da300f0d57b5805988d19a5c1240@altdata-watchers
-DTSTAMP:20261215T075636Z
+DTSTAMP:20261221T143024Z
 DTSTART;VALUE=DATE:20270929
 DTEND;VALUE=DATE:20270930
 SUMMARY:DBVT: FDA decision (PDUFA): DBV Technologies S.A.
@@ -745,5 +466,34 @@ DESCRIPTION:exact. The FDA assigned a Standard Review with a Prescription
  /000119312526480744/d149498dex991.htm
 URL:https://www.sec.gov/Archives/edgar/data/1613780/000119312526480744/d14
  9498dex991.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:326732a779e0eecb6dd0404c3b2e47db@altdata-watchers
+DTSTAMP:20261221T143024Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:MLTX: FDA decision (PDUFA): MoonLake Immunotherapeutics
+DESCRIPTION:exact. § FDA has assigned a Prescription Drug User Fee Act (P
+ DUFA) goal date of September 30\, 2027\, in a review of the previously al
+ igned\nSource: 8-K filed 2026-12-15 https://www.sec.gov/Archives/edgar/da
+ ta/1821586/000121390026129482/ea031547201ex99-1.htm
+URL:https://www.sec.gov/Archives/edgar/data/1821586/000121390026129482/ea0
+ 31547201ex99-1.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:0b0010cd683f11fb2562e261dae995d1@altdata-watchers
+DTSTAMP:20261221T143024Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:AGLT: Investor day: Agility Robotics\, Inc.
+DESCRIPTION:exact. SALEM\, Ore.\, Dec. 16\, 2026 — Agility ™ (Nasdaq: 
+ AGLT)\, a leading humanoid robotics and physical AI company\, today provi
+ ded an update on its business\, highlighting growing enterprise demand\, 
+ continued advances in physical AI and next-generation product development
+ \, and progress against the strategic priorities outlined at its Oct. 6 A
+ nalyst & Investor Day.\nSource: 8-K filed 2026-12-16 https://www.sec.gov/
+ Archives/edgar/data/2074973/000143774926040038/ex_1059412.htm
+URL:https://www.sec.gov/Archives/edgar/data/2074973/000143774926040038/ex_
+ 1059412.htm
 END:VEVENT
 END:VCALENDAR

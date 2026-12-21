@@ -29,3 +29,18 @@ run_date,step,result,note
 2026-12-15,PDUFA dates,PASS,"129 companies mention PDUFA, read 70 docs, 0 failed, 26 dated"
 2026-12-15,FDA advisory committees (Federal Register),PASS,1 upcoming meetings
 2026-12-15,investor days,PASS,"270 filings matched, read 80, 0 failed, 3 dated"
+2026-12-21,Nasdaq IPO calendar 2026-04,FAIL,"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+2026-12-21,Nasdaq IPO calendar 2026-05,FAIL,"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+2026-12-21,Nasdaq IPO calendar 2026-06,FAIL,"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+2026-12-21,Nasdaq IPO calendar 2026-07,FAIL,"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+2026-12-21,Nasdaq IPO calendar 2026-08,FAIL,"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+2026-12-21,Nasdaq IPO calendar 2026-09,FAIL,"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+2026-12-21,Nasdaq IPO calendar 2026-10,FAIL,"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+2026-12-21,Nasdaq IPO calendar 2026-11,FAIL,"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+2026-12-21,Nasdaq IPO calendar 2026-12,FAIL,"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+2026-12-21,Nasdaq IPO calendar 2027-01,FAIL,"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+2026-12-21,Nasdaq IPO calendar,FAIL,"0 priced, 0 upcoming, 0 filed"
+2026-12-21,spinoff filings,PASS,"16 companies with a Form 10; read 30 docs, 0 failed, 6 dated"
+2026-12-21,PDUFA dates,PASS,"132 companies mention PDUFA, read 70 docs, 0 failed, 26 dated"
+2026-12-21,FDA advisory committees (Federal Register),PASS,2 upcoming meetings
+2026-12-21,investor days,PASS,"268 filings matched, read 80, 0 failed, 3 dated"
