@@ -1,7 +1,14 @@
 state,company,notice_date,effective_date,workers,place,kind,first_seen
+NJ,Private National Mortgage Acceptance Co.,2026-12-21,2027-03-08,50,Ewing Twp.,,2026-12-21
+SC,"Family Endeavors, Inc.",2026-12-21,,16,Statewide - Mu,,2026-12-21
+SC,KPR US LLC,2026-12-21,,3,Kershaw,,2026-12-21
+WA,James King Roofing LLC,2026-12-18,2026-12-18,108,Fife,Closure,2026-12-21
+IL,"Vonachen Group, Inc. (at Continental Tire the Americas, LLC)",2026-12-16,,215,Mount Vernon,State,2026-12-21
 NJ,Private National Mortgage Acceptance Co.,2026-12-16,2027-03-08,50,Ewing Twp.,,2026-12-16
 SC,"Family Endeavors, Inc.",2026-12-16,,16,Statewide - Mu,,2026-12-16
 SC,KPR US LLC,2026-12-16,,3,Kershaw,,2026-12-16
+IL,SCIS Air Security Corp. (at O'Hare Airport),2026-12-15,,53,Schiller Park,State,2026-12-21
+VA,Wellmore Energy Company LLC,2026-12-15,2027-02-13,23,Buchanan County VA,Closure,2026-12-21
 SC,Hudson-BW GSP JV,2026-12-14,,68,Greenville,,2026-12-16
 VA,Karsun Solutions,2026-12-11,2027-08-14,235,Herndon VA,Layoff,2026-12-16
 OH,Kroger Company,2026-12-10,2027-02-01,6,Blue Ash/Hamilton,Layoff,2026-12-16
@@ -60,6 +67,7 @@ AZ,"Xanitos, Inc.",2026-11-30,,,Phoenix,WARN,2026-12-16
 AZ,"Xanitos, Inc.",2026-11-30,,105,Phoenix,WARN,2026-12-16
 IA,OMG MIDWEST INC d/b/a Des Moines Asphalt Paving,2026-11-30,2026-12-31,3,Johnston,Mass Layoff,2026-12-16
 IA,OMG MIDWEST INC d/b/a Des Moines Asphalt Paving,2026-11-30,2026-12-31,38,Johnston,Mass Layoff,2026-12-16
+NY,San Vincente de Paul Skilled Nursing and Rehabilitation Center,2026-11-30,2027-03-05,64,"900 Intervale Avenue  Bronx, NY, 10459",Closure,2026-12-21
 OR,Calaroga Terrace,2026-11-30,2027-01-29,80,Portland,Permanent closure,2026-12-16
 OR,Portland Support Center,2026-11-30,2027-02-01,4,Portland,Reduction,2026-12-16
 SC,"Grunt Style, LLC",2026-11-30,,7,Horry,,2026-12-16
@@ -84,8 +92,8 @@ KY,Wellpath Corporate Office,2026-11-13,2027-01-13,,,,2026-12-16
 OH,Saddle Creek Corporation,2026-11-13,2027-01-15,150,Groveport/Franklin,Closure,2026-12-16
 VA,Huntington Ingalls Mission Technologies,2026-11-13,2027-01-05,58,Virginia Beach VA,Layoff,2026-12-16
 CO,Battelle,2026-11-12,2027-01-11,15,,,2026-12-16
-DE,AstraZeneca,2026-11-12,,,Wilmington,WARN,2026-12-16
 DE,AstraZeneca,2026-11-12,,626,Wilmington,WARN,2026-12-16
+DE,AstraZeneca,2026-11-12,,,Wilmington,WARN,2026-12-16
 IN,"Matthew Warren, LLC",2026-11-12,,99,Logansport,CL,2026-12-16
 MD,TidalHealth Primary Care,2026-11-12,2026-11-15,5,"3304 Hayman Drive, Federalsburg, MD 21629",Plant Closure,2026-12-16
 AZ,"Isagenix International, LLC",2026-11-10,,,Gilbert,WARN,2026-12-16
@@ -143,12 +151,12 @@ VA,General Dynamics Information Technology,2026-10-30,2026-12-30,153,Herdon VA,L
 VA,Haynes Furniture Company Inc.,2026-10-30,2026-12-16,83,Virginia Beach VA,Closure,2026-12-16
 WA,Alaska Airlines,2026-10-30,2026-12-31,121,"Seattle, Spokane, Renton",Layoff,2026-12-16
 AL,West Fraser Huguley OSB Lumber Mill,2026-10-29,2027-01-02,123,Lanett,Layoff,2026-12-16
-AZ,Endeavors,2026-10-29,,,San Antonio,WARN,2026-12-16
 AZ,Endeavors,2026-10-29,,5,San Antonio,WARN,2026-12-16
+AZ,Endeavors,2026-10-29,,,San Antonio,WARN,2026-12-16
 CO,Endeavors,2026-10-29,2026-12-31,5,,,2026-12-16
 CT,"Endeavors, Inc.",2026-10-29,2026-12-31,7,Not provided,,2026-12-16
-DE,Endeavors,2026-10-29,,,San Antonio,WARN,2026-12-16
 DE,Endeavors,2026-10-29,,3,San Antonio,WARN,2026-12-16
+DE,Endeavors,2026-10-29,,,San Antonio,WARN,2026-12-16
 IA,Collins Aerospace,2026-10-29,2026-11-30,31,Cedar Rapids,Mass Layoff,2026-12-16
 IA,"Family Endeavors, Inc",2026-10-29,2026-12-31,8,Coralville,Mass Layoff,2026-12-16
 IL,The Allstaff Group,2026-10-29,,659,Gurnee,State,2026-12-16
@@ -267,6 +275,9 @@ WA,National Frozen Foods Corporation,2026-10-02,2026-11-15,439,Moses Lake and Ch
 WA,Quincy Foods,2026-10-02,2026-11-15,65,Quincy,Layoff,2026-12-16
 CT,IDEX Health and Science LLC,2026-10-01,2026-12-31,44,Bristol,,2026-12-16
 MD,"Aramark Campus, LLC",2026-10-01,2026-11-01,174,"5001 Washington Blvd. Halethorpe, MD 21227",Mass Layoff - No Recall,2026-12-16
+NY,"Ambulnz NY2, LLC.",2026-10-01,2026-12-31,7,"11 William St  Walton, NY, 13856",Closure,2026-12-16
+NY,"Ambulnz NY2, LLC.",2026-10-01,2026-12-31,4,"13 South Ave  Beacon, NY, 12508",Closure,2026-12-16
+NY,"Ambulnz NY2, LLC.",2026-10-01,2026-12-31,0,"25 Central Ave  Cohoes, NY, 12047",Closure,2026-12-16
 NY,"Ambulnz NY2, LLC.",2026-10-01,2026-12-31,1,"60185 State Hwy 10  Hobart, NY, 13788",Closure,2026-12-16
 NY,"Ambulnz NY2, LLC.",2026-10-01,2026-12-31,7,"1650 Route 9W  Milton, NY, 12547",Closure,2026-12-16
 NY,"Ambulnz NY2, LLC.",2026-10-01,2026-12-31,20,"901 3rd St  Rensselaer, NY, 12144",Closure,2026-12-16
@@ -275,9 +286,6 @@ NY,"Ambulnz NY2, LLC.",2026-10-01,2026-12-31,6,"239 Wisner Ave  Middletown, NY, 
 NY,"Ambulnz NY2, LLC.",2026-10-01,2026-12-31,0,"211 Church St  Saratoga Springs, NY, 12866",Closure,2026-12-16
 NY,"Ambulnz NY2, LLC.",2026-10-01,2026-12-31,1,"160 N Midland Ave  Nyack, NY, 10960",Closure,2026-12-16
 NY,"Ambulnz NY2, LLC.",2026-10-01,2026-12-31,3,"100 Park St  Glens Falls, NY, 12801",Closure,2026-12-16
-NY,"Ambulnz NY2, LLC.",2026-10-01,2026-12-31,0,"25 Central Ave  Cohoes, NY, 12047",Closure,2026-12-16
-NY,"Ambulnz NY2, LLC.",2026-10-01,2026-12-31,4,"13 South Ave  Beacon, NY, 12508",Closure,2026-12-16
-NY,"Ambulnz NY2, LLC.",2026-10-01,2026-12-31,7,"11 William St  Walton, NY, 13856",Closure,2026-12-16
 NY,The Goodyear Tire and Rubber Company,2026-10-01,2026-12-30,51,"5500 Goodyear Drive  Niagara Falls, NY, 14304",Closure,2026-12-16
 OH,Packaging Corporation of America,2026-10-01,2026-12-01,91,Middletown/Butler,Closure,2026-12-16
 WA,Manson Growers LLC,2026-10-01,2026-10-01,275,Manson,Layoff,2026-12-16
@@ -340,8 +348,8 @@ AZ,Regional Acceptance Corporation,2026-09-15,,,Tempe,WARN,2026-12-16
 AZ,Regional Acceptance Corporation,2026-09-15,,120,Tempe,WARN,2026-12-16
 IA,Wells Fargo,2026-09-15,2026-11-14,35,West Des Moines,Amendment - Additional Employees,2026-12-16
 VA,Bechtel Power Corporation,2026-09-15,2026-11-16,200,Reston VA,Closure,2026-12-16
-VT,University of Vermont Health,2026-09-15,,,Burlington,WARN,2026-12-16
 VT,University of Vermont Health,2026-09-15,,179,Burlington,WARN,2026-12-16
+VT,University of Vermont Health,2026-09-15,,,Burlington,WARN,2026-12-16
 WA,Loftus Administrative Services LLC,2026-09-15,2026-11-15,376,Yakima County,Layoff,2026-12-16
 DC,Democratic Congressional Campaign Committee (DCCC),2026-09-14,,207,,1,2026-12-16
 DC,Democratic Nation Committee,2026-09-14,2026-11-13,,,1,2026-12-16
@@ -364,8 +372,8 @@ VA,United Air Temp Air Conditioning and Heating LLC,2026-09-10,2026-11-10,96,Lor
 WA,Legendary Fruit Co,2026-09-10,2026-11-10,1220,"Yakima, Wapato",Layoff,2026-12-16
 CO,Navajo Manufacturing Co. Inc.,2026-09-09,,102,,,2026-12-16
 CT,IDEX Health and Science LLC,2026-09-09,2026-12-31,15,Bristol,,2026-12-16
-ME,Count & Crush LLC,2026-09-09,,,Biddeford,WARN,2026-12-16
 ME,Count & Crush LLC,2026-09-09,,54,Biddeford,WARN,2026-12-16
+ME,Count & Crush LLC,2026-09-09,,,Biddeford,WARN,2026-12-16
 NY,"FreedomRoads, LLC.; CWI, LLC.; Meyer's RV Centers, LLC.",2026-09-09,2026-12-08,28,"5533 Camp Road  Hamburg, NY, 14075",Closure,2026-12-16
 OH,PJ Trailer,2026-09-09,2026-11-08,116,Mount Orab/Brown,Closure,2026-12-16
 WA,"Cascade View Fruit & Cold Storage, LLC",2026-09-09,2026-11-15,259,Selah,Layoff,2026-12-16
@@ -407,8 +415,8 @@ WA,Amazon,2026-08-31,2026-10-01,121,"Seattle, Bellevue, Sumner",Layoff,2026-12-1
 WA,Maverick Washington LLC / Great American Casino,2026-08-31,2026-11-01,96,Tukwila,Closure,2026-12-16
 WA,Maverick Washington LLC / Riverside Casino,2026-08-31,2026-11-01,142,Tukwila,Closure,2026-12-16
 IA,People First Sanitation,2026-08-28,2026-09-25,54,Sioux City,Mass Layoff,2026-12-16
-NY,"InvaGen Pharmaceuticals, Inc.",2026-08-28,2026-11-27,45,"600 Old Willets Path  Hauppauge, NY, 11788",Layoff,2026-12-16
 NY,"InvaGen Pharmaceuticals, Inc.",2026-08-28,2026-11-27,160,"550 S Research Pl  Central Islip, NY, 11722",Layoff,2026-12-16
+NY,"InvaGen Pharmaceuticals, Inc.",2026-08-28,2026-11-27,45,"600 Old Willets Path  Hauppauge, NY, 11788",Layoff,2026-12-16
 NY,"KJ Quality Logistics, LLC.",2026-08-28,2026-11-26,41,"1200 Lexington Avenue  Rochester, NY, 14606",Closure,2026-12-16
 SC,"Conduent Commercial Solutions, LLC",2026-08-28,,28,Statewide - Mu,,2026-12-16
 SC,"Healthcare SC, LLC",2026-08-28,,254,Fairfield,,2026-12-16
@@ -424,8 +432,8 @@ NY,Masonite Corporation d/b/a Owens Corning Doors,2026-08-25,2026-11-23,46,"970 
 IL,"BFG Supply Company, LLC",2026-08-24,,35,Danville,State,2026-12-16
 NY,"Miller's Ale House, Inc.",2026-08-24,2026-09-26,25,"2883 Richmond Avenue  Staten Island, NY, 10314",Closure,2026-12-16
 TN,Identity Group,2026-08-24,2026-10-20,63,,,2026-12-16
-AZ,Amentum,2026-08-21,,,Chandler,WARN,2026-12-16
 AZ,Amentum,2026-08-21,,75,Chandler,WARN,2026-12-16
+AZ,Amentum,2026-08-21,,,Chandler,WARN,2026-12-16
 DC,"Golden SVCS, LLC",2026-08-21,2026-10-31,61,,1,2026-12-16
 IA,"Verschoor Meats, Inc",2026-08-21,2026-08-21,42,Sioux City,Closing,2026-12-16
 OH,Insteel Wire Products Company,2026-08-21,2026-10-20,65,Upper Sandusky/Wyandot,Closure,2026-12-16
@@ -445,8 +453,8 @@ IA,Wells Fargo,2026-08-18,2026-10-17,14,West Des Moines,Amendment - Additional E
 MD,Amentum,2026-08-18,2026-10-31,317,"7710 Milestone Parkway Hanover, MD 21076",Mass Layoff- No Recall,2026-12-16
 MD,Amentum,2026-08-18,2026-11-13,65,"7710 Milestone Parkway Hanover, MD 21076",Mass Layoff- No Recall,2026-12-16
 WA,TT Commerce & Global Services,2026-08-18,2026-10-19,75,Bellevue,Layoff,2026-12-16
-AZ,"Pinnacle Transplant Technologies, LLC",2026-08-17,,,Phoenix,WARN,2026-12-16
 AZ,"Pinnacle Transplant Technologies, LLC",2026-08-17,,90,Phoenix,WARN,2026-12-16
+AZ,"Pinnacle Transplant Technologies, LLC",2026-08-17,,,Phoenix,WARN,2026-12-16
 NJ,"Mars WrigleyConfectionary US, LLC",2026-08-17,2026-10-16,307,Newark,,2026-12-16
 NJ,Verizon Corp Resources Group LLC,2026-08-17,2026-10-16,282,Basking Ridge,,2026-12-16
 OK,"T-Mobile USA, Inc.",2026-08-17,,,Oklahoma City,Other,2026-12-16
@@ -555,12 +563,12 @@ WA,No Meat Factory USA Inc,2026-07-28,2026-07-27,113,Stanwood,Closure,2026-12-16
 DC,Elevance Health,2026-07-27,,85,,1,2026-12-16
 NJ,"Automatic Data Processing, Inc.",2026-07-27,2026-09-25,76,Roseland,,2026-12-16
 NY,BuzzFeed Media Enterprises Inc,2026-07-27,2026-07-27,84,"50 W 23rd Street  New York, NY, 10010",Layoff,2026-12-16
-OR,"Bowtech, LLC",2026-07-27,2027-02-26,3,Eugene,Permanent closure,2026-12-16
 OR,"Bowtech, LLC",2026-07-27,2026-12-31,4,Eugene,Permanent closure,2026-12-16
 OR,"Bowtech, LLC",2026-07-27,2026-09-30,6,Eugene,Permanent closure,2026-12-16
 OR,"Bowtech, LLC",2026-07-27,2026-10-31,5,Eugene,Permanent closure,2026-12-16
 OR,"Bowtech, LLC",2026-07-27,2026-11-30,2,Eugene,Permanent closure,2026-12-16
 OR,"Bowtech, LLC",2026-07-27,2027-01-29,10,Eugene,Permanent closure,2026-12-16
+OR,"Bowtech, LLC",2026-07-27,2027-02-26,3,Eugene,Permanent closure,2026-12-16
 NJ,"International Paper, Barrington Box Plant",2026-07-26,2026-09-24,126,Barrington,,2026-12-16
 CO,Public Storage Correction to 7/22/26 WARN,2026-07-24,2026-07-22,68,,,2026-12-16
 MD,EchoStar Corporation (Germantown EXM facility),2026-07-24,2026-09-22,48,"11717 Exploration LaneGermantown, MD 20876",Mass Layoff - No Recall,2026-12-16
@@ -706,8 +714,8 @@ OH,Schwebel Baking Company Youngstown,2026-06-17,2026-07-06,370,Youngstown/Mahon
 TN,JBS USA Food Company,2026-06-17,2026-08-14,208,,,2026-12-16
 TN,Smurfit Westrock,2026-06-17,2026-08-14,52,,,2026-12-16
 TN,YesCare Corp.,2026-06-17,,150,,,2026-12-16
-VT,"St. Albans Creamery, LLC",2026-06-17,,81,Saint Albans,WARN,2026-12-16
 VT,"St. Albans Creamery, LLC",2026-06-17,,,Saint Albans,WARN,2026-12-16
+VT,"St. Albans Creamery, LLC",2026-06-17,,81,Saint Albans,WARN,2026-12-16
 WA,"First Student, Inc.",2026-06-17,2026-08-17,111,Seattle,Layoff,2026-12-16
 AZ,"Leona Arizona Employment Group, Inc.",2026-06-16,,,Phoenix,WARN,2026-12-16
 AZ,"Leona Arizona Employment Group, Inc.",2026-06-16,,66,Phoenix,WARN,2026-12-16
@@ -750,8 +758,8 @@ WA,"Lavish Roots, Inc.",2026-06-08,2026-08-09,263,"Seattle, Bellevue, Redmond",L
 IL,"Optum Services, Inc,",2026-06-05,,98,Moline,State,2026-12-16
 NY,"H&M Fashion USA, Inc.",2026-06-05,2026-09-04,76,"110 5th Avenue, 11th floor  New York, NY, 10011",Layoff,2026-12-16
 VA,Parkhurst Dining LLC (Randolph Macon College Site),2026-06-05,2026-08-07,80,Ashland VA,Closure,2026-12-16
-AZ,SMBC MANUBANK,2026-06-04,,12,New York,WARN,2026-12-16
 AZ,SMBC MANUBANK,2026-06-04,,,New York,WARN,2026-12-16
+AZ,SMBC MANUBANK,2026-06-04,,12,New York,WARN,2026-12-16
 IA,Whirlpool Corporation,2026-06-04,2026-07-05,288,Amana,Mass Layoff,2026-12-16
 MD,Kennedy Krieger Institute,2026-06-04,2026-08-07,18,"7000 Tudsbury Road Baltimore, MD 21244",Mass Layoff - No Recall Note: Performing,2026-12-16
 MD,Kennedy Krieger Institute,2026-06-04,2026-08-07,8,"3901 Greenspring Drive Baltimore, MD 21211",Mass Layoff - No Recall Note: Performing,2026-12-16
@@ -769,8 +777,8 @@ ME,SP+ Parking,2026-06-02,,,Portland,WARN,2026-12-16
 NY,Jennie B. Richmond Nursing Home,2026-06-02,2026-08-31,37,"222 East Main St  Springville, NY, 14141",Closure,2026-12-16
 PA,Chandler Hall Health Services,2026-06-02,2026-08-01,220,"99 Barclay Street, Newtown, PA 18940",Closure,2026-12-16
 CO,CAE,2026-06-01,2026-08-03,58,,,2026-12-16
-VA,General Dynamics Information Technology,2026-06-01,2026-07-28,133,Falls Church VA,Layoff,2026-12-16
 VA,General Dynamics Information Technology,2026-06-01,2026-07-31,107,Arlington VA,Layoff,2026-12-16
+VA,General Dynamics Information Technology,2026-06-01,2026-07-28,133,Falls Church VA,Layoff,2026-12-16
 VA,M1 Support Services LP,2026-06-01,2026-07-31,168,Norfolk  VA,Closure,2026-12-16
 NY,Allied Aviation Service Company of New York Inc.,2026-05-29,2026-08-02,42,"1 Marine Air Terminal Allied Aviation LaGuardia Airport, 2nd",Closure,2026-12-16
 NY,"Oswego Beverage Company, LLC.",2026-05-29,2026-08-28,42,"20783 Alexander Drive  Watertown, NY, 13601",Closure,2026-12-16
@@ -832,8 +840,8 @@ VA,Parkhurst Dining LLC,2026-05-18,2026-07-21,65,Bridgewater VA,Closure,2026-12-
 NY,"Van Trans, LLC.",2026-05-15,2026-09-01,297,"670 Hillside Road  Pelham, NY, 10803",Layoff,2026-12-16
 SC,KPR US LLC,2026-05-15,,19,Kershaw,,2026-12-16
 WA,Starbucks,2026-05-15,2026-07-17,252,Seattle,Layoff,2026-12-16
-AZ,"SDH Education West, LLC",2026-05-14,,489,Phoenix,WARN,2026-12-16
 AZ,"SDH Education West, LLC",2026-05-14,,,Phoenix,WARN,2026-12-16
+AZ,"SDH Education West, LLC",2026-05-14,,489,Phoenix,WARN,2026-12-16
 IA,UnityPoint Health,2026-05-14,2026-07-24,14,Des Moines,Amendment - Additional Employees,2026-12-16
 TN,"Greenbean Ventures, LLC",2026-05-14,2026-07-13,121,,,2026-12-16
 TN,Tsubaki Nakashima,2026-05-14,,110,,,2026-12-16
@@ -859,9 +867,9 @@ NY,"Etain, LLC.",2026-05-05,2026-08-03,0,"6030-6032 US-9  Chestertown, NY, 12817
 TN,"The Brand House Collective, Inc.",2026-05-05,,88,,,2026-12-16
 CT,CVS Health Aetnas Clinical  Solutions/Aetna Business Operations,2026-05-04,2026-07-03,6,Remote,,2026-12-16
 IL,Ideal US Talent Systems Worker Opco LLC,2026-05-04,,9891,Bloomington,State,2026-12-16
+IL,Vistra Corp.,2026-05-04,,122,Baldwin,State,2026-12-16
 IL,Vistra Corp.,2026-05-04,,99,Kincaid,State,2026-12-16
 IL,Vistra Corp.,2026-05-04,,83,Newton,State,2026-12-16
-IL,Vistra Corp.,2026-05-04,,122,Baldwin,State,2026-12-16
 IL,"Wargaming (USA), Inc.",2026-05-04,,115,Chicago,State,2026-12-16
 MD,Spirit Airlines,2026-05-04,2026-05-02,13,Baltimore Washington International Thurgood Marshall Airport,Plant Closure,2026-12-16
 MD,Tishcon Corp.,2026-05-04,,134,"2410 Zion Road & 818 Brown Street Salisbury, MD 21801",Plant Closure,2026-12-16
@@ -877,11 +885,11 @@ AZ,Advanced Call Center Technologies (ACT),2026-05-01,,,San Luis,WARN,2026-12-16
 AZ,Advanced Call Center Technologies (ACT),2026-05-01,,232,San Luis,WARN,2026-12-16
 DC,Ideal US Talent Systems Worker Op Co LLC,2026-05-01,2026-07-01,307,,1,2026-12-16
 IN,Cummins Inc,2026-05-01,,59,Whitestown,CL,2026-12-16
-KS,First Student,2026-05-01,,151,Cincinnati,WARN,2026-12-16
 KS,First Student,2026-05-01,,,Cincinnati,WARN,2026-12-16
+KS,First Student,2026-05-01,,151,Cincinnati,WARN,2026-12-16
 NY,Independence Care System,2026-05-01,2026-07-30,89,"400 East Fordham Road 12th Floor Bronx, NY, 10458",Closure,2026-12-16
-NY,"Republic National Distributing Company New York, LLC.",2026-05-01,2026-07-31,46,"6600 New Venture Gear Drive Suite 450 East Syracuse, NY, 130",Closure,2026-12-16
 NY,"Republic National Distributing Company New York, LLC.",2026-05-01,2026-07-31,86,"570 Lexington Avenue Suite 2501 New York, NY, 10022",Closure,2026-12-16
+NY,"Republic National Distributing Company New York, LLC.",2026-05-01,2026-07-31,46,"6600 New Venture Gear Drive Suite 450 East Syracuse, NY, 130",Closure,2026-12-16
 OH,UPDATE First Brands Group Cuyahoga 4,2026-05-01,2026-02-27,110,Cleveland/Cuyahoga,Closure,2026-12-16
 PA,"Advantest, Inc.",2026-05-01,2026-06-30,55,"1660 East Race Street, Allentown, PA 18109",Layoff,2026-12-16
 PA,"Church & Dwight Company, Inc.",2026-05-01,2026-06-30,195,"5197 Commerce Drive, York, PA  17408",Layoff,2026-12-16
@@ -903,13 +911,13 @@ NY,Bush Industries Inc. d/b/a eSolutions Group,2026-04-30,2026-04-30,237,"One Ma
 NY,"Coral Graphic Services, Inc.",2026-04-30,2026-07-30,85,"840 S Broadway  Hicksville, NY, 11801",Closure,2026-12-16
 NY,Saks & Company LLC,2026-04-30,2026-05-01,8,"754 5th Ave  New York, NY, 10019",Closure,2026-12-16
 NY,Saks & Company LLC,2026-04-30,2026-05-01,2,"620 Old Country Road  Garden City, NY, 11530",Closure,2026-12-16
-NY,Saks & Company LLC,2026-04-30,2026-05-01,3,"611 Fifth Avenue  New York, NY, 10022",Closure,2026-12-16
 NY,Saks & Company LLC,2026-04-30,2026-05-01,136,"225 Liberty Street  New York, NY, 10281",Closure,2026-12-16
+NY,Saks & Company LLC,2026-04-30,2026-05-01,3,"611 Fifth Avenue  New York, NY, 10022",Closure,2026-12-16
 PA,Durham School Services,2026-04-30,2026-06-29,299,"4101 North Delaware Avenue, Philadelphia, PA  19137",Layoff,2026-12-16
 AZ,Benchmark,2026-04-29,,75,Phoenix,WARN,2026-12-16
 AZ,Benchmark,2026-04-29,,,Phoenix,WARN,2026-12-16
-AZ,Northpoint Expeditionary Learning Academy,2026-04-29,,,Prescott,WARN,2026-12-16
 AZ,Northpoint Expeditionary Learning Academy,2026-04-29,,21,Prescott,WARN,2026-12-16
+AZ,Northpoint Expeditionary Learning Academy,2026-04-29,,,Prescott,WARN,2026-12-16
 CO,TIAA - Update,2026-04-29,2026-07-01,110,,,2026-12-16
 IL,KLEO Community Family Life Center,2026-04-29,,65,Chicago,State,2026-12-16
 KY,"Aramark Campus, LLC (University of Kentucky)",2026-04-29,2026-06-30,,,Closure,2026-12-16
@@ -950,22 +958,6 @@ NY,"Knight Facilities Management, Inc.",2026-04-23,2026-04-30,0,"Pure Fitness - 
 VA,Republic National Distributing Company LLC,2026-04-23,2026-06-21,428,Ashland VA,Closure,2026-12-16
 CO,Republic National Distributing Company LLC (RNDC),2026-04-22,2026-06-21,,,,2026-12-16
 DC,Noblis,2026-04-22,,115,,1,2026-12-16
-NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,2,"Pure Fitness - Murray Hill 600 Third Ave New York, NY, 10016",Closure,2026-12-16
-NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,2,"Pure Fitness - Mt Eden 1490 Macombs Rd Bronx, NY, 10452",Closure,2026-12-16
-NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,2,"Pure Fitness - Junction 2166 Nostrand Ave Brooklyn, NY, 1121",Closure,2026-12-16
-NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,1,Pure Fitness - Jackson Heights 78-14 Roosevelt Ave Jackson H,Closure,2026-12-16
-NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,2,"Pure Fitness - In the Hub 570 Melrose Ave Bronx, NY, 10455",Closure,2026-12-16
-NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,1,"Pure Fitness - Hicksville 358 N Broadway Mall Hicksville, NY",Closure,2026-12-16
-NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,1,"Pure Fitness - NoHo 16 E 4th St New York, NY, 10012",Closure,2026-12-16
-NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,2,"Pure Fitness - Gun Hill 3580 White Plains Rd Bronx, NY, 1046",Closure,2026-12-16
-NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,2,"Pure Fitness - Fordham 2374 Grand Concourse Bronx, NY, 10458",Closure,2026-12-16
-NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,2,"Pure Fitness - Flatbush 833 Flatbush Ave Brooklyn, NY, 11226",Closure,2026-12-16
-NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,2,"Pure Fitness - FiDi 111 Nassau Street New York, NY, 10038",Closure,2026-12-16
-NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,1,"Pure Fitness - East Village 98 Avenue A New York, NY, 10009",Closure,2026-12-16
-NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,2,"Pure Fitness - East Tremont 645 E Tremont Ave Bronx, NY, 104",Closure,2026-12-16
-NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,1,"Pure Fitness - Crown Heights 250 Utica Ave Brooklyn, NY, 112",Closure,2026-12-16
-NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,2,"Pure Fitness - Corona 108-14 Roosevelt Rd Queens, NY, 11368",Closure,2026-12-16
-NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,2,"Pure Fitness - Gates 1002 Gates Ave Brooklyn, NY, 11221",Closure,2026-12-16
 NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,3,"Pure Fitness - Ozone Park 102-16 Liberty Ave Queens, NY, 114",Closure,2026-12-16
 NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,0,"Pure Fitness - Park Slope 227 Fourth Ave Brooklyn, NY, 11215",Closure,2026-12-16
 NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,2,"Pure Fitness - Parkchester 1380 Metropolitan Ave Bronx, NY, ",Closure,2026-12-16
@@ -983,9 +975,24 @@ NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,1,"Pure Fitness - 
 NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,2,"Pure Fitness - Ridgewood 55-27 Myrtle Ave Ridgewood, NY, 113",Closure,2026-12-16
 NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,2,"Pure Fitness - Queens Village 220-05 Hillside Ave Queens, NY",Closure,2026-12-16
 NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,1,"Pure Fitness - Coney Island 2857 W 8th  Street Brooklyn, NY,",Closure,2026-12-16
+NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,2,"Pure Fitness - Gates 1002 Gates Ave Brooklyn, NY, 11221",Closure,2026-12-16
+NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,2,"Pure Fitness - Corona 108-14 Roosevelt Rd Queens, NY, 11368",Closure,2026-12-16
+NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,1,"Pure Fitness - Crown Heights 250 Utica Ave Brooklyn, NY, 112",Closure,2026-12-16
+NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,2,"Pure Fitness - East Tremont 645 E Tremont Ave Bronx, NY, 104",Closure,2026-12-16
+NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,2,"Pure Fitness - Murray Hill 600 Third Ave New York, NY, 10016",Closure,2026-12-16
+NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,2,"Pure Fitness - Mt Eden 1490 Macombs Rd Bronx, NY, 10452",Closure,2026-12-16
 NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,2,Pure Fitness - Concourse Village 820 Concourse Village West ,Closure,2026-12-16
+NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,2,"Pure Fitness - Junction 2166 Nostrand Ave Brooklyn, NY, 1121",Closure,2026-12-16
+NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,2,"Pure Fitness - In the Hub 570 Melrose Ave Bronx, NY, 10455",Closure,2026-12-16
+NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,1,"Pure Fitness - Hicksville 358 N Broadway Mall Hicksville, NY",Closure,2026-12-16
+NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,1,"Pure Fitness - NoHo 16 E 4th St New York, NY, 10012",Closure,2026-12-16
+NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,2,"Pure Fitness - Gun Hill 3580 White Plains Rd Bronx, NY, 1046",Closure,2026-12-16
+NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,2,"Pure Fitness - Fordham 2374 Grand Concourse Bronx, NY, 10458",Closure,2026-12-16
+NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,2,"Pure Fitness - Flatbush 833 Flatbush Ave Brooklyn, NY, 11226",Closure,2026-12-16
+NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,2,"Pure Fitness - FiDi 111 Nassau Street New York, NY, 10038",Closure,2026-12-16
+NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,1,"Pure Fitness - East Village 98 Avenue A New York, NY, 10009",Closure,2026-12-16
+NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,1,Pure Fitness - Jackson Heights 78-14 Roosevelt Ave Jackson H,Closure,2026-12-16
 NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,1,"Pure Fitness - Clinton Hill 1134 Fulton St Brooklyn, NY, 112",Closure,2026-12-16
-NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,1,"Pure Fitness - Canarsie 9029 Flatlands Ave Brooklyn, NY, 112",Closure,2026-12-16
 NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,2,"Pure Fitness - Bushwick 399 Knickerbocker Ave Brooklyn, NY, ",Closure,2026-12-16
 NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,1,"Pure Fitness - Bryant Park 5 Bryant Park New York, NY, 10018",Closure,2026-12-16
 NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,2,"Pure Fitness - Brownsville 81-83 East 98th Street Brooklyn, ",Closure,2026-12-16
@@ -995,6 +1002,7 @@ NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,1,"Pure Fitness - 
 NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,2,"Pure Fitness - Baldwin 1789 Grand Ave Baldwin, NY, 11510",Closure,2026-12-16
 NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,0,"Pure Fitness - Astoria 32-27 Steinway St Astoria, NY, 11103",Closure,2026-12-16
 NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,1,"Pure Fitness - 125th 301 W 125th St New York, NY, 10027",Closure,2026-12-16
+NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,1,"Pure Fitness - Canarsie 9029 Flatlands Ave Brooklyn, NY, 112",Closure,2026-12-16
 NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,2,"Pure Fitness - 116th 27 W 116th Street New York, NY, 10026",Closure,2026-12-16
 NY,"Knight Facilities Management, Inc.",2026-04-22,2026-04-30,2,"Pure Fitness - 54th 240 E 54th Street New York, NY, 10022",Closure,2026-12-16
 OH,GridHawk,2026-04-22,2026-04-22,248,Mount Gilead/Morrow,Closure,2026-12-16
@@ -1028,8 +1036,6 @@ TN,Pave It Forward Logistics,2026-04-15,2026-03-31,100,,,2026-12-16
 WA,Snap Inc.,2026-04-15,2026-04-16,95,"Bellevue, Seattle, Vancouver",Layoff,2026-12-16
 AZ,"The Tendit Group, LLC.",2026-04-14,,143,Phoenix,WARN,2026-12-16
 AZ,"The Tendit Group, LLC.",2026-04-14,,,Phoenix,WARN,2026-12-16
-IA,Appliance Plus Cellular Inc,2026-04-14,2026-07-31,5,Dyersville,Closing,2026-12-16
-IA,Appliance Plus Cellular Inc,2026-04-14,2026-07-31,1,Waukon,Closing,2026-12-16
 IA,Appliance Plus Cellular Inc,2026-04-14,2026-07-31,5,Algona,Closing,2026-12-16
 IA,Appliance Plus Cellular Inc,2026-04-14,2026-07-31,3,Webster City,Closing,2026-12-16
 IA,Appliance Plus Cellular Inc,2026-04-14,2026-07-31,5,Charles City,Closing,2026-12-16
@@ -1037,9 +1043,10 @@ IA,Appliance Plus Cellular Inc,2026-04-14,2026-07-31,3,New Hampton,Closing,2026-
 IA,Appliance Plus Cellular Inc,2026-04-14,2026-07-31,4,West Union,Closing,2026-12-16
 IA,Appliance Plus Cellular Inc,2026-04-14,2026-07-31,5,Independence,Closing,2026-12-16
 IA,Appliance Plus Cellular Inc,2026-04-14,2026-07-31,4,Oelwein,Closing,2026-12-16
+IA,Appliance Plus Cellular Inc,2026-04-14,2026-07-31,1,Waukon,Closing,2026-12-16
+IA,Appliance Plus Cellular Inc,2026-04-14,2026-07-31,5,Dyersville,Closing,2026-12-16
 IA,UnityPoint Health,2026-04-14,2026-07-24,1,Waterloo,Mass Layoff,2026-12-16
 IA,UnityPoint Health,2026-04-14,2026-07-24,5,Des Moines,Mass Layoff,2026-12-16
-IA,UnityPoint Health,2026-04-14,2026-07-24,1,Grimes,Mass Layoff,2026-12-16
 IA,UnityPoint Health,2026-04-14,2026-07-24,3,Des Moines,Mass Layoff,2026-12-16
 IA,UnityPoint Health,2026-04-14,2026-07-24,97,Hiawatha,Mass Layoff,2026-12-16
 IA,UnityPoint Health,2026-04-14,2026-07-24,1,Sioux City,Mass Layoff,2026-12-16
@@ -1048,6 +1055,7 @@ IA,UnityPoint Health,2026-04-14,2026-07-24,76,Des Moines,Mass Layoff,2026-12-16
 IA,UnityPoint Health,2026-04-14,2026-07-24,1,Cedar Rapids,Mass Layoff,2026-12-16
 IA,UnityPoint Health,2026-04-14,2026-07-24,1,Fort Dodge,Mass Layoff,2026-12-16
 IA,UnityPoint Health,2026-04-14,2026-07-24,1,Marshalltown,Mass Layoff,2026-12-16
+IA,UnityPoint Health,2026-04-14,2026-07-24,1,Grimes,Mass Layoff,2026-12-16
 IA,Wells Fargo,2026-04-14,2026-06-13,25,West Des Moines,Amendment- Additional Employees,2026-12-16
 IN,RESRG Automotive,2026-04-14,,266,Evansville,CL,2026-12-16
 MD,*RESCINDED*Hendall Inc.,2026-04-14,2026-06-10,50,"1803 Research Blvd, Suite 300 Rockville, MD 20850","Mass Layoff - No RecallNote: Temporary, ",2026-12-16
@@ -1132,6 +1140,7 @@ OR,Sunstone Way,2026-03-27,2026-06-30,175,Portland,Permanent closure,2026-12-16
 UT,"ProFrac Services, LLC",2026-03-27,,157,Vernal,,2026-12-16
 WA,Starbucks,2026-03-27,2026-03-29,69,Seattle,Closure,2026-12-16
 AZ,"Sinomax East, Inc.",2026-03-26,,89,Houston,WARN,2026-12-16
+AZ,"Sinomax East, Inc.",2026-03-26,,,Houston,WARN,2026-12-21
 MD,"Maryland and Virginia Milk Producers Cooperative Association, Inc. d/b/a Maola",2026-03-26,,72,"8321 Leishear Road Laurel, Maryland 20723",Plant Closure,2026-12-16
 OR,Horizon Air - Rogue Valley Internationa,2026-03-26,2026-05-31,78,Medford,Large Layoff - 10 or more workers,2026-12-16
 RI,"Allied Group, LLC",2026-03-26,,154,"Cumberland, RI",Closure,2026-12-16
@@ -1216,13 +1225,13 @@ AZ,C2 Technologies,2026-03-05,,1,Mc Lean,WARN,2026-12-16
 KY,Battelle Memorial Institute E3,2026-03-05,2026-05-06,,,Closure,2026-12-16
 NJ,Saks & Company,2026-03-05,2026-05-04,69,Statewide,,2026-12-16
 NY,"HNI Workplace Furnishings, LLC.",2026-03-05,2026-08-16,123,"One Gunlocke Drive  Wayland, NY, 14572",Closure,2026-12-16
+NY,Morgan Stanley,2026-03-05,2026-05-27,7,"55 East 52nd Street  New York, NY, 10055",Layoff,2026-12-16
+NY,Morgan Stanley,2026-03-05,2026-05-27,1,"100 Park Ave  New York, NY, 10017",Layoff,2026-12-16
+NY,Morgan Stanley,2026-03-05,2026-05-27,2,"399 Park Ave  New York, NY, 10022",Layoff,2026-12-16
+NY,Morgan Stanley,2026-03-05,2026-05-27,82,"750 Seventh Ave  New York, NY, 10019",Layoff,2026-12-16
 NY,Morgan Stanley,2026-03-05,2026-05-27,1,"One Penn Plaza  New York, NY, 10119",Layoff,2026-12-16
 NY,Morgan Stanley,2026-03-05,2026-05-27,61,"1633 Broadway  New York, NY, 10019",Layoff,2026-12-16
 NY,Morgan Stanley,2026-03-05,2026-05-27,120,"1585 Broadway  New York, NY, 10036",Layoff,2026-12-16
-NY,Morgan Stanley,2026-03-05,2026-05-27,82,"750 Seventh Ave  New York, NY, 10019",Layoff,2026-12-16
-NY,Morgan Stanley,2026-03-05,2026-05-27,2,"399 Park Ave  New York, NY, 10022",Layoff,2026-12-16
-NY,Morgan Stanley,2026-03-05,2026-05-27,1,"100 Park Ave  New York, NY, 10017",Layoff,2026-12-16
-NY,Morgan Stanley,2026-03-05,2026-05-27,7,"55 East 52nd Street  New York, NY, 10055",Layoff,2026-12-16
 PA,Pittsburgh Post-Gazette,2026-03-05,2026-05-04,171,"300 Corliss Street, Pittsburgh, PA  15220",Closing,2026-12-16
 SC,Saddle Creek Logistics Services,2026-03-05,,130,Spartanburg,,2026-12-16
 TN,All Heart Pediatric Cardiology,2026-03-05,2026-03-06,1,,,2026-12-16
@@ -1258,18 +1267,18 @@ SC,DLH Solutions,2026-02-28,,194,Charleston,,2026-12-16
 SC,"WeDriveU, Inc.",2026-02-28,,194,Charleston,,2026-12-16
 SC,"eREV Supply Chain, LLC",2026-02-28,,133,Charleston,,2026-12-16
 AL,Saddle Creek Logistics Services,2026-02-27,2026-04-30,151,Bessemer,Layoff,2026-12-16
-IA,CNH Industrial America LLC,2026-02-27,2026-12-31,5,Burlington,Amendment - Change in Number,2026-12-16
-IA,CNH Industrial America LLC,2026-02-27,2026-09-25,13,Burlington,Amendment - Change in Number,2026-12-16
-IA,CNH Industrial America LLC,2026-02-27,2026-06-26,15,Burlington,Amendment - Change in Number,2026-12-16
-IA,CNH Industrial America LLC,2026-02-27,2026-05-29,7,Burlington,Amendment - Change in Number,2026-12-16
-IA,CNH Industrial America LLC,2026-02-27,2026-05-22,1,Burlington,Amendment - Change in Number,2026-12-16
-IA,CNH Industrial America LLC,2026-02-27,2026-05-01,27,Burlington,Amendment - Change in Number,2026-12-16
-IA,CNH Industrial America LLC,2026-02-27,2026-04-30,18,Burlington,Amendment - Change in Number,2026-12-16
-IA,CNH Industrial America LLC,2026-02-27,2026-04-24,4,Burlington,Amendment - Change in Number,2026-12-16
 IA,CNH Industrial America LLC,2026-02-27,2026-04-13,14,Burlington,Amendment - Change in Number,2026-12-16
 IA,CNH Industrial America LLC,2026-02-27,2026-04-09,6,Burlington,Amendment - Change in Number,2026-12-16
 IA,CNH Industrial America LLC,2026-02-27,2026-04-08,16,Burlington,Amendment - Change in Number,2026-12-16
 IA,CNH Industrial America LLC,2026-02-27,2026-04-02,47,Burlington,Amendment - Change in Number,2026-12-16
+IA,CNH Industrial America LLC,2026-02-27,2026-04-24,4,Burlington,Amendment - Change in Number,2026-12-16
+IA,CNH Industrial America LLC,2026-02-27,2026-04-30,18,Burlington,Amendment - Change in Number,2026-12-16
+IA,CNH Industrial America LLC,2026-02-27,2026-05-01,27,Burlington,Amendment - Change in Number,2026-12-16
+IA,CNH Industrial America LLC,2026-02-27,2026-05-22,1,Burlington,Amendment - Change in Number,2026-12-16
+IA,CNH Industrial America LLC,2026-02-27,2026-12-31,5,Burlington,Amendment - Change in Number,2026-12-16
+IA,CNH Industrial America LLC,2026-02-27,2026-09-25,13,Burlington,Amendment - Change in Number,2026-12-16
+IA,CNH Industrial America LLC,2026-02-27,2026-06-26,15,Burlington,Amendment - Change in Number,2026-12-16
+IA,CNH Industrial America LLC,2026-02-27,2026-05-29,7,Burlington,Amendment - Change in Number,2026-12-16
 IN,"First Brands Group, LLC",2026-02-27,,38,Logansport,CL,2026-12-16
 IN,"First Brands Group, LLC",2026-02-27,,345,Jasper,CL,2026-12-16
 KS,"First Brands Group, LLC (Horizon Global)",2026-02-27,,64,Edgerton,WARN,2026-12-16
@@ -1284,11 +1293,11 @@ AZ,"Block, Inc.",2026-02-26,,83,Oakland,WARN,2026-12-16
 CO,Batelle,2026-02-26,2026-04-27,11,,,2026-12-16
 CO,Block,2026-02-26,2026-04-28,61,,,2026-12-16
 IL,"TRELLEBORG SEALING SOLUTIONS US, INC.",2026-02-26,,65,Streamwood,State,2026-12-16
-NY,S.S. Delivery Systems LLC,2026-02-26,2026-03-31,45,"1200 Lexington Avenue  Rochester, NY, 14615",Closure,2026-12-16
 NY,S.S. Delivery Systems LLC,2026-02-26,2026-03-31,4,"103 Canal Landing Blvd. Suite 11 Rochester, NY, 14626",Closure,2026-12-16
-NY,"SDH Education West, LLC d/b/a Sodexo - Binghamton University",2026-02-26,2026-05-31,3,"40-48 Corliss Ave  Johnson City, NY, 13790",Closure,2026-12-16
+NY,S.S. Delivery Systems LLC,2026-02-26,2026-03-31,45,"1200 Lexington Avenue  Rochester, NY, 14615",Closure,2026-12-16
 NY,"SDH Education West, LLC d/b/a Sodexo - Binghamton University",2026-02-26,2026-05-31,144,"4400 Vestal Pkwy East UU116  Binghamton, NY, 13902",Closure,2026-12-16
 NY,"SDH Education West, LLC d/b/a Sodexo - Binghamton University",2026-02-26,2026-05-31,542,"6000 Vestal Pkwy East  Binghamton, NY, 13901",Closure,2026-12-16
+NY,"SDH Education West, LLC d/b/a Sodexo - Binghamton University",2026-02-26,2026-05-31,3,"40-48 Corliss Ave  Johnson City, NY, 13790",Closure,2026-12-16
 TN,Pace Industries,2026-02-26,2026-04-26,59,,,2026-12-16
 NJ,Blue Cross Blue Shield of NJ,2026-02-25,2026-04-26,242,Newark,,2026-12-16
 KY,"FRAM First Brands Group, LLC",2026-02-24,2026-04-30,,,Closure,2026-12-16
@@ -1349,6 +1358,7 @@ UT,Sheraton,2026-02-15,,100,Salt Lake City,,2026-12-16
 CT,"Main Street Sports Group, LLC",2026-02-13,2026-04-14,44,Southport,,2026-12-16
 IL,"Panera, LLC",2026-02-13,,119,Elk Grove Village,State,2026-12-16
 KS,Lowe's,2026-02-13,,3,Charlotte,WARN,2026-12-16
+KS,Lowe's,2026-02-13,,,Charlotte,WARN,2026-12-21
 NY,"Glossier, Inc.",2026-02-13,2026-02-13,41,"233 Spring Street Floor 10E New York, NY, 10013",Layoff,2026-12-16
 NY,"Main Street Sports Group, LLC",2026-02-13,2026-05-14,66,"1350 Broadway Suite 720 New York, NY, 10018",Closure,2026-12-16
 OH,Main Street Sports Group Cleveland,2026-02-13,2026-04-14,27,Cleveland/Cuyahoga,Closure,2026-12-16
@@ -1456,9 +1466,6 @@ OR,"Lincare-Brookings, OR",2026-01-29,2026-04-05,3,Brookings,Permanent closure,2
 OR,"Three Pirates, LLC dba Point Blank Dist",2026-01-29,2026-03-31,112,Portland,Permanent closure,2026-12-16
 PA,Miller's Ale House,2026-01-29,2026-03-30,49,"9495 East Roosevelt Boulevard, Philadelphia, PA 19114",Closing,2026-12-16
 ID,"Hearthside Food Solutions, LLC dba Maker's Pride",2026-01-28,2026-02-26,51,Boise,,2026-12-16
-IL,Amazonfresh LLC,2026-01-28,,132,Naperville,State,2026-12-16
-IL,Amazonfresh LLC,2026-01-28,,132,Arlington Heights,State,2026-12-16
-IL,Amazonfresh LLC,2026-01-28,,170,Tinley Park,State,2026-12-16
 IL,Amazonfresh LLC,2026-01-28,,118,Naperville,State,2026-12-16
 IL,Amazonfresh LLC,2026-01-28,,155,North Riverside,State,2026-12-16
 IL,Amazonfresh LLC,2026-01-28,,173,Norridge,State,2026-12-16
@@ -1466,6 +1473,9 @@ IL,Amazonfresh LLC,2026-01-28,,132,Bloomingdale,State,2026-12-16
 IL,Amazonfresh LLC,2026-01-28,,220,Oak Lawn,State,2026-12-16
 IL,Amazonfresh LLC,2026-01-28,,179,Morton Grove,State,2026-12-16
 IL,Amazonfresh LLC,2026-01-28,,134,Schaumburg,State,2026-12-16
+IL,Amazonfresh LLC,2026-01-28,,170,Tinley Park,State,2026-12-16
+IL,Amazonfresh LLC,2026-01-28,,132,Arlington Heights,State,2026-12-16
+IL,Amazonfresh LLC,2026-01-28,,132,Naperville,State,2026-12-16
 MD,Amazon - MAF1 facility,2026-01-28,2026-04-28,129,"5463 Wisconsin Ave. Chevy Chase, MD 20815",Plant Closure,2026-12-16
 MD,Amazon - MAG5 facility,2026-01-28,2026-04-28,118,"8525 Chevy Chase Lake Terrace Chevy Chase, MD 20815",Plant Closure,2026-12-16
 MD,Amazon - MAH5 facility,2026-01-28,2026-04-28,155,"15790 Shady Grove Road Gaithersburg, MD 20877",Plant Closure,2026-12-16
@@ -1478,8 +1488,8 @@ VA,PMI-U.S. Corporate Services (Phillip Morris),2026-01-28,2026-04-17,135,Richmo
 WA,Amazon,2026-01-28,2026-04-28,401,Various locations in Washington,Closure,2026-12-16
 WA,CHS Northwest,2026-01-28,2026-04-01,11,Lynden,Layoff,2026-12-16
 WA,"Expedia, Inc.",2026-01-28,2026-04-01,162,Seattle,Layoff,2026-12-16
-AZ,Benchmark,2026-01-27,,65,Phoenix,WARN,2026-12-16
 AZ,Benchmark,2026-01-27,,,Phoenix,WARN,2026-12-16
+AZ,Benchmark,2026-01-27,,65,Phoenix,WARN,2026-12-16
 IA,American Contract Systems,2026-01-27,2026-03-31,47,Grimes,Closing,2026-12-16
 IL,"Alton Steel, Inc.",2026-01-27,,253,Alton,State,2026-12-16
 ME,Gathr Outdoors dba Pride Manufacturing Co LLC,2026-01-27,,6,Guilford,WARN,2026-12-16
@@ -1553,8 +1563,8 @@ NY,TL Cannon Management Corp. - Applebee's (Capital),2026-01-12,2026-04-12,15,"2
 OH,"Sumaria Systems, LLC",2026-01-12,2026-01-31,57,Dayton/Greene,Layoff,2026-12-16
 OH,"Tessera Therapeutics, Inc",2026-01-12,2026-03-08,1,Unknown/Unknown,Layoff,2026-12-16
 OH,Turf Care Supply Corp.,2026-01-12,2026-02-28,46,Martins Ferry/Belmont,Closure,2026-12-16
-AZ,SMBC Group - JeniusBank,2026-01-08,,,Scottsdale,WARN,2026-12-16
 AZ,SMBC Group - JeniusBank,2026-01-08,,33,Scottsdale,WARN,2026-12-16
+AZ,SMBC Group - JeniusBank,2026-01-08,,,Scottsdale,WARN,2026-12-16
 CT,JeniusBank,2026-01-08,2026-03-10,161,Remote,,2026-12-16
 OH,FTI Buyer LLC BIDFTA online actions,2026-01-08,2026-03-06,104,Cincinnatti/Hamilton,Closure,2026-12-16
 OH,JeniusBank SMBC Manubank,2026-01-08,2026-03-10,2,Unknown/Unknown,Closure,2026-12-16
@@ -1563,10 +1573,10 @@ PA,"PrimeFlight Aviation Services, Inc.",2026-01-08,2026-03-09,68,"8500 Essingto
 UT,SMBC Manubank,2026-01-08,,1,Sandy,,2026-12-16
 VA,SMBC Manubank,2026-01-08,2026-03-10,6,Various VA,Closure,2026-12-16
 WA,SMBC Manubank,2026-01-08,2026-03-10,5,Various locations in Washington,Layoff,2026-12-16
-AZ,Avelo Airlines,2026-01-07,,,Mesa,WARN,2026-12-16
 AZ,Avelo Airlines,2026-01-07,,97,Mesa,WARN,2026-12-16
-AZ,GNC Distribution Center,2026-01-07,,,Phoenix,WARN,2026-12-16
+AZ,Avelo Airlines,2026-01-07,,,Mesa,WARN,2026-12-16
 AZ,GNC Distribution Center,2026-01-07,,66,Phoenix,WARN,2026-12-16
+AZ,GNC Distribution Center,2026-01-07,,,Phoenix,WARN,2026-12-16
 CT,"Tessera Therapeutics, Inc",2026-01-07,2026-03-08,1,Remote,,2026-12-16
 OH,Taikisha USA,2026-01-07,2026-03-07,81,Columbus/Franklin,Closure,2026-12-16
 CO,Alan Ritchey,2026-01-06,2026-02-28,729,,,2026-12-16
@@ -1604,10 +1614,10 @@ NJ,Wonder Group,2025-12-21,2026-02-19,121,Englewood,,2026-12-16
 NJ,Barclays Services Corporation,2025-12-20,2026-02-18,80,Whippany,,2026-12-16
 IL,"Microplastics, Inc.",2025-12-19,,86,Saint Charles,State,2026-12-16
 MD,"Thrift Stores of Washington, D. C. (under Value Village Thrift Stores, Inc.)",2025-12-19,2026-02-21,41,"9880 Washington Blvd Laurel, MD 20723",Plant ClosureUpdate: There are 5 Marylan,2026-12-16
-MD,"Value Village Thrift Stores, Inc.",2025-12-19,2026-02-21,25,"2100 Crain Highway Waldorf, MD 20601",Plant ClosureUpdate: There are 5 Marylan,2026-12-16
-MD,"Value Village Thrift Stores, Inc.",2025-12-19,2026-02-21,42,"1955 Pulaski Highway Edgewood, MD 21040",Plant ClosureUpdate: There are 5 Marylan,2026-12-16
-MD,"Value Village Thrift Stores, Inc.",2025-12-19,2026-02-21,9,"3702 Bank Street Baltimore, MD 21224",Plant ClosureUpdate: There are 5 Marylan,2026-12-16
 MD,"Value Village Thrift Stores, Inc.",2025-12-19,2026-02-21,30,"3424 Eastern Avenue Baltimore, MD 21224",Plant ClosureUpdate: There are 5 Marylan,2026-12-16
+MD,"Value Village Thrift Stores, Inc.",2025-12-19,2026-02-21,9,"3702 Bank Street Baltimore, MD 21224",Plant ClosureUpdate: There are 5 Marylan,2026-12-16
+MD,"Value Village Thrift Stores, Inc.",2025-12-19,2026-02-21,42,"1955 Pulaski Highway Edgewood, MD 21040",Plant ClosureUpdate: There are 5 Marylan,2026-12-16
+MD,"Value Village Thrift Stores, Inc.",2025-12-19,2026-02-21,25,"2100 Crain Highway Waldorf, MD 20601",Plant ClosureUpdate: There are 5 Marylan,2026-12-16
 TN,Archer Daniels Midland Company,2025-12-19,2026-01-30,95,,,2026-12-16
 KY,Battelle Memorial Institute E3,2025-12-17,2026-02-18,,,Closure,2026-12-16
 MD,The Charleston Senior Community,2025-12-17,2026-02-14,74,"45 St. Patrick’s Drive Waldorf, MD 20603",Plant Closure,2026-12-16
@@ -1627,8 +1637,8 @@ NJ,Acme,2025-12-09,2026-02-07,71,Sussex,,2026-12-16
 OR,Wells Fargo and Company - 5th Ave. Port,2025-12-09,2026-02-06,3,Portland,Reduction,2026-12-16
 VA,Richmond Print Group,2025-12-09,2026-02-08,76,Richmond VA,Layoff,2026-12-16
 PA,"Taste, Inc.",2025-12-07,2026-02-05,10,"8500 Essington Avenue, Philadelphia, PA  19153 (Philadelphia",Closure,2026-12-16
-AZ,"Franklin Foods, Inc.",2025-12-05,,,Casa Grande,WARN,2026-12-16
 AZ,"Franklin Foods, Inc.",2025-12-05,,83,Casa Grande,WARN,2026-12-16
+AZ,"Franklin Foods, Inc.",2025-12-05,,,Casa Grande,WARN,2026-12-16
 UT,De La Rue Authentication Solutions inc.,2025-12-05,,50,Utah,,2026-12-16
 CO,Amentum (Update),2025-12-04,2026-01-26,,,,2026-12-16
 IL,S&S Activewear,2025-12-04,,195,Bolingbrook,State,2026-12-16
@@ -1768,8 +1778,8 @@ AL,Renfro Brands,2025-10-28,2025-12-27,455,Fort Payne,Closure,2026-12-16
 AZ,Buena Vista Recovery,2025-10-28,,202,Scottsdale,WARN,2026-12-16
 OR,Wells Fargo and Company - 5th Ave. Port,2025-10-28,2025-12-26,34,Portland,Large Layoff - 10 or more workers,2026-12-16
 OR,Wells Fargo and Company - Hawthorne Ave,2025-10-28,2025-12-26,147,Salem,Large Layoff - 10 or more workers,2026-12-16
-OR,Wells Fargo and Company - Walker Rd. Hi,2025-10-28,2025-12-26,263,Hillsboro,Permanent closure,2026-12-16
 OR,Wells Fargo and Company - Walker Rd. Hi,2025-10-28,2026-03-20,2,Hillsboro,Reduction,2026-12-16
+OR,Wells Fargo and Company - Walker Rd. Hi,2025-10-28,2025-12-26,263,Hillsboro,Permanent closure,2026-12-16
 WA,Amazon,2025-10-28,2026-01-26,2303,Various locations in Washington,Layoff,2026-12-16
 WA,PacificSource,2025-10-28,2025-12-31,4,Tacoma,Layoff,2026-12-16
 WA,PeaceHealth,2025-10-28,2025-12-27,241,Various locations in Washington,Layoff,2026-12-16
@@ -1777,8 +1787,8 @@ MT,George's Distributing,2025-10-27,2025-12-03,112,Lewis & Clark,,2026-12-16
 PA,Allen Distribution,2025-10-27,2025-12-26,70,"7058 Snowdrift Road, Allentown, PA  18106",Closing,2026-12-16
 TN,HD Supply,2025-10-27,2026-01-09,108,,,2026-12-16
 UT,Owens Corning,2025-10-27,,67,Nephi,,2026-12-16
-AL,East Coast Migrant Head Start,2025-10-24,2025-11-01,10,Steele,Layoff,2026-12-16
 AL,East Coast Migrant Head Start,2025-10-24,2025-11-01,10,Semmes,Layoff,2026-12-16
+AL,East Coast Migrant Head Start,2025-10-24,2025-11-01,10,Steele,Layoff,2026-12-16
 AL,East Coast Migrant Head Start Project,2025-10-24,2025-11-01,10,Loxley,Layoff,2026-12-16
 ID,PacificSource,2025-10-24,2025-12-31,42,Boise,,2026-12-16
 OR,Pacific Source,2025-10-24,2025-12-31,153,Springfield,Large Layoff - 10 or more workers,2026-12-16
@@ -1880,6 +1890,7 @@ WA,"Agrimacs, Inc.",2025-09-29,2025-11-14,1368,Chelan,Layoff,2026-12-16
 WA,Walmart,2025-09-29,2025-10-31,253,Federal Way,Closure,2026-12-16
 IL,Carolina Therapeutic Services,2025-09-26,,57,Chicago,State,2026-12-16
 KS,United BioSource LLC (UBC),2025-09-26,,123,Overland Park,WARN,2026-12-16
+KS,United BioSource LLC (UBC),2025-09-26,,,Overland Park,WARN,2026-12-21
 MT,Missoula County/Partnership Health,2025-09-26,2025-12-31,300,Missoula,,2026-12-16
 OK,Fellers,2025-09-26,,,,Other,2026-12-16
 WA,Kershaw Farm Labor Management,2025-09-26,2025-11-25,539,Yakima,Layoff,2026-12-16
@@ -2078,8 +2089,8 @@ CO,Nordstrom,2025-07-29,2025-10-18,43,,,2026-12-16
 KS,"SPO Management, LLC",2025-07-29,,72,Manhattan,WARN,2026-12-16
 KS,Unrivaled Teamwear,2025-07-29,,72,Manhattan,WARN,2026-12-16
 OR,Portland - Production Facility,2025-07-29,2025-08-05,90,Portland,Large Layoff - 10 or more workers,2026-12-16
-VT,University of Vermont Health Network,2025-07-29,,60,Burlington,WARN,2026-12-16
 VT,University of Vermont Health Network,2025-07-29,,,Burlington,WARN,2026-12-16
+VT,University of Vermont Health Network,2025-07-29,,60,Burlington,WARN,2026-12-16
 WA,Fred Meyer,2025-07-29,2025-09-27,226,Tacoma,Closure,2026-12-16
 MD,Metro Commercial Laundry,2025-07-28,2025-09-22,169,"601 South Longwood Street, Baltimore, MD 21223",Plant Closure Update: Company relocating,2026-12-16
 MT,UFP Edge,2025-07-28,2025-09-27,104,Missoula,,2026-12-16
@@ -2239,8 +2250,8 @@ AZ,iQor Holdings US LLC,2025-05-30,,148,Tempe,WARN,2026-12-16
 SD,Cimpl's LLC,2025-05-30,,36,Yankton,,2026-12-16
 TN,"Bridgestone Americas Tire Operations, LLC",2025-05-30,,658,,,2026-12-16
 WA,LifeSkills Connection Inc.,2025-05-30,2025-06-30,119,Sedro Woolley,Closure,2026-12-16
-AZ,Nordstrom Credit Bank,2025-05-29,,9,Englewood,WARN,2026-12-16
 AZ,Nordstrom Credit Bank,2025-05-29,,,Englewood,WARN,2026-12-16
+AZ,Nordstrom Credit Bank,2025-05-29,,9,Englewood,WARN,2026-12-16
 OR,Powin LLC,2025-05-29,2025-07-28,96,Tualatin,Large Layoff - 10 or more workers,2026-12-16
 OR,Remote Workers,2025-05-29,2025-07-28,149,,Large Layoff - 10 or more workers,2026-12-16
 TN,"GMRI, Inc. dba Bahama Breeze",2025-05-29,2025-05-15,97,,,2026-12-16
@@ -2251,8 +2262,8 @@ OR,"ESS Tech, Inc.",2025-05-27,2025-05-30,195,Wilsonville,Permanent closure,2026
 WA,Emerald Transport Inc.,2025-05-27,2025-05-27,1,Quincy,Layoff,2026-12-16
 IL,"Demar Direct, Inc.",2025-05-23,,86,Lombard,State,2026-12-16
 AZ,Meyer Burger Americas,2025-05-22,,,Goodyear,WARN,2026-12-16
-AZ,US Cellular Corporation,2025-05-22,,,Chicago,WARN,2026-12-16
 AZ,US Cellular Corporation,2025-05-22,,205,Chicago,WARN,2026-12-16
+AZ,US Cellular Corporation,2025-05-22,,,Chicago,WARN,2026-12-16
 WA,Enterprise for Progress in the Community (EPIC),2025-05-22,2025-06-30,198,Yakima,Layoff,2026-12-16
 WA,Incyte Diagnostics,2025-05-22,2025-08-04,310,Spokane Valley,Layoff,2026-12-16
 KS,DEMDACO,2025-05-21,,52,Leawood,WARN,2026-12-16
@@ -2264,6 +2275,7 @@ PA,SpiriTrust Lutheran,2025-05-19,2025-07-18,,"2700 Luther Drive, Chambersburg,
 AZ,Florence Immigrant & Refugee Rights Project,2025-05-16,,47,Phoenix,WARN,2026-12-16
 AZ,Florence Immigrant & Refugee Rights Project,2025-05-16,,,Phoenix,WARN,2026-12-16
 KS,"Veyer, LLC",2025-05-16,,77,Edwardsville,WARN,2026-12-16
+KS,"Veyer, LLC",2025-05-16,,,Edwardsville,WARN,2026-12-21
 MD,"Transaxle, LLC",2025-05-16,2025-07-15,10,"178 Alco Place Baltimore, MD 21227",Plant Closure,2026-12-16
 ME,Trans Axle,2025-05-16,,18,Westbrook,WARN,2026-12-16
 VA,TransAxle LLC,2025-05-16,2025-07-15,10,Richmond and Springfield VA,Layoff,2026-12-16
@@ -2292,8 +2304,8 @@ WA,The Bartell Drug Company (Rite Aid),2025-05-07,2025-06-04,131,Des Moines,Clos
 AZ,"Crisis Preparation & Recovery, Inc.",2025-05-06,,,Phoenix,WARN,2026-12-16
 AZ,"Crisis Preparation & Recovery, Inc.",2025-05-06,,73,Phoenix,WARN,2026-12-16
 PA,Suburban Community Hospital,2025-05-06,2025-07-05,109,"2701 Dekalb Pike East, Norristown, PA  19401",Layoff,2026-12-16
-AZ,"Tilson Technology Management, Inc.",2025-05-05,,,Chandler,WARN,2026-12-16
 AZ,"Tilson Technology Management, Inc.",2025-05-05,,117,Chandler,WARN,2026-12-16
+AZ,"Tilson Technology Management, Inc.",2025-05-05,,,Chandler,WARN,2026-12-16
 IL,"First Student, Inc.",2025-05-05,,28,Tolono,State,2026-12-16
 WA,Starbucks,2025-05-05,2025-07-04,8,Seattle,Layoff,2026-12-16
 AL,Berry Global Inc,2025-05-02,2025-07-01,112,Lanett,Closure,2026-12-16
@@ -2316,6 +2328,7 @@ PA,"Krise Transportation, Inc.",2025-05-01,2025-06-30,70,"35 School Bus Lane, Le
 PA,"Law Practice of Lavin, Cedrone, Graver, Boyd & Disipio",2025-05-01,2025-06-30,49,"190 North Independence Mall West, Suite 500, Philadelphia, ",Closing,2026-12-16
 WA,SDS Lumber LLC,2025-05-01,2025-06-02,81,Bingen,Closure,2026-12-16
 KS,Federal Express Corporation (FedEx),2025-04-30,,72,Wichita,WARN,2026-12-16
+KS,Federal Express Corporation (FedEx),2025-04-30,,,Wichita,WARN,2026-12-21
 MD,Leidos,2025-04-30,2025-06-30,19,"9737 Washingtonian Boulevard Gaithersburg, MD 20878",Mass Layoff - No Recall,2026-12-16
 OR,Store 0505 - Portland,2025-04-30,2025-07-01,87,Portland,Permanent closure,2026-12-16
 SC,Limestone University,2025-04-30,,478,Cherokee,,2026-12-16
@@ -2412,7 +2425,6 @@ DE,"Harrington Logistics, LLC",2025-03-31,,,Harrington,WARN,2026-12-16
 MD,Department of Health and Human Services (HHS),2025-03-31,2025-05-30,650,"Silver Spring, MD",Mass Layoff - No Recall,2026-12-16
 MD,Department of Health and Human Services (HHS),2025-03-31,2025-05-30,925,"Rockville, MD",Mass Layoff - No Recall,2026-12-16
 MD,Department of Health and Human Services (HHS),2025-03-31,2025-05-30,70,"Bowie, MD",Mass Layoff - No Recall,2026-12-16
-MD,Department of Health and Human Services (HHS),2025-03-31,2025-05-30,60,Upper Marlboro,Mass Layoff - No Recall,2026-12-16
 MD,Department of Health and Human Services (HHS),2025-03-31,2025-05-30,90,"Frederick, MD",Mass Layoff - No Recall,2026-12-16
 MD,Department of Health and Human Services (HHS),2025-03-31,2025-05-30,90,"Baltimore, MD",Mass Layoff - No Recall,2026-12-16
 MD,Department of Health and Human Services (HHS),2025-03-31,2025-05-30,140,"Woodlawn, MD",Mass Layoff - No Recall,2026-12-16
@@ -2420,6 +2432,7 @@ MD,Department of Health and Human Services (HHS),2025-03-31,2025-05-30,85,"Laure
 MD,Department of Health and Human Services (HHS),2025-03-31,2025-05-30,50,"Germantown, MD",Mass Layoff - No Recall,2026-12-16
 MD,Department of Health and Human Services (HHS),2025-03-31,2025-05-30,70,"Gaithersburg, MD",Mass Layoff - No Recall,2026-12-16
 MD,Department of Health and Human Services (HHS),2025-03-31,2025-05-30,525,"Bethesda, MD",Mass Layoff - No Recall,2026-12-16
+MD,Department of Health and Human Services (HHS),2025-03-31,2025-05-30,60,Upper Marlboro,Mass Layoff - No Recall,2026-12-16
 TN,FedEx,2025-03-31,2025-05-09,217,,,2026-12-16
 TN,SHG Inc,2025-03-31,2025-05-05,100,,,2026-12-16
 TN,SSC Services,2025-03-31,2025-05-31,296,,,2026-12-16
@@ -2458,6 +2471,7 @@ WA,"American Medical Response Ambulance Service, Inc.",2025-03-24,2025-05-31,35,
 WA,Columbia River Mental Health Services,2025-03-24,2024-11-04,112,Vancouver,Layoff,2026-12-16
 KS,ORBIS Corporation,2025-03-21,,79,Osage City,WARN,2026-12-16
 KS,"Panera, LLC",2025-03-21,,59,Lenexa,WARN,2026-12-16
+KS,"Panera, LLC",2025-03-21,,,Lenexa,WARN,2026-12-21
 IL,"Quiet Logistics, Inc.",2025-03-20,,76,Chicago,State,2026-12-16
 PA,"Torrid, LLC",2025-03-20,2025-05-19,8,"1001 Market Street, Space 2030, Philadelphia, PA  19107",Layoff,2026-12-16
 RI,UNFI,2025-03-20,2025-05-23,20,Lincoln,Closure,2026-12-16
@@ -2509,12 +2523,12 @@ AZ,Microchip,2025-03-03,,,Tempe,WARN,2026-12-16
 AZ,Microchip,2025-03-03,,330,Tempe,WARN,2026-12-16
 SC,"McKesson Medical-Surgical, Inc.",2025-03-03,,179,York,,2026-12-16
 PA,Custom Glass Solutions,2025-03-01,2025-04-30,105,"2175 Kumry Road, Trumbauersville, PA  18970",Closing,2026-12-16
-AZ,LUKE Holding Inc.,2025-02-28,,,Yuma,WARN,2026-12-16
-AZ,LUKE Holding Inc.,2025-02-28,,,Tucson,WARN,2026-12-16
-AZ,LUKE Holding Inc.,2025-02-28,,,Nogales,WARN,2026-12-16
 AZ,LUKE Holding Inc.,2025-02-28,,34,Tucson,WARN,2026-12-16
 AZ,LUKE Holding Inc.,2025-02-28,,19,Nogales,WARN,2026-12-16
 AZ,LUKE Holding Inc.,2025-02-28,,54,Yuma,WARN,2026-12-16
+AZ,LUKE Holding Inc.,2025-02-28,,,Nogales,WARN,2026-12-16
+AZ,LUKE Holding Inc.,2025-02-28,,,Tucson,WARN,2026-12-16
+AZ,LUKE Holding Inc.,2025-02-28,,,Yuma,WARN,2026-12-16
 AZ,"Veyer, LLC",2025-02-28,,,Phoenix,WARN,2026-12-16
 AZ,"Veyer, LLC",2025-02-28,,60,Phoenix,WARN,2026-12-16
 IL,"Digby's Detective and Security Agency, Inc.",2025-02-28,,40,Chicago,State,2026-12-16
@@ -2551,8 +2565,8 @@ NJ,Whitsons Food Service,2025-02-17,2025-04-18,66,Edison,,2026-12-16
 NJ,Prudential,2025-02-15,2025-04-16,238,Newark,,2026-12-16
 PA,Mulherin's Pizzeria,2025-02-15,2025-04-16,39,"1175 Ludlow Street, Philadelphia, PA  19102",Closing,2026-12-16
 DC,"Freedom House, Inc",2025-02-14,2025-04-15,76,,1,2026-12-16
-MD,Atlantic Union Bankshares Corporation (Atlantic Union),2025-02-14,2025-04-15,28,"17735 Georgia Avenue Olney, MD 20832 (Administrative Center)",Mass Layoff - No Recall,2026-12-16
 MD,Atlantic Union Bankshares Corporation (Atlantic Union),2025-02-14,2025-04-15,21,"17801 Georgia Avenue Olney, MD 20832 (WHD Building)",Mass Layoff - No Recall,2026-12-16
+MD,Atlantic Union Bankshares Corporation (Atlantic Union),2025-02-14,2025-04-15,28,"17735 Georgia Avenue Olney, MD 20832 (Administrative Center)",Mass Layoff - No Recall,2026-12-16
 PA,"GXO Logistics Supply Chain, Inc.",2025-02-14,2025-04-15,91,"200 Capital Lane, Middletown, PA  17507",Closing,2026-12-16
 MD,EnCompass LLC,2025-02-13,2025-02-12,194,"1100 Wayne Avenue Suite 1200 Silver Spring, MD 20910",Mass Layoff - No Recall,2026-12-16
 PA,International Paper,2025-02-13,2025-04-14,107,"533 Forest Road, Hazelton, PA  18202",Closing,2026-12-16
@@ -2563,6 +2577,7 @@ MD,"Science Systems and Applications, Inc. (SSAI)",2025-02-11,2025-04-08,148,"10
 IL,Kindred Hospital - Lakeshore,2025-02-10,,74,Chicago,State,2026-12-16
 IL,Kindred Hospital - Sycamore,2025-02-10,,83,Sycamore,State,2026-12-16
 KS,"Jack Cooper Transport Company, LLC",2025-02-10,,102,Kansas City,WARN,2026-12-16
+KS,"Jack Cooper Transport Company, LLC",2025-02-10,,,Kansas City,WARN,2026-12-21
 MD,Denison Landscape Inc.,2025-02-10,2025-04-11,52,"8911 Oxon Hill Road Ft. Washington, MD 20744",Mass Layoff - No Recall,2026-12-16
 MD,Peraton’s Environmental Test & Integration Services III (ETIS III),2025-02-10,2025-03-31,123,"8800 Greenbelt Road Greenbelt, MD 20771",Mass Layoff - No Recall,2026-12-16
 IN,Jack Cooper Transport Company,2025-02-08,,251,Roanoke,CL,2026-12-16
@@ -2624,6 +2639,7 @@ MD,"Diamond Comic Distributors, Inc.",2025-01-21,2025-04-01,168,"10150 York Road
 TN,Perdue Farms,2025-01-21,2025-03-28,433,,,2026-12-16
 VA,D&A Consulting Service LLC dba GetInsured,2025-01-21,2025-02-19,35,Virginia VA,Permanent Reduction,2026-12-16
 KS,S&S Activewear,2025-01-20,,86,Edwardsville,WARN,2026-12-16
+KS,S&S Activewear,2025-01-20,,,Edwardsville,WARN,2026-12-21
 IL,Hard Rock International STP,2025-01-17,,55,Chicago,State,2026-12-16
 SC,The Boeing Company,2025-01-17,,220,Charleston,,2026-12-16
 CO,Battelle,2025-01-16,2025-03-17,232,,,2026-12-16
@@ -2656,23 +2672,25 @@ SC,Atrium Hospitality,2025-01-06,,120,Richland,,2026-12-16
 UT,Straight Smile,2025-01-06,,166,Lehi,,2026-12-16
 WA,"REC Silicon, Inc.",2025-01-06,2025-01-16,224,Moses Lake,Closure,2026-12-16
 SC,International Paper,2025-01-05,,675,Georgetown,,2026-12-16
-IL,"Sandra Holdings, LLC",2025-01-03,,33,North Riverside,State,2026-12-16
-IL,"Sandra Holdings, LLC",2025-01-03,,30,Aurora,State,2026-12-16
+IL,"Sandra Holdings, LLC",2025-01-03,,46,Orland Park,State,2026-12-16
+IL,"Sandra Holdings, LLC",2025-01-03,,36,Oakbrook,State,2026-12-16
+IL,"Sandra Holdings, LLC",2025-01-03,,48,Chicago Ridge,State,2026-12-16
 IL,"Sandra Holdings, LLC",2025-01-03,,32,Rosemont,State,2026-12-16
 IL,"Sandra Holdings, LLC",2025-01-03,,31,Chicago,State,2026-12-16
-IL,"Sandra Holdings, LLC",2025-01-03,,48,Chicago Ridge,State,2026-12-16
-IL,"Sandra Holdings, LLC",2025-01-03,,36,Oakbrook,State,2026-12-16
-IL,"Sandra Holdings, LLC",2025-01-03,,46,Orland Park,State,2026-12-16
+IL,"Sandra Holdings, LLC",2025-01-03,,33,North Riverside,State,2026-12-16
+IL,"Sandra Holdings, LLC",2025-01-03,,30,Aurora,State,2026-12-16
 MD,Lineage,2025-01-03,2025-03-08,37,"3946 Federalsburg Highway Federalsburg, MD 21632",Plant Closure,2026-12-16
 DC,"Golden Services, LLC",2025-01-01,2025-01-31,43,,2,2026-12-16
 SC,MAHLE Behr,2024-12-31,,466,Charleston,,2026-12-16
 UT,Xanterra,2024-12-31,,116,Hurricane,,2026-12-16
 AZ,"D&A Consulting Services, Inc. dba GetInsured",2024-12-30,,6,Mountain View,WARN,2026-12-16
+AZ,"D&A Consulting Services, Inc. dba GetInsured",2024-12-30,,,Mountain View,WARN,2026-12-21
 KS,D&A Consulting Service,2024-12-30,,,Mountain View,WARN,2026-12-16
+KS,D&A Consulting Service,2024-12-30,,1,Mountain View,WARN,2026-12-21
 MD,"Ryder Integrated Logistics, Inc. (Ryder)",2024-12-30,2025-02-28,87,"7621 Energy Parkway Curtis Bay, MD 21226",Mass Layoff - No Recall,2026-12-16
 NJ,Big Lots,2024-12-30,2025-02-28,385,"Somers Point, Edgewater Park, North Cape May, Toms River, Cl",,2026-12-16
-ME,Vimo dba GetInsured,2024-12-27,,,Augusta,WARN,2026-12-16
 ME,Vimo dba GetInsured,2024-12-27,,1,Augusta,WARN,2026-12-16
+ME,Vimo dba GetInsured,2024-12-27,,,Augusta,WARN,2026-12-16
 IL,Compass Group,2024-12-26,,26,Des Plaines,State,2026-12-16
 AL,Big Lots Distribution Center,2024-12-24,2025-01-06,491,Montgomery,Layoff,2026-12-16
 NJ,AT&T,2024-12-22,2025-02-20,51,Bedminster,,2026-12-16
@@ -2728,19 +2746,9 @@ IL,Southeast Service Corporation,2024-11-27,,25,Chicago,State,2026-12-16
 IL,"Alverno Clinical Laboratories, Inc.",2024-11-26,,413,Chicago,State,2026-12-16
 IL,Caterpillar - Montgomery,2024-11-26,,60,Montgomery,State,2026-12-16
 AZ,"Mountain Valley Express, LLC",2024-11-25,,20,Phoenix,WARN,2026-12-16
+AZ,"Mountain Valley Express, LLC",2024-11-25,,,Phoenix,WARN,2026-12-21
 IL,GardaWorld Federal Services,2024-11-25,,42,Chicago,State,2026-12-16
 RI,CVS,2024-11-25,2025-01-25,796,Woonsocket,Layoff,2026-12-16
 UT,U.S. Magnesium,2024-11-25,,186,Salt Lake City,,2026-12-16
 UT,Cygnus Home Services,2024-11-22,,12,Salt Lake City,,2026-12-16
 RI,UNFI,2024-11-21,2025-01-24,121,Lincoln,Layoff,2026-12-16
-AZ,General Parts Distribution LLC’s,2024-11-20,,148,Raleigh,WARN,2026-12-16
-IL,GardaWorld Federal Services,2024-11-20,,46,Chicago,State,2026-12-16
-IL,"Niterra North America, Inc.",2024-11-19,,35,Wood Dale,State,2026-12-16
-OR,Cabinet Door Service,2024-11-19,2024-11-20,60,Salem,Large Layoff - 10 or more workers,2026-12-16
-AZ,The Boeing Company,2024-11-18,,184,Mesa,WARN,2026-12-16
-IL,Gunite Corporation and KIC LLC,2024-11-18,,327,Rockford,State,2026-12-16
-MD,"Adidas America, Inc.",2024-11-18,2025-01-31,11,"495 Premium Outlets Boulevard #570 Hagerstown, MD 21740",Plant Closure,2026-12-16
-MD,"Sodexo, Inc and Affiliates",2024-11-18,2025-01-15,14,"Sodexo, Inc and Affiliates Asbury Methodist Maryland Village",Mass Layoff - No Recall,2026-12-16
-OK,UPS,2024-11-18,,,,Mass Layoff,2026-12-16
-PA,Boeing Company,2024-11-18,2025-01-17,101,"300 Industrial Highway, Ridley Park, PA 19078, 1386 Connell",Layoff,2026-12-16
-SC,"McKesson Medical-Surgical, Inc.",2024-11-18,,13,York,,2026-12-16

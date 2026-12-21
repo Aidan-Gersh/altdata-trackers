@@ -1,37 +1,37 @@
 ticker,name,cik,how,w90,n90,states,sites,closure,w_new,n_new,prior_w,first_in_year,names,latest,emp,sec,pct,signs
-BA,BOEING CO,12927.0,alias,835.0,1,WA,Puget Sound WA,False,835.0,1,0.0,True,Boeing,2026-12-10,182000.0,,0.45879120879120877,First WARN in 12 months; Not in SEC filings yet
-AZN,ASTRAZENECA PLC,901832.0,exact,626.0,2,DE,Wilmington DE,False,626.0,2,0.0,True,AstraZeneca,2026-11-12,96100.0,,0.6514047866805411,First WARN in 12 months; Not in SEC filings yet
-GM,General Motors Co,1467858.0,alias,506.0,1,KS,Kansas City KS,False,506.0,1,710.0,False,General Motors,2026-11-10,156000.0,,0.3243589743589744,Not in SEC filings yet
-SLGN,SILGAN HOLDINGS INC,849869.0,alias,210.0,2,"ID, WA",Sandpoint ID; Spokane WA,True,210.0,2,0.0,True,Silgan Unicep Packaging LLC,2026-12-08,17320.0,,1.2124711316397228,Site closure; First WARN in 12 months; Big: 1.2% of all staff; Not in SEC filings yet
-AMTM,"Amentum Holdings, Inc.",2011286.0,exact,135.0,4,"CO, KY, VA",Falls Church VA,False,135.0,4,503.0,False,"Amentum; Amentum Services, Inc.",2026-12-08,45000.0,,0.3,Not in SEC filings yet
-ACI,"Albertsons Companies, Inc.",1646972.0,alias,122.0,1,NJ,Hillsdale NJ,False,122.0,1,222.0,False,Acme Markets Inc.,2026-11-03,270000.0,,0.04518518518518518,Not in SEC filings yet
-CMCSA,COMCAST CORP,1166691.0,alias,278.0,2,"NJ, WA","Atlantic, Burlington, Camden, Cumberland, Gloucester, Mercer NJ; Statewide WA",False,119.0,1,467.0,False,Comcast,2026-11-28,179000.0,,0.1553072625698324,Not in SEC filings yet
-KR,KROGER CO,56873.0,alias,119.0,2,"OH, WA",Blue Ash/Hamilton OH; Tacoma WA,True,119.0,2,446.0,False,Fred Meyer; Kroger Company,2026-12-10,400000.0,,0.02975,Site closure; Not in SEC filings yet
-CNDT,CONDUENT Inc,1677703.0,alias,162.0,2,"NJ, NY","15 Oak Hill Avenue  Endicott, NY, 13760; Newark NJ",True,113.0,1,126.0,False,"Conduent State & Local Solutions, Inc; Conduent State & Local Solutions, Inc.",2026-11-22,46000.0,,0.3521739130434783,Site closure; Not in SEC filings yet
-WFC,WELLS FARGO & COMPANY/MN,72971.0,alias,210.0,5,"IA, VA",Roanoke VA; West Des Moines IA,False,112.0,2,956.0,False,Wells Fargo,2026-11-10,194369.0,,0.10804192026506285,Not in SEC filings yet
-AMZN,AMAZON COM INC,1018724.0,alias,95.0,1,WA,"Sumner, Pasco, Bellevue, Redmond, Seattle and Remote WA",False,95.0,1,8931.0,False,Amazon,2026-11-02,1638000.0,,0.0057997557997558,Not in SEC filings yet
-LDOS,"Leidos Holdings, Inc.",1336920.0,exact,84.0,1,VA,Ashburn VA,False,84.0,1,320.0,False,Leidos,2026-12-01,50000.0,,0.168,Not in SEC filings yet
-KTB,"Kontoor Brands, Inc.",1760965.0,starts with,61.0,1,WA,Sumner WA,True,61.0,1,0.0,True,Kontoor Brands_Helly Hansen (U.S.) Inc,2026-12-07,10600.0,,0.5754716981132075,Site closure; First WARN in 12 months; Not in SEC filings yet
-T,AT&T INC.,732717.0,alias,50.0,1,NJ,Monmouth and Somerset Counties NJ,False,50.0,1,221.0,False,AT&T,2026-12-02,133030.0,,0.03758550702848981,Not in SEC filings yet
-JRVR,"James River Group Holdings, Inc.",1620459.0,exact,18.0,2,"AZ, VA",Richmond AZ; Richmond VA,False,17.0,1,0.0,True,James River; James River Insurance,2026-12-02,576.0,,3.125,First WARN in 12 months; Big: 3.1% of all staff; Not in SEC filings yet
-GAP,GAP INC,39911.0,exact,12.0,1,PA,"1875 Franklin Mills Circle, Philadelphia, PA  19154",True,12.0,1,0.0,True,"Gap, LLC",2026-12-02,79000.0,,0.015189873417721518,Site closure; First WARN in 12 months; Not in SEC filings yet
-AAPL,Apple Inc.,320193.0,alias,8.0,1,MD,"560 E. Pulaski Hwy Elkton, MD 21921",False,8.0,1,78.0,False,Apple Auto Mitsubishi,2026-11-01,167000.0,,0.004790419161676647,Not in SEC filings yet
+BA,BOEING CO,12927.0,alias,835.0,1,WA,Puget Sound WA,False,0.0,0,0.0,True,Boeing,2026-12-10,182000.0,,0.45879120879120877,First WARN in 12 months; Not in SEC filings yet
+AZN,ASTRAZENECA PLC,901832.0,exact,626.0,2,DE,Wilmington DE,False,0.0,0,0.0,True,AstraZeneca,2026-11-12,96100.0,,0.6514047866805411,First WARN in 12 months; Not in SEC filings yet
 HAS,"HASBRO, INC.",46080.0,exact,587.0,1,RI,"Pawtucket, RI",False,0.0,0,0.0,True,"Hasbro, Inc.",2026-10-08,4520.0,,12.986725663716815,First WARN in 12 months; Big: 13.0% of all staff; Not in SEC filings yet
+GM,General Motors Co,1467858.0,alias,506.0,1,KS,Kansas City KS,False,0.0,0,710.0,False,General Motors,2026-11-10,156000.0,,0.3243589743589744,Not in SEC filings yet
+CMCSA,COMCAST CORP,1166691.0,alias,278.0,2,"NJ, WA","Atlantic, Burlington, Camden, Cumberland, Gloucester, Mercer NJ; Statewide WA",False,0.0,0,467.0,False,Comcast,2026-11-28,179000.0,,0.1553072625698324,Not in SEC filings yet
 MSFT,MICROSOFT CORP,789019.0,alias,277.0,1,WA,Redmond WA,False,0.0,0,605.0,False,Microsoft,2026-09-22,223000.0,,0.1242152466367713,Not in SEC filings yet
 PEP,PEPSICO INC,77476.0,alias,217.0,2,"SC, TN",Richland SC,False,0.0,0,0.0,False,Pepsi Bottling Group; PepsiCo Beverages Sales LLC,2026-10-20,306000.0,,0.07091503267973856,Surge vs last year's pace; Not in SEC filings yet; Your name
+SLGN,SILGAN HOLDINGS INC,849869.0,alias,210.0,2,"ID, WA",Sandpoint ID; Spokane WA,True,0.0,0,0.0,True,Silgan Unicep Packaging LLC,2026-12-08,17320.0,,1.2124711316397228,Site closure; First WARN in 12 months; Big: 1.2% of all staff; Not in SEC filings yet
+WFC,WELLS FARGO & COMPANY/MN,72971.0,alias,210.0,5,"IA, VA",Roanoke VA; West Des Moines IA,False,0.0,0,956.0,False,Wells Fargo,2026-11-10,194369.0,,0.10804192026506285,Not in SEC filings yet
 ARMK,Aramark,1584509.0,alias,174.0,1,MD,"5001 Washington Blvd. Halethorpe, MD 21227",False,0.0,0,278.0,False,"Aramark Campus, LLC",2026-10-01,285250.0,,0.06099912357581069,Not in SEC filings yet
+CNDT,CONDUENT Inc,1677703.0,alias,162.0,2,"NJ, NY","15 Oak Hill Avenue  Endicott, NY, 13760; Newark NJ",True,0.0,0,126.0,False,"Conduent State & Local Solutions, Inc; Conduent State & Local Solutions, Inc.",2026-11-22,46000.0,,0.3521739130434783,Site closure; Not in SEC filings yet
 GD,GENERAL DYNAMICS CORP,40533.0,alias,153.0,1,VA,Herdon VA,False,0.0,0,716.0,False,General Dynamics Information Technology,2026-10-30,117000.0,,0.13076923076923078,Not in SEC filings yet
+AMTM,"Amentum Holdings, Inc.",2011286.0,starts with,135.0,4,"CO, KY, VA",Falls Church VA,False,0.0,0,503.0,False,"Amentum; Amentum Services, Inc.",2026-12-08,45000.0,,0.3,Not in SEC filings yet
+ACI,"Albertsons Companies, Inc.",1646972.0,alias,122.0,1,NJ,Hillsdale NJ,False,0.0,0,222.0,False,Acme Markets Inc.,2026-11-03,270000.0,,0.04518518518518518,Not in SEC filings yet
+KR,KROGER CO,56873.0,alias,119.0,2,"OH, WA",Blue Ash/Hamilton OH; Tacoma WA,True,0.0,0,446.0,False,Fred Meyer; Kroger Company,2026-12-10,400000.0,,0.02975,Site closure; Not in SEC filings yet
+AMZN,AMAZON COM INC,1018724.0,alias,95.0,1,WA,"Sumner, Pasco, Bellevue, Redmond, Seattle and Remote WA",False,0.0,0,8931.0,False,Amazon,2026-11-02,1638000.0,,0.0057997557997558,Not in SEC filings yet
 JNJ,JOHNSON & JOHNSON,200406.0,alias,88.0,1,NJ,New Brunswick NJ,False,0.0,0,86.0,False,Johnson & Johnson Services Inc,2026-10-19,138200.0,,0.06367583212735166,Not in SEC filings yet
+LDOS,"Leidos Holdings, Inc.",1336920.0,exact,84.0,1,VA,Ashburn VA,False,0.0,0,320.0,False,Leidos,2026-12-01,50000.0,,0.168,Not in SEC filings yet
 ICFI,"ICF International, Inc.",1362004.0,exact,82.0,1,VA,Arlington VA,False,0.0,0,0.0,True,ICF International LLC,2026-10-02,6972.0,,1.1761331038439473,First WARN in 12 months; Big: 1.2% of all staff; Not in SEC filings yet
 SBUX,STARBUCKS CORP,829224.0,alias,69.0,2,"PA, WA","2201 South Street, Philadelphia, PA 19146, 1018 North Secon; Seattle, Redmond, Vancouver, and Spokane WA",True,0.0,0,1965.0,False,Starbucks,2026-10-07,306000.0,"8-K 2026-09-24 (item 2.05,7.01)",0.022549019607843137,Site closure; Company filed restructuring 8-K
-ANDE,"Andersons, Inc.",821026.0,exact,64.0,1,AL,Montgomery AL,True,0.0,0,0.0,True,The Andersons  Inc.,2026-10-20,,,,Site closure; First WARN in 12 months
-EXPE,"Expedia Group, Inc.",1324424.0,exact,58.0,1,WA,Seattle WA,False,0.0,0,162.0,False,"Expedia, Inc.",2026-09-22,,,,
-UNH,UNITEDHEALTH GROUP INC,731766.0,alias,57.0,1,NJ,Basking Ridge NJ,False,0.0,0,167.0,False,Optum,2026-10-08,,,,
-GT,GOODYEAR TIRE & RUBBER CO /OH/,42582.0,exact,51.0,1,NY,"5500 Goodyear Drive  Niagara Falls, NY, 14304",True,0.0,0,85.0,False,The Goodyear Tire and Rubber Company,2026-10-01,,,,Site closure
+ANDE,"Andersons, Inc.",821026.0,exact,64.0,1,AL,Montgomery AL,True,0.0,0,0.0,True,The Andersons  Inc.,2026-10-20,2028.0,,3.155818540433925,Site closure; First WARN in 12 months; Big: 3.2% of all staff; Not in SEC filings yet
+KTB,"Kontoor Brands, Inc.",1760965.0,starts with,61.0,1,WA,Sumner WA,True,0.0,0,0.0,True,Kontoor Brands_Helly Hansen (U.S.) Inc,2026-12-07,10600.0,,0.5754716981132075,Site closure; First WARN in 12 months; Not in SEC filings yet
+EXPE,"Expedia Group, Inc.",1324424.0,exact,58.0,1,WA,Seattle WA,False,0.0,0,162.0,False,"Expedia, Inc.",2026-09-22,16000.0,,0.3625,Not in SEC filings yet
+UNH,UNITEDHEALTH GROUP INC,731766.0,alias,57.0,1,NJ,Basking Ridge NJ,False,0.0,0,167.0,False,Optum,2026-10-08,390000.0,,0.014615384615384615,Not in SEC filings yet
+GT,GOODYEAR TIRE & RUBBER CO /OH/,42582.0,exact,51.0,1,NY,"5500 Goodyear Drive  Niagara Falls, NY, 14304",True,0.0,0,85.0,False,The Goodyear Tire and Rubber Company,2026-10-01,60000.0,8-K 2026-10-01 (item 2.05),0.085,Site closure; Company filed restructuring 8-K
 WGO,WINNEBAGO INDUSTRIES INC,107687.0,exact,51.0,1,IA,Forest City IA,False,0.0,0,27.0,False,Winnebago Industries,2026-10-09,,,,
+T,AT&T INC.,732717.0,alias,50.0,1,NJ,Monmouth and Somerset Counties NJ,False,0.0,0,221.0,False,AT&T,2026-12-02,,,,
 RTX,RTX Corp,101829.0,alias,32.0,2,IA,Cedar Rapids IA,False,0.0,0,2.0,False,Collins Aerospace; RTX,2026-10-29,,,,
+JRVR,"James River Group Holdings, Inc.",1620459.0,starts with,18.0,2,"AZ, VA",Richmond AZ; Richmond VA,False,0.0,0,0.0,True,James River; James River Insurance,2026-12-02,,,,First WARN in 12 months
 JACK,JACK IN THE BOX INC,807882.0,exact,15.0,1,WA,Kent WA,True,0.0,0,38.0,False,Jack in the Box,2026-10-05,,,,Site closure
+GAP,GAP INC,39911.0,exact,12.0,1,PA,"1875 Franklin Mills Circle, Philadelphia, PA  19154",True,0.0,0,0.0,True,"Gap, LLC",2026-12-02,,,,Site closure; First WARN in 12 months
+AAPL,Apple Inc.,320193.0,alias,8.0,1,MD,"560 E. Pulaski Hwy Elkton, MD 21921",False,0.0,0,78.0,False,Apple Auto Mitsubishi,2026-11-01,,,,
 ALK,"ALASKA AIR GROUP, INC.",766421.0,starts with,0.0,1,HI,https://labor.hawaii.gov/wdd/warn-notices/warn-notice-hawaii HI,False,0.0,0,0.0,True,"Hawaiian Airlines – Non-Union Workforce Reduction (Alaska Air Group, Inc. merger)",2026-10-02,,,,First WARN in 12 months
-DORM,"Dorman Products, Inc.",868780.0,exact,0.0,1,OK,Durant OK,False,0.0,1,0.0,True,"Dayton Parts, LLC dba Dorman Products",2026-11-09,3871.0,,0.0,First WARN in 12 months; Not in SEC filings yet
+DORM,"Dorman Products, Inc.",868780.0,exact,0.0,1,OK,Durant OK,False,0.0,0,0.0,True,"Dayton Parts, LLC dba Dorman Products",2026-11-09,,,,First WARN in 12 months
 MDLN,Medline Inc.,2046386.0,alias,0.0,2,IL,Northfield IL,False,0.0,0,0.0,True,"Medline Industries, LP",2026-10-30,,,,First WARN in 12 months
 PSN,PARSONS CORP,275880.0,exact,0.0,1,KY,,True,0.0,0,0.0,False,PARSONS CORPORATION,2026-10-14,,,,Site closure

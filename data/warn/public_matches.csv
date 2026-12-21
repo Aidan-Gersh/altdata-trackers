@@ -1,34 +1,34 @@
 state,company,notice_date,effective_date,workers,place,kind,first_seen,ticker,listed_name,how
-WA,Boeing,2026-12-10,2027-01-22,835,Puget Sound,Layoff,2026-12-16,BA,BOEING CO,alias
 OH,Kroger Company,2026-12-10,2027-02-01,6,Blue Ash/Hamilton,Layoff,2026-12-16,KR,KROGER CO,alias
-CO,Amentum,2026-12-08,2027-02-08,85,,,2026-12-16,AMTM,"Amentum Holdings, Inc.",exact
-VA,Amentum,2026-12-08,2027-02-08,9,Falls Church VA,Layoff,2026-12-16,AMTM,"Amentum Holdings, Inc.",exact
-ID,Silgan Unicep Packaging LLC,2026-12-08,2027-02-06,120,Sandpoint,,2026-12-16,SLGN,SILGAN HOLDINGS INC,alias
+WA,Boeing,2026-12-10,2027-01-22,835,Puget Sound,Layoff,2026-12-16,BA,BOEING CO,alias
 WA,Silgan Unicep Packaging LLC,2026-12-08,2027-02-06,90,Spokane,Closure,2026-12-16,SLGN,SILGAN HOLDINGS INC,alias
+VA,Amentum,2026-12-08,2027-02-08,9,Falls Church VA,Layoff,2026-12-16,AMTM,"Amentum Holdings, Inc.",exact
+CO,Amentum,2026-12-08,2027-02-08,85,,,2026-12-16,AMTM,"Amentum Holdings, Inc.",exact
+ID,Silgan Unicep Packaging LLC,2026-12-08,2027-02-06,120,Sandpoint,,2026-12-16,SLGN,SILGAN HOLDINGS INC,alias
 WA,Kontoor Brands_Helly Hansen (U.S.) Inc,2026-12-07,2027-03-01,61,Sumner,Closure,2026-12-16,KTB,"Kontoor Brands, Inc.",starts with
 KY,"Amentum Services, Inc.",2026-12-03,2027-03-01,,,Layoff,2026-12-16,AMTM,"Amentum Holdings, Inc.",starts with
 PA,"Gap, LLC",2026-12-02,2027-01-31,12,"1875 Franklin Mills Circle, Philadelphia, PA  19154",Closing,2026-12-16,GAP,GAP INC,exact
-NJ,AT&T,2026-12-02,2027-01-31,50,Monmouth and Somerset Counties,,2026-12-16,T,AT&T INC.,alias
 VA,James River Insurance,2026-12-02,2027-01-30,17,Richmond VA,Layoff,2026-12-16,JRVR,"James River Group Holdings, Inc.",starts with
-CO,Amentum,2026-12-01,2027-01-01,41,,,2026-12-16,AMTM,"Amentum Holdings, Inc.",exact
+NJ,AT&T,2026-12-02,2027-01-31,50,Monmouth and Somerset Counties,,2026-12-16,T,AT&T INC.,alias
 VA,Leidos,2026-12-01,2026-12-23,84,Ashburn VA,Layoff,2026-12-16,LDOS,"Leidos Holdings, Inc.",exact
+CO,Amentum,2026-12-01,2027-01-01,41,,,2026-12-16,AMTM,"Amentum Holdings, Inc.",exact
 NJ,Comcast,2026-11-28,2027-01-27,119,"Atlantic, Burlington, Camden, Cumberland, Gloucester, Mercer",,2026-12-16,CMCSA,COMCAST CORP,alias
 WA,Fred Meyer,2026-11-27,2027-01-31,113,Tacoma,Closure,2026-12-16,KR,KROGER CO,alias
 NJ,"Conduent State & Local Solutions, Inc",2026-11-22,2027-01-21,113,Newark,,2026-12-16,CNDT,CONDUENT Inc,alias
 DE,AstraZeneca,2026-11-12,,,Wilmington,WARN,2026-12-16,AZN,ASTRAZENECA PLC,exact
 DE,AstraZeneca,2026-11-12,,626,Wilmington,WARN,2026-12-16,AZN,ASTRAZENECA PLC,exact
-VA,Wells Fargo,2026-11-10,2027-01-09,88,Roanoke VA,Layoff,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
 IA,Wells Fargo,2026-11-10,2027-01-09,24,West Des Moines,Amendment - Additional Employees,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
 KS,General Motors,2026-11-10,,506,Kansas City,WARN,2026-12-16,GM,General Motors Co,alias
+VA,Wells Fargo,2026-11-10,2027-01-09,88,Roanoke VA,Layoff,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
 OK,"Dayton Parts, LLC dba Dorman Products",2026-11-09,,,Durant,Mass Layoff,2026-12-16,DORM,"Dorman Products, Inc.",exact
 NJ,Acme Markets Inc.,2026-11-03,2027-01-02,122,Hillsdale,,2026-12-16,ACI,"Albertsons Companies, Inc.",alias
 WA,Amazon,2026-11-02,2026-12-07,95,"Sumner, Pasco, Bellevue, Redmond, Seattle and Remote",Layoff,2026-12-16,AMZN,AMAZON COM INC,alias
 MD,Apple Auto Mitsubishi,2026-11-01,2027-01-01,8,"560 E. Pulaski Hwy Elkton, MD 21921",Mass Layoff,2026-12-16,AAPL,Apple Inc.,alias
-IL,"Medline Industries, LP",2026-10-30,,45000,Northfield,State,2026-12-16,MDLN,Medline Inc.,alias
 VA,General Dynamics Information Technology,2026-10-30,2026-12-30,153,Herdon VA,Layoff,2026-12-16,GD,GENERAL DYNAMICS CORP,alias
+IL,"Medline Industries, LP",2026-10-30,,45000,Northfield,State,2026-12-16,MDLN,Medline Inc.,alias
 IL,"Medline Industries, LP",2026-10-30,,,Northfield,State,2026-12-16,MDLN,Medline Inc.,alias
-IA,Collins Aerospace,2026-10-29,2026-11-30,31,Cedar Rapids,Mass Layoff,2026-12-16,RTX,RTX Corp,alias
 WA,Comcast,2026-10-29,2026-12-31,159,Statewide,Layoff,2026-12-16,CMCSA,COMCAST CORP,alias
+IA,Collins Aerospace,2026-10-29,2026-11-30,31,Cedar Rapids,Mass Layoff,2026-12-16,RTX,RTX Corp,alias
 IA,Wells Fargo,2026-10-27,2026-12-26,86,West Des Moines,Amendment - Additional Employees,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
 NY,"Conduent State & Local Solutions, Inc.",2026-10-23,2027-01-21,49,"15 Oak Hill Avenue  Endicott, NY, 13760",Closure,2026-12-16,CNDT,CONDUENT Inc,alias
 AL,The Andersons  Inc.,2026-10-20,2026-12-02,64,Montgomery,Closure,2026-12-16,ANDE,"Andersons, Inc.",exact
@@ -38,30 +38,30 @@ SC,PepsiCo Beverages Sales LLC,2026-10-18,,105,Richland,,2026-12-16,PEP,PEPSICO 
 KY,PARSONS CORPORATION,2026-10-14,2026-12-17,,,Closure,2026-12-16,PSN,PARSONS CORP,exact
 IA,Wells Fargo,2026-10-13,2026-12-12,2,West Des Moines,Amendment - Additional Employees,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
 IA,Winnebago Industries,2026-10-09,2026-11-09,51,Forest City,Mass Layoff,2026-12-16,WGO,WINNEBAGO INDUSTRIES INC,exact
-RI,"Hasbro, Inc.",2026-10-08,2026-12-24,587,"Pawtucket, RI",Yes - HQ Relocating,2026-12-16,HAS,"HASBRO, INC.",exact
 NJ,Optum,2026-10-08,2026-12-07,57,Basking Ridge,,2026-12-16,UNH,UNITEDHEALTH GROUP INC,alias
-WA,Starbucks,2026-10-07,2026-11-14,51,"Seattle, Redmond, Vancouver, and Spokane",Closure,2026-12-16,SBUX,STARBUCKS CORP,alias
+RI,"Hasbro, Inc.",2026-10-08,2026-12-24,587,"Pawtucket, RI",Yes - HQ Relocating,2026-12-16,HAS,"HASBRO, INC.",exact
 PA,Starbucks,2026-10-07,2026-12-06,18,"2201 South Street, Philadelphia, PA 19146, 1018 North Secon",Closure,2026-12-16,SBUX,STARBUCKS CORP,alias
+WA,Starbucks,2026-10-07,2026-11-14,51,"Seattle, Redmond, Vancouver, and Spokane",Closure,2026-12-16,SBUX,STARBUCKS CORP,alias
 WA,Jack in the Box,2026-10-05,2026-12-02,15,Kent,Closure,2026-12-16,JACK,JACK IN THE BOX INC,exact
 HI,"Hawaiian Airlines – Non-Union Workforce Reduction (Alaska Air Group, Inc. merger)",2026-10-02,,,https://labor.hawaii.gov/wdd/warn-notices/warn-notice-hawaii,,2026-12-16,ALK,"ALASKA AIR GROUP, INC.",starts with
 AZ,James River,2026-10-02,,1,Richmond,WARN,2026-12-16,JRVR,"James River Group Holdings, Inc.",exact
 VA,ICF International LLC,2026-10-02,2026-12-07,82,Arlington VA,Layoff,2026-12-16,ICFI,"ICF International, Inc.",exact
-MD,"Aramark Campus, LLC",2026-10-01,2026-11-01,174,"5001 Washington Blvd. Halethorpe, MD 21227",Mass Layoff - No Recall,2026-12-16,ARMK,Aramark,alias
 NY,The Goodyear Tire and Rubber Company,2026-10-01,2026-12-30,51,"5500 Goodyear Drive  Niagara Falls, NY, 14304",Closure,2026-12-16,GT,GOODYEAR TIRE & RUBBER CO /OH/,exact
+MD,"Aramark Campus, LLC",2026-10-01,2026-11-01,174,"5001 Washington Blvd. Halethorpe, MD 21227",Mass Layoff - No Recall,2026-12-16,ARMK,Aramark,alias
 IA,Wells Fargo,2026-09-29,2026-11-28,10,West Des Moines,Amendment - Additional Employees,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
-WA,"Expedia, Inc.",2026-09-22,2026-11-21,58,Seattle,Layoff,2026-12-16,EXPE,"Expedia Group, Inc.",exact
 IA,RTX,2026-09-22,2026-10-30,1,Cedar Rapids,Amendment - Additional Employees,2026-12-16,RTX,RTX Corp,alias
 WA,Microsoft,2026-09-22,2026-11-21,277,Redmond,Layoff,2026-12-16,MSFT,MICROSOFT CORP,alias
+WA,"Expedia, Inc.",2026-09-22,2026-11-21,58,Seattle,Layoff,2026-12-16,EXPE,"Expedia Group, Inc.",exact
 IA,Wells Fargo,2026-09-15,2026-11-14,35,West Des Moines,Amendment - Additional Employees,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
 WA,"Oracle America, Inc.",2026-09-14,2026-11-13,359,Seattle,Layoff,2026-12-16,ORCL,ORACLE CORP,alias
 NY,"Acme Markets, Inc.",2026-09-10,2026-12-10,38,"144 S Ridge Street  Rye Brook, NY, 10573",Closure,2026-12-16,ACI,"Albertsons Companies, Inc.",alias
 KY,PARSONS CORPORATION,2026-09-10,2026-11-19,,,Closure,2026-12-16,PSN,PARSONS CORP,exact
-AZ,"West Pharmaceutical Services, Inc.",2026-09-03,,,Scottsdale,WARN,2026-12-16,WST,WEST PHARMACEUTICAL SERVICES INC,exact
 AZ,"West Pharmaceutical Services, Inc.",2026-09-03,,98,Scottsdale,WARN,2026-12-16,WST,WEST PHARMACEUTICAL SERVICES INC,exact
+AZ,"West Pharmaceutical Services, Inc.",2026-09-03,,,Scottsdale,WARN,2026-12-16,WST,WEST PHARMACEUTICAL SERVICES INC,exact
 IL,"Uber Technologies, Inc.",2026-09-02,,1396,Chicago,State,2026-12-16,UBER,"Uber Technologies, Inc",alias
 WA,Uber Technologies Inc,2026-09-02,2026-11-02,93,Seattle,Layoff,2026-12-16,UBER,"Uber Technologies, Inc",alias
-NJ,"Citibank, N.A.",2026-09-01,2026-10-31,59,Hudson County,,2026-12-16,C,CITIGROUP INC,alias
 IA,Wells Fargo,2026-09-01,2026-10-31,5,West Des Moines,Amendment - Additional Employees,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
+NJ,"Citibank, N.A.",2026-09-01,2026-10-31,59,Hudson County,,2026-12-16,C,CITIGROUP INC,alias
 WA,Amazon,2026-08-31,2026-10-01,121,"Seattle, Bellevue, Sumner",Layoff,2026-12-16,AMZN,AMAZON COM INC,alias
 SC,"Conduent Commercial Solutions, LLC",2026-08-28,,28,Statewide - Mu,,2026-12-16,CNDT,CONDUENT Inc,alias
 WA,"T-Mobile USA, Inc.",2026-08-26,2026-09-21,159,"Seattle, Bellingham, Bothell, Vancouver, Bellevue, Kennewick",Layoff,2026-12-16,TMUS,"T-Mobile US, Inc.",alias
@@ -72,10 +72,10 @@ AZ,Amentum,2026-08-21,,75,Chandler,WARN,2026-12-16,AMTM,"Amentum Holdings, Inc."
 WA,Starbucks,2026-08-20,2026-10-19,224,Seattle,Layoff,2026-12-16,SBUX,STARBUCKS CORP,alias
 HI,Amentum,2026-08-20,,,https://labor.hawaii.gov/wdd/warn-notices/warn-notice-amentu,,2026-12-16,AMTM,"Amentum Holdings, Inc.",exact
 MD,Stanley Black & Decker,2026-08-19,,55,"625 Hanover Pike Hampstead, MD 21074",Plant Closure,2026-12-16,SWK,"STANLEY BLACK & DECKER, INC.",exact
-IA,RTX,2026-08-18,2026-09-30,1,Cedar Rapids,Mass Layoff,2026-12-16,RTX,RTX Corp,alias
-MD,Amentum,2026-08-18,2026-11-13,65,"7710 Milestone Parkway Hanover, MD 21076",Mass Layoff- No Recall,2026-12-16,AMTM,"Amentum Holdings, Inc.",exact
-MD,Amentum,2026-08-18,2026-10-31,317,"7710 Milestone Parkway Hanover, MD 21076",Mass Layoff- No Recall,2026-12-16,AMTM,"Amentum Holdings, Inc.",exact
 IA,Wells Fargo,2026-08-18,2026-10-17,14,West Des Moines,Amendment - Additional Employees,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
+IA,RTX,2026-08-18,2026-09-30,1,Cedar Rapids,Mass Layoff,2026-12-16,RTX,RTX Corp,alias
+MD,Amentum,2026-08-18,2026-10-31,317,"7710 Milestone Parkway Hanover, MD 21076",Mass Layoff- No Recall,2026-12-16,AMTM,"Amentum Holdings, Inc.",exact
+MD,Amentum,2026-08-18,2026-11-13,65,"7710 Milestone Parkway Hanover, MD 21076",Mass Layoff- No Recall,2026-12-16,AMTM,"Amentum Holdings, Inc.",exact
 NJ,Verizon Corp Resources Group LLC,2026-08-17,2026-10-16,282,Basking Ridge,,2026-12-16,VZ,VERIZON COMMUNICATIONS INC,alias
 OK,"T-Mobile USA, Inc.",2026-08-17,,,Oklahoma City,Other,2026-12-16,TMUS,"T-Mobile US, Inc.",alias
 PA,"United Natural Foods, Inc. (NFI)",2026-08-17,2026-10-16,48,"2722 Commerce Way, Philadelphia, PA  19154",Closure,2026-12-16,UNFI,UNITED NATURAL FOODS INC,starts with
@@ -84,13 +84,13 @@ UT,Tyson Fresh Meats,2026-08-13,,723,Eagle Mountain,,2026-12-16,TSN,"TYSON FOODS
 IA,Winnebago Industries,2026-08-13,2026-11-30,27,Forest City,Mass Layoff,2026-12-16,WGO,WINNEBAGO INDUSTRIES INC,exact
 WA,Jack in the Box,2026-08-12,2026-10-10,24,Everett,Closure,2026-12-16,JACK,JACK IN THE BOX INC,exact
 AL,Fluor Enterprises  Inc.,2026-08-06,2026-07-31,66,Bay Minette,Layoff,2026-12-16,FLR,FLUOR CORP,starts with
+MD,"Emergent Biosolutions, Inc.",2026-08-05,2026-10-04,34,"300 Professional Drive, Gaithersburg, MD 20879",Mass Layoff - No Recall,2026-12-16,EBS,Emergent BioSolutions Inc.,exact
 WA,Google,2026-08-05,2026-09-06,52,Various locations in Washington,Layoff,2026-12-16,GOOGL,Alphabet Inc.,alias
 WA,"Salesforce, Inc.",2026-08-05,2026-10-05,59,"Seattle, Bellevue",Layoff,2026-12-16,CRM,"Salesforce, Inc.",alias
-MD,"Emergent Biosolutions, Inc.",2026-08-05,2026-10-04,34,"300 Professional Drive, Gaithersburg, MD 20879",Mass Layoff - No Recall,2026-12-16,EBS,Emergent BioSolutions Inc.,exact
-WA,Zillow Group,2026-08-04,2026-10-05,91,Seattle,Layoff,2026-12-16,ZG,"ZILLOW GROUP, INC.",exact
-IA,Wells Fargo,2026-08-04,2026-10-03,7,West Des Moines,Amendment - Additional Employees,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
-AL,FMC Corporation,2026-08-04,2026-10-31,41,Axis,Layoff,2026-12-16,FMC,FMC CORP,exact
 AL,Biocryst Pharmaceuticals Inc,2026-08-04,2026-10-07,47,Hoover,Closure,2026-12-16,BCRX,BIOCRYST PHARMACEUTICALS INC,exact
+AL,FMC Corporation,2026-08-04,2026-10-31,41,Axis,Layoff,2026-12-16,FMC,FMC CORP,exact
+IA,Wells Fargo,2026-08-04,2026-10-03,7,West Des Moines,Amendment - Additional Employees,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
+WA,Zillow Group,2026-08-04,2026-10-05,91,Seattle,Layoff,2026-12-16,ZG,"ZILLOW GROUP, INC.",exact
 WA,Visa,2026-07-31,2026-10-01,70,Bellevue,Layoff,2026-12-16,V,VISA INC.,exact
 NJ,"Automatic Data Processing, Inc.",2026-07-27,2026-09-25,76,Roseland,,2026-12-16,ADP,AUTOMATIC DATA PROCESSING INC,exact
 DC,Elevance Health,2026-07-27,,85,,1,2026-12-16,ELV,"Elevance Health, Inc.",alias
@@ -112,87 +112,87 @@ WA,Microsoft,2026-07-06,2026-09-04,605,Redmond,Layoff,2026-12-16,MSFT,MICROSOFT 
 NJ,Merck & Co,2026-07-06,2026-09-04,88,Rahway,,2026-12-16,MRK,"Merck & Co., Inc.",alias
 MD,General Dynamics Information Technology,2026-07-02,2026-08-31,32,"19901 Germantown Road Germantown, MD 20874",Mass Layoff - No Recall,2026-12-16,GD,GENERAL DYNAMICS CORP,alias
 WA,Amazon,2026-07-02,2026-08-03,57,"Seattle, Bellevue",Layoff,2026-12-16,AMZN,AMAZON COM INC,alias
-NY,"Brinker International Payroll Company, L.P.",2026-06-30,2026-09-28,57,"600 Garden City Plaza  Garden City, NY, 11530",Closure,2026-12-16,EAT,"BRINKER INTERNATIONAL, INC",starts with
 KY,Levi Strauss & Co,2026-06-30,2026-08-30,,,Closure,2026-12-16,LEVI,LEVI STRAUSS & CO,exact
+NY,"Brinker International Payroll Company, L.P.",2026-06-30,2026-09-28,57,"600 Garden City Plaza  Garden City, NY, 11530",Closure,2026-12-16,EAT,"BRINKER INTERNATIONAL, INC",starts with
 NY,"Diageo North America, Inc",2026-06-30,2026-09-30,305,"3 World Trade Center 175 Greenwich St New York, NY, 10007",Layoff,2026-12-16,DEO,DIAGEO PLC,starts with
-PA,"Conduent Commercial Solutions, LLC.",2026-06-29,2026-08-28,9,"100 Campus Drive, Florham Park, NJ  07932 (Corporate Office)",Permanent Layoff,2026-12-16,CNDT,CONDUENT Inc,alias
-DE,Conduent,2026-06-29,,1,Florham Park,WARN,2026-12-16,CNDT,CONDUENT Inc,alias
-VA,Conduent Commercial Solutions LLC,2026-06-29,2026-07-31,24,VA-Statewide VA,Layoff,2026-12-16,CNDT,CONDUENT Inc,alias
-SD,Conduent,2026-06-29,,1,,,2026-12-16,CNDT,CONDUENT Inc,alias
-KY,Conduent (Corporate),2026-06-29,2026-08-28,,,Layoff,2026-12-16,CNDT,CONDUENT Inc,alias
+MD,"Conduent Commercial Solutions, LLC",2026-06-29,2026-08-28,5,"100 Campus Drive Florham Park, NJ 07932",Mass Layoff - No Recall,2026-12-16,CNDT,CONDUENT Inc,alias
 OH,"Conduent Commerical Solutions, LLC",2026-06-29,2026-08-28,16,Unknown/Unknown,Layoff,2026-12-16,CNDT,CONDUENT Inc,alias
 WA,"Conduent Commercial Solutions, LLC",2026-06-29,2026-08-28,4,Remote in Washington,Layoff,2026-12-16,CNDT,CONDUENT Inc,alias
-MD,"Conduent Commercial Solutions, LLC",2026-06-29,2026-08-28,5,"100 Campus Drive Florham Park, NJ 07932",Mass Layoff - No Recall,2026-12-16,CNDT,CONDUENT Inc,alias
-AZ,"Conduent Commercial Solutions, LLC",2026-06-29,,,Florham Park,WARN,2026-12-16,CNDT,CONDUENT Inc,alias
+VA,Conduent Commercial Solutions LLC,2026-06-29,2026-07-31,24,VA-Statewide VA,Layoff,2026-12-16,CNDT,CONDUENT Inc,alias
+SD,Conduent,2026-06-29,,1,,,2026-12-16,CNDT,CONDUENT Inc,alias
+PA,"Conduent Commercial Solutions, LLC.",2026-06-29,2026-08-28,9,"100 Campus Drive, Florham Park, NJ  07932 (Corporate Office)",Permanent Layoff,2026-12-16,CNDT,CONDUENT Inc,alias
+DE,Conduent,2026-06-29,,1,Florham Park,WARN,2026-12-16,CNDT,CONDUENT Inc,alias
+KY,Conduent (Corporate),2026-06-29,2026-08-28,,,Layoff,2026-12-16,CNDT,CONDUENT Inc,alias
 AZ,"Conduent Commercial Solutions, LLC",2026-06-29,,3,Florham Park,WARN,2026-12-16,CNDT,CONDUENT Inc,alias
-NJ,UBS,2026-06-27,2026-08-26,65,Weehawken,,2026-12-16,UBS,UBS Group AG,exact
+AZ,"Conduent Commercial Solutions, LLC",2026-06-29,,,Florham Park,WARN,2026-12-16,CNDT,CONDUENT Inc,alias
 NJ,Optum Care Inc.,2026-06-27,2026-08-26,5,Rutherford,,2026-12-16,UNH,UNITEDHEALTH GROUP INC,alias
 NJ,Optum Select Management Inc.,2026-06-27,2026-08-26,17,Somerset,,2026-12-16,UNH,UNITEDHEALTH GROUP INC,alias
 NJ,Optum Services Inc.,2026-06-27,2026-08-26,36,Basking Ridge,,2026-12-16,UNH,UNITEDHEALTH GROUP INC,alias
-IN,"Conduent Commercial Solutions, LLC",2026-06-26,,7,Statewide,LO,2026-12-16,CNDT,CONDUENT Inc,alias
-RI,Conduent,2026-06-26,2026-08-28,1,United States,,2026-12-16,CNDT,CONDUENT Inc,alias
-OR,Conduent - Oregon Remote Employees,2026-06-26,2026-08-28,17,,Large Layoff - 10 or more workers,2026-12-16,CNDT,CONDUENT Inc,alias
-OK,CONDUENT PATIENT ACCESS SOLUTIONS,2026-06-26,,,FLORHAM PARK,Mass Layoff,2026-12-16,CNDT,CONDUENT Inc,alias
-CT,"Conduent Commercial Solutions, LLC",2026-06-26,2026-08-28,2,Remote,,2026-12-16,CNDT,CONDUENT Inc,alias
-CO,Conduent,2026-06-26,2026-07-31,5,,,2026-12-16,CNDT,CONDUENT Inc,alias
-ID,Conduent,2026-06-26,2026-08-26,1,Florham Park,,2026-12-16,CNDT,CONDUENT Inc,alias
+NJ,UBS,2026-06-27,2026-08-26,65,Weehawken,,2026-12-16,UBS,UBS Group AG,exact
 NE,Conduent,2026-06-26,,2,,,2026-12-16,CNDT,CONDUENT Inc,alias
-AZ,Ingram Micro Services LLC,2026-06-24,,75,Chandler,WARN,2026-12-16,INGM,Ingram Micro Holding Corp,starts with
-TN,Stanley Black & Decker,2026-06-24,,116,,,2026-12-16,SWK,"STANLEY BLACK & DECKER, INC.",exact
+CO,Conduent,2026-06-26,2026-07-31,5,,,2026-12-16,CNDT,CONDUENT Inc,alias
+CT,"Conduent Commercial Solutions, LLC",2026-06-26,2026-08-28,2,Remote,,2026-12-16,CNDT,CONDUENT Inc,alias
+ID,Conduent,2026-06-26,2026-08-26,1,Florham Park,,2026-12-16,CNDT,CONDUENT Inc,alias
+IN,"Conduent Commercial Solutions, LLC",2026-06-26,,7,Statewide,LO,2026-12-16,CNDT,CONDUENT Inc,alias
+OK,CONDUENT PATIENT ACCESS SOLUTIONS,2026-06-26,,,FLORHAM PARK,Mass Layoff,2026-12-16,CNDT,CONDUENT Inc,alias
+OR,Conduent - Oregon Remote Employees,2026-06-26,2026-08-28,17,,Large Layoff - 10 or more workers,2026-12-16,CNDT,CONDUENT Inc,alias
+RI,Conduent,2026-06-26,2026-08-28,1,United States,,2026-12-16,CNDT,CONDUENT Inc,alias
 AZ,Ingram Micro Services LLC,2026-06-24,,,Chandler,WARN,2026-12-16,INGM,Ingram Micro Holding Corp,starts with
+TN,Stanley Black & Decker,2026-06-24,,116,,,2026-12-16,SWK,"STANLEY BLACK & DECKER, INC.",exact
+AZ,Ingram Micro Services LLC,2026-06-24,,75,Chandler,WARN,2026-12-16,INGM,Ingram Micro Holding Corp,starts with
 IA,Wells Fargo,2026-06-23,2026-08-22,43,West Des Moines,Amendment - Additional Employees,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
 MT,Wells Fargo & Company,2026-06-23,2026-08-22,16,Yellowstone,,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
+NJ,Johnson & Johnson,2026-06-22,2026-08-21,86,New Brunswick,,2026-12-16,JNJ,JOHNSON & JOHNSON,alias
 AZ,"Lucid USA, Inc.",2026-06-22,,705,Casa Grande,WARN,2026-12-16,LCID,"Lucid Group, Inc.",exact
 NJ,Novartis Group,2026-06-22,2026-08-21,76,East Hanover,,2026-12-16,NVS,NOVARTIS AG,exact
-NJ,Johnson & Johnson,2026-06-22,2026-08-21,86,New Brunswick,,2026-12-16,JNJ,JOHNSON & JOHNSON,alias
 TN,Smurfit Westrock,2026-06-17,2026-08-14,52,,,2026-12-16,SW,Smurfit Westrock plc,exact
+NJ,Acme Markets Inc.,2026-06-16,2026-08-15,115,Edgewater,,2026-12-16,ACI,"Albertsons Companies, Inc.",alias
 KY,Vestis,2026-06-16,2026-08-15,,,Closure,2026-12-16,VSTS,Vestis Corp,exact
 OH,"Vestis Services, LLC",2026-06-16,2026-09-13,2,Unknown/Unknown,Layoff,2026-12-16,VSTS,Vestis Corp,starts with
-NJ,Acme Markets Inc.,2026-06-16,2026-08-15,115,Edgewater,,2026-12-16,ACI,"Albertsons Companies, Inc.",alias
-MD,"Vestis Services, LLC",2026-06-15,2026-08-15,3,"1035 Alpharetta Street, Suite 2100 Roswell, Georgia 30075",Mass Layoff - No Recall,2026-12-16,VSTS,Vestis Corp,starts with
 VA,Vestis Services LLC,2026-06-15,2026-08-14,20,Statewide VA,Layoff,2026-12-16,VSTS,Vestis Corp,starts with
+MD,"Vestis Services, LLC",2026-06-15,2026-08-15,3,"1035 Alpharetta Street, Suite 2100 Roswell, Georgia 30075",Mass Layoff - No Recall,2026-12-16,VSTS,Vestis Corp,starts with
 VA,General Dynamics Information Technology,2026-06-09,2026-08-08,174,"Washington, DC DC",Layoff,2026-12-16,GD,GENERAL DYNAMICS CORP,alias
-NJ,Verizon Corp Resources Group LLC,2026-06-08,2026-08-07,156,Basking Ridge,,2026-12-16,VZ,VERIZON COMMUNICATIONS INC,alias
 WA,"Expeditors International of Washington, Inc.",2026-06-08,2026-08-08,230,Various locations in Washington,Layoff,2026-12-16,EXPD,EXPEDITORS INTERNATIONAL OF WASHINGTON INC,exact
+NJ,Verizon Corp Resources Group LLC,2026-06-08,2026-08-07,156,Basking Ridge,,2026-12-16,VZ,VERIZON COMMUNICATIONS INC,alias
 NJ,Verizon,2026-06-08,2026-08-07,121,Basking Ridge,,2026-12-16,VZ,VERIZON COMMUNICATIONS INC,alias
 IL,"Optum Services, Inc,",2026-06-05,,98,Moline,State,2026-12-16,UNH,UNITEDHEALTH GROUP INC,alias
-NJ,JP Morgan Chase,2026-06-04,2026-08-03,51,Jersey City,,2026-12-16,JPM,JPMORGAN CHASE & CO,alias
 IA,Whirlpool Corporation,2026-06-04,2026-07-05,288,Amana,Mass Layoff,2026-12-16,WHR,WHIRLPOOL CORP /DE/,exact
+NJ,JP Morgan Chase,2026-06-04,2026-08-03,51,Jersey City,,2026-12-16,JPM,JPMORGAN CHASE & CO,alias
 NJ,Federal Express Corporation,2026-06-04,2026-08-03,50,Union,,2026-12-16,FDX,FEDEX CORP,alias
 MD,Federal Express Corporation,2026-06-03,2026-08-03,25,"5255 Falcon Drive Salisbury, MD 21804",Mass Layoff - No Recall: Note: Performin,2026-12-16,FDX,FEDEX CORP,alias
 IN,Noble Inc,2026-06-02,,85,Indianapolis,LO,2026-12-16,NE,Noble Corp plc,exact
 AZ,Federal Express Corporation,2026-06-02,,,Phoenix,WARN,2026-12-16,FDX,FEDEX CORP,alias
 AZ,Federal Express Corporation,2026-06-02,,101,Phoenix,WARN,2026-12-16,FDX,FEDEX CORP,alias
-VA,General Dynamics Information Technology,2026-06-01,2026-07-31,107,Arlington VA,Layoff,2026-12-16,GD,GENERAL DYNAMICS CORP,alias
 CO,CAE,2026-06-01,2026-08-03,58,,,2026-12-16,CAE,CAE INC,exact
 VA,General Dynamics Information Technology,2026-06-01,2026-07-28,133,Falls Church VA,Layoff,2026-12-16,GD,GENERAL DYNAMICS CORP,alias
-OR,Safeway Store 0378 - Newport,2026-05-26,2026-07-25,69,Newport,Permanent closure,2026-12-16,ACI,"Albertsons Companies, Inc.",alias
+VA,General Dynamics Information Technology,2026-06-01,2026-07-31,107,Arlington VA,Layoff,2026-12-16,GD,GENERAL DYNAMICS CORP,alias
 IA,Wells Fargo,2026-05-26,2026-07-25,1,West Des Moines,Amendment - Additional Employees,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
+OR,Safeway Store 0378 - Newport,2026-05-26,2026-07-25,69,Newport,Permanent closure,2026-12-16,ACI,"Albertsons Companies, Inc.",alias
 WA,"Meta Platforms, Inc",2026-05-22,2026-07-22,1395,King County,Layoff,2026-12-16,META,"Meta Platforms, Inc.",alias
 MD,General Dynamics Information Technology,2026-05-22,2026-07-22,34,"6555 Rock Spring Drive, Bethesda, MD 20817",Mass Layoff - No Recall,2026-12-16,GD,GENERAL DYNAMICS CORP,alias
 WA,Starbucks,2026-05-15,2026-07-17,252,Seattle,Layoff,2026-12-16,SBUX,STARBUCKS CORP,alias
 IA,Wells Fargo,2026-05-12,2026-07-11,29,West Des Moines,Amendment - Additional Employees,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
 NJ,JP Morgan Chase,2026-05-09,2026-07-08,173,Jersey City,,2026-12-16,JPM,JPMORGAN CHASE & CO,alias
 WA,Starbucks,2026-05-08,2026-06-20,61,Seattle,Layoff,2026-12-16,SBUX,STARBUCKS CORP,alias
-WA,Novanta Corporation,2026-05-07,2026-07-07,83,Mukilteo,Closure,2026-12-16,NOVT,NOVANTA INC,exact
 SC,Charter Communications,2026-05-07,,62,Lexington,,2026-12-16,CHTR,"CHARTER COMMUNICATIONS, INC. /MO/",alias
+WA,Novanta Corporation,2026-05-07,2026-07-07,83,Mukilteo,Closure,2026-12-16,NOVT,NOVANTA INC,exact
+IL,Vistra Corp.,2026-05-04,,83,Newton,State,2026-12-16,VST,Vistra Corp.,exact
 CT,CVS Health Aetnas Clinical  Solutions/Aetna Business Operations,2026-05-04,2026-07-03,6,Remote,,2026-12-16,CVS,CVS HEALTH Corp,alias
 IL,Vistra Corp.,2026-05-04,,122,Baldwin,State,2026-12-16,VST,Vistra Corp.,exact
-IL,Vistra Corp.,2026-05-04,,83,Newton,State,2026-12-16,VST,Vistra Corp.,exact
 IL,Vistra Corp.,2026-05-04,,99,Kincaid,State,2026-12-16,VST,Vistra Corp.,exact
-PA,"Church & Dwight Company, Inc.",2026-05-01,2026-06-30,195,"5197 Commerce Drive, York, PA  17408",Layoff,2026-12-16,CHD,CHURCH & DWIGHT CO INC /DE/,exact
 IN,Cummins Inc,2026-05-01,,59,Whitestown,CL,2026-12-16,CMI,CUMMINS INC,exact
+PA,"Church & Dwight Company, Inc.",2026-05-01,2026-06-30,195,"5197 Commerce Drive, York, PA  17408",Layoff,2026-12-16,CHD,CHURCH & DWIGHT CO INC /DE/,exact
 MD,"Gilead Sciences, Inc.",2026-04-30,,84,"800 King Farm Blvd, Suite 600 Rockville, MD 20850",Mass Layoff - No Recall,2026-12-16,GILD,"GILEAD SCIENCES, INC.",exact
 KY,"Aramark Campus, LLC (University of Kentucky)",2026-04-29,2026-06-30,,,Closure,2026-12-16,ARMK,Aramark,alias
 NJ,"Citibank, N.A.",2026-04-29,2026-06-28,68,Hudson and Bergen Counties,,2026-12-16,C,CITIGROUP INC,alias
+IA,Wells Fargo,2026-04-28,2026-06-27,10,West Des Moines,Amendment - Additional Employees,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
 VT,Perrigo Company,2026-04-28,,,Georgia,WARN,2026-12-16,PRGO,PERRIGO Co plc,exact
 VT,Perrigo Company,2026-04-28,,162,Georgia,WARN,2026-12-16,PRGO,PERRIGO Co plc,exact
-IA,Wells Fargo,2026-04-28,2026-06-27,10,West Des Moines,Amendment - Additional Employees,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
 WA,Jack in the Box,2026-04-27,2026-06-23,14,Anacortes,Closure,2026-12-16,JACK,JACK IN THE BOX INC,exact
 MD,Apple Inc.,2026-04-23,2026-06-24,78,"825 Dulaney Valley Road Towson, Maryland 21204",Plant Closure Note: Store located in Tow,2026-12-16,AAPL,Apple Inc.,alias
-TN,Adient,2026-04-21,2026-06-30,210,,,2026-12-16,ADNT,Adient plc,exact
 SC,Koppers Inc.,2026-04-21,,66,Florence,,2026-12-16,KOP,Koppers Holdings Inc.,exact
 NJ,JP Morgan Chase,2026-04-21,2026-06-20,134,Jersey City,,2026-12-16,JPM,JPMORGAN CHASE & CO,alias
+TN,Adient,2026-04-21,2026-06-30,210,,,2026-12-16,ADNT,Adient plc,exact
 DC,General Dynamics Information Technology,2026-04-17,2026-06-15,87,,1,2026-12-16,GD,GENERAL DYNAMICS CORP,alias
 TN,"T-Mobile USA, Inc.",2026-04-16,2026-06-08,200,,,2026-12-16,TMUS,"T-Mobile US, Inc.",alias
 PA,"Vestis Services, LLC",2026-04-16,2026-06-15,5,"1035 Alpharetta Street, Suite 2100, Roswell, GA  30075 (HEAD",Layoff,2026-12-16,VSTS,Vestis Corp,starts with
@@ -201,25 +201,25 @@ IA,Wells Fargo,2026-04-14,2026-06-13,25,West Des Moines,Amendment- Additional Em
 CO,T-Mobile,2026-04-10,2026-06-08,51,,,2026-12-16,TMUS,"T-Mobile US, Inc.",alias
 IL,"Aramark Campus, LLC - at Plainfield Community School District",2026-04-07,,170,Plainfield,State,2026-12-16,ARMK,Aramark,alias
 MD,Leidos,2026-04-06,2026-06-05,156,"3300 Lord Baltimore Drive Windsor Mill, MD 21244",Mass Layoff - No Recall,2026-12-16,LDOS,"Leidos Holdings, Inc.",exact
-MD,Leidos,2026-04-02,2026-05-31,71,"6910 Cooper Ave Fort Meade, MD 20755",Mass Layoff - No Recall,2026-12-16,LDOS,"Leidos Holdings, Inc.",exact
 NY,"Oracle America, Inc.",2026-04-02,2026-07-01,62,"100 Woods Road  Valhalla, NY, 10595",Layoff,2026-12-16,ORCL,ORACLE CORP,alias
+MD,Leidos,2026-04-02,2026-05-31,71,"6910 Cooper Ave Fort Meade, MD 20755",Mass Layoff - No Recall,2026-12-16,LDOS,"Leidos Holdings, Inc.",exact
 MD,General Dynamics Information Technology,2026-04-01,2026-06-01,74,"5601 Fishers Lane Rockville, MD 20852",Mass Layoff - No Recall,2026-12-16,GD,GENERAL DYNAMICS CORP,alias
 AZ,"Aramark Campus, LLC",2026-04-01,,,Vail,WARN,2026-12-16,ARMK,Aramark,alias
 AZ,"Aramark Campus, LLC",2026-04-01,,108,Vail,WARN,2026-12-16,ARMK,Aramark,alias
 IL,Southwest Airlines Co.,2026-03-31,,107,Chicago,State,2026-12-16,LUV,SOUTHWEST AIRLINES CO,exact
 IA,Wells Fargo,2026-03-31,2026-05-30,62,West Des Moines,Amendment - Additional Employees,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
-WA,"Meta Platforms, Inc",2026-03-31,2026-05-08,168,"Seattle, Bellevue, Redmond",Layoff,2026-12-16,META,"Meta Platforms, Inc.",alias
 WA,"Oracle America, Inc.",2026-03-31,2026-06-01,475,Seattle and Remote,Layoff,2026-12-16,ORCL,ORACLE CORP,alias
+WA,"Meta Platforms, Inc",2026-03-31,2026-05-08,168,"Seattle, Bellevue, Redmond",Layoff,2026-12-16,META,"Meta Platforms, Inc.",alias
 MT,Wells Fargo & Company,2026-03-30,2026-05-30,77,Yellowstone,,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
-UT,"ProFrac Services, LLC",2026-03-27,,157,Vernal,,2026-12-16,ACDC,ProFrac Holding Corp.,starts with
-WA,Starbucks,2026-03-27,2026-03-29,69,Seattle,Closure,2026-12-16,SBUX,STARBUCKS CORP,alias
 NY,Federal Express Corporation (Multiple Regions),2026-03-27,2026-08-03,36,"299 Cayuga Road  Cheektowaga, NY, 14225",Closure,2026-12-16,FDX,FEDEX CORP,alias
-IL,Walmart Inc.,2026-03-27,,111,Matteson,State,2026-12-16,WMT,Walmart Inc.,alias
+WA,Starbucks,2026-03-27,2026-03-29,69,Seattle,Closure,2026-12-16,SBUX,STARBUCKS CORP,alias
+UT,"ProFrac Services, LLC",2026-03-27,,157,Vernal,,2026-12-16,ACDC,ProFrac Holding Corp.,starts with
 MD,General Dynamics Information Technology,2026-03-27,2026-05-29,21,"4600 Sangamore Road Bethesda, MD 20816",Mass Layoff - No Recall,2026-12-16,GD,GENERAL DYNAMICS CORP,alias
+IL,Walmart Inc.,2026-03-27,,111,Matteson,State,2026-12-16,WMT,Walmart Inc.,alias
 OK,CAE USA Inc,2026-03-25,,,Altus AFB,Plant Closing,2026-12-16,CAE,CAE INC,exact
-NY,Federal Express Corporation (Multiple Regions),2026-03-24,2026-08-03,22,"6313 Running Ridge  Syracuse, NY, 13212",Closure,2026-12-16,FDX,FEDEX CORP,alias
 TN,Titan International,2026-03-24,2026-05-18,153,,,2026-12-16,TWI,TITAN INTERNATIONAL INC,exact
 NY,Federal Express Corporation (Multiple Regions),2026-03-24,2026-08-03,12,"747 Warren Road  Ithaca, NY, 14850",Closure,2026-12-16,FDX,FEDEX CORP,alias
+NY,Federal Express Corporation (Multiple Regions),2026-03-24,2026-08-03,22,"6313 Running Ridge  Syracuse, NY, 13212",Closure,2026-12-16,FDX,FEDEX CORP,alias
 NY,Federal Express Corporation (Multiple Regions),2026-03-23,2026-08-03,31,"2123 Link Drive  Binghamton, NY, 13904",Closure,2026-12-16,FDX,FEDEX CORP,alias
 NY,Federal Express Corporation (Multiple Regions),2026-03-23,2026-08-03,32,"358 Sing Sing Road  Horseheads, NY, 14845",Closure,2026-12-16,FDX,FEDEX CORP,alias
 NY,Federal Express Corporation (Multiple Regions),2026-03-23,2026-08-03,31,"115 Dry Road  Oriskany, NY, 13424",Closure,2026-12-16,FDX,FEDEX CORP,alias
@@ -231,75 +231,76 @@ NY,"NBCUniversal Media, LLC",2026-03-13,2026-06-11,123,"30 Rockefeller Plaza  Ne
 WA,"Atlassian US, Inc.",2026-03-11,2026-03-13,63,Bellevue,Layoff,2026-12-16,TEAM,Atlassian Corp,exact
 MD,Amentum,2026-03-09,2026-05-03,9,"10530 Riverview Road Fort Washington, MD 20744",Mass Layoff - No Recall,2026-12-16,AMTM,"Amentum Holdings, Inc.",exact
 MD,Amentum,2026-03-09,2026-05-03,27,"4251 Suitland Road Suitland, MD 20746",Mass Layoff - No Recall,2026-12-16,AMTM,"Amentum Holdings, Inc.",exact
-NY,Morgan Stanley,2026-03-05,2026-05-27,82,"750 Seventh Ave  New York, NY, 10019",Layoff,2026-12-16,MS,MORGAN STANLEY,alias
-NY,Morgan Stanley,2026-03-05,2026-05-27,1,"One Penn Plaza  New York, NY, 10119",Layoff,2026-12-16,MS,MORGAN STANLEY,alias
-NY,Morgan Stanley,2026-03-05,2026-05-27,61,"1633 Broadway  New York, NY, 10019",Layoff,2026-12-16,MS,MORGAN STANLEY,alias
 NY,Morgan Stanley,2026-03-05,2026-05-27,120,"1585 Broadway  New York, NY, 10036",Layoff,2026-12-16,MS,MORGAN STANLEY,alias
-NY,Morgan Stanley,2026-03-05,2026-05-27,2,"399 Park Ave  New York, NY, 10022",Layoff,2026-12-16,MS,MORGAN STANLEY,alias
-NY,Morgan Stanley,2026-03-05,2026-05-27,1,"100 Park Ave  New York, NY, 10017",Layoff,2026-12-16,MS,MORGAN STANLEY,alias
+NY,Morgan Stanley,2026-03-05,2026-05-27,61,"1633 Broadway  New York, NY, 10019",Layoff,2026-12-16,MS,MORGAN STANLEY,alias
+NY,Morgan Stanley,2026-03-05,2026-05-27,1,"One Penn Plaza  New York, NY, 10119",Layoff,2026-12-16,MS,MORGAN STANLEY,alias
+NY,Morgan Stanley,2026-03-05,2026-05-27,82,"750 Seventh Ave  New York, NY, 10019",Layoff,2026-12-16,MS,MORGAN STANLEY,alias
 NY,Morgan Stanley,2026-03-05,2026-05-27,7,"55 East 52nd Street  New York, NY, 10055",Layoff,2026-12-16,MS,MORGAN STANLEY,alias
+NY,Morgan Stanley,2026-03-05,2026-05-27,1,"100 Park Ave  New York, NY, 10017",Layoff,2026-12-16,MS,MORGAN STANLEY,alias
+NY,Morgan Stanley,2026-03-05,2026-05-27,2,"399 Park Ave  New York, NY, 10022",Layoff,2026-12-16,MS,MORGAN STANLEY,alias
 NJ,JP Morgan Chase,2026-03-04,2026-05-03,120,Jersey City,,2026-12-16,JPM,JPMORGAN CHASE & CO,alias
-CT,Stanley Black and Decker,2026-03-03,,300,New Britain,,2026-12-16,SWK,"STANLEY BLACK & DECKER, INC.",exact
-IA,Wells Fargo,2026-03-03,2026-05-02,7,West Des Moines,Amendment - Additional Employees,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
 PA,Federal Express Corporation,2026-03-03,2026-05-02,63,"1000 Sathers Drive, Pittston, PA  18640",Closing,2026-12-16,FDX,FEDEX CORP,alias
+IA,Wells Fargo,2026-03-03,2026-05-02,7,West Des Moines,Amendment - Additional Employees,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
+CT,Stanley Black and Decker,2026-03-03,,300,New Britain,,2026-12-16,SWK,"STANLEY BLACK & DECKER, INC.",exact
 WA,"MicroVision, Inc.",2026-03-02,2026-04-30,49,Redmond,Layoff,2026-12-16,MVIS,"MICROVISION, INC.",exact
-NJ,Walmart,2026-03-02,2026-05-01,100,Hoboken,,2026-12-16,WMT,Walmart Inc.,alias
 NY,The Coca-Cola Company,2026-03-02,2026-05-31,41,"17-20 Whitestone Expressway Suite 500 Whitestone, NY, 11357",Layoff,2026-12-16,KO,COCA COLA CO,exact
+NJ,Walmart,2026-03-02,2026-05-01,100,Hoboken,,2026-12-16,WMT,Walmart Inc.,alias
 NJ,Amazon,2026-02-27,2026-04-28,240,"Passaic, Bergen, Monmouth, Hudson, Statewide",,2026-12-16,AMZN,AMAZON COM INC,alias
-NY,Amazon (Western),2026-02-27,2026-05-30,542,"4201 Walden Ave  Lancaster, NY, 14086",Closure,2026-12-16,AMZN,AMAZON COM INC,alias
 PA,Amazon Fresh,2026-02-27,2026-04-28,983,"555 Spring Garden St Philadelphia, PA 19123 (approx. 205 emp",Layoff,2026-12-16,AMZN,AMAZON COM INC,alias
-CO,Block,2026-02-26,2026-04-28,61,,,2026-12-16,XYZ,"Block, Inc.",exact
+NY,Amazon (Western),2026-02-27,2026-05-30,542,"4201 Walden Ave  Lancaster, NY, 14086",Closure,2026-12-16,AMZN,AMAZON COM INC,alias
 AZ,"Block, Inc.",2026-02-26,,83,Oakland,WARN,2026-12-16,XYZ,"Block, Inc.",alias
+CO,Block,2026-02-26,2026-04-28,61,,,2026-12-16,XYZ,"Block, Inc.",exact
 NY,Seaport Entertainment Management LLC,2026-02-23,2026-02-23,93,"96 South Street  New York, NY, 10038",Closure,2026-12-16,SEG,Seaport Entertainment Group Inc.,starts with
-MD,"Lowe’s Companies, Inc.",2026-02-17,,5,"1000 Lowe’s Blvd. Mooresville, NC 28117",Mass Layoff - No Recall,2026-12-16,LOW,LOWES COMPANIES INC,alias
-IA,Wells Fargo,2026-02-17,2026-04-18,2,West Des Moines,Mass Layoff - Additional Employees,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
 IA,Whirlpool Corporation,2026-02-17,2026-03-09,341,Amana,Mass Layoff,2026-12-16,WHR,WHIRLPOOL CORP /DE/,exact
+IA,Wells Fargo,2026-02-17,2026-04-18,2,West Des Moines,Mass Layoff - Additional Employees,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
+MD,"Lowe’s Companies, Inc.",2026-02-17,,5,"1000 Lowe’s Blvd. Mooresville, NC 28117",Mass Layoff - No Recall,2026-12-16,LOW,LOWES COMPANIES INC,alias
 AZ,"Lowe's Companies, Inc.",2026-02-16,,12,Mooresville,WARN,2026-12-16,LOW,LOWES COMPANIES INC,alias
 OH,Lowe's Companies,2026-02-16,2026-04-19,17,Unknown/Unknown,Layoff,2026-12-16,LOW,LOWES COMPANIES INC,alias
 AZ,"Lowe's Companies, Inc.",2026-02-16,,,Mooresville,WARN,2026-12-16,LOW,LOWES COMPANIES INC,alias
 KS,Lowe's,2026-02-13,,3,Charlotte,WARN,2026-12-16,LOW,LOWES COMPANIES INC,alias
+KS,Lowe's,2026-02-13,,,Charlotte,WARN,2026-12-21,LOW,LOWES COMPANIES INC,alias
 NY,The Bank of Nova Scotia,2026-02-11,2026-06-30,15,"250 Vesey Street  New York, NY, 10281",Closure,2026-12-16,BNS,BANK OF NOVA SCOTIA,exact
 NY,McKesson,2026-02-10,2026-05-18,78,"2700 North America Drive  West Seneca, NY, 14224",Closure,2026-12-16,MCK,MCKESSON CORP,exact
 CT,CVS Heath - Aetna,2026-02-04,,313,Hartford - Remote,,2026-12-16,CVS,CVS HEALTH Corp,alias
-IA,Wells Fargo,2026-02-03,2026-04-04,49,West Des Moines,Mass Layoff,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
 KY,PARSONS CORPORATION,2026-02-03,2026-04-16,,,Closure,2026-12-16,PSN,PARSONS CORP,exact
+IA,Wells Fargo,2026-02-03,2026-04-04,49,West Des Moines,Mass Layoff,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
 OH,First Financial Bancorp,2026-02-02,2026-03-19,56,Seville/Medina,Layoff,2026-12-16,FFBC,FIRST FINANCIAL BANCORP /OH/,exact
 WA,T-Mobile,2026-02-02,2026-04-02,637,Various locations in Washington,Layoff,2026-12-16,TMUS,"T-Mobile US, Inc.",alias
 KY,"T-Mobile USA, Inc.",2026-01-31,2026-04-02,,,Layoff,2026-12-16,TMUS,"T-Mobile US, Inc.",alias
 OH,Goodyear Tire & Rubber Company,2026-01-30,2026-03-31,85,Findlay/Hancock,Closure,2026-12-16,GT,GOODYEAR TIRE & RUBBER CO /OH/,exact
-WA,Amazon,2026-01-30,2026-04-28,2198,Various locations in Washington,Layoff,2026-12-16,AMZN,AMAZON COM INC,alias
 WA,International Paper Company,2026-01-30,2026-04-03,102,Union Gap,Closure,2026-12-16,IP,INTERNATIONAL PAPER CO /NEW/,exact
+WA,Amazon,2026-01-30,2026-04-28,2198,Various locations in Washington,Layoff,2026-12-16,AMZN,AMAZON COM INC,alias
 OR,Kroger-00240,2026-01-29,2026-04-05,4,Milwaukie,Permanent closure,2026-12-16,KR,KROGER CO,alias
 OR,Kroger-00516,2026-01-29,2026-04-05,3,Wilsonville,Permanent closure,2026-12-16,KR,KROGER CO,alias
-OR,Kroger-00150-Prime,2026-01-29,2026-04-05,4,Portland,Permanent closure,2026-12-16,KR,KROGER CO,alias
+OR,Kroger-00255,2026-01-29,2026-04-05,4,Portland,Permanent closure,2026-12-16,KR,KROGER CO,alias
 OR,Kroger-00125-Prime,2026-01-29,2026-04-05,4,North Tabor,Permanent closure,2026-12-16,KR,KROGER CO,alias
-OR,Kroger-00075-Prime,2026-01-29,2026-04-05,4,Portland,Permanent closure,2026-12-16,KR,KROGER CO,alias
+OR,Kroger-00090,2026-01-29,2026-04-05,4,Salem,Permanent closure,2026-12-16,KR,KROGER CO,alias
 OR,Kroger-00153,2026-01-29,2026-04-05,4,Happy Valley,Permanent closure,2026-12-16,KR,KROGER CO,alias
-OR,Kroger-00063,2026-01-29,2026-04-05,4,Clackamas,Permanent closure,2026-12-16,KR,KROGER CO,alias
-OR,Kroger-00660,2026-01-29,2026-04-05,3,Wood Village,Permanent closure,2026-12-16,KR,KROGER CO,alias
-OR,Kroger-00360-Prime,2026-01-29,2026-04-05,4,Portland,Permanent closure,2026-12-16,KR,KROGER CO,alias
 OR,Kroger-00417,2026-01-29,2026-04-05,3,Eugene,Permanent closure,2026-12-16,KR,KROGER CO,alias
 OR,Kroger-00128-Prime,2026-01-29,2026-04-05,4,Portland,Permanent closure,2026-12-16,KR,KROGER CO,alias
-OR,Kroger-00255,2026-01-29,2026-04-05,4,Portland,Permanent closure,2026-12-16,KR,KROGER CO,alias
-OR,Kroger-00127-Prime,2026-01-29,2026-04-05,4,Powell Valley,Permanent closure,2026-12-16,KR,KROGER CO,alias
-OR,Kroger-00040,2026-01-29,2026-04-05,4,Portland,Permanent closure,2026-12-16,KR,KROGER CO,alias
-OR,Kroger-00035,2026-01-29,2026-04-05,3,Beaverton,Permanent closure,2026-12-16,KR,KROGER CO,alias
-OR,Kroger-00600-Prime,2026-01-29,2026-04-05,4,Portland,Permanent closure,2026-12-16,KR,KROGER CO,alias
-OR,Kroger-00090,2026-01-29,2026-04-05,4,Salem,Permanent closure,2026-12-16,KR,KROGER CO,alias
 OR,Kroger-00135,2026-01-29,2026-04-05,4,Portland,Permanent closure,2026-12-16,KR,KROGER CO,alias
-MD,Amazon - MAT8 facility,2026-01-28,2026-04-28,156,"6711 Ritchie Highway Glen Burnie, MD 21061",Plant Closure,2026-12-16,AMZN,AMAZON COM INC,alias
-WA,Amazon,2026-01-28,2026-04-28,401,Various locations in Washington,Closure,2026-12-16,AMZN,AMAZON COM INC,alias
+OR,Kroger-00150-Prime,2026-01-29,2026-04-05,4,Portland,Permanent closure,2026-12-16,KR,KROGER CO,alias
+OR,Kroger-00127-Prime,2026-01-29,2026-04-05,4,Powell Valley,Permanent closure,2026-12-16,KR,KROGER CO,alias
+OR,Kroger-00360-Prime,2026-01-29,2026-04-05,4,Portland,Permanent closure,2026-12-16,KR,KROGER CO,alias
+OR,Kroger-00075-Prime,2026-01-29,2026-04-05,4,Portland,Permanent closure,2026-12-16,KR,KROGER CO,alias
+OR,Kroger-00063,2026-01-29,2026-04-05,4,Clackamas,Permanent closure,2026-12-16,KR,KROGER CO,alias
+OR,Kroger-00600-Prime,2026-01-29,2026-04-05,4,Portland,Permanent closure,2026-12-16,KR,KROGER CO,alias
+OR,Kroger-00660,2026-01-29,2026-04-05,3,Wood Village,Permanent closure,2026-12-16,KR,KROGER CO,alias
+OR,Kroger-00035,2026-01-29,2026-04-05,3,Beaverton,Permanent closure,2026-12-16,KR,KROGER CO,alias
+OR,Kroger-00040,2026-01-29,2026-04-05,4,Portland,Permanent closure,2026-12-16,KR,KROGER CO,alias
 MD,Amazon - MAV2 facility,2026-01-28,2026-04-28,184,"12263 Prosperity Drive Silver Spring, MD 20904",Plant Closure,2026-12-16,AMZN,AMAZON COM INC,alias
+MD,Amazon - MAF1 facility,2026-01-28,2026-04-28,129,"5463 Wisconsin Ave. Chevy Chase, MD 20815",Plant Closure,2026-12-16,AMZN,AMAZON COM INC,alias
 MD,Amazon - MAG5 facility,2026-01-28,2026-04-28,118,"8525 Chevy Chase Lake Terrace Chevy Chase, MD 20815",Plant Closure,2026-12-16,AMZN,AMAZON COM INC,alias
+MD,Amazon - MAT8 facility,2026-01-28,2026-04-28,156,"6711 Ritchie Highway Glen Burnie, MD 21061",Plant Closure,2026-12-16,AMZN,AMAZON COM INC,alias
+MD,Amazon - MAH5 facility,2026-01-28,2026-04-28,155,"15790 Shady Grove Road Gaithersburg, MD 20877",Plant Closure,2026-12-16,AMZN,AMAZON COM INC,alias
+WA,"Expedia, Inc.",2026-01-28,2026-04-01,162,Seattle,Layoff,2026-12-16,EXPE,"Expedia Group, Inc.",exact
+WA,Amazon,2026-01-28,2026-04-28,401,Various locations in Washington,Closure,2026-12-16,AMZN,AMAZON COM INC,alias
 VA,Amazon,2026-01-28,2026-04-27,691,"Fairfax, Franconia, Lorton, Alexandria &amp; Falls church VA",Layoff,2026-12-16,AMZN,AMAZON COM INC,alias
 NY,Amazon,2026-01-28,2026-04-28,135,"1440 Broadway  New York City, NY, 10018",Layoff,2026-12-16,AMZN,AMAZON COM INC,alias
-MD,Amazon - MAF1 facility,2026-01-28,2026-04-28,129,"5463 Wisconsin Ave. Chevy Chase, MD 20815",Plant Closure,2026-12-16,AMZN,AMAZON COM INC,alias
-WA,"Expedia, Inc.",2026-01-28,2026-04-01,162,Seattle,Layoff,2026-12-16,EXPE,"Expedia Group, Inc.",exact
-MD,Amazon - MAH5 facility,2026-01-28,2026-04-28,155,"15790 Shady Grove Road Gaithersburg, MD 20877",Plant Closure,2026-12-16,AMZN,AMAZON COM INC,alias
-NY,Krispy Kreme Doughnut Corporation,2026-01-27,2026-04-30,52,"535 Havemeyer Avenue  Bronx, NY, 10473",Layoff,2026-12-16,DNUT,"Krispy Kreme, Inc.",starts with
-TN,"NIKE Retail Services, Inc.",2026-01-27,2026-04-03,583,,,2026-12-16,NKE,"NIKE, Inc.",alias
 NY,Amazon (Long Island),2026-01-27,2026-04-28,44,"4054 Nesconset Highway  East Setauket, NY, 11733",Closure,2026-12-16,AMZN,AMAZON COM INC,alias
 NY,Amazon (Long Island),2026-01-27,2026-04-28,71,"3620 Long Beach Rd  Oceanside, NY, 11572",Closure,2026-12-16,AMZN,AMAZON COM INC,alias
+NY,Krispy Kreme Doughnut Corporation,2026-01-27,2026-04-30,52,"535 Havemeyer Avenue  Bronx, NY, 10473",Layoff,2026-12-16,DNUT,"Krispy Kreme, Inc.",starts with
+TN,"NIKE Retail Services, Inc.",2026-01-27,2026-04-03,583,,,2026-12-16,NKE,"NIKE, Inc.",alias
 OK,TTEC,2026-01-26,,,,Plant Closing,2026-12-16,TTEC,"TTEC Holdings, Inc.",exact
 NE,Tyson Extension - Lexington,2026-01-21,,294,,,2026-12-16,TSN,"TYSON FOODS, INC.",alias
 IL,"GXO Logistics Supply Chain, Inc.",2026-01-21,,32,Romeoville,State,2026-12-16,GXO,"GXO Logistics, Inc.",starts with
@@ -322,13 +323,13 @@ TN,Archer Daniels Midland Company,2025-12-19,2026-01-30,95,,,2026-12-16,ADM,Arch
 MD,General Dynamics Information Technology,2025-12-16,2026-02-13,54,"5600-5601 Fishers Lane Rockville, MD 20852",Mass Layoff - No Recall,2026-12-16,GD,GENERAL DYNAMICS CORP,alias
 KY,PARSONS CORPORATION,2025-12-15,2026-01-16,,,Closure,2026-12-16,PSN,PARSONS CORP,exact
 WA,Amazon,2025-12-13,2026-02-02,84,Seattle & Bellevue,Layoff,2026-12-16,AMZN,AMAZON COM INC,alias
-ME,Charter Communications,2025-12-10,,176,Portland,WARN,2026-12-16,CHTR,"CHARTER COMMUNICATIONS, INC. /MO/",alias
 ME,Charter Communications,2025-12-10,,,Portland,WARN,2026-12-16,CHTR,"CHARTER COMMUNICATIONS, INC. /MO/",alias
+ME,Charter Communications,2025-12-10,,176,Portland,WARN,2026-12-16,CHTR,"CHARTER COMMUNICATIONS, INC. /MO/",alias
 OR,Wells Fargo and Company - 5th Ave. Port,2025-12-09,2026-02-06,3,Portland,Reduction,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
-MD,"The Cheesecake Factory Restaurants, Inc.",2025-12-04,2026-01-24,115,"201 E. Pratt Street Baltimore, MD 21202",Plant Closure,2026-12-16,CAKE,CHEESECAKE FACTORY INC,starts with
 NJ,Optum Select Management,2025-12-04,2026-02-02,11,"Eden Prairie, Minnesota (Offices throughout NJ)",,2026-12-16,UNH,UNITEDHEALTH GROUP INC,alias
-TN,Kroger Fulfillment Network LLC,2025-12-03,2026-02-01,132,,,2026-12-16,KR,KROGER CO,alias
+MD,"The Cheesecake Factory Restaurants, Inc.",2025-12-04,2026-01-24,115,"201 E. Pratt Street Baltimore, MD 21202",Plant Closure,2026-12-16,CAKE,CHEESECAKE FACTORY INC,starts with
 OK,Kroger,2025-12-03,,,Oklahoma City,Plant Closing,2026-12-16,KR,KROGER CO,alias
+TN,Kroger Fulfillment Network LLC,2025-12-03,2026-02-01,132,,,2026-12-16,KR,KROGER CO,alias
 NJ,Amazon,2025-11-27,2026-01-26,72,Jersey City,,2026-12-16,AMZN,AMAZON COM INC,alias
 NJ,Starbucks Coffee Company,2025-11-26,2026-01-25,47,"West New York, Fort Lee, Morristown, Whiting Commons",,2026-12-16,SBUX,STARBUCKS CORP,alias
 MD,Kroger Fulfillment Network LLC,2025-11-24,2026-02-01,83,"7106 Geoffrey Way Frederick, MD 21704",Plant Closure,2026-12-16,KR,KROGER CO,alias
@@ -336,16 +337,16 @@ NE,Tyson - Lexington,2025-11-21,,3212,,,2026-12-16,TSN,"TYSON FOODS, INC.",alias
 WA,Verizon,2025-11-21,2026-01-23,165,Various locations in Washington,Layoff,2026-12-16,VZ,VERIZON COMMUNICATIONS INC,alias
 VA,Harris Teeter,2025-11-18,2026-02-01,91,Franconia VA,Closure,2026-12-16,KR,KROGER CO,alias
 IL,Kroger,2025-11-16,,72,Maywood,State,2026-12-16,KR,KROGER CO,alias
-TN,Edgewell Personal Care,2025-11-14,2026-06-01,132,,,2026-12-16,EPC,EDGEWELL PERSONAL CARE Co,exact
 VA,Amazon-BWI1,2025-11-14,2026-01-30,247,Sterling VA,Closure,2026-12-16,AMZN,AMAZON COM INC,alias
+TN,Edgewell Personal Care,2025-11-14,2026-06-01,132,,,2026-12-16,EPC,EDGEWELL PERSONAL CARE Co,exact
 AZ,Evernorth Care Group,2025-11-11,,143,Scottsdale,WARN,2026-12-16,CI,Cigna Group,alias
 IL,"Oak Street Health MSO, LLC",2025-11-07,,219,Chicago,State,2026-12-16,CVS,CVS HEALTH Corp,alias
-WA,TransAlta,2025-10-30,2026-01-05,72,Centralia,Layoff,2026-12-16,TAC,TRANSALTA CORP,exact
 TN,GM - Ultium Cells Facility,2025-10-30,2026-01-05,710,,,2026-12-16,GM,General Motors Co,alias
+WA,TransAlta,2025-10-30,2026-01-05,72,Centralia,Layoff,2026-12-16,TAC,TRANSALTA CORP,exact
+OR,Wells Fargo and Company - Walker Rd. Hi,2025-10-28,2025-12-26,263,Hillsboro,Permanent closure,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
 OR,Wells Fargo and Company - 5th Ave. Port,2025-10-28,2025-12-26,34,Portland,Large Layoff - 10 or more workers,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
 OR,Wells Fargo and Company - Hawthorne Ave,2025-10-28,2025-12-26,147,Salem,Large Layoff - 10 or more workers,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
 OR,Wells Fargo and Company - Walker Rd. Hi,2025-10-28,2026-03-20,2,Hillsboro,Reduction,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
-OR,Wells Fargo and Company - Walker Rd. Hi,2025-10-28,2025-12-26,263,Hillsboro,Permanent closure,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
 WA,Amazon,2025-10-28,2026-01-26,2303,Various locations in Washington,Layoff,2026-12-16,AMZN,AMAZON COM INC,alias
 UT,Owens Corning,2025-10-27,,67,Nephi,,2026-12-16,OC,Owens Corning,exact
 WA,"Meta Platforms, Inc",2025-10-23,2025-12-22,101,"Seattle, Bellevue, Redmond",Layoff,2026-12-16,META,"Meta Platforms, Inc.",alias
@@ -356,42 +357,42 @@ MD,Comcast Corporation (Beltway Integrated Supply Chain Operations),2025-10-07,2
 PA,Starbucks,2025-10-06,2025-12-05,,"1500 Market Street, Philadelphia, PA  19102, 1900 Market St",Closing,2026-12-16,SBUX,STARBUCKS CORP,alias
 WA,Starbucks,2025-10-03,2025-12-05,338,Various locations in Washington,Closure,2026-12-16,SBUX,STARBUCKS CORP,alias
 WA,"Oracle America, Inc.",2025-10-01,2025-11-03,4,Seattle,Layoff,2026-12-16,ORCL,ORACLE CORP,alias
-CO,Newmont,2025-10-01,2025-11-30,23,,,2026-12-16,NEM,NEWMONT Corp /DE/,exact
 CO,Amentum,2025-10-01,2025-12-01,10,,,2026-12-16,AMTM,"Amentum Holdings, Inc.",exact
+CO,Newmont,2025-10-01,2025-11-30,23,,,2026-12-16,NEM,NEWMONT Corp /DE/,exact
 OR,Wells Fargo Center - Portland,2025-09-30,2025-11-28,50,Portland,Large Layoff - 10 or more workers,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
-WA,Walmart,2025-09-29,2025-10-31,253,Federal Way,Closure,2026-12-16,WMT,Walmart Inc.,alias
 AL,Quest Diagnostics/Pack Health,2025-09-29,2025-11-28,98,Birmingham,Closure,2026-12-16,DGX,QUEST DIAGNOSTICS INC,starts with
+WA,Walmart,2025-09-29,2025-10-31,253,Federal Way,Closure,2026-12-16,WMT,Walmart Inc.,alias
 NJ,JP Morgan Chase,2025-09-25,2025-11-24,58,Jersey City,,2026-12-16,JPM,JPMORGAN CHASE & CO,alias
 MD,"MaxCyte, Inc. (MaxCyte Headquarters)",2025-09-23,2025-11-21,20,"9713 Key West Avenue Rockville, MD 20850",Mass Layoff - No Recall,2026-12-16,MXCT,"MAXCYTE, INC.",starts with
-PA,"Air Products and Chemicals, Inc.",2025-09-18,2025-11-17,14,"7331 William Avenue, Suite 300, Allentown, PA  18106",Layoff,2026-12-16,APD,"Air Products & Chemicals, Inc.",exact
 VA,ImmunityBio Inc.,2025-09-18,2025-11-17,1,Halifax Co.  VA,Layoff,2026-12-16,IBRX,"ImmunityBio, Inc.",exact
-NJ,Merck & Co.,2025-09-15,2025-11-14,58,Rahway,,2026-12-16,MRK,"Merck & Co., Inc.",alias
+PA,"Air Products and Chemicals, Inc.",2025-09-18,2025-11-17,14,"7331 William Avenue, Suite 300, Allentown, PA  18106",Layoff,2026-12-16,APD,"Air Products & Chemicals, Inc.",exact
 OR,Nike World Headquarters,2025-09-15,2025-12-15,69,Beaverton,Large Layoff - 10 or more workers,2026-12-16,NKE,"NIKE, Inc.",alias
-CO,Safeway Inc. Store 1721,2025-09-09,2025-11-07,53,,,2026-12-16,ACI,"Albertsons Companies, Inc.",alias
-CO,Safeway Inc. Store 1792,2025-09-09,2025-11-07,85,,,2026-12-16,ACI,"Albertsons Companies, Inc.",alias
-CO,Safeway Inc. Store 0017,2025-09-09,2025-11-07,62,,,2026-12-16,ACI,"Albertsons Companies, Inc.",alias
-CO,Safeway Inc. Store 0137,2025-09-09,2025-11-07,61,,,2026-12-16,ACI,"Albertsons Companies, Inc.",alias
-CO,Safeway Inc. Store 0862,2025-09-09,2025-11-07,54,,,2026-12-16,ACI,"Albertsons Companies, Inc.",alias
+NJ,Merck & Co.,2025-09-15,2025-11-14,58,Rahway,,2026-12-16,MRK,"Merck & Co., Inc.",alias
 CO,Safeway Inc. Store 2915,2025-09-09,2025-11-07,50,,,2026-12-16,ACI,"Albertsons Companies, Inc.",alias
-CO,Safeway Inc. Store 3723,2025-09-09,2025-11-07,60,,,2026-12-16,ACI,"Albertsons Companies, Inc.",alias
-CO,Safeway Inc. Store 0881,2025-09-09,2025-11-07,64,,,2026-12-16,ACI,"Albertsons Companies, Inc.",alias
+CO,Safeway Inc. Store 1792,2025-09-09,2025-11-07,85,,,2026-12-16,ACI,"Albertsons Companies, Inc.",alias
+CO,Safeway Inc. Store 1721,2025-09-09,2025-11-07,53,,,2026-12-16,ACI,"Albertsons Companies, Inc.",alias
 CO,Safeway Inc. Store 1038,2025-09-09,2025-11-07,65,,,2026-12-16,ACI,"Albertsons Companies, Inc.",alias
-NE,Safeway Store 2563,2025-09-09,,49,,,2026-12-16,ACI,"Albertsons Companies, Inc.",alias
+CO,Safeway Inc. Store 0881,2025-09-09,2025-11-07,64,,,2026-12-16,ACI,"Albertsons Companies, Inc.",alias
+CO,Safeway Inc. Store 0862,2025-09-09,2025-11-07,54,,,2026-12-16,ACI,"Albertsons Companies, Inc.",alias
 CO,Safeway Inc. Store 0835,2025-09-09,2025-11-07,63,,,2026-12-16,ACI,"Albertsons Companies, Inc.",alias
+CO,Safeway Inc. Store 0017,2025-09-09,2025-11-07,62,,,2026-12-16,ACI,"Albertsons Companies, Inc.",alias
+NE,Safeway Store 2563,2025-09-09,,49,,,2026-12-16,ACI,"Albertsons Companies, Inc.",alias
+CO,Safeway Inc. Store 3723,2025-09-09,2025-11-07,60,,,2026-12-16,ACI,"Albertsons Companies, Inc.",alias
+CO,Safeway Inc. Store 0137,2025-09-09,2025-11-07,61,,,2026-12-16,ACI,"Albertsons Companies, Inc.",alias
 WA,Microsoft,2025-09-08,2025-11-07,42,Redmond,Layoff,2026-12-16,MSFT,MICROSOFT CORP,alias
+WA,"Salesforce, Inc.",2025-09-02,2025-11-03,93,"Seattle, Bellevue",Layoff,2026-12-16,CRM,"Salesforce, Inc.",alias
 MD,EchoStar Corporation,2025-09-02,2025-11-01,17,"8830 Stanford Boulevard Suites 160-180 Columbia, MD 21045",Mass Layoff - No Recall,2026-12-16,ECHO,EchoStar CORP,exact
 WA,"Oracle America, Inc.",2025-09-02,2025-11-03,101,Seattle,Layoff,2026-12-16,ORCL,ORACLE CORP,alias
-WA,"Salesforce, Inc.",2025-09-02,2025-11-03,93,"Seattle, Bellevue",Layoff,2026-12-16,CRM,"Salesforce, Inc.",alias
 CO,Newmont,2025-08-28,2025-10-28,19,,,2026-12-16,NEM,NEWMONT Corp /DE/,exact
 DC,Target,2025-08-27,2025-11-01,44,,2,2026-12-16,TGT,TARGET CORP,exact
 TN,FedEx Supply Chain,2025-08-27,2025-10-11,611,,,2026-12-16,FDX,FEDEX CORP,alias
+WA,Pfizer,2025-08-25,2025-08-25,100,Bothell,Layoff,2026-12-16,PFE,PFIZER INC,alias
 CO,Amentum,2025-08-25,2025-10-31,60,,,2026-12-16,AMTM,"Amentum Holdings, Inc.",exact
 AZ,Intel Corporation,2025-08-25,,97,Chandler,WARN,2026-12-16,INTC,INTEL CORP,alias
-WA,Pfizer,2025-08-25,2025-08-25,100,Bothell,Layoff,2026-12-16,PFE,PFIZER INC,alias
 WA,Fred Meyer,2025-08-22,2025-10-18,201,Seattle,Closure,2026-12-16,KR,KROGER CO,alias
-WA,Fred Meyer,2025-08-22,2025-10-18,194,Redmond,Closure,2026-12-16,KR,KROGER CO,alias
-WA,Fred Meyer,2025-08-22,2025-10-17,172,Kent,Closure,2026-12-16,KR,KROGER CO,alias
 WA,Fred Meyer,2025-08-22,2025-10-17,189,Everett,Closure,2026-12-16,KR,KROGER CO,alias
+WA,Fred Meyer,2025-08-22,2025-10-17,172,Kent,Closure,2026-12-16,KR,KROGER CO,alias
+WA,Fred Meyer,2025-08-22,2025-10-18,194,Redmond,Closure,2026-12-16,KR,KROGER CO,alias
 MD,Atlantic Union Bankshares Corporation (Atlantic Union),2025-08-18,2025-10-15,51,6831 Benjamin Franklin Drive (Columbia Gateway Building) Col,Mass Layoff - No Recall,2026-12-16,AUB,Atlantic Union Bankshares Corp,starts with
 WA,T-Mobile,2025-08-15,2025-10-13,131,King County,Layoff,2026-12-16,TMUS,"T-Mobile US, Inc.",alias
 WA,"Oracle America, Inc.",2025-08-13,2025-10-13,161,Seattle,Layoff,2026-12-16,ORCL,ORACLE CORP,alias
@@ -399,28 +400,28 @@ WA,"F5, Inc.",2025-08-12,2025-10-15,106,Seattle and Liberty Lake,Layoff,2026-12-
 WA,"Block, Inc.",2025-08-12,2025-10-13,4,Statewide,Layoff,2026-12-16,XYZ,"Block, Inc.",alias
 CO,Block Inc.,2025-08-12,2025-10-13,2,,,2026-12-16,XYZ,"Block, Inc.",alias
 IN,Target Corp. Distribution Center,2025-08-05,,201,Indianapolis,CL,2026-12-16,TGT,TARGET CORP,alias
-WA,Microsoft,2025-08-04,2025-10-03,40,Redmond,Layoff,2026-12-16,MSFT,MICROSOFT CORP,alias
-WA,Jack in the Box,2025-08-04,2025-10-03,13,Seattle,Closure,2026-12-16,JACK,JACK IN THE BOX INC,exact
 IN,Navient Solutions LLC,2025-08-04,,128,Fishers,L/O,2026-12-16,NAVI,"Navient Holdings, Inc.",starts with
+WA,Jack in the Box,2025-08-04,2025-10-03,13,Seattle,Closure,2026-12-16,JACK,JACK IN THE BOX INC,exact
+WA,Microsoft,2025-08-04,2025-10-03,40,Redmond,Layoff,2026-12-16,MSFT,MICROSOFT CORP,alias
 CO,Amentum,2025-07-30,2025-10-31,55,,,2026-12-16,AMTM,"Amentum Holdings, Inc.",exact
 WA,Fred Meyer,2025-07-29,2025-09-27,226,Tacoma,Closure,2026-12-16,KR,KROGER CO,alias
 MD,BioNTech US Inc.,2025-07-18,2025-09-16,32,"25 West Watkins Mill Road Gaithersburg, MD 20878",Mass Layoff - No Recall,2026-12-16,BNTX,BioNTech SE,exact
-WA,Jack in the Box,2025-07-14,2025-09-10,14,Tukwila,Closure,2026-12-16,JACK,JACK IN THE BOX INC,exact
 WA,Jack in the Box,2025-07-14,2025-09-10,12,Seattle,Closure,2026-12-16,JACK,JACK IN THE BOX INC,exact
+WA,Jack in the Box,2025-07-14,2025-09-10,14,Tukwila,Closure,2026-12-16,JACK,JACK IN THE BOX INC,exact
 NE,Eaton Corporation,2025-07-10,,219,,,2026-12-16,ETN,Eaton Corp plc,exact
 AZ,Intel Corporation,2025-07-07,,696,Chandler,WARN,2026-12-16,INTC,INTEL CORP,alias
 MD,"L3Harris Technologies, Inc.",2025-07-03,2025-09-10,31,"7138 Columbia Gateway Drive, Suite 100 and 7130 Columbia Gat",Mass Layoff - No Recall,2026-12-16,LHX,"L3HARRIS TECHNOLOGIES, INC. /DE/",exact
 VA,Amentum Operations and Maintenance Services,2025-07-02,2025-08-31,56,Richmond VA,Layoff,2026-12-16,AMTM,"Amentum Holdings, Inc.",starts with
 WA,Microsoft,2025-07-02,2025-08-31,830,Redmond and Bellevue,Layoff,2026-12-16,MSFT,MICROSOFT CORP,alias
 NE,Federal Express Corporation,2025-06-30,,102,,,2026-12-16,FDX,FEDEX CORP,alias
-SC,"Compass Group USA, Inc. (dba Chartwells)",2025-06-30,,350,Spartanburg,,2026-12-16,COMP,"Compass, Inc.",exact
 NJ,Accenture,2025-06-30,2025-08-29,71,Morristown,,2026-12-16,ACN,Accenture plc,exact
+SC,"Compass Group USA, Inc. (dba Chartwells)",2025-06-30,,350,Spartanburg,,2026-12-16,COMP,"Compass, Inc.",exact
 IL,Compass Group,2025-06-25,,27,Joliet,State,2026-12-16,COMP,"Compass, Inc.",exact
 CO,Amentum,2025-06-24,2025-09-30,135,,,2026-12-16,AMTM,"Amentum Holdings, Inc.",exact
 NJ,Walmart,2025-06-23,2025-08-22,187,Hoboken,,2026-12-16,WMT,Walmart Inc.,alias
+AL,AT&T Alabama,2025-06-20,2025-09-20,73,Huntsville,Layoff,2026-12-16,T,AT&T INC.,alias
 VA,Kroger,2025-06-20,2025-08-22,81,Charlottesville VA,Closure,2026-12-16,KR,KROGER CO,alias
 WA,Amazon Fresh,2025-06-20,2025-08-19,125,Federal Way,Closure,2026-12-16,AMZN,AMAZON COM INC,alias
-AL,AT&T Alabama,2025-06-20,2025-09-20,73,Huntsville,Layoff,2026-12-16,T,AT&T INC.,alias
 PA,"Tyson Warehousing Services, LLC",2025-06-16,2025-08-15,314,"110 Keystone Boulevard East, Pottsville, PA  17901",Layoff,2026-12-16,TSN,"TYSON FOODS, INC.",alias
 MD,BioNTech Us Inc.,2025-06-13,2025-08-09,63,"930 Clopper Road and 948 Clopper Road Gaithersburg, MD 20878",Mass Layoff - No Recall,2026-12-16,BNTX,BioNTech SE,exact
 IL,"Tyson Foods, Inc.",2025-06-13,,259,Rochelle,State,2026-12-16,TSN,"TYSON FOODS, INC.",alias
@@ -439,34 +440,35 @@ IL,"LanzaTech Global, Inc.",2025-05-12,,44,Skokie,State,2026-12-16,LNZA,"LanzaTe
 PA,"Century Therapeutics, LLC",2025-05-12,2025-07-11,72,"25 North 38th Street, Philadelphia, PA 19104",Layoff,2026-12-16,IPSC,"Century Therapeutics, Inc.",exact
 AL,Oracle America Inc,2025-05-07,2025-06-30,65,Montgomery,Layoff,2026-12-16,ORCL,ORACLE CORP,alias
 WA,Starbucks,2025-05-05,2025-07-04,8,Seattle,Layoff,2026-12-16,SBUX,STARBUCKS CORP,alias
+CO,Chevron,2025-05-02,2025-07-01,125,,,2026-12-16,CVX,CHEVRON CORP,exact
 IL,Cleveland-Cliffs Riverdale LLC,2025-05-02,,281,Riverdale,State,2026-12-16,CLF,CLEVELAND-CLIFFS INC.,starts with
 IL,Bristol Myers Squibb,2025-05-02,,133,Libertyville,State,2026-12-16,BMY,BRISTOL MYERS SQUIBB CO,exact
-CO,Chevron,2025-05-02,2025-07-01,125,,,2026-12-16,CVX,CHEVRON CORP,exact
-PA,"Cleveland Cliffs Plate, LLC",2025-05-01,2025-06-30,107,"900 Conshohocken Road, Conshohocken, PA  19428",Layoff,2026-12-16,CLF,CLEVELAND-CLIFFS INC.,starts with
 PA,"Cleveland-Cliffs, Inc.",2025-05-01,2025-06-30,559,"215 South Front Street, Steelton, PA  17113",Layoff,2026-12-16,CLF,CLEVELAND-CLIFFS INC.,exact
-KS,Federal Express Corporation (FedEx),2025-04-30,,72,Wichita,WARN,2026-12-16,FDX,FEDEX CORP,alias
+PA,"Cleveland Cliffs Plate, LLC",2025-05-01,2025-06-30,107,"900 Conshohocken Road, Conshohocken, PA  19428",Layoff,2026-12-16,CLF,CLEVELAND-CLIFFS INC.,starts with
 MD,Leidos,2025-04-30,2025-06-30,19,"9737 Washingtonian Boulevard Gaithersburg, MD 20878",Mass Layoff - No Recall,2026-12-16,LDOS,"Leidos Holdings, Inc.",exact
-IL,Hubbell Incorporated,2025-04-24,,121,Freeburg,State,2026-12-16,HUBB,HUBBELL INC,exact
+KS,Federal Express Corporation (FedEx),2025-04-30,,72,Wichita,WARN,2026-12-16,FDX,FEDEX CORP,alias
+KS,Federal Express Corporation (FedEx),2025-04-30,,,Wichita,WARN,2026-12-21,FDX,FEDEX CORP,alias
 NJ,JP Morgan Chase Bank,2025-04-24,2025-06-23,145,Jersey City,,2026-12-16,JPM,JPMORGAN CHASE & CO,alias
+IL,Hubbell Incorporated,2025-04-24,,121,Freeburg,State,2026-12-16,HUBB,HUBBELL INC,exact
 TN,Adient,2025-04-23,2025-06-27,320,,,2026-12-16,ADNT,Adient plc,exact
 TN,Adient plc,2025-04-22,2025-06-27,95,,,2026-12-16,ADNT,Adient plc,exact
 NJ,Walmart,2025-04-14,2025-06-13,481,Hoboken,,2026-12-16,WMT,Walmart Inc.,alias
-MD,Leidos,2025-04-02,2025-06-01,16,"5202 Presidents Court, Suite 110 Frederick, MD 21703",Mass Layoff - No Recall,2026-12-16,LDOS,"Leidos Holdings, Inc.",exact
 IL,International Flavors & Fragrances Inc.,2025-04-02,,49,Thomson,State,2026-12-16,IFF,INTERNATIONAL FLAVORS & FRAGRANCES INC,exact
-TN,FedEx,2025-03-31,2025-05-09,217,,,2026-12-16,FDX,FEDEX CORP,alias
+MD,Leidos,2025-04-02,2025-06-01,16,"5202 Presidents Court, Suite 110 Frederick, MD 21703",Mass Layoff - No Recall,2026-12-16,LDOS,"Leidos Holdings, Inc.",exact
 VA,Leidos,2025-03-31,2025-05-30,29,Alexandria VA,Layoff,2026-12-16,LDOS,"Leidos Holdings, Inc.",exact
+TN,FedEx,2025-03-31,2025-05-09,217,,,2026-12-16,FDX,FEDEX CORP,alias
 AZ,General Dynamics Information Technology,2025-03-28,,110,Falls Church,WARN,2026-12-16,GD,GENERAL DYNAMICS CORP,alias
 OR,UPS,2025-03-28,2025-06-30,244,"Atlanta, GA",Temporary Layoff,2026-12-16,UPS,UNITED PARCEL SERVICE INC,alias
 MT,"Block, Inc",2025-03-27,2024-05-24,1,Unknown,,2026-12-16,XYZ,"Block, Inc.",alias
 OR,Safeway Store 4381,2025-03-26,2025-05-25,82,Baker City,Permanent closure,2026-12-16,ACI,"Albertsons Companies, Inc.",alias
-MD,"Compass Group USA, Inc. d/b/a Chartwells",2025-03-26,2025-05-23,123,"101 Braddock Road Frostburg, MD 21532",Plant Closure,2026-12-16,COMP,"Compass, Inc.",exact
 MD,"ICF International, Inc., through its subsidiaries ICF Incorporated, LLC, ICF Macro, Inc.",2025-03-26,2025-03-14,14,"530 Gaither Road, Suite 500 Rockville, MD 20850",Mass Layoff - No Recall,2026-12-16,ICFI,"ICF International, Inc.",starts with
+MD,"Compass Group USA, Inc. d/b/a Chartwells",2025-03-26,2025-05-23,123,"101 Braddock Road Frostburg, MD 21532",Plant Closure,2026-12-16,COMP,"Compass, Inc.",exact
 AZ,"Block, INC.",2025-03-25,,29,Oakland,WARN,2026-12-16,XYZ,"Block, Inc.",alias
 CO,Block Inc.,2025-03-25,2025-03-25,21,,,2026-12-16,XYZ,"Block, Inc.",alias
 CO,Amentum,2025-03-24,2025-05-01,93,,,2026-12-16,AMTM,"Amentum Holdings, Inc.",exact
 PA,"Torrid, LLC",2025-03-20,2025-05-19,8,"1001 Market Street, Space 2030, Philadelphia, PA  19107",Layoff,2026-12-16,CURV,Torrid Holdings Inc.,exact
-MD,"ICF International, Inc., through its subsidiaries ICF Incorporated, LLC, ICF Macro, Inc.",2025-03-12,2025-03-04,41,"530 Gaither Road, Suite 500 Rockville, MD 20850",Mass Layoff - No Recall,2026-12-16,ICFI,"ICF International, Inc.",starts with
 IL,ManpowerGroup US Inc.,2025-03-12,,46,Lake Zurich,State,2026-12-16,MAN,ManpowerGroup Inc.,exact
+MD,"ICF International, Inc., through its subsidiaries ICF Incorporated, LLC, ICF Macro, Inc.",2025-03-12,2025-03-04,41,"530 Gaither Road, Suite 500 Rockville, MD 20850",Mass Layoff - No Recall,2026-12-16,ICFI,"ICF International, Inc.",starts with
 VA,Amazon MAK7 Facility,2025-03-12,2025-05-13,88,Manassas VA,Closure,2026-12-16,AMZN,AMAZON COM INC,alias
 WA,The Cheesecake Factory,2025-03-06,2025-05-04,119,Seattle,Closure,2026-12-16,CAKE,CHEESECAKE FACTORY INC,exact
 NJ,JP Morgan Chase Bank,2025-03-06,2025-05-05,121,Jersey City,,2026-12-16,JPM,JPMORGAN CHASE & CO,alias
@@ -479,29 +481,29 @@ MD,UPS,2025-02-20,2025-04-22,81,"9401 Gaither Road Gaithersburg, MD 20877",Mass 
 AL,The Boeing Company,2025-02-18,2025-04-18,71,Huntsville,Layoff,2026-12-16,BA,BOEING CO,exact
 NJ,Prudential,2025-02-15,2025-04-16,238,Newark,,2026-12-16,PUK,PRUDENTIAL PLC,exact
 MD,Atlantic Union Bankshares Corporation (Atlantic Union),2025-02-14,2025-04-15,28,"17735 Georgia Avenue Olney, MD 20832 (Administrative Center)",Mass Layoff - No Recall,2026-12-16,AUB,Atlantic Union Bankshares Corp,starts with
-PA,"GXO Logistics Supply Chain, Inc.",2025-02-14,2025-04-15,91,"200 Capital Lane, Middletown, PA  17507",Closing,2026-12-16,GXO,"GXO Logistics, Inc.",starts with
 MD,Atlantic Union Bankshares Corporation (Atlantic Union),2025-02-14,2025-04-15,21,"17801 Georgia Avenue Olney, MD 20832 (WHD Building)",Mass Layoff - No Recall,2026-12-16,AUB,Atlantic Union Bankshares Corp,starts with
+PA,"GXO Logistics Supply Chain, Inc.",2025-02-14,2025-04-15,91,"200 Capital Lane, Middletown, PA  17507",Closing,2026-12-16,GXO,"GXO Logistics, Inc.",starts with
 PA,International Paper,2025-02-13,2025-04-14,107,"533 Forest Road, Hazelton, PA  18202",Closing,2026-12-16,IP,INTERNATIONAL PAPER CO /NEW/,exact
-TN,UPS Athens Facility,2025-02-05,2025-01-10,150,,,2026-12-16,UPS,UNITED PARCEL SERVICE INC,alias
 TN,Federal Express Corporation,2025-02-05,2025-03-31,88,,,2026-12-16,FDX,FEDEX CORP,alias
+TN,UPS Athens Facility,2025-02-05,2025-01-10,150,,,2026-12-16,UPS,UNITED PARCEL SERVICE INC,alias
 RI,CVS,2025-02-04,2025-06-07,,Woonsocket,Layoff,2026-12-16,CVS,CVS HEALTH Corp,alias
 AZ,Cruise LLC,2025-02-04,,,Phoenix,WARN,2026-12-16,GM,General Motors Co,alias
 MD,Safeway Store 3257,2025-01-31,2025-04-05,85,"1800 Rockville Pike Rockville, MD 20852",Plant Closure,2026-12-16,ACI,"Albertsons Companies, Inc.",alias
 CO,Amentum,2025-01-28,2025-01-28,40,,,2026-12-16,AMTM,"Amentum Holdings, Inc.",exact
-IL,ManpowerGroup US Inc.,2025-01-28,,43,Burr Ridge,State,2026-12-16,MAN,ManpowerGroup Inc.,exact
-WA,"Advanced Drainage Systems, Inc.",2025-01-28,2025-03-29,54,Olympia,Closure,2026-12-16,WMS,"ADVANCED DRAINAGE SYSTEMS, INC.",exact
-IL,Smurfit Westrock,2025-01-28,,88,Bridgeview,State,2026-12-16,SW,Smurfit Westrock plc,exact
 IL,ManpowerGroup US Inc.,2025-01-28,,49,Aurora,State,2026-12-16,MAN,ManpowerGroup Inc.,exact
-AZ,ManpowerGroup US Inc.,2025-01-27,,564,Goodyear,WARN,2026-12-16,MAN,ManpowerGroup Inc.,exact
+IL,Smurfit Westrock,2025-01-28,,88,Bridgeview,State,2026-12-16,SW,Smurfit Westrock plc,exact
+WA,"Advanced Drainage Systems, Inc.",2025-01-28,2025-03-29,54,Olympia,Closure,2026-12-16,WMS,"ADVANCED DRAINAGE SYSTEMS, INC.",exact
+IL,ManpowerGroup US Inc.,2025-01-28,,43,Burr Ridge,State,2026-12-16,MAN,ManpowerGroup Inc.,exact
 AL,Amentum,2025-01-27,2025-04-03,62,Anniston,Layoff,2026-12-16,AMTM,"Amentum Holdings, Inc.",exact
 AZ,ManpowerGroup US Inc.,2025-01-27,,,Goodyear,WARN,2026-12-16,MAN,ManpowerGroup Inc.,exact
+AZ,ManpowerGroup US Inc.,2025-01-27,,564,Goodyear,WARN,2026-12-16,MAN,ManpowerGroup Inc.,exact
 MD,"Optum Care, Inc.",2025-01-23,2025-03-24,18,"1741 Dual Highway Hagerstown, MD 21740",Plant Closure,2026-12-16,UNH,UNITEDHEALTH GROUP INC,alias
 SC,The Boeing Company,2025-01-17,,220,Charleston,,2026-12-16,BA,BOEING CO,exact
 AZ,Safeway Inc.,2025-01-14,,225,Phoenix,WARN,2026-12-16,ACI,"Albertsons Companies, Inc.",alias
 PA,Amazon,2025-01-11,2025-03-12,432,"17 William Drive, Imperial, PA  15126",Layoff,2026-12-16,AMZN,AMAZON COM INC,alias
 OR,Macy's - Salem Center,2025-01-09,2025-03-18,56,Salem,Permanent closure,2026-12-16,M,"Macy's, Inc.",alias
-NJ,Walmart,2025-01-06,2025-03-07,113,Swedesboro,,2026-12-16,WMT,Walmart Inc.,alias
 MD,Federal Express Corporation,2025-01-06,2025-03-03,18,"12000 Mexico Farms Rd SE Cumberland, MD 21502",Plant Closure,2026-12-16,FDX,FEDEX CORP,alias
+NJ,Walmart,2025-01-06,2025-03-07,113,Swedesboro,,2026-12-16,WMT,Walmart Inc.,alias
 SC,International Paper,2025-01-05,,675,Georgetown,,2026-12-16,IP,INTERNATIONAL PAPER CO /NEW/,exact
 MD,Lineage,2025-01-03,2025-03-08,37,"3946 Federalsburg Highway Federalsburg, MD 21632",Plant Closure,2026-12-16,LINE,"Lineage, Inc.",exact
 IL,Compass Group,2024-12-26,,26,Des Plaines,State,2026-12-16,COMP,"Compass, Inc.",exact
@@ -511,11 +513,8 @@ OR,Albertsons Store 0515,2024-12-06,2025-02-07,87,Roseburg,Permanent closure,202
 AL,Walmart,2024-12-05,2024-12-20,80,Huntsville,Closure,2026-12-16,WMT,Walmart Inc.,alias
 OR,Wells Fargo N.A. William Barnhart Cente,2024-12-03,2025-10-01,500,Hillsboro,Permanent closure,2026-12-16,WFC,WELLS FARGO & COMPANY/MN,alias
 PA,Tyson Foods,2024-12-02,2025-01-31,110,"#1 -- Original Philly Cooked Plant, 4001 North American Stre",Closure,2026-12-16,TSN,"TYSON FOODS, INC.",alias
-NJ,DraftKings Inc.,2024-12-02,2025-01-31,101,Atlantic City,,2026-12-16,DKNG,DraftKings Inc.,exact
 KS,"Tyson Food, Inc.",2024-12-02,,,Emporia,WARN,2026-12-16,TSN,"TYSON FOODS, INC.",alias
 KS,"Tyson Food, Inc.",2024-12-02,,809,Emporia,WARN,2026-12-16,TSN,"TYSON FOODS, INC.",alias
+NJ,DraftKings Inc.,2024-12-02,2025-01-31,101,Atlantic City,,2026-12-16,DKNG,DraftKings Inc.,exact
 IL,Caterpillar - Montgomery,2024-11-26,,60,Montgomery,State,2026-12-16,CAT,CATERPILLAR INC,alias
 RI,CVS,2024-11-25,2025-01-25,796,Woonsocket,Layoff,2026-12-16,CVS,CVS HEALTH Corp,alias
-AZ,The Boeing Company,2024-11-18,,184,Mesa,WARN,2026-12-16,BA,BOEING CO,exact
-OK,UPS,2024-11-18,,,,Mass Layoff,2026-12-16,UPS,UNITED PARCEL SERVICE INC,alias
-PA,Boeing Company,2024-11-18,2025-01-17,101,"300 Industrial Highway, Ridley Park, PA 19078, 1386 Connell",Layoff,2026-12-16,BA,BOEING CO,alias
