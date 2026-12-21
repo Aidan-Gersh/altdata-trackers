@@ -18,3 +18,9 @@ run_date,step,result,note
 2026-12-15,watchlist PODD,PASS,3 letters in 3 years
 2026-12-15,watchlist COCO,PASS,0 letters in 3 years
 2026-12-15,read letters,PASS,"read 0, failed 0"
+2026-12-21,list letters (SEC search),PASS,3757 filings
+2026-12-21,ticker list,PASS,7938 companies
+2026-12-21,public float (company size),PASS,5990 companies
+2026-12-21,watchlist PODD,PASS,3 letters in 3 years
+2026-12-21,watchlist COCO,PASS,0 letters in 3 years
+2026-12-21,read letters,PASS,"read 43, failed 0"
