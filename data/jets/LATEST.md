@@ -1,8 +1,8 @@
-# Corporate jet tracker: 2026-12-20
+# Corporate jet tracker: 2026-12-21
 
 Where company-owned jets flew, from free open flight data (adsb.lol). A company jet landing again and again near ANOTHER company's headquarters is a classic early sign of deal talks (M&A, partnerships, activist or financing meetings). Only company-registered planes; planes on the FAA privacy lists are skipped.
 
-Data through 2026-12-19 (13 days in this report, 13 days of history). 51 company planes from 20 companies made 1189 flights.
+Data through 2026-12-20 (14 days in this report, 14 days of history). 51 company planes from 20 companies made 1206 flights.
 
 ## Deal trips (a company's jet landed near another company's HQ)
 
@@ -28,13 +28,14 @@ Data through 2026-12-19 (13 days in this report, 13 days of history). 51 company
 | Jack Henry & Associates (JKHY) | Comcast (CMCSA) | 2 | 2026-12-15 | Northeast Philadelphia Airport (KPNE) | too early to tell | 1 | N780JH, N895JH |
 | Jack Henry & Associates (JKHY) | Bunge Global (BG) | 2 | 2026-12-09 | Spirit of St Louis Airport (KSUS) | too early to tell | 0 | N894JH |
 | Jack Henry & Associates (JKHY) | Ares Management (ARES) | 2 | 2026-12-08 | Long Beach International Airport (KLGB) | too early to tell | 0 | N781JH |
+| Jack Henry & Associates (JKHY) | Deckers Brands (DECK) | 1 | 2026-12-20 | Santa Barbara Municipal Airport (KSBA) | too early to tell | 0 | N897JH |
 | Cummins (CMI) | Erie Indemnity (ERIE) | 1 | 2026-12-17 | Erie International Tom Ridge Field (KERI) | too early to tell | 0 | N804CE |
 | Jack Henry & Associates (JKHY) | Mosaic Company (The) (MOS) | 1 | 2026-12-16 | Tampa Executive Airport (KVDF) | too early to tell | 0 | N897JH |
-| Huntington Bancshares (HBAN) | Darden Restaurants (DRI) | 1 | 2026-12-13 | Orlando International Airport (KMCO) | too early to tell | 0 | N866HB |
 | Amazon (AMZN) | Air Products (APD) | 1 | 2026-12-17 | Lehigh Valley International Airport (KABE) | too early to tell | 1 | N661AZ |
 | Amazon (AMZN) | PPL Corporation (PPL) | 1 | 2026-12-17 | Lehigh Valley International Airport (KABE) | too early to tell | 1 | N661AZ |
 | Cummins (CMI) | Nordson Corporation (NDSN) | 1 | 2026-12-16 | Denton Enterprise Airport (KDTO) | too early to tell | 1 | N282CE |
 | Cummins (CMI) | Charles Schwab Corporation (SCHW) | 1 | 2026-12-16 | Denton Enterprise Airport (KDTO) | too early to tell | 1 | N282CE |
+| Huntington Bancshares (HBAN) | Darden Restaurants (DRI) | 1 | 2026-12-13 | Orlando International Airport (KMCO) | too early to tell | 0 | N866HB |
 | Chevron Corporation (CVX) | Entergy (ETR) | 1 | 2026-12-11 | Amax Metals Recovery Inc. Heliport (LS73) | too early to tell | 0 | N639NA |
 | Williams-Sonoma, Inc. (WSM) | Palantir Technologies (PLTR) | 1 | 2026-12-11 | Fort Lauderdale Hollywood International Airport (KFLL) | too early to tell | 0 | N956WS |
 | Cummins (CMI) | Nike, Inc. (NKE) | 1 | 2026-12-10 | Portland Hillsboro Airport (KHIO) | too early to tell | 0 | N281CE |
@@ -46,7 +47,6 @@ Data through 2026-12-19 (13 days in this report, 13 days of history). 51 company
 | Brown & Brown (BRO) | Mosaic Company (The) (MOS) | 1 | 2026-12-09 | St. Petersburg Clearwater International Airport (KPIE) | too early to tell | 2 | N393BB |
 | Brown & Brown (BRO) | Raymond James Financial (RJF) | 1 | 2026-12-09 | St. Petersburg Clearwater International Airport (KPIE) | too early to tell | 2 | N393BB |
 | Jack Henry & Associates (JKHY) | Elevance Health (ELV) | 1 | 2026-12-09 | Indianapolis International Airport (KIND) | too early to tell | 2 | N897JH |
-| Jack Henry & Associates (JKHY) | Lilly (Eli) (LLY) | 1 | 2026-12-09 | Indianapolis International Airport (KIND) | too early to tell | 2 | N897JH |
 
 ## Your names
 
@@ -54,7 +54,7 @@ No company jets owned by or visiting your watchlist names this period (many smal
 
 ## Flying much more than usual
 
-Needs 5+ weeks of history to compare (have 13 days).
+Needs 5+ weeks of history to compare (have 14 days).
 
 ## Trips abroad (last 7 days)
 
@@ -76,7 +76,7 @@ Landings near 4+ headquarters (New York, Chicago, Bay Area...): bankers, lawyers
 
 ## Fleet followed
 
-20 companies with a jet seen flying this period. Busiest: Quest Diagnostics (16 planes, 790 flights), Jack Henry & Associates (6 planes, 107 flights), Micron Technology (3 planes, 50 flights), Chevron Corporation (6 planes, 41 flights), Cummins (4 planes, 35 flights), ConocoPhillips (1 planes, 33 flights), Weyerhaeuser (1 planes, 22 flights), Amazon (1 planes, 16 flights), Quanta Services (1 planes, 16 flights), Huntington Bancshares (1 planes, 15 flights), Brown & Brown (2 planes, 12 flights), O'Reilly Automotive (1 planes, 8 flights)
+20 companies with a jet seen flying this period. Busiest: Quest Diagnostics (16 planes, 797 flights), Jack Henry & Associates (6 planes, 111 flights), Micron Technology (3 planes, 50 flights), Chevron Corporation (6 planes, 44 flights), Cummins (4 planes, 35 flights), ConocoPhillips (1 planes, 33 flights), Weyerhaeuser (1 planes, 22 flights), Amazon (1 planes, 19 flights), Quanta Services (1 planes, 16 flights), Huntington Bancshares (1 planes, 15 flights), Brown & Brown (2 planes, 12 flights), O'Reilly Automotive (1 planes, 8 flights)
 
 Full flight log: `data/jets/flights/`. Owner names matched to each ticker: `data/jets/owners_seen.csv` (spot a wrong match? add the word to skip_owner_words in jets.yaml).
 
@@ -84,6 +84,6 @@ Full flight log: `data/jets/flights/`. Owner names matched to each ticker: `data
 
 2 steps worked, 0 failed.
 - companies: 506 companies; HQ found for 481 (no US map spot, mostly based abroad: ACN, ALLE, AMCR, AON, APTV, ACGL, XYZ, CB, CRH, ETN, EG, GRMN)
-- archive 2026-12-19: 59,277 planes read (3.6 GB), 33,567 with an owner name, 20 company planes kept, 22 skipped for FAA privacy (LADD/PIA)
+- archive 2026-12-20: 56,644 planes read (3.5 GB), 30,886 with an owner name, 9 company planes kept, 18 skipped for FAA privacy (LADD/PIA)
 
 Sources: adsb.lol open flight archive (github.com/adsblol, ODbL 1.0); owner names from the FAA registry as carried in that archive; S&P 500 list + HQ cities (github.com/datasets); airports (OurAirports); SEC company names. Caveats: executives also fly charter and fractional jets (invisible here), many companies own jets through trusts, and a trip can be a customer, a board seat, a banker, or a vacation.
