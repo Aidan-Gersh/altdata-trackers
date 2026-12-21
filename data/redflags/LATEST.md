@@ -1,21 +1,6 @@
-# Short-idea red flags: 2026-12-15
+# Short-idea red flags: 2026-12-21
 
-Events from SEC filings 2026-12-07 to 2026-12-15; accounting from each company's latest 10-Q; insider sales filed in the last 14 days. Listed US companies with public float of at least $200M. Score = sum of the weights of a company's signs (see redflags.yaml). **NEW** = first time this company showed this sign.
-
-<!-- why:start -->
-> **Why it matters** (what the flags below usually mean, the likely reasons, and what each one means for you. Rule-based and free; edit `why.yaml` to change it.)
->
-> **How this data works:** Accounting tricks show up as line items moving in ways the business can't explain: receivables or inventory growing faster than sales, profit not turning into cash, finance chiefs leaving. None proves fraud; together they say the reported numbers are being stretched.
->
-> **Your backtest:** this tracker's main signal worked: across 20,273 past cases the stocks lagged small caps by 3.8% on average over the next 3 months (right 61% of the time, t-stat 14.5; 2 or more = real).
->
-> - **Receivables growing faster than sales** (SYNA, ADPT, SITM, WMB, Q +2 more). _Likely why:_ (1) customers paying more slowly (weaker customers or looser terms to win sales); (2) revenue booked early or pulled forward into the quarter (channel stuffing); (3) a big sale right before quarter end, or an acquisition adding receivables. _What it means for you:_ If it's (2), revenue will fall short next quarter. If it's (1), bad-debt write-offs follow. _Check next:_ Compute DSO for the last 4-6 quarters and check if allowance for doubtful accounts kept pace; read the 10-Q for a new big customer or payment-term change.
-> - **Finance chief left** (COHR, RXST, CYRX, CORT). _Likely why:_ (1) ordinary career move; (2) a disagreement about the numbers; (3) leaving before bad news. _What it means for you:_ Leaving with no successor, mid-year, or right before a filing deadline is the worrying version. _Check next:_ Read the 8-K wording ("to pursue other opportunities" vs effective immediately) and check for a late filing soon after.
-> - **Inventory growing faster than sales** (SYNA, COHR, RXST, MSI, ARQT +2 more). _Likely why:_ (1) demand slowing faster than production; (2) deliberate stockpiling ahead of tariffs or a launch; (3) obsolete stock not yet written down. _What it means for you:_ Unsold inventory becomes discounts or write-downs, so gross margin falls next. _Check next:_ Split raw materials vs finished goods in the 10-Q notes; finished goods piling up is the bad kind. Compare with what management said on the call.
-> - **Profit not turning into cash** (CYRX). _Likely why:_ Earnings flattered by accruals, capitalized costs, or working capital being stretched. _What it means for you:_ Cash is harder to fake than earnings; a persistent gap is the classic short-seller tell. _Check next:_ Compare net income with operating cash flow over 4 quarters, then find which balance-sheet line absorbs the gap.
-> - **Material weakness in controls** (AVAV, KMTS). _Likely why:_ The auditor found the company's checks on its own numbers don't work; common after fast growth or an acquisition. _What it means for you:_ Raises the odds of a restatement, but many weaknesses get fixed without one. _Check next:_ Read what the weakness covers; revenue or inventory weaknesses matter far more than IT access controls.
-> - **Insiders selling together** (SYNA, MSI, CORT, ADPT, SITM +5 more). _Likely why:_ Usually taxes, diversification or pre-planned (10b5-1) sales; only occasionally information. _What it means for you:_ Weak on its own; strong only next to an accounting sign above. _Check next:_ Check whether the sales were under 10b5-1 plans (footnotes on the Form 4).
-<!-- why:end -->
+Events from SEC filings 2026-12-13 to 2026-12-21; accounting from each company's latest 10-Q; insider sales filed in the last 14 days. Listed US companies with public float of at least $200M. Score = sum of the weights of a company's signs (see redflags.yaml). **NEW** = first time this company showed this sign.
 
 ## Best short leads this week
 
@@ -23,60 +8,40 @@ Signs in two or more groups (events, accounting, insiders), or one very serious 
 
 | Company | Ticker | Public float | Score | Groups | Signs |
 |---|---|---|---|---|---|
+| Ast Spacemobile, Inc. **NEW** | ASTS | $11.7B | 13 | Accounting, Events | CFO or chief accountant left; Receivables growing faster than sales; Inventory growing faster than sales |
 | Synaptics Inc | SYNA | $2.0B | 11 | Accounting, Insiders | Receivables growing faster than sales; Insider selling cluster; Inventory growing faster than sales |
-| Coherent Corp. | COHR | $34.5B | 9 | Accounting, Events | CFO or chief accountant left; Inventory growing faster than sales |
-| Rxsight, Inc. | RXST | $504M | 9 | Accounting, Events | CFO or chief accountant left; Inventory growing faster than sales |
-| Cryoport, Inc. | CYRX | $400M | 9 | Accounting, Events | CFO or chief accountant left; Profit not turning into cash |
-| Motorola Solutions, Inc. | MSI | $61.0B | 8 | Accounting, Insiders | Insider selling cluster; Inventory growing faster than sales |
-| Corcept Therapeutics Inc **NEW** | CORT | $6.1B | 8 | Events, Insiders | CFO or chief accountant left; Insider selling cluster |
-| Adaptive Biotechnologies Corp **NEW** | ADPT | $1.4B | 8 | Accounting, Insiders | Receivables growing faster than sales; Insider selling cluster |
-| Sitime Corp **NEW** | SITM | $4.7B | 7 | Accounting, Insiders | Receivables growing faster than sales; Insider selling cluster |
-| Arcutis Biotherapeutics, Inc. | ARQT | $1.5B | 7 | Accounting, Insiders | Inventory growing faster than sales; Insider selling cluster |
+| Adaptive Biotechnologies Corp | ADPT | $1.4B | 9 | Accounting, Insiders | Insider selling cluster; Receivables growing faster than sales |
+| Sitime Corp | SITM | $4.7B | 7 | Accounting, Insiders | Receivables growing faster than sales; Insider selling cluster |
+| Ouster, Inc. **NEW** | OUST | $1.3B | 7 | Accounting, Insiders | Inventory growing faster than sales; Insider selling cluster |
 | Kiniksa Pharmaceuticals International, Plc | KNSA | $1.1B | 7 | Accounting, Insiders | Inventory growing faster than sales; Insider selling cluster |
 | Williams Companies, Inc. | WMB | $67.7B | 6 | Accounting, Insiders | Receivables growing faster than sales; Insider selling cluster |
-| Qnity Electronics, Inc. | Q | $20.0B | 6 | Accounting, Insiders | Receivables growing faster than sales; Insider selling cluster |
-| Aerovironment Inc | AVAV | $18.3B | 6 | Accounting, Events | Inventory growing faster than sales; Material weakness in controls |
+| Beta Bionics, Inc. **NEW** | BBNX | $632M | 6 | Accounting, Insiders | Receivables growing faster than sales; Insider selling cluster |
 | Onespan Inc. | OSPN | $630M | 6 | Accounting, Insiders | Receivables growing faster than sales; Insider selling cluster |
-| Kestra Medical Technologies, Ltd. **NEW** | KMTS | $619M | 5 | Accounting, Events | Receivables growing faster than sales; Material weakness in controls |
+| Kestra Medical Technologies, Ltd. | KMTS | $619M | 5 | Accounting, Events | Receivables growing faster than sales; Material weakness in controls |
 
 ### What's behind each lead
 
+**Ast Spacemobile, Inc. (ASTS)**
+- CFO or chief accountant left: 8-K filed 2026-12-18: "(the “Company”) of her resignation as Chief Accounting Officer" ([source](https://www.sec.gov/Archives/edgar/data/1780312/000149315226057290/0001493152-26-057290-index.htm))
+- Receivables growing faster than sales: Q3 2026: Receivables +806% vs revenue +187% YoY (71 -> 224 days of sales) ([source](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1780312&type=10-Q))
+- Inventory growing faster than sales: Q3 2026: Inventory +626% vs revenue +187% YoY (67 -> 170 days of sales) ([source](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1780312&type=10-Q))
+
 **Synaptics Inc (SYNA)**
 - Receivables growing faster than sales: Q3 2026: Receivables +58% vs revenue +1% YoY (37 -> 58 days of sales) ([source](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=817720&type=10-Q))
-- Insider selling cluster: 5 insider(s) sold $12M (Dir, See Remarks, See remarks below) ([source](http://openinsider.com/SYNA))
+- Insider selling cluster: 4 insider(s) sold $10M (See Remarks, See remarks below) ([source](http://openinsider.com/SYNA))
 - Inventory growing faster than sales: Q3 2026: Inventory +29% vs revenue +1% YoY (45 -> 57 days of sales) ([source](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=817720&type=10-Q))
 
-**Coherent Corp. (COHR)**
-- CFO or chief accountant left: 8-K filed 2026-12-07: "(“Coherent” or the “Company”) that she intends to resign from the Company and as of December 11, 2026 cease serving as Coherent’s Chief Accounting Officer and Corporate Controller, and as Coherent’s principal accounting officer." ([source](https://www.sec.gov/Archives/edgar/data/820318/000119312526489658/0001193125-26-489658-index.htm))
-- Inventory growing faster than sales: Q3 2026: Inventory +105% vs revenue +50% YoY (94 -> 128 days of sales) ([source](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=820318&type=10-Q))
-
-**Rxsight, Inc. (RXST)**
-- CFO or chief accountant left: 8-K filed 2026-12-11: "(the “Company”) that he is resigning from his positions as Chief Financial Officer, principal financial officer, and principal accounting officer, of the Company, effective as of December 11, 2026." ([source](https://www.sec.gov/Archives/edgar/data/1111485/000119312526494603/0001193125-26-494603-index.htm))
-- Inventory growing faster than sales: Q2 2026: Inventory +48% vs revenue -19% YoY (68 -> 124 days of sales) ([source](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1111485&type=10-Q))
-
-**Cryoport, Inc. (CYRX)**
-- CFO or chief accountant left: 8-K filed 2026-12-07: "Departure of Chief Financial Officer" ([source](https://www.sec.gov/Archives/edgar/data/1124524/000110465926135035/0001104659-26-135035-index.htm))
-- Profit not turning into cash: FY2025: net income $78M but operating cash flow -$9M ([source](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1124524&type=10-K))
-
-**Motorola Solutions, Inc. (MSI)**
-- Insider selling cluster: 3 insider(s) sold $87M (COB, CEO, EVP, CFO, SVP, COS to the COB, CEO); a CEO/CFO cut their stake -60% ([source](http://openinsider.com/MSI))
-- Inventory growing faster than sales: Q3 2026: Inventory +60% vs revenue +12% YoY (29 -> 41 days of sales) ([source](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=68505&type=10-Q))
-
-**Corcept Therapeutics Inc (CORT)**
-- CFO or chief accountant left: 8-K filed 2026-12-09: "Concurrent with his appointment as CFO, he will step down from his Board" ([source](https://www.sec.gov/Archives/edgar/data/1088856/000119312526492071/0001193125-26-492071-index.htm))
-- Insider selling cluster: 4 insider(s) sold $3M (Chief Development Officer, Dir, Pres, Oncology, See Remarks) ([source](http://openinsider.com/CORT))
-
 **Adaptive Biotechnologies Corp (ADPT)**
+- Insider selling cluster: 3 insider(s) sold $19M (CEO, COB, CFO, Chief Commercial Ofc Imm Med); a CEO/CFO cut their stake -28% ([source](http://openinsider.com/ADPT))
 - Receivables growing faster than sales: Q3 2026: Receivables +49% vs revenue -11% YoY (43 -> 72 days of sales) ([source](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1478320&type=10-Q))
-- Insider selling cluster: 2 insider(s) sold $17M (CEO, COB, Chief Commercial Ofc Imm Med); a CEO/CFO cut their stake -28% ([source](http://openinsider.com/ADPT))
 
 **Sitime Corp (SITM)**
 - Receivables growing faster than sales: Q3 2026: Receivables +802% vs revenue +257% YoY (25 -> 62 days of sales) ([source](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1451809&type=10-Q))
-- Insider selling cluster: 5 insider(s) sold $4M (Dir, See Remarks) ([source](http://openinsider.com/SITM))
+- Insider selling cluster: 5 insider(s) sold $3M (Dir, See Remarks) ([source](http://openinsider.com/SITM))
 
-**Arcutis Biotherapeutics, Inc. (ARQT)**
-- Inventory growing faster than sales: Q3 2026: Inventory +104% vs revenue +45% YoY (21 -> 29 days of sales) ([source](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1787306&type=10-Q))
-- Insider selling cluster: 3 insider(s) sold $3M (Dir, EVP, Chief Medical Officer, EVP, GC) ([source](http://openinsider.com/ARQT))
+**Ouster, Inc. (OUST)**
+- Inventory growing faster than sales: Q3 2026: Inventory +121% vs revenue +50% YoY (38 -> 56 days of sales) ([source](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1816581&type=10-Q))
+- Insider selling cluster: 6 insider(s) sold $3M (CFO, COO, CTO, Chief Revenue Officer, GC, Secretary) ([source](http://openinsider.com/OUST))
 
 **Kiniksa Pharmaceuticals International, Plc (KNSA)**
 - Inventory growing faster than sales: Q3 2026: Inventory +161% vs revenue +58% YoY (21 -> 34 days of sales) ([source](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1730430&type=10-Q))
@@ -86,13 +51,9 @@ Signs in two or more groups (events, accounting, insiders), or one very serious 
 - Receivables growing faster than sales: Q2 2026: Receivables +26% vs revenue +0% YoY (42 -> 53 days of sales) ([source](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=107263&type=10-Q))
 - Insider selling cluster: 3 insider(s) sold $3M (EVP, COO, SVP, CHRO, SVP, GC) ([source](http://openinsider.com/WMB))
 
-**Qnity Electronics, Inc. (Q)**
-- Receivables growing faster than sales: Q3 2026: Receivables +54% vs revenue +22% YoY (57 -> 72 days of sales) ([source](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2058873&type=10-Q))
-- Insider selling cluster: 3 insider(s) sold $2M (CEO, Pres, Interconnect, VP, Finance, Controllership) ([source](http://openinsider.com/Q))
-
-**Aerovironment Inc (AVAV)**
-- Inventory growing faster than sales: Q3 2026: Inventory +80% vs revenue +16% YoY (50 -> 77 days of sales) ([source](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1368622&type=10-Q))
-- Material weakness in controls: 10-Q filed 2026-12-09: "Based on this assessment, and in light of the material weaknesses identified in our internal control over financial reporting as disclosed in our Form 10-K for the fiscal year ended April 30, 2026, our Chief Executive Officer and Chief Financial Officer concluded that our disclosure controls and ..." ([source](https://www.sec.gov/Archives/edgar/data/1368622/000110465926135657/0001104659-26-135657-index.htm))
+**Beta Bionics, Inc. (BBNX)**
+- Receivables growing faster than sales: Q3 2026: Receivables +79% vs revenue +30% YoY (39 -> 53 days of sales) ([source](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1674632&type=10-Q))
+- Insider selling cluster: 4 insider(s) sold $2M (CFO, Chief Commercial Officer, Dir, Pres, CEO) ([source](http://openinsider.com/BBNX))
 
 **Onespan Inc. (OSPN)**
 - Receivables growing faster than sales: Q3 2026: Receivables +52% vs revenue +12% YoY (44 -> 60 days of sales) ([source](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1044777&type=10-Q))
@@ -112,19 +73,19 @@ One row per company and sign, most serious first.
 
 | Company | Ticker | Public float | Sign | Detail |
 |---|---|---|---|---|
-| American Electric Power Co Inc | AEP | $56.1B | CFO or chief accountant left | [8-K filed 2026-12-08: "Dixon resigned as AEP’s Senior Vice President, Chief Accounting Officer and Controller effective December 8, 2026."](https://www.sec.gov/Archives/edgar/data/4904/000000490426000074/0000004904-26-000074-index.htm) |
-| Coherent Corp. | COHR | $34.5B | CFO or chief accountant left | [8-K filed 2026-12-07: "(“Coherent” or the “Company”) that she intends to resign from the Company and as of December 11, 2026 cease serving as Coherent’s Chief Accounting Officer and Corporate Controller, and as Coherent’s principal accounting officer."](https://www.sec.gov/Archives/edgar/data/820318/000119312526489658/0001193125-26-489658-index.htm) |
-| Corcept Therapeutics Inc | CORT | $6.1B | CFO or chief accountant left | [8-K filed 2026-12-09: "Concurrent with his appointment as CFO, he will step down from his Board"](https://www.sec.gov/Archives/edgar/data/1088856/000119312526492071/0001193125-26-492071-index.htm) |
+| Corpay, Inc. **NEW** | CPAY | $22.6B | CFO or chief accountant left | [8-K filed 2026-12-21: "(the “Company”) of his decision to resign as Chief Financial Officer (“CFO”) of the Company, effective January 15, 2027."](https://www.sec.gov/Archives/edgar/data/1175454/000117545426000071/0001175454-26-000071-index.htm) |
+| Ast Spacemobile, Inc. **NEW** | ASTS | $11.7B | CFO or chief accountant left | [8-K filed 2026-12-18: "(the “Company”) of her resignation as Chief Accounting Officer"](https://www.sec.gov/Archives/edgar/data/1780312/000149315226057290/0001493152-26-057290-index.htm) |
+| Chime Financial, Inc. **NEW** | CHYM | $8.3B | CFO or chief accountant left | [8-K filed 2026-12-15: "Mark Troughton, the Company’s President and Interim Chief Financial Officer (“Interim CFO”) will cease serving as the Company’s Interim CFO and principal financial officer upon the Effective Date."](https://www.sec.gov/Archives/edgar/data/1795586/000179558626000059/0001795586-26-000059-index.htm) |
+| Parsons Corp **NEW** | PSN | $7.7B | CFO or chief accountant left | [8-K filed 2026-12-17: "Ball will step down as interim Chief Financial Officer and become a consultant to the Company to help with the Chief Financial Officer transition for such period as the Company may determine (the “Transition Period”)."](https://www.sec.gov/Archives/edgar/data/275880/000119312526500274/0001193125-26-500274-index.htm) |
+| Affiliated Managers Group, Inc. **NEW** | AMG | $5.4B | CFO or chief accountant left | [8-K filed 2026-12-18: "Ritchea, currently the Company’s Chief Financial Officer and Principal Accounting Officer, will be stepping down from these positions as of the Effective Date, and will continue with the Company as a Senior Advisor until March 31, 2027 (the “Departure Date”)."](https://www.sec.gov/Archives/edgar/data/1004434/000119312526502119/0001193125-26-502119-index.htm) |
 | Kemper Corp | KMPR | $4.1B | CFO or chief accountant left | [8-K filed 2026-12-14: "Alexander, Senior Vice President, Chief Accounting Officer, has informed the Company of his resignation, effective January 8, 2027."](https://www.sec.gov/Archives/edgar/data/860748/000086074826000110/0000860748-26-000110-index.htm) |
-| Dave & Buster'S Entertainment, Inc. | PLAY | $1.0B | CFO or chief accountant left | [8-K filed 2026-12-08: "Grandle's appointment, effective as of the Effective Date, Cory Hatton ceased serving as Interim Chief Financial Officer and as the Company's principal financial officer."](https://www.sec.gov/Archives/edgar/data/1525769/000152576926000045/0001525769-26-000045-index.htm) |
-| Rxsight, Inc. | RXST | $504M | CFO or chief accountant left | [8-K filed 2026-12-11: "(the “Company”) that he is resigning from his positions as Chief Financial Officer, principal financial officer, and principal accounting officer, of the Company, effective as of December 11, 2026."](https://www.sec.gov/Archives/edgar/data/1111485/000119312526494603/0001193125-26-494603-index.htm) |
-| Cryoport, Inc. | CYRX | $400M | CFO or chief accountant left | [8-K filed 2026-12-07: "Departure of Chief Financial Officer"](https://www.sec.gov/Archives/edgar/data/1124524/000110465926135035/0001104659-26-135035-index.htm) |
-| International Money Express, Inc. | IMXI | $281M | CFO or chief accountant left | [8-K filed 2026-12-07: "Resignation of Chief Financial Officer"](https://www.sec.gov/Archives/edgar/data/1683695/000114036126047213/0001140361-26-047213-index.htm) |
-| Huckleberry.Ai, Inc. | HUCK | $579M | Filed late (NT 10-K / NT 10-Q) | [NT 10-Q filed 2026-12-10: "(formerly known as Domo, Inc.) (the “Company”) could not file its Quarterly Report on Form 10-Q for the period ended October 31, 2026 (the “Quarterly Report”) within the prescribed time period due to needing additional time to complete its financial statements, including accounting for the Compan..."](https://www.sec.gov/Archives/edgar/data/1505952/000162828026078393/0001628280-26-078393-index.htm) |
-| Nvidia Corp | NVDA | $4000.0B | Material weakness in controls | [10-Q filed 2026-12-09: "As a result of these material weaknesses, we have concluded that our disclosure controls and procedures were not effective as of October 25, 2026."](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm) |
-| Aerovironment Inc | AVAV | $18.3B | Material weakness in controls | [10-Q filed 2026-12-09: "Based on this assessment, and in light of the material weaknesses identified in our internal control over financial reporting as disclosed in our Form 10-K for the fiscal year ended April 30, 2026, our Chief Executive Officer and Chief Financial Officer concluded that our disclosure controls and ..."](https://www.sec.gov/Archives/edgar/data/1368622/000110465926135657/0001104659-26-135657-index.htm) |
-| Braze, Inc. | BRZE | $2.7B | Material weakness in controls | [10-Q filed 2026-12-08: "Our Chief Executive Officer and Chief Financial Officer concluded that our disclosure controls and procedures were not effective at the reasonable assurance level as of October 31, 2026 because of the material weakness in our internal control, discussed below."](https://www.sec.gov/Archives/edgar/data/1676238/000167623826000049/0001676238-26-000049-index.htm) |
-| Kestra Medical Technologies, Ltd. **NEW** | KMTS | $619M | Material weakness in controls | [10-Q filed 2026-12-14: "Based on such evaluation, our Chief Executive Officer and Chief Financial Officer have concluded that the Company’s disclosure controls and procedures were not effective as of October 31, 2026, because of the material weaknesses in our internal control over financial reporting described below."](https://www.sec.gov/Archives/edgar/data/1877184/000119312526496205/0001193125-26-496205-index.htm) |
+| Renasant Corp **NEW** | RNST | $3.3B | CFO or chief accountant left | [8-K filed 2026-12-17: "Hutcheson, who currently serves as Renasant’s Chief Accounting Officer, advised Renasant on December 11, 2026 of her intention to step down as Chief Accounting Officer of Renasant and the Bank, effective as of December 31, 2026."](https://www.sec.gov/Archives/edgar/data/715072/000071507226000095/0000715072-26-000095-index.htm) |
+| Celldex Therapeutics, Inc. **NEW** | CLDX | $1.3B | CFO or chief accountant left | [8-K filed 2026-12-15: "President and Chief Financial Officer, who notified the Company of his plans to retire effective on or about March 31, 2027 (as previously"](https://www.sec.gov/Archives/edgar/data/744218/000110465926137326/0001104659-26-137326-index.htm) |
+| Hecla Mining Co/De/ **NEW** | HL | $3.9B | Changed auditor | [8-K filed 2026-12-16: "(a) Dismissal of Independent Registered Public Accounting Firm"](https://www.sec.gov/Archives/edgar/data/719413/000143774926040042/0001437749-26-040042-index.htm) |
+| V2X, Inc. **NEW** | VVX | $702M | Changed auditor | [8-K filed 2026-12-18: "Engagement of New Independent Registered Public Accounting Firm"](https://www.sec.gov/Archives/edgar/data/1601548/000162828026080376/0001628280-26-080376-index.htm) |
+| Shoe Station Group Inc **NEW** | SHOE | $357M | Subpoena from the SEC or DOJ | [8-K filed 2026-12-16: "Only authorized employees may respond on the Company’s behalf to government requests, subpoenas, inspections or investigations."](https://www.sec.gov/Archives/edgar/data/895447/000119312526499382/0001193125-26-499382-index.htm) |
+| Fulcrum Therapeutics, Inc. **NEW** | SLTE | $296M | Changed auditor | [8-K filed 2026-12-18: "(a) Dismissal of Independent Registered Public Accounting Firm"](https://www.sec.gov/Archives/edgar/data/1680581/000119312526503413/0001193125-26-503413-index.htm) |
+| Kestra Medical Technologies, Ltd. | KMTS | $619M | Material weakness in controls | [10-Q filed 2026-12-14: "Based on such evaluation, our Chief Executive Officer and Chief Financial Officer have concluded that the Company’s disclosure controls and procedures were not effective as of October 31, 2026, because of the material weaknesses in our internal control over financial reporting described below."](https://www.sec.gov/Archives/edgar/data/1877184/000119312526496205/0001193125-26-496205-index.htm) |
 | Embecta Corp. | EMBC | $517M | Material weakness in controls | [10-K filed 2026-12-14: "As a result of this material weakness, management concluded that our internal control over financial reporting was not effective as of September 30, 2026."](https://www.sec.gov/Archives/edgar/data/1872789/000187278926000041/0001872789-26-000041-index.htm) |
 
 ## Accounting red flags (274)
@@ -161,39 +122,39 @@ From the latest quarter. "Days of sales" = the balance divided by a day's revenu
 
 _Plus 249 more in ranking_latest.csv / history.csv._
 
-## Insider selling (89)
+## Insider selling (86)
 
 Sales are much weaker evidence than buys (people sell for taxes, houses, planned 10b5-1 programs). Matters most next to other signs or when a CEO/CFO dumps a big stake.
 
 | Company | Ticker | Public float | Sign | Detail |
 |---|---|---|---|---|
-| Roblox Corp | RBLX | $65.5B | Insider selling cluster | [4 insider(s) sold $52M (Dir, GC, Corp. Sec., Pres, CEO, 10%); a CEO/CFO cut their stake -35%](http://openinsider.com/RBLX) |
-| Motorola Solutions, Inc. | MSI | $61.0B | Insider selling cluster | [3 insider(s) sold $87M (COB, CEO, EVP, CFO, SVP, COS to the COB, CEO); a CEO/CFO cut their stake -60%](http://openinsider.com/MSI) |
-| Hewlett Packard Enterprise Co | HPE | $37.9B | Insider selling cluster | [6 insider(s) sold $31M (EVP, CFO, EVP, Pres, CEO Financial Serv, EVP, Pres, GM, Server, EVP, Pres,GM, Hybrid Cloud CTO, SVP, Controller, CTO); a CEO/CFO cut their stake -100%](http://openinsider.com/HPE) |
+| Roblox Corp | RBLX | $65.5B | Insider selling cluster | [3 insider(s) sold $56M (Dir, GC, Corp. Sec., Pres, CEO, 10%); a CEO/CFO cut their stake -35%](http://openinsider.com/RBLX) |
+| Hewlett Packard Enterprise Co | HPE | $37.9B | Insider selling cluster | [7 insider(s) sold $32M (EVP, CFO, EVP, Pres GM Networking, EVP, Pres, CEO Financial Serv, EVP, Pres, GM, Server, EVP, Pres,GM, Hybrid Cloud CTO); a CEO/CFO cut their stake -100%](http://openinsider.com/HPE) |
 | J M Smucker Co | SJM | $10.6B | Insider selling cluster | [4 insider(s) sold $21M (CEO, Chair of Board, Chairman Emeritus, Chief Product Supply Officer, GC); a CEO/CFO cut their stake -20%](http://openinsider.com/SJM) |
-| Neurocrine Biosciences Inc | NBIX | $9.5B | Insider selling cluster | [3 insider(s) sold $14M (CEO, CFO, CHRO); a CEO/CFO cut their stake -38%](http://openinsider.com/NBIX) |
-| Erasca, Inc. | ERAS | $316M | Insider selling cluster | [4 insider(s) sold $22M (CFO, CBO, Chief Medical Officer, Dir, GC); a CEO/CFO cut their stake -71%](http://openinsider.com/ERAS) |
-| Visa Inc. | V | $501.7B | Insider selling cluster | [3 insider(s) sold $14M (CEO, CHIEF RISK, CLIENT SVCS OFC, Pres, TECHNOLOGY)](http://openinsider.com/V) |
-| Arista Networks, Inc. | ANET | $105.6B | Insider selling cluster | [5 insider(s) sold $388M (10%, CEO, Chairperson, Dir, SVP, CFO)](http://openinsider.com/ANET) |
-| Gilead Sciences, Inc. | GILD | $103.2B | Insider selling cluster | [2 insider(s) sold $36M (CFO, COB, CEO); a CEO/CFO cut their stake -54%](http://openinsider.com/GILD) |
-| Snowflake Inc. | SNOW | $73.5B | Insider selling cluster | [6 insider(s) sold $64M (CEO, Dir, EVP, Product Management)](http://openinsider.com/SNOW) |
-| Seagate Technology Holdings Plc | STX | $65.0B | Insider selling cluster | [4 insider(s) sold $19M (CEO, EVP, CFO, EVP, CLO, EVP, CTO)](http://openinsider.com/STX) |
-| Newmont Corp /De/ | NEM | $64.1B | Insider selling cluster | [3 insider(s) sold $1M (CFO, EVP, Chief Sustain, Dev Off, Pres, CEO); a CEO/CFO cut their stake -20%](http://openinsider.com/NEM) |
-| Workday, Inc. | WDAY | $49.5B | Insider selling cluster | [5 insider(s) sold $66M (10%, CFO, GC, Secty, Pres, CCO, Pres, Prod., Tech.)](http://openinsider.com/WDAY) |
-| Carvana Co. | CVNA | $43.8B | Insider selling cluster | [3 insider(s) sold $13M (CFO, COO, Pres, Special Projects)](http://openinsider.com/CVNA) |
-| Datadog, Inc. | DDOG | $43.0B | Insider selling cluster | [8 insider(s) sold $23M (CEO, CFO, COO, CTO, Chief People Officer)](http://openinsider.com/DDOG) |
-| Circle Internet Group, Inc. | CRCL | $37.6B | Insider selling cluster | [4 insider(s) sold $10M (CFO, COB, CEO, Chief Accounting Officer, Chief Product, Tech. Officer); a CEO/CFO cut their stake -28%](http://openinsider.com/CRCL) |
-| Estee Lauder Companies Inc | EL | $26.0B | Insider selling cluster | [2 insider(s) sold $39M (Dir, Pres, CEO); a CEO/CFO cut their stake -30%](http://openinsider.com/EL) |
-| Quest Diagnostics Inc | DGX | $20.0B | Insider selling cluster | [2 insider(s) sold $33M (CEO, Pres, SVP for Diagnostic Services); a CEO/CFO cut their stake -49%](http://openinsider.com/DGX) |
-| Sharkninja, Inc. | SN | $14.0B | Insider selling cluster | [2 insider(s) sold $195M (CEO, Chief Commercial Officer); a CEO/CFO cut their stake -46%](http://openinsider.com/SN) |
-| Talen Energy Corp | TLN | $13.3B | Insider selling cluster | [4 insider(s) sold $12M (Chief Administrative Officer, Chief Asset Dev. Officer, Dir, SVP, Chief Accounting Officer)](http://openinsider.com/TLN) |
-| Encompass Health Corp | EHC | $12.2B | Insider selling cluster | [2 insider(s) sold $21M (EVP, CFO, Pres, CEO); a CEO/CFO cut their stake -25%](http://openinsider.com/EHC) |
-| Donaldson Co Inc | DCI | $11.7B | Insider selling cluster | [2 insider(s) sold $14M (COB, Pres, CEO, GC); a CEO/CFO cut their stake -28%](http://openinsider.com/DCI) |
-| Elastic N.V. | ESTC | $9.4B | Insider selling cluster | [6 insider(s) sold $14M (CEO, CFO, CTO, Chief Revenue Officer, GC)](http://openinsider.com/ESTC) |
+| Magnite, Inc. **NEW** | MGNI | $2.0B | Insider selling cluster | [4 insider(s) sold $20M (CEO, Dir, GC, See Remarks); a CEO/CFO cut their stake -61%](http://openinsider.com/MGNI) |
+| Adaptive Biotechnologies Corp | ADPT | $1.4B | Insider selling cluster | [3 insider(s) sold $19M (CEO, COB, CFO, Chief Commercial Ofc Imm Med); a CEO/CFO cut their stake -28%](http://openinsider.com/ADPT) |
+| Advanced Micro Devices Inc **NEW** | AMD | $232.3B | Insider selling cluster | [3 insider(s) sold $24M (Chair, Pres, CEO, EVP, CSO, EVP,Networking, Systems Strat)](http://openinsider.com/AMD) |
+| Arista Networks, Inc. | ANET | $105.6B | Insider selling cluster | [3 insider(s) sold $59M (10%, Dir, Pres, COO)](http://openinsider.com/ANET) |
+| Snowflake Inc. | SNOW | $73.5B | Insider selling cluster | [6 insider(s) sold $50M (CEO, Dir, EVP, Product Management)](http://openinsider.com/SNOW) |
+| Aflac Inc **NEW** | AFL | $56.0B | Insider selling cluster | [3 insider(s) sold $16M (10%, COB, Rep. Dir, ALIJ, Dir)](http://openinsider.com/AFL) |
+| Workday, Inc. | WDAY | $49.5B | Insider selling cluster | [4 insider(s) sold $59M (10%, CFO, Pres, CCO, Pres, Prod., Tech.)](http://openinsider.com/WDAY) |
+| Datadog, Inc. | DDOG | $43.0B | Insider selling cluster | [3 insider(s) sold $13M (CTO, Chief Revenue Officer, GC, Secretary)](http://openinsider.com/DDOG) |
+| Cloudflare, Inc. **NEW** | NET | $35.7B | Insider selling cluster | [3 insider(s) sold $40M (CFO, Dir, Pres, Board Co-Chair)](http://openinsider.com/NET) |
+| Raymond James Financial Inc **NEW** | RJF | $28.1B | Insider selling cluster | [3 insider(s) sold $30M (10%, Chief Audit Exec, Exec Chair)](http://openinsider.com/RJF) |
+| Jabil Inc **NEW** | JBL | $24.0B | Insider selling cluster | [4 insider(s) sold $11M (CEO, EVP, GC, EVP, Global Business Units, SVP, IR, Corporate Affairs)](http://openinsider.com/JBL) |
+| Quest Diagnostics Inc | DGX | $20.0B | Insider selling cluster | [2 insider(s) sold $31M (CEO, Pres, SVP for Diagnostic Services); a CEO/CFO cut their stake -49%](http://openinsider.com/DGX) |
+| Okta, Inc. **NEW** | OKTA | $16.4B | Insider selling cluster | [2 insider(s) sold $15M (CFO, Chief Revenue Officer); a CEO/CFO cut their stake -43%](http://openinsider.com/OKTA) |
+| Sharkninja, Inc. | SN | $14.0B | Insider selling cluster | [1 insider(s) sold $190M (CEO); a CEO/CFO cut their stake -46%](http://openinsider.com/SN) |
+| Assurant, Inc. | AIZ | $9.9B | Insider selling cluster | [2 insider(s) sold $12M (EVP, GC, Pres, CEO); a CEO/CFO cut their stake -29%](http://openinsider.com/AIZ) |
+| Neurocrine Biosciences Inc | NBIX | $9.5B | Insider selling cluster | [2 insider(s) sold $13M (CEO, CFO); a CEO/CFO cut their stake -38%](http://openinsider.com/NBIX) |
+| Revolution Medicines, Inc. **NEW** | RVMD | $6.7B | Insider selling cluster | [8 insider(s) sold $12M (CFO, COO, Chief Development Officer, Dir, Pres, CEO)](http://openinsider.com/RVMD) |
+| Guardant Health, Inc. **NEW** | GH | $6.2B | Insider selling cluster | [3 insider(s) sold $5M (CFO, CIO, Dir); a CEO/CFO cut their stake -47%](http://openinsider.com/GH) |
 | Balchem Corp | BCPC | $5.1B | Insider selling cluster | [4 insider(s) sold $6M (COB, Pres, CEO, Dir, SVP, CHRO, SVP, GM, Specialty Products); a CEO/CFO cut their stake -22%](http://openinsider.com/BCPC) |
-| Life360, Inc. | LIF | $4.8B | Insider selling cluster | [5 insider(s) sold $11M (CFO, Dir)](http://openinsider.com/LIF) |
+| Jfrog Ltd | FROG | $4.4B | Insider selling cluster | [4 insider(s) sold $15M (CEO, Chief Revenue Officer, Dir)](http://openinsider.com/FROG) |
+| Viavi Solutions Inc. | VIAV | $4.2B | Insider selling cluster | [5 insider(s) sold $5M (Dir, EVP, CFO, EVP, Chief Mktg, Stgy Officer, SVP Gen. Counsel, Secretary); a CEO/CFO cut their stake -49%](http://openinsider.com/VIAV) |
+| Clear Secure, Inc. | YOU | $2.6B | Insider selling cluster | [1 insider(s) sold $25M (CEO, 10%); a CEO/CFO cut their stake -100%](http://openinsider.com/YOU) |
 
-_Plus 64 more in ranking_latest.csv / history.csv._
+_Plus 61 more in ranking_latest.csv / history.csv._
 
 ## What to do with a lead
 
@@ -206,20 +167,20 @@ _Plus 64 more in ranking_latest.csv / history.csv._
 
 | Check | Status | Note |
 |---|---|---|
-| public float lookup | PASS | 5988 companies |
-| event:non_reliance | PASS | 0 companies (31 raw search hits) |
-| event:auditor_resigned | PASS | 0 companies (10 raw search hits, 0 listed and big enough, 0 dropped after reading the filing) |
-| event:auditor_change | PASS | 0 companies (14 raw search hits) |
-| event:auditor_weakness | PASS | 0 companies (3 raw search hits) |
-| event:cfo_departure | PASS | 8 companies (444 raw search hits, 36 listed and big enough, 28 dropped after reading the filing) |
-| event:late_filing | PASS | 1 companies (9 raw search hits) |
-| event:exchange_late_notice | PASS | 0 companies (8 raw search hits) |
+| public float lookup | PASS | 5990 companies |
+| event:non_reliance | PASS | 0 companies (64 raw search hits) |
+| event:auditor_resigned | PASS | 0 companies (33 raw search hits, 1 listed and big enough, 1 dropped after reading the filing) |
+| event:auditor_change | PASS | 3 companies (27 raw search hits) |
+| event:auditor_weakness | PASS | 0 companies (0 raw search hits) |
+| event:cfo_departure | PASS | 8 companies (520 raw search hits, 40 listed and big enough, 32 dropped after reading the filing) |
+| event:late_filing | PASS | 0 companies (20 raw search hits) |
+| event:exchange_late_notice | PASS | 0 companies (2 raw search hits) |
 | event:internal_investigation | PASS | 0 companies (11 raw search hits) |
 | event:wells_notice | PASS | 0 companies (0 raw search hits) |
-| event:subpoena | PASS | 0 companies (87 raw search hits) |
-| event:short_report | PASS | 0 companies (1 raw search hits, 0 listed and big enough, 0 dropped after reading the filing) |
-| event:material_weakness | PASS | 6 companies (80 raw search hits, 26 listed and big enough, 20 dropped after reading the filing) |
+| event:subpoena | PASS | 1 companies (105 raw search hits) |
+| event:short_report | PASS | 0 companies (0 raw search hits, 0 listed and big enough, 0 dropped after reading the filing) |
+| event:material_weakness | PASS | 3 companies (92 raw search hits, 22 listed and big enough, 19 dropped after reading the filing) |
 | accounting:receivables | PASS | 155 flagged of 2023 companies with data |
 | accounting:inventory | PASS | 129 flagged of 1546 companies with data |
 | accounting:cash_conversion | PASS | 154 flagged (FY2025, net income >= $50M) |
-| insiders | PASS | 110 companies (1272 qualifying sales) |
+| insiders | PASS | 105 companies (1126 qualifying sales) |

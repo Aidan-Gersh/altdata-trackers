@@ -1,22 +1,16 @@
 ticker,company,public_float,score,groups,group_names,signs,new,first_flagged
+ASTS,"Ast Spacemobile, Inc.",11664700000.0,13,2,"Accounting, Events",CFO or chief accountant left; Receivables growing faster than sales; Inventory growing faster than sales,True,2026-12-14
 SYNA,Synaptics Inc,2029344033.0,11,2,"Accounting, Insiders",Receivables growing faster than sales; Insider selling cluster; Inventory growing faster than sales,False,2026-12-14
-COHR,Coherent Corp.,34498305389.0,9,2,"Accounting, Events",CFO or chief accountant left; Inventory growing faster than sales,False,2026-12-14
-RXST,"Rxsight, Inc.",503800000.0,9,2,"Accounting, Events",CFO or chief accountant left; Inventory growing faster than sales,False,2026-12-14
-CYRX,"Cryoport, Inc.",400000000.0,9,2,"Accounting, Events",CFO or chief accountant left; Profit not turning into cash,False,2026-12-14
-MSI,"Motorola Solutions, Inc.",61000000000.0,8,2,"Accounting, Insiders",Insider selling cluster; Inventory growing faster than sales,False,2026-12-14
-CORT,Corcept Therapeutics Inc,6107076423.0,8,2,"Events, Insiders",CFO or chief accountant left; Insider selling cluster,True,2026-12-14
-ADPT,Adaptive Biotechnologies Corp,1385000000.0,8,2,"Accounting, Insiders",Receivables growing faster than sales; Insider selling cluster,True,2026-12-14
-SITM,Sitime Corp,4729021877.0,7,2,"Accounting, Insiders",Receivables growing faster than sales; Insider selling cluster,True,2026-12-14
-ARQT,"Arcutis Biotherapeutics, Inc.",1527940146.0,7,2,"Accounting, Insiders",Inventory growing faster than sales; Insider selling cluster,False,2026-12-14
+ADPT,Adaptive Biotechnologies Corp,1385000000.0,9,2,"Accounting, Insiders",Insider selling cluster; Receivables growing faster than sales,False,2026-12-14
+SITM,Sitime Corp,4729021877.0,7,2,"Accounting, Insiders",Receivables growing faster than sales; Insider selling cluster,False,2026-12-14
+OUST,"Ouster, Inc.",1309700000.0,7,2,"Accounting, Insiders",Inventory growing faster than sales; Insider selling cluster,True,2026-12-14
 KNSA,"Kiniksa Pharmaceuticals International, Plc",1114000000.0,7,2,"Accounting, Insiders",Inventory growing faster than sales; Insider selling cluster,False,2026-12-14
 WMB,"Williams Companies, Inc.",67728227765.0,6,2,"Accounting, Insiders",Receivables growing faster than sales; Insider selling cluster,False,2026-12-14
-Q,"Qnity Electronics, Inc.",20000000000.0,6,2,"Accounting, Insiders",Receivables growing faster than sales; Insider selling cluster,False,2026-12-14
-AVAV,Aerovironment Inc,18333500000.0,6,2,"Accounting, Events",Inventory growing faster than sales; Material weakness in controls,False,2026-12-14
+BBNX,"Beta Bionics, Inc.",631998349.0,6,2,"Accounting, Insiders",Receivables growing faster than sales; Insider selling cluster,True,2026-12-14
 OSPN,Onespan Inc.,630055645.0,6,2,"Accounting, Insiders",Receivables growing faster than sales; Insider selling cluster,False,2026-12-14
-KMTS,"Kestra Medical Technologies, Ltd.",618700000.0,5,2,"Accounting, Events",Receivables growing faster than sales; Material weakness in controls,True,2026-12-15
+KMTS,"Kestra Medical Technologies, Ltd.",618700000.0,5,2,"Accounting, Events",Receivables growing faster than sales; Material weakness in controls,False,2026-12-15
 SGI,Somnigroup International Inc.,13757330408.0,8,1,Accounting,Receivables growing faster than sales; Inventory growing faster than sales,False,2026-12-14
 ALAB,"Astera Labs, Inc.",13200000000.0,8,1,Accounting,Receivables growing faster than sales; Inventory growing faster than sales,False,2026-12-14
-ASTS,"Ast Spacemobile, Inc.",11664700000.0,8,1,Accounting,Receivables growing faster than sales; Inventory growing faster than sales,False,2026-12-14
 PLUS,Eplus Inc,1849899831.0,8,1,Accounting,Inventory growing faster than sales; Profit not turning into cash,False,2026-12-14
 BLBD,Blue Bird Corp,1739500000.0,8,1,Accounting,Receivables growing faster than sales; Inventory growing faster than sales,False,2026-12-14
 LGND,Ligand Pharmaceuticals Inc,1600000000.0,8,1,Accounting,Receivables growing faster than sales; Inventory growing faster than sales,False,2026-12-14
@@ -37,52 +31,55 @@ HPK,"Highpeak Energy, Inc.",228323105.0,7,1,Accounting,Receivables growing faste
 SOLV,Solventum Corp,13100000000.0,6,1,Accounting,Receivables growing faster than sales; Profit not turning into cash,False,2026-12-14
 PRM,Perimeter Group Inc.,1854719564.0,6,1,Accounting,Receivables growing faster than sales; Inventory growing faster than sales,False,2026-12-14
 RBLX,Roblox Corp,65500000000.0,5,1,Insiders,Insider selling cluster,False,2026-12-14
-AEP,American Electric Power Co Inc,56119786438.0,5,1,Events,CFO or chief accountant left,False,2026-12-14
 HPE,Hewlett Packard Enterprise Co,37932000000.0,5,1,Insiders,Insider selling cluster,False,2026-12-14
+CPAY,"Corpay, Inc.",22608739528.0,5,1,Events,CFO or chief accountant left,True,2026-12-21
 SJM,J M Smucker Co,10590293766.0,5,1,Insiders,Insider selling cluster,False,2026-12-14
-NBIX,Neurocrine Biosciences Inc,9520000000.0,5,1,Insiders,Insider selling cluster,False,2026-12-14
+CHYM,"Chime Financial, Inc.",8300000000.0,5,1,Events,CFO or chief accountant left,True,2026-12-21
+PSN,Parsons Corp,7700000000.0,5,1,Events,CFO or chief accountant left,True,2026-12-21
+AMG,"Affiliated Managers Group, Inc.",5442489568.0,5,1,Events,CFO or chief accountant left,True,2026-12-21
 KMPR,Kemper Corp,4100000000.0,5,1,Events,CFO or chief accountant left,False,2026-12-14
-PLAY,"Dave & Buster'S Entertainment, Inc.",1000000000.0,5,1,Events,CFO or chief accountant left,False,2026-12-14
-ERAS,"Erasca, Inc.",316400000.0,5,1,Insiders,Insider selling cluster,False,2026-12-14
-IMXI,"International Money Express, Inc.",281367974.0,5,1,Events,CFO or chief accountant left,False,2026-12-14
+RNST,Renasant Corp,3347830064.0,5,1,Events,CFO or chief accountant left,True,2026-12-21
+MGNI,"Magnite, Inc.",2045628555.0,5,1,Insiders,Insider selling cluster,True,2026-12-21
+CLDX,"Celldex Therapeutics, Inc.",1300000000.0,5,1,Events,CFO or chief accountant left,True,2026-12-21
 AAPL,Apple Inc.,3647099000000.0,4,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 CLSK,"Cleanspark, Inc.",2158000000000.0,4,1,Accounting,Profit not turning into cash,False,2026-12-14
-V,Visa Inc.,501700000000.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
 CSCO,"Cisco Systems, Inc.",294500000000.0,4,1,Accounting,Inventory growing faster than sales,False,2026-12-14
+AMD,Advanced Micro Devices Inc,232300000000.0,4,1,Insiders,Insider selling cluster,True,2026-12-21
 ANET,"Arista Networks, Inc.",105600000000.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
-GILD,"Gilead Sciences, Inc.",103200000000.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
 SNOW,Snowflake Inc.,73500000000.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
-STX,Seagate Technology Holdings Plc,65000000000.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
-NEM,Newmont Corp /De/,64108664771.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
 AXON,"Axon Enterprise, Inc.",62200000000.0,4,1,Accounting,Inventory growing faster than sales,False,2026-12-14
+AFL,Aflac Inc,56035389963.0,4,1,Insiders,Insider selling cluster,True,2026-12-21
 WDAY,"Workday, Inc.",49500000000.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
 VRT,Vertiv Holdings Co,48225235174.0,4,1,Accounting,Inventory growing faster than sales,False,2026-12-14
-CVNA,Carvana Co.,43800000000.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
 DDOG,"Datadog, Inc.",43000000000.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
 DELL,Dell Technologies Inc.,39200000000.0,4,1,Accounting,Inventory growing faster than sales,False,2026-12-14
-CRCL,"Circle Internet Group, Inc.",37600000000.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
+NET,"Cloudflare, Inc.",35700000000.0,4,1,Insiders,Insider selling cluster,True,2026-12-21
+COHR,Coherent Corp.,34498305389.0,4,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 CRDO,Credo Technology Group Holding Ltd,30000000000.0,4,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 LPLA,Lpl Financial Holdings Inc.,29900000000.0,4,1,Accounting,Profit not turning into cash,False,2026-12-14
-EL,Estee Lauder Companies Inc,26000000000.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
+RJF,Raymond James Financial Inc,28061718046.0,4,1,Insiders,Insider selling cluster,True,2026-12-21
+JBL,Jabil Inc,24000000000.0,4,1,Insiders,Insider selling cluster,True,2026-12-21
 CDW,Cdw Corp,23377000000.0,4,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 TOST,"Toast, Inc.",23000000000.0,4,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 DGX,Quest Diagnostics Inc,20000000000.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
+AVAV,Aerovironment Inc,18333500000.0,4,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 NTAP,"Netapp, Inc.",17100000000.0,4,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 P,"Everpure, Inc.",17000000000.0,4,1,Accounting,Inventory growing faster than sales,False,2026-12-14
+OKTA,"Okta, Inc.",16400000000.0,4,1,Insiders,Insider selling cluster,True,2026-12-21
 FFIV,"F5, Inc.",15784718557.0,4,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 ARCC,Ares Capital Corp,15415428367.0,4,1,Accounting,Profit not turning into cash,False,2026-12-14
 RIVN,"Rivian Automotive, Inc. / De",14300000000.0,4,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 SN,"Sharkninja, Inc.",13962651458.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
 TKO,"Tko Group Holdings, Inc.",13650540272.0,4,1,Accounting,Receivables growing faster than sales,False,2026-12-14
-TLN,Talen Energy Corp,13300000000.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
-EHC,Encompass Health Corp,12200000000.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
-DCI,Donaldson Co Inc,11736158004.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
 FTAI,Ftai Aviation Ltd.,11700000000.0,4,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 PR,Permian Resources Corp,10503468331.0,4,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 BMNR,"Bitmine Immersion Technologies, Inc.",10179566366.0,4,1,Accounting,Profit not turning into cash,False,2026-12-14
+AIZ,"Assurant, Inc.",9930000000.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
 WING,Wingstop Inc.,9700000000.0,4,1,Accounting,Receivables growing faster than sales,False,2026-12-14
-ESTC,Elastic N.V.,9400000000.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
+NBIX,Neurocrine Biosciences Inc,9520000000.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
 BXSL,Blackstone Secured Lending Fund,6968000000.0,4,1,Accounting,Profit not turning into cash,False,2026-12-14
+RVMD,"Revolution Medicines, Inc.",6700000000.0,4,1,Insiders,Insider selling cluster,True,2026-12-21
+GH,"Guardant Health, Inc.",6200000000.0,4,1,Insiders,Insider selling cluster,True,2026-12-21
 RITM,Rithm Capital Corp.,6000000000.0,4,1,Accounting,Profit not turning into cash,False,2026-12-14
 CDE,"Coeur Mining, Inc.",5605534558.0,4,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 MDGL,"Madrigal Pharmaceuticals, Inc.",5600000000.0,4,1,Accounting,Receivables growing faster than sales,False,2026-12-14
@@ -93,8 +90,8 @@ BCPC,Balchem Corp,5138000000.0,4,1,Insiders,Insider selling cluster,False,2026-1
 MAIN,Main Street Capital Corp,5078600000.0,4,1,Accounting,Profit not turning into cash,False,2026-12-14
 MP,Mp Materials Corp. / De,5000000000.0,4,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 SNEX,Stonex Group Inc.,4977300000.0,4,1,Accounting,Inventory growing faster than sales,False,2026-12-14
-LIF,"Life360, Inc.",4840000000.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
 FROG,Jfrog Ltd,4400000000.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
+VIAV,Viavi Solutions Inc.,4200000000.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
 AVT,Avnet Inc,3961019216.0,4,1,Accounting,Profit not turning into cash,False,2026-12-14
 NSIT,Insight Enterprises Inc,3881353490.0,4,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 CAI,"Caris Life Sciences, Inc.",3870000000.0,4,1,Accounting,Receivables growing faster than sales,False,2026-12-14
@@ -111,26 +108,23 @@ INTA,"Intapp, Inc.",2500000000.0,4,1,Insiders,Insider selling cluster,False,2026
 TGTX,"Tg Therapeutics, Inc.",2500000000.0,4,1,Accounting,Profit not turning into cash,False,2026-12-14
 AMKR,"Amkor Technology, Inc.",2391000000.0,4,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 KYMR,"Kymera Therapeutics, Inc.",2294800000.0,4,1,Accounting,Profit not turning into cash,False,2026-12-14
-SKWD,"Skyward Specialty Insurance Group, Inc.",2165161643.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
 CNS,"Cohen & Steers, Inc.",2100000000.0,4,1,Accounting,Profit not turning into cash,False,2026-12-14
+MSGE,Madison Square Garden Entertainment Corp.,2100000000.0,4,1,Insiders,Insider selling cluster,True,2026-12-21
 VOYG,"Voyager Technologies, Inc./Tx",2030000000.0,4,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 KNTK,Kinetik Holdings Inc.,1970000000.0,4,1,Accounting,Receivables growing faster than sales,False,2026-12-14
-PGNY,"Progyny, Inc.",1900000000.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
 BCRX,Biocryst Pharmaceuticals Inc,1863392680.0,4,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 GEL,Genesis Energy Lp,1855000000.0,4,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 SUPN,"Supernus, Inc.",1830000000.0,4,1,Accounting,Profit not turning into cash,False,2026-12-14
 NTCT,Netscout Systems Inc,1798552586.0,4,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 RUM,Rum Group Inc.,1725500000.0,4,1,Accounting,Receivables growing faster than sales,False,2026-12-14
-AMRX,"Amneal Pharmaceuticals, Inc.",1700000000.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
 ROCK,"Gibraltar Industries, Inc.",1700000000.0,4,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 WD,"Walker & Dunlop, Inc.",1700000000.0,4,1,Accounting,Profit not turning into cash,False,2026-12-14
 VYX,Ncr Voyix Corp,1600000000.0,4,1,Accounting,Profit not turning into cash,False,2026-12-14
+ARQT,"Arcutis Biotherapeutics, Inc.",1527940146.0,4,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 JBLU,Jetblue Airways Corp,1500000000.0,4,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 SAIL,"Sailpoint, Inc.",1500000000.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
-NAVN,"Navan, Inc.",1400000000.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
 ATEN,"A10 Networks, Inc.",1377600000.0,4,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 ACMR,"Acm Research, Inc.",1371200000.0,4,1,Accounting,Profit not turning into cash,False,2026-12-14
-OUST,"Ouster, Inc.",1309700000.0,4,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 WULF,Terawulf Inc.,1272261399.0,4,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 CSWC,Capital Southwest Corp,1208032692.0,4,1,Accounting,Profit not turning into cash,False,2026-12-14
 LGIH,"Lgi Homes, Inc.",1200000000.0,4,1,Accounting,Profit not turning into cash,False,2026-12-14
@@ -154,11 +148,9 @@ RDW,Redwire Corp,895600000.0,4,1,Accounting,Inventory growing faster than sales,
 STAA,Staar Surgical Co,883907564.0,4,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 UWMC,Uwm Holdings Corp,828651516.0,4,1,Accounting,Profit not turning into cash,False,2026-12-14
 BV,"Brightview Holdings, Inc.",823900000.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
-LFST,"Lifestance Health Group, Inc.",817211756.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
 SLRC,Slr Investment Corp.,803600000.0,4,1,Accounting,Profit not turning into cash,False,2026-12-14
 PMT,Pennymac Mortgage Investment Trust,796813522.0,4,1,Accounting,Profit not turning into cash,False,2026-12-14
 PFLT,Pennantpark Floating Rate Capital Ltd.,790600000.0,4,1,Accounting,Profit not turning into cash,False,2026-12-14
-IBTA,"Ibotta, Inc.",779300000.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
 MSIF,"Msc Income Fund, Inc.",748900000.0,4,1,Accounting,Profit not turning into cash,False,2026-12-14
 SXC,"Suncoke Energy, Inc.",721117091.0,4,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 BKSY,Blacksky Technology Inc.,698196072.0,4,1,Accounting,Receivables growing faster than sales,False,2026-12-14
@@ -166,20 +158,24 @@ NPKI,Npk International Inc.,683700000.0,4,1,Accounting,Inventory growing faster 
 ZYME,Zymeworks Inc.,649500000.0,4,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 URGN,Urogen Pharma Ltd.,620400000.0,4,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 BTBT,"Bit Digital, Inc",609761505.0,4,1,Accounting,Receivables growing faster than sales,False,2026-12-14
+RLAY,"Relay Therapeutics, Inc.",585500000.0,4,1,Insiders,Insider selling cluster,True,2026-12-21
 RGR,Sturm Ruger & Co Inc,582798000.0,4,1,Accounting,Receivables growing faster than sales,False,2026-12-14
-HUCK,"Huckleberry.Ai, Inc.",579100000.0,4,1,Events,Filed late (NT 10-K / NT 10-Q),False,2026-12-14
+RCUS,"Arcus Biosciences, Inc.",565882788.0,4,1,Insiders,Insider selling cluster,True,2026-12-21
 EOLS,"Evolus, Inc.",560400000.0,4,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 GSG,Ishares S&P Gsci Commodity-Indexed Trust,549415021.0,4,1,Accounting,Profit not turning into cash,False,2026-12-14
 GAIN,Gladstone Investment Corporation\De,534159363.0,4,1,Accounting,Profit not turning into cash,False,2026-12-14
 AMPX,"Amprius Technologies, Inc.",518400000.0,4,1,Accounting,Inventory growing faster than sales,False,2026-12-14
+RXST,"Rxsight, Inc.",503800000.0,4,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 SHLS,"Shoals Technologies Group, Inc.",501500000.0,4,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 FOR,Forestar Group Inc.,470000000.0,4,1,Accounting,Profit not turning into cash,False,2026-12-14
 ARVN,"Arvinas, Inc.",469000000.0,4,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 KROS,"Keros Therapeutics, Inc.",453000000.0,4,1,Accounting,Receivables growing faster than sales,False,2026-12-14
-BAND,Bandwidth Inc.,430700000.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
+AXGN,"Axogen, Inc.",430700000.0,4,1,Insiders,Insider selling cluster,True,2026-12-21
 METC,"Ramaco Resources, Inc.",425000000.0,4,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 SWBI,"Smith & Wesson Brands, Inc.",420089386.0,4,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 CMCO,Columbus Mckinnon Corp,412000000.0,4,1,Accounting,Inventory growing faster than sales,False,2026-12-14
+GRDN,"Guardian Pharmacy Services, Inc.",411599923.0,4,1,Insiders,Insider selling cluster,False,2026-12-14
+CYRX,"Cryoport, Inc.",400000000.0,4,1,Accounting,Profit not turning into cash,False,2026-12-14
 ONDS,Ondas Inc.,392000000.0,4,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 SPIR,"Spire Global, Inc.",383608000.0,4,1,Accounting,Profit not turning into cash,False,2026-12-14
 GLAD,Gladstone Capital Corp,376917393.0,4,1,Accounting,Profit not turning into cash,False,2026-12-14
@@ -197,64 +193,71 @@ EXOD,"Exodus Movement, Inc.",240121380.0,4,1,Accounting,Receivables growing fast
 TH,Target Hospitality Corp.,227771256.0,4,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 PGEN,"Precigen, Inc.",219400000.0,4,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 AMZN,Amazon Com Inc,2118061430046.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
-KO,Coca Cola Co,300552956545.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
+COST,Costco Wholesale Corp /New,451600000000.0,3,1,Insiders,Insider selling cluster,True,2026-12-21
 IBM,International Business Machines Corp,274500000000.0,3,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 ADI,Analog Devices Inc,163454000000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
 GLD,Spdr Gold Trust,157658256000.0,3,1,Accounting,Profit not turning into cash,False,2026-12-14
 QCOM,Qualcomm Inc/De,134000000000.0,3,1,Accounting,Inventory growing faster than sales,False,2026-12-14
+CMCSA,Comcast Corp,130745000000.0,3,1,Insiders,Insider selling cluster,True,2026-12-21
 MELI,Mercadolibre Inc,122884971142.0,3,1,Accounting,Inventory growing faster than sales,False,2026-12-14
+MRSH,"Marsh & Mclennan Companies, Inc.",107422546097.0,3,1,Insiders,Insider selling cluster,True,2026-12-21
 CEG,Constellation Energy Corp,100560269473.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 MO,"Altria Group, Inc.",98000000000.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
-DASH,"Doordash, Inc.",90800000000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
 CDNS,Cadence Design Systems Inc,83968000000.0,3,1,Accounting,Inventory growing faster than sales,False,2026-12-14
-AON,Aon Plc,76965213677.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
+STX,Seagate Technology Holdings Plc,65000000000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
+MSI,"Motorola Solutions, Inc.",61000000000.0,3,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 IAU,Ishares Gold Trust,46389389528.0,3,1,Accounting,Profit not turning into cash,False,2026-12-14
 EW,Edwards Lifesciences Corp,45899189298.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
-ROK,"Rockwell Automation, Inc",39900000000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
 CPRT,Copart Inc,35722169296.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
-WAB,Westinghouse Air Brake Technologies Corp,31100000000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
+GRMN,Garmin Ltd,34219000000.0,3,1,Insiders,Insider selling cluster,True,2026-12-21
+EBAY,Ebay Inc,34086444146.0,3,1,Insiders,Insider selling cluster,True,2026-12-21
+IT,Gartner Inc,30300000000.0,3,1,Insiders,Insider selling cluster,True,2026-12-21
 GLDM,World Gold Trust,30101077500.0,3,1,Accounting,Profit not turning into cash,False,2026-12-14
-IRM,Iron Mountain Inc,29800000000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
 NRG,"Nrg Energy, Inc.",26643647974.0,3,1,Accounting,Inventory growing faster than sales,False,2026-12-14
-VMRK,Vivmark Residential,25600000000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
 ADM,Archer-Daniels-Midland Co,25200000000.0,3,1,Accounting,Inventory growing faster than sales,False,2026-12-14
-GDDY,Godaddy Inc.,24900000000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
 LEN,Lennar Corp /New/,24643058075.0,3,1,Accounting,Profit not turning into cash,False,2026-12-14
 WSM,Williams Sonoma Inc,22608389080.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
+QSR,Restaurant Brands International Inc.,21428256686.0,3,1,Insiders,Insider selling cluster,True,2026-12-21
+DG,Dollar General Corp,21100000000.0,3,1,Insiders,Insider selling cluster,True,2026-12-21
+Q,"Qnity Electronics, Inc.",20000000000.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
+ZM,"Zoom Communications, Inc.",19800000000.0,3,1,Insiders,Insider selling cluster,True,2026-12-21
 RBA,Rb Global Inc.,19400000000.0,3,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 DKNG,Draftkings Inc.,19100000000.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
+ZS,"Zscaler, Inc.",18500000000.0,3,1,Insiders,Insider selling cluster,True,2026-12-21
 SLV,Ishares Silver Trust,17190036500.0,3,1,Accounting,Profit not turning into cash,False,2026-12-14
-KEYS,"Keysight Technologies, Inc.",17000000000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
 ULTA,"Ulta Beauty, Inc.",16866064000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
-RS,"Reliance, Inc.",16450000000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
+RPRX,Royalty Pharma Plc,16700000000.0,3,1,Insiders,Insider selling cluster,True,2026-12-21
+CW,Curtiss Wright Corp,16400000000.0,3,1,Insiders,Insider selling cluster,True,2026-12-21
 ZBRA,Zebra Technologies Corp,15500000000.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 MDLN,Medline Inc.,13000000000.0,3,1,Accounting,Profit not turning into cash,False,2026-12-14
 IOT,Samsara Inc.,12686300000.0,3,1,Accounting,Inventory growing faster than sales,False,2026-12-14
+ARE,"Alexandria Real Estate Equities, Inc.",12400000000.0,3,1,Insiders,Insider selling cluster,True,2026-12-21
 CACI,Caci International Inc /De/,11655273629.0,3,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 INCY,Incyte Corp,11200000000.0,3,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 WMS,"Advanced Drainage Systems, Inc.",10679000000.0,3,1,Accounting,Inventory growing faster than sales,False,2026-12-14
-AIZ,"Assurant, Inc.",9930000000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
+ESTC,Elastic N.V.,9400000000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
 WCC,Wesco International Inc,8900000000.0,3,1,Accounting,Profit not turning into cash,False,2026-12-14
+ORI,Old Republic International Corp,8832423187.0,3,1,Insiders,Insider selling cluster,True,2026-12-21
 SWKS,"Skyworks Solutions, Inc.",8300000000.0,3,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 APPF,Appfolio Inc,8256000000.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
-GNRC,Generac Holdings Inc.,8000000000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
-OKLO,Oklo Inc.,7000000000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
+GWRE,"Guidewire Software, Inc.",7400000000.0,3,1,Insiders,Insider selling cluster,True,2026-12-21
 PCTY,Paylocity Holding Corp,6600000000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
-JAZZ,Jazz Pharmaceuticals Plc,6250820994.0,3,1,Insiders,Insider selling cluster,True,2026-12-15
+CORT,Corcept Therapeutics Inc,6107076423.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
 H,Hyatt Hotels Corp,5626000000.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 AN,"Autonation, Inc.",5600000000.0,3,1,Accounting,Profit not turning into cash,False,2026-12-14
+CZR,"Caesars Entertainment, Inc.",5600000000.0,3,1,Insiders,Insider selling cluster,True,2026-12-21
 MTDR,Matador Resources Co,5506467014.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
+W,Wayfair Inc.,5200000000.0,3,1,Insiders,Insider selling cluster,True,2026-12-21
 SHAK,Shake Shack Inc.,5163677020.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 S,"Sentinelone, Inc.",5100000000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
 SLAB,Silicon Laboratories Inc.,5000000000.0,3,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 AAON,"Aaon, Inc.",4993400000.0,3,1,Accounting,Profit not turning into cash,False,2026-12-14
+LIF,"Life360, Inc.",4840000000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
 URBN,Urban Outfitters Inc,4829187910.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
-BOX,Box Inc,4500000000.0,3,1,Insiders,Insider selling cluster,True,2026-12-15
-OSCR,"Oscar Health, Inc.",4500000000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
 ADMA,"Adma Biologics, Inc.",4229956395.0,3,1,Accounting,Inventory growing faster than sales,False,2026-12-14
-VIAV,Viavi Solutions Inc.,4200000000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
 TENB,"Tenable Holdings, Inc.",4100000000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
-VSAT,Viasat Inc,3893760718.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
+HL,Hecla Mining Co/De/,3940331126.0,3,1,Events,Changed auditor,True,2026-12-21
+BE,Bloom Energy Corp,3900000000.0,3,1,Insiders,Insider selling cluster,True,2026-12-21
 INSP,"Inspire Medical Systems, Inc.",3801161459.0,3,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 ZLAB,Zai Lab Ltd,3800000000.0,3,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 RARE,Ultragenyx Pharmaceutical Inc.,3400000000.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
@@ -269,15 +272,13 @@ AMSC,American Superconductor Corp /De/,2581300000.0,3,1,Accounting,Profit not tu
 BBAI,"Bigbear.Ai Holdings, Inc.",2500000000.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 MUR,Murphy Oil Corp,2375149725.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 CON,"Concentra Group Holdings Parent, Inc.",2365492630.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
-RNG,"Ringcentral, Inc.",2300000000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
 ALRM,"Alarm.Com Holdings, Inc.",1858300000.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 INSW,"International Seaways, Inc.",1800000000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
 VISN,"Vistance Networks, Inc.",1781600000.0,3,1,Accounting,Profit not turning into cash,False,2026-12-14
-ATRC,"Atricure, Inc.",1571500000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
+PRVA,"Privia Health Group, Inc.",1750000000.0,3,1,Insiders,Insider selling cluster,True,2026-12-21
+TARS,"Tarsus Pharmaceuticals, Inc.",1700000000.0,3,1,Insiders,Insider selling cluster,True,2026-12-21
 AAAU,Goldman Sachs Physical Gold Etf,1544176538.0,3,1,Accounting,Profit not turning into cash,False,2026-12-14
 IMCR,Immunocore Holdings Plc,1500000000.0,3,1,Accounting,Inventory growing faster than sales,False,2026-12-14
-XMTR,"Xometry, Inc.",1500000000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
-FLYW,Flywire Corp,1351794027.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
 EYE,"National Vision Holdings, Inc.",1300000000.0,3,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 TNDM,Tandem Diabetes Care Inc,1300000000.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 TXG,"10X Genomics, Inc.",1300000000.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
@@ -287,10 +288,11 @@ DCO,Ducommun Inc /De/,1200000000.0,3,1,Accounting,Receivables growing faster tha
 FIVN,"Five9, Inc.",1158500000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
 SDGR,"Schrodinger, Inc.",1124429157.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 ASTH,"Astrana Health, Inc.",1100000000.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
+CXM,"Sprinklr, Inc.",1100000000.0,3,1,Insiders,Insider selling cluster,True,2026-12-21
 SPHR,Sphere Entertainment Co.,1100000000.0,3,1,Accounting,Inventory growing faster than sales,False,2026-12-14
-SYRE,"Spyre Therapeutics, Inc.",1100000000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
 SPRY,"Ars Pharmaceuticals, Inc.",1094900000.0,3,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 DMC,Del Monte Corp,1079979727.0,3,1,Accounting,Inventory growing faster than sales,False,2026-12-14
+BBSI,Barrett Business Services Inc,1025988565.0,3,1,Insiders,Insider selling cluster,True,2026-12-21
 UCTT,"Ultra Clean Holdings, Inc.",1019600000.0,3,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 CDNA,"Caredx, Inc.",1000000000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
 FSLY,"Fastly, Inc.",1000000000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
@@ -300,41 +302,41 @@ DAKT,Daktronics Inc /Sd/,867125359.0,3,1,Accounting,Inventory growing faster tha
 ALGT,Allegiant Travel Co,860700000.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 HOS,"Hornbeck Offshore Services, Inc.",855200000.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 RVLV,"Revolve Group, Inc.",804300000.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
+IBTA,"Ibotta, Inc.",779300000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
+COGT,"Cogent Biosciences, Inc.",772900000.0,3,1,Insiders,Insider selling cluster,True,2026-12-21
 CNXN,Pc Connection Inc,735000000.0,3,1,Accounting,Inventory growing faster than sales,False,2026-12-14
+TFSL,Tfs Financial Corp,726700000.0,3,1,Insiders,Insider selling cluster,True,2026-12-21
 PSIX,"Power Solutions International, Inc.",717900000.0,3,1,Accounting,Profit not turning into cash,False,2026-12-14
 ADTN,"Adtran Holdings, Inc.",706155805.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
+VVX,"V2X, Inc.",701960177.0,3,1,Events,Changed auditor,True,2026-12-21
 INDI,"Indie Semiconductor, Inc.",693500000.0,3,1,Accounting,Inventory growing faster than sales,False,2026-12-14
-ACEL,"Accel Entertainment, Inc.",651000000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
-GDYN,"Grid Dynamics Holdings, Inc.",646900000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
 GOLD,"Gold.Com, Inc.",639100000.0,3,1,Accounting,Inventory growing faster than sales,False,2026-12-14
-BBNX,"Beta Bionics, Inc.",631998349.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
-RDVT,"Red Violet, Inc.",628300000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
+CSTL,Castle Biosciences Inc,576000000.0,3,1,Insiders,Insider selling cluster,True,2026-12-21
 PTRN,Pattern Group Inc.,550000000.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 DJCO,Daily Journal Corp,547802320.0,3,1,Accounting,Profit not turning into cash,False,2026-12-14
 PUMP,Propetro Holding Corp.,513600000.0,3,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 IIIN,Insteel Industries Inc,507855795.0,3,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 REAL,"Therealreal, Inc.",502838379.0,3,1,Accounting,Profit not turning into cash,False,2026-12-14
 TWFG,"Twfg, Inc.",501924325.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
-DFTX,"Definium Therapeutics, Inc.",487700000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
 AOSL,Alpha & Omega Semiconductor Ltd,487000000.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
-ARHS,"Arhaus, Inc.",458900000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
+PUBM,"Pubmatic, Inc.",458300000.0,3,1,Insiders,Insider selling cluster,True,2026-12-21
 CWCO,Consolidated Water Co. Ltd.,449191481.0,3,1,Accounting,Inventory growing faster than sales,False,2026-12-14
+IBEX,Ibex Ltd,431277118.0,3,1,Insiders,Insider selling cluster,True,2026-12-21
 WNC,Wabash National Corp,427551493.0,3,1,Accounting,Profit not turning into cash,False,2026-12-14
 WLKP,Westlake Chemical Partners Lp,425600000.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 CBLL,"Ceribell, Inc.",417200000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
-GRDN,"Guardian Pharmacy Services, Inc.",411599923.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
 ARKO,Arko Corp.,382600000.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 FGDL,Franklin Templeton Holdings Trust,382284000.0,3,1,Accounting,Profit not turning into cash,False,2026-12-14
+ORKA,"Oruka Therapeutics, Inc.",371500000.0,3,1,Insiders,Insider selling cluster,True,2026-12-21
 MATV,"Mativ Holdings, Inc.",371200000.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 KIDS,Orthopediatrics Corp,362500000.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
+SHOE,Shoe Station Group Inc,356973588.0,3,1,Events,Subpoena from the SEC or DOJ,True,2026-12-21
 RIGL,Rigel Pharmaceuticals Inc,331600000.0,3,1,Accounting,Profit not turning into cash,False,2026-12-14
 NCMI,"National Cinemedia, Inc.",322262565.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
+SLTE,"Fulcrum Therapeutics, Inc.",296079672.0,3,1,Events,Changed auditor,True,2026-12-21
 OOMA,Ooma Inc,256000000.0,3,1,Accounting,Inventory growing faster than sales,False,2026-12-14
 HRTX,"Heron Therapeutics, Inc. /De/",235100000.0,3,1,Accounting,Inventory growing faster than sales,False,2026-12-14
-SLS,"Sellas Life Sciences Group, Inc.",219132515.0,3,1,Insiders,Insider selling cluster,False,2026-12-14
 ARQ,"Arq, Inc.",213400000.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 NATR,Natures Sunshine Products Inc,211304715.0,3,1,Accounting,Receivables growing faster than sales,False,2026-12-14
 VEL,"Velocity Financial, Inc.",205100000.0,3,1,Accounting,Profit not turning into cash,False,2026-12-14
-NVDA,Nvidia Corp,4000000000000.0,2,1,Events,Material weakness in controls,False,2026-12-14
-BRZE,"Braze, Inc.",2700000000.0,2,1,Events,Material weakness in controls,False,2026-12-14
 EMBC,Embecta Corp.,517000000.0,2,1,Events,Material weakness in controls,False,2026-12-14
