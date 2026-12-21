@@ -47,9 +47,69 @@ DRVN,indeed,20230615235025,no rating on page
 DRVN,indeed,20230909004454,no rating on page
 DRVN,indeed,20231103224127,no rating on page
 DRVN,indeed,20240204092640,no rating on page
+LONN.SW,glassdoor,20250117204050,
+LONN.SW,glassdoor,20260205025347,
+LONN.SW,indeed,20210309172116,no rating on page
+LONN.SW,indeed,20210610070334,no rating on page
+LONN.SW,indeed,20220617214552,no rating on page
+LONN.SW,indeed,20220921023806,no rating on page
+LONN.SW,indeed,20221001092702,no rating on page
+LONN.SW,indeed,20240502225642,no rating on page
+LONN.SW,indeed,20240819201459,no rating on page
 ONON,glassdoor,20211118053347,
 ONON,glassdoor,20220608084007,
 ONON,glassdoor,20220813120854,
 ONON,glassdoor,20221010100448,
 ONON,glassdoor,20230225213542,
 ONON,glassdoor,20231206012559,
+SBUX,glassdoor,20190514232604,no rating on page
+SBUX,glassdoor,20190725025557,no rating on page
+SBUX,glassdoor,20200928155025,
+SBUX,glassdoor,20201017054106,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+SBUX,glassdoor,20210304170930,
+SBUX,glassdoor,20210929034513,
+SBUX,glassdoor,20211110010128,
+SBUX,glassdoor,20220309031530,
+SBUX,glassdoor,20220609123103,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+SBUX,glassdoor,20220924051330,"HTTPSConnectionPool(host='web.archive.org', port=443): Read timed out. (read tim"
+SBUX,glassdoor,20221112000938,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+SBUX,glassdoor,20230221064315,
+SBUX,glassdoor,20230601121935,
+SBUX,glassdoor,20230927062931,
+SBUX,glassdoor,20231008234259,
+SBUX,glassdoor,20240407013309,
+SBUX,glassdoor,20240813065814,
+SBUX,glassdoor,20241007154500,
+SBUX,glassdoor,20250330231129,
+SBUX,glassdoor,20250630114544,
+SBUX,glassdoor,20250909041027,
+SBUX,glassdoor,20251003025110,
+SBUX,glassdoor,20260227085654,no rating on page
+SBUX,glassdoor,20260524105822,no rating on page
+SBUX,glassdoor,20260829053434,no rating on page
+SBUX,glassdoor,20261219030204,no rating on page
+SBUX,indeed,20200602171330,no rating on page
+SBUX,indeed,20200924030034,
+SBUX,indeed,20201224093827,"HTTPSConnectionPool(host='web.archive.org', port=443): Read timed out. (read tim"
+SBUX,indeed,20210309144501,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+SBUX,indeed,20210609064626,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+SBUX,indeed,20210923145821,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+SBUX,indeed,20211201200642,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+SBUX,indeed,20220301232351,
+SBUX,indeed,20220622094429,no rating on page
+SBUX,indeed,20220912193017,no rating on page
+SBUX,indeed,20221201193920,
+SBUX,indeed,20230321034258,no rating on page
+SBUX,indeed,20230504023721,no rating on page
+SBUX,indeed,20230924213001,
+SBUX,indeed,20231004232330,no rating on page
+SBUX,indeed,20240324172313,no rating on page
+SBUX,indeed,20240622163917,no rating on page
+SBUX,indeed,20240917184911,no rating on page
+SBUX,indeed,20241008223636,no rating on page
+SBUX,indeed,20250508085028,no rating on page
+SBUX,indeed,20250801111325,"HTTPSConnectionPool(host='web.archive.org', port=443): Read timed out. (read tim"
+SBUX,indeed,20260304035829,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+SBUX,indeed,20260519015847,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+SBUX,indeed,20260731182134,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+SBUX,indeed,20261022001125,no rating on page

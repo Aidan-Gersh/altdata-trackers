@@ -9,3 +9,8 @@ Reddit posts scored (Arctic Shift),True,"27 of 32 subreddits updated, 354 reques
 Career-subreddit mentions,True,"6 subreddits read, 5 posts naming a company; r/medicaldevices: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api; r/biotech: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api",2026-12-17
 Glassdoor + Indeed ratings (Wayback copies only),True,"24 ratings read this run (54 pages fetched), 24 saved in all; COCO glassdoor: 503 Server Error: Service Unavailable for url: htt; LONN.SW glassdoor: HTTPSConnectionPool(host='web.archive.org', port=4",2026-12-17
 Worker app reviews (App Store feed),True,6 apps; not found: Amazon A to Z; not found: Amazon Flex; not found: Instacart Shopper,2026-12-17
+Reddit weekly volume since 2023 (Arctic Shift aggregate),True,"0 of 32 subreddits; count endpoint unavailable (422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-redd), daily history below is used instead",2026-12-21
+Reddit posts scored (Arctic Shift),True,"28 of 32 subreddits updated, 9 requests left; empty: KayJewelers, Take5, familydollar, Walgreens",2026-12-21
+Career-subreddit mentions,True,"6 subreddits read, 0 posts naming a company; r/medicaldevices: request budget for this run used up; r/biotech: request budget for this run used up",2026-12-21
+Glassdoor + Indeed ratings (Wayback copies only),True,"22 ratings read this run (60 pages fetched), 46 saved in all; COCO indeed: 503 Server Error: Service Unavailable for url: htt; 207940.KS glassdoor: 503 Server Error: Service Unavailable for url: htt",2026-12-21
+Worker app reviews (App Store feed),True,6 apps; not found: Amazon A to Z; not found: Amazon Flex; not found: Instacart Shopper,2026-12-21

@@ -1,9 +1,17 @@
 ticker,sub,day,title,topics,score,comments,url
 ABNB,AirBnBHosts,2026-12-16,A recent reply to an email got me thinking...,quitting,1,0,https://www.reddit.com/r/AirBnBHosts/comments/1ym19du
+ABNB,AirBnBHosts,2026-12-17,How do you document room condition between turnovers?,quitting,1,0,https://www.reddit.com/r/AirBnBHosts/comments/1yn3p1s
 AMZN,AmazonDSPDrivers,2026-12-17,Fake fake fake,hours_cut,1,2,https://www.reddit.com/r/AmazonDSPDrivers/comments/1ymqiin
+AMZN,AmazonDSPDrivers,2026-12-17,Your Amazon Deliveries,quitting,1,2,https://www.reddit.com/r/AmazonDSPDrivers/comments/1yn34aa
 AMZN,AmazonFC,2026-12-17,Took VTO after I worked my shift,hours_cut,3,24,https://www.reddit.com/r/AmazonFC/comments/1ymq6wd
-AMZN,AmazonFC,2026-12-17,Pto,pay,1,1,https://www.reddit.com/r/AmazonFC/comments/1ymuj4m
-AMZN,AmazonFlexDrivers,2026-12-17,Good or bad routes lately?,management,1,0,https://www.reddit.com/r/AmazonFlexDrivers/comments/1ymsyju
+AMZN,AmazonFC,2026-12-17,Pto,pay,0,4,https://www.reddit.com/r/AmazonFC/comments/1ymuj4m
+AMZN,AmazonFC,2026-12-17,UPT termination Appeal,layoffs,1,1,https://www.reddit.com/r/AmazonFC/comments/1ymva7e
+AMZN,AmazonFC,2026-12-17,this place is breaking me mentally…,pay,20,9,https://www.reddit.com/r/AmazonFC/comments/1ymw7cb
+AMZN,AmazonFC,2026-12-17,Question from a DS associate,hours_cut,1,1,https://www.reddit.com/r/AmazonFC/comments/1ymwmoi
+AMZN,AmazonFC,2026-12-17,What kind of rate they expect for gift wrap,quitting,3,18,https://www.reddit.com/r/AmazonFC/comments/1yn0e9j
+AMZN,AmazonFC,2026-12-17,"Historically, what would be the best time to apply and what are the months that layoffs occur?",layoffs,2,11,https://www.reddit.com/r/AmazonFC/comments/1yn1a7q
+AMZN,AmazonFC,2026-12-17,FlexRT question,pay,1,1,https://www.reddit.com/r/AmazonFC/comments/1yn80j1
+AMZN,AmazonFlexDrivers,2026-12-17,Good or bad routes lately?,management,7,11,https://www.reddit.com/r/AmazonFlexDrivers/comments/1ymsyju
 BBY,BestBuyWorkers,2026-11-20,To My Fellow Product Flow Associates...,quitting,27,22,https://www.reddit.com/r/BestBuyWorkers/comments/1y15hr9
 BBY,BestBuyWorkers,2026-11-23,Quitting ASAP,"quitting,pay,management",48,45,https://www.reddit.com/r/BestBuyWorkers/comments/1y3htss
 BBY,BestBuyWorkers,2026-11-23,ngl i just quit,quitting,41,60,https://www.reddit.com/r/BestBuyWorkers/comments/1y3uwu6
@@ -12,13 +20,29 @@ BBY,BestBuyWorkers,2026-11-27,Good luck on Black Friday!,quitting,37,12,https://
 BBY,BestBuyWorkers,2026-12-10,I've promoted myself to customer,layoffs,96,8,https://www.reddit.com/r/BestBuyWorkers/comments/1yhud02
 BBY,BestBuyWorkers,2026-12-11,so disorganized,quitting,23,14,https://www.reddit.com/r/BestBuyWorkers/comments/1yimz32
 BBY,BestBuyWorkers,2026-12-14,It's been almost a week of Service Now/our system being on the fritz...what's going on?,management,39,12,https://www.reddit.com/r/BestBuyWorkers/comments/1yl0dxk
+BBY,BestBuyWorkers,2026-12-17,seasonal hire,understaffed,2,11,https://www.reddit.com/r/BestBuyWorkers/comments/1ymss4q
+CVS,CVS,2026-12-17,CVS pharmacy,pay,1,0,https://www.reddit.com/r/CVS/comments/1yn967e
 CMG,Chipotle,2026-12-17,"You've changed, Chipotle. I want a Divorce.",quitting,1,0,https://www.reddit.com/r/Chipotle/comments/1ymqolz
-COST,Costco,2026-12-17,Has anyone bought 24k jewelry from Costco?,quitting,2,3,https://www.reddit.com/r/Costco/comments/1ymptrb
+CMG,Chipotle,2026-12-17,The subreddit has turned into the most toxic place of all time,management,0,19,https://www.reddit.com/r/Chipotle/comments/1ymxozg
+CMG,Chipotle,2026-12-17,Why would anyone believe the claims that PTFE is safe after the history of large scale scientific fraud around the toxicology data of PTFE,management,75,43,https://www.reddit.com/r/Chipotle/comments/1yn116z
+CMG,Chipotle,2026-12-17,36 Days Chipotle Free,quality,4,27,https://www.reddit.com/r/Chipotle/comments/1yn3h4y
+CMG,Chipotle,2026-12-17,I quit my cashier job after 3 years,"quitting,management",1,1,https://www.reddit.com/r/Chipotle/comments/1yn8c9a
+COST,Costco,2026-12-17,Has anyone bought 24k jewelry from Costco?,quitting,14,10,https://www.reddit.com/r/Costco/comments/1ymptrb
+DLTR,DollarTree,2026-12-17,I finally quit,quitting,11,1,https://www.reddit.com/r/DollarTree/comments/1ymzvr5
+DLTR,DollarTree,2026-12-17,Call Out's for Chronic Pain,quitting,1,3,https://www.reddit.com/r/DollarTree/comments/1yn3v87
 HD,HomeDepot,2026-12-17,I have a crush on someone at work and genuinely cannot tell if they’re interested or if I’m delusional,quitting,1,1,https://www.reddit.com/r/HomeDepot/comments/1ymsc5q
+HD,HomeDepot,2026-12-17,Home Depot jobs,quitting,1,1,https://www.reddit.com/r/HomeDepot/comments/1ymyqoi
+HD,HomeDepot,2026-12-17,Packdown weekly quota,management,1,1,https://www.reddit.com/r/HomeDepot/comments/1yn7tgt
+CART,InstacartShoppers,2026-12-17,Account under review after customer cancelled order,quality,4,3,https://www.reddit.com/r/InstacartShoppers/comments/1ymxfgb
+CART,InstacartShoppers,2026-12-17,nyc bonus acceptance rate,pay,1,0,https://www.reddit.com/r/InstacartShoppers/comments/1yn5t9o
+LOW,Lowes,2026-12-17,I'm trying to be Holy and Jolly,"quitting,pay",4,1,https://www.reddit.com/r/Lowes/comments/1ymvcsy
 TGT,Target,2026-12-17,rfid audits,quality,0,0,https://www.reddit.com/r/Target/comments/1ymor0l
-TGT,Target,2026-12-17,UKG issues,quality,0,23,https://www.reddit.com/r/Target/comments/1ympkxw
+TGT,Target,2026-12-17,UKG issues,quality,0,24,https://www.reddit.com/r/Target/comments/1ympkxw
 TGT,Target,2026-12-17,Ukg issues,quality,2,2,https://www.reddit.com/r/Target/comments/1ymrqwo
-TGT,Target,2026-12-17,PSA: UKG Breakdown,layoffs,17,15,https://www.reddit.com/r/Target/comments/1yms0up
+TGT,Target,2026-12-17,PSA: UKG Breakdown,layoffs,108,40,https://www.reddit.com/r/Target/comments/1yms0up
+TGT,Target,2026-12-17,"Worked a 6 hour shift in October, still auto terminated",layoffs,0,7,https://www.reddit.com/r/Target/comments/1yn0qd2
+TGT,Target,2026-12-17,"I think my mom is finally done, is this happening at other stores?",management,1,0,https://www.reddit.com/r/Target/comments/1yn2fy3
+TJX,TjMaxx,2026-12-17,Miscommunication by Management,quality,1,0,https://www.reddit.com/r/TjMaxx/comments/1yn5x59
 DASH,doordash_drivers,2026-11-27,This is a joke,quitting,41,17,https://www.reddit.com/r/doordash_drivers/comments/1y6fug6
 DASH,doordash_drivers,2026-11-29,"I've got enough evidence to boycott and unionize, if y'all are ready",union,46,88,https://www.reddit.com/r/doordash_drivers/comments/1y836mx
 DASH,doordash_drivers,2026-11-29,DoorDash violations have become beyond bonkers,pay,82,81,https://www.reddit.com/r/doordash_drivers/comments/1y8ph1w
@@ -27,8 +51,14 @@ DASH,doordash_drivers,2026-12-06,DoorDash legit disrespecting the best customers
 DASH,doordash_drivers,2026-12-08,"Instead of ringing the doorbell, my Dasher resigned.",quitting,1386,56,https://www.reddit.com/r/doordash_drivers/comments/1yflvem
 DASH,doordash_drivers,2026-12-10,What’s an act of kindness you’ve done while dashing?,quitting,45,16,https://www.reddit.com/r/doordash_drivers/comments/1yh9ff0
 DASH,doordash_drivers,2026-12-16,Cant even trust the good tippers now,quitting,59,21,https://www.reddit.com/r/doordash_drivers/comments/1ymhbw8
-KR,kroger,2026-12-17,Union Fees,union,2,14,https://www.reddit.com/r/kroger/comments/1ymq3qp
-LYFT,lyftdrivers,2026-12-17,Just had a first complete crap driver,layoffs,0,3,https://www.reddit.com/r/lyftdrivers/comments/1ymqist
-SBUX,starbucks,2026-12-17,Left Starbucks- feel happy again.,"layoffs,pay,union",24,1,https://www.reddit.com/r/starbucks/comments/1ympfk2
-SBUX,starbucksbaristas,2026-12-17,"Got a Documented Coaching for attendance, then two SSVs teamed up to report me over greeting volume. Am I overreacting?",management,1,0,https://www.reddit.com/r/starbucksbaristas/comments/1ymt7fu
-UBER,uberdrivers,2026-12-17,Algorithmic Wage Discrimination: Healthcare industry - but they should definitely investigate Uber/Lyft 😂,pay,1,0,https://www.reddit.com/r/uberdrivers/comments/1ymtf5e
+KR,kroger,2026-12-17,Union Fees,union,2,15,https://www.reddit.com/r/kroger/comments/1ymq3qp
+KR,kroger,2026-12-17,Help with stepping down?,quitting,1,0,https://www.reddit.com/r/kroger/comments/1yn231c
+LYFT,lyftdrivers,2026-12-17,Just had a first complete crap driver,layoffs,0,4,https://www.reddit.com/r/lyftdrivers/comments/1ymqist
+SBUX,starbucks,2026-12-17,Left Starbucks- feel happy again.,"layoffs,pay,union",41,3,https://www.reddit.com/r/starbucks/comments/1ympfk2
+SBUX,starbucks,2026-12-17,Starbucks Interview,quitting,1,0,https://www.reddit.com/r/starbucks/comments/1yn8fjg
+SBUX,starbucksbaristas,2026-12-17,"Got a Documented Coaching for attendance, then two SSVs teamed up to report me over greeting volume. Am I overreacting?",management,7,3,https://www.reddit.com/r/starbucksbaristas/comments/1ymt7fu
+SBUX,starbucksbaristas,2026-12-17,Starbucks CL ready for maternity leave,"understaffed,quality",1,3,https://www.reddit.com/r/starbucksbaristas/comments/1yn1i15
+UBER,uberdrivers,2026-12-17,Algorithmic Wage Discrimination: Healthcare industry - but they should definitely investigate Uber/Lyft 😂,pay,3,1,https://www.reddit.com/r/uberdrivers/comments/1ymtf5e
+UBER,uberdrivers,2026-12-17,I have no problem canceling,management,1,0,https://www.reddit.com/r/uberdrivers/comments/1yn6bx3
+WMT,walmart,2026-12-17,If you're a female manager at a Walmart in Kentucky who is married I have some news for you...,quality,2,5,https://www.reddit.com/r/walmart/comments/1ymw600
+WMT,walmart,2026-12-17,quitting my job at walmart (rant),quitting,4,1,https://www.reddit.com/r/walmart/comments/1yn29uc
