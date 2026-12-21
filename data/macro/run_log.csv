@@ -131,3 +131,47 @@ run_date,source,item,status,detail
 2026-12-15,calendar,FOMC,PASS,1 upcoming
 2026-12-15,calendar,BLS,PASS,1 upcoming
 2026-12-15,calendar,BEA,PASS,2 upcoming
+2026-12-21,fred,DFF,FAIL,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2020-11-22
+2026-12-21,fred,DGS3MO,FAIL,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO&cosd=2020-11-22
+2026-12-21,fred,DGS2,FAIL,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2020-11-22
+2026-12-21,fred,DGS10,FAIL,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2020-11-22
+2026-12-21,fred,DGS30,FAIL,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS30&cosd=2020-11-22
+2026-12-21,fred,DFII10,FAIL,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2020-11-22
+2026-12-21,fred,T10YIE,FAIL,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE&cosd=2020-11-22
+2026-12-21,fred,T10Y2Y,FAIL,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y&cosd=2020-11-22
+2026-12-21,fred,T10Y3M,FAIL,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M&cosd=2020-11-22
+2026-12-21,fred,MORTGAGE30US,FAIL,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US&cosd=2020-11-22
+2026-12-21,fred,BAMLC0A0CM,FAIL,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM&cosd=2020-11-22
+2026-12-21,fred,BAMLH0A0HYM2,FAIL,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2020-11-22
+2026-12-21,fred,BAMLH0A3HYC,FAIL,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A3HYC&cosd=2020-11-22
+2026-12-21,fred,BAMLC0A4CBBB,FAIL,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A4CBBB&cosd=2020-11-22
+2026-12-21,fred,BAMLH0A0HYM2EY,FAIL,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2EY&cosd=2020-11-22
+2026-12-21,fred,VIXCLS,FAIL,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2020-11-22
+2026-12-21,fred,CPIAUCSL,FAIL,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=2020-11-22
+2026-12-21,fred,CPILFESL,FAIL,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPILFESL&cosd=2020-11-22
+2026-12-21,fred,PCEPILFE,FAIL,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE&cosd=2020-11-22
+2026-12-21,fred,UNRATE,FAIL,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&cosd=2020-11-22
+2026-12-21,fred,PAYEMS,FAIL,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS&cosd=2020-11-22
+2026-12-21,fred,ICSA,FAIL,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA&cosd=2020-11-22
+2026-12-21,fred,RSAFS,FAIL,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS&cosd=2020-11-22
+2026-12-21,fred,UMCSENT,FAIL,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=UMCSENT&cosd=2020-11-22
+2026-12-21,fred,DRTSCILM,FAIL,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRTSCILM&cosd=2020-11-22
+2026-12-21,fred,DRCCLACBS,FAIL,403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRCCLACBS&cosd=2020-11-22
+2026-12-21,yahoo,37 tickers,PASS,37 returned
+2026-12-21,yahoo,^GSPC,PASS,
+2026-12-21,yahoo,^NDX,PASS,
+2026-12-21,yahoo,^RUT,PASS,
+2026-12-21,yahoo,RSP,PASS,
+2026-12-21,yahoo,CL=F,PASS,
+2026-12-21,yahoo,NG=F,PASS,
+2026-12-21,yahoo,GC=F,PASS,
+2026-12-21,yahoo,HG=F,PASS,
+2026-12-21,yahoo,DX-Y.NYB,PASS,
+2026-12-21,yahoo,KRW=X,PASS,
+2026-12-21,yahoo,BTC-USD,PASS,
+2026-12-21,yahoo,fed funds futures,PASS,8 months
+2026-12-21,yahoo,SPY P/E,PASS,22.065958
+2026-12-21,sec,bankruptcy 8-Ks,PASS,20 in 13 weeks
+2026-12-21,calendar,FOMC,PASS,1 upcoming
+2026-12-21,calendar,BLS,PASS,0 upcoming
+2026-12-21,calendar,BEA,PASS,2 upcoming
