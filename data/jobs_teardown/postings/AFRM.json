@@ -45,8 +45,10 @@
 "dept": "Financial Platforms - Engineering",
 "first_seen": "2026-12-17",
 "loc": "Remote Canada",
-"pay": null,
-"terms": [],
+"pay": 155500.0,
+"terms": [
+"Canada 5"
+],
 "themes": [
 "ai"
 ],
@@ -228,26 +230,6 @@
 "title": "Chief of Staff Director, Product",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/7808142003"
 },
-"gh7808384003": {
-"dept": "Checkout",
-"first_seen": "2026-12-17",
-"loc": "Remote US",
-"pay": 225000.0,
-"terms": [],
-"themes": [],
-"title": "Senior Software Engineer, Backend (PBA - Growth)",
-"url": "https://job-boards.greenhouse.io/affirm/jobs/7808384003"
-},
-"gh7808386003": {
-"dept": "Checkout",
-"first_seen": "2026-12-17",
-"loc": "Remote Canada",
-"pay": 183000.0,
-"terms": [],
-"themes": [],
-"title": "Senior Software Engineer, Backend (PBA - Growth)",
-"url": "https://job-boards.greenhouse.io/affirm/jobs/7808386003"
-},
 "gh7813107003": {
 "dept": "Engineering",
 "first_seen": "2026-12-17",
@@ -395,6 +377,34 @@
 ],
 "title": "Staff Software Engineer, Mobile (App Infrastructure)",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/7829429003"
+},
+"gh7833950003": {
+"dept": "Infrastructure Platform Eng",
+"first_seen": "2026-12-21",
+"loc": "Remote US",
+"pay": 260000.0,
+"terms": [
+"KeyValue",
+"ProxySQL",
+"TiDB"
+],
+"themes": [],
+"title": "Staff Software Engineer, Backend (Online Storage) ",
+"url": "https://job-boards.greenhouse.io/affirm/jobs/7833950003"
+},
+"gh7833952003": {
+"dept": "Infrastructure Platform Eng",
+"first_seen": "2026-12-21",
+"loc": "Remote Canada",
+"pay": 211000.0,
+"terms": [
+"KeyValue",
+"ProxySQL",
+"TiDB"
+],
+"themes": [],
+"title": "Staff Software Engineer, Backend (Online Storage) ",
+"url": "https://job-boards.greenhouse.io/affirm/jobs/7833952003"
 },
 "gh7860703003": {
 "dept": "Ops Excellence - Consumer",
@@ -640,26 +650,6 @@
 "title": "Group Product Marketing Manager",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/8004995003"
 },
-"gh8006357003": {
-"dept": "Product Management",
-"first_seen": "2026-12-17",
-"loc": "Remote US",
-"pay": 260000.0,
-"terms": [],
-"themes": [],
-"title": "Staff Product Manager, Credit & Pricing",
-"url": "https://job-boards.greenhouse.io/affirm/jobs/8006357003"
-},
-"gh8006359003": {
-"dept": "Product Management",
-"first_seen": "2026-12-17",
-"loc": "Remote Canada",
-"pay": 211000.0,
-"terms": [],
-"themes": [],
-"title": "Staff Product Manager, Credit & Pricing ",
-"url": "https://job-boards.greenhouse.io/affirm/jobs/8006359003"
-},
 "gh8008481003": {
 "dept": "User Experience",
 "first_seen": "2026-12-17",
@@ -671,16 +661,6 @@
 "themes": [],
 "title": "Content Designer II",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/8008481003"
-},
-"gh8008645003": {
-"dept": "Checkout",
-"first_seen": "2026-12-17",
-"loc": "San Francisco, California, United States",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Software Engineer Intern - Machine Learning (Summer 2027), Early Career",
-"url": "https://job-boards.greenhouse.io/affirm/jobs/8008645003"
 },
 "gh8008649003": {
 "dept": "Financial Platforms - Engineering",
@@ -759,16 +739,6 @@
 ],
 "title": "Operations Enablement Manager",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/8009631003"
-},
-"gh8009657003": {
-"dept": "Consumer Engineering",
-"first_seen": "2026-12-17",
-"loc": "Remote Canada",
-"pay": 211000.0,
-"terms": [],
-"themes": [],
-"title": "Manager, Software Engineering (Marketing and Privacy Engineering)",
-"url": "https://job-boards.greenhouse.io/affirm/jobs/8009657003"
 },
 "gh8009663003": {
 "dept": "Financial Platforms Product",
@@ -863,16 +833,6 @@
 "title": "Software Engineer Intern (Summer 2027), Early Career",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/8011590003"
 },
-"gh8012129003": {
-"dept": "Total Rewards & Employee Experience",
-"first_seen": "2026-12-17",
-"loc": "San Francisco, California, United States",
-"pay": 175000.0,
-"terms": [],
-"themes": [],
-"title": "Workplace Manager",
-"url": "https://job-boards.greenhouse.io/affirm/jobs/8012129003"
-},
 "gh8012584003": {
 "dept": "Checkout",
 "first_seen": "2026-12-17",
@@ -950,26 +910,6 @@
 "themes": [],
 "title": "Senior Staff Software Engineer, Backend (Cards)",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/8015279003"
-},
-"gh8016866003": {
-"dept": "Consumer Engineering",
-"first_seen": "2026-12-17",
-"loc": "Remote US",
-"pay": 195000.0,
-"terms": [],
-"themes": [],
-"title": "Software Engineer II, Fullstack (Ads Platform)",
-"url": "https://job-boards.greenhouse.io/affirm/jobs/8016866003"
-},
-"gh8016868003": {
-"dept": "Consumer Engineering",
-"first_seen": "2026-12-17",
-"loc": "Remote Canada",
-"pay": 158000.0,
-"terms": [],
-"themes": [],
-"title": "Software Engineer II, Fullstack (Ads Platform)",
-"url": "https://job-boards.greenhouse.io/affirm/jobs/8016868003"
 },
 "gh8016932003": {
 "dept": "Information Security",
@@ -1273,6 +1213,26 @@
 "title": "Staff Software Engineer, Backend (Observability)",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/8040396003"
 },
+"gh8040404003": {
+"dept": "Checkout",
+"first_seen": "2026-12-21",
+"loc": "Remote US",
+"pay": 225000.0,
+"terms": [],
+"themes": [],
+"title": "Senior Software Engineer, Backend (PBA - Core)",
+"url": "https://job-boards.greenhouse.io/affirm/jobs/8040404003"
+},
+"gh8040406003": {
+"dept": "Checkout",
+"first_seen": "2026-12-21",
+"loc": "Remote Canada",
+"pay": 183000.0,
+"terms": [],
+"themes": [],
+"title": "Senior Software Engineer, Backend (PBA - Core)",
+"url": "https://job-boards.greenhouse.io/affirm/jobs/8040406003"
+},
 "gh8040751003": {
 "dept": "Information Security",
 "first_seen": "2026-12-17",
@@ -1297,18 +1257,6 @@
 "themes": [],
 "title": "Software Engineer II - CIAM",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/8040753003"
-},
-"gh8040794003": {
-"dept": "Merchant Ops",
-"first_seen": "2026-12-17",
-"loc": "Remote US",
-"pay": 80000.0,
-"terms": [
-"WooCommerce"
-],
-"themes": [],
-"title": "Implementation Specialist I",
-"url": "https://job-boards.greenhouse.io/affirm/jobs/8040794003"
 },
 "gh8041423003": {
 "dept": "Checkout",
@@ -1475,26 +1423,6 @@
 "title": "Staff Machine Learning Engineer (Credit International ML)",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/8045395003"
 },
-"gh8048119003": {
-"dept": "Total Rewards & Employee Experience",
-"first_seen": "2026-12-17",
-"loc": "Remote US",
-"pay": 140000.0,
-"terms": [],
-"themes": [],
-"title": "Compensation Analyst II (Programs & Partnerships)",
-"url": "https://job-boards.greenhouse.io/affirm/jobs/8048119003"
-},
-"gh8048121003": {
-"dept": "Total Rewards & Employee Experience",
-"first_seen": "2026-12-17",
-"loc": "Remote Canada",
-"pay": 114000.0,
-"terms": [],
-"themes": [],
-"title": "Compensation Analyst II (Programs & Partnerships)",
-"url": "https://job-boards.greenhouse.io/affirm/jobs/8048121003"
-},
 "gh8057948003": {
 "dept": "Infrastructure Platform Eng",
 "first_seen": "2026-12-17",
@@ -1558,18 +1486,6 @@
 ],
 "title": "Staff Software Engineer, Backend (Observability)",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/8098803003"
-},
-"gh8161169003": {
-"dept": "Accounting",
-"first_seen": "2026-12-17",
-"loc": "Remote US",
-"pay": 175000.0,
-"terms": [],
-"themes": [
-"controls"
-],
-"title": "Accounting Manager",
-"url": "https://job-boards.greenhouse.io/affirm/jobs/8161169003"
 },
 "gh8162556003": {
 "dept": "Checkout",
@@ -2233,30 +2149,6 @@
 "title": "Director, Strategy & Development",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/8221683003"
 },
-"gh8221722003": {
-"dept": "Customer Ops Servicing",
-"first_seen": "2026-12-17",
-"loc": "Remote US",
-"pay": 70000.0,
-"terms": [
-"Minimum 1"
-],
-"themes": [],
-"title": "Customer Advocacy Associate II",
-"url": "https://job-boards.greenhouse.io/affirm/jobs/8221722003"
-},
-"gh8221726003": {
-"dept": "Customer Ops Servicing",
-"first_seen": "2026-12-17",
-"loc": "Remote US",
-"pay": 70000.0,
-"terms": [
-"Minimum 1"
-],
-"themes": [],
-"title": "Customer Advocacy Associate II",
-"url": "https://job-boards.greenhouse.io/affirm/jobs/8221726003"
-},
 "gh8222341003": {
 "dept": "Revenue Operations & Analytics",
 "first_seen": "2026-12-17",
@@ -2337,6 +2229,21 @@
 "title": "Staff Software Engineer, Backend (AI Enablement)",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/8223487003"
 },
+"gh8227076003": {
+"dept": "Information Security",
+"first_seen": "2026-12-21",
+"loc": "Remote US",
+"pay": 195000.0,
+"terms": [
+"AuditBoard",
+"Top 10"
+],
+"themes": [
+"ai"
+],
+"title": "Security Risk Management Lead (Security Risk & Compliance)",
+"url": "https://job-boards.greenhouse.io/affirm/jobs/8227076003"
+},
 "gh8227155003": {
 "dept": "Infrastructure Platform Eng",
 "first_seen": "2026-12-17",
@@ -2408,6 +2315,26 @@
 "title": "Senior Software Engineer, Backend (Identity International)",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/8229177003"
 },
+"gh8230078003": {
+"dept": "Infrastructure Platform Eng",
+"first_seen": "2026-12-21",
+"loc": "Remote US",
+"pay": 225000.0,
+"terms": [],
+"themes": [],
+"title": "Senior Software Engineer, Backend (Code Standards)",
+"url": "https://job-boards.greenhouse.io/affirm/jobs/8230078003"
+},
+"gh8230080003": {
+"dept": "Infrastructure Platform Eng",
+"first_seen": "2026-12-21",
+"loc": "Remote Canada",
+"pay": 183000.0,
+"terms": [],
+"themes": [],
+"title": "Senior Software Engineer, Backend (Code Standards) ",
+"url": "https://job-boards.greenhouse.io/affirm/jobs/8230080003"
+},
 "gh8231488003": {
 "dept": "Checkout",
 "first_seen": "2026-12-17",
@@ -2431,6 +2358,26 @@
 "themes": [],
 "title": "Staff Machine Learning Engineer (Credit International ML)",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/8231491003"
+},
+"gh8232056003": {
+"dept": "Infrastructure Platform Eng",
+"first_seen": "2026-12-21",
+"loc": "Remote US",
+"pay": 210000.0,
+"terms": [],
+"themes": [],
+"title": "Staff Technical Account Manager",
+"url": "https://job-boards.greenhouse.io/affirm/jobs/8232056003"
+},
+"gh8232058003": {
+"dept": "Infrastructure Platform Eng",
+"first_seen": "2026-12-21",
+"loc": "Remote Canada",
+"pay": 183000.0,
+"terms": [],
+"themes": [],
+"title": "Staff Technical Account Manager",
+"url": "https://job-boards.greenhouse.io/affirm/jobs/8232058003"
 },
 "gh8233107003": {
 "dept": "Consumer Analytics",
@@ -2456,6 +2403,32 @@
 "title": "Small Business Account Executive II",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/8233602003"
 },
+"gh8233606003": {
+"dept": "Revenue Operations & Analytics",
+"first_seen": "2026-12-21",
+"loc": "Remote US",
+"pay": 155000.0,
+"terms": [
+"CaptivateIQ",
+"RevOps"
+],
+"themes": [],
+"title": "Revenue Operations Lead (Compensation)",
+"url": "https://job-boards.greenhouse.io/affirm/jobs/8233606003"
+},
+"gh8233608003": {
+"dept": "Revenue Operations & Analytics",
+"first_seen": "2026-12-21",
+"loc": "Remote Canada",
+"pay": 126000.0,
+"terms": [
+"CaptivateIQ",
+"RevOps"
+],
+"themes": [],
+"title": "Revenue Operations Lead (Compensation)",
+"url": "https://job-boards.greenhouse.io/affirm/jobs/8233608003"
+},
 "gh8234753003": {
 "dept": "Bank Strategy",
 "first_seen": "2026-12-17",
@@ -2477,5 +2450,39 @@
 "themes": [],
 "title": "Senior Manager, Programs - Global Expansion and New Initiatives",
 "url": "https://job-boards.greenhouse.io/affirm/jobs/8235893003"
+},
+"gh8237191003": {
+"dept": "Leadership",
+"first_seen": "2026-12-21",
+"loc": "Remote US",
+"pay": 155000.0,
+"terms": [],
+"themes": [
+"collections",
+"quality",
+"launch"
+],
+"title": "Loan Funding & Servicing Operations Lead   ",
+"url": "https://job-boards.greenhouse.io/affirm/jobs/8237191003"
+},
+"gh8237469003": {
+"dept": "Financial Platforms Product",
+"first_seen": "2026-12-21",
+"loc": "Remote US",
+"pay": 260000.0,
+"terms": [],
+"themes": [],
+"title": "Staff Product Manager, Open Banking",
+"url": "https://job-boards.greenhouse.io/affirm/jobs/8237469003"
+},
+"gh8238129003": {
+"dept": "Revenue Operations & Analytics",
+"first_seen": "2026-12-21",
+"loc": "Remote US",
+"pay": 320000.0,
+"terms": [],
+"themes": [],
+"title": "Senior Director, Revenue Enablement",
+"url": "https://job-boards.greenhouse.io/affirm/jobs/8238129003"
 }
 }

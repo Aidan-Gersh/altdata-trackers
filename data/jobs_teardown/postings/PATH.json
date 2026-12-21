@@ -72,7 +72,7 @@
 "UiPath"
 ],
 "themes": [],
-"title": "Enterprise Sales Specialist, Test Suite",
+"title": "Enterprise Sales Specialist, Test Cloud",
 "url": "https://jobs.ashbyhq.com/uipath/0f5eb867-fcb4-47f5-ad42-d8a973656e68"
 },
 "ab13f677c5-7e12-459f-b408-d9606110c5cf": {
@@ -233,17 +233,20 @@
 "title": "Senior Director of Engineering, SRE",
 "url": "https://jobs.ashbyhq.com/uipath/29d24bec-b56d-4768-9d04-623cd1523551"
 },
-"ab2be81aae-0e50-446c-90b3-a304659588c3": {
-"dept": "Engineering",
-"first_seen": "2026-12-17",
-"loc": "Bucharest",
+"ab2ca36395-0937-4a57-b502-ac5a6bfe388f": {
+"dept": "Product",
+"first_seen": "2026-12-21",
+"loc": "Bangalore",
 "pay": null,
 "terms": [
+"IdPs",
 "UiPath"
 ],
-"themes": [],
-"title": "Principal Software Engineer",
-"url": "https://jobs.ashbyhq.com/uipath/2be81aae-0e50-446c-90b3-a304659588c3"
+"themes": [
+"ai"
+],
+"title": "Principal Product Manager, Enterprise Governance",
+"url": "https://jobs.ashbyhq.com/uipath/2ca36395-0937-4a57-b502-ac5a6bfe388f"
 },
 "ab2d6ce2df-ba5c-4251-9908-4e3a14409f77": {
 "dept": "Sales Support",
@@ -390,6 +393,20 @@
 "title": "Industry Specialist- Senior Product  Manager",
 "url": "https://jobs.ashbyhq.com/uipath/479b36cb-d7ea-4eb6-b0cc-1a72ff56e503"
 },
+"ab49cd9d3b-5570-49ee-9daa-51127bcf06d6": {
+"dept": "Marketing",
+"first_seen": "2026-12-21",
+"loc": "London",
+"pay": null,
+"terms": [
+"UiPath"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Manager ABM",
+"url": "https://jobs.ashbyhq.com/uipath/49cd9d3b-5570-49ee-9daa-51127bcf06d6"
+},
 "ab4a6bf0a5-4967-4ec3-9cc7-fa9cf35135c1": {
 "dept": "Corporate",
 "first_seen": "2026-12-17",
@@ -531,20 +548,6 @@
 "title": "Senior Account Executive - Financial Crime Compliance",
 "url": "https://jobs.ashbyhq.com/uipath/6519b99b-dbe7-4854-84ca-5353ab066783"
 },
-"ab65e5b989-307b-4c59-a5f2-22d566851b5c": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "Remote-Maryland",
-"pay": 84000.0,
-"terms": [
-"UiPath"
-],
-"themes": [
-"ai"
-],
-"title": "Associate Sales Representative - Public Sector",
-"url": "https://jobs.ashbyhq.com/uipath/65e5b989-307b-4c59-a5f2-22d566851b5c"
-},
 "ab6a299dd8-8440-43bf-9691-43ad6b8ffc85": {
 "dept": "Sales Support",
 "first_seen": "2026-12-17",
@@ -582,20 +585,6 @@
 "themes": [],
 "title": "Manager, Customer Success - Pub Sec",
 "url": "https://jobs.ashbyhq.com/uipath/6c4e5887-5cfe-4396-b1ab-bd2e9861f7ad"
-},
-"ab706a825b-9be0-462a-9b5e-30a551d7a078": {
-"dept": "Engineering",
-"first_seen": "2026-12-17",
-"loc": "Bucharest",
-"pay": null,
-"terms": [
-"UiPath"
-],
-"themes": [
-"ai"
-],
-"title": "Principal Software Engineer, Growth",
-"url": "https://jobs.ashbyhq.com/uipath/706a825b-9be0-462a-9b5e-30a551d7a078"
 },
 "ab73023259-da3a-49cd-a3e6-9750906243ea": {
 "dept": "Services",
@@ -669,20 +658,6 @@
 ],
 "title": "Senior Manager, Product Design",
 "url": "https://jobs.ashbyhq.com/uipath/7d9347f3-f228-48bd-bab7-4390abbcb8c4"
-},
-"ab7eb9a1c3-a53e-4052-8ba8-da517476c929": {
-"dept": "Services",
-"first_seen": "2026-12-17",
-"loc": "Bangalore",
-"pay": null,
-"terms": [
-"UiPath"
-],
-"themes": [
-"ai"
-],
-"title": "Senior RPA Developer ",
-"url": "https://jobs.ashbyhq.com/uipath/7eb9a1c3-a53e-4052-8ba8-da517476c929"
 },
 "ab83fe3bd0-c101-40e7-b612-c577cfef2433": {
 "dept": "Sales",
@@ -909,6 +884,20 @@
 "title": "Principal AI Architect, Sales - Life Sciences ",
 "url": "https://jobs.ashbyhq.com/uipath/a46e6524-01e7-4ca9-8080-03b69b8ec8f7"
 },
+"aba6357dff-ac0e-4150-a939-050ec6bb5b81": {
+"dept": "Engineering",
+"first_seen": "2026-12-21",
+"loc": "Bellevue",
+"pay": 241500.0,
+"terms": [
+"UiPath"
+],
+"themes": [
+"ai"
+],
+"title": "Engineering Manager, Forward Deployed Engineering",
+"url": "https://jobs.ashbyhq.com/uipath/a6357dff-ac0e-4150-a939-050ec6bb5b81"
+},
 "abb3815dce-c7b7-4059-9470-b2056b0745f1": {
 "dept": "Sales Support",
 "first_seen": "2026-12-17",
@@ -957,18 +946,6 @@
 ],
 "title": "Tax Manager",
 "url": "https://jobs.ashbyhq.com/uipath/b6e49343-750c-4ac6-b0ed-4fcf781084fe"
-},
-"abb76c09fa-8eed-4d65-90e1-9a22f1b9daf8": {
-"dept": "Sales Support",
-"first_seen": "2026-12-17",
-"loc": "New York",
-"pay": 255000.0,
-"terms": [
-"UiPath"
-],
-"themes": [],
-"title": "Chief of Staff, GTM Americas",
-"url": "https://jobs.ashbyhq.com/uipath/b76c09fa-8eed-4d65-90e1-9a22f1b9daf8"
 },
 "abb900f3a2-88d0-4508-bafa-0406f235d90e": {
 "dept": "Sales",

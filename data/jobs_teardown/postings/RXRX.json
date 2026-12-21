@@ -86,20 +86,6 @@
 "title": "Principal AI Researcher",
 "url": "https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8334716"
 },
-"gh8335317": {
-"dept": "HTS",
-"first_seen": "2026-12-17",
-"loc": "Salt Lake City, Utah",
-"pay": 87650.0,
-"terms": [
-"BioTek"
-],
-"themes": [
-"quality"
-],
-"title": "Research Associate",
-"url": "https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8335317"
-},
 "gh8354339": {
 "dept": "Biology",
 "first_seen": "2026-12-17",
@@ -208,20 +194,6 @@
 "title": "Director, Biostatistics ",
 "url": "https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8439905"
 },
-"gh8460790": {
-"dept": "HTS",
-"first_seen": "2026-12-17",
-"loc": "Salt Lake City, Utah",
-"pay": 87650.0,
-"terms": [
-"BioTek"
-],
-"themes": [
-"quality"
-],
-"title": "Research Associate",
-"url": "https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8460790"
-},
 "gh8460867": {
 "dept": "Development",
 "first_seen": "2026-12-17",
@@ -256,7 +228,7 @@
 "dept": "Engineering",
 "first_seen": "2026-12-17",
 "loc": "Salt Lake City, Utah; Toronto, Ontario",
-"pay": 177310.0,
+"pay": 200920.0,
 "terms": [
 "BetterUp",
 "GitOps",
@@ -334,5 +306,31 @@
 "themes": [],
 "title": "Vice President, Clinical Development - Oncology",
 "url": "https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8488436"
+},
+"gh8501283": {
+"dept": "Engineering",
+"first_seen": "2026-12-21",
+"loc": "Milton Park, England",
+"pay": null,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Senior Scientific Software Engineer ",
+"url": "https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8501283"
+},
+"gh8502224": {
+"dept": "Engineering",
+"first_seen": "2026-12-21",
+"loc": "Milton Park, England",
+"pay": null,
+"terms": [
+"InChI"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Scientific Software Engineer ",
+"url": "https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8502224"
 }
 }

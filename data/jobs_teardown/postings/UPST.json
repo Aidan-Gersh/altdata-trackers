@@ -1,14 +1,4 @@
 {
-"gh6708637": {
-"dept": "Engineering Department",
-"first_seen": "2026-12-17",
-"loc": "United States | Remote",
-"pay": 221800.0,
-"terms": [],
-"themes": [],
-"title": "Principal Software Engineer, Capital Marketplace",
-"url": "https://careers.upstart.com/jobs?gh_jid=6708637"
-},
 "gh6829218": {
 "dept": "Product",
 "first_seen": "2026-12-17",
@@ -28,16 +18,6 @@
 "themes": [],
 "title": "Senior Loan Processor",
 "url": "https://careers.upstart.com/jobs?gh_jid=7353550"
-},
-"gh7370621": {
-"dept": "Engineering Department",
-"first_seen": "2026-12-17",
-"loc": "United States | Remote",
-"pay": 260350.0,
-"terms": [],
-"themes": [],
-"title": "Staff/Principal Machine Learning Engineer",
-"url": "https://careers.upstart.com/jobs?gh_jid=7370621"
 },
 "gh7492559": {
 "dept": "Operations Department",
@@ -131,16 +111,6 @@
 "title": "Senior Software Engineer, Lifecycle",
 "url": "https://careers.upstart.com/jobs?gh_jid=7947373"
 },
-"gh8026826": {
-"dept": "Engineering Department",
-"first_seen": "2026-12-17",
-"loc": "United States | Remote",
-"pay": 169300.0,
-"terms": [],
-"themes": [],
-"title": "Software Engineer, Developer Platform",
-"url": "https://careers.upstart.com/jobs?gh_jid=8026826"
-},
 "gh8039664": {
 "dept": "Engineering Department",
 "first_seen": "2026-12-17",
@@ -152,30 +122,6 @@
 "themes": [],
 "title": "Senior Software Engineer, White Label Platform",
 "url": "https://careers.upstart.com/jobs?gh_jid=8039664"
-},
-"gh8044039": {
-"dept": "Risk & Compliance Department",
-"first_seen": "2026-12-17",
-"loc": "United States | Remote",
-"pay": 205200.0,
-"terms": [],
-"themes": [
-"collections"
-],
-"title": "Senior Manager, Asset Quality & Model Oversight",
-"url": "https://careers.upstart.com/jobs?gh_jid=8044039"
-},
-"gh8047410": {
-"dept": "Risk & Compliance Department",
-"first_seen": "2026-12-17",
-"loc": "United States | Remote",
-"pay": 205200.0,
-"terms": [],
-"themes": [
-"collections"
-],
-"title": "Senior Manager, Loan Salability & First-Line Model Governance",
-"url": "https://careers.upstart.com/jobs?gh_jid=8047410"
 },
 "gh8047637": {
 "dept": "Engineering Department",
@@ -189,16 +135,6 @@
 "themes": [],
 "title": "Senior Software Engineer, Privacy",
 "url": "https://careers.upstart.com/jobs?gh_jid=8047637"
-},
-"gh8054276": {
-"dept": "Engineering Department",
-"first_seen": "2026-12-17",
-"loc": "United States | Remote",
-"pay": 232850.0,
-"terms": [],
-"themes": [],
-"title": "Principal Software Engineer, Core Pricing",
-"url": "https://careers.upstart.com/jobs?gh_jid=8054276"
 },
 "gh8056113": {
 "dept": "Legal & Government Affairs Department",
@@ -252,18 +188,6 @@
 "title": "Staff Data Scientist",
 "url": "https://careers.upstart.com/jobs?gh_jid=8120123"
 },
-"gh8159614": {
-"dept": "Engineering Department",
-"first_seen": "2026-12-17",
-"loc": "United States | Remote",
-"pay": 169300.0,
-"terms": [
-"GitOps"
-],
-"themes": [],
-"title": "Software Engineer, Delivery",
-"url": "https://careers.upstart.com/jobs?gh_jid=8159614"
-},
 "gh8161883": {
 "dept": "Engineering Department",
 "first_seen": "2026-12-17",
@@ -286,16 +210,6 @@
 "title": "Principal Data Scientist",
 "url": "https://careers.upstart.com/jobs?gh_jid=8171550"
 },
-"gh8189183": {
-"dept": "Product Department",
-"first_seen": "2026-12-17",
-"loc": "United States | Remote",
-"pay": 257550.0,
-"terms": [],
-"themes": [],
-"title": "Director of Product, Machine Learning & Decisioning Platforms",
-"url": "https://careers.upstart.com/jobs?gh_jid=8189183"
-},
 "gh8191188": {
 "dept": "Engineering Department",
 "first_seen": "2026-12-17",
@@ -305,18 +219,6 @@
 "themes": [],
 "title": "Sr. Manager, Software Engineering - Machine Learning Simulations",
 "url": "https://careers.upstart.com/jobs?gh_jid=8191188"
-},
-"gh8204339": {
-"dept": "Risk & Compliance Department",
-"first_seen": "2026-12-17",
-"loc": "United States | Remote",
-"pay": 205200.0,
-"terms": [],
-"themes": [
-"collections"
-],
-"title": "Senior Manager, Whole Loan Trading & First-Line Model Governance",
-"url": "https://careers.upstart.com/jobs?gh_jid=8204339"
 },
 "gh8213476": {
 "dept": "Machine Learning Department",
@@ -444,16 +346,6 @@
 "title": "Senior Dealer Relationship Manager (Southeast)",
 "url": "https://careers.upstart.com/jobs?gh_jid=8291846"
 },
-"gh8316037": {
-"dept": "Lending Partnerships Department",
-"first_seen": "2026-12-17",
-"loc": "United States | Remote",
-"pay": 118900.0,
-"terms": [],
-"themes": [],
-"title": "Solutions Consultant",
-"url": "https://careers.upstart.com/jobs?gh_jid=8316037"
-},
 "gh8318333": {
 "dept": "Auto Department",
 "first_seen": "2026-12-17",
@@ -505,7 +397,7 @@
 "pay": 200650.0,
 "terms": [],
 "themes": [],
-"title": "Capital Markets Manager",
+"title": "Capital Markets Manager, Structured Products",
 "url": "https://careers.upstart.com/jobs?gh_jid=8328580"
 },
 "gh8332411": {
@@ -639,6 +531,20 @@
 "title": "Principal Engineer, LLM",
 "url": "https://careers.upstart.com/jobs?gh_jid=8397201"
 },
+"gh8397860": {
+"dept": "Engineering Department",
+"first_seen": "2026-12-21",
+"loc": "United States | Remote",
+"pay": 167100.0,
+"terms": [
+"GenAI"
+],
+"themes": [
+"ai"
+],
+"title": "Infrastructure Security Engineer",
+"url": "https://careers.upstart.com/jobs?gh_jid=8397860"
+},
 "gh8400676": {
 "dept": "Engineering Department",
 "first_seen": "2026-12-17",
@@ -735,5 +641,34 @@
 ],
 "title": "Associate, Regulatory Reporting & Data Specialist",
 "url": "https://careers.upstart.com/jobs?gh_jid=8460862"
+},
+"gh8498995": {
+"dept": "Finance & Capital Markets Department",
+"first_seen": "2026-12-21",
+"loc": "United States | Remote",
+"pay": 190000.0,
+"terms": [],
+"themes": [
+"collections"
+],
+"title": "Capital Management & Stress Testing Manager",
+"url": "https://careers.upstart.com/jobs?gh_jid=8498995"
+},
+"gh8501196": {
+"dept": "Engineering Department",
+"first_seen": "2026-12-21",
+"loc": "United States | Remote",
+"pay": 227250.0,
+"terms": [
+"AppSec",
+"GenAI",
+"InfraSec",
+"OffSec"
+],
+"themes": [
+"ai"
+],
+"title": "Principal Security Engineer",
+"url": "https://careers.upstart.com/jobs?gh_jid=8501196"
 }
 }

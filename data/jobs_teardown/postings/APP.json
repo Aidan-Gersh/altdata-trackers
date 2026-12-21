@@ -61,19 +61,6 @@
 "title": "Partner Solutions Engineer ",
 "url": "https://boards.greenhouse.io/applovin/jobs/4685986006?gh_jid=4685986006"
 },
-"gh4697888006": {
-"dept": "Growth Marketing",
-"first_seen": "2026-12-17",
-"loc": "New York City, NY",
-"pay": 176500.0,
-"terms": [
-"AppLovin",
-"PostHog"
-],
-"themes": [],
-"title": "Growth and CRM Manager",
-"url": "https://boards.greenhouse.io/applovin/jobs/4697888006?gh_jid=4697888006"
-},
 "gh4697910006": {
 "dept": "Growth Marketing",
 "first_seen": "2026-12-17",
@@ -160,19 +147,6 @@
 "themes": [],
 "title": "ML Data Infrastructure Engineer",
 "url": "https://boards.greenhouse.io/applovin/jobs/4716524006?gh_jid=4716524006"
-},
-"gh4717246006": {
-"dept": "Business Development - Gaming",
-"first_seen": "2026-12-17",
-"loc": "Berlin",
-"pay": null,
-"terms": [
-"AdTech",
-"AppLovin"
-],
-"themes": [],
-"title": "Analyst, Business Development - French Speaking",
-"url": "https://boards.greenhouse.io/applovin/jobs/4717246006?gh_jid=4717246006"
 },
 "gh4721840006": {
 "dept": "Business Development - Gaming",
@@ -299,19 +273,6 @@
 "themes": [],
 "title": "Social Media Manager",
 "url": "https://boards.greenhouse.io/applovin/jobs/4725685006?gh_jid=4725685006"
-},
-"gh4728116006": {
-"dept": "Growth Marketing",
-"first_seen": "2026-12-17",
-"loc": "Toronto",
-"pay": 135888.0,
-"terms": [
-"AppLovin",
-"PostHog"
-],
-"themes": [],
-"title": "Growth and CRM Analyst",
-"url": "https://boards.greenhouse.io/applovin/jobs/4728116006?gh_jid=4728116006"
 },
 "gh4728117006": {
 "dept": "Business Development - Consumer",
@@ -454,5 +415,32 @@
 "themes": [],
 "title": "Product Manager, Ads",
 "url": "https://boards.greenhouse.io/applovin/jobs/4736438006?gh_jid=4736438006"
+},
+"gh4737017006": {
+"dept": "Platform Engineering",
+"first_seen": "2026-12-21",
+"loc": "Palo Alto, CA",
+"pay": null,
+"terms": [
+"AppLovin",
+"TikTok"
+],
+"themes": [],
+"title": "Senior Creator Operations Manager",
+"url": "https://boards.greenhouse.io/applovin/jobs/4737017006?gh_jid=4737017006"
+},
+"gh4737370006": {
+"dept": "Platform Engineering",
+"first_seen": "2026-12-21",
+"loc": "Singapore",
+"pay": null,
+"terms": [
+"AppLovin"
+],
+"themes": [
+"quality"
+],
+"title": "Machine Learning Engineer \u2013 Feed Recommendation",
+"url": "https://boards.greenhouse.io/applovin/jobs/4737370006?gh_jid=4737370006"
 }
 }

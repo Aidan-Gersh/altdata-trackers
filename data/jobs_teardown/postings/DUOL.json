@@ -195,16 +195,6 @@
 "title": "VP of Product, Growth and Monetization",
 "url": "https://careers.duolingo.com/jobs/8747077002?gh_jid=8747077002"
 },
-"gh8747171002": {
-"dept": "Product Management",
-"first_seen": "2026-12-17",
-"loc": "New York, NY; Pittsburgh, PA",
-"pay": 215050.0,
-"terms": [],
-"themes": [],
-"title": "Senior Product Manager, Growth",
-"url": "https://careers.duolingo.com/jobs/8747171002?gh_jid=8747171002"
-},
 "gh8759720002": {
 "dept": "Marketing and Communications",
 "first_seen": "2026-12-17",
@@ -258,16 +248,6 @@
 "themes": [],
 "title": "Ad Sales Lead, Programmatic",
 "url": "https://careers.duolingo.com/jobs/8851677002?gh_jid=8851677002"
-},
-"gh8858333002": {
-"dept": "Scaling Operations",
-"first_seen": "2026-12-17",
-"loc": "London, England",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Proctor Quality and Learning Manager, Scaling Operations",
-"url": "https://careers.duolingo.com/jobs/8858333002?gh_jid=8858333002"
 },
 "gh8875080002": {
 "dept": "Software Engineering",
@@ -654,5 +634,37 @@
 "themes": [],
 "title": "Senior Engineering Manager, Growth",
 "url": "https://careers.duolingo.com/jobs/8982141002?gh_jid=8982141002"
+},
+"gh8990736002": {
+"dept": "Marketing and Communications",
+"first_seen": "2026-12-21",
+"loc": "Tokyo, Japan",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Growth Marketing Manager, Japan",
+"url": "https://careers.duolingo.com/jobs/8990736002?gh_jid=8990736002"
+},
+"gh8990927002": {
+"dept": "Marketing and Communications",
+"first_seen": "2026-12-21",
+"loc": "Remote - South Korea",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Creator & Social Marketing Manager",
+"url": "https://careers.duolingo.com/jobs/8990927002?gh_jid=8990927002"
+},
+"gh8992840002": {
+"dept": "AI + Machine Learning Engineering",
+"first_seen": "2026-12-21",
+"loc": "New York, NY",
+"pay": 232000.0,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Senior AI Research Engineer, Chess",
+"url": "https://careers.duolingo.com/jobs/8992840002?gh_jid=8992840002"
 }
 }

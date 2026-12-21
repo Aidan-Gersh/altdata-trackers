@@ -1,16 +1,4 @@
 {
-"gh5761145003": {
-"dept": "DV-Development",
-"first_seen": "2026-12-17",
-"loc": "Latin America",
-"pay": null,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Junior Software Engineer (LATAM)",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/5761145003"
-},
 "gh5761148003": {
 "dept": "DV-Development",
 "first_seen": "2026-12-17",
@@ -56,42 +44,6 @@
 "title": "Senior Software Engineer (Brazil)",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/6110212003"
 },
-"gh6110231003": {
-"dept": "DV-Development",
-"first_seen": "2026-12-17",
-"loc": "Argentina, Remote",
-"pay": null,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Junior Software Engineer (Argentina)",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/6110231003"
-},
-"gh6110233003": {
-"dept": "DV-Development",
-"first_seen": "2026-12-17",
-"loc": "Chile, Remote",
-"pay": null,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Junior Software Engineer (Chile)",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/6110233003"
-},
-"gh6110238003": {
-"dept": "DV-Development",
-"first_seen": "2026-12-17",
-"loc": "Colombia, Remote",
-"pay": null,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Junior Software Engineer (Colombia)",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/6110238003"
-},
 "gh6110245003": {
 "dept": "DV-Development",
 "first_seen": "2026-12-17",
@@ -126,18 +78,6 @@
 "themes": [],
 "title": "Software Engineer Intern ",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/6233081003"
-},
-"gh6275706003": {
-"dept": "DV-Development",
-"first_seen": "2026-12-17",
-"loc": "T\u00fcrkiye, Remote",
-"pay": null,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Junior Software Engineer (Turkey)",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/6275706003"
 },
 "gh6570434003": {
 "dept": "DV-Development",
@@ -238,20 +178,6 @@
 "themes": [],
 "title": "Product Data Intern ",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/6685976003"
-},
-"gh7499878003": {
-"dept": "DS-Risk & Fraud",
-"first_seen": "2026-12-17",
-"loc": "Mexico",
-"pay": null,
-"terms": [
-"Minimum 1"
-],
-"themes": [
-"ai"
-],
-"title": "Fraud Operations Analyst",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/7499878003"
 },
 "gh7504352003": {
 "dept": "DV-Development",
@@ -355,28 +281,6 @@
 "themes": [],
 "title": "Software Engineer II with Accounting Experience ",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/7527806003"
-},
-"gh7537957003": {
-"dept": "  PR-Product ",
-"first_seen": "2026-12-17",
-"loc": "Colombia, Remote",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Product Management Intern ",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/7537957003"
-},
-"gh7541127003": {
-"dept": "DV-Development",
-"first_seen": "2026-12-17",
-"loc": "Brazil, Remote",
-"pay": null,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Junior Software Engineer (Brazil)",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/7541127003"
 },
 "gh7541130003": {
 "dept": "DV-Development",
@@ -491,32 +395,6 @@
 "title": "Junior Software Engineer with Accounting Experience (Mexico)",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/7598107003"
 },
-"gh7598109003": {
-"dept": "DV-Development",
-"first_seen": "2026-12-17",
-"loc": "Mexico, Remote",
-"pay": null,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Junior Software Engineer (Mexico)",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/7598109003"
-},
-"gh7607565003": {
-"dept": "DS-Risk & Fraud",
-"first_seen": "2026-12-17",
-"loc": "Bogota, Colombia",
-"pay": null,
-"terms": [
-"Minimum 1"
-],
-"themes": [
-"ai"
-],
-"title": "Fraud Operations Analyst",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/7607565003"
-},
 "gh7611783003": {
 "dept": "DV-Development",
 "first_seen": "2026-12-17",
@@ -576,16 +454,6 @@
 "themes": [],
 "title": "Senior Site Reliability Engineer",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/7612268003"
-},
-"gh7695762003": {
-"dept": "  PR-Product ",
-"first_seen": "2026-12-17",
-"loc": "Bogota, Colombia",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Product Intern ",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/7695762003"
 },
 "gh7712139003": {
 "dept": "  PO-People Ops",
@@ -1040,26 +908,6 @@
 "title": "Legal Intern (Practicante / Becario de Derecho)",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/7996053003"
 },
-"gh7998737003": {
-"dept": "  PR-Product ",
-"first_seen": "2026-12-17",
-"loc": "Colombia, Remote",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Practicante en Product Management",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/7998737003"
-},
-"gh7998740003": {
-"dept": "  PR-Product ",
-"first_seen": "2026-12-17",
-"loc": "Peru",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Product Management Intern ",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/7998740003"
-},
 "gh8000825003": {
 "dept": "DS-Data Science",
 "first_seen": "2026-12-17",
@@ -1093,26 +941,6 @@
 "title": "Graphic Design Intern",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/8003784003"
 },
-"gh8003948003": {
-"dept": "  PR-Product ",
-"first_seen": "2026-12-17",
-"loc": "Brazil, Remote",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Product Management Intern ",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8003948003"
-},
-"gh8003977003": {
-"dept": "  PR-Product ",
-"first_seen": "2026-12-17",
-"loc": "Mexico, Remote",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Product Management Intern ",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8003977003"
-},
 "gh8003978003": {
 "dept": "Revenue",
 "first_seen": "2026-12-17",
@@ -1128,86 +956,6 @@
 "themes": [],
 "title": "Director of Retail Media",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/8003978003"
-},
-"gh8004009003": {
-"dept": "  PR-Product ",
-"first_seen": "2026-12-17",
-"loc": "Argentina, Remote",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Product Management Intern ",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8004009003"
-},
-"gh8009608003": {
-"dept": "DS-Risk & Fraud",
-"first_seen": "2026-12-17",
-"loc": "Mexico",
-"pay": null,
-"terms": [
-"Minimum 1"
-],
-"themes": [
-"ai"
-],
-"title": "Fraud Operations Analyst (Mexico)",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8009608003"
-},
-"gh8009618003": {
-"dept": "DS-Risk & Fraud",
-"first_seen": "2026-12-17",
-"loc": "Peru",
-"pay": null,
-"terms": [
-"Minimum 1"
-],
-"themes": [
-"ai"
-],
-"title": "Fraud Operations Analyst (Peru)",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8009618003"
-},
-"gh8009619003": {
-"dept": "DS-Risk & Fraud",
-"first_seen": "2026-12-17",
-"loc": "Colombia",
-"pay": null,
-"terms": [
-"Minimum 1"
-],
-"themes": [
-"ai"
-],
-"title": "Fraud Operations Analyst (Colombia)",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8009619003"
-},
-"gh8010075003": {
-"dept": "DS-Risk & Fraud",
-"first_seen": "2026-12-17",
-"loc": "Brazil",
-"pay": null,
-"terms": [
-"Minimum 1"
-],
-"themes": [
-"ai"
-],
-"title": "Fraud Operations Analyst (Brazil)",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8010075003"
-},
-"gh8010076003": {
-"dept": "DS-Risk & Fraud",
-"first_seen": "2026-12-17",
-"loc": "Argentina",
-"pay": null,
-"terms": [
-"Minimum 1"
-],
-"themes": [
-"ai"
-],
-"title": "Fraud Operations Analyst (Argentina)",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8010076003"
 },
 "gh8010488003": {
 "dept": "LG-Legal",
@@ -2001,20 +1749,6 @@
 "themes": [],
 "title": "Graphic Design Intern",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/8195954003"
-},
-"gh8196898003": {
-"dept": "DS-Risk & Fraud",
-"first_seen": "2026-12-17",
-"loc": "Latin America",
-"pay": null,
-"terms": [
-"Minimum 1"
-],
-"themes": [
-"ai"
-],
-"title": "Fraud Operations Analyst",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8196898003"
 },
 "gh8236547003": {
 "dept": "  CS-Customer Support ",

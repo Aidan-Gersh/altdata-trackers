@@ -21,16 +21,6 @@
 "title": "Backend Product Software Engineer",
 "url": "https://jobs.dropbox.com/listing/7172701?gh_jid=7172701"
 },
-"gh7172713": {
-"dept": "EPD",
-"first_seen": "2026-12-17",
-"loc": "Remote - Mexico",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Infrastructure Software Engineer",
-"url": "https://jobs.dropbox.com/listing/7172713?gh_jid=7172713"
-},
 "gh7752226": {
 "dept": "EPD",
 "first_seen": "2026-12-17",
@@ -40,16 +30,6 @@
 "themes": [],
 "title": "Backend Product Software Engineer",
 "url": "https://jobs.dropbox.com/listing/7752226?gh_jid=7752226"
-},
-"gh7758123": {
-"dept": "EPD",
-"first_seen": "2026-12-17",
-"loc": "Remote - Mexico",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Infrastructure Software Engineer",
-"url": "https://jobs.dropbox.com/listing/7758123?gh_jid=7758123"
 },
 "gh8048844": {
 "dept": "Partnership Management (Sub Team)",
@@ -64,30 +44,6 @@
 "themes": [],
 "title": "Director, Strategic AI Partnerships",
 "url": "https://jobs.dropbox.com/listing/8048844?gh_jid=8048844"
-},
-"gh8249957": {
-"dept": "Sales Led Growth (Sub Team)",
-"first_seen": "2026-12-17",
-"loc": "Remote - US: Select locations",
-"pay": 180900.0,
-"terms": [
-"Zone 1",
-"Zone 2",
-"Zone 3"
-],
-"themes": [],
-"title": "Integrated Campaign Strategist",
-"url": "https://jobs.dropbox.com/listing/8249957?gh_jid=8249957"
-},
-"gh8249958": {
-"dept": "Sales Led Growth (Sub Team)",
-"first_seen": "2026-12-17",
-"loc": "Remote - Canada: Select locations",
-"pay": 153500.0,
-"terms": [],
-"themes": [],
-"title": "Integrated Campaign Strategist",
-"url": "https://jobs.dropbox.com/listing/8249958?gh_jid=8249958"
 },
 "gh8275002": {
 "dept": "Confidential - Exec Recruiting",
@@ -476,16 +432,6 @@
 "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
 "url": "https://jobs.dropbox.com/listing/8356942?gh_jid=8356942"
 },
-"gh8359352": {
-"dept": "CXS - Success - EMEA (Sub Team)",
-"first_seen": "2026-12-17",
-"loc": "Remote - Ireland",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Technical Architect",
-"url": "https://jobs.dropbox.com/listing/8359352?gh_jid=8359352"
-},
 "gh8366660": {
 "dept": "Marketing Strategy and Operations (Sub Team)",
 "first_seen": "2026-12-17",
@@ -582,34 +528,6 @@
 ],
 "title": "Finance Transformation Project Manager, FP&A, Record to Report & Internal Audit",
 "url": "https://jobs.dropbox.com/listing/8381093?gh_jid=8381093"
-},
-"gh8386724": {
-"dept": "Accounting (Sub Team)",
-"first_seen": "2026-12-17",
-"loc": "Remote - US: Select locations",
-"pay": 135050.0,
-"terms": [
-"Zone 1",
-"Zone 2",
-"Zone 3"
-],
-"themes": [
-"controls"
-],
-"title": "Financial Reporting & Technical Accounting Sr Analyst",
-"url": "https://jobs.dropbox.com/listing/8386724?gh_jid=8386724"
-},
-"gh8386725": {
-"dept": "Accounting (Sub Team)",
-"first_seen": "2026-12-17",
-"loc": "Remote - Canada: Select locations",
-"pay": 118500.0,
-"terms": [],
-"themes": [
-"controls"
-],
-"title": "Financial Reporting & Technical Accounting Sr Analyst",
-"url": "https://jobs.dropbox.com/listing/8386725?gh_jid=8386725"
 },
 "gh8386762": {
 "dept": "Accounting (Sub Team)",
@@ -756,7 +674,7 @@
 "Zone 3"
 ],
 "themes": [],
-"title": "Product Marketing Manager, Tigris Agent Cloud ",
+"title": "Staff Product Marketing Manager, Dropbox Agent Cloud ",
 "url": "https://jobs.dropbox.com/listing/8412492?gh_jid=8412492"
 },
 "gh8412493": {
@@ -768,7 +686,7 @@
 "DevRel"
 ],
 "themes": [],
-"title": "Product Marketing Manager, Tigris Agent Cloud ",
+"title": "Staff Product Marketing Manager, Dropbox Agent Cloud ",
 "url": "https://jobs.dropbox.com/listing/8412493?gh_jid=8412493"
 },
 "gh8415561": {
@@ -784,6 +702,34 @@
 "themes": [],
 "title": "Backend Product Software Engineer, Product Trust",
 "url": "https://jobs.dropbox.com/listing/8415561?gh_jid=8415561"
+},
+"gh8417461": {
+"dept": "Design Portfolio (Sub Team)",
+"first_seen": "2026-12-21",
+"loc": "Remote - US: Select locations",
+"pay": 277200.0,
+"terms": [
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [
+"ai"
+],
+"title": "Director of Product Design",
+"url": "https://jobs.dropbox.com/listing/8417461?gh_jid=8417461"
+},
+"gh8417464": {
+"dept": "Design Portfolio (Sub Team)",
+"first_seen": "2026-12-21",
+"loc": "Remote - Canada: Select locations",
+"pay": 255050.0,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Director of Product Design ",
+"url": "https://jobs.dropbox.com/listing/8417464?gh_jid=8417464"
 },
 "gh8427989": {
 "dept": "Brand, Campaigns & Events (Sub Team)",
@@ -968,21 +914,6 @@
 "title": "Partner Sales Manager - LATAM ",
 "url": "https://jobs.dropbox.com/listing/8433775?gh_jid=8433775"
 },
-"gh8433783": {
-"dept": "Direct Sales - AMER (Sub Team)",
-"first_seen": "2026-12-17",
-"loc": "Remote - US: Select locations",
-"pay": 221000.0,
-"terms": [
-"Requirements 4",
-"Zone 1",
-"Zone 2",
-"Zone 3"
-],
-"themes": [],
-"title": "Account Executive",
-"url": "https://jobs.dropbox.com/listing/8433783?gh_jid=8433783"
-},
 "gh8443107": {
 "dept": "Agent Cloud (Sub Team)",
 "first_seen": "2026-12-17",
@@ -1030,6 +961,33 @@
 "themes": [],
 "title": " Business Development Representative, DBX Agent Cloud",
 "url": "https://jobs.dropbox.com/listing/8457830?gh_jid=8457830"
+},
+"gh8465427": {
+"dept": "Eng - LT (Sub Team)",
+"first_seen": "2026-12-21",
+"loc": "Remote - US: Select locations",
+"pay": 203900.0,
+"terms": [
+"Requirements 10",
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [],
+"title": "Chief of Staff to CTO",
+"url": "https://jobs.dropbox.com/listing/8465427?gh_jid=8465427"
+},
+"gh8465428": {
+"dept": "Eng - LT (Sub Team)",
+"first_seen": "2026-12-21",
+"loc": "Remote - Canada: Select locations",
+"pay": 195500.0,
+"terms": [
+"Requirements 10"
+],
+"themes": [],
+"title": "Chief of Staff to CTO",
+"url": "https://jobs.dropbox.com/listing/8465428?gh_jid=8465428"
 },
 "gh8469714": {
 "dept": "Agent Cloud (Sub Team)",
@@ -1098,5 +1056,20 @@
 ],
 "title": "Global Collections Analyst Intern",
 "url": "https://jobs.dropbox.com/listing/8471857?gh_jid=8471857"
+},
+"gh8487913": {
+"dept": "Direct Sales - AMER (Sub Team)",
+"first_seen": "2026-12-21",
+"loc": "Remote - US: Select locations",
+"pay": 172400.0,
+"terms": [
+"Requirements 4",
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [],
+"title": "Account Executive, Growth",
+"url": "https://jobs.dropbox.com/listing/8487913?gh_jid=8487913"
 }
 }

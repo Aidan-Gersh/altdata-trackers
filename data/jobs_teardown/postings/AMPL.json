@@ -102,7 +102,7 @@
 "url": "https://jobs.ashbyhq.com/amplitude/2d5df533-0908-4d8f-8ab4-4f1beef6806a"
 },
 "ab326944c1-7623-4ae4-bd92-fc0cc5b8b503": {
-"dept": "Engineering",
+"dept": "Customer Success",
 "first_seen": "2026-12-17",
 "loc": "San Francisco ",
 "pay": 206000.0,
@@ -157,16 +157,6 @@
 "title": "Security Engineer II",
 "url": "https://jobs.ashbyhq.com/amplitude/42f140f6-8eab-49f4-bdb1-5091c1d6f4e2"
 },
-"ab4541dfa9-3496-471b-8c6b-dc41eea67ef5": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "Remote-California",
-"pay": 254000.0,
-"terms": [],
-"themes": [],
-"title": "Emerging Enterprise Account Executive",
-"url": "https://jobs.ashbyhq.com/amplitude/4541dfa9-3496-471b-8c6b-dc41eea67ef5"
-},
 "ab501587a4-188f-4cb6-b3a0-fa55d345406a": {
 "dept": "Engineering",
 "first_seen": "2026-12-17",
@@ -205,17 +195,15 @@
 "title": "Staff GRC Engineer",
 "url": "https://jobs.ashbyhq.com/amplitude/52e5a0bc-7f79-4956-be5e-e0008f970f42"
 },
-"ab548cba17-0fb9-437f-83a8-021c4be3b664": {
-"dept": "Engineering",
-"first_seen": "2026-12-17",
-"loc": "San Francisco ",
-"pay": 248500.0,
+"ab56f56f46-28bf-4215-af14-1273842122df": {
+"dept": "Sales",
+"first_seen": "2026-12-21",
+"loc": "Remote-California",
+"pay": 372000.0,
 "terms": [],
-"themes": [
-"ai"
-],
-"title": "Staff Software Engineer, Business Systems & Data",
-"url": "https://jobs.ashbyhq.com/amplitude/548cba17-0fb9-437f-83a8-021c4be3b664"
+"themes": [],
+"title": "Strategic Account Executive",
+"url": "https://jobs.ashbyhq.com/amplitude/56f56f46-28bf-4215-af14-1273842122df"
 },
 "ab598357ed-786e-4bde-80c2-8b815470487f": {
 "dept": "Engineering",
@@ -270,16 +258,6 @@
 "themes": [],
 "title": "Content Marketing Manager",
 "url": "https://jobs.ashbyhq.com/amplitude/70e2f3f0-71fd-473e-9c69-c6ed937ca57d"
-},
-"ab7320d3e1-4c53-4420-b162-7080c5854150": {
-"dept": "Marketing",
-"first_seen": "2026-12-17",
-"loc": "London",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Regional Marketing Lead - UKI",
-"url": "https://jobs.ashbyhq.com/amplitude/7320d3e1-4c53-4420-b162-7080c5854150"
 },
 "ab7b701a7d-c084-4688-9952-ae69981ab9bc": {
 "dept": "Engineering",
@@ -347,18 +325,6 @@
 "title": "Emerging Enterprise Account Executive",
 "url": "https://jobs.ashbyhq.com/amplitude/9317659a-09d9-4b7c-859e-6f5e3225da92"
 },
-"aba1b85c94-7d75-47ce-91b8-ccb81561bd63": {
-"dept": "Product",
-"first_seen": "2026-12-17",
-"loc": "San Francisco ",
-"pay": 296500.0,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Principal Product Manager, AI Agents & MCP",
-"url": "https://jobs.ashbyhq.com/amplitude/a1b85c94-7d75-47ce-91b8-ccb81561bd63"
-},
 "aba25d1c02-2830-4983-a1c5-86409622a702": {
 "dept": "Sales",
 "first_seen": "2026-12-17",
@@ -392,6 +358,19 @@
 ],
 "title": "Principal Product Designer, Agentic Workflows",
 "url": "https://jobs.ashbyhq.com/amplitude/a637163b-d8b4-4709-867b-21e4a2bfee49"
+},
+"abb49044b9-dba6-4852-83f5-749bcadbe79d": {
+"dept": "Sales",
+"first_seen": "2026-12-21",
+"loc": "Remote-NAMER",
+"pay": 232500.0,
+"terms": [
+"RudderStack",
+"SnowPro"
+],
+"themes": [],
+"title": "Partner Strategy Architect",
+"url": "https://jobs.ashbyhq.com/amplitude/b49044b9-dba6-4852-83f5-749bcadbe79d"
 },
 "abb6c093ad-1193-4a17-8ac6-743210af58ad": {
 "dept": "Marketing",
@@ -510,16 +489,6 @@
 "themes": [],
 "title": "Lead Sales Engineer, Strategic Accounts - West",
 "url": "https://jobs.ashbyhq.com/amplitude/efa1d22a-de50-438c-8b6f-a65702241fa9"
-},
-"abf65ba1d9-f809-442f-88df-453241e8d509": {
-"dept": "Engineering",
-"first_seen": "2026-12-17",
-"loc": "San Francisco ",
-"pay": 102000.0,
-"terms": [],
-"themes": [],
-"title": "Software Engineer II",
-"url": "https://jobs.ashbyhq.com/amplitude/f65ba1d9-f809-442f-88df-453241e8d509"
 },
 "abf8fa9a4c-82a6-4ce3-9b39-8786e74aca32": {
 "dept": "Engineering",

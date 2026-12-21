@@ -1,4 +1,18 @@
 {
+"ab07b42610-02a9-4a7d-aaa1-bda10639dc12": {
+"dept": "Engineering",
+"first_seen": "2026-12-21",
+"loc": "TLV",
+"pay": null,
+"terms": [
+"GenAI"
+],
+"themes": [
+"ai"
+],
+"title": "Senior AI Engineer",
+"url": "https://jobs.ashbyhq.com/Lemonade/07b42610-02a9-4a7d-aaa1-bda10639dc12"
+},
 "ab0916a76a-b2ba-4d48-aa5e-e1c18336d69e": {
 "dept": "Finance ",
 "first_seen": "2026-12-17",
@@ -43,6 +57,18 @@
 "title": "Agency Partner Manager-Midwest Region",
 "url": "https://jobs.ashbyhq.com/Lemonade/2099ca5c-d033-4b20-ada9-706d9a760bc8"
 },
+"ab241ea12a-5eb4-4953-bd3a-390015266d19": {
+"dept": "Creative",
+"first_seen": "2026-12-21",
+"loc": "NYC",
+"pay": 120750.0,
+"terms": [
+"SoHo"
+],
+"themes": [],
+"title": "Content Creator, Social",
+"url": "https://jobs.ashbyhq.com/Lemonade/241ea12a-5eb4-4953-bd3a-390015266d19"
+},
 "ab250f4be5-c5e0-4973-bc12-c9682d40ed8d": {
 "dept": "Engineering",
 "first_seen": "2026-12-17",
@@ -74,6 +100,16 @@
 "themes": [],
 "title": "Complaints Specialist, UK",
 "url": "https://jobs.ashbyhq.com/Lemonade/2c059af2-4198-4e15-b71a-e9b09eedc88f"
+},
+"ab3461aecb-da19-463e-b872-7df835b515a8": {
+"dept": "Business Operations",
+"first_seen": "2026-12-21",
+"loc": "TLV",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Strategy & Ops Senior Lead",
+"url": "https://jobs.ashbyhq.com/Lemonade/3461aecb-da19-463e-b872-7df835b515a8"
 },
 "ab3a79320e-1eed-413a-b26e-99fa2c00dfdf": {
 "dept": "Actuarial",
@@ -154,19 +190,6 @@
 ],
 "title": "Senior Backend Engineer - Python",
 "url": "https://jobs.ashbyhq.com/Lemonade/497b9f9b-3ff9-46e9-92f0-413f7f3a0b35"
-},
-"ab4ddd63b8-4065-406f-a800-19337ebdb178": {
-"dept": "Claims Experience ",
-"first_seen": "2026-12-17",
-"loc": "Remote",
-"pay": 75000.0,
-"terms": [
-"ClaimSearch",
-"LexisNexis"
-],
-"themes": [],
-"title": "SIU Investigator, Auto Claims",
-"url": "https://jobs.ashbyhq.com/Lemonade/4ddd63b8-4065-406f-a800-19337ebdb178"
 },
 "ab4e544138-4e02-436a-925e-e2f7ce8897dc": {
 "dept": "Customer Experience",
@@ -252,16 +275,6 @@
 "title": "Staff Product Manager, Europe Expansion",
 "url": "https://jobs.ashbyhq.com/Lemonade/69578f2b-0103-4c1b-8479-c057da7e7a83"
 },
-"ab70be3cf8-107a-4352-bdbe-648de1040e33": {
-"dept": "Insurance",
-"first_seen": "2026-12-17",
-"loc": "Remote",
-"pay": 96250.0,
-"terms": [],
-"themes": [],
-"title": "Associate Insurance Product Manager, Car ",
-"url": "https://jobs.ashbyhq.com/Lemonade/70be3cf8-107a-4352-bdbe-648de1040e33"
-},
 "ab7c2c925f-480d-40dc-bbeb-fd71065cd276": {
 "dept": "Product",
 "first_seen": "2026-12-17",
@@ -330,6 +343,16 @@
 "title": "Senior Backend Engineer",
 "url": "https://jobs.ashbyhq.com/Lemonade/9a6153da-639d-413e-b9bf-68ebf5f8c269"
 },
+"ab9f4dc00b-8148-4af3-b69c-31c3fc0bca48": {
+"dept": "Business Development",
+"first_seen": "2026-12-21",
+"loc": "Remote",
+"pay": 122500.0,
+"terms": [],
+"themes": [],
+"title": "Agency Partner Manager-Texas Region",
+"url": "https://jobs.ashbyhq.com/Lemonade/9f4dc00b-8148-4af3-b69c-31c3fc0bca48"
+},
 "aba1542105-fe1f-4303-9ef9-4800079b58bb": {
 "dept": "Product",
 "first_seen": "2026-12-17",
@@ -370,6 +393,16 @@
 "title": "Senior Car Insurance Pricing Expert (Relocation to TLV) ",
 "url": "https://jobs.ashbyhq.com/Lemonade/a6296ecf-cdfc-44e7-bebf-ae26c58b524c"
 },
+"aba69c7951-634f-4626-b3ef-a0840675ad89": {
+"dept": "Business Development",
+"first_seen": "2026-12-21",
+"loc": "Remote",
+"pay": 122500.0,
+"terms": [],
+"themes": [],
+"title": "National Partner Manager",
+"url": "https://jobs.ashbyhq.com/Lemonade/a69c7951-634f-4626-b3ef-a0840675ad89"
+},
 "abac767918-3137-4abb-a277-892f157c6898": {
 "dept": "Product",
 "first_seen": "2026-12-17",
@@ -393,8 +426,8 @@
 "abadf14a1e-c3be-40f6-a5d3-524210c357fe": {
 "dept": "Business Development",
 "first_seen": "2026-12-17",
-"loc": "NYC",
-"pay": 212500.0,
+"loc": "Remote",
+"pay": 227500.0,
 "terms": [
 "RealPage"
 ],
@@ -457,28 +490,6 @@
 "themes": [],
 "title": "Sr. Data Scientist",
 "url": "https://jobs.ashbyhq.com/Lemonade/db4cc9bb-e4c3-4b1a-b287-0d52d99a248c"
-},
-"abdb553023-cb55-4ec8-92a9-5ae7ec315818": {
-"dept": "Claims Experience ",
-"first_seen": "2026-12-17",
-"loc": "Remote",
-"pay": 65000.0,
-"terms": [],
-"themes": [],
-"title": "CLX Pet Advocate",
-"url": "https://jobs.ashbyhq.com/Lemonade/db553023-cb55-4ec8-92a9-5ae7ec315818"
-},
-"abdb5a4007-49a2-42d1-8104-d185c19b066a": {
-"dept": "Global Operations",
-"first_seen": "2026-12-17",
-"loc": "TLV",
-"pay": null,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Director of Business Technology & AI Ops",
-"url": "https://jobs.ashbyhq.com/Lemonade/db5a4007-49a2-42d1-8104-d185c19b066a"
 },
 "abdbcbf2ec-62b9-4a0c-9a43-1220481adc1b": {
 "dept": "Insurance",

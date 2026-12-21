@@ -199,17 +199,20 @@
 "title": "Senior Data Engineer",
 "url": "https://sofi.com/careers/job/8040823003?gh_jid=8040823003"
 },
-"gh8046039003": {
-"dept": "Protect Insurance Sales",
-"first_seen": "2026-12-17",
-"loc": "United States",
-"pay": 70500.0,
+"gh8047470003": {
+"dept": "Collections Admin and Strategy",
+"first_seen": "2026-12-21",
+"loc": "UT - Cottonwood Heights",
+"pay": null,
 "terms": [
+"Manager",
 "SoFi"
 ],
-"themes": [],
-"title": "Insurance Agent, Protect",
-"url": "https://sofi.com/careers/job/8046039003?gh_jid=8046039003"
+"themes": [
+"collections"
+],
+"title": "Project Manager, Collections and Recovery",
+"url": "https://sofi.com/careers/job/8047470003?gh_jid=8047470003"
 },
 "gh8047505003": {
 "dept": "Services Quality Assurance",
@@ -373,18 +376,6 @@
 "themes": [],
 "title": "Senior Web Marketing Manager",
 "url": "https://sofi.com/careers/job/8201080003?gh_jid=8201080003"
-},
-"gh8202630003": {
-"dept": "Information Technology",
-"first_seen": "2026-12-17",
-"loc": "CA - San Francisco",
-"pay": null,
-"terms": [
-"SoFi"
-],
-"themes": [],
-"title": "Senior Director, Enterprise Architect",
-"url": "https://sofi.com/careers/job/8202630003?gh_jid=8202630003"
 },
 "gh8202635003": {
 "dept": "Information Security",
@@ -776,6 +767,30 @@
 "title": "Senior Director, Business Lead, SMB Lending",
 "url": "https://sofi.com/careers/job/8234790003?gh_jid=8234790003"
 },
+"gh8235903003": {
+"dept": "Protect Insurance Sales",
+"first_seen": "2026-12-21",
+"loc": "United States",
+"pay": 70500.0,
+"terms": [
+"SoFi"
+],
+"themes": [],
+"title": "Insurance Agent, Protect",
+"url": "https://sofi.com/careers/job/8235903003?gh_jid=8235903003"
+},
+"gh8235922003": {
+"dept": "Information Technology",
+"first_seen": "2026-12-21",
+"loc": "WA - Seattle; UT - Cottonwood Heights; CA - San Francisco; TX - Frisco   ",
+"pay": null,
+"terms": [
+"Manager"
+],
+"themes": [],
+"title": "Staff Technical Program Manager, AI Governance",
+"url": "https://sofi.com/careers/job/8235922003?gh_jid=8235922003"
+},
 "gh8235926003": {
 "dept": "Data and AI Enablement",
 "first_seen": "2026-12-17",
@@ -807,6 +822,20 @@
 "title": "Staff Software Engineer, Data Platforms - Cost Optimization",
 "url": "https://sofi.com/careers/job/8236399003?gh_jid=8236399003"
 },
+"gh8237371003": {
+"dept": "Loans Ops - Production/Other",
+"first_seen": "2026-12-21",
+"loc": "United States",
+"pay": null,
+"terms": [
+"Reviewer 1",
+"SoFi",
+"Standards 3"
+],
+"themes": [],
+"title": "Collateral Reviewer",
+"url": "https://sofi.com/careers/job/8237371003?gh_jid=8237371003"
+},
 "gh8237375003": {
 "dept": "Compliance",
 "first_seen": "2026-12-17",
@@ -818,5 +847,17 @@
 "themes": [],
 "title": "Compliance Advisor, Independent Compliance Testing",
 "url": "https://sofi.com/careers/job/8237375003?gh_jid=8237375003"
+},
+"gh8237964003": {
+"dept": "Affiliates",
+"first_seen": "2026-12-21",
+"loc": "United States",
+"pay": null,
+"terms": [
+"SoFi"
+],
+"themes": [],
+"title": "Marketing Affiliates Specialist",
+"url": "https://sofi.com/careers/job/8237964003?gh_jid=8237964003"
 }
 }

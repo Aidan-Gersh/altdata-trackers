@@ -33,13 +33,13 @@
 "dept": "Security Engineering",
 "first_seen": "2026-12-17",
 "loc": "Vancouver, BC",
-"pay": 208000.0,
+"pay": 220000.0,
 "terms": [
 "PyPI",
 "SentinelOne"
 ],
 "themes": [],
-"title": "Senior Security Engineer, Threat Response",
+"title": "Staff Security Engineer, Threat Response",
 "url": "https://www.asana.com/jobs/apply/7380414?gh_jid=7380414"
 },
 "gh7586914": {
@@ -209,16 +209,6 @@
 ],
 "title": "Engineering Manager, Reporting Horizons",
 "url": "https://www.asana.com/jobs/apply/7979918?gh_jid=7979918"
-},
-"gh8017552": {
-"dept": "Product Management",
-"first_seen": "2026-12-17",
-"loc": "Warsaw",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Product Manager, Adapt",
-"url": "https://www.asana.com/jobs/apply/8017552?gh_jid=8017552"
 },
 "gh8027399": {
 "dept": "Field Readiness & CoE",
@@ -466,6 +456,19 @@
 "title": "API Support Engineer",
 "url": "https://www.asana.com/jobs/apply/8221174?gh_jid=8221174"
 },
+"gh8221780": {
+"dept": "Security Engineering",
+"first_seen": "2026-12-21",
+"loc": "Vancouver, BC",
+"pay": 188000.0,
+"terms": [
+"PyPI",
+"SentinelOne"
+],
+"themes": [],
+"title": "Senior Security Engineer, Threat Response",
+"url": "https://www.asana.com/jobs/apply/8221780?gh_jid=8221780"
+},
 "gh8226969": {
 "dept": "Foundations Engineering",
 "first_seen": "2026-12-17",
@@ -487,22 +490,6 @@
 "themes": [],
 "title": "Head of Revenue Marketing",
 "url": "https://www.asana.com/jobs/apply/8227264?gh_jid=8227264"
-},
-"gh8244205": {
-"dept": "Finance & Accounting",
-"first_seen": "2026-12-17",
-"loc": "San Francisco",
-"pay": 194500.0,
-"terms": [
-"BizOps",
-"Horizon 2",
-"Horizon 3"
-],
-"themes": [
-"launch"
-],
-"title": "Corporate Strategy and Planning Lead",
-"url": "https://www.asana.com/jobs/apply/8244205?gh_jid=8244205"
 },
 "gh8244347": {
 "dept": "Security Engineering",
@@ -542,16 +529,6 @@
 "themes": [],
 "title": "Senior Software Engineer",
 "url": "https://www.asana.com/jobs/apply/8264096?gh_jid=8264096"
-},
-"gh8279050": {
-"dept": "Enterprise Sales",
-"first_seen": "2026-12-17",
-"loc": "Singapore",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Enterprise Account Executive (Korean Market)",
-"url": "https://www.asana.com/jobs/apply/8279050?gh_jid=8279050"
 },
 "gh8282422": {
 "dept": "Revenue Solutions",
@@ -711,16 +688,6 @@
 "title": "Engineering Manager, Client Management",
 "url": "https://www.asana.com/jobs/apply/8311992?gh_jid=8311992"
 },
-"gh8315830": {
-"dept": "Customer Success",
-"first_seen": "2026-12-17",
-"loc": "Chicago",
-"pay": 167000.0,
-"terms": [],
-"themes": [],
-"title": "CX Technical Enablement Partner",
-"url": "https://www.asana.com/jobs/apply/8315830?gh_jid=8315830"
-},
 "gh8316267": {
 "dept": "Product Data",
 "first_seen": "2026-12-17",
@@ -753,7 +720,7 @@
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "Product Manager",
+"title": "Product Manager, Reporting",
 "url": "https://www.asana.com/jobs/apply/8318702?gh_jid=8318702"
 },
 "gh8318733": {
@@ -805,16 +772,6 @@
 "themes": [],
 "title": "People Partner, R&D Engineering",
 "url": "https://www.asana.com/jobs/apply/8326314?gh_jid=8326314"
-},
-"gh8326988": {
-"dept": "Customer Success",
-"first_seen": "2026-12-17",
-"loc": "Dublin",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "CX Technical Enablement Partner",
-"url": "https://www.asana.com/jobs/apply/8326988?gh_jid=8326988"
 },
 "gh8331605": {
 "dept": "Finance Technology",
@@ -1163,6 +1120,19 @@
 "title": "Senior Product Designer, Platform (Integrations & Permissions)",
 "url": "https://www.asana.com/jobs/apply/8415618?gh_jid=8415618"
 },
+"gh8418067": {
+"dept": "Enterprise Technology",
+"first_seen": "2026-12-21",
+"loc": "Warsaw",
+"pay": null,
+"terms": [
+"Developer II",
+"MacBooks"
+],
+"themes": [],
+"title": "Lead Salesforce Developer, CX Systems",
+"url": "https://www.asana.com/jobs/apply/8418067?gh_jid=8418067"
+},
 "gh8418131": {
 "dept": "Professional Services & Paid Support",
 "first_seen": "2026-12-17",
@@ -1368,16 +1338,6 @@
 ],
 "title": "Content Marketing Lead",
 "url": "https://www.asana.com/jobs/apply/8470433?gh_jid=8470433"
-},
-"gh8470512": {
-"dept": "Corporate Sales",
-"first_seen": "2026-12-17",
-"loc": "Munich",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Corporate Sales Manager - DACH",
-"url": "https://www.asana.com/jobs/apply/8470512?gh_jid=8470512"
 },
 "gh8471258": {
 "dept": "Product Engineering",

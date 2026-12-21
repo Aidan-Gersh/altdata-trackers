@@ -8,7 +8,7 @@
 "NestJS"
 ],
 "themes": [],
-"title": "Senior Software Engineer - Full Stack",
+"title": "Senior Full-Stack Software Engineer - Core Product",
 "url": "https://jobs.ashbyhq.com/hinge-health/029922c4-a481-45b2-81f9-9c4dd76d3f1d"
 },
 "ab079f06a3-e524-4aad-8420-4f6cc84c176a": {
@@ -95,16 +95,6 @@
 "themes": [],
 "title": "Electrical Engineer ",
 "url": "https://jobs.ashbyhq.com/hinge-health/17cafbc5-651b-438b-91cd-87aca1f435ad"
-},
-"ab1f179fc4-fe49-41a3-a10a-406c55ff2b66": {
-"dept": "Commercial",
-"first_seen": "2026-12-17",
-"loc": "Remote US",
-"pay": 131080.0,
-"terms": [],
-"themes": [],
-"title": "Associate RVP, Mid Market",
-"url": "https://jobs.ashbyhq.com/hinge-health/1f179fc4-fe49-41a3-a10a-406c55ff2b66"
 },
 "ab1f31b983-ea99-4c4e-ad93-5b406d66d66c": {
 "dept": "RnD",
@@ -231,18 +221,6 @@
 "title": "Senior Software Engineer, Full Stack",
 "url": "https://jobs.ashbyhq.com/hinge-health/5011fad1-6e21-4ed2-be58-5b820e4f9b6f"
 },
-"ab53345bef-c9f2-4c96-b2d7-a9b8ac3e4444": {
-"dept": "Operations",
-"first_seen": "2026-12-17",
-"loc": "Remote US",
-"pay": null,
-"terms": [
-"Health I"
-],
-"themes": [],
-"title": "Spanish Speaking Pelvic Physical Therapist, Flex",
-"url": "https://jobs.ashbyhq.com/hinge-health/53345bef-c9f2-4c96-b2d7-a9b8ac3e4444"
-},
 "ab57497213-e550-4dee-a2d2-559004186f7f": {
 "dept": "Business Enablement",
 "first_seen": "2026-12-17",
@@ -294,6 +272,16 @@
 ],
 "title": "Senior Software Engineer - Backend",
 "url": "https://jobs.ashbyhq.com/hinge-health/606c50e5-9b4d-41a3-9435-428bad17d01a"
+},
+"ab6ef13733-af8f-4696-9a39-7042d9804f7d": {
+"dept": "RnD",
+"first_seen": "2026-12-21",
+"loc": "San Francisco-HQ",
+"pay": 233000.0,
+"terms": [],
+"themes": [],
+"title": "Lead Motion Designer",
+"url": "https://jobs.ashbyhq.com/hinge-health/6ef13733-af8f-4696-9a39-7042d9804f7d"
 },
 "ab6f03efe9-17b3-4aec-8c53-50a815edf9b2": {
 "dept": "RnD",
@@ -483,16 +471,6 @@
 "title": "Senior Software Engineer, Fullstack, Rewards & Incentives",
 "url": "https://jobs.ashbyhq.com/hinge-health/8da6ed79-cace-4156-9269-6f7124f40e6e"
 },
-"ab930c3a57-a041-4bc5-9954-bf62ed83299b": {
-"dept": "Commercial",
-"first_seen": "2026-12-17",
-"loc": "Remote US",
-"pay": 117520.0,
-"terms": [],
-"themes": [],
-"title": "Associate RVP, SMB",
-"url": "https://jobs.ashbyhq.com/hinge-health/930c3a57-a041-4bc5-9954-bf62ed83299b"
-},
 "ab940323e5-4b8a-4e42-830d-0850bfc07c39": {
 "dept": "RnD",
 "first_seen": "2026-12-17",
@@ -634,6 +612,16 @@
 ],
 "title": "Clinical Product Consultant (PT)",
 "url": "https://jobs.ashbyhq.com/hinge-health/b2688bb6-cc2c-45eb-8ff0-a0fcdadb811f"
+},
+"abb6cc665c-5412-4ed1-b61f-4b823ecab7f3": {
+"dept": "Clinical",
+"first_seen": "2026-12-21",
+"loc": "San Francisco-HQ",
+"pay": 172000.0,
+"terms": [],
+"themes": [],
+"title": "Health Economist",
+"url": "https://jobs.ashbyhq.com/hinge-health/b6cc665c-5412-4ed1-b61f-4b823ecab7f3"
 },
 "abc12aa8f6-5c44-4d2d-a896-251eabe41ded": {
 "dept": "Commercial",

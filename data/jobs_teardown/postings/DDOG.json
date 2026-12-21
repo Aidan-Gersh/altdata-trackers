@@ -714,16 +714,6 @@
 "title": "Strategic Account Executive (SLED)",
 "url": "https://careers.datadoghq.com/detail/7314667/?gh_jid=7314667"
 },
-"gh7329207": {
-"dept": "Commercial Sales",
-"first_seen": "2026-12-17",
-"loc": "Boston, Massachusetts, USA",
-"pay": 67500.0,
-"terms": [],
-"themes": [],
-"title": "Commercial Account Executive - LATAM (Spanish-Speaking)",
-"url": "https://careers.datadoghq.com/detail/7329207/?gh_jid=7329207"
-},
 "gh7338800": {
 "dept": "Enterprise Sales",
 "first_seen": "2026-12-17",
@@ -956,7 +946,7 @@
 "dept": "Enterprise Sales",
 "first_seen": "2026-12-17",
 "loc": "Illinois, USA, Remote; Michigan, USA, Remote; Texas, USA, Remote",
-"pay": 115000.0,
+"pay": 114000.0,
 "terms": [
 "Benefits"
 ],
@@ -1240,16 +1230,6 @@
 "title": "Product Marketing Manager",
 "url": "https://careers.datadoghq.com/detail/7759965/?gh_jid=7759965"
 },
-"gh7800409": {
-"dept": "Mid-Market Sales",
-"first_seen": "2026-12-17",
-"loc": "Sao Paulo, Brazil",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Manager, Mid-Market Sales",
-"url": "https://careers.datadoghq.com/detail/7800409/?gh_jid=7800409"
-},
 "gh7806043": {
 "dept": "Sales Development",
 "first_seen": "2026-12-17",
@@ -1314,7 +1294,7 @@
 "dept": "Enterprise Sales Engineering",
 "first_seen": "2026-12-17",
 "loc": "New York, USA, Remote",
-"pay": 173500.0,
+"pay": 199500.0,
 "terms": [],
 "themes": [],
 "title": "Senior Sales Engineer - Majors (East)",
@@ -1402,8 +1382,8 @@
 "gh8010585": {
 "dept": "Technical Solutions Operations",
 "first_seen": "2026-12-17",
-"loc": "Boston, Massachusetts, USA; New York, New York, USA",
-"pay": 252000.0,
+"loc": "Boston, Massachusetts, USA; New York, New York, USA; San Francisco, California, USA",
+"pay": 297000.0,
 "terms": [
 "Management",
 "Managers"
@@ -1560,16 +1540,6 @@
 "title": "Indirect Tax Manager",
 "url": "https://careers.datadoghq.com/detail/8091967/?gh_jid=8091967"
 },
-"gh8095826": {
-"dept": "Support Engineering",
-"first_seen": "2026-12-17",
-"loc": "Seoul, South Korea; Sydney, Australia; Tokyo, Japan",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Technical Escalations Engineer II (Revenue and Cost Management) - APJ",
-"url": "https://careers.datadoghq.com/detail/8095826/?gh_jid=8095826"
-},
 "gh8096105": {
 "dept": "Mid-Market Sales",
 "first_seen": "2026-12-17",
@@ -1582,6 +1552,16 @@
 "themes": [],
 "title": "Mid Market Account Executive - Benelux",
 "url": "https://careers.datadoghq.com/detail/8096105/?gh_jid=8096105"
+},
+"gh8096400": {
+"dept": "Business Recruiting",
+"first_seen": "2026-12-21",
+"loc": "Dublin, Ireland; London, United Kingdom",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Recruiter, Enterprise Sales",
+"url": "https://careers.datadoghq.com/detail/8096400/?gh_jid=8096400"
 },
 "gh8098863": {
 "dept": "Leadership",
@@ -1981,20 +1961,6 @@
 "title": "Staff Product Manager - Self Improving Software",
 "url": "https://careers.datadoghq.com/detail/8174592/?gh_jid=8174592"
 },
-"gh8181440": {
-"dept": "Engineering Interns",
-"first_seen": "2026-12-17",
-"loc": "Paris, France",
-"pay": null,
-"terms": [
-"Datadog Pro"
-],
-"themes": [
-"ai"
-],
-"title": "Applied Science Intern",
-"url": "https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440"
-},
 "gh8184643": {
 "dept": "Enterprise Sales",
 "first_seen": "2026-12-17",
@@ -2149,18 +2115,6 @@
 "title": "Principal GSI Partner Manager - Accenture (EMEA)",
 "url": "https://careers.datadoghq.com/detail/8219989/?gh_jid=8219989"
 },
-"gh8221667": {
-"dept": "Creative Marketing",
-"first_seen": "2026-12-17",
-"loc": "New York, New York, USA",
-"pay": 157500.0,
-"terms": [
-"Friendly"
-],
-"themes": [],
-"title": "Senior Group Manager, Experience Design",
-"url": "https://careers.datadoghq.com/detail/8221667/?gh_jid=8221667"
-},
 "gh8223733": {
 "dept": "Business Recruiting",
 "first_seen": "2026-12-17",
@@ -2184,7 +2138,7 @@
 "gh8223858": {
 "dept": "Business Recruiting",
 "first_seen": "2026-12-17",
-"loc": "Boston, Massachusetts, USA; New York, New York, USA",
+"loc": "Boston, Massachusetts, USA; Denver, Colorado, USA; New York, New York, USA",
 "pay": 166500.0,
 "terms": [],
 "themes": [],
@@ -2650,18 +2604,6 @@
 "title": "FP&A Analyst, Cloud Finance",
 "url": "https://careers.datadoghq.com/detail/8267437/?gh_jid=8267437"
 },
-"gh8267546": {
-"dept": "Product Management",
-"first_seen": "2026-12-17",
-"loc": "New York, New York, USA",
-"pay": 216000.0,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Senior Product Manager - Agent Observability",
-"url": "https://careers.datadoghq.com/detail/8267546/?gh_jid=8267546"
-},
 "gh8267561": {
 "dept": "Enterprise Technology",
 "first_seen": "2026-12-17",
@@ -2697,16 +2639,6 @@
 "title": "Senior Deal Desk Analyst - Dublin",
 "url": "https://careers.datadoghq.com/detail/8273655/?gh_jid=8273655"
 },
-"gh8279650": {
-"dept": "Product Design",
-"first_seen": "2026-12-17",
-"loc": "Madrid, Spain; Paris, France",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Senior Manager, Product Design - Security",
-"url": "https://careers.datadoghq.com/detail/8279650/?gh_jid=8279650"
-},
 "gh8279776": {
 "dept": "GTM Enablement",
 "first_seen": "2026-12-17",
@@ -2723,28 +2655,6 @@
 "themes": [],
 "title": "Senior Enablement Program Associate - Technical Solutions Enablement",
 "url": "https://careers.datadoghq.com/detail/8279776/?gh_jid=8279776"
-},
-"gh8281102": {
-"dept": "Product Design",
-"first_seen": "2026-12-17",
-"loc": "New York, New York, USA",
-"pay": 229500.0,
-"terms": [],
-"themes": [],
-"title": "Senior Manager, Product Design - Security",
-"url": "https://careers.datadoghq.com/detail/8281102/?gh_jid=8281102"
-},
-"gh8282140": {
-"dept": "Community",
-"first_seen": "2026-12-17",
-"loc": "California, USA, Remote; New York, USA, Remote; Washington, USA, Remote",
-"pay": 238500.0,
-"terms": [
-"Manager II"
-],
-"themes": [],
-"title": "Manager II, Developer Advocacy",
-"url": "https://careers.datadoghq.com/detail/8282140/?gh_jid=8282140"
 },
 "gh8282212": {
 "dept": "Enterprise Customer Success",
@@ -2824,7 +2734,7 @@
 "gh8306557": {
 "dept": "Business Recruiting",
 "first_seen": "2026-12-17",
-"loc": "Boston, Massachusetts, USA; New York, New York, USA",
+"loc": "Boston, Massachusetts, USA; Denver, Colorado, USA; New York, New York, USA",
 "pay": 166500.0,
 "terms": [],
 "themes": [],
@@ -3030,16 +2940,6 @@
 "title": "Vice President, People Business Partner",
 "url": "https://careers.datadoghq.com/detail/8335703/?gh_jid=8335703"
 },
-"gh8336757": {
-"dept": "Commercial Sales",
-"first_seen": "2026-12-17",
-"loc": "Dublin, Ireland",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Senior Commercial Account Executive (UKI)",
-"url": "https://careers.datadoghq.com/detail/8336757/?gh_jid=8336757"
-},
 "gh8337954": {
 "dept": "Product Management",
 "first_seen": "2026-12-17",
@@ -3203,18 +3103,6 @@
 "title": "Technical Account Manager 3 - Dublin/London",
 "url": "https://careers.datadoghq.com/detail/8359575/?gh_jid=8359575"
 },
-"gh8360403": {
-"dept": "Business Recruiting",
-"first_seen": "2026-12-17",
-"loc": "Dublin, Ireland; Paris, France",
-"pay": null,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Talent Engagement Marketing Manager",
-"url": "https://careers.datadoghq.com/detail/8360403/?gh_jid=8360403"
-},
 "gh8364908": {
 "dept": "Dev Eng",
 "first_seen": "2026-12-17",
@@ -3255,18 +3143,6 @@
 "themes": [],
 "title": "Commercial Counsel, Enterprise",
 "url": "https://careers.datadoghq.com/detail/8366583/?gh_jid=8366583"
-},
-"gh8368876": {
-"dept": "Enterprise Sales",
-"first_seen": "2026-12-17",
-"loc": "Texas, USA, Remote",
-"pay": 184000.0,
-"terms": [
-"Benefits"
-],
-"themes": [],
-"title": "Director, Enterprise Sales",
-"url": "https://careers.datadoghq.com/detail/8368876/?gh_jid=8368876"
 },
 "gh8368886": {
 "dept": "Enterprise Sales",
@@ -3572,16 +3448,6 @@
 "title": "Director, Enterprise Sales (Germany)",
 "url": "https://careers.datadoghq.com/detail/8405546/?gh_jid=8405546"
 },
-"gh8405975": {
-"dept": "Product Management",
-"first_seen": "2026-12-17",
-"loc": "Paris, France",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Group Product Manager, Shared Security Platform Capabilities",
-"url": "https://careers.datadoghq.com/detail/8405975/?gh_jid=8405975"
-},
 "gh8411119": {
 "dept": "Commercial Sales",
 "first_seen": "2026-12-17",
@@ -3671,6 +3537,18 @@
 "title": "Vice President, Technical Solutions Operations",
 "url": "https://careers.datadoghq.com/detail/8414502/?gh_jid=8414502"
 },
+"gh8415483": {
+"dept": "Enterprise Sales",
+"first_seen": "2026-12-21",
+"loc": "Thailand, Remote",
+"pay": null,
+"terms": [
+"Benefits"
+],
+"themes": [],
+"title": "Strategic Account Executive (Thailand Market)",
+"url": "https://careers.datadoghq.com/detail/8415483/?gh_jid=8415483"
+},
 "gh8416965": {
 "dept": "Demand Generation",
 "first_seen": "2026-12-17",
@@ -3686,30 +3564,6 @@
 "title": "Senior Director, Growth Marketing",
 "url": "https://careers.datadoghq.com/detail/8416965/?gh_jid=8416965"
 },
-"gh8417250": {
-"dept": "Community",
-"first_seen": "2026-12-17",
-"loc": "New York, New York, USA",
-"pay": 207000.0,
-"terms": [
-"Lead"
-],
-"themes": [],
-"title": "Certification Program Lead",
-"url": "https://careers.datadoghq.com/detail/8417250/?gh_jid=8417250"
-},
-"gh8417469": {
-"dept": "Community",
-"first_seen": "2026-12-17",
-"loc": "California, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote; Washington, USA, Remote",
-"pay": 207000.0,
-"terms": [
-"Lead"
-],
-"themes": [],
-"title": "Certification Program Lead",
-"url": "https://careers.datadoghq.com/detail/8417469/?gh_jid=8417469"
-},
 "gh8417709": {
 "dept": "Enterprise Sales Engineering",
 "first_seen": "2026-12-17",
@@ -3719,20 +3573,6 @@
 "themes": [],
 "title": "Senior Sales Engineer - SoCal",
 "url": "https://careers.datadoghq.com/detail/8417709/?gh_jid=8417709"
-},
-"gh8418089": {
-"dept": "Community",
-"first_seen": "2026-12-17",
-"loc": "California, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote; Washington, USA, Remote",
-"pay": 193500.0,
-"terms": [
-"OpenTelemetry"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Developer Advocate, OpenTelemetry",
-"url": "https://careers.datadoghq.com/detail/8418089/?gh_jid=8418089"
 },
 "gh8418986": {
 "dept": "Enterprise Sales",
@@ -3917,16 +3757,6 @@
 "title": "Senior Sales Engineer - Majors",
 "url": "https://careers.datadoghq.com/detail/8433689/?gh_jid=8433689"
 },
-"gh8434351": {
-"dept": "Finance",
-"first_seen": "2026-12-17",
-"loc": "California, USA, Remote; Colorado, USA, Remote; Massachusetts, USA, Remote",
-"pay": 109500.0,
-"terms": [],
-"themes": [],
-"title": "Manager, Accounts Payable",
-"url": "https://careers.datadoghq.com/detail/8434351/?gh_jid=8434351"
-},
 "gh8434672": {
 "dept": "Business Recruiting",
 "first_seen": "2026-12-17",
@@ -3970,6 +3800,16 @@
 "themes": [],
 "title": "Senior Partner Manager - Channels (Global/India GSI)",
 "url": "https://careers.datadoghq.com/detail/8435670/?gh_jid=8435670"
+},
+"gh8437261": {
+"dept": "Channels & Alliances",
+"first_seen": "2026-12-21",
+"loc": "Amsterdam, The Netherlands; Germany, Remote; Poland, Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Partner Manager - Channels (Central EMEA)",
+"url": "https://careers.datadoghq.com/detail/8437261/?gh_jid=8437261"
 },
 "gh8437666": {
 "dept": "Product Management",
@@ -4051,6 +3891,18 @@
 "title": "Strategic Account Executive",
 "url": "https://careers.datadoghq.com/detail/8440132/?gh_jid=8440132"
 },
+"gh8440177": {
+"dept": "Channels & Alliances",
+"first_seen": "2026-12-21",
+"loc": "Tokyo, Japan",
+"pay": null,
+"terms": [
+"Inclusive"
+],
+"themes": [],
+"title": "Senior Partner Manager - Channels",
+"url": "https://careers.datadoghq.com/detail/8440177/?gh_jid=8440177"
+},
 "gh8440361": {
 "dept": "Sales Development",
 "first_seen": "2026-12-17",
@@ -4100,6 +3952,16 @@
 ],
 "title": "Partner Solutions Architect (ASEAN - Mandarin-speaking)",
 "url": "https://careers.datadoghq.com/detail/8442250/?gh_jid=8442250"
+},
+"gh8442251": {
+"dept": "Channels & Alliances",
+"first_seen": "2026-12-21",
+"loc": "Tokyo, Japan",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Partner Manager - Channels (Security)",
+"url": "https://careers.datadoghq.com/detail/8442251/?gh_jid=8442251"
 },
 "gh8442831": {
 "dept": "Product Management",
@@ -4367,6 +4229,18 @@
 "title": "Senior Manager, Systems & Technology - Global Safety & Security",
 "url": "https://careers.datadoghq.com/detail/8473449/?gh_jid=8473449"
 },
+"gh8473467": {
+"dept": "Field Marketing",
+"first_seen": "2026-12-21",
+"loc": "San Francisco, California, USA",
+"pay": 114500.0,
+"terms": [
+"Friendly"
+],
+"themes": [],
+"title": "Field Marketing Manager (TOLA)",
+"url": "https://careers.datadoghq.com/detail/8473467/?gh_jid=8473467"
+},
 "gh8473493": {
 "dept": "Field Marketing",
 "first_seen": "2026-12-17",
@@ -4389,16 +4263,6 @@
 "themes": [],
 "title": "Technical Account Manager III",
 "url": "https://careers.datadoghq.com/detail/8473578/?gh_jid=8473578"
-},
-"gh8474295": {
-"dept": "Commercial Sales",
-"first_seen": "2026-12-17",
-"loc": "Denver, Colorado, USA; Sao Paulo, Brazil",
-"pay": 135500.0,
-"terms": [],
-"themes": [],
-"title": "Director, Commercial Sales - LATAM (Portuguese-Speaking)",
-"url": "https://careers.datadoghq.com/detail/8474295/?gh_jid=8474295"
 },
 "gh8474694": {
 "dept": "Channels & Alliances",
@@ -4474,6 +4338,16 @@
 "title": "Field Marketing Manager (EMEA South)",
 "url": "https://careers.datadoghq.com/detail/8487425/?gh_jid=8487425"
 },
+"gh8487508": {
+"dept": "Commercial Sales",
+"first_seen": "2026-12-21",
+"loc": "Boston, Massachusetts, USA",
+"pay": 107500.0,
+"terms": [],
+"themes": [],
+"title": "Manager, Commercial Sales",
+"url": "https://careers.datadoghq.com/detail/8487508/?gh_jid=8487508"
+},
 "gh8487835": {
 "dept": "Enterprise Sales Engineering",
 "first_seen": "2026-12-17",
@@ -4483,5 +4357,79 @@
 "themes": [],
 "title": "Senior Sales Engineer - Majors (Germany)",
 "url": "https://careers.datadoghq.com/detail/8487835/?gh_jid=8487835"
+},
+"gh8491010": {
+"dept": "Commercial Customer Success",
+"first_seen": "2026-12-21",
+"loc": "Sydney, Australia",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Customer Success Associate",
+"url": "https://careers.datadoghq.com/detail/8491010/?gh_jid=8491010"
+},
+"gh8494463": {
+"dept": "Legal Operations",
+"first_seen": "2026-12-21",
+"loc": "New York, New York, USA",
+"pay": 81500.0,
+"terms": [],
+"themes": [],
+"title": "Legal Operations Analyst",
+"url": "https://careers.datadoghq.com/detail/8494463/?gh_jid=8494463"
+},
+"gh8497765": {
+"dept": "Leadership",
+"first_seen": "2026-12-21",
+"loc": "Madrid, Spain; Paris, France",
+"pay": null,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Manager I, Engineering - Error Tracking",
+"url": "https://careers.datadoghq.com/detail/8497765/?gh_jid=8497765"
+},
+"gh8500618": {
+"dept": "Dev Eng",
+"first_seen": "2026-12-21",
+"loc": "Paris, France",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Manager I, Engineering \u2013 Runtime Security Sensor",
+"url": "https://careers.datadoghq.com/detail/8500618/?gh_jid=8500618"
+},
+"gh8501791": {
+"dept": "Dev Eng",
+"first_seen": "2026-12-21",
+"loc": "New York, New York, USA",
+"pay": 283500.0,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Staff Software Engineer - Infrastructure Experiences",
+"url": "https://careers.datadoghq.com/detail/8501791/?gh_jid=8501791"
+},
+"gh8505699": {
+"dept": "Channels & Alliances",
+"first_seen": "2026-12-21",
+"loc": "Tokyo, Japan",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Partner Manager - Channels",
+"url": "https://careers.datadoghq.com/detail/8505699/?gh_jid=8505699"
+},
+"gh8505709": {
+"dept": "Channels & Alliances",
+"first_seen": "2026-12-21",
+"loc": "Tokyo, Japan",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Partner Manager - Channels (Security)",
+"url": "https://careers.datadoghq.com/detail/8505709/?gh_jid=8505709"
 }
 }

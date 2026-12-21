@@ -149,16 +149,6 @@
 "title": "Product Marketing Lead",
 "url": "https://about.nextdoor.com/careers-list/?gh_jid=8302288"
 },
-"gh8350937": {
-"dept": "Engineering",
-"first_seen": "2026-12-17",
-"loc": "US Remote",
-"pay": 327500.0,
-"terms": [],
-"themes": [],
-"title": "Senior Staff Software Engineer - Monetization",
-"url": "https://about.nextdoor.com/careers-list/?gh_jid=8350937"
-},
 "gh8356430": {
 "dept": "Information Technology",
 "first_seen": "2026-12-17",
@@ -288,5 +278,29 @@
 ],
 "title": "Contracts Manager",
 "url": "https://about.nextdoor.com/careers-list/?gh_jid=8407672"
+},
+"gh8497144": {
+"dept": "Engineering",
+"first_seen": "2026-12-21",
+"loc": "San Francisco, CA",
+"pay": 450000.0,
+"terms": [
+"AdOps"
+],
+"themes": [],
+"title": "Vice President, Software Engineering - Monetization",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8497144"
+},
+"gh8497161": {
+"dept": "Engineering",
+"first_seen": "2026-12-21",
+"loc": "US Remote",
+"pay": 450000.0,
+"terms": [
+"AdOps"
+],
+"themes": [],
+"title": "Vice President, Software Engineering - Monetization",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8497161"
 }
 }

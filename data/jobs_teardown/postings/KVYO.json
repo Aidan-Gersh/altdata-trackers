@@ -790,19 +790,6 @@
 "title": "Large Enterprise, Account Executive",
 "url": "https://www.klaviyo.com/careers/jobs/8019632003?gh_jid=8019632003"
 },
-"gh8033173003": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "Dublin, IE",
-"pay": null,
-"terms": [
-"MarTech",
-"Minimum 1"
-],
-"themes": [],
-"title": "Account Executive Commercial, Italian Speaker",
-"url": "https://www.klaviyo.com/careers/jobs/8033173003?gh_jid=8033173003"
-},
 "gh8034555003": {
 "dept": "Sales",
 "first_seen": "2026-12-17",
@@ -869,6 +856,18 @@
 ],
 "title": "Senior Machine Learning Platform Engineer",
 "url": "https://www.klaviyo.com/careers/jobs/8035953003?gh_jid=8035953003"
+},
+"gh8036117003": {
+"dept": "Sales",
+"first_seen": "2026-12-21",
+"loc": "London, UK",
+"pay": null,
+"terms": [
+"MarTech"
+],
+"themes": [],
+"title": "Large Enterprise Account Executive",
+"url": "https://www.klaviyo.com/careers/jobs/8036117003?gh_jid=8036117003"
 },
 "gh8037132003": {
 "dept": "Finance & Accounting",
@@ -949,31 +948,6 @@
 "themes": [],
 "title": "Senior Product Marketing Manager, Personalization",
 "url": "https://www.klaviyo.com/careers/jobs/8038891003?gh_jid=8038891003"
-},
-"gh8040122003": {
-"dept": "Customer Success",
-"first_seen": "2026-12-17",
-"loc": "London, UK",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Customer Success Manager - Mid/ Large Enterprise",
-"url": "https://www.klaviyo.com/careers/jobs/8040122003?gh_jid=8040122003"
-},
-"gh8040490003": {
-"dept": "IT & Security",
-"first_seen": "2026-12-17",
-"loc": "Boston, MA",
-"pay": 165000.0,
-"terms": [
-"Manager",
-"SearchBar"
-],
-"themes": [
-"ai"
-],
-"title": "Lead IT Program Manager",
-"url": "https://www.klaviyo.com/careers/jobs/8040490003?gh_jid=8040490003"
 },
 "gh8041054003": {
 "dept": "Engineering",
@@ -1149,16 +1123,6 @@
 "title": "Account Executive, Mid Enteprise - Central Europe",
 "url": "https://www.klaviyo.com/careers/jobs/8203993003?gh_jid=8203993003"
 },
-"gh8206971003": {
-"dept": "Customer Success",
-"first_seen": "2026-12-17",
-"loc": "Dublin, IE",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Customer Success Manager, At Scale (Italian speaking)",
-"url": "https://www.klaviyo.com/careers/jobs/8206971003?gh_jid=8206971003"
-},
 "gh8208755003": {
 "dept": "Sales",
 "first_seen": "2026-12-17",
@@ -1214,16 +1178,6 @@
 "title": "Lead Analyst - Generalist",
 "url": "https://www.klaviyo.com/careers/jobs/8214069003?gh_jid=8214069003"
 },
-"gh8214296003": {
-"dept": "Customer Success",
-"first_seen": "2026-12-17",
-"loc": "Dublin, IE",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Customer Success Manager, At Scale (German speaking)",
-"url": "https://www.klaviyo.com/careers/jobs/8214296003?gh_jid=8214296003"
-},
 "gh8215589003": {
 "dept": "Engineering",
 "first_seen": "2026-12-17",
@@ -1272,32 +1226,6 @@
 "themes": [],
 "title": "Commercial Account Executive, France",
 "url": "https://www.klaviyo.com/careers/jobs/8215613003?gh_jid=8215613003"
-},
-"gh8215617003": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "Dublin, IE",
-"pay": null,
-"terms": [
-"MarTech",
-"Minimum 2"
-],
-"themes": [],
-"title": "Customer Growth Account Executive - Eastern Europe",
-"url": "https://www.klaviyo.com/careers/jobs/8215617003?gh_jid=8215617003"
-},
-"gh8215618003": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "Dublin, IE",
-"pay": null,
-"terms": [
-"MarTech",
-"Minimum 2"
-],
-"themes": [],
-"title": "Customer Growth Account Executive - France",
-"url": "https://www.klaviyo.com/careers/jobs/8215618003?gh_jid=8215618003"
 },
 "gh8215622003": {
 "dept": "Sales",
@@ -1351,26 +1279,6 @@
 "title": "Manager, Secure Architecture and Development Operations",
 "url": "https://www.klaviyo.com/careers/jobs/8219275003?gh_jid=8219275003"
 },
-"gh8221097003": {
-"dept": "Customer Success",
-"first_seen": "2026-12-17",
-"loc": "London, UK",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Senior Customer Success Manager, Mid-Enterprise",
-"url": "https://www.klaviyo.com/careers/jobs/8221097003?gh_jid=8221097003"
-},
-"gh8221275003": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "Boston, MA",
-"pay": 79000.0,
-"terms": [],
-"themes": [],
-"title": "Sales Open House! Customer Growth Account Executives - 12/17",
-"url": "https://www.klaviyo.com/careers/jobs/8221275003?gh_jid=8221275003"
-},
 "gh8221807003": {
 "dept": "Sales",
 "first_seen": "2026-12-17",
@@ -1382,6 +1290,18 @@
 "themes": [],
 "title": "Customer Growth Account Executive, Commercial",
 "url": "https://www.klaviyo.com/careers/jobs/8221807003?gh_jid=8221807003"
+},
+"gh8222251003": {
+"dept": "Marketing",
+"first_seen": "2026-12-21",
+"loc": "Singapore",
+"pay": null,
+"terms": [
+"WeChat"
+],
+"themes": [],
+"title": "Head of Marketing, Asia",
+"url": "https://www.klaviyo.com/careers/jobs/8222251003?gh_jid=8222251003"
 },
 "gh8222267003": {
 "dept": "Engineering",
@@ -1444,6 +1364,28 @@
 "themes": [],
 "title": "Deal Desk Specialist",
 "url": "https://www.klaviyo.com/careers/jobs/8227762003?gh_jid=8227762003"
+},
+"gh8229492003": {
+"dept": "Customer Success",
+"first_seen": "2026-12-21",
+"loc": "Boston, MA",
+"pay": 90000.0,
+"terms": [],
+"themes": [],
+"title": "Customer Success Manager, At Scale",
+"url": "https://www.klaviyo.com/careers/jobs/8229492003?gh_jid=8229492003"
+},
+"gh8229785003": {
+"dept": "Sales",
+"first_seen": "2026-12-21",
+"loc": "Boston, MA; Denver, CO",
+"pay": 135000.0,
+"terms": [
+"MarTech"
+],
+"themes": [],
+"title": "Commercial AE Sales Manager",
+"url": "https://www.klaviyo.com/careers/jobs/8229785003?gh_jid=8229785003"
 },
 "gh8229963003": {
 "dept": "Customer Success",
@@ -1568,5 +1510,27 @@
 "themes": [],
 "title": "Deliverability Strategist",
 "url": "https://www.klaviyo.com/careers/jobs/8237086003?gh_jid=8237086003"
+},
+"gh8237785003": {
+"dept": "Sales",
+"first_seen": "2026-12-21",
+"loc": "Madrid, ES",
+"pay": null,
+"terms": [
+"MarTech"
+],
+"themes": [],
+"title": "PIPELINE - Mid-Enterprise Account Executive",
+"url": "https://www.klaviyo.com/careers/jobs/8237785003?gh_jid=8237785003"
+},
+"gh8239031003": {
+"dept": "Engineering",
+"first_seen": "2026-12-21",
+"loc": "Boston, MA",
+"pay": 305000.0,
+"terms": [],
+"themes": [],
+"title": "Director of Engineering, Mobile Channels",
+"url": "https://www.klaviyo.com/careers/jobs/8239031003?gh_jid=8239031003"
 }
 }

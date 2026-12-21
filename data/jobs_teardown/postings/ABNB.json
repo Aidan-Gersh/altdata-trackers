@@ -85,18 +85,6 @@
 "title": "Engineering Manager, Guest & Host",
 "url": "https://careers.airbnb.com/positions/7532824?gh_jid=7532824"
 },
-"gh7587869": {
-"dept": "Geos",
-"first_seen": "2026-12-17",
-"loc": "Sydney, Australia",
-"pay": null,
-"terms": [],
-"themes": [
-"expansion"
-],
-"title": "Senior Market Manager, Hotels",
-"url": "https://careers.airbnb.com/positions/7587869?gh_jid=7587869"
-},
 "gh7592146": {
 "dept": "Engineering",
 "first_seen": "2026-12-17",
@@ -354,7 +342,7 @@
 "themes": [
 "expansion"
 ],
-"title": "Senior Business Operations and Growth Lead",
+"title": "Senior Business Operations and Growth Lead, Northern Europe",
 "url": "https://careers.airbnb.com/positions/8207342?gh_jid=8207342"
 },
 "gh8211765": {
@@ -452,7 +440,7 @@
 "themes": [
 "ai"
 ],
-"title": "Engineering Manager, Guest & Host ",
+"title": "Engineering Manager, Guest & Host - Insights Platform",
 "url": "https://careers.airbnb.com/positions/8238604?gh_jid=8238604"
 },
 "gh8242248": {
@@ -477,18 +465,6 @@
 "title": "Staff Software Engineer, Cloud Infrastructure ",
 "url": "https://careers.airbnb.com/positions/8257909?gh_jid=8257909"
 },
-"gh8259224": {
-"dept": "Trust Ops",
-"first_seen": "2026-12-17",
-"loc": "San Francisco, CA",
-"pay": 175500.0,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Quality Assurance & Standards Manager",
-"url": "https://careers.airbnb.com/positions/8259224?gh_jid=8259224"
-},
 "gh8259504": {
 "dept": "Engineering",
 "first_seen": "2026-12-17",
@@ -512,18 +488,6 @@
 "themes": [],
 "title": "Senior Manager, Technical Brand & Content",
 "url": "https://careers.airbnb.com/positions/8259671?gh_jid=8259671"
-},
-"gh8260010": {
-"dept": "Business Operations",
-"first_seen": "2026-12-17",
-"loc": "South Carolina, United States",
-"pay": 116500.0,
-"terms": [
-"HotelTonight"
-],
-"themes": [],
-"title": "Market Manager",
-"url": "https://careers.airbnb.com/positions/8260010?gh_jid=8260010"
 },
 "gh8260061": {
 "dept": "Business Operations",
@@ -599,8 +563,18 @@
 "title": "Software Engineer, Tech Foundations",
 "url": "https://careers.airbnb.com/positions/8263303?gh_jid=8263303"
 },
+"gh8271903": {
+"dept": "Geos",
+"first_seen": "2026-12-21",
+"loc": "London, United Kingdom",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Market Manager, UK ",
+"url": "https://careers.airbnb.com/positions/8271903?gh_jid=8271903"
+},
 "gh8272909": {
-"dept": "Business Operations",
+"dept": "Sales & Partnerships",
 "first_seen": "2026-12-17",
 "loc": "Paris, France",
 "pay": null,
@@ -620,7 +594,7 @@
 "url": "https://careers.airbnb.com/positions/8272923?gh_jid=8272923"
 },
 "gh8272929": {
-"dept": "Business Operations",
+"dept": "Sales & Partnerships",
 "first_seen": "2026-12-17",
 "loc": "Milan, Italy",
 "pay": null,
@@ -677,7 +651,7 @@
 "gh8301515": {
 "dept": "Data Science",
 "first_seen": "2026-12-17",
-"loc": "Remote - USA",
+"loc": "San Francisco, California",
 "pay": 195000.0,
 "terms": [
 "AirPanda"
@@ -760,32 +734,6 @@
 "title": "Senior Counsel, Product Privacy",
 "url": "https://careers.airbnb.com/positions/8311558?gh_jid=8311558"
 },
-"gh8312713": {
-"dept": "ITX",
-"first_seen": "2026-12-17",
-"loc": "Remote - Bangalore, India",
-"pay": null,
-"terms": [
-"AtlassianCloud"
-],
-"themes": [
-"ai"
-],
-"title": "Systems Engineer, Tech Foundations (Jira cloud)",
-"url": "https://careers.airbnb.com/positions/8312713?gh_jid=8312713"
-},
-"gh8316130": {
-"dept": "Engineering",
-"first_seen": "2026-12-17",
-"loc": "United States",
-"pay": 238500.0,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Manager, Engineering, Dev AI",
-"url": "https://careers.airbnb.com/positions/8316130?gh_jid=8316130"
-},
 "gh8316843": {
 "dept": "Business Operations",
 "first_seen": "2026-12-17",
@@ -834,18 +782,8 @@
 "title": "Senior Enablement Manager - API",
 "url": "https://careers.airbnb.com/positions/8325761?gh_jid=8325761"
 },
-"gh8327049": {
-"dept": "Trust Ops",
-"first_seen": "2026-12-17",
-"loc": "Bangalore, India",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Supervisor - Trust and Safety Operations",
-"url": "https://careers.airbnb.com/positions/8327049?gh_jid=8327049"
-},
 "gh8327789": {
-"dept": "Business Operations",
+"dept": "Human",
 "first_seen": "2026-12-17",
 "loc": "Gurugram, India",
 "pay": null,
@@ -853,18 +791,6 @@
 "themes": [],
 "title": "Emergency Response Manager, APAC",
 "url": "https://careers.airbnb.com/positions/8327789?gh_jid=8327789"
-},
-"gh8329612": {
-"dept": "Finance",
-"first_seen": "2026-12-17",
-"loc": "United States",
-"pay": 187000.0,
-"terms": [
-"Economics"
-],
-"themes": [],
-"title": "Principal, Strategic Finance & Analytics",
-"url": "https://careers.airbnb.com/positions/8329612?gh_jid=8329612"
 },
 "gh8330153": {
 "dept": "Engineering",
@@ -887,18 +813,6 @@
 ],
 "title": "Senior Software Engineer, Experimentation Platform",
 "url": "https://careers.airbnb.com/positions/8334880?gh_jid=8334880"
-},
-"gh8335541": {
-"dept": "Engineering",
-"first_seen": "2026-12-17",
-"loc": "Remote - United States ",
-"pay": 279000.0,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Senior Engineering Manager - Partner Ecosystem",
-"url": "https://careers.airbnb.com/positions/8335541?gh_jid=8335541"
 },
 "gh8336590": {
 "dept": "Public Policy & Communications",
@@ -965,16 +879,6 @@
 "title": "AirCover Specialist, Claims Experience",
 "url": "https://careers.airbnb.com/positions/8345532?gh_jid=8345532"
 },
-"gh8346184": {
-"dept": "Public Policy & Communications",
-"first_seen": "2026-12-17",
-"loc": "United States",
-"pay": 187500.0,
-"terms": [],
-"themes": [],
-"title": "Senior Manager, Public Policy, Pacific Northwest",
-"url": "https://careers.airbnb.com/positions/8346184?gh_jid=8346184"
-},
 "gh8349065": {
 "dept": "Geos",
 "first_seen": "2026-12-17",
@@ -1028,18 +932,6 @@
 "themes": [],
 "title": "Senior Market Manager, Luxe",
 "url": "https://careers.airbnb.com/positions/8351488?gh_jid=8351488"
-},
-"gh8351513": {
-"dept": "Sales & Partnerships",
-"first_seen": "2026-12-17",
-"loc": "Singapore",
-"pay": null,
-"terms": [],
-"themes": [
-"expansion"
-],
-"title": "Market Manager, Hotels",
-"url": "https://careers.airbnb.com/positions/8351513?gh_jid=8351513"
 },
 "gh8357059": {
 "dept": "Business Operations",
@@ -1157,18 +1049,6 @@
 "title": "Sales Development Intern, Services, France",
 "url": "https://careers.airbnb.com/positions/8372325?gh_jid=8372325"
 },
-"gh8374427": {
-"dept": "Engineering",
-"first_seen": "2026-12-17",
-"loc": "USA",
-"pay": 279000.0,
-"terms": [
-"Tier 0"
-],
-"themes": [],
-"title": "Senior Engineering Manager, Storage",
-"url": "https://careers.airbnb.com/positions/8374427?gh_jid=8374427"
-},
 "gh8374537": {
 "dept": "Engineering",
 "first_seen": "2026-12-17",
@@ -1255,7 +1135,7 @@
 "url": "https://careers.airbnb.com/positions/8381734?gh_jid=8381734"
 },
 "gh8381807": {
-"dept": "Geos",
+"dept": "Business Operations",
 "first_seen": "2026-12-17",
 "loc": "United States",
 "pay": 185500.0,
@@ -1540,6 +1420,18 @@
 "title": "Policy Lead, California",
 "url": "https://careers.airbnb.com/positions/8412322?gh_jid=8412322"
 },
+"gh8412834": {
+"dept": "Business Operations",
+"first_seen": "2026-12-21",
+"loc": "San Francisco, United States",
+"pay": 143500.0,
+"terms": [
+"Operations"
+],
+"themes": [],
+"title": "Senior Program Operations Manager",
+"url": "https://careers.airbnb.com/positions/8412834?gh_jid=8412834"
+},
 "gh8417974": {
 "dept": "CS",
 "first_seen": "2026-12-17",
@@ -1559,16 +1451,6 @@
 "themes": [],
 "title": "Sp\u00e9cialiste au Support Premium (Italien)",
 "url": "https://careers.airbnb.com/positions/8417975?gh_jid=8417975"
-},
-"gh8418573": {
-"dept": "Business Operations",
-"first_seen": "2026-12-17",
-"loc": "Gurgaon, India",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Manager - Supply Operations, Gurugram",
-"url": "https://careers.airbnb.com/positions/8418573?gh_jid=8418573"
 },
 "gh8431335": {
 "dept": "Business Operations",
@@ -1847,6 +1729,18 @@
 "title": "Marketing Lead, APAC ( Strategy & Operations)",
 "url": "https://careers.airbnb.com/positions/8476108?gh_jid=8476108"
 },
+"gh8477985": {
+"dept": "Finance",
+"first_seen": "2026-12-21",
+"loc": "S\u00e3o Paulo, Brazil",
+"pay": null,
+"terms": [
+"Big 4"
+],
+"themes": [],
+"title": "Principal, LATAM Tax",
+"url": "https://careers.airbnb.com/positions/8477985?gh_jid=8477985"
+},
 "gh8485054": {
 "dept": "Geos",
 "first_seen": "2026-12-17",
@@ -1930,12 +1824,24 @@
 "gh8485894": {
 "dept": "Geos",
 "first_seen": "2026-12-17",
-"loc": "Tennessee, United States",
+"loc": "Tennessee, United States or North Carolina, United States",
 "pay": 117000.0,
 "terms": [],
 "themes": [],
 "title": "Market Manager",
 "url": "https://careers.airbnb.com/positions/8485894?gh_jid=8485894"
+},
+"gh8485956": {
+"dept": "Business Operations",
+"first_seen": "2026-12-21",
+"loc": "San Francisco, United States",
+"pay": 185500.0,
+"terms": [
+"Management"
+],
+"themes": [],
+"title": "Programs and Business Operations Lead, Partnerships",
+"url": "https://careers.airbnb.com/positions/8485956?gh_jid=8485956"
 },
 "gh8486645": {
 "dept": "Public Policy & Communications",
@@ -1949,25 +1855,77 @@
 "title": "Senior Lead Program Manager, In House",
 "url": "https://careers.airbnb.com/positions/8486645?gh_jid=8486645"
 },
-"gh8491842": {
-"dept": "CS",
-"first_seen": "2026-12-17",
-"loc": "Gurugram, India",
+"gh8490917": {
+"dept": "PMO",
+"first_seen": "2026-12-21",
+"loc": "Singapore",
+"pay": null,
+"terms": [
+"Management",
+"Manager"
+],
+"themes": [
+"launch",
+"expansion"
+],
+"title": "Lead Program Manager, Marketing, APAC",
+"url": "https://careers.airbnb.com/positions/8490917?gh_jid=8490917"
+},
+"gh8493919": {
+"dept": "Geos",
+"first_seen": "2026-12-21",
+"loc": "Paris, France ",
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "Support Specialist, Safety",
-"url": "https://careers.airbnb.com/positions/8491842?gh_jid=8491842"
+"title": "CRM & Engagement Manager (12 Month Fixed-Term Contract)",
+"url": "https://careers.airbnb.com/positions/8493919?gh_jid=8493919"
 },
-"gh8495251": {
-"dept": "ITX",
-"first_seen": "2026-12-17",
-"loc": "San Francisco, CA",
-"pay": 115500.0,
+"gh8495284": {
+"dept": "Business Operations",
+"first_seen": "2026-12-21",
+"loc": "San Francisco, United States ",
+"pay": 107500.0,
+"terms": [
+"AirCover"
+],
+"themes": [],
+"title": "Complex Claims Manager",
+"url": "https://careers.airbnb.com/positions/8495284?gh_jid=8495284"
+},
+"gh8495429": {
+"dept": "Business Operations",
+"first_seen": "2026-12-21",
+"loc": "Montr\u00e9al, Quebec, Canada, Toronto, ON, Canada",
+"pay": 90500.0,
+"terms": [
+"AirCover"
+],
+"themes": [],
+"title": "Complex Claims Manager",
+"url": "https://careers.airbnb.com/positions/8495429?gh_jid=8495429"
+},
+"gh8495472": {
+"dept": "Business Operations",
+"first_seen": "2026-12-21",
+"loc": "Montr\u00e9al, Quebec, Canada, Toronto, ON, Canada",
+"pay": 90500.0,
+"terms": [
+"AirCover"
+],
+"themes": [],
+"title": "Gestionnaire des r\u00e9clamations complexes",
+"url": "https://careers.airbnb.com/positions/8495472?gh_jid=8495472"
+},
+"gh8495898": {
+"dept": "Geos",
+"first_seen": "2026-12-21",
+"loc": "Milan, Italy",
+"pay": null,
 "terms": [],
 "themes": [],
-"title": "Senior Integration Engineer",
-"url": "https://careers.airbnb.com/positions/8495251?gh_jid=8495251"
+"title": "Market Associate (12 Month Fixed-Term Contract)",
+"url": "https://careers.airbnb.com/positions/8495898?gh_jid=8495898"
 },
 "gh8496231": {
 "dept": "Geos",
@@ -1979,20 +1937,189 @@
 "title": "Market Associate",
 "url": "https://careers.airbnb.com/positions/8496231?gh_jid=8496231"
 },
-"gh8496968": {
-"dept": "Engineering",
-"first_seen": "2026-12-17",
-"loc": "San Francisco, CA",
-"pay": 213000.0,
-"terms": [
-"AirDev",
-"DevAI"
-],
+"gh8496460": {
+"dept": "Geos",
+"first_seen": "2026-12-21",
+"loc": "Sydney, Australia",
+"pay": null,
+"terms": [],
 "themes": [
-"restructuring",
-"ai"
+"expansion"
 ],
-"title": "Senior Software Engineer, Dev Tools",
-"url": "https://careers.airbnb.com/positions/8496968?gh_jid=8496968"
+"title": "Account Executive, Hotels",
+"url": "https://careers.airbnb.com/positions/8496460?gh_jid=8496460"
+},
+"gh8497092": {
+"dept": "Business Operations",
+"first_seen": "2026-12-21",
+"loc": "San Francisco, United States",
+"pay": 193000.0,
+"terms": [
+"BizTech",
+"RevOps"
+],
+"themes": [],
+"title": "Senior Platform Manager, Luxe Supply",
+"url": "https://careers.airbnb.com/positions/8497092?gh_jid=8497092"
+},
+"gh8497123": {
+"dept": "Business Operations",
+"first_seen": "2026-12-21",
+"loc": "San Francisco, United States",
+"pay": 193000.0,
+"terms": [
+"RevOps"
+],
+"themes": [],
+"title": "Senior Platform Manager, API Supply",
+"url": "https://careers.airbnb.com/positions/8497123?gh_jid=8497123"
+},
+"gh8498206": {
+"dept": "Geos",
+"first_seen": "2026-12-21",
+"loc": "Paris, France ",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Market Manager (12 Month Fixed-Term Contract)",
+"url": "https://careers.airbnb.com/positions/8498206?gh_jid=8498206"
+},
+"gh8498326": {
+"dept": "Business Operations",
+"first_seen": "2026-12-21",
+"loc": "Tokyo, Japan",
+"pay": null,
+"terms": [],
+"themes": [
+"expansion"
+],
+"title": "Business Operations and Growth Lead",
+"url": "https://careers.airbnb.com/positions/8498326?gh_jid=8498326"
+},
+"gh8499981": {
+"dept": "Product Managers",
+"first_seen": "2026-12-21",
+"loc": "San Francisco, United States",
+"pay": 257000.0,
+"terms": [],
+"themes": [],
+"title": "Lead Platform Manager, Airbnb.org",
+"url": "https://careers.airbnb.com/positions/8499981?gh_jid=8499981"
+},
+"gh8501288": {
+"dept": "Geos",
+"first_seen": "2026-12-21",
+"loc": "Milan, Italy",
+"pay": null,
+"terms": [
+"HotelTonight",
+"Tier 3"
+],
+"themes": [],
+"title": "Market Coordinator (12 Month Fixed-Term Contract)",
+"url": "https://careers.airbnb.com/positions/8501288?gh_jid=8501288"
+},
+"gh8501301": {
+"dept": "Geos",
+"first_seen": "2026-12-21",
+"loc": "Paris, France",
+"pay": null,
+"terms": [
+"HotelTonight",
+"Tier 3"
+],
+"themes": [],
+"title": "Market Coordinator (12 Month Fixed-Term Contract)",
+"url": "https://careers.airbnb.com/positions/8501301?gh_jid=8501301"
+},
+"gh8501392": {
+"dept": "Geos",
+"first_seen": "2026-12-21",
+"loc": "Milan, Italy",
+"pay": null,
+"terms": [],
+"themes": [
+"expansion"
+],
+"title": "Account Executive (12 Month Fixed-Term Contract)",
+"url": "https://careers.airbnb.com/positions/8501392?gh_jid=8501392"
+},
+"gh8501719": {
+"dept": "Geos",
+"first_seen": "2026-12-21",
+"loc": "Paris, France",
+"pay": null,
+"terms": [],
+"themes": [
+"expansion"
+],
+"title": "Account Executive (12 Month Fixed-Term Contract)",
+"url": "https://careers.airbnb.com/positions/8501719?gh_jid=8501719"
+},
+"gh8501812": {
+"dept": "Geos",
+"first_seen": "2026-12-21",
+"loc": "Paris, France",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Market Associate (12 Month Fixed-Term Contract)",
+"url": "https://careers.airbnb.com/positions/8501812?gh_jid=8501812"
+},
+"gh8501993": {
+"dept": "Geos",
+"first_seen": "2026-12-21",
+"loc": "Sao Paulo, Brazil",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Market Manager",
+"url": "https://careers.airbnb.com/positions/8501993?gh_jid=8501993"
+},
+"gh8502033": {
+"dept": "Geos",
+"first_seen": "2026-12-21",
+"loc": "Mexico City, Mexico",
+"pay": 67500.0,
+"terms": [
+"HotelTonight"
+],
+"themes": [],
+"title": "Market Manager, Hotels",
+"url": "https://careers.airbnb.com/positions/8502033?gh_jid=8502033"
+},
+"gh8502065": {
+"dept": "Geos",
+"first_seen": "2026-12-21",
+"loc": "Mexico",
+"pay": 67500.0,
+"terms": [],
+"themes": [],
+"title": "Market Manager",
+"url": "https://careers.airbnb.com/positions/8502065?gh_jid=8502065"
+},
+"gh8504743": {
+"dept": "Geos",
+"first_seen": "2026-12-21",
+"loc": "London, United Kingdom",
+"pay": null,
+"terms": [],
+"themes": [
+"expansion"
+],
+"title": "Hotels Country Lead",
+"url": "https://careers.airbnb.com/positions/8504743?gh_jid=8504743"
+},
+"gh8505589": {
+"dept": "Strategy & Planning",
+"first_seen": "2026-12-21",
+"loc": "Tokyo, Japan",
+"pay": null,
+"terms": [],
+"themes": [
+"expansion"
+],
+"title": "Senior Reputation Manager, Japan",
+"url": "https://careers.airbnb.com/positions/8505589?gh_jid=8505589"
 }
 }

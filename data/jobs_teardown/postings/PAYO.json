@@ -40,6 +40,16 @@
 "title": "Senior Platform Engineer, Observability\u00a0",
 "url": "https://www.payoneer.com/careers/position/7256653/?gh_jid=7256653"
 },
+"gh7410570": {
+"dept": "Financial Crime & Fraud Prevention",
+"first_seen": "2026-12-21",
+"loc": "Bangalore, India",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Fraud Monitoring Analyst",
+"url": "https://www.payoneer.com/careers/position/7410570/?gh_jid=7410570"
+},
 "gh7431085": {
 "dept": "Business Applications",
 "first_seen": "2026-12-17",
@@ -110,26 +120,6 @@
 "themes": [],
 "title": "Global Payments Process Manager ",
 "url": "https://www.payoneer.com/careers/position/7868574/?gh_jid=7868574"
-},
-"gh7935957": {
-"dept": "Customer Growth",
-"first_seen": "2026-12-17",
-"loc": "Bangalore, India",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Customer Lifecycle Program Manager",
-"url": "https://www.payoneer.com/careers/position/7935957/?gh_jid=7935957"
-},
-"gh7988148": {
-"dept": "Data & Analytics",
-"first_seen": "2026-12-17",
-"loc": "Gurugram, India",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Product Analyst",
-"url": "https://www.payoneer.com/careers/position/7988148/?gh_jid=7988148"
 },
 "gh8012974": {
 "dept": "People",
@@ -259,16 +249,6 @@
 "title": "Strategic Account Director",
 "url": "https://www.payoneer.com/careers/position/8155963/?gh_jid=8155963"
 },
-"gh8165969": {
-"dept": "CN License OPR",
-"first_seen": "2026-12-17",
-"loc": "Guangzhou, China",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "AML Manager",
-"url": "https://www.payoneer.com/careers/position/8165969/?gh_jid=8165969"
-},
 "gh8168991": {
 "dept": "GTM EMEA",
 "first_seen": "2026-12-17",
@@ -280,16 +260,6 @@
 "themes": [],
 "title": "Manager, Sales Development",
 "url": "https://www.payoneer.com/careers/position/8168991/?gh_jid=8168991"
-},
-"gh8172890": {
-"dept": "GTM EMEA",
-"first_seen": "2026-12-17",
-"loc": "London, UK",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Business Development Manager",
-"url": "https://www.payoneer.com/careers/position/8172890/?gh_jid=8172890"
 },
 "gh8185468": {
 "dept": "CN License R&D",
@@ -312,18 +282,6 @@
 "themes": [],
 "title": "Talent Acquisition Partner",
 "url": "https://www.payoneer.com/careers/position/8187959/?gh_jid=8187959"
-},
-"gh8188579": {
-"dept": "Product Compliance",
-"first_seen": "2026-12-17",
-"loc": "Herzliya, Tel Aviv District, Israel",
-"pay": null,
-"terms": [
-"Manager"
-],
-"themes": [],
-"title": "Senior Technical Salesforce Project Manager",
-"url": "https://www.payoneer.com/careers/position/8188579/?gh_jid=8188579"
 },
 "gh8210294": {
 "dept": "Stablecoin",
@@ -381,7 +339,7 @@
 "themes": [
 "ai"
 ],
-"title": "Principal Product Manager - AI Agent Platform",
+"title": "Principal Product Manager, AI Agent Platform",
 "url": "https://www.payoneer.com/careers/position/8211169/?gh_jid=8211169"
 },
 "gh8226549": {
@@ -548,10 +506,10 @@
 "dept": "People",
 "first_seen": "2026-12-17",
 "loc": "New York, US",
-"pay": 222000.0,
+"pay": 185000.0,
 "terms": [],
 "themes": [],
-"title": "Global Director, Total Rewards",
+"title": "Senior Manager, Total Rewards",
 "url": "https://www.payoneer.com/careers/position/8288796/?gh_jid=8288796"
 },
 "gh8300656": {
@@ -607,16 +565,6 @@
 "themes": [],
 "title": "Customer Experience Manager, Contractor Management",
 "url": "https://www.payoneer.com/careers/position/8324391/?gh_jid=8324391"
-},
-"gh8324393": {
-"dept": "GTM China",
-"first_seen": "2026-12-17",
-"loc": "Shenzhen, China",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Sales Intern - Business Development Team",
-"url": "https://www.payoneer.com/careers/position/8324393/?gh_jid=8324393"
 },
 "gh8340733": {
 "dept": "GTM EMEA",
@@ -757,18 +705,6 @@
 "themes": [],
 "title": "Principal Product Strategy & Operations Manager",
 "url": "https://www.payoneer.com/careers/position/8395540/?gh_jid=8395540"
-},
-"gh8395687": {
-"dept": "Customer Growth",
-"first_seen": "2026-12-17",
-"loc": "Gurugram, India",
-"pay": null,
-"terms": [
-"Manager"
-],
-"themes": [],
-"title": "Global Program Manager, Commercial Cross-Sell",
-"url": "https://www.payoneer.com/careers/position/8395687/?gh_jid=8395687"
 },
 "gh8395708": {
 "dept": "Treasury",
@@ -962,6 +898,18 @@
 "title": "Principal Software Engineer",
 "url": "https://www.payoneer.com/careers/position/8438298/?gh_jid=8438298"
 },
+"gh8438300": {
+"dept": "Acquisition",
+"first_seen": "2026-12-21",
+"loc": "Bangalore, India",
+"pay": null,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Senior Manager, Customer Activation & Growth",
+"url": "https://www.payoneer.com/careers/position/8438300/?gh_jid=8438300"
+},
 "gh8441880": {
 "dept": "OPS CJ Customer Care",
 "first_seen": "2026-12-17",
@@ -982,15 +930,15 @@
 "title": "Card Transaction Monitoring Analyst",
 "url": "https://www.payoneer.com/careers/position/8442085/?gh_jid=8442085"
 },
-"gh8442595": {
-"dept": "Compliance Operations",
-"first_seen": "2026-12-17",
-"loc": "Shanghai, China",
+"gh8446659": {
+"dept": "WFM",
+"first_seen": "2026-12-21",
+"loc": "Gurugram, India",
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "Risk Screening Analyst",
-"url": "https://www.payoneer.com/careers/position/8442595/?gh_jid=8442595"
+"title": "Customer Experience Manager",
+"url": "https://www.payoneer.com/careers/position/8446659/?gh_jid=8446659"
 },
 "gh8462564": {
 "dept": "GTM APAC",
@@ -1001,6 +949,16 @@
 "themes": [],
 "title": "Partnership Manager",
 "url": "https://www.payoneer.com/careers/position/8462564/?gh_jid=8462564"
+},
+"gh8467228": {
+"dept": "Finance",
+"first_seen": "2026-12-21",
+"loc": "Herzliya, Tel Aviv District, Israel",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Payroll Coordinator",
+"url": "https://www.payoneer.com/careers/position/8467228/?gh_jid=8467228"
 },
 "gh8472806": {
 "dept": "Core Platforms & Data",
@@ -1054,6 +1012,18 @@
 "title": "Marketing Manager, APAC",
 "url": "https://www.payoneer.com/careers/position/8487371/?gh_jid=8487371"
 },
+"gh8487383": {
+"dept": "Product Compliance",
+"first_seen": "2026-12-21",
+"loc": "Herzliya, Tel Aviv District, Israel",
+"pay": null,
+"terms": [
+"Manager"
+],
+"themes": [],
+"title": "Technical Salesforce Project Manager, Temporary",
+"url": "https://www.payoneer.com/careers/position/8487383/?gh_jid=8487383"
+},
 "gh8487560": {
 "dept": "Compliance Strategy",
 "first_seen": "2026-12-17",
@@ -1068,6 +1038,16 @@
 "title": "Portfolio Risk Lead, North America",
 "url": "https://www.payoneer.com/careers/position/8487560/?gh_jid=8487560"
 },
+"gh8487832": {
+"dept": "Stablecoin",
+"first_seen": "2026-12-21",
+"loc": "Remote, US",
+"pay": 235000.0,
+"terms": [],
+"themes": [],
+"title": "Head of Risk",
+"url": "https://www.payoneer.com/careers/position/8487832/?gh_jid=8487832"
+},
 "gh8487949": {
 "dept": "GTM APAC",
 "first_seen": "2026-12-17",
@@ -1077,5 +1057,105 @@
 "themes": [],
 "title": "Account Engagement Manager, APAC",
 "url": "https://www.payoneer.com/careers/position/8487949/?gh_jid=8487949"
+},
+"gh8488429": {
+"dept": "Stablecoin",
+"first_seen": "2026-12-21",
+"loc": "New York, US",
+"pay": 240000.0,
+"terms": [],
+"themes": [],
+"title": "Senior Software Engineer",
+"url": "https://www.payoneer.com/careers/position/8488429/?gh_jid=8488429"
+},
+"gh8488431": {
+"dept": "Stablecoin",
+"first_seen": "2026-12-21",
+"loc": "New York, US",
+"pay": 240000.0,
+"terms": [],
+"themes": [],
+"title": "Senior Software Engineer, Blockchain (Solana)",
+"url": "https://www.payoneer.com/careers/position/8488431/?gh_jid=8488431"
+},
+"gh8493110": {
+"dept": "CLM",
+"first_seen": "2026-12-21",
+"loc": "Gurugram, India",
+"pay": null,
+"terms": [
+"MongoDB",
+"Over 3",
+"Planning",
+"RabbitMQ"
+],
+"themes": [],
+"title": "R&D Team lead",
+"url": "https://www.payoneer.com/careers/position/8493110/?gh_jid=8493110"
+},
+"gh8494090": {
+"dept": "Product Compliance",
+"first_seen": "2026-12-21",
+"loc": "Herzliya, Tel Aviv District, Israel",
+"pay": null,
+"terms": [
+"DocuSign",
+"FormAssembly",
+"OwnBackup"
+],
+"themes": [
+"ai"
+],
+"title": "Salesforce Team Lead",
+"url": "https://www.payoneer.com/careers/position/8494090/?gh_jid=8494090"
+},
+"gh8497651": {
+"dept": "CLM",
+"first_seen": "2026-12-21",
+"loc": "Herzliya, Tel Aviv District, Israel",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "R&D Group Manager, CLM",
+"url": "https://www.payoneer.com/careers/position/8497651/?gh_jid=8497651"
+},
+"gh8497705": {
+"dept": "Core AI",
+"first_seen": "2026-12-21",
+"loc": "Herzliya, Tel Aviv District, Israel",
+"pay": null,
+"terms": [
+"GraphRAG",
+"MongoDB",
+"OpenSearch",
+"RabbitMQ"
+],
+"themes": [
+"ai"
+],
+"title": "AI Engineer",
+"url": "https://www.payoneer.com/careers/position/8497705/?gh_jid=8497705"
+},
+"gh8505591": {
+"dept": "Business Applications",
+"first_seen": "2026-12-21",
+"loc": "Herzliya, Tel Aviv District, Israel",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "R&D Group Tech Lead",
+"url": "https://www.payoneer.com/careers/position/8505591/?gh_jid=8505591"
+},
+"gh8505651": {
+"dept": "GTM APAC",
+"first_seen": "2026-12-21",
+"loc": "Seoul, South Korea",
+"pay": null,
+"terms": [
+"TikTok"
+],
+"themes": [],
+"title": "Customer Success Manager, APAC",
+"url": "https://www.payoneer.com/careers/position/8505651/?gh_jid=8505651"
 }
 }

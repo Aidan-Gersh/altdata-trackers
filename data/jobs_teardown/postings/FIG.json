@@ -511,16 +511,6 @@
 "title": "Manager, Software Engineering - AI Platform",
 "url": "https://boards.greenhouse.io/figma/jobs/6138981004?gh_jid=6138981004"
 },
-"gh6143018004": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "Berlin, Germany",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Director, Strategic Sales (Berlin, Germany)",
-"url": "https://boards.greenhouse.io/figma/jobs/6143018004?gh_jid=6143018004"
-},
 "gh6143238004": {
 "dept": "Early Career",
 "first_seen": "2026-12-17",
@@ -589,16 +579,6 @@
 "title": "Account Executive, Mid-Market, Mandarin Speaking (Singapore)",
 "url": "https://boards.greenhouse.io/figma/jobs/6161021004?gh_jid=6161021004"
 },
-"gh6163420004": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "London, England",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Director, SMB Sales (London, United Kingdom)",
-"url": "https://boards.greenhouse.io/figma/jobs/6163420004?gh_jid=6163420004"
-},
 "gh6180005004": {
 "dept": "Early Career",
 "first_seen": "2026-12-17",
@@ -648,16 +628,6 @@
 "themes": [],
 "title": "Manager, Technical Support (London, United Kingdom)",
 "url": "https://boards.greenhouse.io/figma/jobs/6189444004?gh_jid=6189444004"
-},
-"gh6191697004": {
-"dept": "Talent",
-"first_seen": "2026-12-17",
-"loc": "San Francisco, CA \u2022 New York, NY \u2022 United States",
-"pay": 207000.0,
-"terms": [],
-"themes": [],
-"title": "Manager, Recruiting - Sales",
-"url": "https://boards.greenhouse.io/figma/jobs/6191697004?gh_jid=6191697004"
 },
 "gh6193468004": {
 "dept": "Marketing",
@@ -793,6 +763,16 @@
 "title": "Manager, Software Engineering - Production Engineering",
 "url": "https://boards.greenhouse.io/figma/jobs/6223657004?gh_jid=6223657004"
 },
+"gh6223879004": {
+"dept": "Customer Operations and Support",
+"first_seen": "2026-12-21",
+"loc": "Bengaluru, India",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Product Support Specialist (Bengaluru, India)",
+"url": "https://boards.greenhouse.io/figma/jobs/6223879004?gh_jid=6223879004"
+},
 "gh6224085004": {
 "dept": "Legal",
 "first_seen": "2026-12-17",
@@ -909,20 +889,6 @@
 "title": "Account Executive, Enterprise (S\u00e3o Paulo, Brazil)",
 "url": "https://boards.greenhouse.io/figma/jobs/6231956004?gh_jid=6231956004"
 },
-"gh6232410004": {
-"dept": "Business Operations",
-"first_seen": "2026-12-17",
-"loc": "San Francisco, CA \u2022 New York, NY \u2022 United States",
-"pay": 204500.0,
-"terms": [
-"CashPro",
-"Manager",
-"TripActions"
-],
-"themes": [],
-"title": "Business Systems Architect",
-"url": "https://boards.greenhouse.io/figma/jobs/6232410004?gh_jid=6232410004"
-},
 "gh6232422004": {
 "dept": "Figma Weave",
 "first_seen": "2026-12-17",
@@ -952,19 +918,6 @@
 "themes": [],
 "title": "Customer Success Manager - Figma Weave  (London, United Kingdom)",
 "url": "https://boards.greenhouse.io/figma/jobs/6232584004?gh_jid=6232584004"
-},
-"gh6233040004": {
-"dept": "Business Operations",
-"first_seen": "2026-12-17",
-"loc": "San Francisco, CA \u2022 New York, NY \u2022 United States",
-"pay": 224500.0,
-"terms": [
-"MuleSoft",
-"SuiteScript"
-],
-"themes": [],
-"title": "Data & Integration Engineer, Business Systems",
-"url": "https://boards.greenhouse.io/figma/jobs/6233040004?gh_jid=6233040004"
 },
 "gh6233043004": {
 "dept": "Business Operations",
@@ -1087,30 +1040,6 @@
 "themes": [],
 "title": "People Partner",
 "url": "https://boards.greenhouse.io/figma/jobs/6239153004?gh_jid=6239153004"
-},
-"gh6239959004": {
-"dept": "Figma Weave",
-"first_seen": "2026-12-17",
-"loc": "San Francisco, CA \u2022 New York, NY \u2022 United States",
-"pay": 130000.0,
-"terms": [
-"GenAI"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Account Executive - Figma Weave",
-"url": "https://boards.greenhouse.io/figma/jobs/6239959004?gh_jid=6239959004"
-},
-"gh6241542004": {
-"dept": "Early Career",
-"first_seen": "2026-12-17",
-"loc": "San Francisco, CA \u2022 New York, NY",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "PhD Intern, Software Engineer - Interaction Design (2027)",
-"url": "https://boards.greenhouse.io/figma/jobs/6241542004?gh_jid=6241542004"
 },
 "gh6242561004": {
 "dept": "Engineering",
@@ -1508,6 +1437,16 @@
 "title": "L&D & Onboarding Partner",
 "url": "https://boards.greenhouse.io/figma/jobs/6281313004?gh_jid=6281313004"
 },
+"gh6281440004": {
+"dept": "Marketing",
+"first_seen": "2026-12-21",
+"loc": "San Francisco, CA \u2022 New York, NY \u2022 United States",
+"pay": 232500.0,
+"terms": [],
+"themes": [],
+"title": "Growth Marketing Manager",
+"url": "https://boards.greenhouse.io/figma/jobs/6281440004?gh_jid=6281440004"
+},
 "gh6282422004": {
 "dept": "Design",
 "first_seen": "2026-12-17",
@@ -1687,5 +1626,37 @@
 "themes": [],
 "title": "Manager, Sales - Figma Weave (New York, United States)",
 "url": "https://boards.greenhouse.io/figma/jobs/6291572004?gh_jid=6291572004"
+},
+"gh6293029004": {
+"dept": "Marketing",
+"first_seen": "2026-12-21",
+"loc": "London, England",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "International Communications Manager (London, United Kingdom)",
+"url": "https://boards.greenhouse.io/figma/jobs/6293029004?gh_jid=6293029004"
+},
+"gh6295398004": {
+"dept": "Sales",
+"first_seen": "2026-12-21",
+"loc": "London, England",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Sales Operations Manager (London, United Kingdom)",
+"url": "https://boards.greenhouse.io/figma/jobs/6295398004?gh_jid=6295398004"
+},
+"gh6298084004": {
+"dept": "Business Operations",
+"first_seen": "2026-12-21",
+"loc": "San Francisco, CA \u2022 New York, NY \u2022 United States",
+"pay": 218000.0,
+"terms": [
+"Manager"
+],
+"themes": [],
+"title": "Technical Program Manager, Business Systems ",
+"url": "https://boards.greenhouse.io/figma/jobs/6298084004?gh_jid=6298084004"
 }
 }

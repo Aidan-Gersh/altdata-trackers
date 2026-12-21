@@ -96,18 +96,6 @@
 "title": "Enterprise Account Executive",
 "url": "https://www.rubrik.com/company/careers/departments/job.7779045?gh_jid=7779045"
 },
-"gh7885055": {
-"dept": "Information Technology & Services",
-"first_seen": "2026-12-17",
-"loc": "Palo Alto, CA",
-"pay": 241800.0,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Staff Product Manager, IT - GTM",
-"url": "https://www.rubrik.com/company/careers/departments/job.7885055?gh_jid=7885055"
-},
 "gh7918690": {
 "dept": "Engineering",
 "first_seen": "2026-12-17",
@@ -420,16 +408,6 @@
 "title": "Software Engineer - SaaS Data Protection",
 "url": "https://www.rubrik.com/company/careers/departments/job.8157246?gh_jid=8157246"
 },
-"gh8158839": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "Munich, Bavaria, Germany",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Territory Account Executive ",
-"url": "https://www.rubrik.com/company/careers/departments/job.8158839?gh_jid=8158839"
-},
 "gh8161018": {
 "dept": "Engineering",
 "first_seen": "2026-12-17",
@@ -445,6 +423,16 @@
 "title": "Database Reliability Engineer",
 "url": "https://www.rubrik.com/company/careers/departments/job.8161018?gh_jid=8161018"
 },
+"gh8166537": {
+"dept": "Engineering",
+"first_seen": "2026-12-21",
+"loc": "Bangalore",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Software Engineer (CPD) - Winter Intern",
+"url": "https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537"
+},
 "gh8168820": {
 "dept": "Support",
 "first_seen": "2026-12-17",
@@ -455,24 +443,29 @@
 "title": "Manager, Renewals",
 "url": "https://www.rubrik.com/company/careers/departments/job.8168820?gh_jid=8168820"
 },
-"gh8209928": {
+"gh8176618": {
+"dept": "Sales",
+"first_seen": "2026-12-21",
+"loc": "London, UK",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Director, SDR International ",
+"url": "https://www.rubrik.com/company/careers/departments/job.8176618?gh_jid=8176618"
+},
+"gh8187334": {
 "dept": "Engineering",
-"first_seen": "2026-12-17",
+"first_seen": "2026-12-21",
 "loc": "Palo Alto, CA",
-"pay": 235600.0,
+"pay": null,
 "terms": [
-"ArgoCD",
-"CloudFormation",
-"FedRAMP",
-"FluxCD",
-"GitOps"
+"Rubrik"
 ],
 "themes": [
-"restructuring",
 "ai"
 ],
-"title": "Senior Software Engineer - Backend & Cloud Infrastructure",
-"url": "https://www.rubrik.com/company/careers/departments/job.8209928?gh_jid=8209928"
+"title": "Software Engineering Intern, Summer 2027",
+"url": "https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334"
 },
 "gh8222564": {
 "dept": "Information Technology & Services",
@@ -601,18 +594,6 @@
 ],
 "title": "Principal AI Architect",
 "url": "https://www.rubrik.com/company/careers/departments/job.8223656?gh_jid=8223656"
-},
-"gh8224424": {
-"dept": "Product",
-"first_seen": "2026-12-17",
-"loc": "Palo Alto, CA",
-"pay": null,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Product Growth Intern (MBA), Summer 2027",
-"url": "https://www.rubrik.com/company/careers/departments/job.8224424?gh_jid=8224424"
 },
 "gh8225580": {
 "dept": "Product",
@@ -745,16 +726,6 @@
 ],
 "title": "Senior Manager, 1:Many Account-Based Marketing",
 "url": "https://www.rubrik.com/company/careers/departments/job.8244872?gh_jid=8244872"
-},
-"gh8250207": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "New Jersey / New York",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Channel Development Manager - CDW (East Coast)",
-"url": "https://www.rubrik.com/company/careers/departments/job.8250207?gh_jid=8250207"
 },
 "gh8255392": {
 "dept": "Sales Engineering",
@@ -931,16 +902,6 @@
 "title": "Sales Development Representative, Spanish",
 "url": "https://www.rubrik.com/company/careers/departments/job.8281494?gh_jid=8281494"
 },
-"gh8284404": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "London, UK",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Account Executive, UK",
-"url": "https://www.rubrik.com/company/careers/departments/job.8284404?gh_jid=8284404"
-},
 "gh8284419": {
 "dept": "Sales",
 "first_seen": "2026-12-17",
@@ -984,19 +945,6 @@
 "title": "Senior Manager, HCM Systems",
 "url": "https://www.rubrik.com/company/careers/departments/job.8301296?gh_jid=8301296"
 },
-"gh8303682": {
-"dept": "Operations",
-"first_seen": "2026-12-17",
-"loc": "Palo Alto, CA",
-"pay": 216800.0,
-"terms": [],
-"themes": [
-"launch",
-"ai"
-],
-"title": "Senior Manager, Quoting Strategy & Operations",
-"url": "https://www.rubrik.com/company/careers/departments/job.8303682?gh_jid=8303682"
-},
 "gh8306164": {
 "dept": "Information Security",
 "first_seen": "2026-12-17",
@@ -1012,6 +960,34 @@
 ],
 "title": "Manager, CyberSecurity Risk Management",
 "url": "https://www.rubrik.com/company/careers/departments/job.8306164?gh_jid=8306164"
+},
+"gh8306434": {
+"dept": "Product",
+"first_seen": "2026-12-21",
+"loc": "Palo Alto, CA",
+"pay": null,
+"terms": [
+"Rubrik"
+],
+"themes": [
+"ai"
+],
+"title": "Product Management Strategy Intern (MBA), Summer 2027",
+"url": "https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434"
+},
+"gh8306451": {
+"dept": "Product",
+"first_seen": "2026-12-21",
+"loc": "Palo Alto, CA",
+"pay": null,
+"terms": [
+"Rubrik"
+],
+"themes": [
+"ai"
+],
+"title": "Product Management Operations Intern (MBA), Summer 2027",
+"url": "https://www.rubrik.com/company/careers/departments/job.8306451?gh_jid=8306451"
 },
 "gh8306452": {
 "dept": "Product",
@@ -1187,16 +1163,6 @@
 "title": "Event Marketing Manager - EMEA",
 "url": "https://www.rubrik.com/company/careers/departments/job.8326758?gh_jid=8326758"
 },
-"gh8327831": {
-"dept": "Product",
-"first_seen": "2026-12-17",
-"loc": "US - Remote",
-"pay": 264200.0,
-"terms": [],
-"themes": [],
-"title": "Staff Product Manager, Databases",
-"url": "https://www.rubrik.com/company/careers/departments/job.8327831?gh_jid=8327831"
-},
 "gh8328039": {
 "dept": "Sales",
 "first_seen": "2026-12-17",
@@ -1369,7 +1335,7 @@
 "CoreView"
 ],
 "themes": [],
-"title": "Account Executive, M365 Product Specialist",
+"title": "Account Executive, SaaS Product Specialist",
 "url": "https://www.rubrik.com/company/careers/departments/job.8350691?gh_jid=8350691"
 },
 "gh8351041": {
@@ -1436,11 +1402,11 @@
 "gh8355036": {
 "dept": "Sales",
 "first_seen": "2026-12-17",
-"loc": "Dubai, UAE",
+"loc": "United Kingdom",
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "AE Sales Specialist (SAAS)   ",
+"title": "AE Sales Specialist (SAAS)   - UK and Middle East",
 "url": "https://www.rubrik.com/company/careers/departments/job.8355036?gh_jid=8355036"
 },
 "gh8355536": {
@@ -1740,66 +1706,6 @@
 "title": "SMB Account Executive",
 "url": "https://www.rubrik.com/company/careers/departments/job.8378651?gh_jid=8378651"
 },
-"gh8382649": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "Frankfurt, Hesse, Germany",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Territory Account Executive ",
-"url": "https://www.rubrik.com/company/careers/departments/job.8382649?gh_jid=8382649"
-},
-"gh8382650": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "Dusseldorf, North Rhine-Westphalia, Germany",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Territory Account Executive ",
-"url": "https://www.rubrik.com/company/careers/departments/job.8382650?gh_jid=8382650"
-},
-"gh8382651": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "Stuttgart, Baden-W\u00fcrttemberg, Germany",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Territory Account Executive ",
-"url": "https://www.rubrik.com/company/careers/departments/job.8382651?gh_jid=8382651"
-},
-"gh8382652": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "Berlin, Germany",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Territory Account Executive ",
-"url": "https://www.rubrik.com/company/careers/departments/job.8382652?gh_jid=8382652"
-},
-"gh8382653": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "Hamburg, Germany",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Territory Account Executive ",
-"url": "https://www.rubrik.com/company/careers/departments/job.8382653?gh_jid=8382653"
-},
-"gh8382654": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "Leipzig, Saxony, Germany",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Territory Account Executive ",
-"url": "https://www.rubrik.com/company/careers/departments/job.8382654?gh_jid=8382654"
-},
 "gh8382682": {
 "dept": "Sales",
 "first_seen": "2026-12-17",
@@ -2076,7 +1982,7 @@
 "gh8393528": {
 "dept": "Sales",
 "first_seen": "2026-12-17",
-"loc": "Kansas City, KS",
+"loc": "St. Louis, MO",
 "pay": null,
 "terms": [],
 "themes": [],
@@ -2104,6 +2010,20 @@
 "themes": [],
 "title": "Federal Account Executive - Federal Financials",
 "url": "https://www.rubrik.com/company/careers/departments/job.8393753?gh_jid=8393753"
+},
+"gh8394140": {
+"dept": "Product",
+"first_seen": "2026-12-21",
+"loc": "Palo Alto, CA",
+"pay": null,
+"terms": [
+"Rubrik"
+],
+"themes": [
+"ai"
+],
+"title": "Product Management Intern (Identity Resilience), Summer 2027",
+"url": "https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140"
 },
 "gh8394488": {
 "dept": "Marketing",
@@ -2233,6 +2153,20 @@
 "title": "Senior Product Manager-Identity Resilience",
 "url": "https://www.rubrik.com/company/careers/departments/job.8398158?gh_jid=8398158"
 },
+"gh8398407": {
+"dept": "Sales",
+"first_seen": "2026-12-21",
+"loc": "Austin, TX",
+"pay": null,
+"terms": [
+"Rubrik"
+],
+"themes": [
+"ai"
+],
+"title": "Sales Development Representative Internship, Summer 2027",
+"url": "https://www.rubrik.com/company/careers/departments/job.8398407?gh_jid=8398407"
+},
 "gh8399431": {
 "dept": "Sales",
 "first_seen": "2026-12-17",
@@ -2276,6 +2210,18 @@
 "themes": [],
 "title": "IT AV & Collaboration Tools Manager",
 "url": "https://www.rubrik.com/company/careers/departments/job.8402233?gh_jid=8402233"
+},
+"gh8402920": {
+"dept": "Sales",
+"first_seen": "2026-12-21",
+"loc": "Munich, Germany",
+"pay": null,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "GTM Tech Lead - AI ",
+"url": "https://www.rubrik.com/company/careers/departments/job.8402920?gh_jid=8402920"
 },
 "gh8403154": {
 "dept": "Sales Engineering",
@@ -2357,24 +2303,6 @@
 "title": "Senior Software Engineer - Systems Engineering",
 "url": "https://www.rubrik.com/company/careers/departments/job.8405194?gh_jid=8405194"
 },
-"gh8405566": {
-"dept": "Information Technology & Services",
-"first_seen": "2026-12-17",
-"loc": "Bangalore",
-"pay": null,
-"terms": [
-"ExpressRoute",
-"FastConnect",
-"FedRAMP",
-"GlobalProtect",
-"HashiCorp",
-"NetFlow",
-"WildFire"
-],
-"themes": [],
-"title": "Senior Network Engineer - Global Network",
-"url": "https://www.rubrik.com/company/careers/departments/job.8405566?gh_jid=8405566"
-},
 "gh8405589": {
 "dept": "Engineering",
 "first_seen": "2026-12-17",
@@ -2405,15 +2333,25 @@
 "title": "Sales Specialist (Cloud)",
 "url": "https://www.rubrik.com/company/careers/departments/job.8406397?gh_jid=8406397"
 },
-"gh8410806": {
-"dept": "Operations",
-"first_seen": "2026-12-17",
-"loc": "Bangalore",
+"gh8407077": {
+"dept": "Sales Engineering",
+"first_seen": "2026-12-21",
+"loc": "Austin, TX",
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "Order Fulfilment Specialist",
-"url": "https://www.rubrik.com/company/careers/departments/job.8410806?gh_jid=8410806"
+"title": "Inside Sales Engineer (Austin, TX)",
+"url": "https://www.rubrik.com/company/careers/departments/job.8407077?gh_jid=8407077"
+},
+"gh8407087": {
+"dept": "Sales Engineering",
+"first_seen": "2026-12-21",
+"loc": "Central/West",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Inside Sales Engineer ",
+"url": "https://www.rubrik.com/company/careers/departments/job.8407087?gh_jid=8407087"
 },
 "gh8411459": {
 "dept": "Marketing",
@@ -2424,20 +2362,6 @@
 "themes": [],
 "title": "Director of International Communications",
 "url": "https://www.rubrik.com/company/careers/departments/job.8411459?gh_jid=8411459"
-},
-"gh8413157": {
-"dept": "Engineering",
-"first_seen": "2026-12-17",
-"loc": "Bangalore",
-"pay": null,
-"terms": [
-"Data Security"
-],
-"themes": [
-"ai"
-],
-"title": "Software Engineer (UI) - Winter Intern",
-"url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157"
 },
 "gh8417733": {
 "dept": "Marketing",
@@ -2478,6 +2402,16 @@
 "themes": [],
 "title": "Regional Director, GSI Solutions Architecture, EMEA",
 "url": "https://www.rubrik.com/company/careers/departments/job.8420795?gh_jid=8420795"
+},
+"gh8429355": {
+"dept": "Sales",
+"first_seen": "2026-12-21",
+"loc": "New York, NY",
+"pay": 196050.0,
+"terms": [],
+"themes": [],
+"title": "Healthcare Account Executive, NYC",
+"url": "https://www.rubrik.com/company/careers/departments/job.8429355?gh_jid=8429355"
 },
 "gh8429427": {
 "dept": "Sales",
@@ -2608,14 +2542,24 @@
 "gh8473767": {
 "dept": "Legal",
 "first_seen": "2026-12-17",
-"loc": "Palo Alto, CA",
+"loc": "Remote or Hybrid (Palo Alto, New York)",
 "pay": null,
 "terms": [],
 "themes": [
 "ai"
 ],
-"title": "Legal AI Extern, Winter 2027",
+"title": "Legal AI Extern, Spring 2027",
 "url": "https://www.rubrik.com/company/careers/departments/job.8473767?gh_jid=8473767"
+},
+"gh8474611": {
+"dept": "Sales Engineering",
+"first_seen": "2026-12-21",
+"loc": "Minneapolis or Wisconsin ",
+"pay": 167700.0,
+"terms": [],
+"themes": [],
+"title": "Strategic Sales Engineer",
+"url": "https://www.rubrik.com/company/careers/departments/job.8474611?gh_jid=8474611"
 },
 "gh8484969": {
 "dept": "Sales Engineering",
@@ -2639,18 +2583,6 @@
 "title": "Account Executive, Federal Civilian ",
 "url": "https://www.rubrik.com/company/careers/departments/job.8485356?gh_jid=8485356"
 },
-"gh8485739": {
-"dept": "Operations",
-"first_seen": "2026-12-17",
-"loc": "Palo Alto, CA",
-"pay": 187700.0,
-"terms": [],
-"themes": [
-"launch"
-],
-"title": "NPI Operations Manager",
-"url": "https://www.rubrik.com/company/careers/departments/job.8485739?gh_jid=8485739"
-},
 "gh8487158": {
 "dept": "Sales Engineering",
 "first_seen": "2026-12-17",
@@ -2670,7 +2602,7 @@
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "Sales Engineer - Cloud",
+"title": "Sales Engineer (Presales) - Cloud",
 "url": "https://www.rubrik.com/company/careers/departments/job.8487202?gh_jid=8487202"
 },
 "gh8487205": {
@@ -2685,6 +2617,18 @@
 "title": "Sales Engineer, Identity Resilience Product Specialist",
 "url": "https://www.rubrik.com/company/careers/departments/job.8487205?gh_jid=8487205"
 },
+"gh8487229": {
+"dept": "Sales Engineering",
+"first_seen": "2026-12-21",
+"loc": "Germany",
+"pay": null,
+"terms": [
+"PowerShell"
+],
+"themes": [],
+"title": "Sales Engineer, Identity Resilience Product Specialist",
+"url": "https://www.rubrik.com/company/careers/departments/job.8487229?gh_jid=8487229"
+},
 "gh8487236": {
 "dept": "Sales Engineering",
 "first_seen": "2026-12-17",
@@ -2694,7 +2638,7 @@
 "OneDrive"
 ],
 "themes": [],
-"title": "Sales Engineer - SaaS",
+"title": "Sales Engineer (Presales)- SaaS",
 "url": "https://www.rubrik.com/company/careers/departments/job.8487236?gh_jid=8487236"
 },
 "gh8487275": {
@@ -2719,6 +2663,26 @@
 "title": "GTM Tech Lead - AI ",
 "url": "https://www.rubrik.com/company/careers/departments/job.8487278?gh_jid=8487278"
 },
+"gh8490061": {
+"dept": "Marketing",
+"first_seen": "2026-12-21",
+"loc": "Palo Alto, California ",
+"pay": 222800.0,
+"terms": [],
+"themes": [],
+"title": "Sr. Manager, Global Campaigns\u00a0",
+"url": "https://www.rubrik.com/company/careers/departments/job.8490061?gh_jid=8490061"
+},
+"gh8492525": {
+"dept": "Operations",
+"first_seen": "2026-12-21",
+"loc": "Bangalore",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Orders & Installed Base Specialist",
+"url": "https://www.rubrik.com/company/careers/departments/job.8492525?gh_jid=8492525"
+},
 "gh8493923": {
 "dept": "Sales",
 "first_seen": "2026-12-17",
@@ -2728,5 +2692,82 @@
 "themes": [],
 "title": "Regional Director, Cloud Product Line Sales \u2013 EMEA & APJ",
 "url": "https://www.rubrik.com/company/careers/departments/job.8493923?gh_jid=8493923"
+},
+"gh8494805": {
+"dept": "Sales",
+"first_seen": "2026-12-21",
+"loc": "Chicago, IL",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Mid Market Account Executive (Chicago)",
+"url": "https://www.rubrik.com/company/careers/departments/job.8494805?gh_jid=8494805"
+},
+"gh8494864": {
+"dept": "Marketing",
+"first_seen": "2026-12-21",
+"loc": "Palo Alto, CA",
+"pay": 286100.0,
+"terms": [],
+"themes": [],
+"title": "Director of Product Marketing, SaaS (M365)",
+"url": "https://www.rubrik.com/company/careers/departments/job.8494864?gh_jid=8494864"
+},
+"gh8498463": {
+"dept": "Operations",
+"first_seen": "2026-12-21",
+"loc": "Palo Alto",
+"pay": 211100.0,
+"terms": [],
+"themes": [],
+"title": "Senior Manager, Order Bookings & Fulfillment",
+"url": "https://www.rubrik.com/company/careers/departments/job.8498463?gh_jid=8498463"
+},
+"gh8500149": {
+"dept": "Support",
+"first_seen": "2026-12-21",
+"loc": "Bangalore, India",
+"pay": null,
+"terms": [
+"Hyper-V",
+"Specialist II"
+],
+"themes": [],
+"title": "Customer Success Specialist  II",
+"url": "https://www.rubrik.com/company/careers/departments/job.8500149?gh_jid=8500149"
+},
+"gh8500174": {
+"dept": "Finance & Accounting",
+"first_seen": "2026-12-21",
+"loc": "Bangalore",
+"pay": null,
+"terms": [
+"Top 10"
+],
+"themes": [],
+"title": "Senior Payroll Specialist - EMEA",
+"url": "https://www.rubrik.com/company/careers/departments/job.8500174?gh_jid=8500174"
+},
+"gh8500724": {
+"dept": "Sales Engineering",
+"first_seen": "2026-12-21",
+"loc": "Germany",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Sales Engineer (Presales) - Cloud",
+"url": "https://www.rubrik.com/company/careers/departments/job.8500724?gh_jid=8500724"
+},
+"gh8500726": {
+"dept": "Sales Engineering",
+"first_seen": "2026-12-21",
+"loc": "Germany",
+"pay": null,
+"terms": [
+"OneDrive"
+],
+"themes": [],
+"title": "Sales Engineer (Presales) - SaaS",
+"url": "https://www.rubrik.com/company/careers/departments/job.8500726?gh_jid=8500726"
 }
 }

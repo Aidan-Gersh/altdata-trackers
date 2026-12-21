@@ -13,16 +13,6 @@
 "title": "Staff Software Engineer",
 "url": "https://www.coinbase.com/careers/positions/6784618?gh_jid=6784618"
 },
-"gh7366208": {
-"dept": "Engineering - Backend",
-"first_seen": "2026-12-17",
-"loc": "Remote - USA",
-"pay": 276297.5,
-"terms": [],
-"themes": [],
-"title": "Senior Staff Software Engineer - Blockchain Platform",
-"url": "https://www.coinbase.com/careers/positions/7366208?gh_jid=7366208"
-},
 "gh7483221": {
 "dept": "Enterprise Applications",
 "first_seen": "2026-12-17",
@@ -417,19 +407,6 @@
 "title": "Senior Software Engineer, Data Engineering Platform",
 "url": "https://www.coinbase.com/careers/positions/8082199?gh_jid=8082199"
 },
-"gh8083051": {
-"dept": "Data Science",
-"first_seen": "2026-12-17",
-"loc": "Remote - USA",
-"pay": 225792.5,
-"terms": [],
-"themes": [
-"pricing",
-"ai"
-],
-"title": "Staff Applied Data Scientist, Pricing",
-"url": "https://www.coinbase.com/careers/positions/8083051?gh_jid=8083051"
-},
 "gh8088201": {
 "dept": "Engineering - Frontend",
 "first_seen": "2026-12-17",
@@ -441,20 +418,6 @@
 "themes": [],
 "title": "Senior Mobile Engineer, (iOS/Android)",
 "url": "https://www.coinbase.com/careers/positions/8088201?gh_jid=8088201"
-},
-"gh8089161": {
-"dept": "Customer Experience",
-"first_seen": "2026-12-17",
-"loc": "Remote - USA",
-"pay": null,
-"terms": [
-"OpEx"
-],
-"themes": [
-"ai"
-],
-"title": "Manager, WFM Compliance Operations",
-"url": "https://www.coinbase.com/careers/positions/8089161?gh_jid=8089161"
 },
 "gh8092651": {
 "dept": "Engineering - Backend",
@@ -765,21 +728,6 @@
 "title": "Manager, GRC",
 "url": "https://www.coinbase.com/careers/positions/8167666?gh_jid=8167666"
 },
-"gh8168315": {
-"dept": "Internships & Emerging Talent Positions",
-"first_seen": "2026-12-17",
-"loc": "Hybrid - San Francisco, CA",
-"pay": null,
-"terms": [
-"FinHub",
-"LibreChat"
-],
-"themes": [
-"ai"
-],
-"title": "Software Engineer Intern",
-"url": "https://www.coinbase.com/careers/positions/8168315?gh_jid=8168315"
-},
 "gh8168322": {
 "dept": "Internships & Emerging Talent Positions",
 "first_seen": "2026-12-17",
@@ -940,16 +888,6 @@
 ],
 "title": "Threat Intelligence Platform Engineer",
 "url": "https://www.coinbase.com/careers/positions/8177619?gh_jid=8177619"
-},
-"gh8177946": {
-"dept": "Engineering - Backend",
-"first_seen": "2026-12-17",
-"loc": "Remote - USA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Software Engineer- Money Movement ",
-"url": "https://www.coinbase.com/careers/positions/8177946?gh_jid=8177946"
 },
 "gh8179311": {
 "dept": "Engineering - Infrastructure",
@@ -1145,16 +1083,6 @@
 ],
 "title": "Group Product Manager, Money Movement",
 "url": "https://www.coinbase.com/careers/positions/8234060?gh_jid=8234060"
-},
-"gh8237493": {
-"dept": "Engineering - Infrastructure",
-"first_seen": "2026-12-17",
-"loc": "Remote - USA",
-"pay": 202482.5,
-"terms": [],
-"themes": [],
-"title": "Senior Software Engineer, Core Reliability",
-"url": "https://www.coinbase.com/careers/positions/8237493?gh_jid=8237493"
 },
 "gh8238573": {
 "dept": "Customer Experience",
@@ -1415,16 +1343,6 @@
 ],
 "title": "Staff Machine Learning Engineer",
 "url": "https://www.coinbase.com/careers/positions/8267151?gh_jid=8267151"
-},
-"gh8268156": {
-"dept": "Marketing & Communications",
-"first_seen": "2026-12-17",
-"loc": "Remote - USA",
-"pay": 109612.5,
-"terms": [],
-"themes": [],
-"title": "Brand Partnership Associate, Sports",
-"url": "https://www.coinbase.com/careers/positions/8268156?gh_jid=8268156"
 },
 "gh8269049": {
 "dept": "Finance & Accounting",
@@ -1980,7 +1898,7 @@
 "dept": "Risk & Fraud",
 "first_seen": "2026-12-17",
 "loc": "Remote - USA",
-"pay": 281190.0,
+"pay": 266770.0,
 "terms": [],
 "themes": [],
 "title": "Director, Credit Risk",
@@ -2403,7 +2321,7 @@
 "dept": "Legal & Compliance",
 "first_seen": "2026-12-17",
 "loc": "Remote - USA",
-"pay": 170722.5,
+"pay": 161967.5,
 "terms": [
 "Manager"
 ],
@@ -2417,7 +2335,7 @@
 "dept": "Legal & Compliance",
 "first_seen": "2026-12-17",
 "loc": "Remote - USA",
-"pay": 134647.5,
+"pay": 127742.5,
 "terms": [],
 "themes": [],
 "title": "Senior Legal Operations Associate",
@@ -2427,7 +2345,7 @@
 "dept": "Legal & Compliance",
 "first_seen": "2026-12-17",
 "loc": "Remote - USA",
-"pay": 210892.5,
+"pay": 200077.5,
 "terms": [],
 "themes": [
 "ai"
@@ -2446,20 +2364,6 @@
 ],
 "title": "Staff Software Engineer, Cash & Stablecoin",
 "url": "https://www.coinbase.com/careers/positions/8433712?gh_jid=8433712"
-},
-"gh8434913": {
-"dept": "Marketing & Communications",
-"first_seen": "2026-12-17",
-"loc": "Remote - USA",
-"pay": 142450.0,
-"terms": [
-"AppsFlyer"
-],
-"themes": [
-"ai"
-],
-"title": "Marketing Insights Analyst, Growth Marketing",
-"url": "https://www.coinbase.com/careers/positions/8434913?gh_jid=8434913"
 },
 "gh8437953": {
 "dept": "Product",
@@ -2695,6 +2599,16 @@
 "title": "Senior Technical Program Manager, CDP & Coinbase for Agents",
 "url": "https://www.coinbase.com/careers/positions/8480111?gh_jid=8480111"
 },
+"gh8485330": {
+"dept": "Policy",
+"first_seen": "2026-12-21",
+"loc": "Remote - USA",
+"pay": 282340.0,
+"terms": [],
+"themes": [],
+"title": "Senior Manager, US Policy",
+"url": "https://www.coinbase.com/careers/positions/8485330?gh_jid=8485330"
+},
 "gh8497265": {
 "dept": "Customer Experience",
 "first_seen": "2026-12-17",
@@ -2707,5 +2621,39 @@
 "themes": [],
 "title": "Staff Technical Program Manager",
 "url": "https://www.coinbase.com/careers/positions/8497265?gh_jid=8497265"
+},
+"gh8498908": {
+"dept": "Product",
+"first_seen": "2026-12-21",
+"loc": "Remote - USA",
+"pay": 225792.5,
+"terms": [],
+"themes": [
+"expansion"
+],
+"title": "Senior Product Manager, Derivatives",
+"url": "https://www.coinbase.com/careers/positions/8498908?gh_jid=8498908"
+},
+"gh8499597": {
+"dept": "Customer Experience",
+"first_seen": "2026-12-21",
+"loc": "Charlotte, NC",
+"pay": null,
+"terms": [
+"Specialist II"
+],
+"themes": [],
+"title": "Inbound Specialist II, Premium & Wealth",
+"url": "https://www.coinbase.com/careers/positions/8499597?gh_jid=8499597"
+},
+"gh8501912": {
+"dept": "HR & Recruiting",
+"first_seen": "2026-12-21",
+"loc": "Remote - USA",
+"pay": 95275.0,
+"terms": [],
+"themes": [],
+"title": "People Operations Associate Generalist",
+"url": "https://www.coinbase.com/careers/positions/8501912?gh_jid=8501912"
 }
 }

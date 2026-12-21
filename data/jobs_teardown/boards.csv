@@ -1,11 +1,11 @@
 ticker,ats,slug,status,last_ok
-ABNB,greenhouse,airbnb,ok,2026-12-17
-ACHR,greenhouse,archer56,ok,2026-12-17
-AFRM,greenhouse,affirm,ok,2026-12-17
+ABNB,greenhouse,airbnb,ok,2026-12-21
+ACHR,greenhouse,archer56,ok,2026-12-21
+AFRM,greenhouse,affirm,ok,2026-12-21
 ALHC,,alignmenthealth,no public Greenhouse/Lever/Ashby board under alignmenthealth,
-AMPL,ashby,amplitude,ok,2026-12-17
-APP,greenhouse,applovin,ok,2026-12-17
-ASAN,greenhouse,asana,ok,2026-12-17
+AMPL,ashby,amplitude,ok,2026-12-21
+APP,greenhouse,applovin,ok,2026-12-21
+ASAN,greenhouse,asana,ok,2026-12-21
 ASTS,,ast-science,no public Greenhouse/Lever/Ashby board under ast-science,
 BBNX,,"['betabionics', 'beta-bionics']",no public Greenhouse/Lever/Ashby board under betabionics/beta-bionics,
 BIRD,,allbirds,no public Greenhouse/Lever/Ashby board under allbirds,
@@ -13,95 +13,95 @@ BLSH,,bullish,no public Greenhouse/Lever/Ashby board under bullish,
 BMBL,,bumble,no public Greenhouse/Lever/Ashby board under bumble,
 BRCC,,"['blackriflecoffee', 'brcc']",no public Greenhouse/Lever/Ashby board under blackriflecoffee/brcc,
 BROS,,"['dutchbros', 'dutchbroscoffee']",no public Greenhouse/Lever/Ashby board under dutchbros/dutchbroscoffee,
-BRZE,greenhouse,braze,ok,2026-12-17
-CART,greenhouse,instacart,ok,2026-12-17
+BRZE,greenhouse,braze,ok,2026-12-21
+CART,greenhouse,instacart,ok,2026-12-21
 CAVA,,cava,no public Greenhouse/Lever/Ashby board under cava,
 CELH,,"['celsius', 'celsiusholdings']",no public Greenhouse/Lever/Ashby board under celsius/celsiusholdings,
 CFLT,,confluent,no public Greenhouse/Lever/Ashby board under confluent,
 CHWY,,{'workday': 'https://chewy.wd5.myworkdayjobs.com/ChewyCareers'},Workday answered 429,
-CHYM,greenhouse,chime,ok,2026-12-17
-CLOV,greenhouse,cloverhealth,ok,2026-12-17
-COCO,greenhouse,thevitacococompany,ok,2026-12-17
-COIN,greenhouse,coinbase,ok,2026-12-17
-CRCL,ashby,circle,ok,2026-12-17
-CRWV,greenhouse,coreweave,ok,2026-12-17
-CVNA,greenhouse,carvana,ok,2026-12-17
-DASH,greenhouse,doordashusa,ok,2026-12-17
-DAVE,ashby,dave,ok,2026-12-17
-DBX,greenhouse,dropbox,ok,2026-12-17
-DDOG,greenhouse,datadog,ok,2026-12-17
+CHYM,greenhouse,chime,ok,2026-12-21
+CLOV,greenhouse,cloverhealth,ok,2026-12-21
+COCO,greenhouse,thevitacococompany,ok,2026-12-21
+COIN,greenhouse,coinbase,ok,2026-12-21
+CRCL,ashby,circle,ok,2026-12-21
+CRWV,greenhouse,coreweave,ok,2026-12-21
+CVNA,greenhouse,carvana,ok,2026-12-21
+DASH,greenhouse,doordashusa,ok,2026-12-21
+DAVE,ashby,dave,ok,2026-12-21
+DBX,greenhouse,dropbox,ok,2026-12-21
+DDOG,greenhouse,datadog,ok,2026-12-21
 DLO,,dlocal,no public Greenhouse/Lever/Ashby board under dlocal,
 DOCN,,digitalocean,no public Greenhouse/Lever/Ashby board under digitalocean,
-DOCS,greenhouse,doximity,ok,2026-12-17
-DUOL,greenhouse,duolingo,ok,2026-12-17
+DOCS,greenhouse,doximity,ok,2026-12-21
+DUOL,greenhouse,duolingo,ok,2026-12-21
 DXCM,,{'workday': 'https://dexcom.wd1.myworkdayjobs.com/Dexcom'},Workday answered 429,
-ENVA,greenhouse,enova,ok,2026-12-17
-ESTC,greenhouse,elastic,ok,2026-12-17
+ENVA,greenhouse,enova,ok,2026-12-21
+ESTC,greenhouse,elastic,ok,2026-12-21
 ETOR,,etoro,no public Greenhouse/Lever/Ashby board under etoro,
 ETSY,,etsy,no public Greenhouse/Lever/Ashby board under etsy,
-FIG,greenhouse,figma,ok,2026-12-17
+FIG,greenhouse,figma,ok,2026-12-21
 FIGS,,"['figs', 'wearfigs']",no public Greenhouse/Lever/Ashby board under figs/wearfigs,
 FRSH,,freshworks,no public Greenhouse/Lever/Ashby board under freshworks,
-FUBO,greenhouse,fubotv,ok,2026-12-17
-GEMI,greenhouse,gemini,ok,2026-12-17
+FUBO,greenhouse,fubotv,ok,2026-12-21
+GEMI,greenhouse,gemini,ok,2026-12-21
 GRND,,grindr,no public Greenhouse/Lever/Ashby board under grindr,
-GTLB,greenhouse,gitlab,ok,2026-12-17
-HIMS,ashby,hims-and-hers,ok,2026-12-17
-HNGE,ashby,hinge-health,ok,2026-12-17
-HOOD,greenhouse,robinhood,ok,2026-12-17
-IOT,greenhouse,samsara,ok,2026-12-17
+GTLB,greenhouse,gitlab,ok,2026-12-21
+HIMS,ashby,hims-and-hers,ok,2026-12-21
+HNGE,ashby,hinge-health,ok,2026-12-21
+HOOD,greenhouse,robinhood,ok,2026-12-21
+IOT,greenhouse,samsara,ok,2026-12-21
 JOBY,,"['jobyaviation', 'joby']",no public Greenhouse/Lever/Ashby board under jobyaviation/joby,
-KIND,greenhouse,nextdoor,ok,2026-12-17
+KIND,greenhouse,nextdoor,ok,2026-12-21
 KLAR,,klarna,no public Greenhouse/Lever/Ashby board under klarna,
-KVYO,greenhouse,klaviyo,ok,2026-12-17
+KVYO,greenhouse,klaviyo,ok,2026-12-21
 LC,,lendingclub,no public Greenhouse/Lever/Ashby board under lendingclub,
-LIF,greenhouse,life360,ok,2026-12-17
-LMND,ashby,lemonade,ok,2026-12-17
+LIF,greenhouse,life360,ok,2026-12-21
+LMND,ashby,lemonade,ok,2026-12-21
 LUNR,,intuitivemachines,no public Greenhouse/Lever/Ashby board under intuitivemachines,
-LYFT,greenhouse,lyft,ok,2026-12-17
-MDB,greenhouse,mongodb,ok,2026-12-17
+LYFT,greenhouse,lyft,ok,2026-12-21
+MDB,greenhouse,mongodb,ok,2026-12-21
 MQ,,marqeta,no public Greenhouse/Lever/Ashby board under marqeta,
-NBIS,greenhouse,nebius,ok,2026-12-17
-NET,greenhouse,cloudflare,ok,2026-12-17
-NU,ashby,nubank,ok,2026-12-17
-OKTA,greenhouse,okta,ok,2026-12-17
-OMDA,greenhouse,omadahealth,ok,2026-12-17
+NBIS,greenhouse,nebius,ok,2026-12-21
+NET,greenhouse,cloudflare,ok,2026-12-21
+NU,ashby,nubank,ok,2026-12-21
+OKTA,greenhouse,okta,ok,2026-12-21
+OMDA,greenhouse,omadahealth,ok,2026-12-21
 OPEN,,opendoor,no public Greenhouse/Lever/Ashby board under opendoor,
-OPRT,greenhouse,oportun,ok,2026-12-17
-OSCR,greenhouse,oscar,ok,2026-12-17
+OPRT,greenhouse,oportun,ok,2026-12-21
+OSCR,greenhouse,oscar,ok,2026-12-21
 OTLY,,oatly,no public Greenhouse/Lever/Ashby board under oatly,
-PATH,ashby,uipath,ok,2026-12-17
-PAYO,greenhouse,payoneer,ok,2026-12-17
-PD,greenhouse,pagerduty,ok,2026-12-17
-PGY,greenhouse,pagaya,ok,2026-12-17
-PINS,greenhouse,pinterest,ok,2026-12-17
-PLTR,lever,palantir,ok,2026-12-17
+PATH,ashby,uipath,ok,2026-12-21
+PAYO,greenhouse,payoneer,ok,2026-12-21
+PD,greenhouse,pagerduty,ok,2026-12-21
+PGY,greenhouse,pagaya,ok,2026-12-21
+PINS,greenhouse,pinterest,ok,2026-12-21
+PLTR,lever,palantir,ok,2026-12-21
 PODD,,{'workday': 'https://insulet.wd5.myworkdayjobs.com/insuletcareers'},Workday answered 429,
 PRVA,,privia,no public Greenhouse/Lever/Ashby board under privia,
-PTON,greenhouse,peloton,ok,2026-12-17
+PTON,greenhouse,peloton,ok,2026-12-21
 QS,,quantumscape,no public Greenhouse/Lever/Ashby board under quantumscape,
-RBRK,greenhouse,rubrik,ok,2026-12-17
-RDDT,greenhouse,reddit,ok,2026-12-17
+RBRK,greenhouse,rubrik,ok,2026-12-21
+RDDT,greenhouse,reddit,ok,2026-12-21
 RELY,,remitly,no public Greenhouse/Lever/Ashby board under remitly,
 RIVN,,rivian,no public Greenhouse/Lever/Ashby board under rivian,
-RKLB,greenhouse,rocketlab,ok,2026-12-17
-ROKU,greenhouse,roku,ok,2026-12-17
+RKLB,greenhouse,rocketlab,ok,2026-12-21
+ROKU,greenhouse,roku,ok,2026-12-21
 ROOT,,"['root', 'rootinsurance']",no public Greenhouse/Lever/Ashby board under root/rootinsurance,
-RXRX,greenhouse,recursionpharmaceuticals,ok,2026-12-17
-S,greenhouse,sentinellabs,ok,2026-12-17
-SEZL,greenhouse,sezzle,ok,2026-12-17
-SG,greenhouse,sweetgreen,ok,2026-12-17
-SNOW,ashby,snowflake,ok,2026-12-17
-SOFI,greenhouse,sofi,ok,2026-12-17
+RXRX,greenhouse,recursionpharmaceuticals,ok,2026-12-21
+S,greenhouse,sentinellabs,ok,2026-12-21
+SEZL,greenhouse,sezzle,ok,2026-12-21
+SG,greenhouse,sweetgreen,ok,2026-12-21
+SNOW,ashby,snowflake,ok,2026-12-21
+SOFI,greenhouse,sofi,ok,2026-12-21
 SPOT,,spotify,no public Greenhouse/Lever/Ashby board under spotify,
-SPT,greenhouse,sproutsocial,ok,2026-12-17
+SPT,greenhouse,sproutsocial,ok,2026-12-21
 TDOC,,teladoc,no public Greenhouse/Lever/Ashby board under teladoc,
 TEM,,tempus,no public Greenhouse/Lever/Ashby board under tempus,
 TNDM,,{'workday': 'https://tandemdiabetes.wd5.myworkdayjobs.com/External'},Workday answered 429,
-TOST,greenhouse,toast,ok,2026-12-17
-TWLO,greenhouse,twilio,ok,2026-12-17
+TOST,greenhouse,toast,ok,2026-12-21
+TWLO,greenhouse,twilio,ok,2026-12-21
 U,,"['unity', 'unity3d']",no public Greenhouse/Lever/Ashby board under unity/unity3d,
-UPST,greenhouse,upstart,ok,2026-12-17
-VITL,greenhouse,vitalfarms,ok,2026-12-17
+UPST,greenhouse,upstart,ok,2026-12-21
+VITL,greenhouse,vitalfarms,ok,2026-12-21
 WRBY,,warbyparker,no public Greenhouse/Lever/Ashby board under warbyparker,
-ZVIA,greenhouse,zevia,ok,2026-12-17
+ZVIA,greenhouse,zevia,ok,2026-12-21

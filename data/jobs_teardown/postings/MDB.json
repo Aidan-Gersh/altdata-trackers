@@ -156,7 +156,7 @@
 "dept": "Site Reliability Engineering",
 "first_seen": "2026-12-17",
 "loc": "Austin; Boston; Chicago; Dallas; Denver; New York; San Francisco; Seattle; Washington DC",
-"pay": 224000.0,
+"pay": 249900.0,
 "terms": [
 "AppArmor",
 "CloudFormation",
@@ -504,19 +504,6 @@
 "title": "Staff Technical Program Manager, GTM Tech",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=7493634"
 },
-"gh7523861": {
-"dept": "App Modernization ENG",
-"first_seen": "2026-12-17",
-"loc": "Gurugram",
-"pay": null,
-"terms": [
-"MongoDB",
-"Within 12"
-],
-"themes": [],
-"title": "Staff Engineer",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=7523861"
-},
 "gh7557618": {
 "dept": "Solutions Architecture",
 "first_seen": "2026-12-17",
@@ -547,7 +534,7 @@
 "dept": "Engagement Manager AMER",
 "first_seen": "2026-12-17",
 "loc": "San Francisco",
-"pay": 155500.0,
+"pay": 169950.0,
 "terms": [
 "MongoDB"
 ],
@@ -673,7 +660,7 @@
 "dept": "Revenue, OTC & QTC",
 "first_seen": "2026-12-17",
 "loc": "Austin; New York City; Palo Alto",
-"pay": 157500.0,
+"pay": 177350.0,
 "terms": [
 "Big 4",
 "MongoDB"
@@ -739,7 +726,7 @@
 "dept": "Internal AI",
 "first_seen": "2026-12-17",
 "loc": "Palo Alto",
-"pay": 224000.0,
+"pay": 249900.0,
 "terms": [
 "MongoDB",
 "SuccessFactors",
@@ -755,7 +742,7 @@
 "dept": "Recruiting ",
 "first_seen": "2026-12-17",
 "loc": "Austin; Chicago; New York City; Palo Alto; San Francisco",
-"pay": 169000.0,
+"pay": 194400.0,
 "terms": [
 "CoreOps",
 "MongoDB",
@@ -820,7 +807,7 @@
 "dept": "Durability and Availability",
 "first_seen": "2026-12-17",
 "loc": "New York City",
-"pay": 187000.0,
+"pay": 208050.0,
 "terms": [
 "MongoDB"
 ],
@@ -858,7 +845,7 @@
 "dept": "FIN Tech",
 "first_seen": "2026-12-17",
 "loc": "Palo Alto",
-"pay": 224000.0,
+"pay": 254950.0,
 "terms": [
 "MongoDB",
 "MuleSoft",
@@ -876,7 +863,7 @@
 "dept": "Online Transaction Processing ",
 "first_seen": "2026-12-17",
 "loc": "Austin; Dallas; New York City; Seattle",
-"pay": 187000.0,
+"pay": 208050.0,
 "terms": [
 "MongoDB"
 ],
@@ -900,7 +887,7 @@
 "dept": "Durability and Availability",
 "first_seen": "2026-12-17",
 "loc": "New York City; United States",
-"pay": 187000.0,
+"pay": 208050.0,
 "terms": [
 "MongoDB"
 ],
@@ -912,7 +899,7 @@
 "dept": "GTM Tech",
 "first_seen": "2026-12-17",
 "loc": "United States",
-"pay": 157500.0,
+"pay": 175850.0,
 "terms": [
 "Developer I",
 "Engineer III",
@@ -953,7 +940,7 @@
 "dept": "GTM Tech",
 "first_seen": "2026-12-17",
 "loc": "Austin; New York City; Palo Alto; Seattle",
-"pay": 187000.0,
+"pay": 208050.0,
 "terms": [
 "MongoDB"
 ],
@@ -963,38 +950,11 @@
 "title": "Senior Product Manager, Technical Services Engineering",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=7975695"
 },
-"gh7976421": {
-"dept": "Solutions Architecture, APAC",
-"first_seen": "2026-12-17",
-"loc": "Melbourne; Sydney",
-"pay": null,
-"terms": [
-"MongoDB"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Solutions Architect",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=7976421"
-},
-"gh7982616": {
-"dept": "Engagement Managers EMEA",
-"first_seen": "2026-12-17",
-"loc": "Rome",
-"pay": null,
-"terms": [
-"MongoDB",
-"ReqID"
-],
-"themes": [],
-"title": "Engagement Manager (Services Sales)",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=7982616"
-},
 "gh7991447": {
 "dept": "GTM Tech",
 "first_seen": "2026-12-17",
 "loc": "Austin; Boston; Charlotte; Dallas; Miami; New York City; San Francisco; Washington DC",
-"pay": 187000.0,
+"pay": 208050.0,
 "terms": [
 "Developer II",
 "MongoDB"
@@ -1216,18 +1176,6 @@
 "title": "Senior Platform Engineer",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8071475"
 },
-"gh8079676": {
-"dept": "Sales APAC (ANZ)",
-"first_seen": "2026-12-17",
-"loc": "Melbourne",
-"pay": null,
-"terms": [
-"MongoDB"
-],
-"themes": [],
-"title": "Enterprise Account Executive, Acquisition",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8079676"
-},
 "gh8081026": {
 "dept": "Sales APAC (India)",
 "first_seen": "2026-12-17",
@@ -1244,7 +1192,7 @@
 "dept": "FIN Tech",
 "first_seen": "2026-12-17",
 "loc": "Palo Alto",
-"pay": 187000.0,
+"pay": 208050.0,
 "terms": [
 "Management",
 "MongoDB"
@@ -1288,7 +1236,7 @@
 "dept": "Atlas Core Data Services",
 "first_seen": "2026-12-17",
 "loc": "New York City",
-"pay": 137500.0,
+"pay": 175850.0,
 "terms": [
 "Engineer 3",
 "MongoDB"
@@ -1311,20 +1259,6 @@
 ],
 "title": "HR Generalist (Employee Experience Manager)",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8089932"
-},
-"gh8092317": {
-"dept": "Atlas Search",
-"first_seen": "2026-12-17",
-"loc": "Sydney",
-"pay": null,
-"terms": [
-"Engineer 3",
-"MongoDB",
-"OpenTelemetry"
-],
-"themes": [],
-"title": "Software Engineer 3",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8092317"
 },
 "gh8094118": {
 "dept": "Real Estate",
@@ -1359,7 +1293,7 @@
 "dept": "Sales Growth NAMER",
 "first_seen": "2026-12-17",
 "loc": "New York City",
-"pay": 150000.0,
+"pay": 150750.0,
 "terms": [
 "MongoDB",
 "ZoomInfo"
@@ -1534,7 +1468,7 @@
 "dept": "Identity and Access Management",
 "first_seen": "2026-12-17",
 "loc": "Austin; Boston; Chicago; New York City; Palo Alto; Philadelphia; San Francisco",
-"pay": 187000.0,
+"pay": 208050.0,
 "terms": [
 "About",
 "FedRAMP",
@@ -1561,7 +1495,7 @@
 "dept": "PS Field Delivery",
 "first_seen": "2026-12-17",
 "loc": "California; Colorado; Illinois; Texas; Washington",
-"pay": 155500.0,
+"pay": 169950.0,
 "terms": [
 "MongoDB"
 ],
@@ -1573,7 +1507,7 @@
 "dept": "Sales Growth NAMER",
 "first_seen": "2026-12-17",
 "loc": "San Francisco",
-"pay": 160000.0,
+"pay": 163800.0,
 "terms": [
 "MongoDB"
 ],
@@ -1609,7 +1543,7 @@
 "dept": "Sales Growth NAMER",
 "first_seen": "2026-12-17",
 "loc": "San Francisco",
-"pay": 160000.0,
+"pay": 163800.0,
 "terms": [
 "MongoDB"
 ],
@@ -1721,7 +1655,7 @@
 "dept": "Online Transaction Processing ",
 "first_seen": "2026-12-17",
 "loc": "United States",
-"pay": 203500.0,
+"pay": 226550.0,
 "terms": [
 "MongoDB"
 ],
@@ -1771,7 +1705,7 @@
 "dept": "Technical Support Escalation Management",
 "first_seen": "2026-12-17",
 "loc": "Hawaii",
-"pay": 162000.0,
+"pay": 168700.0,
 "terms": [
 "FedRAMP",
 "MongoDB"
@@ -1796,7 +1730,7 @@
 "dept": "Engagement Manager AMER",
 "first_seen": "2026-12-17",
 "loc": "Atlanta; New York City",
-"pay": 162000.0,
+"pay": 176900.0,
 "terms": [
 "MongoDB"
 ],
@@ -1808,7 +1742,7 @@
 "dept": "Global Enterprise Technology (GET)",
 "first_seen": "2026-12-17",
 "loc": "Los Angeles; Oregon; Phoenix; San Diego; Seattle",
-"pay": 187000.0,
+"pay": 208050.0,
 "terms": [
 "AirWatch",
 "FoxPass",
@@ -1996,41 +1930,17 @@
 "title": "Enterprise Account Executive",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8195324"
 },
-"gh8200434": {
-"dept": "Technical Support APAC",
-"first_seen": "2026-12-17",
-"loc": "Tokyo",
-"pay": null,
-"terms": [
-"MongoDB"
-],
-"themes": [],
-"title": "Technical Services Engineer",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8200434"
-},
 "gh8200824": {
 "dept": "Learning & Development",
 "first_seen": "2026-12-17",
 "loc": "Atlanta; Austin; Chicago; Dallas; Denver; Philadelphia; Raleigh; United States",
-"pay": 112500.0,
+"pay": 130550.0,
 "terms": [
 "MongoDB"
 ],
 "themes": [],
 "title": "Senior Leadership Development Manager",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8200824"
-},
-"gh8201245": {
-"dept": "Total Rewards",
-"first_seen": "2026-12-17",
-"loc": "Atlanta; Austin; Baltimore; Boston; Chicago; Conshohocken; Dallas; Houston; Minneapolis; New York City; Pittsburgh; Washington DC",
-"pay": 129000.0,
-"terms": [
-"MongoDB"
-],
-"themes": [],
-"title": "Compensation Manager, Customer",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8201245"
 },
 "gh8201518": {
 "dept": "Controllership",
@@ -2155,7 +2065,7 @@
 "dept": "PS Project Management",
 "first_seen": "2026-12-17",
 "loc": "California; Colorado; Washington",
-"pay": 174500.0,
+"pay": 161750.0,
 "terms": [
 "Manager",
 "Managers",
@@ -2219,7 +2129,7 @@
 "dept": "FIN Tech",
 "first_seen": "2026-12-17",
 "loc": "New York City; Palo Alto; United States",
-"pay": 224000.0,
+"pay": 249900.0,
 "terms": [
 "MongoDB",
 "RevOps",
@@ -2236,7 +2146,7 @@
 "dept": "Legal & Risk Mgmt",
 "first_seen": "2026-12-17",
 "loc": "Austin; New York City; United States",
-"pay": 174500.0,
+"pay": 194650.0,
 "terms": [
 "MongoDB"
 ],
@@ -2350,18 +2260,6 @@
 "title": "Senior Specialist, Payroll",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8242325"
 },
-"gh8243220": {
-"dept": "APAC Partner Specialists",
-"first_seen": "2026-12-17",
-"loc": "Singapore",
-"pay": null,
-"terms": [
-"MongoDB"
-],
-"themes": [],
-"title": "Partner Specialist",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8243220"
-},
 "gh8243327": {
 "dept": "Magenta",
 "first_seen": "2026-12-17",
@@ -2414,7 +2312,7 @@
 "dept": "Controllership",
 "first_seen": "2026-12-17",
 "loc": "Palo Alto; San Francisco",
-"pay": 228500.0,
+"pay": 261450.0,
 "terms": [
 "Big 4",
 "MongoDB"
@@ -2499,31 +2397,6 @@
 "title": "Senior Enterprise Account Executive, Acquisition",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8262052"
 },
-"gh8262059": {
-"dept": "Solutions Architecture, APAC",
-"first_seen": "2026-12-17",
-"loc": "Tokyo",
-"pay": null,
-"terms": [
-"MongoDB"
-],
-"themes": [],
-"title": "Senior Solutions Architect",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8262059"
-},
-"gh8262077": {
-"dept": "Controllership",
-"first_seen": "2026-12-17",
-"loc": "Gurugram",
-"pay": null,
-"terms": [
-"MongoDB",
-"SuccessFactors"
-],
-"themes": [],
-"title": "Senior Specialist 2, Payroll",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8262077"
-},
 "gh8263092": {
 "dept": "Technical Support AMER",
 "first_seen": "2026-12-17",
@@ -2577,23 +2450,11 @@
 "title": "2027 - Summer Software Engineer Intern, Dublin",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8267099"
 },
-"gh8273899": {
-"dept": "Sales Development",
-"first_seen": "2026-12-17",
-"loc": "Dublin",
-"pay": null,
-"terms": [
-"MongoDB"
-],
-"themes": [],
-"title": "Account Development Representative - Arabic Speaking",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8273899"
-},
 "gh8274029": {
 "dept": "Core Product Management",
 "first_seen": "2026-12-17",
 "loc": "United States",
-"pay": 224000.0,
+"pay": 249900.0,
 "terms": [
 "MongoDB"
 ],
@@ -2621,7 +2482,7 @@
 "dept": "Chief info Security CISO",
 "first_seen": "2026-12-17",
 "loc": "New York City; Seattle; United States",
-"pay": 301000.0,
+"pay": 336050.0,
 "terms": [
 "MongoDB"
 ],
@@ -2633,7 +2494,7 @@
 "dept": "Chief info Security CISO",
 "first_seen": "2026-12-17",
 "loc": "United States",
-"pay": 274000.0,
+"pay": 305450.0,
 "terms": [
 "Manager",
 "MongoDB"
@@ -2775,7 +2636,7 @@
 "dept": "Global Enterprise Technology (GET)",
 "first_seen": "2026-12-17",
 "loc": "Palo Alto; San Francisco",
-"pay": 203500.0,
+"pay": 226550.0,
 "terms": [
 "ControlUp",
 "InfoSec",
@@ -2792,7 +2653,7 @@
 "dept": "App Modernization ENG",
 "first_seen": "2026-12-17",
 "loc": "Austin; Boston; Dallas; Denver; Houston; Los Angeles; Nashville; New York City; Palo Alto; Philadelphia; San Francisco; Seattle; United States",
-"pay": 187000.0,
+"pay": 208050.0,
 "terms": [
 "MongoDB"
 ],
@@ -2840,6 +2701,18 @@
 "title": "Director, Brand Marketing",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8304692"
 },
+"gh8305915": {
+"dept": "Sales Development",
+"first_seen": "2026-12-21",
+"loc": "Dublin, Ireland",
+"pay": null,
+"terms": [
+"MongoDB"
+],
+"themes": [],
+"title": "Account Development Representative - English Speaking (SDR/BDR)",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8305915"
+},
 "gh8306274": {
 "dept": "Partner Enablement",
 "first_seen": "2026-12-17",
@@ -2879,6 +2752,19 @@
 "title": "Software Engineer 3, Identity and Access Management",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8313374"
 },
+"gh8313416": {
+"dept": "Legal & Risk Mgmt",
+"first_seen": "2026-12-21",
+"loc": "Dublin",
+"pay": null,
+"terms": [
+"Advisor",
+"MongoDB"
+],
+"themes": [],
+"title": "2027 - Legal Intern, Dublin",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8313416"
+},
 "gh8318375": {
 "dept": "Renewals",
 "first_seen": "2026-12-17",
@@ -2895,7 +2781,7 @@
 "dept": "Assurance, Risk & Compliance",
 "first_seen": "2026-12-17",
 "loc": "United States",
-"pay": 141000.0,
+"pay": 161750.0,
 "terms": [
 "ConMon",
 "FedRAMP",
@@ -2955,7 +2841,7 @@
 "dept": "FIN Tech",
 "first_seen": "2026-12-17",
 "loc": "Palo Alto",
-"pay": 157500.0,
+"pay": 175850.0,
 "terms": [
 "AppZen",
 "MongoDB",
@@ -3059,7 +2945,7 @@
 "dept": "Finance & Administration ",
 "first_seen": "2026-12-17",
 "loc": "Palo Alto",
-"pay": 85000.0,
+"pay": 95100.0,
 "terms": [
 "MongoDB"
 ],
@@ -3148,13 +3034,27 @@
 "dept": "Core Product Management",
 "first_seen": "2026-12-17",
 "loc": "New York City; Palo Alto; San Francisco; Seattle; United States",
-"pay": 203500.0,
+"pay": 226550.0,
 "terms": [
 "MongoDB"
 ],
 "themes": [],
 "title": "Manager, Product Management, Atlas Clusters",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8336793"
+},
+"gh8337432": {
+"dept": "Atlas Search",
+"first_seen": "2026-12-21",
+"loc": "Dublin, Ireland",
+"pay": null,
+"terms": [
+"MongoDB"
+],
+"themes": [
+"ai"
+],
+"title": "Manager, Engineering",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8337432"
 },
 "gh8337438": {
 "dept": "Core Platforms",
@@ -3199,7 +3099,7 @@
 "dept": "FIN Tech",
 "first_seen": "2026-12-17",
 "loc": "Atlanta; Austin; Chicago; Dallas; Denver; Miami; New York City; Philadelphia",
-"pay": 224000.0,
+"pay": 249900.0,
 "terms": [
 "AuditBoard",
 "First 90",
@@ -3213,7 +3113,7 @@
 "dept": "App Modernization ENG",
 "first_seen": "2026-12-17",
 "loc": "New York City",
-"pay": 148000.0,
+"pay": 175850.0,
 "terms": [
 "Engineer 3",
 "MongoDB"
@@ -3228,7 +3128,7 @@
 "dept": "Commercial Growth",
 "first_seen": "2026-12-17",
 "loc": "Austin",
-"pay": 125000.0,
+"pay": 136500.0,
 "terms": [
 "MongoDB"
 ],
@@ -3300,7 +3200,7 @@
 "dept": "Atlas Core Data Services",
 "first_seen": "2026-12-17",
 "loc": "New York City",
-"pay": 148000.0,
+"pay": 175850.0,
 "terms": [
 "Engineer 3",
 "MongoDB"
@@ -3313,7 +3213,7 @@
 "dept": "Database Interfaces and Architecture",
 "first_seen": "2026-12-17",
 "loc": "Austin; Boston; Chicago; Dallas; New York City; Palo Alto; San Francisco; Seattle; United States",
-"pay": 187000.0,
+"pay": 208050.0,
 "terms": [
 "MongoDB"
 ],
@@ -3325,7 +3225,7 @@
 "dept": "Marketing Management",
 "first_seen": "2026-12-17",
 "loc": "Colorado; United States",
-"pay": 85000.0,
+"pay": 95100.0,
 "terms": [
 "MongoDB"
 ],
@@ -3337,7 +3237,7 @@
 "dept": "Durability and Availability",
 "first_seen": "2026-12-17",
 "loc": "New York",
-"pay": 203500.0,
+"pay": 226550.0,
 "terms": [
 "MongoDB",
 "WiredTiger"
@@ -3375,7 +3275,7 @@
 "dept": "Observability & Adoption Engineering",
 "first_seen": "2026-12-17",
 "loc": "New York City; United States",
-"pay": 224000.0,
+"pay": 249900.0,
 "terms": [
 "Manager",
 "MongoDB"
@@ -3472,7 +3372,7 @@
 "dept": "Global Enterprise Technology (GET)",
 "first_seen": "2026-12-17",
 "loc": "New York City",
-"pay": 107500.0,
+"pay": 122550.0,
 "terms": [
 "FinOps",
 "Management",
@@ -3528,7 +3428,7 @@
 "dept": "Magenta",
 "first_seen": "2026-12-17",
 "loc": "New York City",
-"pay": 157500.0,
+"pay": 175850.0,
 "terms": [
 "MongoDB"
 ],
@@ -3542,7 +3442,7 @@
 "dept": "Ventures - Marketing",
 "first_seen": "2026-12-17",
 "loc": "United States",
-"pay": 108000.0,
+"pay": 127350.0,
 "terms": [
 "GenAI",
 "MongoDB",
@@ -3558,7 +3458,7 @@
 "dept": "Ventures - Marketing",
 "first_seen": "2026-12-17",
 "loc": "Atlanta; Austin; Boston; Chicago; Denver; Miami; New York City; Philadelphia; Raleigh; San Francisco; Tampa; Washington DC",
-"pay": 104000.0,
+"pay": 118750.0,
 "terms": [
 "MongoDB",
 "Operations"
@@ -3584,7 +3484,7 @@
 "dept": "Americas Marketing",
 "first_seen": "2026-12-17",
 "loc": "San Francisco",
-"pay": 124500.0,
+"pay": 142750.0,
 "terms": [
 "MongoDB"
 ],
@@ -3596,7 +3496,7 @@
 "dept": "Employee Experience AMER",
 "first_seen": "2026-12-17",
 "loc": "New York City",
-"pay": 112500.0,
+"pay": 130550.0,
 "terms": [
 "MongoDB"
 ],
@@ -3610,7 +3510,7 @@
 "dept": "Atlas Core Data Services",
 "first_seen": "2026-12-17",
 "loc": "New York City",
-"pay": 148000.0,
+"pay": 175850.0,
 "terms": [
 "Engineer 3",
 "MongoDB"
@@ -3650,7 +3550,7 @@
 "dept": "Pricing and Packaging",
 "first_seen": "2026-12-17",
 "loc": "New York City",
-"pay": 124500.0,
+"pay": 142750.0,
 "terms": [
 "MongoDB",
 "Within 1",
@@ -3743,7 +3643,7 @@
 "dept": "FP&A - GTM",
 "first_seen": "2026-12-17",
 "loc": "Austin",
-"pay": 116000.0,
+"pay": 121100.0,
 "terms": [
 "MongoDB"
 ],
@@ -3769,7 +3669,7 @@
 "dept": "Recruiting ",
 "first_seen": "2026-12-17",
 "loc": "Austin; New York City; United States",
-"pay": 79000.0,
+"pay": 91750.0,
 "terms": [
 "MongoDB"
 ],
@@ -3822,7 +3722,7 @@
 "dept": "Early Talent Recruiting",
 "first_seen": "2026-12-17",
 "loc": "United States",
-"pay": 71000.0,
+"pay": 73300.0,
 "terms": [
 "MongoDB",
 "SeekOut"
@@ -3885,7 +3785,7 @@
 "dept": "Observability & Adoption Engineering",
 "first_seen": "2026-12-17",
 "loc": "New York City",
-"pay": null,
+"pay": 129600.0,
 "terms": [
 "Engineer 2",
 "MongoDB"
@@ -3910,7 +3810,7 @@
 "dept": "Global Enterprise Technology (GET)",
 "first_seen": "2026-12-17",
 "loc": "Los Angeles; Phoenix; San Diego; Seattle",
-"pay": 203500.0,
+"pay": 226550.0,
 "terms": [
 "ControlUp",
 "InfoSec",
@@ -4042,7 +3942,7 @@
 "dept": "FIN Tech",
 "first_seen": "2026-12-17",
 "loc": "United States",
-"pay": 129000.0,
+"pay": 126000.0,
 "terms": [
 "Management",
 "MongoDB",
@@ -4056,7 +3956,7 @@
 "dept": "Global Enterprise Technology (GET)",
 "first_seen": "2026-12-17",
 "loc": "Palo Alto",
-"pay": 187000.0,
+"pay": 208050.0,
 "terms": [
 "AirWatch",
 "FoxPass",
@@ -4072,7 +3972,7 @@
 "dept": "Data & Platform",
 "first_seen": "2026-12-17",
 "loc": "New York City; Palo Alto",
-"pay": 224000.0,
+"pay": 249900.0,
 "terms": [
 "MongoDB"
 ],
@@ -4080,27 +3980,11 @@
 "title": "Staff Data Product Manager, Finance",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8397111"
 },
-"gh8397251": {
-"dept": "Assurance, Risk & Compliance",
-"first_seen": "2026-12-17",
-"loc": "United States",
-"pay": 124500.0,
-"terms": [
-"ConMon",
-"FedRAMP",
-"GovRAMP",
-"Manager",
-"MongoDB"
-],
-"themes": [],
-"title": "Program Manager, FedRamp",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8397251"
-},
 "gh8397699": {
 "dept": "Billing",
 "first_seen": "2026-12-17",
 "loc": "Atlanta; Austin; Boston; Chicago; Dallas; Denver; Los Angeles; New York City; Palo Alto; Princeton; San Francisco; Seattle; United States; Washington DC",
-"pay": 187000.0,
+"pay": 208050.0,
 "terms": [
 "MongoDB"
 ],
@@ -4172,7 +4056,7 @@
 "dept": "Core Product Management",
 "first_seen": "2026-12-17",
 "loc": "New York City; United States",
-"pay": 187000.0,
+"pay": 208050.0,
 "terms": [
 "MongoDB"
 ],
@@ -4253,7 +4137,7 @@
 "dept": "Total Rewards",
 "first_seen": "2026-12-17",
 "loc": "Atlanta; Austin; Chicago; New York City; Philadelphia; Raleigh",
-"pay": 80000.0,
+"pay": 83150.0,
 "terms": [
 "MongoDB",
 "SuccessFactors"
@@ -4262,11 +4146,23 @@
 "title": "Compensation Analyst",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8400945"
 },
+"gh8401328": {
+"dept": "Commercial Growth",
+"first_seen": "2026-12-21",
+"loc": "Toronto",
+"pay": 90000.0,
+"terms": [
+"MongoDB"
+],
+"themes": [],
+"title": "Mid Market Account Executive",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8401328"
+},
 "gh8401388": {
 "dept": "Technical Services Enablement",
 "first_seen": "2026-12-17",
 "loc": "Palo Alto",
-"pay": 157500.0,
+"pay": 175800.0,
 "terms": [
 "Managers",
 "MongoDB"
@@ -4286,7 +4182,7 @@
 "MongoDB"
 ],
 "themes": [],
-"title": "Senior/ Enterprise Account Executive, Growth",
+"title": "Senior/ Enterprise Account Executive, Acquisition",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8401393"
 },
 "gh8401912": {
@@ -4320,7 +4216,7 @@
 "dept": "FP&A - GTM",
 "first_seen": "2026-12-17",
 "loc": "Dublin",
-"pay": 116000.0,
+"pay": 121100.0,
 "terms": [
 "MongoDB"
 ],
@@ -4451,7 +4347,7 @@
 "dept": "App Modernization ENG",
 "first_seen": "2026-12-17",
 "loc": "United States",
-"pay": 148000.0,
+"pay": 175850.0,
 "terms": [
 "Engineer 3",
 "MongoDB"
@@ -4466,7 +4362,7 @@
 "dept": "App Modernization ENG",
 "first_seen": "2026-12-17",
 "loc": "Ontario",
-"pay": 148000.0,
+"pay": 175850.0,
 "terms": [
 "Engineer 3",
 "MongoDB"
@@ -4544,7 +4440,7 @@
 "dept": "Recruiting ",
 "first_seen": "2026-12-17",
 "loc": "United States",
-"pay": 141000.0,
+"pay": 161750.0,
 "terms": [
 "Manager",
 "MongoDB"
@@ -4566,11 +4462,26 @@
 "title": "Senior Software Engineer",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8412394"
 },
+"gh8412778": {
+"dept": "Technical Services Enablement",
+"first_seen": "2026-12-21",
+"loc": "Dublin, Ireland",
+"pay": null,
+"terms": [
+"GenAI",
+"MongoDB"
+],
+"themes": [
+"ai"
+],
+"title": "Manager, Education",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8412778"
+},
 "gh8413989": {
 "dept": "Solutions Architecture, Specialists",
 "first_seen": "2026-12-17",
 "loc": "New York City",
-"pay": 154000.0,
+"pay": 168050.0,
 "terms": [
 "ClickHouse",
 "DuckDB",
@@ -4657,7 +4568,7 @@
 "dept": "Online Transaction Processing ",
 "first_seen": "2026-12-17",
 "loc": "British Columbia; Ontario; United States",
-"pay": 157500.0,
+"pay": 175850.0,
 "terms": [
 "MongoDB"
 ],
@@ -4802,6 +4713,20 @@
 "title": "Senior HR Business Partner",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8429653"
 },
+"gh8429856": {
+"dept": "Technical Support Partners & Migrations",
+"first_seen": "2026-12-21",
+"loc": "Austin; United States",
+"pay": 164350.0,
+"terms": [
+"FedRamp",
+"MongoDB",
+"PowerShell"
+],
+"themes": [],
+"title": "Senior Technical Services Engineer, FedRamp Migration Factory",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8429856"
+},
 "gh8429878": {
 "dept": "Atlas Data Services Leadership",
 "first_seen": "2026-12-17",
@@ -4814,6 +4739,18 @@
 "title": "Senior Software Engineer",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8429878"
 },
+"gh8431899": {
+"dept": "Technical Support Premium Services",
+"first_seen": "2026-12-21",
+"loc": "Bengaluru; Gurugram",
+"pay": null,
+"terms": [
+"MongoDB"
+],
+"themes": [],
+"title": "Technical Services Engineer",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8431899"
+},
 "gh8431904": {
 "dept": "Technical Support Premium Services",
 "first_seen": "2026-12-17",
@@ -4825,6 +4762,18 @@
 "themes": [],
 "title": "Technical Account Manager",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8431904"
+},
+"gh8431995": {
+"dept": "Controllership",
+"first_seen": "2026-12-21",
+"loc": "Gurugram",
+"pay": null,
+"terms": [
+"MongoDB"
+],
+"themes": [],
+"title": "Senior Manager, India local Accounting and Compliance",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8431995"
 },
 "gh8432647": {
 "dept": "Scaled Solutions Architecture",
@@ -4884,7 +4833,7 @@
 "dept": "Billing",
 "first_seen": "2026-12-17",
 "loc": "New York City",
-"pay": null,
+"pay": 175850.0,
 "terms": [
 "MongoDB"
 ],
@@ -5002,7 +4951,7 @@
 "dept": "Office of the CTO",
 "first_seen": "2026-12-17",
 "loc": "United States",
-"pay": 115500.0,
+"pay": 129600.0,
 "terms": [
 "MongoDB"
 ],
@@ -5014,7 +4963,7 @@
 "dept": "Product Security",
 "first_seen": "2026-12-17",
 "loc": "New York City; Seattle; United States",
-"pay": 187000.0,
+"pay": 208050.0,
 "terms": [
 "MongoDB"
 ],
@@ -5090,7 +5039,7 @@
 "dept": "Solutions Architecture, Specialists",
 "first_seen": "2026-12-17",
 "loc": "California",
-"pay": 154000.0,
+"pay": 168050.0,
 "terms": [
 "AgentCore",
 "LangGraph",
@@ -5106,7 +5055,7 @@
 "dept": "Solutions Architecture, Growth NA",
 "first_seen": "2026-12-17",
 "loc": "Tysons",
-"pay": 174500.0,
+"pay": 191000.0,
 "terms": [
 "MongoDB"
 ],
@@ -5148,7 +5097,7 @@
 "dept": "Solutions Architecture, Growth NA",
 "first_seen": "2026-12-17",
 "loc": "Chicago",
-"pay": 154000.0,
+"pay": 168050.0,
 "terms": [
 "MongoDB"
 ],
@@ -5158,11 +5107,23 @@
 "title": "Senior Solutions Architect",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8447090"
 },
+"gh8447129": {
+"dept": "Renewals",
+"first_seen": "2026-12-21",
+"loc": "Dublin, Ireland",
+"pay": null,
+"terms": [
+"MongoDB"
+],
+"themes": [],
+"title": "Regional Director, Commercial Account Management",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8447129"
+},
 "gh8447621": {
 "dept": "Tax & Treasury",
 "first_seen": "2026-12-17",
 "loc": "Atlanta; Austin; Charlotte; Chicago; Denver; Philadelphia; United States",
-"pay": 137000.0,
+"pay": 143000.0,
 "terms": [
 "MongoDB"
 ],
@@ -5181,6 +5142,19 @@
 "themes": [],
 "title": "Staff Engineer",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8455619"
+},
+"gh8456124": {
+"dept": "Internal Audit",
+"first_seen": "2026-12-21",
+"loc": "Gurugram",
+"pay": null,
+"terms": [
+"Big 4",
+"MongoDB"
+],
+"themes": [],
+"title": "Senior Internal Audit Analyst",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8456124"
 },
 "gh8456634": {
 "dept": "Inside Sales EMEA",
@@ -5228,7 +5202,7 @@
 "dept": "Solutions Architecture, Growth NA",
 "first_seen": "2026-12-17",
 "loc": "Columbus",
-"pay": null,
+"pay": 168050.0,
 "terms": [
 "MongoDB"
 ],
@@ -5242,7 +5216,7 @@
 "dept": "Solutions Architecture, Growth NA",
 "first_seen": "2026-12-17",
 "loc": "Seattle",
-"pay": 154000.0,
+"pay": 168050.0,
 "terms": [
 "MongoDB"
 ],
@@ -5256,7 +5230,7 @@
 "dept": "Solutions Architecture, Growth NA",
 "first_seen": "2026-12-17",
 "loc": "Denver",
-"pay": 154000.0,
+"pay": 168050.0,
 "terms": [
 "MongoDB"
 ],
@@ -5305,7 +5279,7 @@
 "gh8461651": {
 "dept": "Legal & Risk Mgmt",
 "first_seen": "2026-12-17",
-"loc": "Japan",
+"loc": "Tokyo",
 "pay": null,
 "terms": [
 "MongoDB"
@@ -5333,7 +5307,7 @@
 "dept": "Americas Marketing",
 "first_seen": "2026-12-17",
 "loc": "Seattle",
-"pay": 137000.0,
+"pay": 152500.0,
 "terms": [
 "DevRel",
 "MongoDB"
@@ -5348,7 +5322,7 @@
 "dept": "HR Operations",
 "first_seen": "2026-12-17",
 "loc": "New York City",
-"pay": 57616.0,
+"pay": 60570.0,
 "terms": [
 "Advisor",
 "MongoDB"
@@ -5361,7 +5335,7 @@
 "dept": "FP&A - P&T",
 "first_seen": "2026-12-17",
 "loc": "San Francisco",
-"pay": 69472.0,
+"pay": 73050.0,
 "terms": [
 "Advisor",
 "MongoDB"
@@ -5374,7 +5348,7 @@
 "dept": "Tax & Treasury",
 "first_seen": "2026-12-17",
 "loc": "New York City",
-"pay": 67933.0,
+"pay": 73050.0,
 "terms": [
 "Advisor",
 "MongoDB"
@@ -5387,7 +5361,7 @@
 "dept": "Durability and Availability",
 "first_seen": "2026-12-17",
 "loc": "United States",
-"pay": 203500.0,
+"pay": 226550.0,
 "terms": [
 "Management",
 "MongoDB"
@@ -5400,7 +5374,7 @@
 "dept": "Growth Marketing",
 "first_seen": "2026-12-17",
 "loc": "United States",
-"pay": 112500.0,
+"pay": 118750.0,
 "terms": [
 "MongoDB"
 ],
@@ -5412,25 +5386,13 @@
 "dept": "Customer Strategy & Planning",
 "first_seen": "2026-12-17",
 "loc": "New York City",
-"pay": 145500.0,
+"pay": 164100.0,
 "terms": [
 "MongoDB"
 ],
 "themes": [],
 "title": "Manager, Customer Success Operations",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8462991"
-},
-"gh8462996": {
-"dept": "FP&A - G&A & Corporate",
-"first_seen": "2026-12-17",
-"loc": "Austin; New York City; Palo Alto; San Francisco",
-"pay": 116000.0,
-"terms": [
-"MongoDB"
-],
-"themes": [],
-"title": "Senior Financial Analyst",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8462996"
 },
 "gh8462999": {
 "dept": "FP&A - G&A & Corporate",
@@ -5463,7 +5425,7 @@
 "dept": "Atlas Core Data Services",
 "first_seen": "2026-12-17",
 "loc": "New York City",
-"pay": 187000.0,
+"pay": 208050.0,
 "terms": [
 "MongoDB"
 ],
@@ -5475,7 +5437,7 @@
 "dept": "Solutions Architecture, Growth NA",
 "first_seen": "2026-12-17",
 "loc": "Detroit",
-"pay": 154000.0,
+"pay": 168050.0,
 "terms": [
 "MongoDB"
 ],
@@ -5489,7 +5451,7 @@
 "dept": "Solutions Architecture, Growth NA",
 "first_seen": "2026-12-17",
 "loc": "Tysons",
-"pay": 154000.0,
+"pay": 168050.0,
 "terms": [
 "MongoDB"
 ],
@@ -5529,7 +5491,7 @@
 "dept": "Scaled Solutions Architecture",
 "first_seen": "2026-12-17",
 "loc": "Austin",
-"pay": 134500.0,
+"pay": 147100.0,
 "terms": [
 "MongoDB"
 ],
@@ -5538,6 +5500,22 @@
 ],
 "title": "Solutions Architect",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8464412"
+},
+"gh8464487": {
+"dept": "Internal Audit",
+"first_seen": "2026-12-21",
+"loc": "Gurugram",
+"pay": null,
+"terms": [
+"Big 4",
+"MongoDB"
+],
+"themes": [
+"controls",
+"legal"
+],
+"title": "Internal Audit Manager",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8464487"
 },
 "gh8466524": {
 "dept": "Analytics",
@@ -5576,11 +5554,23 @@
 "title": "Solutions Architect ",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8467935"
 },
+"gh8468001": {
+"dept": "Sales Acceleration",
+"first_seen": "2026-12-21",
+"loc": "Dublin, Ireland",
+"pay": null,
+"terms": [
+"MongoDB"
+],
+"themes": [],
+"title": "Sales Program Business Partner",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8468001"
+},
 "gh8468178": {
 "dept": "Solutions Architecture, Specialists",
 "first_seen": "2026-12-17",
 "loc": "New York City",
-"pay": 199000.0,
+"pay": 218250.0,
 "terms": [
 "MongoDB"
 ],
@@ -5599,18 +5589,6 @@
 "themes": [],
 "title": "Manager, Sales Development - GCP",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8468225"
-},
-"gh8468298": {
-"dept": "Renewals",
-"first_seen": "2026-12-17",
-"loc": "Dublin, Ireland",
-"pay": null,
-"terms": [
-"MongoDB"
-],
-"themes": [],
-"title": "Commercial Account Manager",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8468298"
 },
 "gh8468330": {
 "dept": "Renewals",
@@ -5652,7 +5630,7 @@
 "dept": "Scaled Solutions Architecture",
 "first_seen": "2026-12-17",
 "loc": "Boston",
-"pay": 154000.0,
+"pay": 168050.0,
 "terms": [
 "MongoDB"
 ],
@@ -5725,11 +5703,23 @@
 "title": "Senior Business Operations & Strategy Analyst",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8473744"
 },
+"gh8474102": {
+"dept": "CPO",
+"first_seen": "2026-12-21",
+"loc": "New York City",
+"pay": 95100.0,
+"terms": [
+"MongoDB"
+],
+"themes": [],
+"title": "Executive Assistant",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8474102"
+},
 "gh8474780": {
 "dept": "Solutions Architecture, Growth NA",
 "first_seen": "2026-12-17",
 "loc": "Denver; Los Angeles; Seattle",
-"pay": 199000.0,
+"pay": 218250.0,
 "terms": [
 "MongoDB"
 ],
@@ -5750,18 +5740,6 @@
 ],
 "title": "Senior Solutions Architect",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8476006"
-},
-"gh8476133": {
-"dept": "Sales APAC (ANZ)",
-"first_seen": "2026-12-17",
-"loc": "Melbourne",
-"pay": null,
-"terms": [
-"MongoDB"
-],
-"themes": [],
-"title": "Senior Enterprise Account Executive, Acquisition",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8476133"
 },
 "gh8477445": {
 "dept": "People Team",
@@ -5788,6 +5766,20 @@
 ],
 "title": "Manager, Financial Reporting & Technical Accounting",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8477753"
+},
+"gh8484336": {
+"dept": "Solutions Architecture, APAC",
+"first_seen": "2026-12-21",
+"loc": "Singapore",
+"pay": null,
+"terms": [
+"MongoDB"
+],
+"themes": [
+"ai"
+],
+"title": "Solutions Architect",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8484336"
 },
 "gh8484337": {
 "dept": "Scaled Solutions Architecture",
@@ -5843,6 +5835,19 @@
 "title": "Senior Solutions Architect",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8484559"
 },
+"gh8486016": {
+"dept": "",
+"first_seen": "2026-12-21",
+"loc": "New York City; San Francisco",
+"pay": null,
+"terms": [
+"MongoDB",
+"MongoDb"
+],
+"themes": [],
+"title": "Senior Software Engineer, Atlas Clusters",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8486016"
+},
 "gh8486834": {
 "dept": "Solutions Architecture, APAC",
 "first_seen": "2026-12-17",
@@ -5887,7 +5892,7 @@
 "dept": "FP&A - P&T",
 "first_seen": "2026-12-17",
 "loc": "New York City",
-"pay": 102500.0,
+"pay": 108500.0,
 "terms": [
 "MongoDB",
 "Within 1",
@@ -5921,5 +5926,53 @@
 "themes": [],
 "title": "Senior Engagement Manager",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8491171"
+},
+"gh8495000": {
+"dept": "Core Product Management",
+"first_seen": "2026-12-21",
+"loc": "Cork, Ireland; Dublin, Ireland; Ireland",
+"pay": null,
+"terms": [
+"MongoDB"
+],
+"themes": [],
+"title": "Director, Product Management",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8495000"
+},
+"gh8499562": {
+"dept": "Sales Acceleration",
+"first_seen": "2026-12-21",
+"loc": "Charlotte; United States",
+"pay": 181650.0,
+"terms": [
+"MongoDB"
+],
+"themes": [],
+"title": "Senior Manager, Partner Sales Programs and Offerings",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8499562"
+},
+"gh8500222": {
+"dept": "Sales Greater China",
+"first_seen": "2026-12-21",
+"loc": "Beijing; Shanghai",
+"pay": null,
+"terms": [
+"MongoDB"
+],
+"themes": [],
+"title": "Regional Director, Enterprise",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8500222"
+},
+"gh8500534": {
+"dept": "Solutions Architecture, APAC",
+"first_seen": "2026-12-21",
+"loc": "Singapore",
+"pay": null,
+"terms": [
+"MongoDB"
+],
+"themes": [],
+"title": "Senior Manager, Solutions Architecture",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8500534"
 }
 }

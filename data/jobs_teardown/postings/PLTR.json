@@ -28,7 +28,7 @@
 "themes": [
 "launch"
 ],
-"title": "Privacy and Civil Liberties Software Engineer, Internship",
+"title": "Software Engineer, Internship - Privacy & Civil Liberties Engineering",
 "url": "https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b"
 },
 "lv0a838e66-1ab0-4fc4-b4d3-4671c0352278": {
@@ -812,6 +812,18 @@
 "themes": [],
 "title": "Software Engineer, Internship - Query Engines",
 "url": "https://jobs.lever.co/palantir/3e59369e-1392-42f2-8d03-86648e87e963"
+},
+"lv3fad64c5-8560-483b-a73e-c34dec2fda7b": {
+"dept": "Dev",
+"first_seen": "2026-12-21",
+"loc": "New York, NY",
+"pay": 167500.0,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Software Engineer - Connectivity Platform and Product",
+"url": "https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b"
 },
 "lv4056c8f6-0e6a-43f7-b387-4a97bd3dbb19": {
 "dept": "Dev",
@@ -1876,7 +1888,7 @@
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "Privacy & Civil Liberties Engineer - New Grad",
+"title": "Software Engineer, New Grad - Privacy & Civil Liberties Engineering",
 "url": "https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90"
 },
 "lv9675791e-59c3-4677-ac62-0c80c38da2eb": {
@@ -2593,6 +2605,16 @@
 "title": "Software Engineer - Mission Manager",
 "url": "https://jobs.lever.co/palantir/c0b60d64-1244-4270-9d55-14115c97c24b"
 },
+"lvc1849644-0d00-4bd2-ac68-1d9f16de098e": {
+"dept": "Business Development",
+"first_seen": "2026-12-21",
+"loc": "London, United Kingdom",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Capture and Proposal Strategist - UK Government",
+"url": "https://jobs.lever.co/palantir/c1849644-0d00-4bd2-ac68-1d9f16de098e"
+},
 "lvc288bb43-3c63-4557-bd96-600ef0d1b7a6": {
 "dept": "Dev",
 "first_seen": "2026-12-17",
@@ -3186,6 +3208,18 @@
 "themes": [],
 "title": "Talent Strategist",
 "url": "https://jobs.lever.co/palantir/ef824a5d-0932-4f96-9347-2e66cd5a7b83"
+},
+"lvf10a06c2-0589-4b4b-8a4d-04deac23c82d": {
+"dept": "Delta",
+"first_seen": "2026-12-21",
+"loc": "Warsaw, Poland",
+"pay": null,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Forward Deployed Software Engineer, New Grad - Commercial",
+"url": "https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d"
 },
 "lvf163223b-db5d-4c6d-b73f-0a2eaf85583f": {
 "dept": "Administrative",

@@ -34,7 +34,7 @@
 "Zone 3"
 ],
 "themes": [],
-"title": "Staff Software Engineer, Web3",
+"title": "Staff Software Engineer, Tokenization",
 "url": "https://boards.greenhouse.io/robinhood/jobs/7489950?t=gh_src=&gh_jid=7489950"
 },
 "gh7489952": {
@@ -44,7 +44,7 @@
 "pay": 217500.0,
 "terms": [],
 "themes": [],
-"title": "Staff Software Engineer, Web3",
+"title": "Staff Software Engineer, Tokenization",
 "url": "https://boards.greenhouse.io/robinhood/jobs/7489952?t=gh_src=&gh_jid=7489952"
 },
 "gh7580272": {
@@ -122,11 +122,27 @@
 "title": "Senior Underwriting Associate",
 "url": "https://boards.greenhouse.io/robinhood/jobs/7979657?t=gh_src=&gh_jid=7979657"
 },
+"gh7982916": {
+"dept": "Customer Care",
+"first_seen": "2026-12-21",
+"loc": "Chicago, IL; Denver, CO; Westlake, TX",
+"pay": null,
+"terms": [
+"Series 3",
+"Series 66",
+"Series 7",
+"Zone 2",
+"Zone 3"
+],
+"themes": [],
+"title": "Customer Experience Representative, Executive Office",
+"url": "https://boards.greenhouse.io/robinhood/jobs/7982916?t=gh_src=&gh_jid=7982916"
+},
 "gh7997547": {
 "dept": "Legal",
 "first_seen": "2026-12-17",
 "loc": "Menlo Park, CA; New York, NY; Washington, DC",
-"pay": 236000.0,
+"pay": 268500.0,
 "terms": [
 "Zone 1",
 "Zone 2",
@@ -256,20 +272,6 @@
 "title": "Manager, Global BPO Management",
 "url": "https://boards.greenhouse.io/robinhood/jobs/8074884?t=gh_src=&gh_jid=8074884"
 },
-"gh8080377": {
-"dept": "Investment Strategy",
-"first_seen": "2026-12-17",
-"loc": "New York, NY",
-"pay": 236000.0,
-"terms": [
-"Zone 1",
-"Zone 2",
-"Zone 3"
-],
-"themes": [],
-"title": "Staff Quantitative Researcher",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8080377?t=gh_src=&gh_jid=8080377"
-},
 "gh8080893": {
 "dept": "Growth and Marketing - Data Science Division",
 "first_seen": "2026-12-17",
@@ -297,16 +299,6 @@
 "themes": [],
 "title": "Senior Product Manager, Crypto Wallet",
 "url": "https://boards.greenhouse.io/robinhood/jobs/8082718?t=gh_src=&gh_jid=8082718"
-},
-"gh8093267": {
-"dept": "Wonderfi Compliance",
-"first_seen": "2026-12-17",
-"loc": "Toronto, Canada",
-"pay": 157250.0,
-"terms": [],
-"themes": [],
-"title": "Assistant General Counsel, Canada",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8093267?t=gh_src=&gh_jid=8093267"
 },
 "gh8105960": {
 "dept": "Bitstamp G and A",
@@ -350,48 +342,6 @@
 "themes": [],
 "title": "Staff Android Engineer",
 "url": "https://boards.greenhouse.io/robinhood/jobs/8114730?t=gh_src=&gh_jid=8114730"
-},
-"gh8142961": {
-"dept": "ENG Executive Office",
-"first_seen": "2026-12-17",
-"loc": "Menlo Park, CA; New York, NY",
-"pay": null,
-"terms": [
-"OkHttp",
-"RxJava 2",
-"Zone 1"
-],
-"themes": [],
-"title": "Software Engineering Intern, Android (Summer 2027)",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src=&gh_jid=8142961"
-},
-"gh8159896": {
-"dept": "Brokerage Design",
-"first_seen": "2026-12-17",
-"loc": "Menlo Park, CA; New York, NY",
-"pay": 180500.0,
-"terms": [
-"Zone 1",
-"Zone 2",
-"Zone 3"
-],
-"themes": [],
-"title": "Senior Product Designer, Prediction Markets",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8159896?t=gh_src=&gh_jid=8159896"
-},
-"gh8160668": {
-"dept": "Brokerage Design",
-"first_seen": "2026-12-17",
-"loc": "Menlo Park, CA; New York, NY",
-"pay": 180500.0,
-"terms": [
-"Zone 1",
-"Zone 2",
-"Zone 3"
-],
-"themes": [],
-"title": "Senior Product Designer, Trading",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8160668?t=gh_src=&gh_jid=8160668"
 },
 "gh8162450": {
 "dept": "Financial Crimes",
@@ -460,22 +410,6 @@
 "themes": [],
 "title": "Indirect Tax Senior Manager",
 "url": "https://boards.greenhouse.io/robinhood/jobs/8179979?t=gh_src=&gh_jid=8179979"
-},
-"gh8180757": {
-"dept": "Corporate Strategy",
-"first_seen": "2026-12-17",
-"loc": "Menlo Park, CA; New York, NY",
-"pay": 203500.0,
-"terms": [
-"Zone 1",
-"Zone 2",
-"Zone 3"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Manager,  Finance & Strategy Data Science",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8180757?t=gh_src=&gh_jid=8180757"
 },
 "gh8186166": {
 "dept": "Bitstamp - Engineering Division",
@@ -650,7 +584,7 @@
 "dept": "Crypto Engineering",
 "first_seen": "2026-12-17",
 "loc": "Toronto, Canada",
-"pay": 148000.0,
+"pay": 180500.0,
 "terms": [],
 "themes": [],
 "title": "Software Engineer, Crypto Expansion",
@@ -1136,20 +1070,6 @@
 "title": "Senior Manager, Strategic Partnerships & Integrations",
 "url": "https://boards.greenhouse.io/robinhood/jobs/8303985?t=gh_src=&gh_jid=8303985"
 },
-"gh8310197": {
-"dept": "Brokerage Design",
-"first_seen": "2026-12-17",
-"loc": "Menlo Park, CA; New York, NY",
-"pay": 157500.0,
-"terms": [
-"Zone 1",
-"Zone 2",
-"Zone 3"
-],
-"themes": [],
-"title": "Senior Content Designer, National Impact",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8310197?t=gh_src=&gh_jid=8310197"
-},
 "gh8324648": {
 "dept": "Accounting",
 "first_seen": "2026-12-17",
@@ -1182,7 +1102,7 @@
 "dept": "Engineering Excellence",
 "first_seen": "2026-12-17",
 "loc": "Menlo Park, CA",
-"pay": 213000.0,
+"pay": 180500.0,
 "terms": [
 "About 5",
 "Zone 1",
@@ -1190,7 +1110,7 @@
 "Zone 3"
 ],
 "themes": [],
-"title": "Senior Software Engineer, Developer Infrastructure ",
+"title": "Software Engineer, Developer Infrastructure ",
 "url": "https://boards.greenhouse.io/robinhood/jobs/8329091?t=gh_src=&gh_jid=8329091"
 },
 "gh8329280": {
@@ -1267,20 +1187,6 @@
 "title": "Senior Software Engineer, Capacity & Efficiency",
 "url": "https://boards.greenhouse.io/robinhood/jobs/8331571?t=gh_src=&gh_jid=8331571"
 },
-"gh8332458": {
-"dept": "Legal",
-"first_seen": "2026-12-17",
-"loc": "Menlo Park, CA; Washington, DC",
-"pay": 203500.0,
-"terms": [
-"Zone 1",
-"Zone 2",
-"Zone 3"
-],
-"themes": [],
-"title": "Senior Counsel, Corporate & M&A",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8332458?t=gh_src=&gh_jid=8332458"
-},
 "gh8333757": {
 "dept": "Brokerage Engineering",
 "first_seen": "2026-12-17",
@@ -1294,6 +1200,20 @@
 "themes": [],
 "title": "Staff Backend Software Engineer, Government Products",
 "url": "https://boards.greenhouse.io/robinhood/jobs/8333757?t=gh_src=&gh_jid=8333757"
+},
+"gh8333782": {
+"dept": "Brokerage Design",
+"first_seen": "2026-12-21",
+"loc": "Menlo Park, CA; New York, NY",
+"pay": 180500.0,
+"terms": [
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [],
+"title": "Senior Product Designer, Prediction Markets",
+"url": "https://boards.greenhouse.io/robinhood/jobs/8333782?t=gh_src=&gh_jid=8333782"
 },
 "gh8334344": {
 "dept": "Crypto Operations",
@@ -1825,6 +1745,20 @@
 "title": "Education Lead",
 "url": "https://boards.greenhouse.io/robinhood/jobs/8404475?t=gh_src=&gh_jid=8404475"
 },
+"gh8404508": {
+"dept": "Brokerage Communications",
+"first_seen": "2026-12-21",
+"loc": "Menlo Park, CA; New York, NY",
+"pay": 194500.0,
+"terms": [
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [],
+"title": "Senior Product Marketing Manager, National Impact",
+"url": "https://boards.greenhouse.io/robinhood/jobs/8404508?t=gh_src=&gh_jid=8404508"
+},
 "gh8404511": {
 "dept": "Finance Division",
 "first_seen": "2026-12-17",
@@ -2114,6 +2048,20 @@
 "title": "External Affairs Intern (Summer 2027)",
 "url": "https://boards.greenhouse.io/robinhood/jobs/8430292?t=gh_src=&gh_jid=8430292"
 },
+"gh8430344": {
+"dept": "PeopleX Division",
+"first_seen": "2026-12-21",
+"loc": "Chicago, IL; Menlo Park, CA; New York, NY",
+"pay": 102000.0,
+"terms": [
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [],
+"title": "PeopleX Operations Specialist",
+"url": "https://boards.greenhouse.io/robinhood/jobs/8430344?t=gh_src=&gh_jid=8430344"
+},
 "gh8435003": {
 "dept": "Creative",
 "first_seen": "2026-12-17",
@@ -2247,6 +2195,20 @@
 "title": "Finance & Strategy Manager",
 "url": "https://boards.greenhouse.io/robinhood/jobs/8448776?t=gh_src=&gh_jid=8448776"
 },
+"gh8457021": {
+"dept": "Brokerage Design",
+"first_seen": "2026-12-21",
+"loc": "Menlo Park, CA; New York, NY",
+"pay": 180500.0,
+"terms": [
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [],
+"title": "Senior Product Designer, Trading",
+"url": "https://boards.greenhouse.io/robinhood/jobs/8457021?t=gh_src=&gh_jid=8457021"
+},
 "gh8457531": {
 "dept": "Money Design",
 "first_seen": "2026-12-17",
@@ -2260,6 +2222,22 @@
 "themes": [],
 "title": "Senior Product Designer, Banking",
 "url": "https://boards.greenhouse.io/robinhood/jobs/8457531?t=gh_src=&gh_jid=8457531"
+},
+"gh8457759": {
+"dept": "Platforms Governance Division",
+"first_seen": "2026-12-21",
+"loc": "Chicago, IL; Denver, CO; Westlake, TX",
+"pay": 134000.0,
+"terms": [
+"FinCEN",
+"Procedures",
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [],
+"title": "Manager of Quality & Supervision",
+"url": "https://boards.greenhouse.io/robinhood/jobs/8457759?t=gh_src=&gh_jid=8457759"
 },
 "gh8458813": {
 "dept": "Enterprise Technology Division",
@@ -2643,7 +2621,7 @@
 "dept": "Brokerage Engineering",
 "first_seen": "2026-12-17",
 "loc": "Menlo Park, CA; New York, NY",
-"pay": 250000.0,
+"pay": 180500.0,
 "terms": [
 "Zone 1",
 "Zone 2",
@@ -2769,6 +2747,20 @@
 "themes": [],
 "title": "Fraud Investigator",
 "url": "https://boards.greenhouse.io/robinhood/jobs/8477226?t=gh_src=&gh_jid=8477226"
+},
+"gh8477277": {
+"dept": "Physical Security Workplace and Real Estate",
+"first_seen": "2026-12-21",
+"loc": "New York, NY",
+"pay": 92500.0,
+"terms": [
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [],
+"title": "Workplace Operations Specialist",
+"url": "https://boards.greenhouse.io/robinhood/jobs/8477277?t=gh_src=&gh_jid=8477277"
 },
 "gh8477674": {
 "dept": "Brokerage Engineering",
@@ -2919,7 +2911,7 @@
 "gh8488643": {
 "dept": "Brokerage Engineering",
 "first_seen": "2026-12-17",
-"loc": "Menlo Park, CA",
+"loc": "Menlo Park, CA; New York, NY",
 "pay": 213000.0,
 "terms": [
 "Zone 1",
@@ -2931,5 +2923,43 @@
 ],
 "title": "Senior Software Engineer, Agentic Trading.",
 "url": "https://boards.greenhouse.io/robinhood/jobs/8488643?t=gh_src=&gh_jid=8488643"
+},
+"gh8496628": {
+"dept": "ENG Infrastructure",
+"first_seen": "2026-12-21",
+"loc": "Toronto, Canada",
+"pay": 148000.0,
+"terms": [],
+"themes": [],
+"title": "Software Developer, Compute",
+"url": "https://boards.greenhouse.io/robinhood/jobs/8496628?t=gh_src=&gh_jid=8496628"
+},
+"gh8498950": {
+"dept": "Enterprise Technology Division",
+"first_seen": "2026-12-21",
+"loc": "Denver, CO",
+"pay": null,
+"terms": [
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [],
+"title": "Support Engineer",
+"url": "https://boards.greenhouse.io/robinhood/jobs/8498950?t=gh_src=&gh_jid=8498950"
+},
+"gh8500641": {
+"dept": "Brokerage Engineering",
+"first_seen": "2026-12-21",
+"loc": "Bellevue, WA",
+"pay": 250000.0,
+"terms": [
+"Zone 1",
+"Zone 2",
+"Zone 3"
+],
+"themes": [],
+"title": "Staff Software Engineer",
+"url": "https://boards.greenhouse.io/robinhood/jobs/8500641?t=gh_src=&gh_jid=8500641"
 }
 }

@@ -11,20 +11,6 @@
 "title": "Senior Solutions Architect (NATO)",
 "url": "https://jobs.elastic.co/jobs?gh_jid=7349982&gh_jid=7349982"
 },
-"gh7447236": {
-"dept": "Consulting - Global - COE",
-"first_seen": "2026-12-17",
-"loc": "India",
-"pay": null,
-"terms": [
-"GenAI"
-],
-"themes": [
-"ai"
-],
-"title": "Consulting Architect - Search",
-"url": "https://jobs.elastic.co/jobs?gh_jid=7447236&gh_jid=7447236"
-},
 "gh7447246": {
 "dept": "Consulting - Global - COE",
 "first_seen": "2026-12-17",
@@ -34,16 +20,6 @@
 "themes": [],
 "title": "Consulting Architect - Observability",
 "url": "https://jobs.elastic.co/jobs?gh_jid=7447246&gh_jid=7447246"
-},
-"gh7447426": {
-"dept": "Consulting - Global - COE",
-"first_seen": "2026-12-17",
-"loc": "India",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Consulting Architect - Platform",
-"url": "https://jobs.elastic.co/jobs?gh_jid=7447426&gh_jid=7447426"
 },
 "gh7621743": {
 "dept": "SA - APJ - Management and Support",
@@ -225,16 +201,6 @@
 "title": "Elastic Consulting Architect - Public Sector",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8018328&gh_jid=8018328"
 },
-"gh8026175": {
-"dept": "Sales - Public Sector - UKI",
-"first_seen": "2026-12-17",
-"loc": "United Kingdom",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Public Sector Partner Manager",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8026175&gh_jid=8026175"
-},
 "gh8028261": {
 "dept": "SSC",
 "first_seen": "2026-12-17",
@@ -321,7 +287,7 @@
 "gh8045325": {
 "dept": "Sales - Public Sector - UKI",
 "first_seen": "2026-12-17",
-"loc": "London, United Kingdom",
+"loc": "United Kingdom",
 "pay": null,
 "terms": [
 "RevOps"
@@ -329,7 +295,7 @@
 "themes": [
 "restructuring"
 ],
-"title": "Public Sector Account Executive (Education)",
+"title": "Public Sector Account Executive ",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8045325&gh_jid=8045325"
 },
 "gh8047165": {
@@ -643,6 +609,16 @@
 "title": "Mid Market Account Executive",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8153277&gh_jid=8153277"
 },
+"gh8155959": {
+"dept": "Consulting - Global - COE",
+"first_seen": "2026-12-21",
+"loc": "Bangalore, India",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Manager, Consulting",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8155959&gh_jid=8155959"
+},
 "gh8156239": {
 "dept": "SA - APJ - Japan",
 "first_seen": "2026-12-17",
@@ -753,16 +729,6 @@
 "title": "Senior Site Reliability Engineer (Hosted Infra)",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8166580&gh_jid=8166580"
 },
-"gh8168982": {
-"dept": "SDR - APJ",
-"first_seen": "2026-12-17",
-"loc": "Singapore",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Senior Sales Development Representative (Korean speaking)",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8168982&gh_jid=8168982"
-},
 "gh8169102": {
 "dept": "Platform - Elasticsearch",
 "first_seen": "2026-12-17",
@@ -796,6 +762,20 @@
 "themes": [],
 "title": "Senior Software Developer - Query Engine, Database Internals - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8174948&gh_jid=8174948"
+},
+"gh8176627": {
+"dept": "Sales - EMEA - Central",
+"first_seen": "2026-12-21",
+"loc": "Germany",
+"pay": null,
+"terms": [
+"RevOps"
+],
+"themes": [
+"restructuring"
+],
+"title": "Enterprise Account Executive",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8176627&gh_jid=8176627"
 },
 "gh8176967": {
 "dept": "Platform - SRE",
@@ -1376,7 +1356,7 @@
 "dept": "Consulting - AMER",
 "first_seen": "2026-12-17",
 "loc": "Colorado, United States",
-"pay": 171300.0,
+"pay": 214100.0,
 "terms": [],
 "themes": [],
 "title": "Senior Services Sales Executive, Strategic Accounts \u2014 Americas West",
@@ -1558,16 +1538,6 @@
 ],
 "title": "Enterprise Account Executive - Mid-Atlantic",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8303149&gh_jid=8303149"
-},
-"gh8303377": {
-"dept": "Sales - EMEA - Emerging",
-"first_seen": "2026-12-17",
-"loc": "Poland",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Security Enterprise Account Executive",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8303377&gh_jid=8303377"
 },
 "gh8303379": {
 "dept": "Sales - APJ - Japan",
@@ -1992,7 +1962,7 @@
 "dept": "Consulting - AMER",
 "first_seen": "2026-12-17",
 "loc": "California, United States",
-"pay": 171300.0,
+"pay": 214100.0,
 "terms": [],
 "themes": [],
 "title": " Senior Services Sales Executive, Strategic Accounts \u2014 Americas West",
@@ -3127,18 +3097,6 @@
 "title": "Workplace Experience Manager",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8435426&gh_jid=8435426"
 },
-"gh8435432": {
-"dept": "Marketing Operations",
-"first_seen": "2026-12-17",
-"loc": "Bangalore, India",
-"pay": null,
-"terms": [
-"MarTech"
-],
-"themes": [],
-"title": "Associate, Marketing Operations",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8435432&gh_jid=8435432"
-},
 "gh8438482": {
 "dept": "Platform - Data and Compute",
 "first_seen": "2026-12-17",
@@ -3354,7 +3312,7 @@
 "gh8463919": {
 "dept": "Accounting",
 "first_seen": "2026-12-17",
-"loc": "Costa Rica",
+"loc": "Brazil; Costa Rica",
 "pay": null,
 "terms": [],
 "themes": [],
@@ -3399,6 +3357,16 @@
 "themes": [],
 "title": "Senior Product Manager - Self service cloud",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8464080&gh_jid=8464080"
+},
+"gh8464121": {
+"dept": "Customer Architects - AMER",
+"first_seen": "2026-12-21",
+"loc": "United States",
+"pay": 138800.0,
+"terms": [],
+"themes": [],
+"title": "Principal Customer Architect - Strategic Accounts (Post-Sales)",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8464121&gh_jid=8464121"
 },
 "gh8464361": {
 "dept": "Sales - AMER East",
@@ -3558,6 +3526,16 @@
 "title": "Sr Analyst, Sales Comp",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8485537&gh_jid=8485537"
 },
+"gh8487240": {
+"dept": "Sales Strategy & Operations",
+"first_seen": "2026-12-21",
+"loc": "Barcelona, Spain",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Partner Revenue Strategy & Operations Manager",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8487240&gh_jid=8487240"
+},
 "gh8487248": {
 "dept": "Partners - EMEA",
 "first_seen": "2026-12-17",
@@ -3603,6 +3581,34 @@
 ],
 "title": "Senior Product Design Manager",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8488753&gh_jid=8488753"
+},
+"gh8493938": {
+"dept": "Platform - Application Experience",
+"first_seen": "2026-12-21",
+"loc": "Spain",
+"pay": null,
+"terms": [
+"Engineer II"
+],
+"themes": [],
+"title": "Software Engineer II - Kibana Platform Security",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8493938&gh_jid=8493938"
+},
+"gh8493942": {
+"dept": "Platform - Application Experience",
+"first_seen": "2026-12-21",
+"loc": "Spain",
+"pay": null,
+"terms": [
+"NodeJS",
+"NodeJS 2",
+"TypeScript 3"
+],
+"themes": [
+"ai"
+],
+"title": "Backend Software Engineer - Response Ops (Application Experience)",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8493942&gh_jid=8493942"
 },
 "gh8494028": {
 "dept": "Obs - Application Observability",
@@ -3664,6 +3670,20 @@
 "title": "Senior Software Engineer - Agent Framework ",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8495047&gh_jid=8495047"
 },
+"gh8495395": {
+"dept": "Sales - Public Sector - SLED",
+"first_seen": "2026-12-21",
+"loc": "United States",
+"pay": 146250.0,
+"terms": [
+"RevOps"
+],
+"themes": [
+"restructuring"
+],
+"title": "Public Sector Account Executive - Arkansas/Louisiana ",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8495395&gh_jid=8495395"
+},
 "gh8495652": {
 "dept": "Legal - Commercial",
 "first_seen": "2026-12-17",
@@ -3683,5 +3703,141 @@
 "themes": [],
 "title": "Senior Procurement Attorney",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8496639&gh_jid=8496639"
+},
+"gh8496979": {
+"dept": "HR Operations",
+"first_seen": "2026-12-21",
+"loc": "Spain",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Total Rewards Analyst",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8496979&gh_jid=8496979"
+},
+"gh8496981": {
+"dept": "Campaigns and Digital Marketing",
+"first_seen": "2026-12-21",
+"loc": "United States",
+"pay": 138000.0,
+"terms": [],
+"themes": [],
+"title": "Digital Marketing Manager - Global",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8496981&gh_jid=8496981"
+},
+"gh8498362": {
+"dept": "Sales - AMER MidMarket",
+"first_seen": "2026-12-21",
+"loc": "Chicago, IL",
+"pay": 121900.0,
+"terms": [
+"RevOps"
+],
+"themes": [
+"restructuring"
+],
+"title": "Enterprise Account Executive - Chicago, IL",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8498362&gh_jid=8498362"
+},
+"gh8498666": {
+"dept": "Sales - EMEA - North",
+"first_seen": "2026-12-21",
+"loc": "The Netherlands",
+"pay": null,
+"terms": [
+"RevOps"
+],
+"themes": [],
+"title": "Enterprise Account Executive",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8498666&gh_jid=8498666"
+},
+"gh8500541": {
+"dept": "SDR - APJ",
+"first_seen": "2026-12-21",
+"loc": "Tokyo, Japan",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Sales Development Representative (Japanese speaking)",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8500541&gh_jid=8500541"
+},
+"gh8501597": {
+"dept": "Sales - Public Sector - SLED",
+"first_seen": "2026-12-21",
+"loc": "United States",
+"pay": null,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "SLED Enterprise Account Executive - Northern California",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8501597&gh_jid=8501597"
+},
+"gh8501880": {
+"dept": "Platform - Application Experience",
+"first_seen": "2026-12-21",
+"loc": "Portugal",
+"pay": null,
+"terms": [
+"NodeJS",
+"NodeJS 2",
+"TypeScript 3"
+],
+"themes": [
+"ai"
+],
+"title": "Backend Software Engineer - Response Ops (Application Experience)",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8501880&gh_jid=8501880"
+},
+"gh8501881": {
+"dept": "Platform - Application Experience",
+"first_seen": "2026-12-21",
+"loc": "Greece",
+"pay": null,
+"terms": [
+"NodeJS",
+"NodeJS 2",
+"TypeScript 3"
+],
+"themes": [
+"ai"
+],
+"title": "Backend Software Engineer - Response Ops (Application Experience)",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8501881&gh_jid=8501881"
+},
+"gh8501889": {
+"dept": "Platform - Application Experience",
+"first_seen": "2026-12-21",
+"loc": "Portugal",
+"pay": null,
+"terms": [
+"Engineer II"
+],
+"themes": [],
+"title": "Software Engineer II - Kibana Platform Security",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8501889&gh_jid=8501889"
+},
+"gh8501890": {
+"dept": "Platform - Application Experience",
+"first_seen": "2026-12-21",
+"loc": "Greece",
+"pay": null,
+"terms": [
+"Engineer II"
+],
+"themes": [],
+"title": "Software Engineer II - Kibana Platform Security",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8501890&gh_jid=8501890"
+},
+"gh8501891": {
+"dept": "Platform - Application Experience",
+"first_seen": "2026-12-21",
+"loc": "United Kingdom",
+"pay": null,
+"terms": [
+"Engineer II"
+],
+"themes": [],
+"title": "Software Engineer II - Kibana Platform Security",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8501891&gh_jid=8501891"
 }
 }

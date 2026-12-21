@@ -287,20 +287,6 @@
 "title": "Client Account Manager, Large Customer Sales (Tech)",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8049518"
 },
-"gh8049762": {
-"dept": "SRE & Program Mgmt",
-"first_seen": "2026-12-17",
-"loc": "Remote - United States",
-"pay": 233500.0,
-"terms": [
-"Management",
-"Manager",
-"Managers"
-],
-"themes": [],
-"title": "Staff Technical Program Manager",
-"url": "https://job-boards.greenhouse.io/reddit/jobs/8049762"
-},
 "gh8049901": {
 "dept": "Consumer Engineering",
 "first_seen": "2026-12-17",
@@ -318,7 +304,7 @@
 "pay": 260450.0,
 "terms": [],
 "themes": [],
-"title": "Staff Data Scientist - Ads Measurement, Signals, Privacy",
+"title": "Staff Data Scientist - Ads Measurement, Signals, Privacy ",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8072076"
 },
 "gh8075185": {
@@ -348,11 +334,11 @@
 "gh8103609": {
 "dept": "Data Science",
 "first_seen": "2026-12-17",
-"loc": "Remote - British Columbia, Canada",
+"loc": "Remote - Ontario, Canada",
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "Staff Data Scientist - Ads Measurement, Signals, Privacy",
+"title": "Staff Data Scientist - Ads Measurement, Signals, Privacy ",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8103609"
 },
 "gh8104403": {
@@ -392,6 +378,16 @@
 "title": "Client Partner, Startups",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8114666"
 },
+"gh8120566": {
+"dept": "User Experience",
+"first_seen": "2026-12-21",
+"loc": "Remote - United States",
+"pay": 233500.0,
+"terms": [],
+"themes": [],
+"title": "Staff Product Designer, Presence",
+"url": "https://job-boards.greenhouse.io/reddit/jobs/8120566"
+},
 "gh8122606": {
 "dept": "ML & Search",
 "first_seen": "2026-12-17",
@@ -405,16 +401,6 @@
 ],
 "title": "Senior Staff Machine Learning Engineer, Feed Relevance",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8122606"
-},
-"gh8122887": {
-"dept": "User Experience",
-"first_seen": "2026-12-17",
-"loc": "Remote - United States",
-"pay": 294950.0,
-"terms": [],
-"themes": [],
-"title": "Principal UX Engineer, Ads",
-"url": "https://job-boards.greenhouse.io/reddit/jobs/8122887"
 },
 "gh8125507": {
 "dept": "ML & Search",
@@ -457,18 +443,6 @@
 "themes": [],
 "title": "Staff Software Engineer , Observability",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8131228"
-},
-"gh8139781": {
-"dept": "Infrastructure",
-"first_seen": "2026-12-17",
-"loc": "Remote - United States",
-"pay": 197050.0,
-"terms": [
-"Tier-0"
-],
-"themes": [],
-"title": "Software Engineer, Content Platform",
-"url": "https://job-boards.greenhouse.io/reddit/jobs/8139781"
 },
 "gh8140121": {
 "dept": "Sales",
@@ -539,18 +513,6 @@
 "themes": [],
 "title": "Product Manager, Ecosystem Relevance",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8148055"
-},
-"gh8148089": {
-"dept": "Legal",
-"first_seen": "2026-12-17",
-"loc": "Remote - United States",
-"pay": 319200.0,
-"terms": [
-"Management"
-],
-"themes": [],
-"title": "Associate General Counsel, Ads Product",
-"url": "https://job-boards.greenhouse.io/reddit/jobs/8148089"
 },
 "gh8157275": {
 "dept": "Ads Product & Engineering",
@@ -640,18 +602,6 @@
 "themes": [],
 "title": "Senior Client Partner, Startups",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8196990"
-},
-"gh8203478": {
-"dept": "Security, Privacy & Assurance",
-"first_seen": "2026-12-17",
-"loc": "Remote - United States",
-"pay": 276000.0,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Staff Machine Learning Engineer, AI Security",
-"url": "https://job-boards.greenhouse.io/reddit/jobs/8203478"
 },
 "gh8204924": {
 "dept": "Safety - Tech & Ops",
@@ -959,6 +909,18 @@
 "title": "Staff Software Engineer, iOS Platform",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8311209"
 },
+"gh8316020": {
+"dept": "Ads Product & Engineering",
+"first_seen": "2026-12-21",
+"loc": "Remote - United States",
+"pay": 228950.0,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Senior Product Manager, Ads Ranking",
+"url": "https://job-boards.greenhouse.io/reddit/jobs/8316020"
+},
 "gh8318010": {
 "dept": "Community",
 "first_seen": "2026-12-17",
@@ -1175,18 +1137,6 @@
 "title": "Senior SRE, Site Experience",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8369767"
 },
-"gh8372525": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "San Francisco, CA",
-"pay": 234000.0,
-"terms": [
-"Minimum 3"
-],
-"themes": [],
-"title": "Senior Manager, Mid-Market Sales (Signature Goods)",
-"url": "https://job-boards.greenhouse.io/reddit/jobs/8372525"
-},
 "gh8373909": {
 "dept": "Consumer Engineering",
 "first_seen": "2026-12-17",
@@ -1250,18 +1200,6 @@
 "themes": [],
 "title": "Senior Client Partner, Large Customer Sales \u2013 DACH",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8398820"
-},
-"gh8399227": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "New York City, NY",
-"pay": 193150.0,
-"terms": [
-"KarmaLab"
-],
-"themes": [],
-"title": "Manager, Creative Strategy",
-"url": "https://job-boards.greenhouse.io/reddit/jobs/8399227"
 },
 "gh8399795": {
 "dept": "Sales",
@@ -1357,42 +1295,6 @@
 "title": "Lead, Agency Development (Indies)",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8404527"
 },
-"gh8406144": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "Chicago, IL",
-"pay": 193150.0,
-"terms": [
-"KarmaLab"
-],
-"themes": [],
-"title": "Manager, Creative Strategy",
-"url": "https://job-boards.greenhouse.io/reddit/jobs/8406144"
-},
-"gh8406146": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "Los Angeles, CA",
-"pay": 193150.0,
-"terms": [
-"KarmaLab"
-],
-"themes": [],
-"title": "Manager, Creative Strategy",
-"url": "https://job-boards.greenhouse.io/reddit/jobs/8406146"
-},
-"gh8406151": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "San Francisco, CA",
-"pay": 193150.0,
-"terms": [
-"KarmaLab"
-],
-"themes": [],
-"title": "Manager, Creative Strategy",
-"url": "https://job-boards.greenhouse.io/reddit/jobs/8406151"
-},
 "gh8407162": {
 "dept": "Ads Product & Engineering",
 "first_seen": "2026-12-17",
@@ -1416,18 +1318,6 @@
 "themes": [],
 "title": "Senior Client Partner, Large Customer Sales (Retail)",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8407605"
-},
-"gh8411613": {
-"dept": "Data Science",
-"first_seen": "2026-12-17",
-"loc": "Remote - United States",
-"pay": 228950.0,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Senior Software Engineer, AI & Science Platform",
-"url": "https://job-boards.greenhouse.io/reddit/jobs/8411613"
 },
 "gh8411910": {
 "dept": "Sales",
@@ -1648,6 +1538,16 @@
 "themes": [],
 "title": "Senior Client Account Manager, App Dev Enterprise",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8442276"
+},
+"gh8443418": {
+"dept": "Sales",
+"first_seen": "2026-12-21",
+"loc": "New York City, NY",
+"pay": 126000.0,
+"terms": [],
+"themes": [],
+"title": "Client Account Manager, Large Customer Sales (Media & Entertainment)",
+"url": "https://job-boards.greenhouse.io/reddit/jobs/8443418"
 },
 "gh8444076": {
 "dept": "Ads Product & Engineering",
@@ -1989,5 +1889,50 @@
 ],
 "title": "Learning Architect, AI Readiness",
 "url": "https://job-boards.greenhouse.io/reddit/jobs/8495460"
+},
+"gh8498140": {
+"dept": "Sales",
+"first_seen": "2026-12-21",
+"loc": "New York City, NY",
+"pay": 216100.0,
+"terms": [],
+"themes": [],
+"title": "Revenue Strategy & Operations Lead",
+"url": "https://job-boards.greenhouse.io/reddit/jobs/8498140"
+},
+"gh8500842": {
+"dept": "Legal",
+"first_seen": "2026-12-21",
+"loc": "Remote - Ireland",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Trust & Safety Policy - User Rights Policy Senior Specialist (IE)",
+"url": "https://job-boards.greenhouse.io/reddit/jobs/8500842"
+},
+"gh8501777": {
+"dept": "Ads Product & Engineering",
+"first_seen": "2026-12-21",
+"loc": "Remote - United States",
+"pay": 216250.0,
+"terms": [
+"AdTech",
+"OpenID"
+],
+"themes": [
+"launch"
+],
+"title": "Senior Business Engineer - Ads",
+"url": "https://job-boards.greenhouse.io/reddit/jobs/8501777"
+},
+"gh8506000": {
+"dept": "Sales",
+"first_seen": "2026-12-21",
+"loc": "London, United Kingdom",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Client Partner, Large Customer Sales - UK",
+"url": "https://job-boards.greenhouse.io/reddit/jobs/8506000"
 }
 }

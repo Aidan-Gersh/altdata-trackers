@@ -158,18 +158,6 @@
 "title": "Medical Assistant (Somerset/Middlesex, NJ)",
 "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8211196"
 },
-"gh8220741": {
-"dept": "Medicare Advantage Plan",
-"first_seen": "2026-12-17",
-"loc": "Remote - USA",
-"pay": 270000.0,
-"terms": [
-"InterQual"
-],
-"themes": [],
-"title": "Physician Advisor \u2013 (P2P) Medical Reviewer (1099 Contractor) ",
-"url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8220741"
-},
 "gh8236764": {
 "dept": "Product Management",
 "first_seen": "2026-12-17",
@@ -586,7 +574,7 @@
 "dept": "Utilization Management & Appeals",
 "first_seen": "2026-12-17",
 "loc": "Remote - USA",
-"pay": 278650.0,
+"pay": 273650.0,
 "terms": [
 "First 6",
 "First 90"
@@ -606,5 +594,20 @@
 "themes": [],
 "title": "IHC | Nurse Practitioner |  Burlington/Camden, NJ",
 "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8487397"
+},
+"gh8488476": {
+"dept": "Innovation & Delivery",
+"first_seen": "2026-12-21",
+"loc": "Field - Georgia",
+"pay": 175000.0,
+"terms": [
+"BizOps",
+"First 6",
+"First 90",
+"Lead"
+],
+"themes": [],
+"title": "Special Projects Lead - Office of the CEO",
+"url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8488476"
 }
 }

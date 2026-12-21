@@ -1,16 +1,4 @@
 {
-"gh8430552002": {
-"dept": "Core Rider",
-"first_seen": "2026-12-17",
-"loc": "San Francisco, CA",
-"pay": 183150.0,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Senior Machine Learning Engineer, Recommendations",
-"url": "https://app.careerpuck.com/job-board/lyft/job/8430552002?gh_jid=8430552002"
-},
 "gh8445493002": {
 "dept": "Lyft Business",
 "first_seen": "2026-12-17",
@@ -55,30 +43,6 @@
 "title": "Staff Product Manager, Core Rider",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8614717002?gh_jid=8614717002"
 },
-"gh8623113002": {
-"dept": "Growth",
-"first_seen": "2026-12-17",
-"loc": "San Francisco, CA",
-"pay": 144000.0,
-"terms": [
-"Lyft"
-],
-"themes": [],
-"title": "Growth Marketing Manager, Lifecycle",
-"url": "https://app.careerpuck.com/job-board/lyft/job/8623113002?gh_jid=8623113002"
-},
-"gh8623242002": {
-"dept": "Growth",
-"first_seen": "2026-12-17",
-"loc": "New York, NY",
-"pay": 144000.0,
-"terms": [
-"Lyft"
-],
-"themes": [],
-"title": "Growth Marketing Manager, Lifecycle",
-"url": "https://app.careerpuck.com/job-board/lyft/job/8623242002?gh_jid=8623242002"
-},
 "gh8627439002": {
 "dept": "Rider Leadership",
 "first_seen": "2026-12-17",
@@ -109,20 +73,6 @@
 "title": "Analytics Lead, SCC",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8648040002?gh_jid=8648040002"
 },
-"gh8657497002": {
-"dept": "Applied AI",
-"first_seen": "2026-12-17",
-"loc": "Toronto, Canada",
-"pay": null,
-"terms": [
-"LangChain"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Software Engineer, AI Entries",
-"url": "https://app.careerpuck.com/job-board/lyft/job/8657497002?gh_jid=8657497002"
-},
 "gh8662205002": {
 "dept": "SCC Tech",
 "first_seen": "2026-12-17",
@@ -152,16 +102,6 @@
 ],
 "title": "Machine Learning Engineer, Safety and Customer Care AI",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8684440002?gh_jid=8684440002"
-},
-"gh8688631002": {
-"dept": "Lyft Business",
-"first_seen": "2026-12-17",
-"loc": "San Francisco, CA",
-"pay": 198000.0,
-"terms": [],
-"themes": [],
-"title": "Staff Software Engineer, Lyft Business",
-"url": "https://app.careerpuck.com/job-board/lyft/job/8688631002?gh_jid=8688631002"
 },
 "gh8693500002": {
 "dept": "Mapping",
@@ -858,16 +798,6 @@
 "title": "Senior Software Engineer, Forecasting & Real-Time Optimization",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8927340002?gh_jid=8927340002"
 },
-"gh8927736002": {
-"dept": "Growth",
-"first_seen": "2026-12-17",
-"loc": "Toronto, Canada",
-"pay": 137250.0,
-"terms": [],
-"themes": [],
-"title": "Growth Marketing Manager, Lifecycle",
-"url": "https://app.careerpuck.com/job-board/lyft/job/8927736002?gh_jid=8927736002"
-},
 "gh8927794002": {
 "dept": "Accounting, Tax, & Governance",
 "first_seen": "2026-12-17",
@@ -905,18 +835,6 @@
 "themes": [],
 "title": "SVP, Chief Communications Officer",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8927801002?gh_jid=8927801002"
-},
-"gh8930438002": {
-"dept": "Growth",
-"first_seen": "2026-12-17",
-"loc": "Seattle, WA",
-"pay": 132480.0,
-"terms": [
-"Lyft"
-],
-"themes": [],
-"title": "Growth Marketing Manager, Lifecycle",
-"url": "https://app.careerpuck.com/job-board/lyft/job/8930438002?gh_jid=8930438002"
 },
 "gh8931413002": {
 "dept": "Lyft Ads",
@@ -1169,16 +1087,6 @@
 "title": "People Business Partner",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8952244002?gh_jid=8952244002"
 },
-"gh8952328002": {
-"dept": "Lyft Ads",
-"first_seen": "2026-12-17",
-"loc": "San Francisco, CA",
-"pay": 87300.0,
-"terms": [],
-"themes": [],
-"title": "Account Manager, Lyft Ads",
-"url": "https://app.careerpuck.com/job-board/lyft/job/8952328002?gh_jid=8952328002"
-},
 "gh8957597002": {
 "dept": "Executive",
 "first_seen": "2026-12-17",
@@ -1296,16 +1204,6 @@
 "themes": [],
 "title": "Partenaire ex\u00e9cutif(ve) d\u2019affaires",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8966127002?gh_jid=8966127002"
-},
-"gh8967678002": {
-"dept": "Global Growth Tech",
-"first_seen": "2026-12-17",
-"loc": "Toronto, Canada",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Staff Engineer, Luxury",
-"url": "https://app.careerpuck.com/job-board/lyft/job/8967678002?gh_jid=8967678002"
 },
 "gh8968566002": {
 "dept": "Driver Experience",
@@ -1648,5 +1546,69 @@
 "themes": [],
 "title": "Data Scientist, Algorithms - Integrity & Identity",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8986952002?gh_jid=8986952002"
+},
+"gh8988738002": {
+"dept": "Rider Science & Analytics",
+"first_seen": "2026-12-21",
+"loc": "San Francisco, CA",
+"pay": 198000.0,
+"terms": [],
+"themes": [],
+"title": "Staff Data Scientist, Rider Experience",
+"url": "https://app.careerpuck.com/job-board/lyft/job/8988738002?gh_jid=8988738002"
+},
+"gh8989165002": {
+"dept": "Rider Science & Analytics",
+"first_seen": "2026-12-21",
+"loc": "New York, NY",
+"pay": 198000.0,
+"terms": [],
+"themes": [],
+"title": "Staff Data Scientist, Rider Experience",
+"url": "https://app.careerpuck.com/job-board/lyft/job/8989165002?gh_jid=8989165002"
+},
+"gh8989741002": {
+"dept": "Media & Lyft Business",
+"first_seen": "2026-12-21",
+"loc": "New York, NY",
+"pay": 99000.0,
+"terms": [
+"EcoBici"
+],
+"themes": [],
+"title": "Executive Business Partner",
+"url": "https://app.careerpuck.com/job-board/lyft/job/8989741002?gh_jid=8989741002"
+},
+"gh8989760002": {
+"dept": "Risk Solutions",
+"first_seen": "2026-12-21",
+"loc": "U.S. Anywhere",
+"pay": 116230.0,
+"terms": [],
+"themes": [],
+"title": "Claims Partner Manager",
+"url": "https://app.careerpuck.com/job-board/lyft/job/8989760002?gh_jid=8989760002"
+},
+"gh8989764002": {
+"dept": "LUS Supply Chain",
+"first_seen": "2026-12-21",
+"loc": "New York, NY",
+"pay": 99000.0,
+"terms": [],
+"themes": [],
+"title": "Customs Compliance Manager",
+"url": "https://app.careerpuck.com/job-board/lyft/job/8989764002?gh_jid=8989764002"
+},
+"gh8993375002": {
+"dept": "Finance",
+"first_seen": "2026-12-21",
+"loc": "San Francisco, CA",
+"pay": 247500.0,
+"terms": [
+"Big 4"
+],
+"themes": [],
+"title": "Senior Director, Global Accounting Operations",
+"url": "https://app.careerpuck.com/job-board/lyft/job/8993375002?gh_jid=8993375002"
 }
 }

@@ -41,6 +41,19 @@
 "title": "Machine Learning Engineer Manager",
 "url": "https://jobs.ashbyhq.com/nubank/03eb3439-68a5-44fb-b42d-a12e44f6357c"
 },
+"ab048e4138-07ad-477f-8a03-32c6b051123d": {
+"dept": "Engineer",
+"first_seen": "2026-12-21",
+"loc": "Bogota",
+"pay": null,
+"terms": [
+"NuCare",
+"NuLanguage"
+],
+"themes": [],
+"title": "Senior Software Engineer \u2013 Bogot\u00e1, Colombia (Hybrid)",
+"url": "https://jobs.ashbyhq.com/nubank/048e4138-07ad-477f-8a03-32c6b051123d"
+},
 "ab0c21f59c-8ec9-49d9-9dcd-7576d0fe1e04": {
 "dept": "Enterprise Functions",
 "first_seen": "2026-12-17",
@@ -189,20 +202,18 @@
 "title": "Lead Business Analyst",
 "url": "https://jobs.ashbyhq.com/nubank/237d0d31-1a22-43d5-88bd-7a4a5fb95005"
 },
-"ab24835c62-cdc3-4d97-9363-4a2b50e27daa": {
+"ab28507a7c-d3f3-41ca-93c7-8517dd2602ca": {
 "dept": "Enterprise Functions",
-"first_seen": "2026-12-17",
-"loc": "Ciudad de M\u00e9xico",
+"first_seen": "2026-12-21",
+"loc": "S\u00e3o Paulo",
 "pay": null,
 "terms": [
 "NuCare",
 "NuLanguage"
 ],
-"themes": [
-"restructuring"
-],
-"title": "FP&A - Credit Products & Strategic Planning",
-"url": "https://jobs.ashbyhq.com/nubank/24835c62-cdc3-4d97-9363-4a2b50e27daa"
+"themes": [],
+"title": "Investment Products Specialist (Variable Income)",
+"url": "https://jobs.ashbyhq.com/nubank/28507a7c-d3f3-41ca-93c7-8517dd2602ca"
 },
 "ab2c76d5fa-683a-4ac7-ae9d-598dd8589e66": {
 "dept": "Engineer",
@@ -344,6 +355,19 @@
 ],
 "title": "Consumer Compliance Lead - Product Advisory & Testing",
 "url": "https://jobs.ashbyhq.com/nubank/3f632203-21c5-41ff-a850-f34d1852e73c"
+},
+"ab4315370d-4a5f-45a9-b306-8ea5b86adac8": {
+"dept": "Business Analyst",
+"first_seen": "2026-12-21",
+"loc": "Miami",
+"pay": null,
+"terms": [
+"NuCare",
+"NuLanguage"
+],
+"themes": [],
+"title": "Staff Business Analyst",
+"url": "https://jobs.ashbyhq.com/nubank/4315370d-4a5f-45a9-b306-8ea5b86adac8"
 },
 "ab45289ad4-22de-4b1b-b081-5fbeaa3c5bb6": {
 "dept": "Enterprise Functions",
@@ -878,18 +902,6 @@
 "title": "Controllership Analyst (accounting specifications) ",
 "url": "https://jobs.ashbyhq.com/nubank/aa25e6c5-9645-47b5-8d93-35c97475e8f6"
 },
-"abadf23662-7d87-4df1-b1fd-456dbe4d2f22": {
-"dept": "People",
-"first_seen": "2026-12-17",
-"loc": "S\u00e3o Paulo",
-"pay": null,
-"terms": [
-"NuOnboarding"
-],
-"themes": [],
-"title": "Culture Senior Specialist ",
-"url": "https://jobs.ashbyhq.com/nubank/adf23662-7d87-4df1-b1fd-456dbe4d2f22"
-},
 "abae82b25f-c815-41bb-8c77-b47069c90908": {
 "dept": "Enterprise Functions",
 "first_seen": "2026-12-17",
@@ -904,6 +916,21 @@
 "themes": [],
 "title": "Community-Led Growth Senior Specialist",
 "url": "https://jobs.ashbyhq.com/nubank/ae82b25f-c815-41bb-8c77-b47069c90908"
+},
+"abb0e54e86-c328-47da-a930-0808c69fedab": {
+"dept": "Executive",
+"first_seen": "2026-12-21",
+"loc": "Palo Alto",
+"pay": null,
+"terms": [
+"NuCare",
+"NuLanguage"
+],
+"themes": [
+"ai"
+],
+"title": "Principal Engineer (AI - Agentic Development) - US",
+"url": "https://jobs.ashbyhq.com/nubank/b0e54e86-c328-47da-a930-0808c69fedab"
 },
 "abb0e9ff66-853b-4983-a125-a8ac1910050a": {
 "dept": "Enterprise Functions",
@@ -1047,20 +1074,6 @@
 "title": "Staff Software Engineer, Product Workflow Reinvention",
 "url": "https://jobs.ashbyhq.com/nubank/cce0d503-c999-48fb-948b-ff3851b2f0a9"
 },
-"abcf13647b-3363-429d-966d-fe063c599141": {
-"dept": "Engineer",
-"first_seen": "2026-12-17",
-"loc": "S\u00e3o Paulo",
-"pay": null,
-"terms": [
-"AppSec",
-"NuCare",
-"NuLanguage"
-],
-"themes": [],
-"title": "Lead Security Engineer - Vulnerability Management",
-"url": "https://jobs.ashbyhq.com/nubank/cf13647b-3363-429d-966d-fe063c599141"
-},
 "abd3f6c80b-d627-43b3-98a0-1e523cfb5cfc": {
 "dept": "Enterprise Functions",
 "first_seen": "2026-12-17",
@@ -1073,19 +1086,6 @@
 "themes": [],
 "title": "Internal Audit Senior Specialist ",
 "url": "https://jobs.ashbyhq.com/nubank/d3f6c80b-d627-43b3-98a0-1e523cfb5cfc"
-},
-"abd4890c44-a1c2-4e57-a8c0-edda18d3d287": {
-"dept": "Business Analyst",
-"first_seen": "2026-12-17",
-"loc": "S\u00e3o Paulo",
-"pay": null,
-"terms": [
-"NuCare",
-"NuLanguage"
-],
-"themes": [],
-"title": "Staff Business Analyst",
-"url": "https://jobs.ashbyhq.com/nubank/d4890c44-a1c2-4e57-a8c0-edda18d3d287"
 },
 "abd91e0c01-91ca-48f5-ac15-48e421b64f21": {
 "dept": "Design",

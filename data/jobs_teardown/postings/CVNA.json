@@ -61,16 +61,6 @@
 "title": "Associate ITAM Administrator, Endpoint Operations",
 "url": "https://www.carvana.com/careers/apply?gh_jid=6623283"
 },
-"gh7036199": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "San Antonio, Texas",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Experienced Heavy Body Technician - $6,000 Bonus",
-"url": "https://www.carvana.com/careers/apply?gh_jid=7036199"
-},
 "gh7281354": {
 "dept": "Market Operations",
 "first_seen": "2026-12-17",
@@ -100,6 +90,56 @@
 "themes": [],
 "title": "Vehicle Delivery Advocate",
 "url": "https://www.carvana.com/careers/apply?gh_jid=7444317"
+},
+"gh7564530": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Framingham, Massachusetts",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Operations Manager (Relocation Required)",
+"url": "https://www.carvana.com/careers/apply?gh_jid=7564530"
+},
+"gh7564537": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Chesterfield, VA",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Operations Manager (Relocation Required)",
+"url": "https://www.carvana.com/careers/apply?gh_jid=7564537"
+},
+"gh7564552": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Rocklin, CA",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Operations Manager (Relocation Required)",
+"url": "https://www.carvana.com/careers/apply?gh_jid=7564552"
+},
+"gh7564577": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Oklahoma City, Oklahoma",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Operations Manager (Relocation Required)",
+"url": "https://www.carvana.com/careers/apply?gh_jid=7564577"
+},
+"gh7564580": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Elyria, OH",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Operations Manager (Relocation Required)",
+"url": "https://www.carvana.com/careers/apply?gh_jid=7564580"
 },
 "gh7586297": {
 "dept": "Market Operations",
@@ -249,6 +289,16 @@
 "title": "Customer Service Delivery Advocate ",
 "url": "https://www.carvana.com/careers/apply?gh_jid=7821499"
 },
+"gh7832074": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Haines City, FL",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Operations Manager (Relocation Required)",
+"url": "https://www.carvana.com/careers/apply?gh_jid=7832074"
+},
 "gh7842674": {
 "dept": "Market Operations",
 "first_seen": "2026-12-17",
@@ -289,6 +339,16 @@
 "title": "Customer Delivery Driver ",
 "url": "https://www.carvana.com/careers/apply?gh_jid=7896437"
 },
+"gh7909819": {
+"dept": "Market Operations",
+"first_seen": "2026-12-21",
+"loc": "Wichita, KS",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Car Detailer",
+"url": "https://www.carvana.com/careers/apply?gh_jid=7909819"
+},
 "gh7917847": {
 "dept": "Technology Services",
 "first_seen": "2026-12-17",
@@ -298,6 +358,16 @@
 "themes": [],
 "title": "Associate Specialist, Photo Operations",
 "url": "https://www.carvana.com/careers/apply?gh_jid=7917847"
+},
+"gh7918686": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Dallas, TX",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Mid-Level Automotive Parts Associate",
+"url": "https://www.carvana.com/careers/apply?gh_jid=7918686"
 },
 "gh7921586": {
 "dept": "Market Operations",
@@ -538,16 +608,6 @@
 "themes": [],
 "title": "Customer Service Delivery Advocate ",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8000876"
-},
-"gh8003280": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Philadelphia, PA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Customer Advocate I, VM Part Time,  Market Operations",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8003280"
 },
 "gh8003422": {
 "dept": "Market Operations",
@@ -1282,6 +1342,16 @@
 "title": "Full time Car Detailer",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8078189"
 },
+"gh8078216": {
+"dept": "Market Operations",
+"first_seen": "2026-12-21",
+"loc": "Austin, TX",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Full- time Car Detailer",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8078216"
+},
 "gh8078398": {
 "dept": "Logistics",
 "first_seen": "2026-12-17",
@@ -1338,15 +1408,29 @@
 "title": "Vehicle Inspector ",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8084268"
 },
-"gh8095278": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "San Antonio, TX",
+"gh8088892": {
+"dept": "Logistics",
+"first_seen": "2026-12-21",
+"loc": "Chesterfield, VA ",
 "pay": null,
-"terms": [],
+"terms": [
+"Perks"
+],
 "themes": [],
-"title": "Car Detailer",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8095278"
+"title": "Logistics Associate",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8088892"
+},
+"gh8092537": {
+"dept": "Logistics",
+"first_seen": "2026-12-21",
+"loc": "Bradenton, FL ",
+"pay": null,
+"terms": [
+"Perks"
+],
+"themes": [],
+"title": "Logistics Associate",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8092537"
 },
 "gh8096164": {
 "dept": "Market Operations",
@@ -1379,16 +1463,6 @@
 "themes": [],
 "title": "Logistics Associate",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8097905"
-},
-"gh8103533": {
-"dept": "Wholesale",
-"first_seen": "2026-12-17",
-"loc": "Sacramento, CA",
-"pay": 185000.0,
-"terms": [],
-"themes": [],
-"title": "Associate Director, West Region - ADESA (Can live anywhere in MT or PT Time Zone)",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8103533"
 },
 "gh8103543": {
 "dept": "Wholesale",
@@ -1452,18 +1526,6 @@
 "title": "Logistics Associate",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8109551"
 },
-"gh8110512": {
-"dept": "Logistics",
-"first_seen": "2026-12-17",
-"loc": "Dallas, TX",
-"pay": null,
-"terms": [
-"Perks"
-],
-"themes": [],
-"title": "Logistics Associate",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8110512"
-},
 "gh8113365": {
 "dept": "Technology Services",
 "first_seen": "2026-12-17",
@@ -1518,6 +1580,16 @@
 "title": "Block Clerk - Part Time on Thursdays",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8122639"
 },
+"gh8134384": {
+"dept": "Market Operations",
+"first_seen": "2026-12-21",
+"loc": "Greenfield, IN",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Car Detailer",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8134384"
+},
 "gh8137930": {
 "dept": "Market Operations",
 "first_seen": "2026-12-17",
@@ -1527,6 +1599,16 @@
 "themes": [],
 "title": "Car Detailer",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8137930"
+},
+"gh8140277": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Rocklin, CA",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Entry Level Lot Attendant/Detailer (2nd Shift)",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8140277"
 },
 "gh8140356": {
 "dept": "Logistics",
@@ -1549,16 +1631,6 @@
 "themes": [],
 "title": "Customer Advocate CDJR - Part-time ",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8142147"
-},
-"gh8142557": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Trenton, OH",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Car Detailer",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8142557"
 },
 "gh8142907": {
 "dept": "Reconditioning",
@@ -1623,6 +1695,16 @@
 "themes": [],
 "title": "CDL A Local Truck Driver",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8144814"
+},
+"gh8145012": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Oklahoma City, Oklahoma",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Mid-Level Automotive Parts Associate",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8145012"
 },
 "gh8145028": {
 "dept": "Logistics",
@@ -1727,16 +1809,6 @@
 "themes": [],
 "title": "Customer Service Delivery Advocate - 4 Day Work Week! ",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8147843"
-},
-"gh8154212": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Fort Worth, TX",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Car Detailer",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8154212"
 },
 "gh8154590": {
 "dept": "Market Operations",
@@ -1852,16 +1924,6 @@
 "title": "Logistics Associate",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8160742"
 },
-"gh8163005": {
-"dept": "Post Production",
-"first_seen": "2026-12-17",
-"loc": "Concord, NC",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Brake and Tire Technician - PP",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8163005"
-},
 "gh8163200": {
 "dept": "Logistics",
 "first_seen": "2026-12-17",
@@ -1885,26 +1947,6 @@
 "themes": [],
 "title": "Logistics Associate",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8163327"
-},
-"gh8164326": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Albuquerque, NM",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Car Detailer",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8164326"
-},
-"gh8164921": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "St. Louis, MO",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Car Detailer",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8164921"
 },
 "gh8165294": {
 "dept": "Logistics",
@@ -1947,6 +1989,16 @@
 "themes": [],
 "title": "Team Lead, Market Operations",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8165432"
+},
+"gh8167526": {
+"dept": "Market Operations",
+"first_seen": "2026-12-21",
+"loc": "Bridgeville, PA",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Car Detailer",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8167526"
 },
 "gh8167604": {
 "dept": "Infrastructure Development",
@@ -1999,36 +2051,6 @@
 "themes": [],
 "title": "Logistics Associate",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8171187"
-},
-"gh8174384": {
-"dept": "Dealership",
-"first_seen": "2026-12-17",
-"loc": "Avon Lake, OH",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Car Detailer",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8174384"
-},
-"gh8174471": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Louisville, KY",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Car Detailer",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8174471"
-},
-"gh8174608": {
-"dept": "Wholesale",
-"first_seen": "2026-12-17",
-"loc": "Las Vegas, NV",
-"pay": 165000.0,
-"terms": [],
-"themes": [],
-"title": "Auction Operations, Associate Director - West Region",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8174608"
 },
 "gh8174621": {
 "dept": "Logistics",
@@ -2137,16 +2159,6 @@
 "themes": [],
 "title": "Team Lead, Market Operations - Hoffman Estates, IL ",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8189544"
-},
-"gh8189845": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Omaha, NE",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Car Detailer",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8189845"
 },
 "gh8191856": {
 "dept": "Reconditioning",
@@ -2270,16 +2282,6 @@
 "title": "Customer Service Delivery Advocate- 4 Day Work Week!",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8204623"
 },
-"gh8204758": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Rio Linda, CA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Entry-level Auto Technician",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8204758"
-},
 "gh8205070": {
 "dept": "Market Operations",
 "first_seen": "2026-12-17",
@@ -2394,16 +2396,6 @@
 "title": "Sale Day Driver - ADESA Northwest",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8211001"
 },
-"gh8211212": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Las Vegas, NV",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Car Detailer",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8211212"
-},
 "gh8214417": {
 "dept": "Legal",
 "first_seen": "2026-12-17",
@@ -2435,26 +2427,6 @@
 "themes": [],
 "title": "Sale Day Driver - ADESA Grimes",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8220557"
-},
-"gh8220744": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Albany, NY",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Car Detailer",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8220744"
-},
-"gh8221109": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Tulsa, OK",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Car Detailer",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8221109"
 },
 "gh8221575": {
 "dept": "Post Production",
@@ -2898,6 +2870,16 @@
 "title": "Experienced Automotive Technician (Post Production) ",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8244522"
 },
+"gh8244540": {
+"dept": "Market Operations",
+"first_seen": "2026-12-21",
+"loc": "Novi, Michigan",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Car Detailer",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8244540"
+},
 "gh8244906": {
 "dept": "Reconditioning",
 "first_seen": "2026-12-17",
@@ -2952,16 +2934,6 @@
 "themes": [],
 "title": "CDL A Local Truck Driver",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8246686"
-},
-"gh8247410": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Concord, NC",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Entry-Level Automotive Detailer / Lot Attendant ",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8247410"
 },
 "gh8247413": {
 "dept": "Market Operations",
@@ -3467,6 +3439,18 @@
 "title": "Recruiter",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8259716"
 },
+"gh8259977": {
+"dept": "Logistics",
+"first_seen": "2026-12-21",
+"loc": "Pittsburgh, PA",
+"pay": null,
+"terms": [
+"WORKING"
+],
+"themes": [],
+"title": "Logistics Manager",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8259977"
+},
 "gh8262149": {
 "dept": "Market Operations",
 "first_seen": "2026-12-17",
@@ -3640,16 +3624,6 @@
 "themes": [],
 "title": "Sale Day Driver - ADESA Lexington",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8266899"
-},
-"gh8267479": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Rocklin, CA",
-"pay": 97500.0,
-"terms": [],
-"themes": [],
-"title": "Production Manager - Night Shift",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8267479"
 },
 "gh8267665": {
 "dept": "Market Operations",
@@ -3861,16 +3835,6 @@
 "title": "Manager, Market Operations",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8285506"
 },
-"gh8286594": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Cicero, New York",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Car Detailer - Cicero (Full-time)",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8286594"
-},
 "gh8286599": {
 "dept": "Strategy and Analytics",
 "first_seen": "2026-12-17",
@@ -3932,16 +3896,6 @@
 "themes": [],
 "title": "Experienced Automotive Technician",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8287395"
-},
-"gh8287459": {
-"dept": "Safe and Secure",
-"first_seen": "2026-12-17",
-"loc": "Anywhere, USA",
-"pay": 74000.0,
-"terms": [],
-"themes": [],
-"title": "Manager in Training, Field Safe & Secure (West)",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8287459"
 },
 "gh8287721": {
 "dept": "Reconditioning",
@@ -4178,46 +4132,6 @@
 "title": "Customer Vehicle Delivery Driver",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8306752"
 },
-"gh8306877": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Bessemer, AL",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Experienced Heavy Body Technician - $6,000 Bonus; 1st and 2nd Shift Available!",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8306877"
-},
-"gh8313339": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Lexington, KY",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Customer Service Delivery Advocate",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8313339"
-},
-"gh8313340": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Lexington, KY",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Customer Service Vehicle Delivery Driver",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8313340"
-},
-"gh8313343": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Lexington, KY",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Customer Vehicle Delivery Ambassador",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8313343"
-},
 "gh8314136": {
 "dept": "Market Operations",
 "first_seen": "2026-12-17",
@@ -4303,16 +4217,6 @@
 "title": " Automotive Diagnostic Mechanic (2nd Shift)-$8,000 Bonus (A-Level)",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8318433"
 },
-"gh8318508": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Bessemer, AL",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Experienced Paintless Dent Repair Technician - $8,000 Bonus (1st and 2nd Shift Available!)",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8318508"
-},
 "gh8318516": {
 "dept": "Reconditioning",
 "first_seen": "2026-12-17",
@@ -4322,26 +4226,6 @@
 "themes": [],
 "title": "Mid-Level Paintless Dent Repair Technician - $4,000 Bonus; 1st and 2nd Shift Available!",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8318516"
-},
-"gh8318537": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Bessemer, AL",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Experienced Auto Body Repair Technician - $4,000 Bonus; 1st and 2nd Shift Available!",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8318537"
-},
-"gh8318540": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Bessemer, AL",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Automotive Wheel Repair Technician - 1st and 2nd Shift Available!",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8318540"
 },
 "gh8318546": {
 "dept": "Market Operations",
@@ -4372,16 +4256,6 @@
 "themes": [],
 "title": "Car Detailer - Cicero, NY (Part-time)",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8318843"
-},
-"gh8318889": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Tracy, CA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Entry-Level Automotive Parts Associate",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8318889"
 },
 "gh8318974": {
 "dept": "Post Production",
@@ -4443,6 +4317,16 @@
 "title": "Specialist, Accounts Payable",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8325059"
 },
+"gh8325261": {
+"dept": "Market Operations",
+"first_seen": "2026-12-21",
+"loc": "33725 Walker Rd, Avon Lake, OH 44012",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Car Detailer",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8325261"
+},
 "gh8325477": {
 "dept": "Dealership",
 "first_seen": "2026-12-17",
@@ -4464,16 +4348,6 @@
 "themes": [],
 "title": "Logistics Manager",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8325599"
-},
-"gh8325774": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Sterling, VA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Car Detailer - Part-Time",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8325774"
 },
 "gh8325824": {
 "dept": "Reconditioning",
@@ -4862,16 +4736,6 @@
 "title": "Experienced Automotive Technician (Up to $6,000 Sign on Bonus) ",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8331979"
 },
-"gh8332501": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Philadelphia. PA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Full Time Customer Advocate, Philadelphia Vending Machine",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8332501"
-},
 "gh8334118": {
 "dept": "Reconditioning",
 "first_seen": "2026-12-17",
@@ -4893,16 +4757,6 @@
 "themes": [],
 "title": "Mid-Level Auto Interior Repair Technician - Pineville, NC",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8335136"
-},
-"gh8335143": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Pineville, NC",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Mid-Level PRD Tech - Pineville, NC",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8335143"
 },
 "gh8335200": {
 "dept": "People Operations",
@@ -5054,6 +4908,16 @@
 "title": "Experienced Automotive Technician",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8346129"
 },
+"gh8346247": {
+"dept": "Market Operations",
+"first_seen": "2026-12-21",
+"loc": "Blue Mound, TX",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Customer Delivery Driver",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8346247"
+},
 "gh8346280": {
 "dept": "Market Operations",
 "first_seen": "2026-12-17",
@@ -5063,18 +4927,6 @@
 "themes": [],
 "title": "Customer Delivery Driver",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8346280"
-},
-"gh8346281": {
-"dept": "Detail",
-"first_seen": "2026-12-17",
-"loc": "Akron, NY",
-"pay": null,
-"terms": [
-"AuctionTrac"
-],
-"themes": [],
-"title": "Lot Driver - ADESA Akron",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8346281"
 },
 "gh8346287": {
 "dept": "Market Operations",
@@ -5156,6 +5008,26 @@
 "title": "Sale Day Driver - ADESA SLC",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8346873"
 },
+"gh8346956": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Fairburn, GA",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Entry-Level Automotive Detailer / Lot Attendant ",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8346956"
+},
+"gh8347225": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Haines City, FL",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Brake and Tire Auto Technician",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8347225"
+},
 "gh8347697": {
 "dept": "Reconditioning",
 "first_seen": "2026-12-17",
@@ -5215,6 +5087,16 @@
 "themes": [],
 "title": "Experienced Automotive Technician",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8348281"
+},
+"gh8349765": {
+"dept": "Registration",
+"first_seen": "2026-12-21",
+"loc": "Lexington, SC",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Data Entry Specialist ",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8349765"
 },
 "gh8349791": {
 "dept": "Auction",
@@ -5276,6 +5158,16 @@
 "title": "Quality Associate, Post Production",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8350071"
 },
+"gh8350111": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Winder, GA",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Entry-Level Automotive Detailer / Lot Attendant ",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8350111"
+},
 "gh8350270": {
 "dept": "Reconditioning",
 "first_seen": "2026-12-17",
@@ -5319,16 +5211,6 @@
 "title": "Automotive Technician - (2nd Shift / Mon to Thurs)  Bonus: $8,000 (A-Level)",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8352462"
 },
-"gh8352940": {
-"dept": "Auction",
-"first_seen": "2026-12-17",
-"loc": "Las Vegas, NV",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Lot Driver II - ADESA Vegas",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8352940"
-},
 "gh8352960": {
 "dept": "Auction",
 "first_seen": "2026-12-17",
@@ -5341,27 +5223,15 @@
 "title": "Lot Assistant - ADESA Vegas",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8352960"
 },
-"gh8352983": {
-"dept": "Auction",
-"first_seen": "2026-12-17",
-"loc": "Las Vegas, NV",
-"pay": null,
-"terms": [
-"Thursday 7"
-],
-"themes": [],
-"title": "Lot Driver I -Part Time- ADESA Vegas",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8352983"
-},
-"gh8353011": {
-"dept": "Body Shop",
-"first_seen": "2026-12-17",
-"loc": "Mira Loma, CA",
+"gh8353186": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Rocklin, CA",
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "Refinish Tech",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8353011"
+"title": "Entry-Level Automotive Parts Associate",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8353186"
 },
 "gh8353303": {
 "dept": "Market Operations",
@@ -5485,16 +5355,6 @@
 "themes": [],
 "title": "Lot Driver I - ADESA Boise",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8356024"
-},
-"gh8356091": {
-"dept": "Post Production",
-"first_seen": "2026-12-17",
-"loc": "Concord, NC",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Senior Automotive Technician, Quality Control - $4,000-$6,000 Bonus",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8356091"
 },
 "gh8356121": {
 "dept": "Reconditioning",
@@ -5685,6 +5545,16 @@
 "title": "Customer Service Delivery Advocate - 4 Day Work Week!",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8366041"
 },
+"gh8366340": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "San Antonio, TX",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Experienced Paintless Dent Repair Technician - San Antonio, TX - $6,000 Sign On Bonus",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8366340"
+},
 "gh8367048": {
 "dept": "Safe and Secure",
 "first_seen": "2026-12-17",
@@ -5714,38 +5584,6 @@
 "themes": [],
 "title": "Quality Associate, Post Production",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8368649"
-},
-"gh8368937": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Plainfield, IN",
-"pay": null,
-"terms": [
-"SkilledExperienced"
-],
-"themes": [],
-"title": "Automotive Technician (1st Shift) - Bonus: $6,000 (A Level)",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8368937"
-},
-"gh8368957": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Plainfield, IN",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": " Automotive Technician  (2nd Shift M-Th)  - Bonus: ($6,000 A-Level)",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8368957"
-},
-"gh8369015": {
-"dept": "Post Production",
-"first_seen": "2026-12-17",
-"loc": "Greenfield, IN",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": " Automotive Technician - PP- (1st Shift)  Bonus: $6,000 (A-Level)  $4,000 (B-Level)",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8369015"
 },
 "gh8371409": {
 "dept": "Market Operations",
@@ -5778,6 +5616,16 @@
 "themes": [],
 "title": "Fulfillment Planning Analyst",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8372843"
+},
+"gh8373801": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Chandler, AZ",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Build Line Lead (Mechanic Background Required) - Chandler, AZ - 1st shift",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8373801"
 },
 "gh8374399": {
 "dept": "Safe and Secure",
@@ -5876,16 +5724,6 @@
 "themes": [],
 "title": "Associate Systems Administrator - Blue Mound",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8375699"
-},
-"gh8375836": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Minneapolis, MN",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Site Leader - Minneapolis",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8375836"
 },
 "gh8379198": {
 "dept": "Logistics",
@@ -6097,6 +5935,16 @@
 "title": "Experienced Heavy Body Technician",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8383524"
 },
+"gh8383575": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Elyria, OH",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Entry-Level Automotive Detailer / Lot Attendant ",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8383575"
+},
 "gh8383622": {
 "dept": "Reconditioning",
 "first_seen": "2026-12-17",
@@ -6107,6 +5955,18 @@
 "title": "Cosmetic Associate, Cosmetic Inspector",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8383622"
 },
+"gh8383660": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Blue Mound, TX",
+"pay": null,
+"terms": [
+"Thurs 4"
+],
+"themes": [],
+"title": "Entry-Level Automotive Parts Associate - 2nd shift",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8383660"
+},
 "gh8383785": {
 "dept": "Auction",
 "first_seen": "2026-12-17",
@@ -6116,6 +5976,16 @@
 "themes": [],
 "title": "Sale Day Driver - ADESA Syracuse",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8383785"
+},
+"gh8384309": {
+"dept": "Post Production",
+"first_seen": "2026-12-21",
+"loc": "Dallas, TX",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Entry-Level Lot Attendant Post Production",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8384309"
 },
 "gh8384382": {
 "dept": "Reconditioning",
@@ -6146,18 +6016,6 @@
 "themes": [],
 "title": "Experienced Auto Body Technician - $4,000 Bonus",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8384408"
-},
-"gh8385679": {
-"dept": "Auction",
-"first_seen": "2026-12-17",
-"loc": "Mira Loma, CA",
-"pay": null,
-"terms": [
-"Saturday 8"
-],
-"themes": [],
-"title": "Lot Assistant - ADESA LA",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8385679"
 },
 "gh8385896": {
 "dept": "Market Operations",
@@ -6327,6 +6185,16 @@
 "title": "Customer Service Delivery Driver",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8393117"
 },
+"gh8393121": {
+"dept": "Market Operations",
+"first_seen": "2026-12-21",
+"loc": "Charlotte, NC",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Car Detailer - Part-Time",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8393121"
+},
 "gh8393123": {
 "dept": "Logistics",
 "first_seen": "2026-12-17",
@@ -6338,16 +6206,6 @@
 "themes": [],
 "title": "Experienced Diesel Technician",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8393123"
-},
-"gh8393127": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Heath, OH",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Automotive Mechanic - (2nd Shift)  $8,000 Bonus (A-Level)",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8393127"
 },
 "gh8393147": {
 "dept": "Reconditioning",
@@ -6603,16 +6461,6 @@
 "title": "Block Clerk - Part Time Fridays Only",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8394564"
 },
-"gh8395612": {
-"dept": "Safe and Secure",
-"first_seen": "2026-12-17",
-"loc": "Grimes, IA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Security Guard - Part Time - ADESA Grimes",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8395612"
-},
 "gh8395646": {
 "dept": "Logistics",
 "first_seen": "2026-12-17",
@@ -6705,18 +6553,6 @@
 "title": "Automotive Technician - (1st)  Mon. to Fri. - Bonus: $4,000 to $6,000",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8396267"
 },
-"gh8396678": {
-"dept": "Transportation",
-"first_seen": "2026-12-17",
-"loc": "Mira Loma, CA",
-"pay": null,
-"terms": [
-"Friday 8"
-],
-"themes": [],
-"title": "Wrecker Rollback Driver (DOT) - ADESA Mira Loma",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8396678"
-},
 "gh8396972": {
 "dept": "Market Operations",
 "first_seen": "2026-12-17",
@@ -6726,91 +6562,6 @@
 "themes": [],
 "title": "Team Lead, Market Operations",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8396972"
-},
-"gh8396982": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Framingham, MA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Auto Body Prepper",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8396982"
-},
-"gh8397020": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Framingham, MA",
-"pay": null,
-"terms": [
-"Four 10",
-"Thursday 6"
-],
-"themes": [],
-"title": "Automotive Wheel Repair Tech - (2nd Shift)",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8397020"
-},
-"gh8397040": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Framingham, MA",
-"pay": null,
-"terms": [
-"Thursday 6"
-],
-"themes": [],
-"title": "Auto Body Repair Technician (2nd Shift) - $6,000 Bonus",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8397040"
-},
-"gh8397044": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Framingham, MA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Auto Body Repair Technician - $6,000 Bonus",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8397044"
-},
-"gh8397066": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Framingham, MA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Auto Body Painter - $6,000 Bonus ",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8397066"
-},
-"gh8397088": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Framingham, MA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Auto Body Combo Technician (2nd Shift) - $8,000 Bonus",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8397088"
-},
-"gh8397097": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Framingham, MA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Auto Body Combo Technician - $8,000 Bonus",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8397097"
-},
-"gh8397141": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Rocklin, CA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Detail Supervisor (2nd Shift) ",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8397141"
 },
 "gh8399442": {
 "dept": "Market Operations",
@@ -6851,16 +6602,6 @@
 "themes": [],
 "title": "Operations Manager - Oklahoma City",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8399762"
-},
-"gh8399765": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Oklahoma City, OK",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Lead Auto Mechanic ",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8399765"
 },
 "gh8399809": {
 "dept": "Reconditioning",
@@ -6924,6 +6665,16 @@
 "title": "Automotive Parts Specialist",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8400105"
 },
+"gh8400453": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Tracy, CA ",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Auto Body Repair Technician",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8400453"
+},
 "gh8400867": {
 "dept": "Logistics",
 "first_seen": "2026-12-17",
@@ -6971,16 +6722,6 @@
 "title": "Team Lead, Market Operations - Delafield (Pewaukee, WI)",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8402065"
 },
-"gh8402071": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Conway, SC ",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Car Detailer - Full-Time",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8402071"
-},
 "gh8402110": {
 "dept": "Reconditioning",
 "first_seen": "2026-12-17",
@@ -6990,16 +6731,6 @@
 "themes": [],
 "title": "Experienced Auto Painter - $6,000 Bonus",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8402110"
-},
-"gh8402149": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Pineville, NC",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Experienced Heavy Body Technician - $6,000 Bonus",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8402149"
 },
 "gh8402183": {
 "dept": "Market Operations",
@@ -7052,41 +6783,6 @@
 "themes": [],
 "title": "Team Lead, Market Operations",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8402311"
-},
-"gh8402375": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Framingham, MA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Entry-Level Auto Body Technician",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8402375"
-},
-"gh8402397": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Framingham, MA",
-"pay": null,
-"terms": [
-"Thursday 6"
-],
-"themes": [],
-"title": "Vehicle Body Damage Inspector (2nd Shift)",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8402397"
-},
-"gh8402536": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Framingham, MA",
-"pay": null,
-"terms": [
-"Four 10",
-"Thursday 6"
-],
-"themes": [],
-"title": "Experienced Auto Painter (2nd Shift) - $8,000 Bonus",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8402536"
 },
 "gh8402747": {
 "dept": "Market Operations",
@@ -7270,16 +6966,6 @@
 "title": "Automotive Upholstery Repair Tech - $4,000 Bonus!",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8403468"
 },
-"gh8403470": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Rocklin, CA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Automotive Airbrush Technician - 2nd Shift",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8403470"
-},
 "gh8403472": {
 "dept": "Post Production",
 "first_seen": "2026-12-17",
@@ -7300,16 +6986,6 @@
 "title": "Auto Body Repair Technician",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8403480"
 },
-"gh8403491": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Tooele, UT",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Auto Body and Paint Line Lead",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8403491"
-},
 "gh8403498": {
 "dept": "Reconditioning",
 "first_seen": "2026-12-17",
@@ -7320,16 +6996,6 @@
 "title": "Entry-level Auto Technician",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8403498"
 },
-"gh8403500": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Tooele, UT ",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Automotive Production Line Lead",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8403500"
-},
 "gh8403503": {
 "dept": "Post Production",
 "first_seen": "2026-12-17",
@@ -7339,16 +7005,6 @@
 "themes": [],
 "title": "Entry-Level Automotive Detailer / Lot Attendant Post Production",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8403503"
-},
-"gh8403505": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Tooele, UT",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Detail Line Lead",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8403505"
 },
 "gh8403511": {
 "dept": "Post Production",
@@ -7470,6 +7126,16 @@
 "title": "Entry-Level Automotive Detailer / Lot Attendant",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8403569"
 },
+"gh8403580": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Tolleson, AZ",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Entry-Level Automotive Detailer / Lot Attendant",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8403580"
+},
 "gh8403582": {
 "dept": "Post Production",
 "first_seen": "2026-12-17",
@@ -7480,6 +7146,16 @@
 "title": "Entry-Level Automotive Detailer / Lot Attendant Post Production",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8403582"
 },
+"gh8403583": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Tooele, UT",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Automotive Detailer / Lot Attendant",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8403583"
+},
 "gh8403596": {
 "dept": "Reconditioning",
 "first_seen": "2026-12-17",
@@ -7489,6 +7165,16 @@
 "themes": [],
 "title": "Entry-Level Automotive Parts Associate - 2nd shift",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8403596"
+},
+"gh8403919": {
+"dept": "Post Production",
+"first_seen": "2026-12-21",
+"loc": "San Antonio, TX",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Automotive State Inspector ",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8403919"
 },
 "gh8403960": {
 "dept": "Reconditioning",
@@ -7609,16 +7295,6 @@
 "themes": [],
 "title": "Team Lead, Market Operations",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8404281"
-},
-"gh8404286": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Tracy, CA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Auto Body Prepper - Tracy, CA",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8404286"
 },
 "gh8404300": {
 "dept": "Market Operations",
@@ -7920,6 +7596,26 @@
 "title": "Customer Delivery Driver",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8404457"
 },
+"gh8404459": {
+"dept": "Market Operations",
+"first_seen": "2026-12-21",
+"loc": "Las Vegas, NV",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Customer Delivery Driver",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8404459"
+},
+"gh8404460": {
+"dept": "Market Operations",
+"first_seen": "2026-12-21",
+"loc": "Las Vegas, NV",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Customer Service Delivery Advocate",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8404460"
+},
 "gh8404464": {
 "dept": "Market Operations",
 "first_seen": "2026-12-17",
@@ -8099,7 +7795,7 @@
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "Automotive Technician - (1st Shift) Mon. to Fri. Bonus: $8,000 (A-level)",
+"title": "Automotive Technician II/III - Monday to Friday 6am to 3pm - $8,000 Bonus III",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8406189"
 },
 "gh8406209": {
@@ -8111,16 +7807,6 @@
 "themes": [],
 "title": " Automotive Mechanic Technician (2nd Shift) Mon. to Thur.  Bonus: $4,000 to $6,000",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8406209"
-},
-"gh8406226": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Framingham, MA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Auto Airbrush PaintTechnician ",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8406226"
 },
 "gh8406324": {
 "dept": "Market Operations",
@@ -8141,6 +7827,16 @@
 "themes": [],
 "title": "Team Lead, Market Operations ",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8406343"
+},
+"gh8406390": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "San Antonio, TX",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Experienced Auto Body Repair Technician - San Antonio - $4,000 Bonus",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8406390"
 },
 "gh8406396": {
 "dept": "Reconditioning",
@@ -8202,15 +7898,15 @@
 "title": "Entry-Level Automotive Detailer / Lot Attendant Post Production",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8406633"
 },
-"gh8406643": {
-"dept": "Post Production",
-"first_seen": "2026-12-17",
-"loc": "Colorado Springs",
+"gh8406638": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Sacramento, CA",
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "Entry-Level Automotive Detailer / Lot Attendant Post Production",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8406643"
+"title": "Entry-Level Automotive Detailer / Lot Attendant ",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8406638"
 },
 "gh8406852": {
 "dept": "Reconditioning",
@@ -8295,16 +7991,6 @@
 "themes": [],
 "title": "Associate General Manager, Logistics",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8407262"
-},
-"gh8407279": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Rocklin, CA",
-"pay": 97500.0,
-"terms": [],
-"themes": [],
-"title": "Production Manager - Rocklin",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8407279"
 },
 "gh8407432": {
 "dept": "Post Production",
@@ -8400,16 +8086,6 @@
 "title": "Entry-level Auto Technician",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8411944"
 },
-"gh8412149": {
-"dept": "Post Production",
-"first_seen": "2026-12-17",
-"loc": "Hoffman Estates, IL",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Brake and Tire Technician",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8412149"
-},
 "gh8412212": {
 "dept": "Post Production",
 "first_seen": "2026-12-17",
@@ -8431,6 +8107,16 @@
 "themes": [],
 "title": "Master Technician - up to a $6,000 Bonus ",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8412329"
+},
+"gh8412335": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Blue Mound, TX",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Mid-Level Auto Painter",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8412335"
 },
 "gh8412481": {
 "dept": "Reconditioning",
@@ -8512,16 +8198,6 @@
 "title": "Analyst, Workforce Management (ADESA)",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8412604"
 },
-"gh8412619": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Manville, NJ",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Mid-Level Automotive Parts Associate",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8412619"
-},
 "gh8412624": {
 "dept": "Post Production",
 "first_seen": "2026-12-17",
@@ -8602,16 +8278,6 @@
 "title": "Brake and Tire Technician-2nd Shift",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8414599"
 },
-"gh8414625": {
-"dept": "Auction",
-"first_seen": "2026-12-17",
-"loc": "Houston, TX",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Lot Assistant",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8414625"
-},
 "gh8415045": {
 "dept": "Market Operations",
 "first_seen": "2026-12-17",
@@ -8621,6 +8287,16 @@
 "themes": [],
 "title": "Manager, Market Operations",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8415045"
+},
+"gh8415047": {
+"dept": "Market Operations",
+"first_seen": "2026-12-21",
+"loc": "Charlotte, NC",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Car Detailer - Full-Time",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8415047"
 },
 "gh8415076": {
 "dept": "Reconditioning",
@@ -8731,26 +8407,6 @@
 "themes": [],
 "title": "Pewaukee - Car Detailer (Part-time)",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8416875"
-},
-"gh8417017": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Greenfield, IN",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Automotive Technician // 2nd Shift // Bonus $4,000-$6,000",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8417017"
-},
-"gh8417028": {
-"dept": "Post Production",
-"first_seen": "2026-12-17",
-"loc": "Plainfield, IN",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Automotive Technician  // 2nd Shift // Bonus -$6,000 (A Level)",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8417028"
 },
 "gh8417270": {
 "dept": "Registration",
@@ -9006,18 +8662,6 @@
 "title": "Brake and Tire Technician",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8429632"
 },
-"gh8429656": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Heath, OH",
-"pay": null,
-"terms": [
-"Thursday 3"
-],
-"themes": [],
-"title": "Brake and Tire Auto Technician (2nd Shift)",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8429656"
-},
 "gh8429730": {
 "dept": "Reconditioning",
 "first_seen": "2026-12-17",
@@ -9027,16 +8671,6 @@
 "themes": [],
 "title": "Entry Level Mechanic",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8429730"
-},
-"gh8429759": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Bessemer, AL",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Auto Body Repair Technician - 1st and 2nd Shift Available!",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8429759"
 },
 "gh8429803": {
 "dept": "Reconditioning",
@@ -9182,16 +8816,6 @@
 "title": "Security Guard II - ADESA Mercer",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8429870"
 },
-"gh8429907": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Framingham, MA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Entry-Level Auto Mechanic",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8429907"
-},
 "gh8429911": {
 "dept": "Reconditioning",
 "first_seen": "2026-12-17",
@@ -9242,15 +8866,15 @@
 "title": "Entry-level Auto Technician",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8429933"
 },
-"gh8429944": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Bradenton, FL",
+"gh8429950": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Heath, OH",
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "Car Detailer - Full-Time",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8429944"
+"title": "Entry-Level Auto Technician (2nd Shift)",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8429950"
 },
 "gh8429986": {
 "dept": "Reconditioning",
@@ -9291,6 +8915,16 @@
 "themes": [],
 "title": "Skilled Auto Technician - (1st Shift) - Bonus Opportunity ($6,000)",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8430099"
+},
+"gh8430101": {
+"dept": "Market Operations",
+"first_seen": "2026-12-21",
+"loc": "Richmond, VA",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Car Detailer - Part-Time",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8430101"
 },
 "gh8430144": {
 "dept": "Reconditioning",
@@ -9390,48 +9024,6 @@
 "title": "Senior Automotive Technician - 1st Shift ($3,000 Hiring Bonus)",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8430193"
 },
-"gh8430194": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Framingham, MA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Entry-Level Auto Painter",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8430194"
-},
-"gh8430199": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Framingham, MA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Automotive Painter (2nd Shift) - $6000 Bonus",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8430199"
-},
-"gh8430212": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Framingham, MA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Experienced Paintless Dent Repair Technician - $8,000 Bonus",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8430212"
-},
-"gh8430219": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Framingham, MA",
-"pay": null,
-"terms": [
-"Thursday 6"
-],
-"themes": [],
-"title": "Experienced PDR Technician (2nd Shift) - $8,000 Bonus",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8430219"
-},
 "gh8430235": {
 "dept": "Reconditioning",
 "first_seen": "2026-12-17",
@@ -9444,16 +9036,6 @@
 "title": "Experienced Automotive Technician - (4,000-$6,000 Bonus)",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8430235"
 },
-"gh8430236": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Elyria, OH ",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Entry-level Refinish Auto Body Tech",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8430236"
-},
 "gh8430248": {
 "dept": "Reconditioning",
 "first_seen": "2026-12-17",
@@ -9463,26 +9045,6 @@
 "themes": [],
 "title": "Auto Body Refinish Tech",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8430248"
-},
-"gh8430253": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Elyria, OH ",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Automotive Wheel Repair Technician",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8430253"
-},
-"gh8430263": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Elyria, OH",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Auto Wheel/Rim Repair Specialist  (2nd Shift)",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8430263"
 },
 "gh8430287": {
 "dept": "Reconditioning",
@@ -9702,6 +9264,16 @@
 "title": "Scheduling Specialist, Network Operations",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8432110"
 },
+"gh8433323": {
+"dept": "Market Operations",
+"first_seen": "2026-12-21",
+"loc": "Round Rock, TX",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Full- time Car Detailer",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8433323"
+},
 "gh8433404": {
 "dept": "Market Operations",
 "first_seen": "2026-12-17",
@@ -9711,16 +9283,6 @@
 "themes": [],
 "title": "York, PA - Car Detailer (Part-time)",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8433404"
-},
-"gh8433581": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Belton, MO",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Auto Body Shop Supervisor ",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8433581"
 },
 "gh8433610": {
 "dept": "Reconditioning",
@@ -9741,26 +9303,6 @@
 "themes": [],
 "title": "Auto Detail Supervisor (2nd Shift)",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8433612"
-},
-"gh8433618": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Belton, MO",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Auto Mechanic Supervisor ",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8433618"
-},
-"gh8433686": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Albuquerque, NM",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Full-time Car Detailer",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8433686"
 },
 "gh8433701": {
 "dept": "Post Production",
@@ -9866,16 +9408,6 @@
 "themes": [],
 "title": "Logistics Associate",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8434648"
-},
-"gh8434708": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Memphis, TN",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Car Detailer - Full-Time",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8434708"
 },
 "gh8434968": {
 "dept": "Auction",
@@ -10017,16 +9549,6 @@
 "title": "Mid-Level PDR Technician - $4,000 Bonus! (2nd Shift)",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8435200"
 },
-"gh8435492": {
-"dept": "People Operations",
-"first_seen": "2026-12-17",
-"loc": "Tempe, AZ",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Call Coordinator, Background",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8435492"
-},
 "gh8435586": {
 "dept": "Dealership",
 "first_seen": "2026-12-17",
@@ -10059,16 +9581,6 @@
 "title": "Experienced Automotive Technician (1st Shift) ",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8435672"
 },
-"gh8435902": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Manville, NJ",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Entry-Level Auto Technician - 2nd Shift",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8435902"
-},
 "gh8437984": {
 "dept": "Safe and Secure",
 "first_seen": "2026-12-17",
@@ -10080,16 +9592,6 @@
 "themes": [],
 "title": "Winter Security Associate ",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8437984"
-},
-"gh8438060": {
-"dept": "Safe and Secure",
-"first_seen": "2026-12-17",
-"loc": "Fargo, ND",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Security Guard -Overnight- ADESA Fargo",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8438060"
 },
 "gh8438113": {
 "dept": "Dealership",
@@ -10366,18 +9868,6 @@
 "title": "Senior Automotive Technician (2nd Shift) - $4,000-$6,000 Bonus",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8438575"
 },
-"gh8438580": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Haines City, FL",
-"pay": null,
-"terms": [
-"Thursday 4"
-],
-"themes": [],
-"title": "Experienced Diagnostic Technician (2nd Shift) - $4,000 - $8,000 Bonus",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8438580"
-},
 "gh8438581": {
 "dept": "Reconditioning",
 "first_seen": "2026-12-17",
@@ -10505,16 +9995,6 @@
 "title": "Experienced Diesel Technician - $2000-$4000 Sign on Bonus!",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8438822"
 },
-"gh8438891": {
-"dept": "Auction",
-"first_seen": "2026-12-17",
-"loc": "Houston, TX",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Lot Driver I -Part Time- ADESA Houston",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8438891"
-},
 "gh8438934": {
 "dept": "Dealership",
 "first_seen": "2026-12-17",
@@ -10590,16 +10070,6 @@
 "title": "Line Lead Supervisor - Plainfield - (2nd Shift) - Mon to Thurs  ",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8442166"
 },
-"gh8442207": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Bessemer, AL",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Brake and Tire Technician",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8442207"
-},
 "gh8442256": {
 "dept": "Reconditioning",
 "first_seen": "2026-12-17",
@@ -10620,6 +10090,16 @@
 "title": "Auto Airbrush Technician (Night Shift)",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8442484"
 },
+"gh8442536": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Oklahoma City, OK",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Entry-level Auto Body Repair Technician",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8442536"
+},
 "gh8442542": {
 "dept": "Reconditioning",
 "first_seen": "2026-12-17",
@@ -10629,16 +10109,6 @@
 "themes": [],
 "title": "Auto Body Prepper (Day Shift)",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8442542"
-},
-"gh8442558": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Belton, MO",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Auto Rim Repair Technician (Night Shift)",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8442558"
 },
 "gh8442577": {
 "dept": "Reconditioning",
@@ -10659,16 +10129,6 @@
 "themes": [],
 "title": "Mid-Level Auto Body Technician (Night Shift) - $6,000 Bonus",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8442585"
-},
-"gh8442599": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Manville, NJ",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Auto Body Repair (Night Shift) $6-8k Bonus",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8442599"
 },
 "gh8442612": {
 "dept": "Reconditioning",
@@ -10719,26 +10179,6 @@
 "themes": [],
 "title": "(Mid-Level) Paintless Dent Repair Technician, PDR - $6k Bonus",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8442696"
-},
-"gh8442703": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Manville, NJ",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Experienced Auto Body Technician (Day Shift) - $6-8k Bonus ",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8442703"
-},
-"gh8442704": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Albuquerque, NM",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Full-time Car Detailer",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8442704"
 },
 "gh8442744": {
 "dept": "Reconditioning",
@@ -11197,6 +10637,16 @@
 "title": "Car Detailer",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8444113"
 },
+"gh8444155": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Winder, GA",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Entry-level Auto Technician",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8444155"
+},
 "gh8444166": {
 "dept": "Post Production",
 "first_seen": "2026-12-17",
@@ -11217,15 +10667,15 @@
 "title": "Entry-Level Auto Technician",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8444167"
 },
-"gh8444168": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "West Memphis, AR",
+"gh8444170": {
+"dept": "Post Production",
+"first_seen": "2026-12-21",
+"loc": "Winder, GA",
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "Brake and Tire Technician",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8444168"
+"title": "Brake and Tire Tech ",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8444170"
 },
 "gh8444210": {
 "dept": "Legal",
@@ -11404,18 +10854,6 @@
 "themes": [],
 "title": "Environmental, Health, and Safety Training Specialist",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8447774"
-},
-"gh8448031": {
-"dept": "Logistics",
-"first_seen": "2026-12-17",
-"loc": "Concord, NC",
-"pay": null,
-"terms": [
-"Perks"
-],
-"themes": [],
-"title": "Logistics Associate",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8448031"
 },
 "gh8448197": {
 "dept": "Post Production",
@@ -11647,36 +11085,6 @@
 "title": "Administrator, Corporate Accounts and Corporate Card",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8448498"
 },
-"gh8456904": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Elyria, OH ",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Auto Airbrush Technician",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8456904"
-},
-"gh8456950": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Baltimore, MD",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Car Detailer - Full-Time (Baltimore, MD)",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8456950"
-},
-"gh8457085": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Manville, NJ",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Entry-Level Automotive Parts Associate",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8457085"
-},
 "gh8457243": {
 "dept": "Safe and Secure",
 "first_seen": "2026-12-17",
@@ -11688,6 +11096,16 @@
 "themes": [],
 "title": "Asset Protection & Safety Associate I - 1st Shift",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8457243"
+},
+"gh8457276": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Oklahoma City, OK",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Experienced Auto Body Repair Technician (2nd Shift) ",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8457276"
 },
 "gh8457424": {
 "dept": "Logistics",
@@ -11719,16 +11137,6 @@
 "title": "Auto Body Collision Tech (2nd Shift) Rocklin - $4,000 Bonus",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8457514"
 },
-"gh8457515": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Hoffman Estates, IL",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Detail Shop Team Lead",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8457515"
-},
 "gh8457525": {
 "dept": "Reconditioning",
 "first_seen": "2026-12-17",
@@ -11740,6 +11148,16 @@
 "themes": [],
 "title": "Entry-Level Automotive Detailer / Lot Attendant ",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8457525"
+},
+"gh8457528": {
+"dept": "Post Production",
+"first_seen": "2026-12-21",
+"loc": "Haines City, FL",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Entry-Level Automotive Detailer / Lot Attendant Post Production",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8457528"
 },
 "gh8457589": {
 "dept": "Market Operations",
@@ -11943,16 +11361,6 @@
 "title": "Entry-level Auto Technician (2nd shift)",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8458118"
 },
-"gh8458128": {
-"dept": "Post Production",
-"first_seen": "2026-12-17",
-"loc": "Rio Linda, CA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Automotive Foreman (Post Production) ",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8458128"
-},
 "gh8458262": {
 "dept": "Reconditioning",
 "first_seen": "2026-12-17",
@@ -12023,18 +11431,6 @@
 "title": "Auto Interior Repair Technician (2nd Shift) - $6,000 Bonus",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8458483"
 },
-"gh8458489": {
-"dept": "Safe and Secure",
-"first_seen": "2026-12-17",
-"loc": "Bradenton, FL",
-"pay": null,
-"terms": [
-"Experience"
-],
-"themes": [],
-"title": "Asset Protection & Safety Associate I - 1st Shift",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8458489"
-},
 "gh8458568": {
 "dept": "Reconditioning",
 "first_seen": "2026-12-17",
@@ -12044,16 +11440,6 @@
 "themes": [],
 "title": "Auto Airbrush Technician - Tracy, CA",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8458568"
-},
-"gh8458607": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Tracy, CA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Rim Repair Technician (2nd Shift) - Tracy, CA",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8458607"
 },
 "gh8459043": {
 "dept": "Reconditioning",
@@ -12257,6 +11643,16 @@
 "title": "Brake and Tire Auto Technician",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8464023"
 },
+"gh8464035": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Tracy, CA",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Entry-Level Automotive Detailer / Lot Attendant ",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8464035"
+},
 "gh8464065": {
 "dept": "Post Production",
 "first_seen": "2026-12-17",
@@ -12316,16 +11712,6 @@
 "themes": [],
 "title": "Entry-Level Automotive Detailer / Lot Attendant Post Production",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8464156"
-},
-"gh8464337": {
-"dept": "Post Production",
-"first_seen": "2026-12-17",
-"loc": "Heath, OH",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Automotive Technician - Post- (2nd Shift) Mon. to Fri. ",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8464337"
 },
 "gh8464366": {
 "dept": "Reconditioning",
@@ -12531,16 +11917,6 @@
 "title": "Auto Mechanic ",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8469173"
 },
-"gh8469349": {
-"dept": "Safe and Secure",
-"first_seen": "2026-12-17",
-"loc": "Framingham, MA",
-"pay": 65000.0,
-"terms": [],
-"themes": [],
-"title": "Asset Protection and Safety Lead",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8469349"
-},
 "gh8469361": {
 "dept": "Reconditioning",
 "first_seen": "2026-12-17",
@@ -12622,16 +11998,6 @@
 "themes": [],
 "title": "Transport Driver - ADESA Yaphank",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8470013"
-},
-"gh8470370": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Winder, GA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Car Detailer - Full-Time",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8470370"
 },
 "gh8470446": {
 "dept": "Safe and Secure",
@@ -12779,26 +12145,6 @@
 "themes": [],
 "title": "Sale Day Driver - ADESA Plainfield",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8473367"
-},
-"gh8473413": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Belton, MO",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Experienced Auto Body Technician (Night Shift) - $8,000 Bonus",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8473413"
-},
-"gh8473419": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Belton, MO",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Auto Cosmetic Inspector",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8473419"
 },
 "gh8473437": {
 "dept": "Reconditioning",
@@ -12982,16 +12328,6 @@
 "title": "Mid-Level Auto Interior Repair/Glass Repair Technician ",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8474216"
 },
-"gh8474408": {
-"dept": "Post Production",
-"first_seen": "2026-12-17",
-"loc": "Fairburn, GA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Entry-Level Automotive Detailer / Lot Attendant Post Production",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8474408"
-},
 "gh8474415": {
 "dept": "Reconditioning",
 "first_seen": "2026-12-17",
@@ -13022,6 +12358,16 @@
 "title": "People Operations Specialist, Employee Relations",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8474418"
 },
+"gh8474426": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Orlando, FL",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Entry-Level Automotive Detailer / Lot Attendant",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8474426"
+},
 "gh8474432": {
 "dept": "Post Production",
 "first_seen": "2026-12-17",
@@ -13042,18 +12388,6 @@
 "title": "Mid-Level Automotive Parts Associate",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8474435"
 },
-"gh8474439": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Winder, GA",
-"pay": null,
-"terms": [
-"Thurs 4"
-],
-"themes": [],
-"title": "Entry-Level Automotive Parts Associate",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8474439"
-},
 "gh8474452": {
 "dept": "Post Production",
 "first_seen": "2026-12-17",
@@ -13063,16 +12397,6 @@
 "themes": [],
 "title": "Quality Associate, Post Production",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8474452"
-},
-"gh8474581": {
-"dept": "People Operations",
-"first_seen": "2026-12-17",
-"loc": "Tempe, AZ",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Background Coordinator (HR)",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8474581"
 },
 "gh8474592": {
 "dept": "Reconditioning",
@@ -13186,16 +12510,6 @@
 "title": "Strategy & Operations Manager, Inventory Readiness",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8474775"
 },
-"gh8476424": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Lexington, KY",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Car Detailer - Full Time",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8476424"
-},
 "gh8476451": {
 "dept": "Market Operations",
 "first_seen": "2026-12-17",
@@ -13239,16 +12553,6 @@
 "title": "Team Lead, Market Operations - Omaha, NE",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8476545"
 },
-"gh8476559": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Duncan, SC",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Car Detailer - Part-Time",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8476559"
-},
 "gh8476560": {
 "dept": "Market Operations",
 "first_seen": "2026-12-17",
@@ -13281,16 +12585,6 @@
 "title": "Security Guard - ADESA Lenoir City",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8476564"
 },
-"gh8476567": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Hollywood, FL",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Car Detailer - Full-Time",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8476567"
-},
 "gh8476582": {
 "dept": "Market Operations",
 "first_seen": "2026-12-17",
@@ -13321,6 +12615,26 @@
 "title": "Team Lead, Market Operations - San Antonio (HUB), TX",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8476651"
 },
+"gh8476656": {
+"dept": "Market Operations",
+"first_seen": "2026-12-21",
+"loc": "Jacksonville, Florida, United States",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Jacksonville, FL. VM - Car Detailer -(FT)",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8476656"
+},
+"gh8476658": {
+"dept": "Market Operations",
+"first_seen": "2026-12-21",
+"loc": "Birmingham, AL",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Car Detailer - Full-Time",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8476658"
+},
 "gh8476662": {
 "dept": "Reconditioning",
 "first_seen": "2026-12-17",
@@ -13330,38 +12644,6 @@
 "themes": [],
 "title": "Auto Body Repair Technician - Blue Mound, TX - $4,000 Sign on Bonus",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8476662"
-},
-"gh8476663": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Knoxville, TN",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Car Detailer - Full-Time",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8476663"
-},
-"gh8476670": {
-"dept": "Auction",
-"first_seen": "2026-12-17",
-"loc": "Little Rock, AR",
-"pay": null,
-"terms": [
-"Thurday 9"
-],
-"themes": [],
-"title": "Transport Driver - ADESA Little Rock",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8476670"
-},
-"gh8476674": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Memphis, TN",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Car Detailer - Full-Time",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8476674"
 },
 "gh8476675": {
 "dept": "Reconditioning",
@@ -13373,17 +12655,15 @@
 "title": "Auto Body Repair Technician - Blue Mound, TX - 2nd shift - $4,000 Sign on Bonus",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8476675"
 },
-"gh8476686": {
-"dept": "Safe and Secure",
-"first_seen": "2026-12-17",
-"loc": "Chandler, AZ",
+"gh8476700": {
+"dept": "Market Operations",
+"first_seen": "2026-12-21",
+"loc": "Jacksonville, Florida, United States",
 "pay": null,
-"terms": [
-"Experience"
-],
+"terms": [],
 "themes": [],
-"title": "Security Associate - 1st Shift",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8476686"
+"title": "Jacksonville, FL - Kings - Car Detailer (FT)",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8476700"
 },
 "gh8476703": {
 "dept": "Market Operations",
@@ -13406,16 +12686,6 @@
 "themes": [],
 "title": "Security Associate - 2nd Shift",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8476704"
-},
-"gh8476792": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Savannah, GA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Savannah, GA Car Detailer (FT)",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8476792"
 },
 "gh8476820": {
 "dept": "Reconditioning",
@@ -13610,6 +12880,16 @@
 "title": "Mid-Level Paintless Dent Repair Technician - $4,000 Sign On Bonus",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8477122"
 },
+"gh8477147": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Trenton, OH",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Entry Level Auto Painter",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8477147"
+},
 "gh8477180": {
 "dept": "Reconditioning",
 "first_seen": "2026-12-17",
@@ -13798,16 +13078,6 @@
 "title": "Entry-Level Automotive Detailer / Lot Attendant (2nd Shift)",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8477653"
 },
-"gh8477654": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Oklahoma City, OK ",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Entry-Level Automotive Detailer / Lot Attendant (2nd Shift)",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8477654"
-},
 "gh8477726": {
 "dept": "Reconditioning",
 "first_seen": "2026-12-17",
@@ -13878,16 +13148,6 @@
 "title": "Build Line Lead (Mechanic Background Required) - Houston, TX - 1st Shift",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8484868"
 },
-"gh8484903": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Shreveport, LA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Car Detailer - Full-Time",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8484903"
-},
 "gh8484993": {
 "dept": "Reconditioning",
 "first_seen": "2026-12-17",
@@ -13907,16 +13167,6 @@
 "themes": [],
 "title": "Quality Control Line Lead - San Antonio, TX",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8485019"
-},
-"gh8485043": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Houston, TX",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Full- time Car Detailer",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8485043"
 },
 "gh8485068": {
 "dept": "Market Operations",
@@ -13965,7 +13215,7 @@
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "Customer Experience Management Trainee (New Grads)- PHX East",
+"title": "Customer Experience Management Trainee (New Grads)- Chandler",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8485620"
 },
 "gh8485622": {
@@ -13985,7 +13235,7 @@
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "Market Operations Leadership Development Program - New Graduate- PHX East",
+"title": "Market Operations Leadership Development Program - New Graduate- Chandler",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8485626"
 },
 "gh8485630": {
@@ -14071,16 +13321,6 @@
 "themes": [],
 "title": "Automotive Detailer / Lot Attendant",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8485669"
-},
-"gh8485670": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Manville, NJ",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Entry-Level Automotive Detailer / Lot Attendant (2nd Shift)",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8485670"
 },
 "gh8485674": {
 "dept": "Reconditioning",
@@ -14202,36 +13442,6 @@
 "title": "Customer Vehicle Delivery Ambassador",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8485729"
 },
-"gh8485735": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Philadelphia, PA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Customer Advocate I, VM Part Time,  Market Operations",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8485735"
-},
-"gh8485744": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Philadelphia. PA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Full Time Customer Advocate, Philadelphia Vending Machine",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8485744"
-},
-"gh8485751": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Tolleson, AZ",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Entry-Level Automotive Parts Associate (2nd shift)",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8485751"
-},
 "gh8485753": {
 "dept": "Reconditioning",
 "first_seen": "2026-12-17",
@@ -14241,6 +13451,16 @@
 "themes": [],
 "title": "Entry-Level Automotive Detailer / Lot Attendant ",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8485753"
+},
+"gh8485754": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Oklahoma City, OK",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Entry-Level Automotive Detailer / Lot Attendant ",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8485754"
 },
 "gh8485759": {
 "dept": "Reconditioning",
@@ -14272,15 +13492,15 @@
 "title": "Entry-Level Automotive Detailer / Lot Attendant ",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8485765"
 },
-"gh8485776": {
-"dept": "Post Production",
-"first_seen": "2026-12-17",
-"loc": "Rio Linda, CA",
+"gh8485975": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Concord, North Carolina",
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "Entry-Level Automotive Detailer / Lot Attendant Post Production",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8485776"
+"title": "Auto Body Painter - 1rst Shift - $4000 Bonus",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8485975"
 },
 "gh8486002": {
 "dept": "Registration",
@@ -14301,16 +13521,6 @@
 "themes": [],
 "title": "Transport Driver -Part Time- ADESA Flint",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8486118"
-},
-"gh8486309": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Hoffman Estates, IL",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Parts Team Lead",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8486309"
 },
 "gh8486423": {
 "dept": "Market Operations",
@@ -14381,6 +13591,16 @@
 "themes": [],
 "title": "State Inspector - Brake and Tire Technician",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8487554"
+},
+"gh8487561": {
+"dept": "Post Production",
+"first_seen": "2026-12-21",
+"loc": "Charlotte, NC",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Experienced Automotive Technician",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8487561"
 },
 "gh8487580": {
 "dept": "Reconditioning",
@@ -14818,16 +14038,6 @@
 "title": "Entry-Level Auto Technician (2nd Shift M-Th)",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8489073"
 },
-"gh8489169": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Tracy, CA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Entry-level Auto Technician",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8489169"
-},
 "gh8489842": {
 "dept": "Dealership",
 "first_seen": "2026-12-17",
@@ -15068,16 +14278,6 @@
 "title": "Experienced Heavy Body Technician",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8494804"
 },
-"gh8494809": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Tracy, CA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Mid-Level Automotive Parts Associate",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8494809"
-},
 "gh8494810": {
 "dept": "Reconditioning",
 "first_seen": "2026-12-17",
@@ -15109,16 +14309,6 @@
 "themes": [],
 "title": "Security Associate II ",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8494846"
-},
-"gh8494993": {
-"dept": "Market Operations",
-"first_seen": "2026-12-17",
-"loc": "Union City, GA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Car Detailer - Full-Time",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8494993"
 },
 "gh8495598": {
 "dept": "Safe and Secure",
@@ -15174,15 +14364,15 @@
 "title": "Security Operation Center Associate - 3rd Shift",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8496206"
 },
-"gh8496212": {
-"dept": "Reconditioning",
-"first_seen": "2026-12-17",
-"loc": "Tolleson, AZ",
+"gh8496254": {
+"dept": "Dealership",
+"first_seen": "2026-12-21",
+"loc": "Casa Grande, Arizona",
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "Automotive Airbrush Technician",
-"url": "https://www.carvana.com/careers/apply?gh_jid=8496212"
+"title": "Lube Technician",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8496254"
 },
 "gh8496255": {
 "dept": "Post Production",
@@ -15295,7 +14485,7 @@
 "url": "https://www.carvana.com/careers/apply?gh_jid=8496549"
 },
 "gh8496553": {
-"dept": "Reconditioning",
+"dept": "Post Production",
 "first_seen": "2026-12-17",
 "loc": "Yaphank, NY",
 "pay": null,
@@ -15507,5 +14697,709 @@
 "themes": [],
 "title": "Experienced PDR Tech - 2nd Shift Mon to Thur - $6k Bonus",
 "url": "https://www.carvana.com/careers/apply?gh_jid=8497173"
+},
+"gh8498221": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Long Island, NY",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Automotive Wheel Repair Technician",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8498221"
+},
+"gh8498265": {
+"dept": "Post Production",
+"first_seen": "2026-12-21",
+"loc": "Newburgh, NY",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "State Inspection Technician",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8498265"
+},
+"gh8498283": {
+"dept": "Market Operations",
+"first_seen": "2026-12-21",
+"loc": "University Park, IL",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "University Park, IL Car Detailer (FT)",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8498283"
+},
+"gh8498299": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Blue Mound, TX",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Automotive Rim Repair Technician - Blue Mound, TX - 2nd shift",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8498299"
+},
+"gh8498351": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Anywhere, USA",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Experienced Auto Painter - Blue Mound, TX - 2nd shift - $6,000 Sign on Bonus",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8498351"
+},
+"gh8498596": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Bessemer, AL",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Entry-level Auto Technician",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8498596"
+},
+"gh8499286": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Belton, MO",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Mid-Level Automotive Parts Associate",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499286"
+},
+"gh8499298": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Trenton, OH",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Mid-Level Automotive Parts Associate",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499298"
+},
+"gh8499331": {
+"dept": "Market Operations",
+"first_seen": "2026-12-21",
+"loc": "Bessemer, Alabama, United States",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Car Detailer - Full-Time",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499331"
+},
+"gh8499484": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Framingham, MA",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Auto Airbrush PaintTechnician ",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499484"
+},
+"gh8499489": {
+"dept": "Post Production",
+"first_seen": "2026-12-21",
+"loc": "Charlotte, NC",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "North Carolina State Inspection Technician ",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499489"
+},
+"gh8499490": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Heath, OH",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Automotive Mechanic - (2nd Shift)  $8,000 Bonus (A-Level)",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499490"
+},
+"gh8499491": {
+"dept": "Post Production",
+"first_seen": "2026-12-21",
+"loc": "Concord, NC",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Brake and Tire Technician - PP",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499491"
+},
+"gh8499497": {
+"dept": "Post Production",
+"first_seen": "2026-12-21",
+"loc": "Concord, NC",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Automotive Technician, Quality Control - $4,000-$6,000 Bonus",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499497"
+},
+"gh8499519": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Oklahoma City, OK",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Experienced Auto Painter (2nd Shift) - $6,000 Bonus!",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499519"
+},
+"gh8499521": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Rocklin, CA",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Detail Supervisor (2nd Shift) ",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499521"
+},
+"gh8499560": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Concord, North Carolina",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Cosmetic Inspector - 2nd Shift ",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499560"
+},
+"gh8499564": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Tooele, UT",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Inventory Line Lead",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499564"
+},
+"gh8499566": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Tooele, UT",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Auto Body and Paint Line Lead",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499566"
+},
+"gh8499640": {
+"dept": "Market Operations",
+"first_seen": "2026-12-21",
+"loc": "Baltimore, MD",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Team Lead, Market Operations - Baltimore, MD - Holabird ",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499640"
+},
+"gh8499668": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Tracy, CA",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Mid-Level Automotive Parts Associate 2nd Shift",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499668"
+},
+"gh8499678": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Tracy, CA",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Entry-Level Automotive Parts Associate 2nd Shift",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499678"
+},
+"gh8499776": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Bessemer, AL",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Experienced Paintless Dent Repair Technician - $8,000 Bonus (1st and 2nd Shift Available!)",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499776"
+},
+"gh8499779": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Bessemer, AL",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Mid-Level Paintless Dent Repair Technician - $4,000 Bonus; 1st and 2nd Shift Available!",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499779"
+},
+"gh8499782": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Bessemer, AL",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Experienced Heavy Body Technician - $6,000 Bonus; 1st and 2nd Shift Available!",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499782"
+},
+"gh8499785": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Framingham, MA",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Entry-Level Auto Body Technician",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499785"
+},
+"gh8499787": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Framingham, MA",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Auto Body Prepper",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499787"
+},
+"gh8499788": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Framingham, MA",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Entry-Level Auto Painter",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499788"
+},
+"gh8499789": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Framingham, MA",
+"pay": null,
+"terms": [
+"Four 10",
+"Thursday 6"
+],
+"themes": [],
+"title": "Automotive Wheel Repair Tech - (2nd Shift)",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499789"
+},
+"gh8499799": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Chesterfield, VA",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Auto Body Repair Technician",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499799"
+},
+"gh8499810": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Framingham, MA",
+"pay": null,
+"terms": [
+"Thursday 6"
+],
+"themes": [],
+"title": "Auto Body Repair Technician (2nd Shift) - $6,000 Bonus",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499810"
+},
+"gh8499818": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Framingham, MA",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Auto Body Repair Technician - $6,000 Bonus",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499818"
+},
+"gh8499825": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Framingham, MA",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Automotive Interior Repair Specialist - Framingham, MA ($4,000 Bonus)",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499825"
+},
+"gh8499833": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Framingham, MA",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Auto Body Painter - $6,000 Bonus ",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499833"
+},
+"gh8499835": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Framingham, MA",
+"pay": null,
+"terms": [
+"Thursday 6"
+],
+"themes": [],
+"title": "Automotive Painter (2nd Shift) - $6000 Bonus",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499835"
+},
+"gh8499836": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Framingham, MA",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Auto Body Combo Technician (2nd Shift) - $8,000 Bonus",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499836"
+},
+"gh8499837": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Framingham, MA",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Auto Body Combo Technician - $8,000 Bonus",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499837"
+},
+"gh8499838": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Framingham, MA",
+"pay": null,
+"terms": [
+"Thursday 6"
+],
+"themes": [],
+"title": "Experienced PDR Technician (2nd Shift) - $8,000 Bonus",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499838"
+},
+"gh8499845": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Framingham, MA",
+"pay": null,
+"terms": [
+"Thursday 6"
+],
+"themes": [],
+"title": "Experienced Auto Painter (2nd Shift) - $8,000 Bonus",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499845"
+},
+"gh8499850": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Framingham, MA",
+"pay": null,
+"terms": [
+"Thursday 6"
+],
+"themes": [],
+"title": "Vehicle Body Damage Inspector (2nd Shift)",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499850"
+},
+"gh8499851": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Chesterfield, VA",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Mid-Level Paintless Dent Repair Technician",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499851"
+},
+"gh8499852": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Oklahoma City, OK",
+"pay": null,
+"terms": [
+"Thurs 3"
+],
+"themes": [],
+"title": "Entry-level Auto Technician",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499852"
+},
+"gh8499876": {
+"dept": "Logistics",
+"first_seen": "2026-12-21",
+"loc": "Rio Linda, California",
+"pay": null,
+"terms": [
+"Perks"
+],
+"themes": [],
+"title": "Logistics Associate",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8499876"
+},
+"gh8500571": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Delanco, NJ",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Automotive Rim Repair Technician (2nd Shift)",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8500571"
+},
+"gh8500572": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Belton, MO",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Automotive Rim Repair Technician",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8500572"
+},
+"gh8500573": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Manville, NJ",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Experienced Auto Body Repair Technician",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8500573"
+},
+"gh8500882": {
+"dept": "Market Operations",
+"first_seen": "2026-12-21",
+"loc": "Hoffman Estates, Illinois, United States",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Car Detailer - Hoffman Estates, IL (Full-time)",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8500882"
+},
+"gh8500891": {
+"dept": "Registration",
+"first_seen": "2026-12-21",
+"loc": "Oak Creek, WI",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Registration Specialist ",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8500891"
+},
+"gh8500975": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Rio Linda, CA",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Entry-level Auto Technician",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8500975"
+},
+"gh8501080": {
+"dept": "Safe and Secure",
+"first_seen": "2026-12-21",
+"loc": "Colorado Springs, CO",
+"pay": 77500.0,
+"terms": [],
+"themes": [],
+"title": "Manager, Field Safe & Secure - Colorado Springs, CO",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8501080"
+},
+"gh8501202": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Haines City, FL",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Experienced Auto Body Repair Technician",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8501202"
+},
+"gh8501285": {
+"dept": "Detail",
+"first_seen": "2026-12-21",
+"loc": "Manville, NJ",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Vehicle Quality Assurance Detail Coordinator - ADESA Manville",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8501285"
+},
+"gh8501342": {
+"dept": "Auction",
+"first_seen": "2026-12-21",
+"loc": "Moody, AL",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Sale Day Driver - ADESA Moody",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8501342"
+},
+"gh8501356": {
+"dept": "Post Production",
+"first_seen": "2026-12-21",
+"loc": "Greenfield, IN",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Automotive Technician // 1st Shift // Bonus $4,000-6,000 ",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8501356"
+},
+"gh8501359": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Greenfield, IN",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Automotive Technician // 2nd Shift // Bonus $4,000-$6,000",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8501359"
+},
+"gh8501374": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Plainfield, IN",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Automotive Technician // 1st Shift // Bonus $4,000-$6,000",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8501374"
+},
+"gh8501377": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Plainfield, IN",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Automotive Technician // 2nd Shift // Bonus $4,000-$6,000",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8501377"
+},
+"gh8501379": {
+"dept": "Safe and Secure",
+"first_seen": "2026-12-21",
+"loc": "Concord, NC",
+"pay": 77500.0,
+"terms": [],
+"themes": [],
+"title": "Manager, Field Safe & Secure - Concord, NC",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8501379"
+},
+"gh8501416": {
+"dept": "Post Production",
+"first_seen": "2026-12-21",
+"loc": "Plainfield, IN",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Automotive Technician  // 1st Shift // Bonus -$4,000-6,000",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8501416"
+},
+"gh8501584": {
+"dept": "Logistics",
+"first_seen": "2026-12-21",
+"loc": "Haines City, FL",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Logistics Manager",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8501584"
+},
+"gh8501636": {
+"dept": "Safe and Secure",
+"first_seen": "2026-12-21",
+"loc": "Plainfield, IN",
+"pay": null,
+"terms": [
+"Experience",
+"Saturday 10"
+],
+"themes": [],
+"title": "Asset Protection & Safety Associate I - 3rd Shift",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8501636"
+},
+"gh8501657": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Anywhere, USA",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Mid-Level Paintless Dent Repair Technician",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8501657"
+},
+"gh8502241": {
+"dept": "Safe and Secure",
+"first_seen": "2026-12-21",
+"loc": "Elyria, OH",
+"pay": null,
+"terms": [
+"Experience"
+],
+"themes": [],
+"title": "Asset Protection & Safety Associate I - 2nd Shift",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8502241"
+},
+"gh8502381": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Trenton, OH",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Experienced Auto Body Repair Tech",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8502381"
+},
+"gh8502426": {
+"dept": "Safe and Secure",
+"first_seen": "2026-12-21",
+"loc": "Chesterfield, VA",
+"pay": 62500.0,
+"terms": [],
+"themes": [],
+"title": "Asset Protection & Safety Lead",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8502426"
+},
+"gh8502428": {
+"dept": "Safe and Secure",
+"first_seen": "2026-12-21",
+"loc": "Chesterfield, VA",
+"pay": null,
+"terms": [
+"Experience"
+],
+"themes": [],
+"title": "Asset Protection & Safety Associate I - 1st Shift",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8502428"
+},
+"gh8502430": {
+"dept": "Safe and Secure",
+"first_seen": "2026-12-21",
+"loc": "Boston, MA",
+"pay": 71500.0,
+"terms": [],
+"themes": [],
+"title": "Multi-Site Functional Lead",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8502430"
+},
+"gh8502587": {
+"dept": "Reconditioning",
+"first_seen": "2026-12-21",
+"loc": "Tracy, CA",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Lead Auto Painter - Tracy, CA ($8,000 Bonus) 2nd Shift",
+"url": "https://www.carvana.com/careers/apply?gh_jid=8502587"
 }
 }

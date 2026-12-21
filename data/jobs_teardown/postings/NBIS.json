@@ -409,7 +409,7 @@
 "Manager"
 ],
 "themes": [],
-"title": "Technical Leader - Hardware Infrastructure Automation - EMEA",
+"title": "Technical Project manager - Hardware Infrastructure Automation - EMEA",
 "url": "https://careers.nebius.com/?gh_jid=4767712101"
 },
 "gh4778170101": {
@@ -457,18 +457,6 @@
 "themes": [],
 "title": "Senior Software Engineer (YDB Team)",
 "url": "https://careers.nebius.com/?gh_jid=4781977101"
-},
-"gh4784189101": {
-"dept": "Infrastructure",
-"first_seen": "2026-12-17",
-"loc": "Israel",
-"pay": null,
-"terms": [],
-"themes": [
-"winddown"
-],
-"title": "Data Center IT Technician - Beit Shemesh",
-"url": "https://careers.nebius.com/?gh_jid=4784189101"
 },
 "gh4791850101": {
 "dept": "Infrastructure",
@@ -789,9 +777,7 @@
 "first_seen": "2026-12-17",
 "loc": "Amsterdam, Netherlands",
 "pay": null,
-"terms": [
-"Manager"
-],
+"terms": [],
 "themes": [],
 "title": "Communications Operations Lead ",
 "url": "https://careers.nebius.com/?gh_jid=4879253101"
@@ -988,18 +974,6 @@
 ],
 "title": "Senior ML Engineer, Search Optimization (Agentic Search)",
 "url": "https://careers.nebius.com/?gh_jid=4906640101"
-},
-"gh4907634101": {
-"dept": "Technology Product",
-"first_seen": "2026-12-17",
-"loc": "Amsterdam, Netherlands; Remote - Europe",
-"pay": null,
-"terms": [
-"BeeGFS"
-],
-"themes": [],
-"title": "Senior / Principal Technical Product Manager \u2013 Storage",
-"url": "https://careers.nebius.com/?gh_jid=4907634101"
 },
 "gh4911001101": {
 "dept": "Infrastructure",
@@ -1580,22 +1554,6 @@
 "title": "Data Center Operations Technician",
 "url": "https://careers.nebius.com/?gh_jid=4951062101"
 },
-"gh4952080101": {
-"dept": "Solutions Architecture (CD)",
-"first_seen": "2026-12-17",
-"loc": "Remote - United States",
-"pay": 256500.0,
-"terms": [
-"LoRA",
-"SageMaker",
-"TensorRT"
-],
-"themes": [
-"ai"
-],
-"title": "Head of ML Solutions Architecture - Token Factory",
-"url": "https://careers.nebius.com/?gh_jid=4952080101"
-},
 "gh4952995101": {
 "dept": "C&B",
 "first_seen": "2026-12-17",
@@ -1641,19 +1599,6 @@
 "themes": [],
 "title": "Director, Solutions Architecture - Enterprise",
 "url": "https://careers.nebius.com/?gh_jid=4955238101"
-},
-"gh4955502101": {
-"dept": "Network Infrastructure",
-"first_seen": "2026-12-17",
-"loc": "Singapore",
-"pay": null,
-"terms": [
-"NetBox",
-"SaltStack"
-],
-"themes": [],
-"title": "Sr. Enterprise Network Engineer",
-"url": "https://careers.nebius.com/?gh_jid=4955502101"
 },
 "gh4956471101": {
 "dept": "Product & Infrastructure",
@@ -1960,19 +1905,6 @@
 "title": "Senior Product Manager, Enterprise",
 "url": "https://careers.nebius.com/?gh_jid=4973737101"
 },
-"gh4974213101": {
-"dept": "Enterprise Technologies",
-"first_seen": "2026-12-17",
-"loc": "Prague, Czech Republic",
-"pay": null,
-"terms": [
-"OpenID",
-"PowerShell"
-],
-"themes": [],
-"title": "Junior Identity & Access Engineer (Early Talent)",
-"url": "https://careers.nebius.com/?gh_jid=4974213101"
-},
 "gh4975997101": {
 "dept": "Product & Infrastructure",
 "first_seen": "2026-12-17",
@@ -2053,6 +1985,16 @@
 ],
 "title": "Staff Software Engineer (Agentic Search) - Index",
 "url": "https://careers.nebius.com/?gh_jid=4977336101"
+},
+"gh4979587101": {
+"dept": "C&B",
+"first_seen": "2026-12-21",
+"loc": "United States",
+"pay": 132000.0,
+"terms": [],
+"themes": [],
+"title": "Senior Compensation Analyst ",
+"url": "https://careers.nebius.com/?gh_jid=4979587101"
 },
 "gh4981489101": {
 "dept": "Nebius Academy",
@@ -2368,18 +2310,6 @@
 "title": "Security Compliance Coordinator",
 "url": "https://careers.nebius.com/?gh_jid=4997919101"
 },
-"gh4999092101": {
-"dept": "GTM Sales",
-"first_seen": "2026-12-17",
-"loc": "United States",
-"pay": 338500.0,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Head of Strategic Partnerships, Tavily",
-"url": "https://careers.nebius.com/?gh_jid=4999092101"
-},
 "gh4999585101": {
 "dept": "DC Design",
 "first_seen": "2026-12-17",
@@ -2420,7 +2350,7 @@
 "url": "https://careers.nebius.com/?gh_jid=5000064101"
 },
 "gh5000282101": {
-"dept": "Go-To-Market",
+"dept": "Direct Sales",
 "first_seen": "2026-12-17",
 "loc": "Singapore",
 "pay": null,
@@ -2736,16 +2666,6 @@
 "title": "Data Center Warehouse Specialist",
 "url": "https://careers.nebius.com/?gh_jid=5010282101"
 },
-"gh5010284101": {
-"dept": "Product & Infrastructure",
-"first_seen": "2026-12-17",
-"loc": "Lappeenranta, Finland",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Lead Warehouse and Logistics Specialist",
-"url": "https://careers.nebius.com/?gh_jid=5010284101"
-},
 "gh5011775101": {
 "dept": "Product & Infrastructure",
 "first_seen": "2026-12-17",
@@ -2795,11 +2715,11 @@
 "gh5013576101": {
 "dept": "Corporate",
 "first_seen": "2026-12-17",
-"loc": "Amsterdam, Netherlands; Netherlands",
+"loc": "Amsterdam, Netherlands; India; Netherlands",
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "Payroll Systems Specialist",
+"title": "Payroll Systems Implementation Specialist",
 "url": "https://careers.nebius.com/?gh_jid=5013576101"
 },
 "gh5014789101": {
@@ -2811,6 +2731,18 @@
 "themes": [],
 "title": "Head of Electrical Engineering EMEA",
 "url": "https://careers.nebius.com/?gh_jid=5014789101"
+},
+"gh5015032101": {
+"dept": "Product & Infrastructure",
+"first_seen": "2026-12-21",
+"loc": "France",
+"pay": null,
+"terms": [],
+"themes": [
+"capacity"
+],
+"title": "Head of DC Facility Operations Western Europe",
+"url": "https://careers.nebius.com/?gh_jid=5015032101"
 },
 "gh5015042101": {
 "dept": "Product & Infrastructure",
@@ -2836,30 +2768,6 @@
 "title": "Country Lead, DC Facility Operations (Israel)",
 "url": "https://careers.nebius.com/?gh_jid=5015048101"
 },
-"gh5015607101": {
-"dept": "Product & Infrastructure",
-"first_seen": "2026-12-17",
-"loc": "Minnesota, United States",
-"pay": 60000.0,
-"terms": [
-"Overview"
-],
-"themes": [
-"winddown"
-],
-"title": "Data Center Technician (Early Talent)",
-"url": "https://careers.nebius.com/?gh_jid=5015607101"
-},
-"gh5016650101": {
-"dept": "CEO & CSO Office",
-"first_seen": "2026-12-17",
-"loc": "United States",
-"pay": 120450.0,
-"terms": [],
-"themes": [],
-"title": "SFO Office Site Security Manager",
-"url": "https://careers.nebius.com/?gh_jid=5016650101"
-},
 "gh5017360101": {
 "dept": "New Products",
 "first_seen": "2026-12-17",
@@ -2883,28 +2791,6 @@
 ],
 "title": "Warehouse Logistics 3PL Manager",
 "url": "https://careers.nebius.com/?gh_jid=5017726101"
-},
-"gh5017733101": {
-"dept": "Customer Support",
-"first_seen": "2026-12-17",
-"loc": "United States",
-"pay": 201900.0,
-"terms": [],
-"themes": [],
-"title": "Support Engineering Team Lead ",
-"url": "https://careers.nebius.com/?gh_jid=5017733101"
-},
-"gh5017776101": {
-"dept": "Communications",
-"first_seen": "2026-12-17",
-"loc": "Amsterdam, Netherlands; France; London, United Kingdom",
-"pay": null,
-"terms": [],
-"themes": [
-"expansion"
-],
-"title": "Head of Communications - EMEA",
-"url": "https://careers.nebius.com/?gh_jid=5017776101"
 },
 "gh5017847101": {
 "dept": "Product & Infrastructure",
@@ -2963,15 +2849,15 @@
 "title": "Business Operations Team Lead",
 "url": "https://careers.nebius.com/?gh_jid=5018233101"
 },
-"gh5020394101": {
-"dept": "Finance",
-"first_seen": "2026-12-17",
+"gh5024562101": {
+"dept": "Corporate",
+"first_seen": "2026-12-21",
 "loc": "Amsterdam, Netherlands",
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "Account Receivable Accountant",
-"url": "https://careers.nebius.com/?gh_jid=5020394101"
+"title": "Sales Operations Specialist - Amsterdam ",
+"url": "https://careers.nebius.com/?gh_jid=5024562101"
 },
 "gh5024943101": {
 "dept": "New Products",
@@ -3006,16 +2892,6 @@
 ],
 "title": "Warehouse Logistics Team Lead",
 "url": "https://careers.nebius.com/?gh_jid=5025290101"
-},
-"gh5025599101": {
-"dept": "Finance",
-"first_seen": "2026-12-17",
-"loc": "Remote - United States",
-"pay": 191500.0,
-"terms": [],
-"themes": [],
-"title": "Fixed Assets Lead",
-"url": "https://careers.nebius.com/?gh_jid=5025599101"
 },
 "gh5025600101": {
 "dept": "Legal",
@@ -3102,16 +2978,6 @@
 "title": "Technical Project manager - Network Infrastructure Security & Enterprise Networks team",
 "url": "https://careers.nebius.com/?gh_jid=5027590101"
 },
-"gh5027689101": {
-"dept": "Finance",
-"first_seen": "2026-12-17",
-"loc": "Amsterdam, Netherlands",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Fixed Assets Lead",
-"url": "https://careers.nebius.com/?gh_jid=5027689101"
-},
 "gh5027834101": {
 "dept": "Marketing",
 "first_seen": "2026-12-17",
@@ -3178,16 +3044,6 @@
 "title": "Legal Counsel \u2014 Cyber Security, Technology Safety & Physical Security ",
 "url": "https://careers.nebius.com/?gh_jid=5029513101"
 },
-"gh5029678101": {
-"dept": "New Products",
-"first_seen": "2026-12-17",
-"loc": "United States",
-"pay": 180000.0,
-"terms": [],
-"themes": [],
-"title": "GPU Compute Partnerships & Commercial Operations Manager",
-"url": "https://careers.nebius.com/?gh_jid=5029678101"
-},
 "gh5031379101": {
 "dept": "Infrastructure",
 "first_seen": "2026-12-17",
@@ -3249,6 +3105,20 @@
 "title": "Project Manager Logistics & Warehousing",
 "url": "https://careers.nebius.com/?gh_jid=5032834101"
 },
+"gh5035870101": {
+"dept": "Infrastructure",
+"first_seen": "2026-12-21",
+"loc": "Amsterdam, Netherlands; Remote - Europe",
+"pay": null,
+"terms": [
+"Office"
+],
+"themes": [
+"ai"
+],
+"title": "Process Automation Specialist",
+"url": "https://careers.nebius.com/?gh_jid=5035870101"
+},
 "gh5036034101": {
 "dept": "Infrastructure",
 "first_seen": "2026-12-17",
@@ -3269,20 +3139,6 @@
 "title": "L3 Support Engineer",
 "url": "https://careers.nebius.com/?gh_jid=5036129101"
 },
-"gh5036969101": {
-"dept": "Technology",
-"first_seen": "2026-12-17",
-"loc": "New York, United States",
-"pay": null,
-"terms": [
-"Manager"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Technical Project Manager - Agentic Search",
-"url": "https://careers.nebius.com/?gh_jid=5036969101"
-},
 "gh5037066101": {
 "dept": "Product & Infrastructure",
 "first_seen": "2026-12-17",
@@ -3292,6 +3148,16 @@
 "themes": [],
 "title": "Regional Operational Excellence Manager EMEA",
 "url": "https://careers.nebius.com/?gh_jid=5037066101"
+},
+"gh5037073101": {
+"dept": "Product & Infrastructure",
+"first_seen": "2026-12-21",
+"loc": "Remote - Europe",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Head of Mechanical Engineering EMEA",
+"url": "https://careers.nebius.com/?gh_jid=5037073101"
 },
 "gh5040676101": {
 "dept": "SRE",
@@ -3450,6 +3316,19 @@
 "title": "Development Lead",
 "url": "https://careers.nebius.com/?gh_jid=5048630101"
 },
+"gh5049400101": {
+"dept": "Research and HW RnD",
+"first_seen": "2026-12-21",
+"loc": "Amsterdam, Netherlands",
+"pay": null,
+"terms": [
+"FloEFD",
+"SolidWorks"
+],
+"themes": [],
+"title": "Mechanical & Thermal Engineer",
+"url": "https://careers.nebius.com/?gh_jid=5049400101"
+},
 "gh5054683101": {
 "dept": "Agentic Search",
 "first_seen": "2026-12-17",
@@ -3485,7 +3364,7 @@
 "gh5055499101": {
 "dept": "Government Relations",
 "first_seen": "2026-12-17",
-"loc": "Independence, Missouri, United States",
+"loc": "Independence, Missouri, United States; Kansas City, Missouri, United States",
 "pay": 136200.0,
 "terms": [
 "SpecialistPublic"
@@ -3515,6 +3394,16 @@
 ],
 "title": "Technical Customer Operations Manager \u2013 AI Infrastructure",
 "url": "https://careers.nebius.com/?gh_jid=5056003101"
+},
+"gh5056132101": {
+"dept": "Product & Infrastructure",
+"first_seen": "2026-12-21",
+"loc": "Harlow, United Kingdom",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Data Center Warehouse Specialist",
+"url": "https://careers.nebius.com/?gh_jid=5056132101"
 },
 "gh5056571101": {
 "dept": "Infrastructure",
@@ -3552,7 +3441,7 @@
 "themes": [
 "ai"
 ],
-"title": "Manager, ML Solutions Architecture - Token Factory",
+"title": "Principal Manager, ML Solutions Architecture - Token Factory",
 "url": "https://careers.nebius.com/?gh_jid=5057196101"
 },
 "gh5057584101": {
@@ -3602,16 +3491,6 @@
 "title": "HR Operations Specialist",
 "url": "https://careers.nebius.com/?gh_jid=5058856101"
 },
-"gh5059835101": {
-"dept": "Finance",
-"first_seen": "2026-12-17",
-"loc": "London, United Kingdom",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Fixed Assets Lead",
-"url": "https://careers.nebius.com/?gh_jid=5059835101"
-},
 "gh5059908101": {
 "dept": "Technology",
 "first_seen": "2026-12-17",
@@ -3624,16 +3503,6 @@
 "themes": [],
 "title": "Technical Project Manager (Major Maintenances)",
 "url": "https://careers.nebius.com/?gh_jid=5059908101"
-},
-"gh5060062101": {
-"dept": "DC Security",
-"first_seen": "2026-12-17",
-"loc": "Chennai, Tamil Nadu, India; Hyderabad, India; India",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Data Centre Security Manager  ",
-"url": "https://careers.nebius.com/?gh_jid=5060062101"
 },
 "gh5060153101": {
 "dept": "DC Design",
@@ -3705,16 +3574,6 @@
 "title": "Director of Data",
 "url": "https://careers.nebius.com/?gh_jid=5072105101"
 },
-"gh5072532101": {
-"dept": "Finance",
-"first_seen": "2026-12-17",
-"loc": "Amsterdam, Netherlands",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Finance Transformation Specialst",
-"url": "https://careers.nebius.com/?gh_jid=5072532101"
-},
 "gh5072743101": {
 "dept": "DC Security",
 "first_seen": "2026-12-17",
@@ -3727,18 +3586,6 @@
 "themes": [],
 "title": "Data Centre Security Site Manager",
 "url": "https://careers.nebius.com/?gh_jid=5072743101"
-},
-"gh5072785101": {
-"dept": "Corporate",
-"first_seen": "2026-12-17",
-"loc": "Amsterdam, Netherlands",
-"pay": null,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Senior Business and Data Analyst",
-"url": "https://careers.nebius.com/?gh_jid=5072785101"
 },
 "gh5072917101": {
 "dept": "Product & Infrastructure",
@@ -3888,5 +3735,96 @@
 "themes": [],
 "title": "Due Diligence & Project Development Manager, Indian",
 "url": "https://careers.nebius.com/?gh_jid=5079457101"
+},
+"gh5081479101": {
+"dept": "System Engineers",
+"first_seen": "2026-12-21",
+"loc": "Amsterdam, Netherlands; Berlin, Germany; London, United Kingdom; Remote - Europe",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior System Engineer (Storage Virtualization Team)",
+"url": "https://careers.nebius.com/?gh_jid=5081479101"
+},
+"gh5081932101": {
+"dept": "Infrastructure",
+"first_seen": "2026-12-21",
+"loc": "United States",
+"pay": 121000.0,
+"terms": [
+"AutoCAD",
+"Managers"
+],
+"themes": [],
+"title": "Senior Field Structured Cabling Technician",
+"url": "https://careers.nebius.com/?gh_jid=5081932101"
+},
+"gh5082009101": {
+"dept": "GTM Sales",
+"first_seen": "2026-12-21",
+"loc": "United States",
+"pay": 122500.0,
+"terms": [
+"RevOps",
+"SalesOps",
+"ZoomInfo"
+],
+"themes": [
+"ai"
+],
+"title": "Revenue Operations Manager - Tavily",
+"url": "https://careers.nebius.com/?gh_jid=5082009101"
+},
+"gh5084154101": {
+"dept": "Corporate",
+"first_seen": "2026-12-21",
+"loc": "Amsterdam, Netherlands",
+"pay": null,
+"terms": [
+"Good"
+],
+"themes": [],
+"title": "Ethics & Compliance Specialist",
+"url": "https://careers.nebius.com/?gh_jid=5084154101"
+},
+"gh5084378101": {
+"dept": "Backend",
+"first_seen": "2026-12-21",
+"loc": "Amsterdam, Netherlands; Berlin, Germany; Israel; London, United Kingdom; Switzerland",
+"pay": null,
+"terms": [
+"BlueField",
+"InfiniBand",
+"RoCE"
+],
+"themes": [],
+"title": "Lead Software Engineer (YDB Team)",
+"url": "https://careers.nebius.com/?gh_jid=5084378101"
+},
+"gh5084571101": {
+"dept": "Infrastructure",
+"first_seen": "2026-12-21",
+"loc": "Amsterdam, Netherlands; Remote - Europe",
+"pay": null,
+"terms": [
+"InfiniBand"
+],
+"themes": [],
+"title": "Site Reliability Engineer - GPU Cluster Qualification & Performance",
+"url": "https://careers.nebius.com/?gh_jid=5084571101"
+},
+"gh5084767101": {
+"dept": "Technology",
+"first_seen": "2026-12-21",
+"loc": "New York, United States",
+"pay": 220250.0,
+"terms": [
+"Manager"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Technical Project Manager (Agentic Search)",
+"url": "https://careers.nebius.com/?gh_jid=5084767101"
 }
 }

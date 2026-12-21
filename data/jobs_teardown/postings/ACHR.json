@@ -553,18 +553,6 @@
 "title": "Executive Protection Agent",
 "url": "https://job-boards.greenhouse.io/archer56/jobs/7994941003"
 },
-"gh7994942003": {
-"dept": "Executive",
-"first_seen": "2026-12-17",
-"loc": "San Jose, California, United States",
-"pay": 183950.0,
-"terms": [
-"Leadership"
-],
-"themes": [],
-"title": "Executive Protection Lead",
-"url": "https://job-boards.greenhouse.io/archer56/jobs/7994942003"
-},
 "gh7995012003": {
 "dept": "AI Products",
 "first_seen": "2026-12-17",
@@ -587,22 +575,6 @@
 "themes": [],
 "title": "Senior Staff Applications Engineer",
 "url": "https://job-boards.greenhouse.io/archer56/jobs/7996613003"
-},
-"gh7996651003": {
-"dept": "Digital Transformation Office (DTO)",
-"first_seen": "2026-12-17",
-"loc": "San Jose, California, United States",
-"pay": 162000.0,
-"terms": [
-"AppSec",
-"GoogleSQL",
-"PowerShell",
-"ProofPoint",
-"SecOps"
-],
-"themes": [],
-"title": "Senior Incident Response Engineer",
-"url": "https://job-boards.greenhouse.io/archer56/jobs/7996651003"
 },
 "gh8009003003": {
 "dept": "AI Products",
@@ -651,30 +623,6 @@
 "title": "Corporate Paralegal",
 "url": "https://job-boards.greenhouse.io/archer56/jobs/8039343003"
 },
-"gh8039344003": {
-"dept": "Legal",
-"first_seen": "2026-12-17",
-"loc": "San Jose, California, United States",
-"pay": 147150.0,
-"terms": [],
-"themes": [],
-"title": "Litigation Paralegal",
-"url": "https://job-boards.greenhouse.io/archer56/jobs/8039344003"
-},
-"gh8039676003": {
-"dept": "Digital Transformation Office (DTO)",
-"first_seen": "2026-12-17",
-"loc": "San Jose, California, United States",
-"pay": 279900.0,
-"terms": [
-"First 12"
-],
-"themes": [
-"restructuring"
-],
-"title": "Director, Strategic Digital Technology",
-"url": "https://job-boards.greenhouse.io/archer56/jobs/8039676003"
-},
 "gh8077822003": {
 "dept": "People Operations",
 "first_seen": "2026-12-17",
@@ -691,7 +639,7 @@
 "dept": "High Voltage Power & Ground Service (Battery)",
 "first_seen": "2026-12-17",
 "loc": "San Jose, California, United States",
-"pay": 170000.0,
+"pay": 146750.0,
 "terms": [
 "Management",
 "Responsibilities 1"

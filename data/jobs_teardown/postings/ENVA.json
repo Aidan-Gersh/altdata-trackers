@@ -276,19 +276,6 @@
 "title": "Renewals Team Lead (Hybrid)",
 "url": "https://job-boards.greenhouse.io/enova/jobs/8465244"
 },
-"gh8469643": {
-"dept": "Tech",
-"first_seen": "2026-12-17",
-"loc": "Chicago, IL",
-"pay": 79000.0,
-"terms": [
-"Engineer I",
-"Engineer II"
-],
-"themes": [],
-"title": "Software Engineer - Product Consumer (Hybrid)",
-"url": "https://job-boards.greenhouse.io/enova/jobs/8469643"
-},
 "gh8469653": {
 "dept": "Tech",
 "first_seen": "2026-12-17",
@@ -333,10 +320,10 @@
 "dept": "Sales",
 "first_seen": "2026-12-17",
 "loc": "Denver, CO",
-"pay": 76732.0,
+"pay": 73660.0,
 "terms": [],
 "themes": [],
-"title": "Associate Renewals Account Manager",
+"title": "Associate Renewals Account Manager (Hybrid)",
 "url": "https://job-boards.greenhouse.io/enova/jobs/8487607"
 },
 "gh8494892": {
@@ -355,7 +342,7 @@
 "dept": "Sales",
 "first_seen": "2026-12-17",
 "loc": "New York, NY",
-"pay": 75092.0,
+"pay": 79120.0,
 "terms": [],
 "themes": [],
 "title": "Associate Renewals Account Manager (Hybrid)",
@@ -372,5 +359,15 @@
 ],
 "title": "Lead Product Manager, Salesforce (Hybrid)",
 "url": "https://job-boards.greenhouse.io/enova/jobs/8496991"
+},
+"gh8499513": {
+"dept": "Contact Center Representatives",
+"first_seen": "2026-12-21",
+"loc": "Chicago, IL",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Small Business Customer Service Representative (Remote)",
+"url": "https://job-boards.greenhouse.io/enova/jobs/8499513"
 }
 }

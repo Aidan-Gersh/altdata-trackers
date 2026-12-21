@@ -205,20 +205,6 @@
 "title": "Product Manager (Multiple Levels)",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/5523275"
 },
-"gh5533682": {
-"dept": "112 Order Fulfillment",
-"first_seen": "2026-12-17",
-"loc": "Wichita, KS",
-"pay": null,
-"terms": [
-"Career",
-"DashMart",
-"DashPass"
-],
-"themes": [],
-"title": "Shift Lead - Delano",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/5533682"
-},
 "gh5683390": {
 "dept": "112 Order Fulfillment",
 "first_seen": "2026-12-17",
@@ -433,20 +419,6 @@
 "themes": [],
 "title": "Shift Lead ",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/6631675"
-},
-"gh6681604": {
-"dept": "112 Order Fulfillment",
-"first_seen": "2026-12-17",
-"loc": "Jacksonville, FL",
-"pay": null,
-"terms": [
-"Career",
-"DashMart",
-"DashPass"
-],
-"themes": [],
-"title": "Shift Lead - Jacksonville",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/6681604"
 },
 "gh6682078": {
 "dept": "311 Autonomy",
@@ -978,16 +950,6 @@
 "title": "Reliability Test Technician",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7676133"
 },
-"gh7697058": {
-"dept": "531 Enterprise Outside Sales",
-"first_seen": "2026-12-17",
-"loc": "New York, NY; San Francisco, CA; Los Angeles, CA; Chicago, IL; Atlanta, GA",
-"pay": 116460.0,
-"terms": [],
-"themes": [],
-"title": "Franchise Account Executive, Ad Sales",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/7697058"
-},
 "gh7701395": {
 "dept": "112 Order Fulfillment",
 "first_seen": "2026-12-17",
@@ -1133,26 +1095,6 @@
 "title": "Senior Territory Account Executive",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7859661"
 },
-"gh7863361": {
-"dept": "513 Outside Account Development",
-"first_seen": "2026-12-17",
-"loc": "Portland, OR; Las Vegas, NV; Dallas, TX; Atlanta, GA; Phoenix, AZ; Salt Lake City, UT; Tampa, FL; Charlotte, NC; Raleigh, NC; Nashville, TN; Columbus, OH; Indianapolis, IN; Orlando, FL",
-"pay": 99480.0,
-"terms": [],
-"themes": [],
-"title": "Associate Strategic Account Development Executive - Platform",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/7863361"
-},
-"gh7895937": {
-"dept": "531 Enterprise Outside Sales",
-"first_seen": "2026-12-17",
-"loc": "New York, NY; Chicago, IL; Atlanta, GA; Los Angeles, CA; San Francisco, CA",
-"pay": 140100.0,
-"terms": [],
-"themes": [],
-"title": "Enterprise Account Executive - CPG Ads",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/7895937"
-},
 "gh7905619": {
 "dept": "112 Order Fulfillment",
 "first_seen": "2026-12-17",
@@ -1164,16 +1106,6 @@
 "themes": [],
 "title": "Shift Lead",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7905619"
-},
-"gh7909102": {
-"dept": "531 Enterprise Outside Sales",
-"first_seen": "2026-12-17",
-"loc": "San Francisco, CA; New York, NY; Seattle, WA; Chicago, IL; Los Angeles, CA; Austin, TX",
-"pay": 136700.0,
-"terms": [],
-"themes": [],
-"title": "Associate Manager, Emerging Partnerships",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/7909102"
 },
 "gh7947260": {
 "dept": "631 Autonomy Operations",
@@ -1208,18 +1140,6 @@
 ],
 "title": "Principal Machine Learning Engineer, Consumer",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7967848"
-},
-"gh7976504": {
-"dept": "536 Sales S&O",
-"first_seen": "2026-12-17",
-"loc": "San Francisco, CA; New York City, NY; Atlanta, GA; Chicago, IL; Denver, CO; Washington D.C.; Austin, TX; Phoenix, AZ; Los Angeles, CA; Seattle, WA; Boston, MA",
-"pay": 231000.0,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Director of Sales Enablement, Training & Go-to-Market",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/7976504"
 },
 "gh7980080": {
 "dept": "347 Ads Engineering",
@@ -1691,18 +1611,6 @@
 "title": "Associate Manager, Foundational Products -  Strategy & Operations",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8131068"
 },
-"gh8138703": {
-"dept": "613 Platform Operations",
-"first_seen": "2026-12-17",
-"loc": "San Francisco, CA; Los Angeles, CA; Chicago, IL; Austin, TX; Seattle, WA; Atlanta, GA ",
-"pay": 130200.0,
-"terms": [],
-"themes": [
-"pricing"
-],
-"title": "Associate Manager, GTM Strategy & Pricing",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8138703"
-},
 "gh8139094": {
 "dept": "341 Executive Engineering",
 "first_seen": "2026-12-17",
@@ -1818,7 +1726,7 @@
 "gh8155046": {
 "dept": "321 Product Design",
 "first_seen": "2026-12-17",
-"loc": "New York, NY",
+"loc": "San Francisco, CA",
 "pay": 153750.0,
 "terms": [],
 "themes": [
@@ -1842,7 +1750,7 @@
 "gh8155050": {
 "dept": "321 Product Design",
 "first_seen": "2026-12-17",
-"loc": "New York, NY",
+"loc": "New York City, NY",
 "pay": 153750.0,
 "terms": [],
 "themes": [
@@ -1854,7 +1762,7 @@
 "gh8155051": {
 "dept": "321 Product Design",
 "first_seen": "2026-12-17",
-"loc": "San Francisco, CA; New York, NY; Seattle, WA; Sunnyvale, CA",
+"loc": "New York City, NY; San Francisco, CA; Seattle, WA; Sunnyvale, CA",
 "pay": 153750.0,
 "terms": [],
 "themes": [
@@ -1967,16 +1875,6 @@
 "title": "Associate Manager, Strategy & Operations",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8162204"
 },
-"gh8162880": {
-"dept": "262 People Operations",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 168000.0,
-"terms": [],
-"themes": [],
-"title": "Global Immigration Manager",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8162880"
-},
 "gh8163709": {
 "dept": "348 University Recruiting Engineering",
 "first_seen": "2026-12-17",
@@ -1986,22 +1884,6 @@
 "themes": [],
 "title": "Software Engineer I, Entry-Level (Graduation Date: Fall 2026-Summer 2027) - US",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8163709"
-},
-"gh8168866": {
-"dept": "315 Security Engineering",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 197400.0,
-"terms": [
-"CloudWatch 4",
-"LogScale",
-"SecOps"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Security Data Engineer",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8168866"
 },
 "gh8171041": {
 "dept": "348 University Recruiting Engineering",
@@ -2036,7 +1918,7 @@
 "gh8176863": {
 "dept": "321 Product Design",
 "first_seen": "2026-12-17",
-"loc": "San Francisco, CA; New York, NY",
+"loc": "New York City, NY; San Francisco, CA",
 "pay": 130200.0,
 "terms": [],
 "themes": [],
@@ -2060,22 +1942,12 @@
 "gh8188161": {
 "dept": "321 Product Design",
 "first_seen": "2026-12-17",
-"loc": "San Francisco, CA; New York, NY",
+"loc": "New York City, NY; San Francisco, CA",
 "pay": 130200.0,
 "terms": [],
 "themes": [],
 "title": "Product Design, Entry-Level (2027 start)",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8188161"
-},
-"gh8189143": {
-"dept": "632 New Business Verticals",
-"first_seen": "2026-12-17",
-"loc": "San Francisco, CA; New York City, NY; Atlanta, GA; Chicago, IL; Denver, CO;  Washington, DC; Austin, TX; Phoenix, AZ; Los Angeles, CA; Seattle, WA; Boston, MA",
-"pay": 107500.0,
-"terms": [],
-"themes": [],
-"title": "Senior Associate, New Verticals - Fulfillment Strategy & Operations",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8189143"
 },
 "gh8191134": {
 "dept": "313 Infrastructure Engineering",
@@ -2165,13 +2037,13 @@
 "gh8201605": {
 "dept": "632 New Business Verticals",
 "first_seen": "2026-12-17",
-"loc": "New York, NY;  San Francisco, CA; Seattle, WA; Los Angeles, CA;  Washington DC, Chicago , IL; Tempe, AZ",
+"loc": "Los Angeles, CA; New York City, NY; San Francisco, CA; Seattle, WA; Tempe, AZ; Washington D.C.",
 "pay": 210000.0,
 "terms": [
 "DashMart"
 ],
 "themes": [],
-"title": "Senior Manager, New Verticals - Search Strategy & Operations",
+"title": "Senior Manager - New Verticals Affordability",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8201605"
 },
 "gh8202736": {
@@ -2203,7 +2075,7 @@
 "gh8204387": {
 "dept": "111 Support",
 "first_seen": "2026-12-17",
-"loc": "Tempe, AZ",
+"loc": "Arizona",
 "pay": null,
 "terms": [],
 "themes": [],
@@ -2219,38 +2091,6 @@
 "themes": [],
 "title": "Principal Machine Learning Engineer, Causal Decisioning",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8205488"
-},
-"gh8205561": {
-"dept": "341 Executive Engineering",
-"first_seen": "2026-12-17",
-"loc": "New York, NY",
-"pay": 239400.0,
-"terms": [],
-"themes": [],
-"title": "Engineering Manager, Merchandising Experience",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8205561"
-},
-"gh8205677": {
-"dept": "535 DDfB Sales",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 98280.0,
-"terms": [],
-"themes": [],
-"title": "Enterprise Account Executive, DoorDash for Business",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8205677"
-},
-"gh8207877": {
-"dept": "313 Infrastructure Engineering",
-"first_seen": "2026-12-17",
-"loc": "San Francisco, CA; New York, NY; Los Angeles, CA; Seattle, WA",
-"pay": 161300.0,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Software Engineer, Full Stack - Developer Insights",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8207877"
 },
 "gh8207891": {
 "dept": "313 Infrastructure Engineering",
@@ -2290,7 +2130,7 @@
 "gh8209943": {
 "dept": "321 Product Design",
 "first_seen": "2026-12-17",
-"loc": "San Francisco, CA; Seattle, WA; New York, NY",
+"loc": "New York City, NY; San Francisco, CA; Seattle, WA",
 "pay": 183100.0,
 "terms": [
 "Managers"
@@ -2435,7 +2275,7 @@
 "gh8230773": {
 "dept": "321 Product Design",
 "first_seen": "2026-12-17",
-"loc": "San Francisco, CA; New York, NY; Seattle, WA",
+"loc": "New York City, NY; San Francisco, CA; Seattle, WA",
 "pay": 153750.0,
 "terms": [],
 "themes": [
@@ -2504,15 +2344,15 @@
 "title": "Team Lead, Critical Investigations",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8238172"
 },
-"gh8238670": {
-"dept": "341 Executive Engineering",
-"first_seen": "2026-12-17",
-"loc": "New York, NY",
-"pay": 239400.0,
+"gh8238312": {
+"dept": "116 Insurance Claim Operation",
+"first_seen": "2026-12-21",
+"loc": "Tempe, AZ",
+"pay": null,
 "terms": [],
 "themes": [],
-"title": "Engineering Manager, Consumer Promotion Experience",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8238670"
+"title": "Insurance Claims Supervisor",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8238312"
 },
 "gh8240747": {
 "dept": "632 New Business Verticals",
@@ -2796,16 +2636,6 @@
 "title": "Electrical Engineer, Intern - Labs (Summer 2027)",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8274095"
 },
-"gh8275512": {
-"dept": "341 Executive Engineering",
-"first_seen": "2026-12-17",
-"loc": "New York, NY",
-"pay": 239400.0,
-"terms": [],
-"themes": [],
-"title": "Engineering Manager, Merchant Knowledge Platform",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8275512"
-},
 "gh8278668": {
 "dept": "232 Finance & Strategy",
 "first_seen": "2026-12-17",
@@ -2892,21 +2722,11 @@
 "loc": "California, CA; San Francisco, CA; Seattle, WA; New York,NY",
 "pay": 161300.0,
 "terms": [],
-"themes": [],
-"title": "Staff Applied Scientist, Experimentation and Causal Inference",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8294468"
-},
-"gh8301776": {
-"dept": "113 Order Fulfillment Management",
-"first_seen": "2026-12-17",
-"loc": "Memphis, TN",
-"pay": null,
-"terms": [
-"DashMart"
+"themes": [
+"ai"
 ],
-"themes": [],
-"title": "Assistant Site Manager",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8301776"
+"title": "Applied Scientist, Experimentation \u2014 New Graduate PhD",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8294468"
 },
 "gh8303176": {
 "dept": "412 Growth Marketing",
@@ -2942,16 +2762,6 @@
 ],
 "title": "Software Engineer, Reliability Platform",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8304878"
-},
-"gh8305750": {
-"dept": "632 New Business Verticals",
-"first_seen": "2026-12-17",
-"loc": "New York City, NY; San Francisco, SF; Chicago, IL; Washington, D.C., Seattle, WA; Los Angeles, LA; Phoenix, AZ",
-"pay": 130200.0,
-"terms": [],
-"themes": [],
-"title": "Strategy & Operations Lead - New Verticals Consumer Growth ",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8305750"
 },
 "gh8305939": {
 "dept": "632 New Business Verticals",
@@ -3093,20 +2903,6 @@
 "themes": [],
 "title": "Associate Manager, Marketing Product Operations, CRM Automation",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8333827"
-},
-"gh8334860": {
-"dept": "315 Security Engineering",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 197400.0,
-"terms": [
-"HashiCorp"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Security Engineer, Proactive Security - Platform",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8334860"
 },
 "gh8334997": {
 "dept": "412 Growth Marketing",
@@ -3291,46 +3087,6 @@
 "title": "Technical Revenue Accounting Manager",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8359671"
 },
-"gh8360124": {
-"dept": "533 Outside Sales",
-"first_seen": "2026-12-17",
-"loc": "Grand Island, NE",
-"pay": 115920.0,
-"terms": [],
-"themes": [],
-"title": "Growth Merchant Lead - Emerging Markets (Grand Island, NE)",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8360124"
-},
-"gh8360131": {
-"dept": "533 Outside Sales",
-"first_seen": "2026-12-17",
-"loc": "Grand Forks, ND",
-"pay": 115920.0,
-"terms": [],
-"themes": [],
-"title": "Growth Merchant Lead - Emerging Markets (Grand Forks, ND)",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8360131"
-},
-"gh8360134": {
-"dept": "533 Outside Sales",
-"first_seen": "2026-12-17",
-"loc": "Rapid City, SD",
-"pay": 115920.0,
-"terms": [],
-"themes": [],
-"title": "Growth Merchant Lead - Emerging Markets (Rapid City, SD)",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8360134"
-},
-"gh8360144": {
-"dept": "533 Outside Sales",
-"first_seen": "2026-12-17",
-"loc": "Tulsa, OK",
-"pay": 115920.0,
-"terms": [],
-"themes": [],
-"title": "Growth Merchant Lead - Emerging Markets (Tulsa, OK)",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8360144"
-},
 "gh8360390": {
 "dept": "113 Order Fulfillment Management",
 "first_seen": "2026-12-17",
@@ -3342,28 +3098,6 @@
 "themes": [],
 "title": "Assistant Site Manager, DashMart - Charlotte, NC",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8360390"
-},
-"gh8365234": {
-"dept": "341 Executive Engineering",
-"first_seen": "2026-12-17",
-"loc": "New York, NY",
-"pay": 239400.0,
-"terms": [],
-"themes": [
-"separation"
-],
-"title": "Engineering Manager, Order Platform Checkout",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8365234"
-},
-"gh8367293": {
-"dept": "635 DDfB",
-"first_seen": "2026-12-17",
-"loc": "Austin, TX; San Diego, CA; Chicago, IL; Denver, CO; Philadelphia, PA; Miami, FL; Atlanta, GA, Phoenix, AZ",
-"pay": 117600.0,
-"terms": [],
-"themes": [],
-"title": "Supervisor, Onsite Support Operations, DoorDash for Business",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8367293"
 },
 "gh8367968": {
 "dept": "614 Strategy & Operations",
@@ -3388,7 +3122,7 @@
 "gh8371205": {
 "dept": "321 Product Design",
 "first_seen": "2026-12-17",
-"loc": "New York, NY",
+"loc": "San Francisco, CA",
 "pay": 153750.0,
 "terms": [
 "DashPass"
@@ -3532,7 +3266,7 @@
 "gh8393356": {
 "dept": "321 Product Design",
 "first_seen": "2026-12-17",
-"loc": "New York, NY; Seattle, WA; San Francisco, CA",
+"loc": "New York City, NY; San Francisco, CA; Seattle, WA",
 "pay": 298200.0,
 "terms": [
 "DashOS"
@@ -3611,7 +3345,7 @@
 "gh8400022": {
 "dept": "233 Strategic Sourcing",
 "first_seen": "2026-12-17",
-"loc": "Tempe, AZ; Chicago, IL; Philadelphia, PA; Denver, CO; Austin, TX; Miami, FL; Baltimore, MD; Portland, OR",
+"loc": "United States - Remote",
 "pay": 161300.0,
 "terms": [],
 "themes": [],
@@ -3651,18 +3385,6 @@
 ],
 "title": "Director, Marketplace Pricing & Affordability Strategy & Operations",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8402907"
-},
-"gh8403160": {
-"dept": "113 Order Fulfillment Management",
-"first_seen": "2026-12-17",
-"loc": "Las Vegas, NV",
-"pay": 80050.0,
-"terms": [
-"DashMart"
-],
-"themes": [],
-"title": "Site Manager, DashMart - Las Vegas, NV",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8403160"
 },
 "gh8403286": {
 "dept": "631 Autonomy Operations",
@@ -3762,16 +3484,6 @@
 "title": "Senior Associate, Finance & Strategy - New Verticals, Retail",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8434486"
 },
-"gh8436893": {
-"dept": "635 DDfB",
-"first_seen": "2026-12-17",
-"loc": "Los Angeles, CA; Seattle, WA; Tempe, AZ; Austin, TX; Chicago, IL; Boston, MA; Washington, D.C.; Philadelphia, PA; Miami, FL;  Atlanta, GA",
-"pay": 88950.0,
-"terms": [],
-"themes": [],
-"title": "Live Operations Supervisor, DoorDash for Business",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8436893"
-},
 "gh8437165": {
 "dept": "113 Order Fulfillment Management",
 "first_seen": "2026-12-17",
@@ -3795,16 +3507,6 @@
 "themes": [],
 "title": "District Manager - DashMart",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8438082"
-},
-"gh8438760": {
-"dept": "341 Executive Engineering",
-"first_seen": "2026-12-17",
-"loc": "San Francisco, CA; Sunnyvale, CA",
-"pay": 239400.0,
-"terms": [],
-"themes": [],
-"title": "Engineering Manager, Merchant Integration",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8438760"
 },
 "gh8439113": {
 "dept": "635 DDfB",
@@ -3939,16 +3641,6 @@
 "title": "Associate Manager, Customer Experience S&O ",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8443544"
 },
-"gh8444860": {
-"dept": "535 DDfB Sales",
-"first_seen": "2026-12-17",
-"loc": "Phoenix, AZ; Tempe, AZ; Denver, CO; Hartford, CT; New Haven, CT; San Diego, CA; Sacramento, CA; Fresno, CA; Miami, FL; Atlanta, GA; Boise, ID; Chicago, IL; Baltimore, MD; St. Louis, MO; Las Vegas, NV; Reno, NV; Portland, OR; Eugene, OR; Salem, OR; Philadelphia, PA; Providence, RI; Austin, TX; Spokane, WA; Vancouver, WA",
-"pay": 178080.0,
-"terms": [],
-"themes": [],
-"title": "Senior Enterprise Account Manager, DDfB",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8444860"
-},
 "gh8447177": {
 "dept": "511 Outside Account Management",
 "first_seen": "2026-12-17",
@@ -3994,7 +3686,7 @@
 "gh8448696": {
 "dept": "322 Product Management",
 "first_seen": "2026-12-17",
-"loc": "New York, NY",
+"loc": "New York City, NY; San Francisco, CA; Seattle, WA",
 "pay": 197400.0,
 "terms": [],
 "themes": [
@@ -4037,18 +3729,6 @@
 "title": "Firmware Engineer",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8457382"
 },
-"gh8458310": {
-"dept": "113 Order Fulfillment Management",
-"first_seen": "2026-12-17",
-"loc": "Harrisburg, PA",
-"pay": 80050.0,
-"terms": [
-"DashMart"
-],
-"themes": [],
-"title": "Site Manager, DashMart - Harrisburg, PA",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8458310"
-},
 "gh8463800": {
 "dept": "621 Support Management",
 "first_seen": "2026-12-17",
@@ -4085,7 +3765,7 @@
 "gh8465402": {
 "dept": "513 Outside Account Development",
 "first_seen": "2026-12-17",
-"loc": "Portland, OR; Salt Lake City, UT; Phoenix, AZ; Dallas, TX; Minneapolis, MN; Atlanta, GA; Raleigh, NC; Charlotte, NC; Tampa, FL; Detroit, MI",
+"loc": "Atlanta, GA; Austin, TX; Charlotte, NC; Chicago, IL; Dallas, TX; Denver, CO; Detroit, MI; Miami, FL; Minneapolis, MN; Philadelphia, PA; Phoenix, AZ; Portland, OR; Raleigh, NC; Salt Lake City, UT; San Diego, CA; Tampa, FL",
 "pay": 112880.0,
 "terms": [],
 "themes": [],
@@ -4137,19 +3817,6 @@
 "themes": [],
 "title": "Area Manager, DashMart - Southwest",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8473322"
-},
-"gh8473961": {
-"dept": "612 Merchant Operations",
-"first_seen": "2026-12-17",
-"loc": "Tempe, AZ",
-"pay": null,
-"terms": [
-"DashMart",
-"Supervisor"
-],
-"themes": [],
-"title": "Technical Specialist, MXO New Verticals CPG Ads",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8473961"
 },
 "gh8474647": {
 "dept": "113 Order Fulfillment Management",
@@ -4232,16 +3899,6 @@
 "themes": [],
 "title": "Manager, SMB Business Development - New Bets",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8484637"
-},
-"gh8484679": {
-"dept": "318 Data",
-"first_seen": "2026-12-17",
-"loc": "San Francisco, CA; Sunnyvale, CA; Seattle, WA; New York, NY",
-"pay": 239400.0,
-"terms": [],
-"themes": [],
-"title": "Engineering Manager,  Data Lakehouse & Orchestration",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8484679"
 },
 "gh8484873": {
 "dept": "631 Autonomy Operations",
@@ -4334,36 +3991,6 @@
 "title": "District Manager, DashMart",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8487105"
 },
-"gh8487306": {
-"dept": "531 Enterprise Outside Sales",
-"first_seen": "2026-12-17",
-"loc": "New York, NY; Los Angeles, CA; Atlanta, GA; Chicago, IL; San Francisco, CA",
-"pay": 113240.0,
-"terms": [],
-"themes": [],
-"title": "Account Manager, CPG",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8487306"
-},
-"gh8487768": {
-"dept": "531 Enterprise Outside Sales",
-"first_seen": "2026-12-17",
-"loc": "New York, NY; Los Angeles, CA; Atlanta, GA; Chicago, IL; San Francisco, CA",
-"pay": 135880.0,
-"terms": [],
-"themes": [],
-"title": "Account Manager, CPG",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8487768"
-},
-"gh8487780": {
-"dept": "531 Enterprise Outside Sales",
-"first_seen": "2026-12-17",
-"loc": "New York, NY; Los Angeles, CA; Atlanta, GA; Chicago, IL; San Francisco, CA",
-"pay": 113240.0,
-"terms": [],
-"themes": [],
-"title": "Account Manager, CPG",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8487780"
-},
 "gh8487792": {
 "dept": "531 Enterprise Outside Sales",
 "first_seen": "2026-12-17",
@@ -4374,30 +4001,10 @@
 "title": "Senior Associate, Retail Partnerships",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8487792"
 },
-"gh8487804": {
-"dept": "531 Enterprise Outside Sales",
-"first_seen": "2026-12-17",
-"loc": "New York, NY; Los Angeles, CA; Atlanta, GA; Chicago, IL; San Francisco, CA",
-"pay": 135880.0,
-"terms": [],
-"themes": [],
-"title": "Account Manager, CPG",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8487804"
-},
-"gh8488119": {
-"dept": "531 Enterprise Outside Sales",
-"first_seen": "2026-12-17",
-"loc": "New York, NY; Los Angeles, CA; Atlanta, GA; Chicago, IL; San Francisco, CA",
-"pay": 113240.0,
-"terms": [],
-"themes": [],
-"title": "Account Manager, CPG",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8488119"
-},
 "gh8489430": {
 "dept": "233 Strategic Sourcing",
 "first_seen": "2026-12-17",
-"loc": "Tempe, AZ; Chicago, IL; Philadelphia, PA; Denver, CO; Austin, TX; Miami, FL; Baltimore, MD; Portland, OR",
+"loc": "United States - Remote",
 "pay": 161300.0,
 "terms": [],
 "themes": [],
@@ -4407,7 +4014,7 @@
 "gh8491494": {
 "dept": "536 Sales S&O",
 "first_seen": "2026-12-17",
-"loc": "San Francisco, CA; New York City, NY; Atlanta, GA; Chicago, IL; Denver, CO; Washington, D.C.; Austin, TX; Phoenix, AZ; Los Angeles, CA; Seattle, WA; Boston, MA - Remote",
+"loc": "Atlanta, GA; Austin, TX; Boston, MA; Chicago, IL; Denver, CO; Los Angeles, CA; New York City, NY; Phoenix, AZ; San Francisco, CA; Seattle, WA; Washington D.C.",
 "pay": 109200.0,
 "terms": [],
 "themes": [],
@@ -4423,18 +4030,6 @@
 "themes": [],
 "title": "SMB Business Development Executive I",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8491506"
-},
-"gh8492200": {
-"dept": "614 Strategy & Operations",
-"first_seen": "2026-12-17",
-"loc": "New York, NY",
-"pay": 210000.0,
-"terms": [
-"DashPass"
-],
-"themes": [],
-"title": "Senior Manager, Dashpass Strategy & Operations, New Growth Bets",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8492200"
 },
 "gh8493290": {
 "dept": "531 Enterprise Outside Sales",
@@ -4508,18 +4103,6 @@
 "title": "Account Manager, CPG",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8494203"
 },
-"gh8494400": {
-"dept": "533 Outside Sales",
-"first_seen": "2026-12-17",
-"loc": "Austin, TX; Las Vegas, NV",
-"pay": null,
-"terms": [
-"DashPass"
-],
-"themes": [],
-"title": "Strategic Merchant Lead",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8494400"
-},
 "gh8494426": {
 "dept": "531 Enterprise Outside Sales",
 "first_seen": "2026-12-17",
@@ -4540,34 +4123,367 @@
 "title": "Associate, Retail Partnerships",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8494600"
 },
-"gh8494738": {
+"gh8496930": {
+"dept": "255 Product Counsel",
+"first_seen": "2026-12-21",
+"loc": "New York, NY; Washington, DC; United States - Remote",
+"pay": 264600.0,
+"terms": [],
+"themes": [
+"legal"
+],
+"title": "Senior Corporate Counsel, Cybersecurity",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8496930"
+},
+"gh8496942": {
+"dept": "614 Strategy & Operations",
+"first_seen": "2026-12-21",
+"loc": "San Francisco, CA; New York, NY; Seattle, WA; Miami, FL; Los Angeles, CA; Denver, CO; Washington, DC; Tempe, AZ; Chicago, IL",
+"pay": 130200.0,
+"terms": [
+"DashPass"
+],
+"themes": [],
+"title": "Associate Manager, DashPass Strategy & Operations",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8496942"
+},
+"gh8496954": {
+"dept": "542 Partner Integrations",
+"first_seen": "2026-12-21",
+"loc": "Atlanta, GA; New York, NY; San Francisco, CA; Phoenix, AZ",
+"pay": 130200.0,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Associate Manager, Integrations Strategy & Operations ",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8496954"
+},
+"gh8497491": {
+"dept": "111 Support",
+"first_seen": "2026-12-21",
+"loc": "Tempe, AZ",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Representative, Marketplace Quality",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8497491"
+},
+"gh8497577": {
+"dept": "613 Platform Operations",
+"first_seen": "2026-12-21",
+"loc": "United States - Remote",
+"pay": 107500.0,
+"terms": [],
+"themes": [],
+"title": "Senior Associate, GTM Growth - Strategy and Operations",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8497577"
+},
+"gh8497884": {
 "dept": "531 Enterprise Outside Sales",
-"first_seen": "2026-12-17",
+"first_seen": "2026-12-21",
+"loc": "New York, NY; Los Angeles, CA; Atlanta, GA; Chicago, IL; San Francisco, CA",
+"pay": 113240.0,
+"terms": [],
+"themes": [],
+"title": "Franchise Account Manager, Enterprise Ad Sales",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8497884"
+},
+"gh8497896": {
+"dept": "531 Enterprise Outside Sales",
+"first_seen": "2026-12-21",
+"loc": "New York, NY; Los Angeles, CA; Atlanta, GA; Chicago, IL; San Francisco, CA",
+"pay": 116460.0,
+"terms": [],
+"themes": [],
+"title": "Franchise Account Executive, Ad Sales",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8497896"
+},
+"gh8498038": {
+"dept": "531 Enterprise Outside Sales",
+"first_seen": "2026-12-21",
+"loc": "Los Angeles, CA; Atlanta, GA; Chicago, IL; Seattle, WA",
+"pay": 140100.0,
+"terms": [],
+"themes": [],
+"title": "Account Executive Enterprise - Ad Sales",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8498038"
+},
+"gh8498183": {
+"dept": "113 Order Fulfillment Management",
+"first_seen": "2026-12-21",
+"loc": "Nashville, TN",
+"pay": 69450.0,
+"terms": [
+"DashMart"
+],
+"themes": [],
+"title": "Assistant Site Manager - [NAS-1]",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8498183"
+},
+"gh8498369": {
+"dept": "412 Growth Marketing",
+"first_seen": "2026-12-21",
+"loc": "New York, NY; San Francisco, CA; Seattle, WA; Los Angeles, CA; Sunnyvale, CA; Chicago, IL; Austin, TX; Denver, CO; Atlanta, GA; Miami, FL; Boston, MA; Washington, D.C.",
+"pay": 102500.0,
+"terms": [],
+"themes": [],
+"title": "Senior Associate, B2B Integrated Marketing, Marketplace",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8498369"
+},
+"gh8498507": {
+"dept": "531 Enterprise Outside Sales",
+"first_seen": "2026-12-21",
 "loc": "New York, NY; Los Angeles, CA; Atlanta, GA; Chicago, IL; San Francisco, CA",
 "pay": 135880.0,
 "terms": [],
 "themes": [],
-"title": "Account Manager, CPG",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8494738"
+"title": "Account Manager, Enterprise Ad Sales",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8498507"
 },
-"gh8495562": {
-"dept": "514 Inside Account Development",
-"first_seen": "2026-12-17",
-"loc": "Phoenix, AZ; Atlanta, GA; Tempe, AZ",
+"gh8498613": {
+"dept": "531 Enterprise Outside Sales",
+"first_seen": "2026-12-21",
+"loc": "Atlanta, GA; Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",
+"pay": 184833.0,
+"terms": [],
+"themes": [],
+"title": "Enterprise Account Executive - Ad Sales",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8498613"
+},
+"gh8498625": {
+"dept": "531 Enterprise Outside Sales",
+"first_seen": "2026-12-21",
+"loc": "New York, NY; Los Angeles, CA; Atlanta, GA; Chicago, IL; San Francisco, CA",
+"pay": 140100.0,
+"terms": [],
+"themes": [],
+"title": "Franchise Account Executive, Ad Sales",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8498625"
+},
+"gh8498637": {
+"dept": "531 Enterprise Outside Sales",
+"first_seen": "2026-12-21",
+"loc": "Atlanta, GA; Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",
+"pay": 116460.0,
+"terms": [],
+"themes": [],
+"title": "Account Executive Ad Sales, New Verticals",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8498637"
+},
+"gh8498974": {
+"dept": "535 DDfB Sales",
+"first_seen": "2026-12-21",
+"loc": "United States - Remote",
+"pay": 118440.0,
+"terms": [],
+"themes": [],
+"title": "Senior Enterprise Account Executive, DoorDash for Business",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8498974"
+},
+"gh8499099": {
+"dept": "535 DDfB Sales",
+"first_seen": "2026-12-21",
+"loc": "Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA; Seattle, WA",
+"pay": 157920.0,
+"terms": [],
+"themes": [],
+"title": "Enterprise Account Manager II, DDfB",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8499099"
+},
+"gh8499229": {
+"dept": "539 SMB New Verticals",
+"first_seen": "2026-12-21",
+"loc": "New York City, NY",
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "Team Lead, Vendor \u2013 Emerging Bets",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8495562"
+"title": "Senior Implementation Associate",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8499229"
 },
-"gh8495775": {
-"dept": "514 Inside Account Development",
-"first_seen": "2026-12-17",
-"loc": "Phoenix, AZ; Atlanta, GA; Tempe, AZ",
+"gh8500183": {
+"dept": "635 DDfB",
+"first_seen": "2026-12-21",
+"loc": "New York City, NY; San Francisco, CA",
+"pay": 130200.0,
+"terms": [],
+"themes": [],
+"title": "Associate Manager, Strategy & Operations - Catering Growth & Customer Experience (DoorDash for Business)",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500183"
+},
+"gh8500201": {
+"dept": "531 Enterprise Outside Sales",
+"first_seen": "2026-12-21",
+"loc": "Austin, TX; Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA; Seattle, WA",
+"pay": 176400.0,
+"terms": [],
+"themes": [],
+"title": "Manager, Retail Partnerships",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500201"
+},
+"gh8500223": {
+"dept": "412 Growth Marketing",
+"first_seen": "2026-12-21",
+"loc": "Atlanta, GA; Austin, TX; Boston, MA; Chicago, IL; Denver, CO; Los Angeles, CA; Miami, FL; New York City, NY; San Francisco, CA; Seattle, WA; Sunnyvale, CA; United States - Remote; Washington D.C.",
+"pay": 134400.0,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Associate Manager, Marketing Data Strategy, Data Platforms & Measurement",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500223"
+},
+"gh8500235": {
+"dept": "412 Growth Marketing",
+"first_seen": "2026-12-21",
+"loc": "Atlanta, GA; Austin, TX; Boston, MA; Chicago, IL; Denver, CO; Los Angeles, CA; Miami, FL; New York City, NY; San Francisco, CA; Seattle, WA; Sunnyvale, CA; United States - Remote; Washington D.C.",
+"pay": 102500.0,
+"terms": [
+"WebMCP"
+],
+"themes": [
+"ai"
+],
+"title": "Marketing Web Developer, Organic Search & AI Discovery (Senior Associate)",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500235"
+},
+"gh8500247": {
+"dept": "535 DDfB Sales",
+"first_seen": "2026-12-21",
+"loc": "Atlanta, GA; Austin, TX; Baltimore, MD; Chicago, IL; Denver, CO; Fresno, CA; Hartford, CT; Las Vegas, NV; Miami, FL; New Haven, CT; Philadelphia, PA; Phoenix, AZ; Portland, OR; Providence, RI; Reno, NV; Sacramento, CA; San Diego, CA; Spokane, WA; St Louis, MO; Tempe, AZ",
+"pay": 178080.0,
+"terms": [],
+"themes": [],
+"title": "Sr. Enterprise Account Manager, DDfB",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500247"
+},
+"gh8500259": {
+"dept": "113 Order Fulfillment Management",
+"first_seen": "2026-12-21",
+"loc": "Atlanta, GA",
+"pay": null,
+"terms": [
+"DashMart"
+],
+"themes": [],
+"title": "Assistant Site Manager, Atlanta",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500259"
+},
+"gh8500304": {
+"dept": "118 Merchant Support Management",
+"first_seen": "2026-12-21",
+"loc": "Tempe, AZ",
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "Team Lead, Vendor \u2013 Business Growth",
-"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8495775"
+"title": "Supervisor, MXO Catering Support (AM Shift)",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500304"
+},
+"gh8500316": {
+"dept": "613 Platform Operations",
+"first_seen": "2026-12-21",
+"loc": "New York City, NY; United States - Remote",
+"pay": 168000.0,
+"terms": [],
+"themes": [],
+"title": "Manager, Strategy & Operations - Drive",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500316"
+},
+"gh8500901": {
+"dept": "617 Fraud S&O",
+"first_seen": "2026-12-21",
+"loc": "Tempe, AZ",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Fraud Insights Operations Analyst",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8500901"
+},
+"gh8501052": {
+"dept": "412 Growth Marketing",
+"first_seen": "2026-12-21",
+"loc": "Atlanta, GA; Austin, TX; Boston, MA; Chicago, IL; Denver, CO; Los Angeles, CA; Miami, FL; New York City, NY; San Francisco, CA; Seattle, WA; Sunnyvale, CA; United States - Remote; Washington D.C.",
+"pay": 134400.0,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Associate Manager, Marketing Science, Organic Search & AI Discovery",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8501052"
+},
+"gh8502135": {
+"dept": "621 Support Management",
+"first_seen": "2026-12-21",
+"loc": "United States - Remote",
+"pay": 92400.0,
+"terms": [],
+"themes": [],
+"title": "Associate, Strategy and Operations Fraud",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8502135"
+},
+"gh8502147": {
+"dept": "631 Autonomy Operations",
+"first_seen": "2026-12-21",
+"loc": "San Francisco, CA",
+"pay": null,
+"terms": [
+"Nylon 12",
+"PreForm",
+"PrusaSlicer",
+"SolidWorks"
+],
+"themes": [],
+"title": "3D Printing Technician",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8502147"
+},
+"gh8502159": {
+"dept": "315 Security Engineering",
+"first_seen": "2026-12-21",
+"loc": "United States - Remote",
+"pay": 197400.0,
+"terms": [
+"HashiCorp"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Security Engineer, Proactive Security - Platform",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8502159"
+},
+"gh8502176": {
+"dept": "112 Order Fulfillment",
+"first_seen": "2026-12-21",
+"loc": "Wichita, KS",
+"pay": null,
+"terms": [
+"Career",
+"DashMart",
+"DashPass"
+],
+"themes": [],
+"title": "Shift Lead - Delano",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8502176"
+},
+"gh8502251": {
+"dept": "631 Autonomy Operations",
+"first_seen": "2026-12-21",
+"loc": "Mesa, AZ",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Operations Manager, Inventory",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8502251"
+},
+"gh8502481": {
+"dept": "511 Outside Account Management",
+"first_seen": "2026-12-21",
+"loc": "Atlanta, GA; Miami, FL; Nashville, TN",
+"pay": null,
+"terms": [
+"Manager II"
+],
+"themes": [],
+"title": "Strategic Partner Manager II",
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8502481"
 }
 }

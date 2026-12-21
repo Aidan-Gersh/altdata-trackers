@@ -171,16 +171,6 @@
 "title": "Account Executive, Mid Market (Southeast)",
 "url": "https://www.samsara.com/company/careers/roles/7609156?gh_jid=7609156"
 },
-"gh7612559": {
-"dept": "US Public Sector",
-"first_seen": "2026-12-17",
-"loc": "Remote - CO; Remote - ID; Remote - MT; Remote - OR; Remote - WA",
-"pay": 135000.0,
-"terms": [],
-"themes": [],
-"title": "Mid-Market Account Executive - Public Sector (Northwest)",
-"url": "https://www.samsara.com/company/careers/roles/7612559?gh_jid=7612559"
-},
 "gh7612676": {
 "dept": "US Core",
 "first_seen": "2026-12-17",
@@ -201,15 +191,15 @@
 "title": "Public Sector Major Account Executive",
 "url": "https://www.samsara.com/company/careers/roles/7612978?gh_jid=7612978"
 },
-"gh7618041": {
+"gh7618028": {
 "dept": "Mexico",
-"first_seen": "2026-12-17",
+"first_seen": "2026-12-21",
 "loc": "Remote - Mexico",
-"pay": null,
+"pay": 60000.0,
 "terms": [],
 "themes": [],
-"title": "Mexico Major AE",
-"url": "https://www.samsara.com/company/careers/roles/7618041?gh_jid=7618041"
+"title": "Mid-Market Account Executive - Mexico",
+"url": "https://www.samsara.com/company/careers/roles/7618028?gh_jid=7618028"
 },
 "gh7624120": {
 "dept": "Sales Engineering",
@@ -528,6 +518,16 @@
 "title": "Senior Trial Success Manager ",
 "url": "https://www.samsara.com/company/careers/roles/7993670?gh_jid=7993670"
 },
+"gh7996946": {
+"dept": "Customer Success",
+"first_seen": "2026-12-21",
+"loc": "Remote - SF Bay Area",
+"pay": 120023.5,
+"terms": [],
+"themes": [],
+"title": "Senior Partner Services Manager",
+"url": "https://www.samsara.com/company/careers/roles/7996946?gh_jid=7996946"
+},
 "gh7997916": {
 "dept": "Platform",
 "first_seen": "2026-12-17",
@@ -553,16 +553,6 @@
 "title": "AI Engineer, Customer Success",
 "url": "https://www.samsara.com/company/careers/roles/8024110?gh_jid=8024110"
 },
-"gh8029099": {
-"dept": "Customer Success",
-"first_seen": "2026-12-17",
-"loc": "Remote - AZ; Remote - Dallas; Remote - FL; Remote - GA; Remote - Houston; Remote - PA; Remote - TX",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Enterprise Customer Success Manager - Public Sector",
-"url": "https://www.samsara.com/company/careers/roles/8029099?gh_jid=8029099"
-},
 "gh8029100": {
 "dept": "Legal",
 "first_seen": "2026-12-17",
@@ -576,6 +566,16 @@
 ],
 "title": "Senior Legal Analyst & Litigation Project Manager",
 "url": "https://www.samsara.com/company/careers/roles/8029100?gh_jid=8029100"
+},
+"gh8036863": {
+"dept": "Sales Engineering",
+"first_seen": "2026-12-21",
+"loc": "Remote - Austin; Remote - CA; Remote - Chicago; Remote - Dallas; Remote - Houston; Remote - Seattle",
+"pay": 128800.0,
+"terms": [],
+"themes": [],
+"title": "Sales Engineer, Mid Market - Public Sector",
+"url": "https://www.samsara.com/company/careers/roles/8036863?gh_jid=8036863"
 },
 "gh8039914": {
 "dept": "Business Systems",
@@ -638,7 +638,7 @@
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "Senior Sales Operations Analyst",
+"title": "Sales Operations Manager",
 "url": "https://www.samsara.com/company/careers/roles/8053880?gh_jid=8053880"
 },
 "gh8055217": {
@@ -879,6 +879,16 @@
 "themes": [],
 "title": "Sales Engineer - Mid Market - Southeast",
 "url": "https://www.samsara.com/company/careers/roles/8148274?gh_jid=8148274"
+},
+"gh8148303": {
+"dept": "Sales Engineering",
+"first_seen": "2026-12-21",
+"loc": "Remote - MI; Remote - MN; Remote - MO; Remote - OH; Remote - WI",
+"pay": 127190.0,
+"terms": [],
+"themes": [],
+"title": "Sales Engineer, Mid Market - Midwest",
+"url": "https://www.samsara.com/company/careers/roles/8148303?gh_jid=8148303"
 },
 "gh8148328": {
 "dept": "Sales Engineering",
@@ -1212,16 +1222,6 @@
 "title": "Manager II, Mid-Market Account Management",
 "url": "https://www.samsara.com/company/careers/roles/8232209?gh_jid=8232209"
 },
-"gh8236004": {
-"dept": "Customer Success",
-"first_seen": "2026-12-17",
-"loc": "Remote - Calgary; Remote - Canada; Remote - Edmonton; Remote - Montreal; Remote - Toronto; Remote - Vancouver",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Implementation Consultant",
-"url": "https://www.samsara.com/company/careers/roles/8236004?gh_jid=8236004"
-},
 "gh8237131": {
 "dept": "Platform",
 "first_seen": "2026-12-17",
@@ -1315,15 +1315,15 @@
 "title": "Sr. People Partner",
 "url": "https://www.samsara.com/company/careers/roles/8263224?gh_jid=8263224"
 },
-"gh8263226": {
-"dept": "Customer Success",
-"first_seen": "2026-12-17",
-"loc": "Remote - Mexico",
+"gh8264539": {
+"dept": "EU Sales",
+"first_seen": "2026-12-21",
+"loc": "Remote - Netherlands",
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "Installation Coordinator",
-"url": "https://www.samsara.com/company/careers/roles/8263226?gh_jid=8263226"
+"title": "Mid Market Account Executive - Benelux",
+"url": "https://www.samsara.com/company/careers/roles/8264539?gh_jid=8264539"
 },
 "gh8267637": {
 "dept": "Telematics",
@@ -1341,16 +1341,6 @@
 ],
 "title": "Staff Software Engineer, Maps Services",
 "url": "https://www.samsara.com/company/careers/roles/8267637?gh_jid=8267637"
-},
-"gh8281716": {
-"dept": "Support",
-"first_seen": "2026-12-17",
-"loc": "Remote - US; USA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Technical Account Manager",
-"url": "https://www.samsara.com/company/careers/roles/8281716?gh_jid=8281716"
 },
 "gh8282629": {
 "dept": "Customer Success",
@@ -2242,16 +2232,6 @@
 "title": "Sr. Manager, Procure to Pay",
 "url": "https://www.samsara.com/company/careers/roles/8351204?gh_jid=8351204"
 },
-"gh8353132": {
-"dept": "Growth Marketing",
-"first_seen": "2026-12-17",
-"loc": "Remote - US",
-"pay": 134777.5,
-"terms": [],
-"themes": [],
-"title": "Senior Marketing Manager - Public Sector",
-"url": "https://www.samsara.com/company/careers/roles/8353132?gh_jid=8353132"
-},
 "gh8353146": {
 "dept": "Customer Success",
 "first_seen": "2026-12-17",
@@ -2261,6 +2241,16 @@
 "themes": [],
 "title": "Customer Success Account Manager, Mid-Market - German",
 "url": "https://www.samsara.com/company/careers/roles/8353146?gh_jid=8353146"
+},
+"gh8353148": {
+"dept": "Sales Engineering",
+"first_seen": "2026-12-21",
+"loc": "Remote - Mexico",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Sales Engineer, SE Desk- Mexico",
+"url": "https://www.samsara.com/company/careers/roles/8353148?gh_jid=8353148"
 },
 "gh8353150": {
 "dept": "Sales Engineering",
@@ -2431,37 +2421,15 @@
 "title": "Staff Product Designer",
 "url": "https://www.samsara.com/company/careers/roles/8358704?gh_jid=8358704"
 },
-"gh8359068": {
-"dept": "Corporate Accounting",
-"first_seen": "2026-12-17",
-"loc": "Remote - Mexico",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Accounts Payable Specialist",
-"url": "https://www.samsara.com/company/careers/roles/8359068?gh_jid=8359068"
-},
-"gh8359070": {
+"gh8358996": {
 "dept": "EU Sales",
-"first_seen": "2026-12-17",
-"loc": "London - UK2; London, England, United Kingdom",
-"pay": 300000.0,
-"terms": [
-"Connected Operations"
-],
-"themes": [],
-"title": "Enterprise Core Account Executive, UK",
-"url": "https://www.samsara.com/company/careers/roles/8359070?gh_jid=8359070"
-},
-"gh8359087": {
-"dept": "Customer Success",
-"first_seen": "2026-12-17",
-"loc": "Remote - UK",
+"first_seen": "2026-12-21",
+"loc": "London, England, United Kingdom",
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "Installation Manager",
-"url": "https://www.samsara.com/company/careers/roles/8359087?gh_jid=8359087"
+"title": "Mid-Market Account Executive - UK&I",
+"url": "https://www.samsara.com/company/careers/roles/8358996?gh_jid=8358996"
 },
 "gh8359152": {
 "dept": "Sales Engineering",
@@ -2472,26 +2440,6 @@
 "themes": [],
 "title": "Senior Sales Engineer, DACH",
 "url": "https://www.samsara.com/company/careers/roles/8359152?gh_jid=8359152"
-},
-"gh8359153": {
-"dept": "EU Sales",
-"first_seen": "2026-12-17",
-"loc": "Remote - UK",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Select Major Account Executive, UK&I",
-"url": "https://www.samsara.com/company/careers/roles/8359153?gh_jid=8359153"
-},
-"gh8359154": {
-"dept": "Partner Sales",
-"first_seen": "2026-12-17",
-"loc": "London, England, United Kingdom",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Senior Partner Account Manager ",
-"url": "https://www.samsara.com/company/careers/roles/8359154?gh_jid=8359154"
 },
 "gh8359847": {
 "dept": "Customer Success",
@@ -2794,7 +2742,7 @@
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "Account Development Representative - DACH",
+"title": "Inbound Account Development Representative - DACH",
 "url": "https://www.samsara.com/company/careers/roles/8392893?gh_jid=8392893"
 },
 "gh8392903": {
@@ -2804,7 +2752,7 @@
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "Account Development Representative - DACH",
+"title": "Outbound Account Development Representative - DACH",
 "url": "https://www.samsara.com/company/careers/roles/8392903?gh_jid=8392903"
 },
 "gh8392962": {
@@ -2816,16 +2764,6 @@
 "themes": [],
 "title": "Outbound Account Development Representative - BeNeLux",
 "url": "https://www.samsara.com/company/careers/roles/8392962?gh_jid=8392962"
-},
-"gh8392967": {
-"dept": "EU Sales",
-"first_seen": "2026-12-17",
-"loc": "London - UK2",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Inbound Account Development Representative - UK",
-"url": "https://www.samsara.com/company/careers/roles/8392967?gh_jid=8392967"
 },
 "gh8392968": {
 "dept": "EU Sales",
@@ -2910,6 +2848,18 @@
 "title": "Core Account Executive - DACH",
 "url": "https://www.samsara.com/company/careers/roles/8395114?gh_jid=8395114"
 },
+"gh8395384": {
+"dept": "EU Sales",
+"first_seen": "2026-12-21",
+"loc": "Remote - Germany",
+"pay": null,
+"terms": [
+"Minimum 18"
+],
+"themes": [],
+"title": "Account Executive, Mid-Market - DACH",
+"url": "https://www.samsara.com/company/careers/roles/8395384?gh_jid=8395384"
+},
 "gh8396821": {
 "dept": "Revenue Operations",
 "first_seen": "2026-12-17",
@@ -2939,6 +2889,26 @@
 "themes": [],
 "title": "Enterprise Core Account Executive - Public Sector (Texas)",
 "url": "https://www.samsara.com/company/careers/roles/8397679?gh_jid=8397679"
+},
+"gh8397804": {
+"dept": "Account Development Representative",
+"first_seen": "2026-12-21",
+"loc": "CDMX3; Mexico",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Account Validation Specialist (CDMX)",
+"url": "https://www.samsara.com/company/careers/roles/8397804?gh_jid=8397804"
+},
+"gh8397901": {
+"dept": "Support",
+"first_seen": "2026-12-21",
+"loc": "Remote - Bengaluru; Remote - Mexico",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Technical Account Manager (Mexico)",
+"url": "https://www.samsara.com/company/careers/roles/8397901?gh_jid=8397901"
 },
 "gh8397935": {
 "dept": "Customer Success",
@@ -3201,6 +3171,28 @@
 "title": "Customer Success Account Manager, Mid-Market",
 "url": "https://www.samsara.com/company/careers/roles/8429141?gh_jid=8429141"
 },
+"gh8429945": {
+"dept": "Safety",
+"first_seen": "2026-12-21",
+"loc": "Remote - SF Bay Area",
+"pay": 278850.0,
+"terms": [],
+"themes": [
+"quality"
+],
+"title": "Head of Machine Learning - Perception and Detections",
+"url": "https://www.samsara.com/company/careers/roles/8429945?gh_jid=8429945"
+},
+"gh8430045": {
+"dept": "Safety",
+"first_seen": "2026-12-21",
+"loc": "Remote - DC; Remote - NYC; Remote - SF Bay Area",
+"pay": 192995.0,
+"terms": [],
+"themes": [],
+"title": "Senior Applied Scientist",
+"url": "https://www.samsara.com/company/careers/roles/8430045?gh_jid=8430045"
+},
 "gh8430056": {
 "dept": "Safety",
 "first_seen": "2026-12-17",
@@ -3241,6 +3233,26 @@
 "title": "Senior Manager, Talent Brand",
 "url": "https://www.samsara.com/company/careers/roles/8433297?gh_jid=8433297"
 },
+"gh8433321": {
+"dept": "Mexico",
+"first_seen": "2026-12-21",
+"loc": "Remote - Mexico",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Regional Sales Director, Enterprise Select",
+"url": "https://www.samsara.com/company/careers/roles/8433321?gh_jid=8433321"
+},
+"gh8433469": {
+"dept": "Sales Engineering",
+"first_seen": "2026-12-21",
+"loc": "Remote - UK",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Mid-Market Sales Engineer",
+"url": "https://www.samsara.com/company/careers/roles/8433469?gh_jid=8433469"
+},
 "gh8435201": {
 "dept": "Revenue Operations",
 "first_seen": "2026-12-17",
@@ -3272,6 +3284,18 @@
 "themes": [],
 "title": "Finance & Billing Support Specialist",
 "url": "https://www.samsara.com/company/careers/roles/8438511?gh_jid=8438511"
+},
+"gh8439071": {
+"dept": "CPO Staff",
+"first_seen": "2026-12-21",
+"loc": "Remote - DC; Remote - NYC; Remote - SF Bay Area",
+"pay": 134378.5,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Applied Product Manager, AI Agents",
+"url": "https://www.samsara.com/company/careers/roles/8439071?gh_jid=8439071"
 },
 "gh8439397": {
 "dept": "Workplace",
@@ -3404,5 +3428,65 @@
 "themes": [],
 "title": "Staff Applied Scientist, Safety AI",
 "url": "https://www.samsara.com/company/careers/roles/8478589?gh_jid=8478589"
+},
+"gh8486458": {
+"dept": "Recruiting",
+"first_seen": "2026-12-21",
+"loc": "Remote - CA; Remote - Chicago; Remote - Houston",
+"pay": 108387.5,
+"terms": [],
+"themes": [],
+"title": "Technical Recruiter",
+"url": "https://www.samsara.com/company/careers/roles/8486458?gh_jid=8486458"
+},
+"gh8489312": {
+"dept": "Recruiting",
+"first_seen": "2026-12-21",
+"loc": "Remote - London",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Recruiting Coordinator",
+"url": "https://www.samsara.com/company/careers/roles/8489312?gh_jid=8489312"
+},
+"gh8498750": {
+"dept": "Safety",
+"first_seen": "2026-12-21",
+"loc": "Remote - Calgary; Remote - Canada; Remote - Montreal; Remote - Toronto",
+"pay": 158925.0,
+"terms": [],
+"themes": [],
+"title": "Senior Applied Scientist",
+"url": "https://www.samsara.com/company/careers/roles/8498750?gh_jid=8498750"
+},
+"gh8498772": {
+"dept": "Product Specialists",
+"first_seen": "2026-12-21",
+"loc": "Remote - US",
+"pay": 420000.0,
+"terms": [],
+"themes": [],
+"title": "Regional Sales Director, Connected Asset Maintenance, Product Specialists",
+"url": "https://www.samsara.com/company/careers/roles/8498772?gh_jid=8498772"
+},
+"gh8498830": {
+"dept": "Product Specialists",
+"first_seen": "2026-12-21",
+"loc": "Remote - US",
+"pay": 420000.0,
+"terms": [],
+"themes": [],
+"title": "Regional Sales Director, Asset Tags, Product Specialists",
+"url": "https://www.samsara.com/company/careers/roles/8498830?gh_jid=8498830"
+},
+"gh8498922": {
+"dept": "Customer Success",
+"first_seen": "2026-12-21",
+"loc": "Remote - Toronto",
+"pay": 94812.5,
+"terms": [],
+"themes": [],
+"title": "Scaled Implementation Consultant, Canada",
+"url": "https://www.samsara.com/company/careers/roles/8498922?gh_jid=8498922"
 }
 }

@@ -108,18 +108,6 @@
 "title": "Sr. Product Designer",
 "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8141555"
 },
-"gh8141557": {
-"dept": "Hardware",
-"first_seen": "2026-12-17",
-"loc": "Taichung City, Taiwan",
-"pay": null,
-"terms": [],
-"themes": [
-"launch"
-],
-"title": "Sr. Product Quality Engineer",
-"url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8141557"
-},
 "gh8154261": {
 "dept": "Software",
 "first_seen": "2026-12-17",
@@ -160,19 +148,6 @@
 ],
 "title": "Sr. PLM Platform Architect",
 "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8177488"
-},
-"gh8177503": {
-"dept": "Hardware",
-"first_seen": "2026-12-17",
-"loc": "New Taipei City, Taiwan",
-"pay": null,
-"terms": [
-"Engineering 10",
-"Management"
-],
-"themes": [],
-"title": "Sr. Mechanical Engineer",
-"url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8177503"
 },
 "gh8189706": {
 "dept": "Sales",
@@ -225,16 +200,6 @@
 "themes": [],
 "title": "Legal Director, Privacy",
 "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8223464"
-},
-"gh8301127": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "West Hartford, Connecticut",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Peloton Expert (Part-Time) - Hartford Westfarms",
-"url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8301127"
 },
 "gh8301421": {
 "dept": "Studio & Content Production",
@@ -431,18 +396,8 @@
 "Managers"
 ],
 "themes": [],
-"title": "Coordinator, Programming",
+"title": "Coordinator, Content Operations - Creative",
 "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8413965"
-},
-"gh8414009": {
-"dept": "Studio & Content Production",
-"first_seen": "2026-12-17",
-"loc": "New York, New York",
-"pay": 91950.0,
-"terms": [],
-"themes": [],
-"title": "Associate Production Director",
-"url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8414009"
 },
 "gh8414015": {
 "dept": "Data Analytics",
@@ -524,6 +479,16 @@
 "title": "Director, Supply Chain Planning",
 "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8438817"
 },
+"gh8438955": {
+"dept": "Sales",
+"first_seen": "2026-12-21",
+"loc": "Phoenix, Arizona",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Lead Expert - Phoenix Chandler Fashion Center",
+"url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8438955"
+},
 "gh8464641": {
 "dept": "Sales",
 "first_seen": "2026-12-17",
@@ -533,5 +498,80 @@
 "themes": [],
 "title": "Store Manager - Santa Clara Valley Fair Mall",
 "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8464641"
+},
+"gh8485049": {
+"dept": "Hardware",
+"first_seen": "2026-12-21",
+"loc": "Taichung City, Taiwan",
+"pay": null,
+"terms": [
+"LabVIEW",
+"Supervise"
+],
+"themes": [],
+"title": "Reliability Engineer III",
+"url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8485049"
+},
+"gh8494933": {
+"dept": "Marketing",
+"first_seen": "2026-12-21",
+"loc": "New York, New York",
+"pay": 217590.5,
+"terms": [],
+"themes": [],
+"title": "Senior Manager, Digital Media",
+"url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8494933"
+},
+"gh8494989": {
+"dept": "Product Development",
+"first_seen": "2026-12-21",
+"loc": "New York, New York",
+"pay": 213828.5,
+"terms": [
+"OpenAPI"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer",
+"url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8494989"
+},
+"gh8495237": {
+"dept": "Product Development",
+"first_seen": "2026-12-21",
+"loc": "New York, New York",
+"pay": 236179.0,
+"terms": [
+"LeakCanary",
+"OkHttp",
+"ProGuard",
+"RxJava",
+"WorkManager"
+],
+"themes": [],
+"title": "Senior Android Engineer",
+"url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8495237"
+},
+"gh8499224": {
+"dept": "Studio & Content Production",
+"first_seen": "2026-12-21",
+"loc": "London, England",
+"pay": null,
+"terms": [
+"TeamUp"
+],
+"themes": [],
+"title": "Associate, Studio Experience - UK Studio",
+"url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8499224"
+},
+"gh8499705": {
+"dept": "Studio & Content Production",
+"first_seen": "2026-12-21",
+"loc": "London, England",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Production Assistant - UK Studio",
+"url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8499705"
 }
 }

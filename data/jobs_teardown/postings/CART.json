@@ -165,42 +165,6 @@
 "title": "Senior Software Engineer II, Marketing Enablement & Technology",
 "url": "https://instacart.careers/job/?gh_jid=8141535"
 },
-"gh8191763": {
-"dept": "Product Design",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 208500.0,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Senior Product Designer II - Growth Systems & AI Workflows",
-"url": "https://instacart.careers/job/?gh_jid=8191763"
-},
-"gh8191765": {
-"dept": "Product Design",
-"first_seen": "2026-12-17",
-"loc": "Canada - Remote (ON, AB, BC, or NS Only)",
-"pay": 175750.0,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Senior Product Designer II - Growth Systems & AI Workflows",
-"url": "https://instacart.careers/job/?gh_jid=8191765"
-},
-"gh8197990": {
-"dept": "Accounting & Finance",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 190250.0,
-"terms": [
-"RevOps"
-],
-"themes": [],
-"title": "Senior SOX Manager - Business Processes",
-"url": "https://instacart.careers/job/?gh_jid=8197990"
-},
 "gh8234595": {
 "dept": "Legal",
 "first_seen": "2026-12-17",
@@ -323,19 +287,6 @@
 "title": "Senior Sales Engineer",
 "url": "https://instacart.careers/job/?gh_jid=8292802"
 },
-"gh8304279": {
-"dept": "Software Engineering",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 236250.0,
-"terms": [
-"Engineer II",
-"FoodStorm"
-],
-"themes": [],
-"title": "Senior Software Engineer II - Enterprise Foundations",
-"url": "https://instacart.careers/job/?gh_jid=8304279"
-},
 "gh8304832": {
 "dept": "Marketing ",
 "first_seen": "2026-12-17",
@@ -348,32 +299,6 @@
 "themes": [],
 "title": "Social Content Producer",
 "url": "https://instacart.careers/job/?gh_jid=8304832"
-},
-"gh8315996": {
-"dept": "Software Engineering",
-"first_seen": "2026-12-17",
-"loc": "Canada - Remote (ON, AB, BC, or NS Only)",
-"pay": 172750.0,
-"terms": [
-"Tier-0"
-],
-"themes": [],
-"title": " Senior Software Engineer, Fulfillment",
-"url": "https://instacart.careers/job/?gh_jid=8315996"
-},
-"gh8337981": {
-"dept": "Customer Experience & Operations",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 73000.0,
-"terms": [
-"Delivery",
-"Manager",
-"Operations"
-],
-"themes": [],
-"title": "Program Manager, Escalation Management",
-"url": "https://instacart.careers/job/?gh_jid=8337981"
 },
 "gh8347895": {
 "dept": "Retail Business Development",
@@ -477,37 +402,17 @@
 "title": "Staff Software Engineer, Ads Data Platform",
 "url": "https://instacart.careers/job/?gh_jid=8372848"
 },
-"gh8373034": {
-"dept": "Product Management",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 194250.0,
-"terms": [],
-"themes": [],
-"title": "Senior Product Manager, Instacart Business - Growth",
-"url": "https://instacart.careers/job/?gh_jid=8373034"
-},
-"gh8373036": {
-"dept": "Product Management",
-"first_seen": "2026-12-17",
+"gh8383333": {
+"dept": "Security",
+"first_seen": "2026-12-21",
 "loc": "Canada - Remote (ON, AB, BC, or NS Only)",
-"pay": 169500.0,
+"pay": 139750.0,
 "terms": [],
-"themes": [],
-"title": "Senior Product Manager, Instacart Business - Growth",
-"url": "https://instacart.careers/job/?gh_jid=8373036"
-},
-"gh8379682": {
-"dept": "Software Engineering",
-"first_seen": "2026-12-17",
-"loc": "Canada - Remote (ON, AB, BC, or NS Only)",
-"pay": 172750.0,
-"terms": [
-"CockroachDB"
+"themes": [
+"ai"
 ],
-"themes": [],
-"title": "Senior Software Engineer, Catalog Store",
-"url": "https://instacart.careers/job/?gh_jid=8379682"
+"title": "Security Incident Manager",
+"url": "https://instacart.careers/job/?gh_jid=8383333"
 },
 "gh8384511": {
 "dept": "Commercial Excellence",
@@ -520,45 +425,6 @@
 "themes": [],
 "title": "Measurement Science Manager II",
 "url": "https://instacart.careers/job/?gh_jid=8384511"
-},
-"gh8386574": {
-"dept": "Mobile",
-"first_seen": "2026-12-17",
-"loc": "Canada - Remote (ON, AB, BC, or NS Only)",
-"pay": 172750.0,
-"terms": [
-"SwiftUI",
-"WebSockets"
-],
-"themes": [
-"ai"
-],
-"title": "Senior iOS Engineer",
-"url": "https://instacart.careers/job/?gh_jid=8386574"
-},
-"gh8394152": {
-"dept": "Product Design",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 208500.0,
-"terms": [
-"Designer II"
-],
-"themes": [],
-"title": "Senior Product Designer II - Commerce & Retailer Platform",
-"url": "https://instacart.careers/job/?gh_jid=8394152"
-},
-"gh8394157": {
-"dept": "Product Design",
-"first_seen": "2026-12-17",
-"loc": "Canada - Remote (ON, AB, BC, or NS Only)",
-"pay": 175750.0,
-"terms": [
-"Designer II"
-],
-"themes": [],
-"title": "Senior Product Designer II - Commerce & Retailer Platform",
-"url": "https://instacart.careers/job/?gh_jid=8394157"
 },
 "gh8394386": {
 "dept": "Retail Business Development",
@@ -602,18 +468,6 @@
 "title": "Applied Scientist II - Advertiser Optimization",
 "url": "https://instacart.careers/job/?gh_jid=8403432"
 },
-"gh8412255": {
-"dept": "Software Engineering",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 236250.0,
-"terms": [
-"Engineer II"
-],
-"themes": [],
-"title": "Senior Software Engineer II, Pricing & Incentives (Fulfillment)",
-"url": "https://instacart.careers/job/?gh_jid=8412255"
-},
 "gh8412568": {
 "dept": "Legal",
 "first_seen": "2026-12-17",
@@ -625,38 +479,6 @@
 "themes": [],
 "title": "Product Counsel",
 "url": "https://instacart.careers/job/?gh_jid=8412568"
-},
-"gh8415368": {
-"dept": "IT",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 176750.0,
-"terms": [
-"Developer I",
-"Developer II",
-"HighRadius"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Salesforce Developer",
-"url": "https://instacart.careers/job/?gh_jid=8415368"
-},
-"gh8415370": {
-"dept": "IT",
-"first_seen": "2026-12-17",
-"loc": "Canada - Remote (ON, AB, BC, or NS Only)",
-"pay": 152000.0,
-"terms": [
-"Developer I",
-"Developer II",
-"HighRadius"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Salesforce Developer",
-"url": "https://instacart.careers/job/?gh_jid=8415370"
 },
 "gh8415557": {
 "dept": "Software Engineering",
@@ -684,18 +506,6 @@
 "title": "Senior Staff Software Engineer, AI Productivity",
 "url": "https://instacart.careers/job/?gh_jid=8415777"
 },
-"gh8435070": {
-"dept": "Software Engineering",
-"first_seen": "2026-12-17",
-"loc": "Canada - Remote (ON, AB, BC, or NS Only)",
-"pay": 149000.0,
-"terms": [
-"Engineer II"
-],
-"themes": [],
-"title": "Software Engineer II, - Ads",
-"url": "https://instacart.careers/job/?gh_jid=8435070"
-},
 "gh8439295": {
 "dept": "Accounting & Finance",
 "first_seen": "2026-12-17",
@@ -720,21 +530,6 @@
 "title": "Sales Executive II, Strategic",
 "url": "https://instacart.careers/job/?gh_jid=8443244"
 },
-"gh8443378": {
-"dept": "Software Engineering",
-"first_seen": "2026-12-17",
-"loc": "(Canada - Remote (ON, AB, BC, or NS Only))",
-"pay": 149000.0,
-"terms": [
-"FastAPI",
-"OpenTelemetry"
-],
-"themes": [
-"ai"
-],
-"title": "Software Engineer II - Core Experience, Growth",
-"url": "https://instacart.careers/job/?gh_jid=8443378"
-},
 "gh8444141": {
 "dept": "Software Engineering",
 "first_seen": "2026-12-17",
@@ -748,20 +543,6 @@
 "title": "Senior Software Engineer II - Ads Data Solutions Engineering",
 "url": "https://instacart.careers/job/?gh_jid=8444141"
 },
-"gh8444149": {
-"dept": "Software Engineering",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 236250.0,
-"terms": [
-"ClickHouse"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Software Engineer II - Data Infrastructure, Data Governance and Foundations Team",
-"url": "https://instacart.careers/job/?gh_jid=8444149"
-},
 "gh8444160": {
 "dept": "Professional Services",
 "first_seen": "2026-12-17",
@@ -771,20 +552,6 @@
 "themes": [],
 "title": "Senior Technical Account Manager",
 "url": "https://instacart.careers/job/?gh_jid=8444160"
-},
-"gh8447856": {
-"dept": "Software Engineering",
-"first_seen": "2026-12-17",
-"loc": "Canada - Remote (ON, AB, BC, or NS Only)",
-"pay": 172750.0,
-"terms": [
-"ClickHouse"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Software Engineer I - Data Infrastructure, Data Governance and Foundations Team",
-"url": "https://instacart.careers/job/?gh_jid=8447856"
 },
 "gh8448088": {
 "dept": "Retail Business Development",
@@ -905,7 +672,7 @@
 "themes": [
 "launch"
 ],
-"title": "Counsel, Digital Media & Ads",
+"title": "Ads Counsel",
 "url": "https://instacart.careers/job/?gh_jid=8465037"
 },
 "gh8465233": {
@@ -1047,40 +814,6 @@
 "title": "Senior Product Manager - Retailer Growth Platform",
 "url": "https://instacart.careers/job/?gh_jid=8477620"
 },
-"gh8477637": {
-"dept": "Software Engineering",
-"first_seen": "2026-12-17",
-"loc": "Canada - Remote (ON, AB, BC, or NS Only)",
-"pay": 201500.0,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Senior Software Engineer II - Enterprise AI",
-"url": "https://instacart.careers/job/?gh_jid=8477637"
-},
-"gh8477668": {
-"dept": "Software Engineering",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 236250.0,
-"terms": [],
-"themes": [],
-"title": "Senior Software Engineer II - Core Experience, Page Builder",
-"url": "https://instacart.careers/job/?gh_jid=8477668"
-},
-"gh8477852": {
-"dept": "Software Engineering",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 236250.0,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Senior Software Engineer II - Enterprise AI",
-"url": "https://instacart.careers/job/?gh_jid=8477852"
-},
 "gh8485166": {
 "dept": "Professional Services",
 "first_seen": "2026-12-17",
@@ -1195,5 +928,25 @@
 "themes": [],
 "title": "Data Science PhD Intern",
 "url": "https://instacart.careers/job/?gh_jid=8488275"
+},
+"gh8499294": {
+"dept": "Product Management",
+"first_seen": "2026-12-21",
+"loc": "United States - Remote",
+"pay": 227000.0,
+"terms": [],
+"themes": [],
+"title": "Senior Product Manager - Order Quality",
+"url": "https://instacart.careers/job/?gh_jid=8499294"
+},
+"gh8499296": {
+"dept": "Product Management",
+"first_seen": "2026-12-21",
+"loc": "Canada - Remote (ON, AB, BC, or NS Only)",
+"pay": 199250.0,
+"terms": [],
+"themes": [],
+"title": "Senior Product Manager - Order Quality",
+"url": "https://instacart.careers/job/?gh_jid=8499296"
 }
 }

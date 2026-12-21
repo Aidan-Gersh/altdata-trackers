@@ -375,46 +375,6 @@
 "title": "Partner Account Director: Deloitte",
 "url": "https://job-boards.greenhouse.io/braze/jobs/8122381"
 },
-"gh8128627": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "Austin",
-"pay": 275000.0,
-"terms": [],
-"themes": [],
-"title": "Account Executive, Scale, Financial Services",
-"url": "https://job-boards.greenhouse.io/braze/jobs/8128627"
-},
-"gh8129299": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "Chicago",
-"pay": 275000.0,
-"terms": [],
-"themes": [],
-"title": "Account Executive, Scale, Financial Services",
-"url": "https://job-boards.greenhouse.io/braze/jobs/8129299"
-},
-"gh8129303": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "San Francisco",
-"pay": 275000.0,
-"terms": [],
-"themes": [],
-"title": "Account Executive, Scale, Financial Services",
-"url": "https://job-boards.greenhouse.io/braze/jobs/8129303"
-},
-"gh8129309": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "New York City",
-"pay": 275000.0,
-"terms": [],
-"themes": [],
-"title": "Account Executive, Scale, Financial Services",
-"url": "https://job-boards.greenhouse.io/braze/jobs/8129309"
-},
 "gh8131845": {
 "dept": "Sales",
 "first_seen": "2026-12-17",
@@ -500,18 +460,6 @@
 "title": "Account Executive - Open Application",
 "url": "https://job-boards.greenhouse.io/braze/jobs/8141353"
 },
-"gh8142617": {
-"dept": "Customer Experience",
-"first_seen": "2026-12-17",
-"loc": "Chicago",
-"pay": null,
-"terms": [
-"Management"
-],
-"themes": [],
-"title": "Senior Customer Success Manager",
-"url": "https://job-boards.greenhouse.io/braze/jobs/8142617"
-},
 "gh8144376": {
 "dept": "Marketing",
 "first_seen": "2026-12-17",
@@ -579,42 +527,6 @@
 "themes": [],
 "title": "Account Executive, Enterprise (South Africa Market)",
 "url": "https://job-boards.greenhouse.io/braze/jobs/8147280"
-},
-"gh8155117": {
-"dept": "Customer Experience",
-"first_seen": "2026-12-17",
-"loc": "New York City",
-"pay": null,
-"terms": [
-"Management"
-],
-"themes": [],
-"title": "Senior Customer Success Manager",
-"url": "https://job-boards.greenhouse.io/braze/jobs/8155117"
-},
-"gh8155118": {
-"dept": "Customer Experience",
-"first_seen": "2026-12-17",
-"loc": "San Francisco",
-"pay": null,
-"terms": [
-"Management"
-],
-"themes": [],
-"title": "Senior Customer Success Manager",
-"url": "https://job-boards.greenhouse.io/braze/jobs/8155118"
-},
-"gh8155119": {
-"dept": "Customer Experience",
-"first_seen": "2026-12-17",
-"loc": "Austin",
-"pay": null,
-"terms": [
-"Management"
-],
-"themes": [],
-"title": "Senior Customer Success Manager",
-"url": "https://job-boards.greenhouse.io/braze/jobs/8155119"
 },
 "gh8157337": {
 "dept": "Sales",
@@ -887,18 +799,6 @@
 "title": "Senior Technical Recruiter (6-month Fixed-Term Contract)",
 "url": "https://job-boards.greenhouse.io/braze/jobs/8191278"
 },
-"gh8195767": {
-"dept": "Customer Experience",
-"first_seen": "2026-12-17",
-"loc": "London",
-"pay": null,
-"terms": [
-"Management"
-],
-"themes": [],
-"title": "Senior Customer Success Manager",
-"url": "https://job-boards.greenhouse.io/braze/jobs/8195767"
-},
 "gh8195997": {
 "dept": "Engineering",
 "first_seen": "2026-12-17",
@@ -991,18 +891,6 @@
 "title": "Senior Product Designer, Data",
 "url": "https://job-boards.greenhouse.io/braze/jobs/8211012"
 },
-"gh8211330": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "San Francisco",
-"pay": null,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Director Specialist Sales, AMER",
-"url": "https://job-boards.greenhouse.io/braze/jobs/8211330"
-},
 "gh8211991": {
 "dept": "Sales",
 "first_seen": "2026-12-17",
@@ -1062,18 +950,6 @@
 "title": "Manager, Business Development",
 "url": "https://job-boards.greenhouse.io/braze/jobs/8213913"
 },
-"gh8214379": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "New York City",
-"pay": null,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Director Specialist Sales, AMER",
-"url": "https://job-boards.greenhouse.io/braze/jobs/8214379"
-},
 "gh8220764": {
 "dept": "Engineering",
 "first_seen": "2026-12-17",
@@ -1087,30 +963,6 @@
 "themes": [],
 "title": "Software Engineer II",
 "url": "https://job-boards.greenhouse.io/braze/jobs/8220764"
-},
-"gh8220899": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "Chicago",
-"pay": null,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Director Specialist Sales, AMER",
-"url": "https://job-boards.greenhouse.io/braze/jobs/8220899"
-},
-"gh8220920": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "Austin",
-"pay": null,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Director Specialist Sales, AMER",
-"url": "https://job-boards.greenhouse.io/braze/jobs/8220920"
 },
 "gh8222294": {
 "dept": "Engineering",
@@ -1158,16 +1010,6 @@
 "themes": [],
 "title": "Technical Architect",
 "url": "https://job-boards.greenhouse.io/braze/jobs/8223809"
-},
-"gh8223954": {
-"dept": "Partnerships",
-"first_seen": "2026-12-17",
-"loc": "Singapore",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Partner Sales Manager Singapore (South East Asia)",
-"url": "https://job-boards.greenhouse.io/braze/jobs/8223954"
 },
 "gh8226604": {
 "dept": "Engineering",
@@ -1674,76 +1516,6 @@
 "title": "Workplace Experience Specialist",
 "url": "https://job-boards.greenhouse.io/braze/jobs/8289729"
 },
-"gh8289921": {
-"dept": "Engineering",
-"first_seen": "2026-12-17",
-"loc": "New York City",
-"pay": null,
-"terms": [
-"BrazeAI",
-"Decisioning Studio",
-"Engineer II"
-],
-"themes": [],
-"title": "Senior Software Engineer II, Decisioning Studio Integrations Team",
-"url": "https://job-boards.greenhouse.io/braze/jobs/8289921"
-},
-"gh8290003": {
-"dept": "Engineering",
-"first_seen": "2026-12-17",
-"loc": "Toronto",
-"pay": null,
-"terms": [
-"BrazeAI",
-"Decisioning Studio",
-"Engineer II"
-],
-"themes": [],
-"title": "Senior Software Engineer II, Decisioning Studio Integrations Team",
-"url": "https://job-boards.greenhouse.io/braze/jobs/8290003"
-},
-"gh8290011": {
-"dept": "Engineering",
-"first_seen": "2026-12-17",
-"loc": "Austin",
-"pay": null,
-"terms": [
-"BrazeAI",
-"Decisioning Studio",
-"Engineer II"
-],
-"themes": [],
-"title": "Senior Software Engineer II, Decisioning Studio Integrations Team",
-"url": "https://job-boards.greenhouse.io/braze/jobs/8290011"
-},
-"gh8290016": {
-"dept": "Engineering",
-"first_seen": "2026-12-17",
-"loc": "Chicago",
-"pay": null,
-"terms": [
-"BrazeAI",
-"Decisioning Studio",
-"Engineer II"
-],
-"themes": [],
-"title": "Senior Software Engineer II, Decisioning Studio Integrations Team",
-"url": "https://job-boards.greenhouse.io/braze/jobs/8290016"
-},
-"gh8290020": {
-"dept": "Engineering",
-"first_seen": "2026-12-17",
-"loc": "San Francisco",
-"pay": null,
-"terms": [
-"BrazeAI",
-"Decisioning Studio",
-"Engineer II"
-],
-"themes": [],
-"title": "Senior Software Engineer II, Decisioning Studio Integrations Team",
-"url": "https://job-boards.greenhouse.io/braze/jobs/8290020"
-},
 "gh8300854": {
 "dept": "People",
 "first_seen": "2026-12-17",
@@ -1763,16 +1535,6 @@
 "themes": [],
 "title": "Intern, Software Engineering",
 "url": "https://job-boards.greenhouse.io/braze/jobs/8301086"
-},
-"gh8301722": {
-"dept": "Marketing",
-"first_seen": "2026-12-17",
-"loc": "S\u00e3o Paulo",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Digital Marketing Lead, Programmatic & Media",
-"url": "https://job-boards.greenhouse.io/braze/jobs/8301722"
 },
 "gh8302809": {
 "dept": "Information Technology",
@@ -1874,18 +1636,6 @@
 "title": "Technical Support Specialist",
 "url": "https://job-boards.greenhouse.io/braze/jobs/8313344"
 },
-"gh8315083": {
-"dept": "Partnerships",
-"first_seen": "2026-12-17",
-"loc": "New York City",
-"pay": null,
-"terms": [],
-"themes": [
-"launch"
-],
-"title": "Program Manager, Partnerships",
-"url": "https://job-boards.greenhouse.io/braze/jobs/8315083"
-},
 "gh8315188": {
 "dept": "People",
 "first_seen": "2026-12-17",
@@ -1938,30 +1688,6 @@
 "themes": [],
 "title": "Renewals Manager Indonesia (Japanese Speaker)",
 "url": "https://job-boards.greenhouse.io/braze/jobs/8324191"
-},
-"gh8324568": {
-"dept": "Partnerships",
-"first_seen": "2026-12-17",
-"loc": "Chicago",
-"pay": null,
-"terms": [],
-"themes": [
-"launch"
-],
-"title": "Program Manager, Partnerships",
-"url": "https://job-boards.greenhouse.io/braze/jobs/8324568"
-},
-"gh8324580": {
-"dept": "Partnerships",
-"first_seen": "2026-12-17",
-"loc": "Austin",
-"pay": null,
-"terms": [],
-"themes": [
-"launch"
-],
-"title": "Program Manager, Partnerships",
-"url": "https://job-boards.greenhouse.io/braze/jobs/8324580"
 },
 "gh8324605": {
 "dept": "Customer Experience",
@@ -2552,18 +2278,6 @@
 "title": "Sales Operations Lead",
 "url": "https://job-boards.greenhouse.io/braze/jobs/8356534"
 },
-"gh8358094": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "Singapore",
-"pay": null,
-"terms": [
-"MarTech"
-],
-"themes": [],
-"title": "Account Executive, Enterprise",
-"url": "https://job-boards.greenhouse.io/braze/jobs/8358094"
-},
 "gh8358304": {
 "dept": "Customer Experience",
 "first_seen": "2026-12-17",
@@ -3136,16 +2850,6 @@
 "title": "Partner Sales Director, Industry",
 "url": "https://job-boards.greenhouse.io/braze/jobs/8402433"
 },
-"gh8402577": {
-"dept": "Partnerships",
-"first_seen": "2026-12-17",
-"loc": "Chicago",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Partner Sales Director, General Business Enterprise",
-"url": "https://job-boards.greenhouse.io/braze/jobs/8402577"
-},
 "gh8403010": {
 "dept": "Partnerships",
 "first_seen": "2026-12-17",
@@ -3295,36 +2999,6 @@
 "themes": [],
 "title": "Partner Sales Director, Industry",
 "url": "https://job-boards.greenhouse.io/braze/jobs/8406504"
-},
-"gh8406801": {
-"dept": "Partnerships",
-"first_seen": "2026-12-17",
-"loc": "New York City",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Partner Sales Director, General Business Enterprise",
-"url": "https://job-boards.greenhouse.io/braze/jobs/8406801"
-},
-"gh8406804": {
-"dept": "Partnerships",
-"first_seen": "2026-12-17",
-"loc": "San Francisco",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Partner Sales Director, General Business Enterprise",
-"url": "https://job-boards.greenhouse.io/braze/jobs/8406804"
-},
-"gh8406808": {
-"dept": "Partnerships",
-"first_seen": "2026-12-17",
-"loc": "Austin",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Partner Sales Director, General Business Enterprise",
-"url": "https://job-boards.greenhouse.io/braze/jobs/8406808"
 },
 "gh8407568": {
 "dept": "Customer Experience",
@@ -3573,16 +3247,6 @@
 "themes": [],
 "title": "Senior Customer Success Manager, Enterprise",
 "url": "https://job-boards.greenhouse.io/braze/jobs/8417915"
-},
-"gh8418910": {
-"dept": "Customer Experience",
-"first_seen": "2026-12-17",
-"loc": "London",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Technical Account Manager",
-"url": "https://job-boards.greenhouse.io/braze/jobs/8418910"
 },
 "gh8418912": {
 "dept": "GTM Strategy",
@@ -4586,6 +4250,28 @@
 "title": "Manager, Technical Account Management",
 "url": "https://job-boards.greenhouse.io/braze/jobs/8477307"
 },
+"gh8484670": {
+"dept": "Customer Experience",
+"first_seen": "2026-12-21",
+"loc": "Bucharest",
+"pay": null,
+"terms": [
+"Management"
+],
+"themes": [],
+"title": "Customer Success Manager I, Scale",
+"url": "https://job-boards.greenhouse.io/braze/jobs/8484670"
+},
+"gh8484810": {
+"dept": "Customer Experience",
+"first_seen": "2026-12-21",
+"loc": "London",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Associate Support Representative",
+"url": "https://job-boards.greenhouse.io/braze/jobs/8484810"
+},
 "gh8485382": {
 "dept": "Business Development",
 "first_seen": "2026-12-17",
@@ -4657,5 +4343,49 @@
 "themes": [],
 "title": "Technical Account Manager",
 "url": "https://job-boards.greenhouse.io/braze/jobs/8487901"
+},
+"gh8494675": {
+"dept": "Engineering",
+"first_seen": "2026-12-21",
+"loc": "New York City",
+"pay": null,
+"terms": [
+"AppSec"
+],
+"themes": [
+"ai"
+],
+"title": "Application Security Intern",
+"url": "https://job-boards.greenhouse.io/braze/jobs/8494675"
+},
+"gh8494875": {
+"dept": "Marketing",
+"first_seen": "2026-12-21",
+"loc": "S\u00e3o Paulo",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Field Marketing Manager",
+"url": "https://job-boards.greenhouse.io/braze/jobs/8494875"
+},
+"gh8498783": {
+"dept": "Sales",
+"first_seen": "2026-12-21",
+"loc": "London",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Sales Director, Scale - General Business",
+"url": "https://job-boards.greenhouse.io/braze/jobs/8498783"
+},
+"gh8500375": {
+"dept": "Sales",
+"first_seen": "2026-12-21",
+"loc": "Berlin",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Account Executive, Strategic Enterprise",
+"url": "https://job-boards.greenhouse.io/braze/jobs/8500375"
 }
 }

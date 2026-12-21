@@ -57,20 +57,6 @@
 "title": "Senior / Staff Applied Research Software Engineer - Emerging Tech",
 "url": "https://job-boards.greenhouse.io/twilio/jobs/7993959"
 },
-"gh8001804": {
-"dept": "Engineering",
-"first_seen": "2026-12-17",
-"loc": "Remote - India",
-"pay": null,
-"terms": [
-"GenAI"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Engineering Manager (L5)",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8001804"
-},
 "gh8028473": {
 "dept": "Customer Support",
 "first_seen": "2026-12-17",
@@ -87,7 +73,7 @@
 "dept": "Engineering",
 "first_seen": "2026-12-17",
 "loc": "Remote - US",
-"pay": 197010.0,
+"pay": 162900.0,
 "terms": [],
 "themes": [
 "ai"
@@ -188,26 +174,6 @@
 "title": "Software Engineer, (P2)",
 "url": "https://job-boards.greenhouse.io/twilio/jobs/8131089"
 },
-"gh8160532": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "Remote - United Kingdom",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Strategic Account Executive",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8160532"
-},
-"gh8175075": {
-"dept": "Business Operations",
-"first_seen": "2026-12-17",
-"loc": "Remote - Brazil; Remote - Colombia",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Director, LATAM Carrier Relations",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8175075"
-},
 "gh8195222": {
 "dept": "Sales Operations",
 "first_seen": "2026-12-17",
@@ -253,6 +219,18 @@
 "themes": [],
 "title": "Staff Software Engineer (L4)",
 "url": "https://job-boards.greenhouse.io/twilio/jobs/8240288"
+},
+"gh8247182": {
+"dept": "Engineering",
+"first_seen": "2026-12-21",
+"loc": "Remote - US",
+"pay": 134550.0,
+"terms": [
+"WhatsApp"
+],
+"themes": [],
+"title": "Software Engineer (L2) Messaging Channels Team ",
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8247182"
 },
 "gh8256427": {
 "dept": "Finance",
@@ -372,18 +350,6 @@
 "title": "Principal Presales Engineer, Product Specialist",
 "url": "https://job-boards.greenhouse.io/twilio/jobs/8267928"
 },
-"gh8306760": {
-"dept": "IT",
-"first_seen": "2026-12-17",
-"loc": "Remote - US",
-"pay": 162900.0,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Software Development Engineer 3",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8306760"
-},
 "gh8310632": {
 "dept": "Twilio.org",
 "first_seen": "2026-12-17",
@@ -397,6 +363,20 @@
 ],
 "title": "Staff Product Designer",
 "url": "https://job-boards.greenhouse.io/twilio/jobs/8310632"
+},
+"gh8316004": {
+"dept": "UX/Design",
+"first_seen": "2026-12-21",
+"loc": "Remote - US",
+"pay": null,
+"terms": [
+"Tier 3"
+],
+"themes": [
+"ai"
+],
+"title": "Staff Product Designer",
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8316004"
 },
 "gh8316035": {
 "dept": "Engineering",
@@ -458,16 +438,6 @@
 "themes": [],
 "title": "Staff, Technical Account Manager",
 "url": "https://job-boards.greenhouse.io/twilio/jobs/8350197"
-},
-"gh8350289": {
-"dept": "Enterprise Sales",
-"first_seen": "2026-12-17",
-"loc": "Remote - Japan",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Strategic Account Executive",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8350289"
 },
 "gh8355804": {
 "dept": "Customer Support",
@@ -719,16 +689,6 @@
 "title": "Senior Engineer, Security Automation",
 "url": "https://job-boards.greenhouse.io/twilio/jobs/8405805"
 },
-"gh8405811": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "Remote - United Kingdom",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Senior Strategic Account Executive (Central EMEA)",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8405811"
-},
 "gh8405813": {
 "dept": "Security",
 "first_seen": "2026-12-17",
@@ -921,42 +881,6 @@
 "title": "Compliance Operations Specialist",
 "url": "https://job-boards.greenhouse.io/twilio/jobs/8438361"
 },
-"gh8443786": {
-"dept": "IT",
-"first_seen": "2026-12-17",
-"loc": "Remote - Colombia",
-"pay": null,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Software Development Engineer (L2)",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8443786"
-},
-"gh8443790": {
-"dept": "IT",
-"first_seen": "2026-12-17",
-"loc": "Remote - Colombia",
-"pay": null,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Software Development Engineer (L3)",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8443790"
-},
-"gh8443792": {
-"dept": "IT",
-"first_seen": "2026-12-17",
-"loc": "Remote - Colombia",
-"pay": null,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Software Development Engineer (L3)",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8443792"
-},
 "gh8446611": {
 "dept": "Marketing",
 "first_seen": "2026-12-17",
@@ -1020,18 +944,6 @@
 ],
 "title": "Architect, Software Engineering",
 "url": "https://job-boards.greenhouse.io/twilio/jobs/8448058"
-},
-"gh8456952": {
-"dept": "IT",
-"first_seen": "2026-12-17",
-"loc": "Remote - Canada",
-"pay": null,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Staff, Software Engineer (L4)",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8456952"
 },
 "gh8458308": {
 "dept": "Engineering",
@@ -1210,6 +1122,20 @@
 "title": "AV & Event Engineer",
 "url": "https://job-boards.greenhouse.io/twilio/jobs/8478015"
 },
+"gh8484656": {
+"dept": "Customer Support",
+"first_seen": "2026-12-21",
+"loc": "Remote - US",
+"pay": null,
+"terms": [
+"Engineer 3",
+"VoIP",
+"WebRTC"
+],
+"themes": [],
+"title": "Technical Support Engineer 3",
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8484656"
+},
 "gh8485441": {
 "dept": "Solutions Engineering",
 "first_seen": "2026-12-17",
@@ -1258,6 +1184,16 @@
 "title": "Strategic Account Executive 3 - ISV",
 "url": "https://job-boards.greenhouse.io/twilio/jobs/8486559"
 },
+"gh8494639": {
+"dept": "Sales",
+"first_seen": "2026-12-21",
+"loc": "Remote - United Kingdom",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Strategic Account Executive",
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8494639"
+},
 "gh8494645": {
 "dept": "Solutions Engineering",
 "first_seen": "2026-12-17",
@@ -1273,5 +1209,37 @@
 ],
 "title": "Forward Deployed Engineer",
 "url": "https://job-boards.greenhouse.io/twilio/jobs/8494645"
+},
+"gh8494647": {
+"dept": "Engineering",
+"first_seen": "2026-12-21",
+"loc": "Remote - Ireland",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Software Engineer Supernetwork",
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8494647"
+},
+"gh8494651": {
+"dept": "Engineering",
+"first_seen": "2026-12-21",
+"loc": "Remote - Estonia",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Software Engineer (L2) Supernetwork",
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8494651"
+},
+"gh8494787": {
+"dept": "Security",
+"first_seen": "2026-12-21",
+"loc": "Remote - US",
+"pay": 134550.0,
+"terms": [
+"Manager"
+],
+"themes": [],
+"title": "Senior Program Manager - Disaster Recovery",
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8494787"
 }
 }

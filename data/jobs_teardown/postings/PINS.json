@@ -1,4 +1,26 @@
 {
+"gh5132899": {
+"dept": "Engineering, Product and Design (L2)",
+"first_seen": "2026-12-21",
+"loc": "Toronto, ON, CA",
+"pay": 164378.0,
+"terms": [],
+"themes": [],
+"title": "Software Engineer II, Backend",
+"url": "https://www.pinterestcareers.com/jobs/?gh_jid=5132899"
+},
+"gh5572858": {
+"dept": "Engineering, Product and Design (L2)",
+"first_seen": "2026-12-21",
+"loc": "Toronto, ON, CA",
+"pay": null,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Sr. Software Engineer, Backend",
+"url": "https://www.pinterestcareers.com/jobs/?gh_jid=5572858"
+},
 "gh5691478": {
 "dept": "Consumer Engineering",
 "first_seen": "2026-12-17",
@@ -57,18 +79,6 @@
 "title": "Sr. Machine Learning Engineer, EPD Ads",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=6121551"
 },
-"gh6510646": {
-"dept": "Engineering, Product and Design (L2)",
-"first_seen": "2026-12-17",
-"loc": "Toronto, ON, CA",
-"pay": null,
-"terms": [
-"PinFlex"
-],
-"themes": [],
-"title": "Sr. Software Engineer - Full Stack",
-"url": "https://www.pinterestcareers.com/jobs/?gh_jid=6510646"
-},
 "gh7437356": {
 "dept": "Data Engineering",
 "first_seen": "2026-12-17",
@@ -90,22 +100,6 @@
 ],
 "title": "Machine Learning Engineer II, Core Engineering ",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7473497"
-},
-"gh7494650": {
-"dept": "Oversight Engineering",
-"first_seen": "2026-12-17",
-"loc": "San Francisco, CA, US; Remote, US",
-"pay": 222907.0,
-"terms": [
-"GenAI",
-"Management",
-"Manager"
-],
-"themes": [
-"ai"
-],
-"title": "Staff Technical Program Manager, Security",
-"url": "https://www.pinterestcareers.com/jobs/?gh_jid=7494650"
 },
 "gh7494656": {
 "dept": "Oversight Engineering",
@@ -209,19 +203,6 @@
 ],
 "title": "Machine Learning Engineer II, Responsible AI",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7697137"
-},
-"gh7718015": {
-"dept": "Trust and Safety Ops",
-"first_seen": "2026-12-17",
-"loc": "San Francisco, CA, US; Seattle, WA, US; Remote, CA, US",
-"pay": 213756.5,
-"terms": [],
-"themes": [
-"quality",
-"legal"
-],
-"title": "Senior Product Manager, Deceptive Content",
-"url": "https://www.pinterestcareers.com/jobs/?gh_jid=7718015"
 },
 "gh7746946": {
 "dept": "Data Engineering",
@@ -373,16 +354,6 @@
 ],
 "title": "Staff Machine Learning Engineer",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8015543"
-},
-"gh8016642": {
-"dept": "APAC Enterprise Sales",
-"first_seen": "2026-12-17",
-"loc": "Singapore, SG",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Sr. Client Account Manager (Growth) - Greater China Region",
-"url": "https://www.pinterestcareers.com/jobs/?gh_jid=8016642"
 },
 "gh8016646": {
 "dept": "Ads Product & Innovation",
@@ -622,16 +593,6 @@
 "title": "Staff Technical Program Manager, Data Engineering",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8209014"
 },
-"gh8209814": {
-"dept": "EPD Ads and Ads Product",
-"first_seen": "2026-12-17",
-"loc": "San Francisco, CA, US; Palo Alto, CA, US; New York, NY, US",
-"pay": 266418.5,
-"terms": [],
-"themes": [],
-"title": "Staff Product Manager, Retail Media & Audiences",
-"url": "https://www.pinterestcareers.com/jobs/?gh_jid=8209814"
-},
 "gh8213988": {
 "dept": "Consumer Engineering",
 "first_seen": "2026-12-17",
@@ -671,18 +632,6 @@
 "themes": [],
 "title": "Sales Analytics Intern 2027 (USA)",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214783"
-},
-"gh8214788": {
-"dept": "University Sales",
-"first_seen": "2026-12-17",
-"loc": "San Francisco, CA, US; Remote, US",
-"pay": null,
-"terms": [
-"PinFlex"
-],
-"themes": [],
-"title": "Solutions Engineer Intern 2027 (USA)",
-"url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214788"
 },
 "gh8219728": {
 "dept": "Product Marketing",
@@ -762,16 +711,6 @@
 "themes": [],
 "title": "Sr. Lead Counsel, Labor & Employment  ",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8234110"
-},
-"gh8234538": {
-"dept": "EPD Ads and Ads Product",
-"first_seen": "2026-12-17",
-"loc": "Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
-"pay": 226455.5,
-"terms": [],
-"themes": [],
-"title": "Senior Product Manager, Privacy-Centric Measurement",
-"url": "https://www.pinterestcareers.com/jobs/?gh_jid=8234538"
 },
 "gh8238389": {
 "dept": "EPD Ads and Ads Product",
@@ -899,28 +838,6 @@
 "title": "Engineering Manager II, Performance Ad Formats",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8267725"
 },
-"gh8268340": {
-"dept": "Marketing",
-"first_seen": "2026-12-17",
-"loc": "London, UK",
-"pay": null,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Lead Art Director",
-"url": "https://www.pinterestcareers.com/jobs/?gh_jid=8268340"
-},
-"gh8268344": {
-"dept": "Marketing",
-"first_seen": "2026-12-17",
-"loc": "London, UK",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Lead Copywriter",
-"url": "https://www.pinterestcareers.com/jobs/?gh_jid=8268344"
-},
 "gh8268923": {
 "dept": "Consumer Engineering",
 "first_seen": "2026-12-17",
@@ -950,18 +867,6 @@
 "themes": [],
 "title": "Engineering Manager II, Database and Indexer Platform",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8269069"
-},
-"gh8274387": {
-"dept": "EPD Ads and Ads Product",
-"first_seen": "2026-12-17",
-"loc": "San Francisco, CA, US; Palo Alto, CA, US",
-"pay": 286624.5,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Staff Software Engineer, Ads Formats ",
-"url": "https://www.pinterestcareers.com/jobs/?gh_jid=8274387"
 },
 "gh8279563": {
 "dept": "Consumer Engineering",
@@ -1335,6 +1240,18 @@
 "title": "Sr. People Tech Specialist, Knowledge & Employee Self-Service ",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8427652"
 },
+"gh8430190": {
+"dept": "Accounting",
+"first_seen": "2026-12-21",
+"loc": "Dublin, IE",
+"pay": null,
+"terms": [
+"SmartCompliance"
+],
+"themes": [],
+"title": "Payroll Analyst, EMEA & APAC",
+"url": "https://www.pinterestcareers.com/jobs/?gh_jid=8430190"
+},
 "gh8430273": {
 "dept": "SMB Sales",
 "first_seen": "2026-12-17",
@@ -1455,18 +1372,6 @@
 "title": "Sr  Client Account Manager (Entertainment App) - Greater China Region",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8450299"
 },
-"gh8454917": {
-"dept": "Marketing",
-"first_seen": "2026-12-17",
-"loc": "San Francisco, CA, US; New York, NY, US; Remote, US",
-"pay": 224152.5,
-"terms": [
-"Management"
-],
-"themes": [],
-"title": "Sr. Lead Project & Program Manager",
-"url": "https://www.pinterestcareers.com/jobs/?gh_jid=8454917"
-},
 "gh8456541": {
 "dept": "SMB Sales",
 "first_seen": "2026-12-17",
@@ -1540,6 +1445,16 @@
 "title": "Manager II, Engineering \u2013 Conversion Ingestion ",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8470797"
 },
+"gh8474621": {
+"dept": "Finance",
+"first_seen": "2026-12-21",
+"loc": "San Francisco, CA, US; Los Angeles, CA, US; Seattle, WA, US",
+"pay": 132518.5,
+"terms": [],
+"themes": [],
+"title": "Sales Financial Analyst II ",
+"url": "https://www.pinterestcareers.com/jobs/?gh_jid=8474621"
+},
 "gh8475845": {
 "dept": "North America Enterprise Sales",
 "first_seen": "2026-12-17",
@@ -1564,5 +1479,17 @@
 "themes": [],
 "title": "Sr. Payroll Analyst",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8486227"
+},
+"gh8495523": {
+"dept": "IT",
+"first_seen": "2026-12-21",
+"loc": "San Francisco, CA, US; Remote, US",
+"pay": 118438.5,
+"terms": [
+"PagerDuty"
+],
+"themes": [],
+"title": "IT Helpdesk Specialist II",
+"url": "https://www.pinterestcareers.com/jobs/?gh_jid=8495523"
 }
 }

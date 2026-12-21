@@ -61,31 +61,6 @@
 "title": "Sales Strategy and Operations Manager",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/5835317004"
 },
-"gh6030721004": {
-"dept": "Product Marketing",
-"first_seen": "2026-12-17",
-"loc": "Toronto",
-"pay": 192000.0,
-"terms": [
-"Coordinate",
-"PagerDuty"
-],
-"themes": [],
-"title": "Senior Principal Industry Analyst Relations",
-"url": "https://job-boards.greenhouse.io/pagerduty/jobs/6030721004"
-},
-"gh6131057004": {
-"dept": "Finance",
-"first_seen": "2026-12-17",
-"loc": "San Francisco",
-"pay": null,
-"terms": [
-"PagerDuty"
-],
-"themes": [],
-"title": "Senior FP&A Manager, Go To Market (GTM) ",
-"url": "https://job-boards.greenhouse.io/pagerduty/jobs/6131057004"
-},
 "gh6131137004": {
 "dept": "IT",
 "first_seen": "2026-12-17",
@@ -166,24 +141,6 @@
 "title": "Senior Solutions Consultant ",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6163290004"
 },
-"gh6173952004": {
-"dept": "Security",
-"first_seen": "2026-12-17",
-"loc": "Atlanta",
-"pay": null,
-"terms": [
-"AppSec",
-"CloudTrail",
-"FedRAMP",
-"GuardDuty",
-"PagerDuty"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Security Engineer - Cloud Security ",
-"url": "https://job-boards.greenhouse.io/pagerduty/jobs/6173952004"
-},
 "gh6178866004": {
 "dept": "Finance",
 "first_seen": "2026-12-17",
@@ -207,18 +164,6 @@
 "themes": [],
 "title": "Enterprise Account Executive (San Francisco)",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6186221004"
-},
-"gh6186857004": {
-"dept": "Customer Success",
-"first_seen": "2026-12-17",
-"loc": "Remote (USA - Boston, MA)",
-"pay": 115750.0,
-"terms": [
-"PagerDuty"
-],
-"themes": [],
-"title": "Account Manager - Boston",
-"url": "https://job-boards.greenhouse.io/pagerduty/jobs/6186857004"
 },
 "gh6199424004": {
 "dept": "Finance",
@@ -272,24 +217,6 @@
 "title": "Channel Account Manager, East role",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6209023004"
 },
-"gh6211202004": {
-"dept": "Security",
-"first_seen": "2026-12-17",
-"loc": "Toronto",
-"pay": null,
-"terms": [
-"AppSec",
-"CloudTrail",
-"FedRAMP",
-"GuardDuty",
-"PagerDuty"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Security Engineer - Cloud Security ",
-"url": "https://job-boards.greenhouse.io/pagerduty/jobs/6211202004"
-},
 "gh6216870004": {
 "dept": "Product Development",
 "first_seen": "2026-12-17",
@@ -305,22 +232,6 @@
 ],
 "title": "Forward Deployed Engineer (SDEV)",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6216870004"
-},
-"gh6216876004": {
-"dept": "Product Development",
-"first_seen": "2026-12-17",
-"loc": "San Francisco",
-"pay": 240150.0,
-"terms": [
-"ArgoCD",
-"GitOps",
-"PagerDuty"
-],
-"themes": [
-"ai"
-],
-"title": "Forward Deployed Engineer (SDEV)",
-"url": "https://job-boards.greenhouse.io/pagerduty/jobs/6216876004"
 },
 "gh6217049004": {
 "dept": "Product Development",
@@ -397,32 +308,6 @@
 "title": "Senior Principal Customer Success Manager ",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6226348004"
 },
-"gh6226644004": {
-"dept": "Product Marketing",
-"first_seen": "2026-12-17",
-"loc": "San Francisco",
-"pay": null,
-"terms": [
-"Coordinate",
-"PagerDuty"
-],
-"themes": [],
-"title": "Senior Principal Industry Analyst Relations",
-"url": "https://job-boards.greenhouse.io/pagerduty/jobs/6226644004"
-},
-"gh6226649004": {
-"dept": "Product Marketing",
-"first_seen": "2026-12-17",
-"loc": "Atlanta",
-"pay": null,
-"terms": [
-"Coordinate",
-"PagerDuty"
-],
-"themes": [],
-"title": "Senior Principal Industry Analyst Relations",
-"url": "https://job-boards.greenhouse.io/pagerduty/jobs/6226649004"
-},
 "gh6231165004": {
 "dept": "Success",
 "first_seen": "2026-12-17",
@@ -434,21 +319,6 @@
 "themes": [],
 "title": "Customer Success Manager",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6231165004"
-},
-"gh6238439004": {
-"dept": "Customer Success",
-"first_seen": "2026-12-17",
-"loc": "Lisbon",
-"pay": null,
-"terms": [
-"PagerDuty",
-"WinRM"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Professional Services Consultant",
-"url": "https://job-boards.greenhouse.io/pagerduty/jobs/6238439004"
 },
 "gh6240563004": {
 "dept": "Finance",
@@ -474,21 +344,6 @@
 "title": "Procurement Manager",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6240564004"
 },
-"gh6248591004": {
-"dept": "Customer Success",
-"first_seen": "2026-12-17",
-"loc": "London",
-"pay": null,
-"terms": [
-"PagerDuty",
-"WinRM"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Professional Services Consultant",
-"url": "https://job-boards.greenhouse.io/pagerduty/jobs/6248591004"
-},
 "gh6252145004": {
 "dept": "Talent Acquisition",
 "first_seen": "2026-12-17",
@@ -501,18 +356,6 @@
 "themes": [],
 "title": "Senior Talent Partner II",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6252145004"
-},
-"gh6253535004": {
-"dept": "Enterprise Sales",
-"first_seen": "2026-12-17",
-"loc": "Remote (USA - Washington DC-Baltimore Area)",
-"pay": 142000.0,
-"terms": [
-"PagerDuty"
-],
-"themes": [],
-"title": "Enterprise Account Executive - US Federal ",
-"url": "https://job-boards.greenhouse.io/pagerduty/jobs/6253535004"
 },
 "gh6253607004": {
 "dept": "Marketing",
@@ -589,18 +432,6 @@
 "themes": [],
 "title": "Senior Solution Consultant - PubSec",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6266689004"
-},
-"gh6266950004": {
-"dept": "Enterprise Sales",
-"first_seen": "2026-12-17",
-"loc": "Remote (USA)",
-"pay": 142000.0,
-"terms": [
-"PagerDuty"
-],
-"themes": [],
-"title": "Enterprise Account Executive (Denver)",
-"url": "https://job-boards.greenhouse.io/pagerduty/jobs/6266950004"
 },
 "gh6267039004": {
 "dept": "IT",
@@ -691,6 +522,21 @@
 "themes": [],
 "title": "Future Openings - Business Development Representative",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6283156004"
+},
+"gh6288916004": {
+"dept": "IT",
+"first_seen": "2026-12-21",
+"loc": "Lisbon",
+"pay": null,
+"terms": [
+"Engineer II",
+"Jamf Pro",
+"PagerDuty",
+"PowerShell"
+],
+"themes": [],
+"title": "System Engineer II",
+"url": "https://job-boards.greenhouse.io/pagerduty/jobs/6288916004"
 },
 "gh6288920004": {
 "dept": "Customer Success",

@@ -1,16 +1,4 @@
 {
-"gh8659252002": {
-"dept": "Engineering",
-"first_seen": "2026-12-17",
-"loc": "Remote, USA ; Remote, Canada",
-"pay": 243750.0,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Staff Data Engineer, Data Platform Core (AI Native)",
-"url": "https://job-boards.greenhouse.io/life360/jobs/8659252002"
-},
 "gh8790900002": {
 "dept": "Product",
 "first_seen": "2026-12-17",
@@ -91,19 +79,6 @@
 "themes": [],
 "title": "Senior B2B Demand Generation Specialist, Life360 Ads",
 "url": "https://job-boards.greenhouse.io/life360/jobs/8926130002"
-},
-"gh8927766002": {
-"dept": "Analytics",
-"first_seen": "2026-12-17",
-"loc": "Remote, USA",
-"pay": 180500.0,
-"terms": [
-"Mental",
-"Tier 3"
-],
-"themes": [],
-"title": "Senior Decision Scientist, Core Experiences",
-"url": "https://job-boards.greenhouse.io/life360/jobs/8927766002"
 },
 "gh8929126002": {
 "dept": "Engineering",
@@ -307,22 +282,6 @@
 ],
 "title": "Mid Market Platform Partner",
 "url": "https://job-boards.greenhouse.io/life360/jobs/8969284002"
-},
-"gh8969802002": {
-"dept": "Engineering",
-"first_seen": "2026-12-17",
-"loc": "Remote, USA; Remote, Canada",
-"pay": 201250.0,
-"terms": [
-"DataDog",
-"OpenTelemetry",
-"Tier 3"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Software Engineer II, Verticals (AI Native)",
-"url": "https://job-boards.greenhouse.io/life360/jobs/8969802002"
 },
 "gh8969803002": {
 "dept": "Human Resources",
@@ -550,7 +509,7 @@
 "Tier 3"
 ],
 "themes": [],
-"title": "Senior Client Partner, Programmatic",
+"title": "Senior Client Partner, Programmatic - Chicago/LA",
 "url": "https://job-boards.greenhouse.io/life360/jobs/8989860002"
 }
 }
