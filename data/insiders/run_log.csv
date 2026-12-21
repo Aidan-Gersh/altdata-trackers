@@ -16,3 +16,7 @@ run_date,step,status,note
 2026-12-15,prices,PASS,46 tickers
 2026-12-15,clusters,PASS,"9 clusters, 23 big single bets"
 2026-12-15,watchlist,PASS,"1 trades at PODD, COCO"
+2026-12-21,download buys,PASS,457 purchases filed in the last 14 days
+2026-12-21,prices,PASS,49 tickers
+2026-12-21,clusters,PASS,"12 clusters, 14 big single bets"
+2026-12-21,watchlist,PASS,"0 trades at PODD, COCO"
