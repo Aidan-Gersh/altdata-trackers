@@ -1,14 +1,6 @@
-# Government contracts and patents: 2026-12-15
+# Government contracts and patents: 2026-12-21
 
 New federal contracts, subcontracts and patents for the companies you follow. Open a company's file for the detail.
-
-<!-- why:start -->
-> **Why it matters** (what the flags below usually mean, the likely reasons, and what each one means for you. Rule-based and free; edit `why.yaml` to change it.)
->
-> **How this data works:** Government contract awards and patents are public before they hit the income statement. Contract dollars lead revenue for gov-exposed firms; patent grant counts show where R&D is going.
->
-> - Nothing new this week. For your three names this tracker is a low-signal check: none of them depend on government contracts.
-<!-- why:end -->
 
 ## What's new this week
 

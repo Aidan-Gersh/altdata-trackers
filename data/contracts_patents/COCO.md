@@ -1,4 +1,4 @@
-# Government contracts and patents: COCO (Vita Coco Company, Inc.), 2026-12-15
+# Government contracts and patents: COCO (Vita Coco Company, Inc.), 2026-12-21
 
 Names searched: government contracts = `none`, patents (first applicant) = `Vita Coco`. Wrong or missing results usually mean the name needs changing in contracts_patents.yaml.
 
