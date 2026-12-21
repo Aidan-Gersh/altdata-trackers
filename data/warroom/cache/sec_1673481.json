@@ -1,0 +1,392 @@
+{
+ "events": [
+  {
+   "date": "2026-11-19",
+   "what": "Material contract terminated (8-K item 1.02)",
+   "weight": 2,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1673481/000149315226053196/form8-k.htm"
+  },
+  {
+   "date": "2026-11-17",
+   "what": "Late quarterly report (NT 10-Q)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1673481/000149315226052770/formnt10-q.htm"
+  },
+  {
+   "date": "2026-10-29",
+   "what": "Stock delisted from the exchange (Form 25)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1673481/000135445726001037/xslF25X02/primary_doc.xml"
+  },
+  {
+   "date": "2026-10-20",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1673481/000149315226047798/form8-k.htm"
+  },
+  {
+   "date": "2026-10-08",
+   "what": "Past financials can't be relied on (8-K item 4.02)",
+   "weight": 4,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1673481/000149315226046278/form8-k.htm"
+  },
+  {
+   "date": "2026-08-27",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1673481/000149315226040421/form8-k.htm"
+  },
+  {
+   "date": "2026-08-18",
+   "what": "Late quarterly report (NT 10-Q)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1673481/000149315226038813/formnt10-q.htm"
+  },
+  {
+   "date": "2026-05-22",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1673481/000149315226025075/form8-k.htm"
+  },
+  {
+   "date": "2026-05-18",
+   "what": "Late quarterly report (NT 10-Q)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1673481/000149315226024211/formnt10-q.htm"
+  },
+  {
+   "date": "2026-04-23",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1673481/000149315226018790/form8-k.htm"
+  },
+  {
+   "date": "2026-04-01",
+   "what": "Late annual report (NT 10-K)",
+   "weight": 4,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1673481/000149315226014651/formnt10-k.htm"
+  },
+  {
+   "date": "2026-03-02",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1673481/000149315226008525/form8-k.htm"
+  },
+  {
+   "date": "2026-02-02",
+   "what": "Material contract terminated (8-K item 1.02)",
+   "weight": 2,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1673481/000149315226004615/form8-k.htm"
+  },
+  {
+   "date": "2026-01-20",
+   "what": "Material contract terminated (8-K item 1.02)",
+   "weight": 2,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1673481/000149315226002838/form8-k.htm"
+  },
+  {
+   "date": "2026-01-06",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1673481/000149315226000531/form8-k.htm"
+  },
+  {
+   "date": "2025-11-17",
+   "what": "Late quarterly report (NT 10-Q)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1673481/000149315225023733/formnt10-q.htm"
+  },
+  {
+   "date": "2025-10-16",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1673481/000149315225018294/form8-k.htm"
+  },
+  {
+   "date": "2025-08-15",
+   "what": "Late quarterly report (NT 10-Q)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1673481/000164117225024311/formnt10-q.htm"
+  },
+  {
+   "date": "2025-06-23",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1673481/000164117225015998/form8-k.htm"
+  },
+  {
+   "date": "2025-05-16",
+   "what": "Late quarterly report (NT 10-Q)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1673481/000164117225011199/formnt10-q.htm"
+  },
+  {
+   "date": "2025-05-13",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1673481/000164117225009868/form8-k.htm"
+  },
+  {
+   "date": "2025-05-09",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1673481/000164117225009508/form8-k.htm"
+  },
+  {
+   "date": "2025-05-08",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1673481/000164117225009315/form8-k.htm"
+  },
+  {
+   "date": "2025-04-01",
+   "what": "Late annual report (NT 10-K)",
+   "weight": 4,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1673481/000164117225001953/formnt10-k.htm"
+  },
+  {
+   "date": "2025-03-07",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1673481/000149315225009473/form8-k.htm"
+  },
+  {
+   "date": "2025-01-17",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1673481/000149315225002842/form8-k.htm"
+  }
+ ],
+ "profile": {
+  "name": "Sports Entertainment Gaming Global Corp",
+  "sic": "Services-Prepackaged Software",
+  "tickers": [
+   "SEGG"
+  ],
+  "exchanges": [
+   "Nasdaq"
+  ],
+  "state": "DE",
+  "fiscal_year_end": "1231"
+ },
+ "periodic": {
+  "form": "10-Q",
+  "filed": "2026-12-16",
+  "accession": "0001493152-26-056963",
+  "doc": "form10-q.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1673481/000149315226056963/form10-q.htm",
+  "period": "2026-09-30"
+ },
+ "totals": {
+  "revenue": 6779057,
+  "revenue_end": "2022-12-31",
+  "op_income": -19854467,
+  "op_income_end": "2026-09-30",
+  "da": 4783920,
+  "da_end": "2026-09-30",
+  "interest": 19789451,
+  "interest_end": "2021-12-31",
+  "cfo": -8449338,
+  "cfo_end": "2026-09-30",
+  "capex": 109856,
+  "capex_end": "2023-03-31",
+  "net_income": -19544043,
+  "net_income_end": "2026-09-30",
+  "impair_all": 5650000,
+  "impair_all_end": "2023-12-31",
+  "impair_gw": 6710200,
+  "impair_gw_end": "2023-12-31",
+  "impair_int": 412450,
+  "impair_int_end": "2022-12-31",
+  "cash": 247737,
+  "cash_end": "2026-09-30",
+  "debt": 2000000,
+  "debt_end": "2022-03-31",
+  "liabilities": 52520089,
+  "liabilities_end": "2026-09-30",
+  "assets": 120578480,
+  "assets_end": "2026-09-30",
+  "equity": 44995178,
+  "equity_end": "2026-09-30",
+  "shares": 4881543,
+  "impairments": 7122650,
+  "ebitda": -7947897,
+  "fcf": -8559194
+ },
+ "tranches": [
+  {
+   "tranche": "Short Term Loans",
+   "member": "SEGG:ShortTermLoansMember",
+   "amount": 150000.0,
+   "amount_concept": "ShortTermBorrowings",
+   "maturity": "",
+   "rate": 3.75,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Series A Notes",
+   "member": "SEGG:SeriesANotesMember",
+   "amount": 771500.0,
+   "amount_concept": "DebtInstrumentCarryingAmount",
+   "maturity": "December 31,\n2021",
+   "face_issued": 821500.0,
+   "rate": 10.0,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "United Capital Investments London Limited",
+   "member": "SEGG:UnitedCapitalInvestmentsLondonLimitedMember",
+   "amount": 369324.0,
+   "amount_concept": "LineOfCredit",
+   "maturity": "",
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "October 2025 Loan (Veloce Media Group)",
+   "member": "SEGG:OctoberTwoThousandTwentyFiveLoanMember @ SEGG:VeloceMediaGroupMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "face_issued": 1280000.0,
+   "rate": 15.0,
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "Series B Convertible Notes",
+   "member": "SEGG:SeriesBConvertibleNotesMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "December 21, 2021",
+   "face_issued": 3552114.0,
+   "rate": 8.0,
+   "seniority": "Convertible",
+   "rank": 5
+  },
+  {
+   "tranche": "Convertible Notes",
+   "member": "SEGG:ConvertibleNotesMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "face_issued": 38893733.0,
+   "seniority": "Convertible",
+   "rank": 5
+  },
+  {
+   "tranche": "Senior Unsecured Convertible Note (Disrupt Investments Limited)",
+   "member": "SEGG:SeniorUnsecuredConvertibleNoteMember @ SEGG:DisruptInvestmentsLimitedMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "April 27, 2026",
+   "face_issued": 500000.0,
+   "seniority": "Convertible",
+   "rank": 5
+  },
+  {
+   "tranche": "Convertible Promissory Note",
+   "member": "SEGG:ConvertiblePromissoryNoteMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "January\n15, 2027",
+   "face_issued": 1445361.0,
+   "rate": 10.0,
+   "seniority": "Convertible",
+   "rank": 5
+  }
+ ],
+ "bs_date": "2026-09-30",
+ "diag": {
+  "RepaymentsOfDebt | DebtInstrumentAxis + TitleOfIndividualAxis": 7,
+  "DebtInstrumentFaceAmount | DebtInstrumentAxis + TypeOfArrangementAxis": 6,
+  "DebtInstrumentCarryingAmount | DebtInstrumentAxis + TitleOfIndividualAxis": 6,
+  "DebtInstrumentInterestRateStatedPercentage | DebtInstrumentAxis": 5,
+  "DebtInstrumentFaceAmount | DebtInstrumentAxis": 5,
+  "DebtInstrumentFaceAmount | DebtInstrumentAxis + LegalEntityAxis": 5,
+  "RepaymentsOfDebt | RelatedPartyTransactionsByRelatedPartyAxis": 5,
+  "DebtInstrumentFaceAmount | DebtInstrumentAxis + TitleOfIndividualAxis": 5,
+  "DebtInstrumentFaceAmount | TitleOfIndividualAxis": 5,
+  "RepaymentsOfDebt | TypeOfArrangementAxis": 5,
+  "NotesPayable | DebtInstrumentAxis": 4,
+  "LongTermDebt | TitleOfIndividualAxis": 4,
+  "StockIssuedDuringPeriodValueConversionOfConvertibleSecurities | StatementEquityComponentsAxis": 3,
+  "DebtInstrumentFaceAmount | TypeOfArrangementAxis": 3,
+  "RepaymentsOfDebt | DebtInstrumentAxis": 3,
+  "DebtInstrumentCarryingAmount | TitleOfIndividualAxis": 3,
+  "RepaymentsOfDebt | TitleOfIndividualAxis": 3,
+  "RepaymentsOfDebt | TitleOfIndividualAxis + TypeOfArrangementAxis": 3,
+  "RepaymentsOfDebt | LegalEntityAxis + TitleOfIndividualAxis": 3,
+  "DebtInstrumentIssuedPrincipal | LegalEntityAxis + SubsequentEventTypeAxis": 3,
+  "DebtConversionOriginalDebtAmount1 | LegalEntityAxis + SubsequentEventTypeAxis": 3,
+  "ProceedsFromConvertibleDebt | LegalEntityAxis + SubsequentEventTypeAxis": 3,
+  "OtherLongTermDebtNoncurrent | (no axis)": 2,
+  "ProceedsFromCollectionOfNotesReceivable | (no axis)": 2,
+  "RepaymentsOfConvertibleDebt | (no axis)": 2,
+  "ConversionOfConvertibleDebtIntoCommonStock | (no axis)": 2,
+  "NoncashRetirementOfLiabilitiesThroughIssuanceOfNotesPayable | (no axis)": 2,
+  "LongTermAccountsNotesAndLoansReceivableNetNoncurrent | (no axis)": 2,
+  "NotesPayableCurrent | (no axis)": 2,
+  "ProceedsFromConvertibleDebt | (no axis)": 2,
+  "DebtInstrumentInterestRateStatedPercentage | TypeOfArrangementAxis": 2,
+  "DebtInstrumentInterestRateOriginalIssueDiscount | TypeOfArrangementAxis": 2,
+  "DebtInstrumentCarryingAmount | TypeOfArrangementAxis": 2,
+  "DebtInstrumentFaceAmount | RelatedPartyTransactionsByRelatedPartyAxis + TypeOfArrangementAxis": 2,
+  "DebtInstrumentFaceAmount | DebtInstrumentAxis + RelatedPartyTransactionsByRelatedPartyAxis + TypeOfArrangementAxis": 2,
+  "ProceedsFromIssuanceOfDebt | RelatedPartyTransactionsByRelatedPartyAxis + TypeOfArrangementAxis": 2,
+  "NotesPayable | RelatedPartyTransactionsByRelatedPartyAxis + TypeOfArrangementAxis": 2,
+  "DebtInstrumentFaceAmount | (no axis)": 2,
+  "DebtInstrumentUnamortizedDiscount | LegalEntityAxis": 2,
+  "DebtInstrumentFaceAmount | LegalEntityAxis": 2,
+  "DebtInstrumentInterestRateStatedPercentage | (no axis)": 2,
+  "DebtInstrumentInterestRateDuringPeriod | DebtInstrumentAxis": 2,
+  "DebtInstrumentInterestRateEffectivePercentage | DebtInstrumentAxis": 2,
+  "DebtInstrumentInterestRate | DebtInstrumentAxis": 2,
+  "DebtInstrumentInterestRatePercentage | DebtInstrumentAxis": 2,
+  "UnsecuredDebt | RelatedPartyTransactionsByRelatedPartyAxis": 2,
+  "DebtInstrumentCarryingAmount | RelatedPartyTransactionsByRelatedPartyAxis": 2,
+  "DebtInstrumentCarryingAmount | DebtInstrumentAxis + LegalEntityAxis": 2,
+  "LongTermDebt | DebtInstrumentAxis + TitleOfIndividualAxis": 2,
+  "LongTermDebt | TypeOfArrangementAxis": 2,
+  "DebtInstrumentCarryingAmount | RelatedPartyTransactionsByRelatedPartyAxis + ShortTermDebtTypeAxis": 2,
+  "NotesPayable | RelatedPartyTransactionsByRelatedPartyAxis + ShortTermDebtTypeAxis": 2,
+  "StockIssuedDuringPeriodSharesConversionOfConvertibleSecurities | StatementEquityComponentsAxis": 1,
+  "StockIssuedDuringPeriodValueConversionOfConvertibleSecurities | (no axis)": 1,
+  "DebtInstrumentInterestRateStatedPercentage | LegalEntityAxis": 1,
+  "ShortTermBorrowings | DebtInstrumentAxis": 1,
+  "ShortTermBorrowings | DebtInstrumentAxis + TypeOfArrangementAxis": 1,
+  "GainsLossesOnExtinguishmentOfDebt | DebtInstrumentAxis": 1,
+  "DebtConversionOriginalDebtAmount1 | DebtInstrumentAxis": 1,
+  "DebtConversionConvertedInstrumentSharesIssued1 | DebtInstrumentAxis": 1
+ },
+ "captable_source": "XBRL tags",
+ "parser": 5
+}

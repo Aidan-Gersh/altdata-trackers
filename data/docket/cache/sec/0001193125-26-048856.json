@@ -1,0 +1,212 @@
+{
+ "date": "2026-02-12",
+ "items": [
+  "2.02",
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1333274/000119312526048856/merc-20260212.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1333274/000119312526048856/merc-ex99_1.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "Juan Carlos Bueno, Chief Executive Officer, stated: \"To address the challenging hardwood pulp environment that has weighed on our Peace River mill\u2019s results, we have engaged with all stakeholders and several initiatives have been underway.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Despite the non-cash impairments and the challenging business climate, our underlying operational performance improved quarter-over-quarter, reflecting our focus on cost reduction and efficiency initiatives.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "The decreases in these markets primarily resulted from continued weak demand stemming from the current economic climate and continuing global trade policy uncertainty.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "For hardwood pulp, the third-party net price in China increased in the fourth quarter of 2025 compared to the third quarter, driven by strengthening demand and higher domestic fiber costs.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "While our overall solid wood segment remains pressured by high interest rates in the U.S. and by European economic headwinds, we anticipate a strong recovery as the rate environment eases and supply constraints amplify pricing once pent-up demand returns to the market.",
+     "tags": [
+      "cause",
+      "plan"
+     ]
+    },
+    {
+     "s": "Bueno concluded: \"During the fourth quarter, the macro challenges we faced through 2025 continued.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "In this dynamic environment, we continue to prioritize improving liquidity and working capital, committing to rebalancing our asset portfolio and maintaining operating discipline in order to outperform the current macro environment.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Costs and expenses in the fourth quarter of 2025 increased by approximately 66% to $728.0 million from $438.0 million in the same quarter of 2024 primarily due to negative foreign exchange impacts from a weaker dollar, scheduled maintenance spending for our pulp mills and higher per unit fiber costs.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "In the fourth quarter of 2025, Operating EBITDA decreased to negative $20.1 million from positive $99.2 million in the same quarter of 2024 primarily due to lower pulp sales realizations, scheduled maintenance spending for our pulp mills, the negative foreign exchange impacts from a weaker dollar and higher per unit fiber costs.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "In the fourth quarter of 2025, Segment Operating EBITDA decreased to negative $11.3 million from positive $106.1 million in the same quarter of 2024 primarily due to lower pulp sales realizations, scheduled maintenance spending, the negative foreign exchange impact from a weaker dollar and higher per unit fiber costs.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Segment Operating EBITDA for the fourth quarter of 2025 included the non-cash inventory impairment charge of $23.0 million recognized against pulp inventory as a result of low pulp prices and high fiber costs.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Pulp segment revenues, comprised of pulp, energy and chemical revenues, in the fourth quarter of 2025 decreased by approximately 11% to $334.3 million from $375.5 million in the same quarter of 2024 primarily due to lower revenues from all our products.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Pulp revenues in the fourth quarter of 2025 decreased by approximately 10% to $315.5 million from $351.2 million in the same quarter of 2024 as a result of lower sales realizations partially offset by higher sales volumes.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "These decreases stemmed from weaker demand driven by the current economic climate and global trade policy uncertainty.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "The third-party industry quoted average net price for NBHK pulp in China modestly decreased in the fourth quarter of 2025 from the same quarter of 2024 due to continued weak demand driven by the current economic climate and global trade policy uncertainty.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Total pulp sales volumes in the fourth quarter of 2025 increased by approximately 5% to 472,438 ADMTs from 451,914 ADMTs in the same quarter of 2024 primarily due to timing of sales.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Energy and chemical revenues in the fourth quarter of 2025 decreased by approximately 23% to $18.7 million from $24.3 million in the same quarter of 2024 primarily due to lower energy sales volumes and realizations.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Costs and expenses in the fourth quarter of 2025 were $577.0 million compared to $306.9 million in the same quarter of 2024 primarily due to scheduled maintenance downtime, the negative foreign exchange impact from a weaker dollar and higher per unit fiber costs.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "In the fourth quarter of 2025, we also recorded non-cash inventory impairment charges of $23.0 million as a result of low pulp prices and high fiber costs.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "In the fourth quarter of 2025, Segment Operating EBITDA decreased to negative $10.8 million compared to negative $4.7 million in the same quarter of 2024 primarily due to higher per unit fiber costs partially offset by higher lumber sales realizations.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Lumber revenues in the fourth quarter of 2025 decreased by approximately 6% to $54.9 million from $58.6 million in the same quarter of 2024 primarily as a result of lower sales volumes partially offset by higher sales realizations.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Average lumber sales realizations in the fourth quarter of 2025 increased by approximately 12% to $533 per Mfbm from $474 per Mfbm in the same quarter of 2024 as a result of lower supply and improved demand in both the U.S. and European markets.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Manufactured products revenues in the fourth quarter of 2025 increased by approximately 11% to $14.1 million from $12.7 million in the same quarter of 2024 primarily due to the timing of projects.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "In the fourth quarter of 2025, per unit fiber costs for lumber increased by approximately 33% compared to the same quarter of 2024 primarily due to reduced supply.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "This decrease was primarily due to lower pulp and manufactured products sales volumes and realizations partially offset by higher lumber sales realizations.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "This increase was primarily due to higher per unit fiber costs, negative foreign exchange impacts from a weaker dollar and higher planned maintenance costs for our pulp mills partially offset by lower pulp and pallet sales volumes and lower per unit energy costs.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "In 2025, costs and expenses also included inventory impairment charges of $54.4 million primarily recorded against pulp inventory as a result of low pricing and high fiber costs.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "In 2024, costs and expenses included a non-cash loss of $23.6 million recognized in connection with the dissolution of the CPP joint venture and a non-cash goodwill impairment of $34.3 million related to the Torgau facility, which was recognized as a result of ongoing weakness in lumber, pallet and biofuels markets in Europe stemming from high interest rates and other economic conditions.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "This decrease primarily resulted from lower pulp sales realizations, higher per unit fiber costs, the negative foreign exchange impacts from a weaker dollar, higher planned maintenance costs for our pulp mills, the inventory impairment and lower manufactured products sales realizations and volumes.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Page 8 Liquidity As of December 31, 2025, we had cash and cash equivalents of $186.8 million, approximately $243.6 million available under our revolving credit facilities and aggregate liquidity of about $430.4 million.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Operating EBITDA is not a measure of financial performance under GAAP and should not be considered as an alternative to net income (loss) or operating income (loss) as a measure of performance, nor as an alternative to net cash from (used in) operating activities as a measure of liquidity.",
+     "tags": [
+      "distress"
+     ]
+    }
+   ]
+  }
+ ]
+}

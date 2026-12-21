@@ -1,0 +1,1992 @@
+{
+ "date": "2026-11-10",
+ "items": [
+  "1.01",
+  "1.03",
+  "7.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1333274/000119312526454094/d112556d8k.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1333274/000119312526454094/d112556dex991.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "Suite 1100 Los Angeles, CA 90067 Telephone: (424) 653-5500 Email: nicholas.messana@lw.com Proposed Counsel for the Debtors and Debtors in Possession Dated: November 9, 2026 1 The Debtors in the Chapter 11 Cases, together with the last four digits of each Debtor\u2019s taxpayer identification number, are: Mercer International Inc.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "(prevailing Central Time) in accordance with the instructions set forth in the Release Opt-Out Form or Ballot (and accompanying notices), as applicable, for your opt-out to be valid;",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "RECOMMENDATION BY THE DEBTORS The Board of Directors of Mercer International Inc. and the sole member of Mercer International (Texas) LLC have approved the Solicitation and the transactions set forth in the Plan and recommend that all stakeholders whose votes are being solicited submit ballots to accept the Plan.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Challenges Facing the Company\u2019s Business 18 B.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Restructuring Support Agreements and Plan 22 V.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Timetable for the Chapter 11 Cases 25 G.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Holders of Senior Notes Claims or Existing Equity Interests 35 D.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holders of Senior Notes Claims or Existing Equity Interests 50 E.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Certain Bankruptcy Law Considerations 55 B.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Additional Factors Affecting the Value of Reorganized Debtors 58 C.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Factors Relating to New Money Senior Secured Notes Rights Offering 63 D.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "Factors Relating to the Capital Structure of the Reorganized Debtors 64 E.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Requirements for Confirmation of Plan 78 XI.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Alternative Plan of Reorganization 83 B.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Liquidation under Chapter 7 of the Bankruptcy Code 83 XII.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "CONCLUSION AND RECOMMENDATION 84 iii EXHIBITS EXHIBIT A Plan EXHIBIT B New Senior Secured Notes Term Sheet EXHIBIT C Convertible Preferred Stock Term Sheet EXHIBIT D Governance Term Sheet EXHIBIT E Organizational Structure EXHIBIT F Liquidation Analysis EXHIBIT G Financial Projections EXHIBIT H Valuation Analysis iv Solicitation Version I.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "During the Chapter 11 Cases, the Debtors intend to operate their business in the ordinary course and will seek authorization from the Bankruptcy Court to make payment in full on a timely basis to, among others, trade creditors, taxing authorities, customers, and insurance providers of amounts due before and during the Chapter 11 Cases.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Debtors commenced Solicitation to implement a comprehensive financial restructuring to significantly deleverage the Company\u2019s balance sheet to ensure the long-term viability of its enterprise.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Pursuant to the terms of the Consenting Senior Noteholder RSA, the Consenting Senior Noteholders which hold, own, or control, in the aggregate, approximately 88.58% of the aggregate principal amount of Senior Notes, have agreed to support the Plan.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Pursuant to the terms of the Consenting Equityholder RSA, the Consenting Equityholders, who hold, own, or control, in the aggregate, approximately 43.1% of the outstanding Existing Equity Interests, have agreed to support the Plan.",
+     "tags": [
+      "support",
+      "plan"
+     ]
+    },
+    {
+     "s": "In negotiating the Restructuring Support Agreements and developing the best path forward for the Company under the circumstances, the Debtors worked closely and in coordination with their key stakeholders, including the Consenting Senior Noteholders and the Consenting Equityholders.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "In addition, the Debtors believe that implementing the restructuring provided under the Plan in an expedited manner will obviate the need for an unsecured creditors\u2019 committee and the expenses associated therewith that would otherwise be borne by the Debtors\u2019 Estates. 3 The Debtors believe that the Plan represents the most efficient path to consummate the Company\u2019s restructuring and best positions the Debtors, their Estates, their trade partners, their other stakeholders, and the Company as a whole going forward.",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "Pursuant to each applicable Restructuring Support Agreement, the parties thereto agreed to support a comprehensive restructuring transaction, to be effectuated in chapter 11 through the Plan (the \u201c Restructuring \u201d), intended to address upcoming debt maturities, enhance liquidity, and reduce funded debt and related interest expense.",
+     "tags": [
+      "support",
+      "distress"
+     ]
+    },
+    {
+     "s": "A summary of the key components of the Restructuring, as set forth in the Plan and the Restructuring Support Agreements, is as follows: \u2022 The Restructuring will substantially deleverage the Company\u2019s balance sheet by reducing total funded debt from approximately $1.6 billion as of the Petition Date to approximately $700 million upon emergence.",
+     "tags": [
+      "support",
+      "plan"
+     ]
+    },
+    {
+     "s": "On the Effective Date, Reorganized Mercer will effectuate the Rights Offering, whereby holders of Allowed Senior Notes Claims will have the opportunity to purchase up to $420.0 million in aggregate principal amount of New Money Senior Secured Notes (inclusive of $20.0 million of original issue discount but exclusive of the Put Option Premium described below), representing up to $400.0 million 3 The United States Trustee may solicit interest from unsecured creditors about interest in serving on an official committee of unsecured creditors. 2 of new liquidity for the business.",
+     "tags": [
+      "dip",
+      "group",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Rights Offering is fully backstopped by certain holders of Senior Notes Claims, with a backstop fee of $56.0 million payable in Put Option Premium Notes (or, solely if the Backstop Commitment Letter is terminated before the Effective Date for any reason other than a breach by the Backstop Parties, in Cash) pursuant to the Backstop Commitment Letter.",
+     "tags": [
+      "support",
+      "plan"
+     ]
+    },
+    {
+     "s": "There are only two Classes of holders whose votes for acceptance of the Plan are being solicited: (i) holders of Senior Notes Claims (Class 3); and (ii) holders of Existing Equity Interests (Class 8).",
+     "tags": [
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "The following section contains a summary of the treatment of various stakeholder constituencies under the Plan, including any subsequent dilution to the New Common Stock issued on the Effective Date.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The following Classes are being solicited under, and are entitled to vote on, the Plan: \u2022 Class 3 \u2014 Senior Notes Claims; and \u2022 Class 8 \u2014 Existing Equity Interests.",
+     "tags": [
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "A detailed discussion of the analysis underlying the estimated recoveries, including the assumptions underlying such analysis, is set forth in the valuation analysis in Exhibit H \u2013 Valuation Analysis.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Percentage Recovery 4 Class 1: The legal, equitable, and contractual rights of holders of Allowed Secured Claims are unaltered by the Plan.",
+     "tags": [
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "Impaired ( Entitled to vote ) 38.2 \u2013 58.1% Class 4: General Unsecured Claims The legal, equitable, and contractual rights of the holders of Allowed General Unsecured Claims are unaltered by the Plan.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Inquiries If you have any questions regarding the packet of materials you have received, please reach out to Stretto, Inc., the Debtors\u2019 solicitation, notice, claims, and balloting agent (in such capacity, the \u201c Solicitation Agent \u201d or \u201c Stretto \u201d) by sending an electronic mail message to: MercerInquiries@stretto.com (with a reference to \u201cMercer Solicitation Inquiry\u201d in the subject line), or you may write to: Stretto, Inc., c/o Stretto Ballot Processing Center, 410 Exchange, Suite 100, Irvine, CA 92602.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Corporate Structure Mercer is the ultimate parent company of the corporate group and is the direct or indirect owner of nine material operating subsidiaries that are not Debtors in the Chapter 11 Cases.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "As noted above, the only Debtors in the Chapter 11 Cases are Mercer and its direct, wholly-owned subsidiary Mercer International (Texas) LLC.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Welty Director In connection with the Company\u2019s evaluation of strategic alternatives and financing options to address its liquidity needs and maturing indebtedness, the Board appointed a special committee of independent directors of Mercer (the \u201c Special Committee \u201d) to oversee, review, and evaluate the development and implementation of potential liquidity management strategies and other transactions to improve the Company\u2019s capital structure.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "These efforts culminated in discussions with certain holders of the Senior Notes and other stakeholders across the Company\u2019s capital structure regarding potential financing and liquidity-enhancing transactions.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Additionally, the Restructuring Support Agreements and the Plan provide for typical Releases.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "To date, no viable claims have been identified that would affect the Board\u2019s decision to authorize entry into the Restructuring Support Agreements and solicitation of the Plan.",
+     "tags": [
+      "support",
+      "vote"
+     ]
+    },
+    {
+     "s": "While these investments expanded the scale and breadth of the Company\u2019s operations, they also required substantial capital and contributed to increased leverage and financial obligations, placing additional strain on the Company\u2019s liquidity and overall financial position. \u2022 Friesau Mill .",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Without the Restructuring, the Company would not have sufficient liquidity to repay these facilities at maturity and, despite carefully evaluating potential financing alternatives, would not be able to refinance or extend both of these facilities on commercially viable terms.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The need to address these maturities was therefore a significant factor in the timing of the Restructuring and the commencement of the Chapter 11 Cases.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "In recent periods, continued economic uncertainty and weak conditions in key markets, elevated interest rates, and geopolitical uncertainty have contributed to challenging demand conditions for many of the Company\u2019s products.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Market conditions for pulp have remained challenging, particularly for NBSK pulp in China and North America.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "During the first half of 2026, Mercer\u2019s per-unit pulp fiber costs increased approximately 18% compared with the same period in 2025, primarily due to reduced supply in Germany and Canada and strong demand for wood as an energy source in Germany.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "During the first half of 2026, the Company also incurred approximately $51.0 million of inventory impairment charges, primarily against pulp and fiber inventory as a result of low pulp prices and high fiber costs.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Against the backdrop of the Company\u2019s increased indebtedness described above, these macroeconomic and geopolitical factors have placed additional strain on the Company\u2019s capital structure and liquidity. iv.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Financial Challenges As of the Petition Date, the Company had approximately $1.6 billion of funded debt and in the first half of 2026, the Company had generated negative Operating EBITDA of approximately $13.1 million.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "The approaching debt maturities described above further constrained the Company\u2019s liquidity and shortened the timeframe available to address its challenges.",
+     "tags": [
+      "fight",
+      "distress"
+     ]
+    },
+    {
+     "s": "Through the Chapter 11 Cases and the Restructuring, the Debtors seek to reduce their aggregate funded debt by approximately $900.0 million, address the Company\u2019s near-term debt maturities, reduce annual cash interest expense by approximately $100.0 million, and position the Company with a stronger balance sheet and improved liquidity profile on a go-forward basis.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The January 2027 maturity of the Canadian ABL Facility and the September 2027 maturity of the German RCF also created a need for the Company to identify and implement a near-term solution to its liquidity needs and capital structure.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "As the Company\u2019s financial challenges persisted, and under the oversight of the Special Committee described above, the Company retained Latham & Watkins LLP and Hunton Andrews Kurth LLP as legal counsel, Houlihan Lokey Capital, Inc. as investment banker, and Alvarez & Marsal North America, LLC as financial advisor to assist in evaluating and implementing potential strategic and restructuring alternatives.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "With the assistance of these advisors, the Company evaluated a range of strategic alternatives and broader financing initiatives intended to address its liquidity needs, upcoming debt maturities, and capital structure. 21 As part of these efforts, the Company and its advisors engaged with the lenders under the Canadian ABL Facility and the German RCF regarding potential extensions, refinancings, and other alternatives to address the upcoming maturities of those facilities.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "These discussions did not result in an extension, refinancing, or other transaction on commercially viable terms that would adequately address the Company\u2019s near-term liquidity and maturity needs.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "By July 2026, the Company and its advisors had commenced preliminary discussions with certain holders of the Senior Notes and other stakeholders across the Company\u2019s capital structure regarding potential financing, restructuring, and other liquidity-enhancing transactions.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "As those discussions progressed, the Company and its advisors engaged more extensively with an ad hoc group of Senior Noteholders (the \u201c Majority Ad Hoc Group \u201d), represented by Paul, Weiss, Rifkind, Wharton & Garrison LLP, as legal counsel, Ducera Partners LLC, as financial advisor and investment banker, and certain other professionals set forth in the Consenting Senior Noteholder RSA (collectively, the \u201c Majority Ad Hoc Group Advisors \u201d), as well as certain large holders of Existing Equity Interests.",
+     "tags": [
+      "support",
+      "group",
+      "plan"
+     ]
+    },
+    {
+     "s": "Following extensive negotiations among the Company, the Majority Ad Hoc Group, and their respective advisors, the parties reached agreement in principle on a high-level commercial term sheet setting forth the principal economic terms of the proposed restructuring of the Company\u2019s balance sheet, which served as the basis for the negotiation of the Restructuring Support Agreements and the Plan.",
+     "tags": [
+      "support",
+      "group"
+     ]
+    },
+    {
+     "s": "During late September and October 2026, the Company, the Majority Ad Hoc Group, certain holders of Existing Equity Interests, and their respective advisors engaged in extensive, good-faith and arm\u2019s-length negotiations to develop and finalize the terms of the Restructuring Support Agreements and the Plan.",
+     "tags": [
+      "support",
+      "group",
+      "plan"
+     ]
+    },
+    {
+     "s": "These negotiations included frequent meetings and calls and the exchange of drafts and counterproposals regarding, among other things, the treatment of Claims and Interests, the terms of new financing, including financing intended to address the Company\u2019s near-term liquidity and maturity needs, and the post-emergence capital structure.",
+     "tags": [
+      "fight",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "While these negotiations were ongoing, the Company elected not to make the approximately $25.8 million interest payment due on October 1, 2026 with respect to the 2028 Senior Notes and instead utilized the 30-day grace period provided under the 2028 Senior Notes Indenture to continue to negotiate and finalize the Restructuring Support Agreements and the Plan.",
+     "tags": [
+      "support",
+      "distress"
+     ]
+    },
+    {
+     "s": "The 2028 Senior Notes Indenture was supplemented on October 31, 2026, to extend this grace period from 30 to 90 days to provide additional time to finalize the Restructuring Support Agreements and the Plan.",
+     "tags": [
+      "support",
+      "distress"
+     ]
+    },
+    {
+     "s": "Pursuant to the applicable Restructuring Support Agreement, the Consenting Senior Noteholders and the Consenting Equityholders agreed to support the Restructuring by, among other things: (i) voting to accept the Plan;",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Commencement of Chapter 11 Cases As discussed above, the Debtors intend to commence the Chapter 11 Cases on November 9, 2026.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The filing of the petitions will commence the Chapter 11 Cases, at which time the Debtors will be afforded the benefits and become subject to the limitations of the Bankruptcy Code.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Debtors intend to continue their operations in the ordinary course during the Chapter 11 Cases.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "To facilitate the efficient and expeditious implementation of the Plan through the Chapter 11 Cases, and to minimize disruptions to the Debtors\u2019 operations on the Petition Date, the Debtors will seek to have the Chapter 11 Cases assigned to the same bankruptcy judge and administered jointly.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Also on the Petition Date, the Debtors will file various motions seeking important and urgent relief from the Bankruptcy Court.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Such relief, as further described below, will assist in the administration of the Chapter 11 Cases.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "First-Day Motions On the Petition Date, the Debtors will file multiple motions seeking various forms of relief from the Bankruptcy Court and authorizing the Debtors to maintain their operations in the ordinary course.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Such relief is designed to ensure a seamless transition between the Debtors\u2019 prepetition and postpetition business operations, facilitate a smooth reorganization through the Chapter 11 Cases, and minimize any disruptions to the Debtors\u2019 operations.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Procedural Motions The Debtors intend to file various motions that are common to chapter 11 proceedings of similar size and complexity as the Chapter 11 Cases, including applications to retain various professionals to assist the Debtors in the Chapter 11 Cases.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Rights Offering During the Chapter 11 Cases, the Debtors intend to conduct the Rights Offering in accordance with the Plan and the Rights Offering Documents.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "As described above, the Rights Offering, together with any amounts drawn under the New ABL Facility at closing, will provide the Company with up to $400.0 million of new capital upon emergence.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Subject to certain exceptions set forth in the Solicitation Motion, the Debtors anticipate that notice of the Combined Hearing will be published and mailed to all known holders of Claims and Interests well in advance of the date by which objections must be filed with the Bankruptcy Court. 24 F.",
+     "tags": [
+      "fight",
+      "vote",
+      "distress"
+     ]
+    },
+    {
+     "s": "Timetable for the Chapter 11 Cases Pursuant to the Consenting Senior Noteholder RSA, the Debtors are proceeding with the implementation of the Plan in accordance with the following timeline and milestones (the \u201c Milestones \u201d), which may be extended with the prior written consent of the Required Consenting Senior Noteholders and the Debtors: \u2022 Solicitation .",
+     "tags": [
+      "support",
+      "vote",
+      "distress"
+     ]
+    },
+    {
+     "s": "The Debtors believe they can achieve the various Milestones under the Restructuring Support Agreements, the occurrence of which is crucial to reorganizing the Debtors successfully. 25 G.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Plan Supplement The Debtors intend to file the Plan Supplement by December 3, 2026, subject to the terms of the solicitation procedures approved by the Bankruptcy Court.",
+     "tags": [
+      "vote",
+      "distress"
+     ]
+    },
+    {
+     "s": "Additionally, you may obtain a copy of the Plan Supplement (at the Debtors\u2019 expense) by: (a) writing to the Solicitation Agent at Mercer International Inc., c/o Stretto Ballot Processing Center, 410 Exchange, Suite 100, Irvine, CA 92602;",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Parties may also obtain any documents filed in the Chapter 11 Cases for a fee via PACER at: https://pacer.uscourts.gov .",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "TRANSFER RESTRICTIONS AND CONSEQUENCES UNDER FEDERAL SECURITIES LAWS The Solicitation is being made before the Petition Date only to holders of Senior Notes Claims; provided , that only Eligible Holders 6 may vote before entry of the Solicitation Procedures Order.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Holders of Claims or Interests who are themselves in bankruptcy; and Holders who are accrual method taxpayers that report income on an \u201capplicable financial statement\u201d).",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Mercer Group may also generate additional Tax Attributes in the remainder of the 2026 taxable year, including during the pendency of the Chapter 11 Cases.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Certain equity trading and the claiming of worthlessness deductions prior to the Effective Date could result in an ownership change of Mercer independent of the Plan, which could adversely affect the ability to utilize the Mercer Group\u2019s Tax Attributes.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "In an attempt to minimize the likelihood of such an ownership change occurring, the Debtors intend to obtain at the inception of the Chapter 11 Cases an order from the Bankruptcy Court authorizing protective procedures with respect to certain equity trading and worthlessness deductions.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Plan provides that certain Holders of Claims or Interests will receive, among other things, New Common Stock, New Convertible Preferred Stock, Takeback Senior Secured Notes and Put Option Premium in exchange for their Claims or Interests, so the amount of COD income for the Mercer Group will depend in part on the fair market value of the New Common Stock and New Convertible Preferred Stock and on the issue price of the Takeback Senior Secured Notes and Put Option Premium on the Effective Date.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Put Option Premium, to the extent the Plan is consummated, is currently expected to be treated for U.S. federal income tax purposes as additional consideration received 31 by each Backstop Party in connection with the exchange of the Senior Notes.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "In addition, as discussed below, the receipt of the Subscription Rights to purchase the New Money Senior Secured Notes and to receive the Stapled Equity upon such purchase by the Eligible Holders of Allowed Senior Notes Claims may be treated as additional value received as a recovery on such Holders\u2019 Claims.",
+     "tags": [
+      "dip",
+      "plan"
+     ]
+    },
+    {
+     "s": "Under section 108 of the Tax Code, a taxpayer is not required to include COD in gross income (i) if the debtor is under the jurisdiction of a court in a case under chapter 11 of the Bankruptcy Code and the discharge of debt occurs pursuant to that proceeding or (ii) to the extent that the taxpayer is insolvent immediately before the discharge.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Debtors currently do not intend to make a Section 108(b)(5) Election and expect that substantially all of their NOLs and a portion of their stock and asset tax basis will be reduced as a result of the COD attribute reduction arising in connection with the Plan. 2.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "The Debtors anticipate that the distribution of the New Common Stock and New Convertible Preferred Stock pursuant to the Plan will result in an ownership change of the Reorganized Debtors for these purposes, and that the Reorganized Debtors\u2019 use of their Pre-Change Losses will be subject to limitation unless an exception to the general rules of sections 382 and 383 of the Tax Code applies. 32 i .",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Debtors have not determined at this time whether the Mercer Group will have a NUBIG or a NUBIL as of the Effective Date.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "As discussed above, the Debtors currently anticipate that substantially all of their NOLs and a portion of their asset tax basis will be reduced as a result of the COD attribute reduction arising in connection with the consummation of the Plan.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "In addition, section 382 of the Tax Code may limit the subsequent utilization of the remaining Tax Attributes, such as the carryforwards of disallowed business interest expense allocable to the period through the Effective Date. 33 ii.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holder\u201d is a beneficial owner of Senior Notes Claims, Existing Equity Interests, New Senior Secured Notes, New Common Stock, New Convertible Preferred Stock or Subscription Rights that is neither a U.S.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "If an entity or arrangement classified as a partnership for U.S. federal income tax purposes holds such Senior Notes Claims, Existing Equity Interests, New Senior Secured Notes, New Common Stock, New Convertible Preferred Stock or Subscription Rights, the tax treatment of a partner in such partnership generally will depend upon the status of the partner, the activities of the partnership and certain determinations made at the partner level.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holders of Senior Notes Claims or Existing Equity Interests 1.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holder that is also a Holder of Allowed Existing Equity Interests, and such U.S.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "As discussed under \u201c\u2014 Treatment of the Subscription Rights \u201d below, this discussion assumes, unless otherwise indicated, that the Subscription Rights are respected for U.S. federal income tax purposes as options to acquire the New Money Senior Secured Notes and the Stapled Equity.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "Accordingly, at least to the extent the Subscription Rights represent a right to acquire New Money Senior Secured Notes, the Subscription Rights may not be treated as \u201csecurities\u201d and may constitute \u201cboot\u201d in a tax-deferred exchange, as described below.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "Holder will have a tax basis in the Subscription Rights, the New Common Stock and the New Convertible Preferred Stock received in the exchange in each case equal to their fair market value and will have a tax basis in the Takeback Senior Secured Notes received in the exchange equal to the \u201cissue price\u201d of the Takeback Senior Secured Notes (as described below under \u201c\u2014 Ownership and Disposition of New Senior Secured Notes\u2014Issue Price Determination \u201d), and the holding period in the Offered Instruments will commence on the day following the Effective Date.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holder\u2019s adjusted tax basis in such Claims, allocated pro rata among the Subscription Rights, the New Common Stock, the New Convertible Preferred Stock and the Takeback Senior Secured Notes received, based on their relative fair market values on the Effective Date.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holder\u2019s tax basis in any \u201cboot\u201d received will be its fair market value (and, in the case of a debt instrument, such as the New Senior Secured Notes, their \u201cissue price\u201d) and its holding period in any \u201cboot\u201d received will generally commence on the day following the Effective Date. 2.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Treatment of the Subscription Rights The characterization of the Subscription Rights and their subsequent exercise for U.S. federal income tax purposes\u2014as the exercise of options to acquire a portion of each of the New Money Senior Secured Notes and the Stapled Equity (together, the \u201c Investment Package \u201d) or, alternatively, as an integrated transaction pursuant to which the Investment Package is acquired directly in partial satisfaction of a Holder\u2019s Claim\u2014is uncertain.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "Such aggregate tax basis should be allocated between the New Money Senior Secured Notes and the Stapled Equity received upon exercise by their fair market value (with the fair market value of the New Senior Secured Notes determined by reference to their issue price) and a U.S.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "Holders of Existing Equity Interests\u2014Recognition of Gain or Loss Pursuant to the Plan, each Holder of Allowed Existing Equity Interests will receive its Pro Rata Share of 8.5% of the New Common Stock and of 3.5% of the New Convertible Preferred Stock, as more fully described in the Plan.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The exchange of Allowed Existing Equity Interests for New Common Stock and New Convertible Preferred Stock should be treated as a \u201crecapitalization\u201d for U.S. federal income tax purposes.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holder of Allowed Existing Equity Interests generally should not recognize any gain or loss and would have an aggregate tax basis in the New Common Stock and New Convertible Preferred Stock equal to such Holder\u2019s tax basis in the Allowed Existing Equity Interests (allocated among the New Common Stock and New Convertible Preferred Stock received based on their relative fair market values as of the Effective Date), and the holding period in the New Common Stock and New Convertible Preferred Stock generally should include the period the U.S.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holder held its Allowed Existing Equity Interests.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Treasury Regulations provide detailed rules for allocating the tax basis and holding period of Existing Equity Interests surrendered pursuant to the Plan to New Common Stock and New Convertible Preferred Stock received pursuant to the Plan.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holders holding Existing Equity Interests that were acquired on different dates and at different prices should consult their tax advisors regarding the allocation of the tax basis and holding period of such equity interests.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holder in a distribution with respect to its Allowed Existing Equity Interests or its New Common Stock (i.e., separately from the exchange of Allowed Existing Equity 38 Interests for New Common Stock, to which exchange the above discussion of a \u201crecapitalization\u201d would still apply).",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holder held its Allowed Existing Equity Interests or its New Common Stock, as applicable.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holders of Existing Equity Interests are urged to consult their tax advisors with respect to the tax treatment and the tax consequences to them of the receipt of the New Common Stock and New Convertible Preferred Stock pursuant to the Plan. 4.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holder\u2019s holding period in such consideration should commence on the day following the Effective Date.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Ownership and Disposition of New Senior Secured Notes This discussion assumes that the Takeback Senior Secured Notes and the New Money Senior Secured Notes will be treated as fungible and constitute a \u201csingle issue\u201d of debt instruments for U.S. federal income tax purposes and, accordingly, have the same issue price.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "Issue Price Determination Holders of Allowed Senior Notes Claims are receiving the Subscription Rights, Takeback Senior Secured Notes, New Common Stock, and New Convertible Preferred Stock in exchange for their Claims, and Holders exercising their Subscription Rights are receiving additional New Money Senior Secured Notes and the Stapled Equity in exchange for the amount surrendered \u2013 i.e., the sum of the amount of cash paid upon exercise of the Subscription Rights and the Holder\u2019s Subscription Rights received in the exchange of their Allowed Senior Notes Claims.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "If the debt instruments received or a substantial amount of the property exchanged are considered traded on an established market, the issue price of the debt instruments would for U.S. federal income tax purposes equal (or approximate) their fair market value as of the Effective Date.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "If there is no such substantial amount treated as sold for money and the investment unit is not considered \u201cpublicly traded,\u201d but the Senior Notes are considered publicly traded, the issue price of the investment unit would be determined by reference to the fair market value of the Senior Notes as of the Effective Date.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Debtors will determine the issue price of the New Senior Secured Notes based on the facts and circumstances as of and in connection with the Effective Date, including the extent to which the Subscription Rights are exercised.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The presumptions described above regarding whether Reorganized Mercer will or will not pay PIK interest are made solely for United States federal income tax purposes and do not constitute a representation by the Debtors regarding the likelihood that interest will be paid in cash or in the form of PIK Interest.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Ownership and Disposition of New Common Stock If Reorganized Mercer makes cash distributions with respect to the New Common Stock, the distributions generally will be includible as ordinary dividend income on the day on which the dividends are actually or constructively received by a U.S.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holder to the extent of Reorganized Mercer\u2019s current and accumulated earnings and profits, as determined under U.S. federal income tax principles.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holder upon a disposition of the New Common Stock received in exchange for an Allowed Claim will be treated as ordinary income for U.S. federal income tax purposes to the extent of (i) any ordinary loss deductions previously claimed as a result of the write-down of the Claim, decreased by any income (other than interest income) recognized by the U.S.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Holder is bound by Reorganized Mercer\u2019s determination unless the U.S.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holder\u2019s proportionate interest in Reorganized Mercer\u2019s assets or earnings and profits.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Sale or Exchange Treatment A redemption of New Convertible Preferred Stock by Reorganized Mercer for cash will be a taxable transaction for U.S. federal income tax purposes.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holder\u2019s particular circumstances, either as recognizing gain or loss from the sale or exchange of the redeemed New Convertible Preferred Stock or as receiving a distribution from Reorganized Mercer, as described in more detail below.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holder\u2019s equity interest in Reorganized Mercer, (b) results in a \u201csubstantially disproportionate\u201d redemption with respect to such U.S.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holder must take into account stock of Reorganized Mercer (including New Common Stock and New Convertible Preferred Stock) that such U.S.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holder will be treated as owning stock of Reorganized Mercer owned by certain family members (except that in the case of a \u201ccomplete termination\u201d a U.S.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holder may waive, under certain circumstances, attribution from family members) and related entities, and stock of Reorganized Mercer that the U.S.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holder if (i) the percentage of the outstanding voting stock of Reorganized Mercer owned (directly and by attribution) by such U.S.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holder immediately before the redemption, (ii) the percentage of the outstanding common stock (voting or nonvoting) of Reorganized Mercer owned (directly and by attribution) by such U.S.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holder owns (directly and by attribution) less than 50% of the total combined voting power of all classes of stock of Reorganized Mercer entitled to vote.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holder\u2019s equity interest in Reorganized Mercer.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "A redemption of New Convertible Preferred Stock that results in any reduction of the proportionate equity interest in Reorganized Mercer held by a U.S.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holder with a relative equity interest that is minimal and who does not exercise any control over or participate in the management of Reorganized Mercer should generally be treated as \u201cnot essentially equivalent to a dividend.\u201d U.S.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Contemporaneous dispositions or acquisitions of stock of Reorganized Mercer (including market sales and purchases, other redemptions, and conversions of New Convertible Preferred Stock into New Common Stock) by a U.S.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holder\u2019s stock of Reorganized Mercer, taxable as described above under \u201c \u2014Distributions on New Convertible Preferred Stock ,\u201d and any remaining adjusted tax basis in the redeemed New Convertible Preferred Stock generally will be transferred to the U.S.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holder\u2019s remaining stock of Reorganized Mercer.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holders whose percentage ownership of Reorganized Mercer increases as a result of such redemption will not be treated as realizing taxable constructive distributions by virtue of that increase.",
+     "tags": [
+      "cause",
+      "plan"
+     ]
+    },
+    {
+     "s": "Holders whose percentage ownership of Reorganized Mercer increases as a result of such redemption, including U.S.",
+     "tags": [
+      "cause",
+      "plan"
+     ]
+    },
+    {
+     "s": "Holders whose New Common Stock or New Convertible Preferred Stock is not redeemed, may be deemed to receive a constructive distribution in the amount generally equal to the fair market value of the resulting increase in their proportionate interest in Reorganized Mercer\u2019s earnings and profits or assets.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Any such constructive distribution will be treated as a dividend to the extent of Reorganized Mercer\u2019s current or accumulated earnings and profits, generally in the manner described above 48 under \u201c \u2014Distributions on New Convertible Preferred Stock .\u201d This constructive dividend treatment will not apply if the redemption of New Convertible Preferred Stock is treated as an \u201cisolated redemption\u201d within the meaning of the Treasury Regulations.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holder of its Allowed Existing Equity Interests may not constitute a \u201crecapitalization\u201d for U.S. federal income tax purposes, and in such case, the treatment described above under \u201c \u2014U.S.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holders of Existing Equity Interests\u2014Recognition of Gain or Loss ,\u201d including the nonrecognition of gain or loss, the carryover of tax basis and the tacking of holding period, may not apply.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holder of Allowed Existing Equity Interests generally would recognize gain or loss equal to the difference between the fair market value of the property received (inclusive of any Parent Stock received, if any) and such U.S.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holder\u2019s adjusted tax basis in its Allowed Existing Equity Interests, would have a tax basis in the property received equal to its fair market value, and would have a holding period in the property received commencing on the day following the Effective Date.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The character of any such gain or loss would generally be determined in the manner described above under \u201c \u2014Character of Gain or Loss .\u201d In addition, if the Parent Holdco Structure is implemented, references in this discussion to New Common Stock, New Convertible Preferred Stock and Reorganized Mercer, including under \u201c \u2014Ownership and Disposition of New Common Stock \u201d and \u201c \u2014Ownership and Disposition of New Convertible Preferred Stock ,\u201d may be read as references to the Parent Stock and Parent, as applicable.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "However, in the event the Senior Notes and New Senior Secured Notes are both treated as \u201csecurities\u201d of the same issuer for relevant U.S. federal income tax purposes, and as a result a Holder receives property such as Parent Stock rather than the stock of Reorganized Mercer in a transaction that is treated as a tax-deferred recapitalization, such property may be treated as \u201cboot\u201d in the recapitalization.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holder of Allowed Senior Notes Claims generally would recognize gain (but not loss) in an amount equal to the lesser of (i) the gain realized on the exchange and (ii) the fair market value of the property (inclusive of any Parent Stock) and any other \u201cboot\u201d received, and generally would have a tax basis in such property equal to its fair market value and a holding period commencing on the day following the Effective Date, in each case as described above with respect to \u201cboot.\u201d 49 U.S.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holders of Senior Notes Claims or Existing Equity Interests The following discussion includes only certain U.S. federal income tax consequences of the Plan to Non-U.S.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holders of Senior Notes Claims\u2014Recognition of Gain or Loss \u201d and \u201c\u2014 Treatment of the Subscription Rights \u201d) or on the exchange of Existing Equity Interests pursuant to the Plan (determined as described above under \u201c\u2014 U.S.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holder does not actually or constructively own ten percent (10%) or more of the total combined voting power of all classes of voting stock of Reorganized Mercer taking into account for this purpose the voting power of the New Convertible Preferred Stock, which votes together with the New Common Stock on an as-converted basis; \u2022 the Non-U.S.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holder is not a \u201ccontrolled foreign corporation\u201d that is a \u201crelated person\u201d (each, within the meaning of the Tax Code) with respect to Reorganized Mercer; and \u2022 either (1) the Non-U.S.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Holder is entitled to a reduction in or exemption from withholding on such interest as a result of an applicable income tax treaty.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Holders of Senior Notes Claims or Existing Equity Interests\u2014Recognition of Gain or Loss \u201d above.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "New factors, risks and uncertainties emerge from time to time and it is not possible to predict all such factors, risks and uncertainties. 54 A.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Certain Bankruptcy Law Considerations i.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "General Although the Debtors believe that the Chapter 11 Cases will not be materially disruptive to their business, the Debtors cannot be certain that this will be the case, including if the Effective Date is delayed.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Although the Plan is designed to minimize the length of the Chapter 11 Cases, it is impossible to predict with certainty the amount of time that one or more of the Debtors may spend in bankruptcy or to assure parties in interest that the Plan will be confirmed.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "It is possible that bankruptcy cases could adversely affect the Company\u2019s relationships with key customers, vendors, and employees.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Chapter 11 Cases will also involve additional expense and may divert some of the attention of the Debtors\u2019 management away from business operations. ii.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Risk of Material Adverse Effect on Operations The commencement of the Chapter 11 Cases could adversely affect the relationship between the Company and its customers, employees, vendors, lenders, partners and others.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "These factors could adversely affect the Debtors\u2019 ability to obtain confirmation of the Plan. iv.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "However, there can be no guarantee that the Debtors will be successful in obtaining the necessary approvals of the Bankruptcy Court for such relief, and as a result, the Company\u2019s business could suffer. 55 v.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Non-confirmation of the Plan could result in protracted Chapter 11 Cases, which could significantly and detrimentally impact the Company\u2019s relationships with vendors, suppliers, employees, and major customers.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "In such circumstances, there likely would be a significant strain on liquidity. vi.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Severability of the Plan The Debtors cannot guarantee that the Bankruptcy Court will approve every provision of the Plan, and certain provisions may be modified or removed, while the rest of the Plan will be confirmed. vii.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "If any Class votes to reject the Plan, then these requirements must be satisfied with respect to such rejecting Classes.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Debtors believe that the classification of Claims and Interests under the Plan complies with the requirements set forth in the Bankruptcy Code.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "If the conditions precedent to the Effective Date set forth in the Plan have not occurred or have not been waived as set forth in Article 9 of the Plan (including obtaining any applicable domestic or foreign regulatory approval), then the Plan may become null and void, in which event no distributions would be made under the Plan, the Debtors and all holders of Claims or Interests would be restored to the status quo as of the day immediately preceding the Confirmation Date, and the Debtors\u2019 obligations with respect to Claims and Interests would remain unchanged.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Nonoccurrence of the Effective Date could result in substantial changes to the Plan and protracted Chapter 11 Cases, which could significantly and detrimentally impact the Company\u2019s relationships with vendors, suppliers, employees, and major customers.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "In such circumstances, there likely would be a significant strain on liquidity. xi.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Risk of Termination of the Restructuring Support Agreements Each of the Restructuring Support Agreements contains certain provisions that give the Debtors and the Required Consenting Senior Noteholders or Required Consenting Equityholders, as applicable, the ability to terminate the applicable Restructuring Support Agreement if various conditions are not satisfied or waived.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Termination of one or more of the Restructuring Support Agreements could result in substantial changes to the Plan and protracted Chapter 11 Cases, which could significantly and detrimentally impact the Company\u2019s relationships with vendors, suppliers, employees, and major customers.",
+     "tags": [
+      "support",
+      "distress"
+     ]
+    },
+    {
+     "s": "In such circumstances, there likely would be a significant strain on liquidity. xii.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Risks Related to Possible Objections to the Plan There is a risk that certain parties could oppose and object to either the entirety of the Plan or specific provisions of the Plan.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Although the Debtors believe that the Plan and solicitation of votes thereon comply with all relevant Bankruptcy Code provisions and applicable law, there can be no guarantee that a party in interest will not file an objection to the Plan or that the Bankruptcy Court will not sustain such an objection. xiv.",
+     "tags": [
+      "fight",
+      "vote",
+      "distress"
+     ]
+    },
+    {
+     "s": "Releases, Injunctions, and Exculpation Provisions May Not Be Approved Article 10 of the Plan provides for certain releases, injunctions, and exculpations for Claims and Causes of Action that may otherwise be asserted against the Debtors, the Reorganized Debtors, the Exculpated Parties, or the Released Parties, as applicable.",
+     "tags": [
+      "fight",
+      "plan"
+     ]
+    },
+    {
+     "s": "The releases, injunctions, and exculpations provided in the Plan are subject to objection by parties in interest and may not be approved.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Additional Factors Affecting the Value of Reorganized Debtors i.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Many of the assumptions underlying the Financial Projections are subject to uncertainties that are beyond the control of the Debtors or Reorganized Debtors, including the timing, confirmation, and consummation of the Plan, demand for or price of the Company\u2019s products, inflation, and other unanticipated market, geopolitical, and economic conditions.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Risks Associated with the Company\u2019s Business and Industry and Financial Conditions 7 (a) Risks Associated with Potential Litigation, Including Litigation Arising Out of the Chapter 11 Cases In the future, the Reorganized Debtors may become parties to litigation.",
+     "tags": [
+      "fight",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "In general, litigation can be expensive and time consuming to bring or defend against, regardless of the validity of the claim.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Such litigation could result in settlements or damages that could significantly affect the Reorganized Debtors\u2019 financial results.",
+     "tags": [
+      "fight",
+      "plan"
+     ]
+    },
+    {
+     "s": "It is also possible that certain parties will commence litigation with respect to the treatment of their Claims or Interests under the Plan.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "It is not possible to predict the potential litigation that the Reorganized Debtors may become party to, nor the final resolution of such litigation.",
+     "tags": [
+      "fight",
+      "plan"
+     ]
+    },
+    {
+     "s": "The impact of any such litigation on the Company\u2019s business and financial stability, however, could be material.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "The Company\u2019s recent liquidity issues and the Chapter 11 Cases have created distractions and uncertainty for key management personnel and employees.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Failure to comply with such provisions could result in fines and other liabilities to the government or third parties, injunctions requiring the Company to suspend or curtail operations or other remedies, and could have a material adverse effect on the Company\u2019s business.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "For example, current global financial markets continue to reflect uncertainty, including as a result of the ongoing military conflicts involving: (i) the United States (and its allies) and Iran;",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Additionally, the establishment and operation of a new manufacturing facility or expansion of an existing facility involves significant risks and challenges, including construction delays, cost overruns, reduced quality control, and equipment issues.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Acquisitions involve significant risks and uncertainties, including: inability to successfully integrate the acquired operations into the Company\u2019s business and maintain uniform standards, controls, policies, and procedures; inability to realize synergies expected to result from an acquisition; challenges retaining the key employees, customers, resellers and other business partners of the acquired operation; and the internal control environment of an acquired entity may not be consistent with the Company\u2019s standards and may require significant time and resources to improve.",
+     "tags": [
+      "fight",
+      "cause"
+     ]
+    },
+    {
+     "s": "If these disruptions result in a decline in productivity of the Company\u2019s personnel, negative impacts on operations, or if the Company experiences unanticipated expenses associated with these initiatives, the Company\u2019s business and operating results may be harmed.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "The Company may not be able to adequately protect such intellectual property or proprietary information, and third parties may challenge the Company\u2019s rights or allege that the Company infringes or otherwise violates such third parties\u2019 intellectual property rights.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Any such dispute could result in significant costs, require management attention, or otherwise adversely affect the Company\u2019s business, results of operations, or financial condition.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Transfers or Issuances of the Debtors\u2019 Equity, Before or in Connection with Their Chapter 11 Proceedings, May Impair Their Ability to Utilize Their Federal Income Tax Net Operating Loss Carryforwards in Future Years For U.S. federal income tax purposes, Mercer is the common parent of an affiliated group of corporations that files a consolidated U.S. federal income tax return and Mercer International (Texas) LLC is a disregarded entity that is wholly owned by Mercer.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Company may also generate additional Tax Attributes during the remainder of the 2026 taxable year, including during the pendency of the Chapter 11 Cases.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Reorganized Debtors\u2019 ability to utilize their NOL carryforwards to offset future taxable income and to reduce their U.S. federal income tax liability is subject to certain requirements and restrictions.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "If Mercer experiences an \u201cownership change,\u201d as defined in section 382 of the Tax Code, the Reorganized Debtors\u2019 ability to use their NOL carryforwards may be substantially limited, which could increase the taxes paid by the Reorganized Debtors and have a negative impact on their after-tax cash flow, financial position and results of operations.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Even if the NOL carryforwards are subject to limitation under section 382 of the Tax Code, the NOLs can be further reduced by the amount of discharge of indebtedness arising in a chapter 11 case under section 108 of the Tax Code.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Factors Relating to New Money Senior Secured Notes Rights Offering i.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "Debtors Could Modify the New Money Senior Secured Notes Rights Offering Procedures The Debtors may modify the Rights Offering Procedures, with the consent of the Required Backstop Parties (as defined in the Backstop Commitment Letter) and in a manner reasonably acceptable to the Required Consenting Senior Noteholders to, among other things, adopt additional detailed procedures if necessary in the Debtors\u2019 business judgment.",
+     "tags": [
+      "dip",
+      "support"
+     ]
+    },
+    {
+     "s": "Bankruptcy Court Might Not Approve the Backstop Commitment Letter, Rights Offering Procedures, or Rights Offering Documents The Bankruptcy Court\u2019s entry of the Backstop Order is crucial to consummating the Restructuring set forth in the Plan.",
+     "tags": [
+      "support",
+      "distress"
+     ]
+    },
+    {
+     "s": "Failure to obtain the Bankruptcy Court\u2019s approval of the Backstop Commitment Letter, the Rights Offering Procedures, and any other Rights Offering Documents could prevent the Debtors from consummating the Plan and the transactions in connection therewith. 63 iii.",
+     "tags": [
+      "support",
+      "distress"
+     ]
+    },
+    {
+     "s": "Backstop Commitment Letter Could Be Terminated The Backstop Commitment Letter contains certain provisions that give the parties thereto the ability to terminate the Backstop Commitment Letter if various conditions are not satisfied.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Any such shortfall could leave the Company without sufficient liquidity to, among other things, address its near-term debt maturities and fund its post-emergence operations.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Termination of the Backstop Commitment Letter could result in termination of the Consenting Senior Noteholder RSA and prevent the Debtors from consummating the Plan.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Factors Relating to the Capital Structure of the Reorganized Debtors i.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Variances from Financial Projections The Debtors have prepared Financial Projections on a consolidated basis with respect to the Reorganized Debtors based on certain assumptions as set forth in Exhibit G hereto.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Many of the assumptions underlying the Financial Projections are subject to significant uncertainties that are beyond the control of the Debtors or Reorganized Debtors, including the timing, confirmation, and consummation of the Plan, consumer demands for the Reorganized Debtors\u2019 products, macroeconomic, political and other events that may affect the Reorganized Debtors\u2019 ability to maintain adequate amounts and array of inventory, inflation, and other unanticipated market, geopolitical, and economic conditions.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "In addition, if the Debtors emerge from chapter 11, the amounts reported in subsequent consolidated financial statements may materially change relative to historical consolidated financial statements, including as a result of revisions to the Debtors\u2019 operating plans pursuant to a plan of reorganization.",
+     "tags": [
+      "cause",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Reorganized Debtors also may be required to adopt \u201cfresh start\u201d accounting in accordance with Accounting Standards Codification 852 (\u201c Reorganizations \u201d), in which case their assets and liabilities will be recorded at fair value as of the fresh start reporting date, which may differ materially from the recorded values of assets and liabilities on the Debtors\u2019 consolidated balance sheets.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Reorganized Debtors\u2019 financial results after the application of fresh start accounting also may be different from historical trends.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Leverage Although the Reorganized Debtors will have less indebtedness than the Debtors, the Reorganized Debtors will still have a significant amount of secured and unsecured indebtedness.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Ability to Service Debt Although the Reorganized Debtors will have less indebtedness than the Debtors, the Reorganized Debtors will still have significant debt service obligations.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Reorganized Debtors\u2019 ability to make required payments on and to refinance their debt will depend on their future financial and operating performance and their ability to generate cash in the future.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "This, to a certain extent, is subject to general economic, business, financial, competitive, legislative, regulatory, and other factors that are beyond the control of the Reorganized Debtors.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "If the Reorganized Debtors\u2019 cash flows and capital resources are insufficient to fund their debt service obligations and other cash requirements, the Reorganized Debtors could face substantial liquidity problems and could be forced to reduce or delay investments and capital expenditures or to sell assets or operations, seek additional capital or restructure or refinance their indebtedness and settlement obligations.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "The Reorganized Debtors may not be able to effect any such alternative measures, if necessary, on commercially reasonable terms or at all and, even if successful, such alternative actions may not allow the Reorganized Debtors to meet their scheduled debt service obligations and settlement obligations.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Reorganized Debtors\u2019 inability to generate sufficient cash flows to satisfy their debt obligations, or to refinance their indebtedness on commercially reasonable terms or at all, would materially and adversely affect their financial position and results of operations.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "If the Reorganized Debtors cannot make scheduled payments on their debt, an event of default may result.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "An event of default could allow the creditors to accelerate the related debt as well as any other debt to which a cross-acceleration or cross-default provision applies.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Reorganized Debtors\u2019 earnings and cash flow may vary significantly from year to year.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Additionally, the Reorganized Debtors\u2019 future cash flow may be insufficient to meet its debt obligations and commitments under the New ABL Credit Agreement, increasing the risk that it may default on such debt obligations.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Any insufficiency could negatively impact the Reorganized Debtors\u2019 business.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "If the Reorganized Debtors do not generate sufficient cash flow from operations to satisfy their respective debt obligations, they may have to undertake alternative financing plans, such as refinancing or restructuring debt, selling assets, reducing or delaying capital investments, or seeking to raise additional capital.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "It cannot be assured, however, that undertaking alternative financing plans, if necessary, would allow the Reorganized Debtors to meet their respective debt obligations.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "An inability to generate sufficient cash flow to satisfy their respective debt obligations or to obtain alternative financing could materially and adversely affect the Reorganized Debtors\u2019 ability to make required payments, as well as the Reorganized Debtors\u2019 business, financial condition, results of operations, and prospects. 66 v.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Restrictive Covenants The financing agreements governing the Reorganized Debtors\u2019 indebtedness are expected to contain various covenants that may limit the discretion of the Reorganized Debtors\u2019 management by restricting the Reorganized Debtors\u2019 ability to, among other things, incur additional indebtedness, incur liens, pay dividends or make certain restricted payments, make acquisitions and investments, consummate certain asset sales, enter into certain transactions with Affiliates, or merge, consolidate or sell or dispose of all or substantially all of their assets.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "As a result of these covenants, the Reorganized Debtors will be limited in the manner in which they conduct their business and may be unable to engage in favorable business activities or finance future operations or capital needs.",
+     "tags": [
+      "cause",
+      "plan"
+     ]
+    },
+    {
+     "s": "Any failure to comply with the restrictions of the financing agreements may result in an event of default under such financing agreements.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "An event of default under a financing agreement may allow the creditors under such financing agreement to accelerate the related debt as well as allow the creditors under any other debt to which a cross-acceleration or cross-default provision applies to accelerate such debt as well.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "As a result of these restrictions, the Reorganized Debtors may be limited in how they conduct their business, unable to raise additional debt or equity financing to operate during general economic or business downturns, unable to respond to changing circumstances or to pursue business strategies and unable to compete effectively, execute their growth strategy or take advantage of new business opportunities. vi.",
+     "tags": [
+      "cause",
+      "plan"
+     ]
+    },
+    {
+     "s": "Additional Financing The Reorganized Debtors may be able to incur substantial additional indebtedness in the future.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Although agreements governing the Reorganized Debtors\u2019 indebtedness are expected to restrict the incurrence of additional indebtedness, these restrictions are and will be subject to a number of qualifications and exceptions and the additional indebtedness incurred in compliance with these restrictions could be substantial.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "If new debt is added to the Reorganized Debtors\u2019 current debt levels, the related risks that the Reorganized Debtors face could intensify.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Moreover, the Reorganized Debtors may need to seek additional financing for general corporate purposes.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Reorganized Debtors may be unable to obtain any desired additional financing on terms that are favorable or acceptable to them, including as a result of their debt levels or if there is a decline in the demand for their products or in the solvency of their customers, vendors or suppliers or other significantly unfavorable changes in economic conditions occur.",
+     "tags": [
+      "cause",
+      "plan"
+     ]
+    },
+    {
+     "s": "Depending on market conditions, adequate funds may not be available to the Reorganized Debtors on acceptable terms or at all, and they may be unable to fund expansion, successfully develop or enhance products, or respond to competitive pressures, any of which could have a material adverse effect on the Reorganized Debtors\u2019 competitive position, business, financial condition, results of operations, and cash flows.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The New Senior Secured Notes and the New Convertible Preferred Stock will be issued in DTC-eligible book-entry form to the extent possible, and Reorganized Mercer is not obligated to cause the New Senior Secured Notes or the New Convertible Preferred Stock to be listed or traded on any established securities market.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The liquidity of any market for shares of New Common Stock, New Convertible Preferred Stock, or New Senior Secured Notes will depend upon, among other things, the number of holders of the applicable securities, the Reorganized Debtors\u2019 financial performance, and the market for similar securities, none of which can be determined or predicted.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Additionally, market conditions and regulatory changes could impact the ability to list and maintain a listing on a national securities exchange, further affecting liquidity and trading dynamics.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "If any of the New Common Stock, New Convertible Preferred Stock, or New Senior Secured Notes is delisted in the future based on a continued listing requirement, it is unlikely that the Reorganized Debtors will be able to list such instrument on another national securities exchange and, as a result, securities may be quoted on an over-the-counter market.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "If this were to occur, the Reorganized Debtors and holders of the applicable delisted instrument could face significant material adverse consequences, including limited availability of market quotations and analyst coverage, reduced liquidity for the trading of such securities, and increased transaction costs due to less transparency and higher bid-ask spreads typically associated with over-the-counter markets.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Delisting also could result in, among other things, a loss of investor confidence or interest in strategic transactions or opportunities, the Reorganized Debtors being subject to regulation in each state in which the Reorganized Debtors offer securities, and difficulty in recruiting and retaining personnel through equity incentive awards. ii.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Potential Dilution The ownership percentage represented by the New Common Stock issued or deemed to be issued on the Effective Date under the Plan will be subject to dilution from the equity issued in connection with the Management Incentive Plan, the New Common Stock issued as Stapled Equity, the New Convertible Preferred Stock (if converted), and the conversion of any options, warrants, convertible securities, exercisable securities, or other securities that may be issued post-emergence.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "In the future, similar to all companies, additional equity financings or other share issuances by any of the Reorganized Debtors could adversely affect the value of the New Common Stock or New Convertible Preferred Stock.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Compliance with Terms of the New Senior Secured Notes The Plan provides that Reorganized Mercer will issue the New Senior Secured Notes.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Reorganized Debtors believe that they will have sufficient cash flow to make all required interest payments on the New Senior Secured Notes.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "If the Reorganized Debtors\u2019 actual financial performance does not meet their cash flow projections, however, and if other sources of liquidity are not available, there is a risk that the Reorganized Debtors might be unable to pay interest and principal payments on the New Senior Secured Notes.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Additionally, the New Senior Secured Notes Documents will contain restrictive covenants that could limit the Reorganized Debtors\u2019 ability to operate their business flexibly, affecting strategic decisions, capital expenditures, and overall financial performance.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Should these holders act collectively, these holders may, among other things, exercise a controlling influence over the Reorganized Debtors and have the power to elect directors and approve significant transactions.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "This concentration of ownership could also facilitate or hinder a negotiated change of control of the Reorganized Debtors and, consequently, have an impact upon the value of the New Common Stock and New Convertible Preferred Stock.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The concentrated ownership might also affect the liquidity of the New Common Stock and the New Convertible Preferred Stock in the market, potentially impacting their trading price and volatility.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The interests of these significant holders may not always align with those of other shareholders or the Reorganized Debtors, potentially leading to conflicts in decision-making.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Equity Interests Subordinated to Reorganized Debtors\u2019 Indebtedness In any subsequent liquidation, dissolution, or winding up of the Reorganized Debtors, the New Common Stock and the New Convertible Preferred Stock would rank below all debt claims against the Reorganized Debtors.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "As a result, holders of the New Common Stock and the New Convertible Preferred Stock will not be entitled to receive any payment or other distribution of assets upon the liquidation, dissolution, or winding up of the Reorganized Debtors until all the Reorganized Debtors\u2019 debt obligations have been satisfied in accordance with applicable bankruptcy or insolvency laws. vi.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Implied Value Not Intended to Represent Trading Value of New Common Stock and the New Convertible Preferred Stock The valuation of the Reorganized Debtors is not intended to represent the trading value of New Common Stock and the New Convertible Preferred Stock in public or private markets and is subject to additional uncertainties and contingencies, all of which are difficult to predict.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Many factors, including factors unrelated to the Reorganized Debtors\u2019 actual operating performance and other factors not possible to predict, could cause the market prices of the New Common Stock and the New Convertible Preferred Stock to rise and fall.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "No Dividends Reorganized Mercer does not currently anticipate paying any dividends on the New Common Stock as it expects to retain any future cash flows to support its operations and service its capital structure.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "In addition, covenants in the documents governing the Reorganized Debtors\u2019 indebtedness may restrict their ability to pay cash dividends and may prohibit the payment of dividends and certain other payments.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "This Solicitation of votes to accept the Plan is beginning before the Petition Date solely for holders of Senior Notes Claims and will continue after 71 the Petition Date.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Non-Eligible Holders of Senior Notes Claims have been provided solicitation materials but will be entitled to vote only following entry of the Solicitation Procedures Order, and holders of Existing Equity Interests will be provided solicitation materials following entry of the Solicitation Procedures Order.",
+     "tags": [
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "This Article is qualified in its entirety by the Emergency Motion of Debtors for Entry of an Order (I) Scheduling Combined Hearing on (A) Adequacy of Disclosure Statement and (B) Confirmation of Plan;",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Voting Procedures Voting Holders in each Class should provide all of the information requested by the applicable Ballot and should complete and return all Ballots received in accordance with the instructions provided.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "A Release Opt-Out Form or Ballot, as applicable, will be provided to you.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Release Opt-Out Form or Ballot, as applicable, will provide you with the option to not grant the Releases contained in Article 10.6(b) of the Plan.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "You must complete and timely return the Release Opt-Out Form or Ballot, as applicable, to the Solicitation Agent by the Voting Deadline in accordance with the instructions set forth in the Release Opt-Out Form or Ballot, as applicable, for your opt-out to be valid;",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Voting Holders in Class 3 and Class 8 who have not received a Ballot should contact the Solicitation Agent.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Voting Holders in Class 3 and Class 8 should provide all of the information requested by the Ballot and should complete and return all Ballots in accordance with the instructions provided. 72 B.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Parties Entitled to Vote Under the Bankruptcy Code, only holders of claims or interests in \u201cimpaired\u201d classes are entitled to vote on a plan.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "If, however, the holder of an impaired claim or interest will not receive or retain any distribution under the plan on account of such claim or interest, the Bankruptcy Code deems such holder to have rejected the plan, and, accordingly, holders of such claims and interests do not actually vote on the plan.",
+     "tags": [
+      "fight",
+      "distress"
+     ]
+    },
+    {
+     "s": "If a claim or interest is not impaired by the plan, the Bankruptcy Code presumes the holder of such claim or interest to have accepted the plan and, accordingly, holders of such claims and interests are not entitled to vote on the Plan.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "With respect to a class of claims, the Bankruptcy Code deems a class to have accepted the plan if votes to accept the plan are received by creditors holding at least two-thirds (2/3) in amount and more than one-half (1/2) in number of the total claims in that class that cast ballots for acceptance or rejection of the plan.",
+     "tags": [
+      "vote",
+      "distress"
+     ]
+    },
+    {
+     "s": "With respect to a class of interests, a class is considered to accept a plan if votes to accept the plan are received by interest holders holding at least two-thirds (2/3) in amount of the total interests in that class that cast ballots for acceptance or rejection of the plan.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Claims or Interests in the following classes are impaired under the Plan and entitled to vote to accept or reject the Plan: \u2022 Class 3 \u2014 Senior Notes Claims; and \u2022 Class 8 \u2014 Existing Equity Interests.",
+     "tags": [
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "Voting Deadline Before voting to accept or reject the Plan, each Voting Holder should carefully review the Plan attached to the Disclosure Statement as Exhibit A .",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Each Ballot contains detailed voting instructions and sets forth in detail, among other things, the deadlines, procedures, and instructions for voting to accept or reject the Plan, the Voting Record Date for voting purposes, and the applicable standards for tabulating Ballots.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Each Ballot also provides Voting Holders with the ability to opt out of certain of the releases contained in the Plan.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "To the extent a Voting Holder wishes to opt out of the identified Releases, the Voting Holder must check the box on the Ballot indicating such Voting Holder is electing to opt out of the Releases and follow the instructions on the applicable Ballot to properly submit their elections.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Debtors have engaged Stretto as their Solicitation Agent to assist in the transmission of voting materials and in the tabulation of votes with respect to the Plan.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Filing of Plan Supplement As noted above, the Debtors intend to file the Plan Supplement by December 3, 2026, subject to the terms of the solicitation procedures approved by the Bankruptcy Court.",
+     "tags": [
+      "vote",
+      "distress"
+     ]
+    },
+    {
+     "s": "Additionally, you may obtain a copy of the Plan Supplement (at the Debtors\u2019 expense) by: (a) writing to the Solicitation Agent at Mercer International Inc., c/o Stretto Ballot Processing Center, 410 Exchange, Suite 100, Irvine, CA 92602;",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Parties may also obtain any documents filed in the Chapter 11 Cases for a fee via PACER at: https://pacer.uscourts.gov .",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Miscellaneous All Ballots must be signed by the Voting Holder, or any person who has obtained a properly completed Ballot proxy from the Voting Holder by the Voting Record Date.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Unless otherwise ordered by the Bankruptcy Court, Ballots that are signed, dated, and timely received, but on which a vote to accept or reject the Plan has not been indicated, will not be counted.",
+     "tags": [
+      "vote",
+      "distress"
+     ]
+    },
+    {
+     "s": "Any Ballot marked to both accept and reject the Plan will not be counted.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "If a Voting Holder returns more than one Ballot voting different Claims or Interests, and the Ballots are not voted in the same manner, and the Ballots are not corrected before the Voting Deadline, those Ballots will not be counted.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "An otherwise properly executed Ballot that attempts to partially accept and partially reject the Plan will likewise not be counted.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Debtors, in their sole discretion, may request that the Solicitation Agent attempt to contact such voters to cure any such defects in the Ballots.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Ballots provided to Voting Holders will reflect the principal amount or number, as applicable, of such Voting Holder\u2019s Claim or Interest.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The failure of a Voting Holder to timely deliver a duly executed Ballot to the Solicitation Agent will be deemed to constitute an abstention by such Voting Holder with respect to voting on the Plan and such abstentions will not be counted as votes for or against the Plan.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Except as provided below, unless the Ballot is timely submitted to the Solicitation Agent before the Voting Deadline, the Debtors may, in their sole discretion, reject such Ballot as invalid, and therefore decline to utilize it in connection with seeking confirmation of the Plan. 75 ii.",
+     "tags": [
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "Change of Vote Subject to the terms of the Restructuring Support Agreements, as applicable, any Voting Holder who has previously submitted to the Solicitation Agent before the Voting Deadline a properly completed Ballot may revoke such Ballot and change its vote by submitting to the Solicitation Agent before the Voting Deadline a subsequent, properly completed Ballot for acceptance or rejection of the Plan, as applicable.",
+     "tags": [
+      "support",
+      "vote"
+     ]
+    },
+    {
+     "s": "Unless otherwise directed by the Bankruptcy Court, all questions as to the validity, form, eligibility (including time of receipt), acceptance, and revocation or withdrawals of Ballots will be determined by the Solicitation Agent or the Debtors, as applicable, in their sole discretion, which determination will be final and binding.",
+     "tags": [
+      "vote",
+      "distress"
+     ]
+    },
+    {
+     "s": "The Debtors reserve the right to reject any and all Ballots submitted by any Voting Holders not in proper form, the acceptance of which would, in the opinion of the Debtors or their counsel, as applicable, be unlawful.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The Debtors further reserve their respective rights to waive any defects or irregularities or conditions of delivery as to any particular Ballot.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "The interpretation (including the Ballot and the respective instructions thereto) by the applicable Debtor, unless otherwise directed by the Bankruptcy Court, will be final and binding on all parties.",
+     "tags": [
+      "vote",
+      "distress"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "EX-99.2",
+   "desc": "EX-99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1333274/000119312526454094/d112556dex992.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "Expects to Emerge by the End of 2026 NEW YORK, NY, November 9, 2026 \u2013 Mercer International Inc.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "(Nasdaq: MERC) (\u201cMercer\u201d or the \u201cCompany\u201d) today announced that it has commenced the next phase of its previously announced comprehensive recapitalization (the \u201cRecapitalization\u201d) pursuant to a restructuring support agreement (the \u201cRSA\u201d) with holders of more than 88% of the aggregate outstanding principal amount of its 12.875% Senior Notes due 2028 and 5.125% Senior Notes due 2029, including the members of an ad hoc group of noteholders.",
+     "tags": [
+      "support",
+      "group"
+     ]
+    },
+    {
+     "s": "To effectuate the transactions contemplated by the RSA, Mercer and one non-operating subsidiary have commenced voluntary Chapter 11 prepackaged cases under the United States Bankruptcy Code (the \u201cChapter 11 Cases\u201d) and filed a plan of reorganization (the \u201cPlan\u201d) in the United States Bankruptcy Court for the Southern District of Texas, Houston Division (the \u201cCourt\u201d).",
+     "tags": [
+      "support",
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Mercer\u2019s operating subsidiaries have not commenced, and will not be parties to, the Chapter 11 Cases, and will continue to operate their businesses as usual and in the ordinary course.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Upon emergence from the process, Mercer expects to reduce its existing senior note debt by approximately 88% and eliminate more than $100 million of annual cash interest payments.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Recapitalization is also expected to bring approximately $400 million of new capital into the business through a fully backstopped rights offering.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Together, these measures are expected to strengthen Mercer\u2019s balance sheet, enhance its liquidity and extend its maturity runway, and better position the Company to navigate prevailing industry and market conditions.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The transaction is expected to significantly improve our capital structure and position Mercer for long-term success.\u201d He continued, \u201cThe Recapitalization provides a clear framework for implementing the transactions contemplated by the RSA.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "We appreciate the constructive engagement of our supporting stakeholders and look forward to completing the process on the contemplated timeline and emerging as a stronger company and partner to our stakeholders.\u201d In connection with the Chapter 11 Cases, Mercer is seeking customary \u201cfirst day\u201d relief intended to support ordinary-course operations, subject to Court approval.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Mercer intends to fund operations during the Chapter 11 Cases with cash on hand and cash generated from operations.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Ducera Partners LLC is serving as financial advisor and Paul, Weiss, Rifkind, Wharton & Garrison LLP is serving as legal counsel to the Ad Hoc Group.",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "Stretto, Inc. is serving as claims and solicitation agent under the Recapitalization.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Additional Information Court filings and information about the Chapter 11 Cases can be found at a website maintained by Mercer\u2019s claims and solicitation agent Stretto, Inc. at https://cases.stretto.com/Mercer, by calling (833) 333-9454 or Non U.S./Canada at +1 (650) 525-4708, or by sending an email to MercerInquiries@stretto.com (with a reference to \u201cMercer Inquiry\u201d in the subject line).",
+     "tags": [
+      "vote",
+      "distress"
+     ]
+    },
+    {
+     "s": "Private Securities Litigation Reform Act of 1995 and applicable Canadian securities laws, including statements regarding the Recapitalization and the Plan and its anticipated terms and the Company\u2019s operations, liquidity and business plan.",
+     "tags": [
+      "fight",
+      "distress"
+     ]
+    }
+   ]
+  }
+ ]
+}

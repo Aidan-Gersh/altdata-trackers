@@ -1,0 +1,9 @@
+tranche,amount,amount_concept,maturity,seniority,rank,price,cum_debt,turns,capacity,available,fair_value,rate
+German Revolving Credit Facility,267837000.0,ShortTermBorrowings,,Revolver / ABL,1,,267837000.0,83.5,,,,
+Canadian joint revolving credit facility,72594000.0,ShortTermBorrowings,,Revolver / ABL,1,,340431000.0,106.2,,,,
+Rosenthal Credit Facility E U R26 Million,,,,1st lien / secured,2,,340431000.0,106.2,2600000.0,,,
+Standby Letters of Credit Facility CAD 13 Million,,,,1st lien / secured,2,,340431000.0,106.2,13000000.0,9900000.0,,
+Senior Notes,1269929000.0,LongTermDebt,,Senior unsecured,4,,1610360000.0,502.1,,,370500000.0,
+German Joint R C F E U R 370.1 Million,267837000.0,DebtInstrumentCarryingAmount,,Other debt,4,,1878197000.0,585.7,370100000.0,48655000.0,,6.55
+Canadian Joint R C F C160 Million,103000000.0,DebtInstrumentCarryingAmount,,Other debt,4,,1981197000.0,617.8,160000000.0,23900000.0,,4.04
+Repayable Government Contribution,,,,Other debt,4,,1981197000.0,617.8,19000000.0,10600000.0,,3.0

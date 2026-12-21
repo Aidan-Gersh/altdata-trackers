@@ -1,0 +1,24 @@
+{
+ "date": "2025-07-21",
+ "items": [
+  "5.02",
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "FORM 8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/883902/000110465925069312/tm2521270d1_8k.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EXHIBIT 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/883902/000110465925069312/tm2521270d1_ex99-1.htm",
+   "cleansing": false,
+   "sentences": []
+  }
+ ]
+}

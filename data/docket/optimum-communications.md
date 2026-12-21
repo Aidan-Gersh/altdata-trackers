@@ -1,6 +1,6 @@
-# Optimum Communications: docket brief (2026-12-18)
+# Optimum Communications: docket brief (2026-12-21)
 
-_Read automatically from SEC 8-Ks, headlines on 2026-12-18. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from SEC 8-Ks, headlines on 2026-12-21. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 

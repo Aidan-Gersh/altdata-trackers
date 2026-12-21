@@ -1,6 +1,6 @@
-# Optimum: restructuring case file (2026-12-18)
+# Optimum: restructuring case file (2026-12-21)
 
-Stage: **In Chapter 11** · Size: **$25.3bn**
+**FEATURED** · Stage: **In Chapter 11** · Size: **$25.3bn**
 
 _Built automatically from free sources: headlines. Check numbers against the filings before you use them._
 
@@ -8,7 +8,11 @@ _Built automatically from free sources: headlines. Check numbers against the fil
 
 ### The 30-second version
 
-**Optimum** filed for Chapter 11. Latest headline: "Optimum Files For Chapter 11 Bankruptcy 12/18/2026" (MediaPost, 2026-12-18).
+**Optimum** filed for Chapter 11 on 2026-12-17. Latest headline: "Optimum Communications Plunges 71% in 2026 as Chapter 11 Deal Cuts Debt to $7.4B" (JournalArta, 2026-12-20).
+
+### Who's at the table
+
+- Company side: Epiq (claims agent); White & Case (legal); Evercore (financial); Alvarez & Marsal (financial); C Street Advisory Group (advisor)
 
 ### Questions an interviewer could ask you
 
@@ -33,7 +37,7 @@ Private company (no SEC filings): the capital structure is in the first-day decl
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from headlines on 2026-12-18. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from headlines on 2026-12-21. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
@@ -49,7 +53,7 @@ _Read automatically from headlines on 2026-12-18. Quotes are verbatim; the sorti
 - "Daily Briefing: Creditors Sue Optimum, Drahi Over Alleged Billion-Dollar Transfers" ([WSJ 2026-09-29](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQl9tTjVMYU1PV0l5YU1HelZDMnUwM2p2QXFTQUl1Z2ZNUU04V1RLQlZGNlhjekVFRkItOUNsSS1TR1hwNloyc2ZxZlIzenlRdUZZVmliV1JUQ0gzVTdXal9WeWFmQ1B2QTR1S0gyZkdlTzV6blAwNXozTzVtWFhvanc1Z2Z1V1lMTXVmYXJkOHVzcGpCck1NbjJSVi1GVWM3RzlkNzVsNlFxWUotbTUyMWtlazhiWnNkYm8zMWlvRUswUQ?oc=5))
 - "Creditors Sue Optimum, Founder Patrick Drahi Over Alleged Fraudulent Transfers" ([WSJ 2026-09-28](https://news.google.com/rss/articles/CBMivgFBVV95cUxQakhSS2M4di1UTmJibWJGZzFUdk91dTk1YUpVZlhjc1VaMWZ5Nl9sSnhTNDhFY0llRDBkUk9MSndCSjZhZi04ODNXN1JrdnMydFNMQTdncDBTRjNnczU0NFZaaGM3aGhUZ093alVDT1YyVGdtZGJjQ184SjUzUElHeVVtWG5BYnB6YkhKRFNKcGFwNHZ3MmhrUkw0SFdxdHJ0Y2ZxcGh1WmZMTGwycEFxTnhPNC02eklSTGM4d0Fn?oc=5))
 - "Lenders sue Optimum over debt maneuvering" ([Fierce Network 2026-09-28](https://news.google.com/rss/articles/CBMiigFBVV95cUxQZjdpY2lKb3ZJbU82aFJ6UU9GUXNMWHVDb0tVNlZYXzhJMVA5U0t0MHRvYjVqVHhGRU5ITFJSRzFETkJLT1J6Rlp5WGU3LUw4SDRQSlM5dTNMUHhZYndkRWlEVnNWRmhHNTFmUWJUNXdpRk1ZSFlvNFltZHNQTmhhVGFOZmlrSWFLdFE?oc=5))
-- "Optimum files for Chapter 11 bankruptcy in effort to cut $18bn debt" ([Data Center Dynamics 2026-12-18](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRk1ZVzFyQkZGd3R6WE12bXB0LXdVemM1TER4UFV0YjNFUlVVbG1YODZxMThUWTNzMTB4UTRNcFhjZlJuOXFPbzVpWGpWQlZYZVZPamhldFI5Ti05NTFZTlJUSWxMMjZsbzJFVFhqOUM5VnNIQTQ0TTl3ck1TdnFpcUJTUDZJaUlGMk1tZWhtdHZ5SUdQblBReGhraVU0U1o0Q25rZ2RMM3ZZTTlEZzV3?oc=5))
+- "Optimum’s $25 billion Chapter 11 puts the pain on lenders, not the contractors who build its network" ([Wireless Estimator 2026-12-18](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQkUzRVdDS0d3c09NSm5GSWt5UGl3VE0wclhNUUE5dkNYUThZdUlORUFzUzRDVWVxbzRxMENXd2VJYVVwYkZlLVdEQjB1RXBJVlJEZENuczNmLXRkY1U3VDZCOXZlNkUzZ1RaVXVaUGZXLXExVzJRVXd0OHJBMVgxNVhVeVpIX1p6OHdHeU5WU1B1Z3BSZlg1andReG9Ydkp0MUcwcjItdm00cUxNdGJ4MDlhZjlPQ2Ixc2tVVEhfWXhycmx3YlJ5NjI1bEVaUkRzR2VHUDl4U3JFZw?oc=5))
 
 ### Interview questions from this fight
 
@@ -73,33 +77,49 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 
 | Date | What happened | Source |
 |---|---|---|
-| 2026-12-18 | [News: Optimum Files For Chapter 11 Bankruptcy 12/18/2026](https://news.google.com/rss/articles/CBMiswFBVV95cUxPX09IdU5ZUmdydmFibW9RYVdOeC1kc2pMd2ZEQ0xfb2JNX21DUy1pTHZpTTVjMWxiM1doWVc3YXhQNDBMXy1pSGtudXpTZGJqdUxTak8yNXhfQUNFZXB5bDV0UmRsdlNseDgzNWpsNUdrRHIwTEJlZXE2VzQ3cUVJQks1QnFSZjh6UTRsM3dwNGRVQlY4RjFXaVNfVHN4M3ZobXhuWU50WXFJNjZlbnlHT3lkTQ?oc=5) | MediaPost |
-| 2026-12-18 | [News: Drahi’s Optimum files for Chapter 11 bankruptcy protection (OPTU)](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWXlkMXRzRkhEYXFkS2xSdUdBVHhTVmNqQjROS2VNc2pQa1R4azVMYWFScktjVjRtbEZMeld2Q28xbXNNWXVjMURQQ2Y5dUNIVWpoQTRfOE1NYXZsaHAxSDdFN3VFcDdHM0lPeG1RT1ZrSDJjTnMzdmFaQTM3bkdCQnhuMFpzbkktT3JFc0NnOHVNTDM0LVVsODZmSQ?oc=5) | Seeking Alpha |
+| 2026-12-20 | [News: Optimum Communications Plunges 71% in 2026 as Chapter 11 Deal Cuts Debt to $7.4B](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVDhmQWxYbXhLTzNxZHFwYlVOYmJIQzlyQmFtTzJZa0NDWnppZEo5T2hQXzB5d3J4TTRrQ1F6SUg2ejEyZ1VGVThpbWU4elItMzROM3dwV0pneWJIU05qMXZqZ0h6TlJiaC10V2hadTJGanRFZUVya0p3SURCazJfbFNLaDFqWmJ1Zy1qREJqWWNkQjQ1MWV5RDNJZ2lPNWEwdW5WSHhkdmpicFViSm91d3Rxd2FDVzlo?oc=5) | JournalArta |
+| 2026-12-20 | [News: Who Is Patrick Drahi? Altice Founder as Optimum Files for Chapter 11](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBleXRSNG02NzZpZkNzdHZzMDVQdnlxRlBWVWxsNGt1V25URXZXNWpULUZSUzFVNnlUeDRKZ0lucjZOYlZ6VXhZV3NaZTZXVkFCNU05eGUzTnpfbElrOXNqNFVlVQ?oc=5) | The Profile / Polina Pompliano |
+| 2026-12-18 | [News: Internet providers Brightspeed, Optimum file for Chapter 11 bankruptcy](https://news.google.com/rss/articles/CBMimgFBVV95cUxOblVHTFJaUHVBa3M3XzM5RUxjb2ZIQXpaMXZtWUtma2Q0UFQ3LWJsWFJlVlR6QzJCUUpCbm56aWYtbXFEbHZ4aUpuWmFGWXZ2VlE5SEIycXFSQ2JTZFYzeW1yaFR0Z0NLMHJUUENFUnpiX0RpZ01uSDNPZmlnZVB5cmpwVEs2NEQ4NE1rRmgzaVJsaXFVMmZRNnhn?oc=5) | WWAYTV3 |
 | 2026-12-18 | [News: Optimum Files for Chapter 11 With Deal to Cut Debt by $17.9B](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSmRPT3BjOXZuV2pEU2tZR2JkUFROX2x5QVNqU185QlU0OEtySEd3YllXR3lscGRkVUI2ZjMxR3lYVGhnbjRLcGZyUi05LWw1Y0tJRkdEdExTSFgtTFVXMlJhaV83X2V3UTc3Qk14X21fR09janN5S0NOZDkyeWdMSDdlSlVYUm5KaG43Qmd3?oc=5) | Inside Towers |
 | 2026-12-18 | [News: Optimum Files for Chapter 11, Wiping Out $17.9 Billion of Debt and Drahi's Control](https://news.google.com/rss/articles/CBMidkFVX3lxTFBkcVRGVm5NajBDTHI0VkpFa1RySVhtcTFoMEF0RndSRXQ2blFjWTVxbXV4M3JoTWQtbVpGU0dpSHhab2xYNHk1Nlo5YmRjQzJtdm9VVkhCcTZlSThuazJaSlp5bVJKalVraUtIWk4wOVowRURmTGc?oc=5) | BigGo Finance |
-| 2026-12-17 | [News: Optimum Communications Files for Chapter 11 Bankruptcy Protection in Texas](https://news.google.com/rss/articles/CBMi0wFBVV95cUxORnNYWi1pN2VpbmYtMkpUVVFLZUtqVmhvc1FvVXo1cWRFQjl0YVBkN1FXakNEbFJlbldVR0M4TTFxaUtFeGpRcHl0OVdIT0VNWHREWW54NW5EVUlROWNlZ0NxNlRBRFA2eGlRZ213MDdFSGNTZ1Q4TzB3NFN3SVBtYURKYU1RenI4dWNsRmNybkg3dGQ5eUdONnNIeXFPNWNIQWJ1UUUyYjVmMmZLQTdxNjNrblN6RHFIX0xtNjkwRm5peUtXd043NzdIOEFfcXFuMGhB?oc=5) | TradingView |
-| 2026-12-17 | [News: Cable Operator Optimum Files for Chapter 11 Bankruptcy, Says Customers ‘Will Not Experience Changes’ to Service or Pricing](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDdnR1MEg5d2N0X2JBb0xZRFpudjhMajVFalB1X2RLVExlejNBLTEyS0E0V2p3ZXdpTXgySFhVNGpPd2VSVHZiM2FOcldSczgyYzdCRTFieHMzVm5LTURsWXdYRU1WQQ?oc=5) | IMDb |
+| 2026-12-18 | [News: Optimum files for Chapter 11 bankruptcy in effort to cut $18bn debt](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRk1ZVzFyQkZGd3R6WE12bXB0LXdVemM1TER4UFV0YjNFUlVVbG1YODZxMThUWTNzMTB4UTRNcFhjZlJuOXFPbzVpWGpWQlZYZVZPamhldFI5Ti05NTFZTlJUSWxMMjZsbzJFVFhqOUM5VnNIQTQ0TTl3ck1TdnFpcUJTUDZJaUlGMk1tZWhtdHZ5SUdQblBReGhraVU0U1o0Q25rZ2RMM3ZZTTlEZzV3?oc=5) | Data Center Dynamics |
+| 2026-12-17 | [Chapter 11 filing (8-K)](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea0315776-8k_optimum.htm) | SEC filing |
+| 2026-12-17 | [rsa](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea0315776-8k_optimum.htm) | SEC filing |
+| 2026-12-17 | [Transaction support agreement](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex10-1.htm) | SEC filing |
+| 2026-12-17 | [elected_not_to_pay](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea0315776-8k_optimum.htm) | SEC filing |
+| 2026-12-17 | [Debt accelerated](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea0315776-8k_optimum.htm) | SEC filing |
+| 2026-12-17 | [Exploring strategic alternatives](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-2.htm) | SEC filing |
+
+## Advisors (from the press releases)
+
+| Firm | Role | Client | Date |
+|---|---|---|---|
+| Epiq | claims agent | Optimum | 2026-12-17 |
+| White & Case | legal | Optimum | 2026-12-17 |
+| Evercore | financial | Optimum | 2026-12-17 |
+| Alvarez & Marsal | financial | Optimum | 2026-12-17 |
+| C Street Advisory Group | advisor | Optimum | 2026-12-17 |
 
 ## Headlines
 
-- 2026-12-18 · MediaPost: [Optimum Files For Chapter 11 Bankruptcy 12/18/2026](https://news.google.com/rss/articles/CBMiswFBVV95cUxPX09IdU5ZUmdydmFibW9RYVdOeC1kc2pMd2ZEQ0xfb2JNX21DUy1pTHZpTTVjMWxiM1doWVc3YXhQNDBMXy1pSGtudXpTZGJqdUxTak8yNXhfQUNFZXB5bDV0UmRsdlNseDgzNWpsNUdrRHIwTEJlZXE2VzQ3cUVJQks1QnFSZjh6UTRsM3dwNGRVQlY4RjFXaVNfVHN4M3ZobXhuWU50WXFJNjZlbnlHT3lkTQ?oc=5)
-- 2026-12-18 · Seeking Alpha: [Drahi’s Optimum files for Chapter 11 bankruptcy protection (OPTU)](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWXlkMXRzRkhEYXFkS2xSdUdBVHhTVmNqQjROS2VNc2pQa1R4azVMYWFScktjVjRtbEZMeld2Q28xbXNNWXVjMURQQ2Y5dUNIVWpoQTRfOE1NYXZsaHAxSDdFN3VFcDdHM0lPeG1RT1ZrSDJjTnMzdmFaQTM3bkdCQnhuMFpzbkktT3JFc0NnOHVNTDM0LVVsODZmSQ?oc=5)
+- 2026-12-20 · JournalArta: [Optimum Communications Plunges 71% in 2026 as Chapter 11 Deal Cuts Debt to $7.4B](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVDhmQWxYbXhLTzNxZHFwYlVOYmJIQzlyQmFtTzJZa0NDWnppZEo5T2hQXzB5d3J4TTRrQ1F6SUg2ejEyZ1VGVThpbWU4elItMzROM3dwV0pneWJIU05qMXZqZ0h6TlJiaC10V2hadTJGanRFZUVya0p3SURCazJfbFNLaDFqWmJ1Zy1qREJqWWNkQjQ1MWV5RDNJZ2lPNWEwdW5WSHhkdmpicFViSm91d3Rxd2FDVzlo?oc=5)
+- 2026-12-20 · The Profile / Polina Pompliano: [Who Is Patrick Drahi? Altice Founder as Optimum Files for Chapter 11](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBleXRSNG02NzZpZkNzdHZzMDVQdnlxRlBWVWxsNGt1V25URXZXNWpULUZSUzFVNnlUeDRKZ0lucjZOYlZ6VXhZV3NaZTZXVkFCNU05eGUzTnpfbElrOXNqNFVlVQ?oc=5)
+- 2026-12-18 · WWAYTV3: [Internet providers Brightspeed, Optimum file for Chapter 11 bankruptcy](https://news.google.com/rss/articles/CBMimgFBVV95cUxOblVHTFJaUHVBa3M3XzM5RUxjb2ZIQXpaMXZtWUtma2Q0UFQ3LWJsWFJlVlR6QzJCUUpCbm56aWYtbXFEbHZ4aUpuWmFGWXZ2VlE5SEIycXFSQ2JTZFYzeW1yaFR0Z0NLMHJUUENFUnpiX0RpZ01uSDNPZmlnZVB5cmpwVEs2NEQ4NE1rRmgzaVJsaXFVMmZRNnhn?oc=5)
 - 2026-12-18 · Inside Towers: [Optimum Files for Chapter 11 With Deal to Cut Debt by $17.9B](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSmRPT3BjOXZuV2pEU2tZR2JkUFROX2x5QVNqU185QlU0OEtySEd3YllXR3lscGRkVUI2ZjMxR3lYVGhnbjRLcGZyUi05LWw1Y0tJRkdEdExTSFgtTFVXMlJhaV83X2V3UTc3Qk14X21fR09janN5S0NOZDkyeWdMSDdlSlVYUm5KaG43Qmd3?oc=5)
 - 2026-12-18 · BigGo Finance: [Optimum Files for Chapter 11, Wiping Out $17.9 Billion of Debt and Drahi's Control](https://news.google.com/rss/articles/CBMidkFVX3lxTFBkcVRGVm5NajBDTHI0VkpFa1RySVhtcTFoMEF0RndSRXQ2blFjWTVxbXV4M3JoTWQtbVpGU0dpSHhab2xYNHk1Nlo5YmRjQzJtdm9VVkhCcTZlSThuazJaSlp5bVJKalVraUtIWk4wOVowRURmTGc?oc=5)
-- 2026-12-17 · TradingView: [Optimum Communications Files for Chapter 11 Bankruptcy Protection in Texas](https://news.google.com/rss/articles/CBMi0wFBVV95cUxORnNYWi1pN2VpbmYtMkpUVVFLZUtqVmhvc1FvVXo1cWRFQjl0YVBkN1FXakNEbFJlbldVR0M4TTFxaUtFeGpRcHl0OVdIT0VNWHREWW54NW5EVUlROWNlZ0NxNlRBRFA2eGlRZ213MDdFSGNTZ1Q4TzB3NFN3SVBtYURKYU1RenI4dWNsRmNybkg3dGQ5eUdONnNIeXFPNWNIQWJ1UUUyYjVmMmZLQTdxNjNrblN6RHFIX0xtNjkwRm5peUtXd043NzdIOEFfcXFuMGhB?oc=5)
-- 2026-12-17 · IMDb: [Cable Operator Optimum Files for Chapter 11 Bankruptcy, Says Customers ‘Will Not Experience Changes’ to Service or Pricing](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDdnR1MEg5d2N0X2JBb0xZRFpudjhMajVFalB1X2RLVExlejNBLTEyS0E0V2p3ZXdpTXgySFhVNGpPd2VSVHZiM2FOcldSczgyYzdCRTFieHMzVm5LTURsWXdYRU1WQQ?oc=5)
-- 2026-12-17 · AOL.com: [Optimum files for bankruptcy — here’s what it means for cable customers and billionaire owner Patrick Drahi](https://news.google.com/rss/articles/CBMihwFBVV95cUxQckNmTnhtQ3pjdTlDaGZmQ3pWYXdNSEFCcEFERlZ6a29TQkFhUVhWSVRUdWxvMFhhTXZIdDF5MWZ0d2ZZV213VGtIQmJ0eUxnNFkzTTNVOG1CbmFLVzFmbkljc1pHMTVFeWx6M0NaSWNzczZJdzhKYjlHaG1WcUFjMUZFdlZ1Mm8?oc=5)
-- 2026-12-17 · www.tokenpost.com: [Optimum Files for Chapter 11 With Plan to Cut Debt by $17.9 Billion](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zb2MtQVM2R0hNMmh1VTFpSVN4NlRKb3VSVmlsaEhlR3NmU1h1TG9ORm0xR2NqU2FWS0NjUEQ3cXZralZ1OVZnS2hhN2EyRnVtWWgzYzNzei0?oc=5)
-- 2026-12-17 · Periskopi: [Optimum Files for Chapter 11, Says Customers Won’t See Changes to Service or Pricing](https://news.google.com/rss/articles/CBMilAFBVV95cUxPamVXTkZNdmR5cE9QbURlNi1OQ3BwYWo3c1o2QjdGMVl1ZEdYSmtwQU00eUNLeW5sMzU3SktFWFVNM2Fvbk5kUi05Y2xvMnVPVmRMMDZhREdNcldVcVB0d2k2SEF3OV9UMmR2bm8yTlFUU1NBTFFoUXkwbUpKUFluRnl3Zi1wM1I5SGtEeS1Xa05oQXY4?oc=5)
-- 2026-12-17 · Reuters: [Billionaire Patrick Drahi to lose control of Optimum Communications in bankruptcy](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWVBCdFRCZ0xLbTl3ajMzaGxkcG5lbjFrZFAwYldjblp6QXppb0E2WkFEODlGMzRnZ3I2S0lLTWpiSkNrSXhlZ216QTNmalA3blZvMmNUblB5LVVFMzIyMW1oVEE2LU1ORy1FZ1N1bGtiUWJtRHhlRVF6TGc0M0hBZ2tnMkpfZ29qZkRPMW5qTUFqT3k4OWdSd012YmpKU25z?oc=5)
-- 2026-12-17 · Broadband Breakfast: [Billionaire Patrick Drahi Loses Control of Optimum as ISP Files for Bankruptcy](https://news.google.com/rss/articles/CBMiugFBVV95cUxNTHVvQUd0aF9jZldIbUk2R3hReGhmUFpYMmZWT3dWenNnNHQ5by11SE5aYlQtY09WdEdMbHY0M3hvSzVSTzB1UmVUMG4yQ1FiR2VvRjNkSmJvUHJoelBMcmhVS0o1VTRCNmJzMmZqYmp4X1FwUnoyR3dyYV9udy10Ymx1UnRCMGJlR1pqcEhmaUJudC1qODk0OU9kUUJ0ZmZVcG1NSnZpVVZPZGRKVkcyQXhMdXJCVGltU0E?oc=5)
-- 2026-12-17 · TheDesk.net: [Optimum files Chapter 11 bankruptcy, announces restructuring of debt](https://news.google.com/rss/articles/CBMickFVX3lxTE9jYnl0eXdKYXhEMXQ5OE5QaVVKa0JQZGZQQktrRzRJdldiNWk5R1d6Y05aaEhoclJGNF9vaVpldF9UME8tX1RNN2haNEJMSmF5eFhsdWdXTkE4X2xNbXRTckJIb1NDSzJ2Vy1iQ0tBX05aUQ?oc=5)
+- 2026-12-18 · Data Center Dynamics: [Optimum files for Chapter 11 bankruptcy in effort to cut $18bn debt](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRk1ZVzFyQkZGd3R6WE12bXB0LXdVemM1TER4UFV0YjNFUlVVbG1YODZxMThUWTNzMTB4UTRNcFhjZlJuOXFPbzVpWGpWQlZYZVZPamhldFI5Ti05NTFZTlJUSWxMMjZsbzJFVFhqOUM5VnNIQTQ0TTl3ck1TdnFpcUJTUDZJaUlGMk1tZWhtdHZ5SUdQblBReGhraVU0U1o0Q25rZ2RMM3ZZTTlEZzV3?oc=5)
+- 2026-12-18 · Wide Open Country: [Optimum Files for Bankruptcy and Customers Face Questions About Their Service](https://news.google.com/rss/articles/CBMirwFBVV95cUxOUkUyS2lncTVkcXFJcUZIV25zRXlIYjIwZkRud3dLZHlZWENGMU9zbzFfRV9yMHRfTk5ZRFpiYk5yeHhWQjN1T2Y4Si1NOHc2LWRxam1YNWJ6d3RWc1lVTUxJc1Z1aWd2Tmd5RGxMLTZoNS1RZEJXUVZ6bE4wV3BmbHZaNGU4YVhpMGhBTHhUOGtEY3AzZ0t5STFPTXBFSE5xckFTSE11OUItNXEwT3ZB?oc=5)
+- 2026-12-18 · FinanceFeeds: [Optimum Bankruptcy: What Chapter 11 Means for Your Internet Bill, OPTU Stock and Drahi](https://news.google.com/rss/articles/CBMiigFBVV95cUxQbWlaMVdZS3V4TnY0N2hic21GTGxVOTkxZUFJZmxPa2lVbklIYUVlcDVXNnVpVDYzSzktaXpfajFqd0RjLTdGR0I3VHBBRkhNeV82RnQ1amkwbjluX1pxZlJCNG9fLWRmMGRkN2NQV2ZJOVZTWnlWNXM1UG9TR1ZjVWFzRGJwRDVOakE?oc=5)
+- 2026-12-18 · MediaPost: [Optimum Files For Chapter 11 Bankruptcy 12/18/2026](https://news.google.com/rss/articles/CBMiswFBVV95cUxPX09IdU5ZUmdydmFibW9RYVdOeC1kc2pMd2ZEQ0xfb2JNX21DUy1pTHZpTTVjMWxiM1doWVc3YXhQNDBMXy1pSGtudXpTZGJqdUxTak8yNXhfQUNFZXB5bDV0UmRsdlNseDgzNWpsNUdrRHIwTEJlZXE2VzQ3cUVJQks1QnFSZjh6UTRsM3dwNGRVQlY4RjFXaVNfVHN4M3ZobXhuWU50WXFJNjZlbnlHT3lkTQ?oc=5)
+- 2026-12-18 · Admirals: [Optimum (OPTU) Chapter 11: What Existing Shareholders Get](https://news.google.com/rss/articles/CBMijwFBVV95cUxNTExtRkhmdEl5YnM2UGZJRWFaVUczb3dmSVFteTdsaDNPNmNlY0w1TWlwSTZSc0h5dFh4VGNDdWVJRWJnVTlqNWpkY240ZDQ0SE5HTDRIM0xOakU1T1g4dTBlWGtBdHBEZXpMeE41d2E2N1JmaWdMaWhaajdEbWJBS0R2OUxVUW1MNTI1YkhNNA?oc=5)
+- 2026-12-18 · Bondoro: [Case Summary: Optimum Chapter 11](https://news.google.com/rss/articles/CBMiQkFVX3lxTE13cVRJdnhMOU9NbHA3cV9mVXlQR2dhYUxTNlpOOExtWWVVTW0zaG1zeGg4VGNod0xfcHk1RXNuOUZ4UQ?oc=5)
+- 2026-12-18 · Hendersonville Lightning: [Optimum bankruptcy agreement sheds $17 billion in debt, leaves 'business as usual for local customers'](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcV9HV0EycmdOdWlvMTJYWGZaSWZYN0I1dWFncEYyQXhIQXBYcDBFUGFZTkNRN25pcTFfVXR5a3doYkNUSEtJZU5EYk84RTZYMjYxYklCbXl1UHBmMXhnT21yZUluQXlpTmhSQWNITGpTY2hyYkxUWlZKNXdfclJBMUM4UUJZTWtsQzQxVFpJZS00N1lWbUpXNGtXTEtyNTktOEREUDdma2V3ZXpNMk94am1HVzd5QXdIaXhCRnd6WmZtc0tVVXg5ajdkZm92X3pvYzJkZUJnaW9JUkZvemJKY05IY2tIbE5TM0E?oc=5)
 
 ## What to watch next (typical timing, not a schedule)
 
-- First-day hearing: interim DIP + cash collateral + wages approved
-- U.S. Trustee forms the unsecured creditors' committee (UCC)
-- Second-day hearing: FINAL DIP order (challenge period for liens starts)
-- Claims bar date (deadline for creditors to file claims)
-- Disclosure statement hearing, then solicitation of votes
-- Plan confirmation hearing (pre-packs: 30-60 days; free-fall: 6-18 months)
+- First-day hearing: interim DIP + cash collateral + wages approved (around 2026-12-20)
+- U.S. Trustee forms the unsecured creditors' committee (UCC) (around 2026-12-31)
+- Second-day hearing: FINAL DIP order (challenge period for liens starts) (around 2027-01-16)
+- Claims bar date (deadline for creditors to file claims) (around 2027-03-02)
+- Disclosure statement hearing, then solicitation of votes (around 2027-02-15)
+- Plan confirmation hearing (pre-packs: 30-60 days; free-fall: 6-18 months) (around 2027-04-16)

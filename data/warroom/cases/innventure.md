@@ -1,8 +1,8 @@
-# Innventure: restructuring case file (2026-12-18)
+# Innventure: restructuring case file (2026-12-21)
 
 Stage: **In Chapter 11** · Size: **$74m** · Ticker: **INVVQ** · Court: District of Delaware · [Case website (free docket + first-day declaration)](https://restructuring.ra.kroll.com/Innventure/)
 
-_Built automatically from free sources: SEC 8-K, SEC XBRL. Check numbers against the filings before you use them._
+_Built automatically from free sources: SEC 8-K, headlines, SEC XBRL. Check numbers against the filings before you use them._
 
 ## Interview brief
 
@@ -75,7 +75,7 @@ _Period ends: income items 2026-09-30, balance sheet 2026-09-30._
 
 ## Stock
 
-Last **$0.32** (2026-12-18), 52-week range $0.05 to $7.32, 1-month change +153%, market cap ~$34m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$0.26** (2026-12-18), 52-week range $0.05 to $7.32, 1-month change +109%, market cap ~$28m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 ## Timeline: the road to here (newest first)
 
@@ -83,6 +83,7 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 
 | Date | What happened | Source |
 |---|---|---|
+| 2026-12-18 | [News: Innventure files for Chapter 11 to pursue court-supervised sale](https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ1A0aUtwM1d1VUxkekgtTXEyNHd0MHNKSFJrTV8yRlNPN25FN3ZEeUpVNFRoYnFDWE85dy1fcHJCc19LalMtN1ppVm1MN1ZocHBuZWctVjhkQktsUWprR0ZuM05RMWkzSkdQU1pBM0p3cDRHWHN5RDZqbUVNRjltajctdGJiRDNzOVp0ZEwwRXNLRUNybnRkN0RkcVNoSEFKWnpRQjkwXzJOZ1RMc2xMRml6Zw?oc=5) | scanx.trade |
 | 2026-12-17 | [Exchange delisting notice (8-K item 3.01)](https://www.sec.gov/Archives/edgar/data/2001557/000200155726000214/innv-20261217.htm) | SEC 8-K |
 | 2026-12-04 | [Exchange delisting notice (8-K item 3.01)](https://www.sec.gov/Archives/edgar/data/2001557/000200155726000211/innv-20261204.htm) | SEC 8-K |
 | 2026-12-03 | [8-K: Chapter 11 filing](https://www.sec.gov/Archives/edgar/data/2001557/000200155726000209/innv-20261202.htm) | SEC 8-K |
@@ -112,6 +113,10 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 | Firm | Role | Client | Date |
 |---|---|---|---|
 | Kroll | claims agent | Innventure | 2026-12-03 |
+
+## Headlines
+
+- 2026-12-18 · scanx.trade: [Innventure files for Chapter 11 to pursue court-supervised sale](https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ1A0aUtwM1d1VUxkekgtTXEyNHd0MHNKSFJrTV8yRlNPN25FN3ZEeUpVNFRoYnFDWE85dy1fcHJCc19LalMtN1ppVm1MN1ZocHBuZWctVjhkQktsUWprR0ZuM05RMWkzSkdQU1pBM0p3cDRHWHN5RDZqbUVNRjltajctdGJiRDNzOVp0ZEwwRXNLRUNybnRkN0RkcVNoSEFKWnpRQjkwXzJOZ1RMc2xMRml6Zw?oc=5)
 
 ## What to watch next (typical timing, not a schedule)
 

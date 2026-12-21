@@ -1,0 +1,243 @@
+{
+ "date": "2025-07-31",
+ "items": [
+  "2.02",
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1333274/000095017025100959/merc-20250731.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1333274/000095017025100959/merc-ex99_1.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "This challenging backdrop contributed to weaker demand for pulp in China during the quarter.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "In the second quarter of 2025, third-party softwood pulp list prices in Europe remained relatively steady compared to the first quarter of 2025, while North America saw a modest increase driven by stable demand and supply constraints.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "In China, third-party pulp net prices decreased in the second quarter of 2025 as a result of weakened demand stemming from global trade policy uncertainty.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Our lumber sales realizations in both the U.S. and Europe increased in the second quarter of 2025 as a result of lower supply and steady demand.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "We currently expect lumber prices to increase in the U.S. in the third quarter of 2025 as a result of duties imposed on lumber imports from Canada and reduced supply.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Overall, per unit fiber costs for our pulp and solid wood segments increased in the second quarter of 2025 primarily due to strong demand.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "In the third quarter of 2025, we currently anticipate per unit fiber costs for our German pulp mills to be lower driven by reduced demand and our Canadian pulp mills to be relatively stable.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Our solid wood segment results continue to be negatively impacted by weak demand driven by elevated interest rates and challenging economic conditions in Europe.",
+     "tags": [
+      "fight",
+      "cause"
+     ]
+    },
+    {
+     "s": "Bueno concluded: \"Despite the temporary and unpredictable market and global trade policy related challenges that persist into the third quarter, we remain focused on our aggregate liquidity and debt reduction strategy.",
+     "tags": [
+      "fight",
+      "distress"
+     ]
+    },
+    {
+     "s": "Costs and expenses in the second quarter of 2025 decreased by approximately 6% to $511.9 million from $543.2 million in the same quarter of 2024 driven by fewer days of planned annual maintenance downtime in the Page 4 second quarter of 2025 at our pulp mills.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "The foreign exchange losses resulted from the impact of a weaker dollar on the revaluation of dollar denominated accounts receivables held at our operations, and on our euro denominated costs and expenses compared to the same quarter of 2024.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "In the second quarter of 2024, costs and expenses included a non-cash goodwill impairment of $34.3 million related to the Torgau facility, which was recognized as a result of ongoing weakness in lumber, pallet and biofuels markets in Europe stemming from high interest rates and other economic conditions.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "In the second quarter of 2025, Operating EBITDA decreased to negative $20.9 million from positive $30.4 million in the same quarter of 2024 primarily as a result of lower pulp and manufactured products sales realizations, negative foreign exchange impacts from a weaker dollar, higher per unit fiber costs and the non-cash impairment recognized on hardwood inventory.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "In the second quarter of 2025, Segment Operating EBITDA for our pulp segment decreased to negative $10.3 million from positive $31.7 million in the same quarter of 2024 primarily due to lower pulp sales realizations, negative foreign exchange impacts from a weaker dollar, the non-cash impairment recognized on hardwood inventory and higher per unit fiber costs.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Pulp segment revenues, comprised of pulp, energy and chemical revenues, in the second quarter of 2025 decreased by approximately 10% to $332.3 million from $367.4 million in the same quarter of 2024 driven by lower pulp revenues.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Pulp revenues in the second quarter of 2025 decreased by approximately 10% to $313.7 million from $346.8 million in the same quarter of 2024 as a result of lower sales realizations and volumes.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "In the second quarter of 2025, the third-party industry quoted average net price for NBSK pulp in China decreased from the same quarter of 2024 as a result of weaker demand driven by the current economic climate and global trade policy uncertainty.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Our average NBSK pulp sales realizations in the second quarter of 2025 decreased by approximately 7% to $758 per ADMT from $811 per ADMT in the same quarter of 2024 primarily due to lower net prices in China partially offset by higher prices in North America.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "In the second quarter of 2025, the third-party industry quoted average net price for NBHK pulp in China decreased from the same quarter of 2024 driven by weak demand due to the current economic climate and global trade policy uncertainty.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "In the second quarter of 2025, average NBHK pulp sales realizations decreased by approximately 18% to $575 per ADMT from $701 per ADMT in the same quarter of 2024 as a result of lower prices in China and North America .",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Energy and chemical revenues in the second quarter of 2025 decreased by approximately 10% to $18.6 million from $20.6 million in the same quarter of 2024 primarily due to lower chemical sales realizations.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Total pulp production in the second quarter of 2025 increased by approximately 8% to 457,117 ADMTs compared with 421,692 ADMTs in the same quarter of 2024 primarily as a result of fewer days of planned annual maintenance downtime in the second quarter of 2025.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Page 6 Overall average per unit fiber costs in the second quarter of 2025 increased by approximately 11% compared to the same quarter of 2024 primarily as a result of higher per unit fiber costs at our German mills due to reduced supply.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "In the second quarter of 2025, Segment Operating EBITDA for the solid wood segment decreased to negative $4.9 million from positive $3.1 million in the same quarter of 2024 as a result of lower manufactured products sales realizations and higher per unit fiber costs partially offset by higher lumber sales realizations.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Solid wood segment revenues in the second quarter of 2025 decreased by approximately 10% to $117.3 million from $130.2 million in the same quarter of 2024 primarily due to lower manufactured products revenues partially offset by higher lumber revenues.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "In the second quarter of 2025, lumber revenues increased by approximately 23% to $66.3 million from $53.9 million in the same quarter of 2024 primarily as a result of higher sales realizations.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Average lumber sales realizations in the second quarter of 2025 increased by approximately 19% to $550 per Mfbm from $463 per Mfbm in the same quarter of 2024 as a result of lower supply and improved demand in both the U.S. and European markets.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Lumber sales volumes in the second quarter of 2025 modestly increased by approximately 3% to 120.6 MMfbm from 116.6 MMfbm in the same quarter of 2024 as a result of higher production.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Lumber production in the second quarter of 2025 increased by approximately 8% to 120.2 MMfbm from 111.4 MMfbm in the same quarter of 2024 driven by the timing of planned maintenance downtime and higher production at our Torgau facility.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Consolidated \u2013 Six Months Ended June 30, 2025 Compared to Six Months Ended June 30, 2024 Total revenues for the first half of 2025 decreased by approximately 9% to $960.5 million from $1,052.8 million in the same period of 2024 driven by lower sales volumes and realizations from our pulp and manufactured products partially offset by higher lumber sales realizations.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Costs and expenses in the first half of 2025 decreased by approximately 8% to $1,012.2 million from $1,097.0 million in the same period of 2024 primarily as a result of lower pulp sales volumes.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "The foreign exchange losses resulted from the impact of a weaker dollar on the revaluation of dollar denominated accounts receivables held at our operations.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "In the first half of 2024, costs and expenses included a non-cash goodwill impairment of $34.3 million related to the Torgau facility, which was recognized as a result of ongoing weakness in lumber, pallet and biofuels markets in Europe stemming from high interest rates and other economic conditions, and a non-cash loss of $23.6 million in connection with the dissolution of the Cariboo Pulp & Paper Company mill (\"CPP\") joint venture.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "In the first half of 2025, Operating EBITDA decreased to $26.2 million from $94.0 million in the same period of 2024 primarily due to higher per unit fiber costs, lower pulp and manufactured products sales realizations, negative foreign exchange impacts from a weaker dollar and the non-cash impairment recognized on hardwood inventory partially offset by higher lumber sales realizations.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "Page 8 Liquidity As of June 30, 2025, we had cash and cash equivalents of $146.5 million, approximately $291.6 million available under our revolving credit facilities and aggregate liquidity of about $438.1 million.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Operating EBITDA is not a measure of financial performance under GAAP and should not be considered as an alternative to net loss or operating income (loss) as a measure of performance, nor as an alternative to net cash from (used in) operating activities as a measure of liquidity.",
+     "tags": [
+      "distress"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,4 +1,4 @@
-# LiveWire Group: restructuring case file (2026-12-18)
+# LiveWire Group: restructuring case file (2026-12-21)
 
 Stage: **In Chapter 11** · Size: **$109m** · Ticker: **LVWR** · Court: Northern District of Texas · [Case website (free docket + first-day declaration)](https://www.veritaglobal.net/livewire)
 
@@ -72,12 +72,12 @@ _Period ends: income items 2026-09-30, balance sheet 2026-09-30._
 
 ## Stock
 
-Last **$0.27** (2026-12-17), 52-week range $0.15 to $4.89, 1-month change -27%, market cap ~$55m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$0.20** (2026-12-18), 52-week range $0.15 to $4.79, 1-month change -45%, market cap ~$42m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from CourtListener (free PACER archive), court RSS, SEC 8-Ks, headlines on 2026-12-18. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from CourtListener (free PACER archive), court RSS, SEC 8-Ks, headlines on 2026-12-21. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
@@ -136,24 +136,16 @@ _Read automatically from CourtListener (free PACER archive), court RSS, SEC 8-Ks
 
 <!-- docket:end -->
 
-<!-- claims:start -->
-## Claims trading: who is buying
-
-No claim transfer notices (Rule 3001(e)) found for this case yet.
-
-> Likely why: (1) a prepack that pays trade creditors in full (nothing worth selling); (2) the case is too new (claims trade after schedules or the bar date); (3) CourtListener has not copied the notices yet.
-> So what: no read-through. Check the plan's treatment of general unsecured claims: 'unimpaired' explains the silence.
-
-<!-- claims:end -->
-
 ## Timeline: the road to here (newest first)
 
 Read it bottom-up: the early warnings (going concern, late filings, executive exits, auditor changes, forbearance, grace periods) usually come 3-12 months before the filing. That lead time is the forensic edge.
 
 | Date | What happened | Source |
 |---|---|---|
+| 2026-12-16 | [8-K: DIP financing](https://www.sec.gov/Archives/edgar/data/1898795/000189879526000148/lvwr-20261210.htm) | SEC 8-K |
 | 2026-12-16 | [News: LiveWire Group files for Chapter 11 and faces NYSE delisting as Harley-Davidson offers financing](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSzNZbkUwd0NBSWJLbDdzVUw4Rk9QbUoxMzFpaHh3a1hSdERwYmNSdTNzZU5kdUhYTHhBdHlRTVBWeWpvUzc0dGxVOWxlTUFOY3ljbjZNVjgtME4zSWNyNGhNQmN5Qy1mend3c2w4dDViVlhrRWU3WVRuLVZaZ1Aza005V1JZc05HZGtVcFFHZTFVb19SU2lDaHdNTHl4NXVLT2JDbjF0WkVyUThwcm1wUjdJQUk0V3N6Q1Y5TGFNeVNzaG4taGYxZk1aV0JfMG54bmVrS2F2SzNTME5jOWljWVFxU1FzUQ?oc=5) | Investing.com |
 | 2026-12-16 | [News: LiveWire Group files for Chapter 11 bankruptcy, secures $9M financing](https://news.google.com/rss/articles/CBMizAFBVV95cUxOTjd5U3BEMFd6QVFRN3pGLVdxdnNycjNydmVMamtiUC1nY2U2MHY5RTlVZnAzb0pDYTRnVzFhTDRXcGFybFIyUVRyRGxCd042Ykp4SWQ3U0UyNWVLWkprdi00dzExWEdnd0FPa2lKT1NXMXNGOEtkLVJXSlFsbTk3RUp4WjZhQ0Y3YmFDckRCN0VpSGo4WHQ4ZTdzRE9FdkwtRFk4QXVlSTk2WVdMZTYwdHYzeEpabGV2UVhza1E2d1BWWFF0WWVtR3hfaXA?oc=5) | StreetInsider |
+| 2026-12-16 | [Exchange delisting notice](https://www.sec.gov/Archives/edgar/data/1898795/000189879526000148/lvwr-20261210.htm) | SEC filing |
 | 2026-12-16 | [Exchange delisting notice (8-K item 3.01)](https://www.sec.gov/Archives/edgar/data/1898795/000189879526000148/lvwr-20261210.htm) | SEC 8-K |
 | 2026-12-16 | [Material agreement signed (8-K item 1.01)](https://www.sec.gov/Archives/edgar/data/1898795/000189879526000148/lvwr-20261210.htm) | SEC 8-K |
 | 2026-12-14 | [Docket: Cash collateral](https://ecf.txnb.uscourts.gov/cgi-bin/DktRpt.pl?550746) | court (txnb) |
@@ -161,8 +153,8 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 | 2026-12-14 | [News: LiveWire Group Files for Chapter 11 to Start Court-Supervised Sale](https://news.google.com/rss/articles/CBMikgFBVV95cUxNb2VzSWV3cWRGb1NNd0hQRjdOcG9TWlJnYkt0ajBGVG1CM3BYTVZ6U1ZYUFVmc3ltMW1HZk5oQ2VOZ0NjMTRxNF9BRHBiLVFlck1NYzdzbEpDaU5GU2ZnYVQyX0QyakJvSTBmTnB6Mk5SR0pKVDBoaWxsS0ZIVVN2Y3B4cFlmVi04bVdfUnJGQk9IQQ?oc=5) | Briefs Finance |
 | 2026-12-14 | [News: LiveWire files for bankruptcy as Harley-Davidson eyes its assets](https://news.google.com/rss/articles/CBMihAFBVV95cUxNUDVraW92UDkzNGxDNE9QYjAyalAyN3hYQmtRSk45RFhKazRzX09PY0EtbWI3S3JJTkJvYlRNLWFrNnYxdzNBbzFtTlYtTTNYQ1h2SVA5dGRzTXNsOWpTcWQ3YUFRX3RZQnJZbHR2NHY4c0pjeEpQYXZDU2dMUWFBYzBnMmU?oc=5) | New Atlas |
 | 2026-12-12 | [News: Harley-Davidson’s LiveWire Files for Chapter 11 as Sales Fall Far Short of 100,000-Bike Goal](https://news.google.com/rss/articles/CBMisgFBVV95cUxPRlRDREZGMWxneUYzSGdxRlF0S3NKZlQ2SHd5LXZpLU9qc3JXNWpxbDhaV01ETjlUbVdhTnRVbkx3SjFsSVo1TGVhd3F6bFcxWVpnZVBmN05JREY1MWlTYnFPUzMwVHdDNFJjdElMQVd4amVEc1FHZXU1Z3R6NEhsTjR4ajVrYmUtSG85QW1hX1QxekJ4R3c2anN0WURIeURwNW16bTdKTnFobW1GdFNMTkhR?oc=5) | Periskopi |
-| 2026-12-10 | [8-K: DIP financing (filed by Harley-Davidson)](https://www.sec.gov/Archives/edgar/data/793952/000110465926136089/tm2631635d1_8k.htm) | SEC 8-K |
 | 2026-12-10 | [8-K: Chapter 11 filing, DIP financing](https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/lvwrexhibit99112-09x2026.htm) | SEC 8-K |
+| 2026-12-10 | [8-K: DIP financing (filed by Harley-Davidson)](https://www.sec.gov/Archives/edgar/data/793952/000110465926136089/tm2631635d1_8k.htm) | SEC 8-K |
 | 2026-12-10 | [Chapter 11 filing (8-K)](https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/lvwr-20261209.htm) | SEC filing |
 | 2026-12-10 | [Bankruptcy filed (8-K item 1.03)](https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/lvwr-20261209.htm) | SEC 8-K |
 | 2026-12-10 | [Debt default / acceleration triggered (8-K item 2.04)](https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/lvwr-20261209.htm) | SEC 8-K |

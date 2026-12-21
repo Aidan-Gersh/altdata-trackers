@@ -1,0 +1,154 @@
+{
+ "slug": "cornerstone-building",
+ "name": "Cornerstone Building Brands",
+ "date": "2026-12-21",
+ "docket": null,
+ "one_look": [
+  "**Company side:** the debtors, backed by Ad Hoc Group, Sponsor / owners.",
+  "**Pushing back (from 9fin):** \"Cornerstone Building Brands nears $500m of drop down financing\""
+ ],
+ "questions": [
+  "The press says: \"Cornerstone Building Brands nears $500m of drop down financing\" Who wins that fight, and why? (Hint: it is a DIP financing fight.)"
+ ],
+ "health": {
+  "court": 0,
+  "rss": 0,
+  "sec": 9,
+  "letters": 0,
+  "news": 1
+ },
+ "why": {
+  "dip": "DIP fights are about control: roll-ups lift old debt to the top of the line, liens on unencumbered assets squeeze unsecureds, and tight milestones force a quick sale or plan on the lenders' terms."
+ },
+ "parties": [
+  {
+   "name": "Ad Hoc Group",
+   "side": "with the company",
+   "mentions": 4,
+   "fight": 0,
+   "support": 2,
+   "sources": [
+    "sec"
+   ]
+  },
+  {
+   "name": "Sponsor / owners",
+   "side": "with the company",
+   "mentions": 1,
+   "fight": 0,
+   "support": 1,
+   "sources": [
+    "sec"
+   ]
+  }
+ ],
+ "fights": [],
+ "milestones": [],
+ "dip": {},
+ "support": [],
+ "votes": [],
+ "vote_lines": [],
+ "quotes": [
+  {
+   "quote": "I am grateful to our employees for their continued hard work and to our customers and suppliers for their ongoing partnership.\u201d Under the RSA, the transactions are already supported by an ad hoc group of creditors (the 'Ad Hoc Group'), who collectively hold a significant majority of the Company's secured funded debt, and CD&R.",
+   "date": "2026-12-21",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/883902/000110465926139282/tm2632134d1_ex99-1.htm",
+   "tags": [
+    "support",
+    "group"
+   ]
+  },
+  {
+   "quote": "The Agreement has the support of an ad hoc group of creditors (the \u201cAd Hoc Group\u201d) who hold in the aggregate approximately 54% of the Company\u2019s outstanding non-asset-based debt as well as CD&R, the Company's existing equity sponsor, which is expected to retain a significant equity ownership interest.",
+   "date": "2026-11-12",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/883902/000110465926125927/tm2629440d3_ex99-1.htm",
+   "tags": [
+    "group",
+    "plan"
+   ]
+  },
+  {
+   "quote": "Cornerstone Building Brands nears $500m of drop down financing",
+   "date": "2026-10-13",
+   "source": "9fin",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYXZtTllsWjJTZGdrT0w1UExRT1RMdUJnQ192c2tHQ3FpUkVYREhwdEEyRFc2OFhNNlNwbzF6MHdDSWFjVFNDbnFoRElyczdOSWZjY0N2dVpYMHJwS0ozLXgxTGdoZ2EzUGtkQk1RNjQ4TlA4Vm5ETlQ5c0lNOGc1akxXYw?oc=5",
+   "tags": [
+    "fight"
+   ]
+  },
+  {
+   "quote": "Paul, Weiss, Rifkind, Wharton & Garrison LLP is serving as legal counsel and Moelis & Company LLC is serving as investment banker to the Ad Hoc Group.",
+   "date": "2026-12-21",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/883902/000110465926139282/tm2632134d1_ex99-1.htm",
+   "tags": [
+    "group"
+   ]
+  },
+  {
+   "quote": "The RSA formalizes the agreement in principle announced by the Company on November 12, 2026, and represents an important milestone in Cornerstone Building Brands\u2019 ongoing efforts to enhance liquidity, reduce debt, and strengthen its capital structure.",
+   "date": "2026-12-21",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/883902/000110465926139282/tm2632134d1_ex99-1.htm",
+   "tags": [
+    "support",
+    "distress"
+   ]
+  },
+  {
+   "quote": "The illustrative values and information contained in this Presentation should not be construed as an appraisal, opinion or determination of the value of the Company or any of its assets, securities or indebtedness, or as an indication of the consideration or recoveries that may ultimately be realized in connection with any transaction.",
+   "date": "2026-12-21",
+   "source": "SEC EX-99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/883902/000110465926139282/tm2632134d1_ex99-2.htm",
+   "tags": [
+    "plan"
+   ]
+  },
+  {
+   "quote": "Additionally, we believe that the presentation of our non-GAAP financial measures enables investors to evaluate trends in the business excluding certain items which are not entirely a result of our base operations.",
+   "date": "2026-12-21",
+   "source": "SEC EX-99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/883902/000110465926139282/tm2632134d1_ex99-2.htm",
+   "tags": [
+    "cause"
+   ]
+  },
+  {
+   "quote": "Any offer, exchange offer or consent solicitation, if made, will be made only pursuant to the applicable offering, exchange offer or consent solicitation documents and in accordance with applicable law.",
+   "date": "2026-11-12",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/883902/000110465926125927/tm2629440d3_ex99-1.htm",
+   "tags": [
+    "vote"
+   ]
+  },
+  {
+   "quote": "Separately, the Company has also secured a new $500 million term loan financing led by global investment firm Monarch Alternative Capital LP that will strengthen the Company's near-term liquidity and financial flexibility.",
+   "date": "2026-11-12",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/883902/000110465926125927/tm2629440d3_ex99-1.htm",
+   "tags": [
+    "distress"
+   ]
+  }
+ ],
+ "cause": [],
+ "fight_lines": [
+  {
+   "quote": "Cornerstone Building Brands nears $500m of drop down financing",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYXZtTllsWjJTZGdrT0w1UExRT1RMdUJnQ192c2tHQ3FpUkVYREhwdEEyRFc2OFhNNlNwbzF6MHdDSWFjVFNDbnFoRElyczdOSWZjY0N2dVpYMHJwS0ozLXgxTGdoZ2EzUGtkQk1RNjQ4TlA4Vm5ETlQ5c0lNOGc1akxXYw?oc=5",
+   "source": "9fin",
+   "date": "2026-10-13",
+   "about": "dip"
+  }
+ ],
+ "cleansing": [
+  {
+   "date": "2026-12-21",
+   "url": "https://www.sec.gov/Archives/edgar/data/883902/000110465926139282/tm2632134d1_ex99-2.htm",
+   "desc": "EXHIBIT 99.2"
+  }
+ ]
+}

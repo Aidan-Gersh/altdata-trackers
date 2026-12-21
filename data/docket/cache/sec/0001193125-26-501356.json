@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-17",
+ "items": [
+  "1.03",
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1333274/000119312526501356/d188173d8k.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1333274/000119312526501356/d188173dex991.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "Bankruptcy Court for the Southern District of Texas entered an order confirming its joint prepackaged Chapter 11 plan of reorganization (the \u201cPlan\u201d).",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "With the Plan confirmed less than 40 days after the Chapter 11 filings, Mercer expects to complete its previously announced comprehensive recapitalization (the \u201cRecapitalization\u201d) and emerge from Chapter 11 by the end of 2026, subject to the satisfaction or waiver, as applicable, of the remaining conditions to the Plan\u2019s effectiveness.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Upon emergence from the process, Mercer expects to reduce its total funded debt by approximately $900 million and reduce annual cash interest payments by approximately $100 million.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "The Recapitalization is expected to bring approximately $400 million of new capital into the business through a fully backstopped rights offering and the Company expects to enter into a new credit facility.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Together, these measures are expected to strengthen Mercer\u2019s balance sheet, enhance its liquidity and extend its maturity runway, and better position the Company to navigate prevailing industry and market conditions.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Bueno continued, \u201cWe are grateful to our employees for their continued focus and hard work and thank noteholders and shareholders who have supported the Plan.\u201d Mercer\u2019s operating subsidiaries are not parties to the Chapter 11 cases and continue to operate in the ordinary course.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Additional Information Court filings and information about the Recapitalization and Chapter 11 Cases can be found at a website maintained by Mercer\u2019s claims and solicitation agent Stretto, Inc. at https://cases.stretto.com/Mercer, by calling (833) 333-9454 or Non U.S./Canada at +1 (650) 525-4708, or by sending an email to MercerInquiries@stretto.com (with a reference to \u201cMercer Inquiry\u201d in the subject line).",
+     "tags": [
+      "vote",
+      "distress"
+     ]
+    },
+    {
+     "s": "Ducera Partners LLC is serving as financial advisor and investment banker and Paul, Weiss, Rifkind, Wharton & Garrison LLP is serving as legal counsel to the Ad Hoc Group.",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "Stretto, Inc. is serving as claims and solicitation agent under the Recapitalization.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Private Securities Litigation Reform Act of 1995 and applicable Canadian securities laws, including Mercer\u2019s expectations regarding the timing and completion of the Recapitalization and emergence from Chapter 11, plans to enter into additional credit facilities, the expected effects of the Recapitalization on Mercer\u2019s debt and financing costs, and Mercer\u2019s operations, liquidity and business plan.",
+     "tags": [
+      "fight",
+      "distress",
+      "plan"
+     ]
+    }
+   ]
+  }
+ ]
+}

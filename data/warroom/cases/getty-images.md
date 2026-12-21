@@ -1,6 +1,6 @@
-# Getty Images Holdings: restructuring case file (2026-12-18)
+# Getty Images Holdings: restructuring case file (2026-12-21)
 
-**FEATURED** · Stage: **In Chapter 11** · Size: **$1.9bn** · Ticker: **GETYQ** · Court: District of Delaware · [Case website (free docket + first-day declaration)](https://restructuring.ra.kroll.com/GettyImages)
+Stage: **In Chapter 11** · Size: **$1.9bn** · Ticker: **GETYQ** · Court: District of Delaware · [Case website (free docket + first-day declaration)](https://restructuring.ra.kroll.com/GettyImages)
 
 _Built automatically from free sources: SEC 8-K, bond prices, headlines, SEC XBRL. Check numbers against the filings before you use them._
 
@@ -12,11 +12,11 @@ _Built automatically from free sources: SEC 8-K, bond prices, headlines, SEC XBR
 
 ### Numbers to know cold
 
-LTM revenue $926m; LTM EBITDA -$438m; total debt $2.1bn; leverage negative EBITDA; interest coverage -3.4x; LTM free cash flow -$113m; DIP $533m; bonds 60-92 cents.
+LTM revenue $926m; LTM EBITDA -$438m; total debt $2.1bn; leverage negative EBITDA; interest coverage -3.4x; LTM free cash flow -$113m; DIP $533m; bonds 61-93 cents.
 
 ### Where the value breaks
 
-Every tranche matched to a bond trades at 80+: the market thinks that debt is covered. Not matched to a tranche: the 14.00% bond due 2028 at **60** (and 1 more under 80): find its lien in the debt note; if it is junior, that is the fulcrum.
+Every tranche matched to a bond trades at 80+: the market thinks that debt is covered. Not matched to a tranche: the 14.00% bond due 2028 at **61** (and 1 more under 80): find its lien in the debt note; if it is junior, that is the fulcrum.
 
 ### Questions an interviewer could ask you
 
@@ -51,7 +51,7 @@ Every debt line the company tagged in the debt note of the 10-Q filed 2026-11-16
 | 2025 Senior Unsecured Notes | Senior unsecured | $265m |  |  |  |  |  |
 | 2019 Senior Unsecured Notes | Senior unsecured | $5m |  |  |  |  |  |
 
-**Market read:** Every tranche matched to a bond trades at 80+: the market thinks that debt is covered. Not matched to a tranche: the 14.00% bond due 2028 at **60** (and 1 more under 80): find its lien in the debt note; if it is junior, that is the fulcrum.
+**Market read:** Every tranche matched to a bond trades at 80+: the market thinks that debt is covered. Not matched to a tranche: the 14.00% bond due 2028 at **61** (and 1 more under 80): find its lien in the debt note; if it is junior, that is the fulcrum.
 
 ## Financial snapshot (SEC XBRL, last twelve months)
 
@@ -76,7 +76,7 @@ _Period ends: income items 2022-12-31, balance sheet 2026-09-30._
 
 ## Stock
 
-Last **$0.00** (2026-12-17), 52-week range $0.00 to $1.36, 1-month change -88%, market cap ~$843k. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$0.00** (2026-12-18), 52-week range $0.00 to $1.34, 1-month change -82%, market cap ~$1m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 ## Bonds (FINRA TRACE, latest weekly prices)
 
@@ -84,16 +84,16 @@ Price = cents on the dollar. Rule of thumb: 90+ = expected to be paid; 70-90 = s
 
 | Issuer | Coupon | Maturity | Price | Yield | Wk chg | Moody's / S&P | Last trade |
 |---|---|---|---|---|---|---|---|
-| GETTY IMAGES INC | 14.000% | 2028-03-01 | **60.5** |  |  | NR / D | 2026-11-18 |
-| GETTY IMAGES INC | 14.000% | 2028-03-01 | **60.6** |  |  | - / D | 2026-12-14 |
-| GETTY IMAGES INC | 11.250% | 2030-02-21 | **89.5** |  |  | - / D | 2026-12-08 |
-| GETTY IMAGES INC | 11.250% | 2030-02-21 | **91.5** |  |  | NR / D | 2026-12-14 |
-| GETTY IMAGES INC | 11.250% | 2030-02-21 | **91.7** |  |  | NR / D | 2026-12-14 |
+| GETTY IMAGES INC | 14.000% | 2028-03-01 | **60.6** |  | +0.0 | - / D | 2026-12-14 |
+| GETTY IMAGES INC | 14.000% | 2028-03-01 | **61.0** |  | +0.5 | NR / D | 2026-12-18 |
+| GETTY IMAGES INC | 11.250% | 2030-02-21 | **89.5** |  | +0.0 | - / D | 2026-12-08 |
+| GETTY IMAGES INC | 11.250% | 2030-02-21 | **92.0** |  | +0.3 | NR / D | 2026-12-16 |
+| GETTY IMAGES INC | 11.250% | 2030-02-21 | **93.0** |  | +1.5 | NR / D | 2026-12-18 |
 
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from CourtListener (free PACER archive), SEC 8-Ks, headlines on 2026-12-18. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from CourtListener (free PACER archive), SEC 8-Ks, headlines on 2026-12-21. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 

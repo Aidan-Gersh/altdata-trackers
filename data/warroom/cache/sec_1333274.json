@@ -1,0 +1,235 @@
+{
+ "events": [
+  {
+   "date": "2026-12-17",
+   "what": "Bankruptcy filed (8-K item 1.03)",
+   "weight": 5,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1333274/000119312526501356/d188173d8k.htm"
+  },
+  {
+   "date": "2026-11-17",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1333274/000119312526465606/d169364d8k.htm"
+  },
+  {
+   "date": "2026-11-10",
+   "what": "Bankruptcy filed (8-K item 1.03)",
+   "weight": 5,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1333274/000119312526454094/d112556d8k.htm"
+  },
+  {
+   "date": "2026-11-10",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1333274/000119312526454094/d112556d8k.htm"
+  },
+  {
+   "date": "2026-11-09",
+   "what": "Someone filed a 13D (5%+ stake with intent)",
+   "weight": 2,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1333274/000091957426007505/xslSCHEDULE_13D_X02/primary_doc.xml"
+  },
+  {
+   "date": "2026-11-03",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1333274/000119312526444106/d159472d8k.htm"
+  },
+  {
+   "date": "2026-07-10",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1333274/000119312526300972/d82031d8k.htm"
+  }
+ ],
+ "profile": {
+  "name": "MERCER INTERNATIONAL INC.",
+  "sic": "Pulp Mills",
+  "tickers": [
+   "MERCQ"
+  ],
+  "exchanges": [
+   "OTC"
+  ],
+  "state": "WA",
+  "fiscal_year_end": "1231"
+ },
+ "periodic": {
+  "form": "10-Q",
+  "filed": "2026-11-05",
+  "accession": "0001193125-26-450000",
+  "doc": "merc-20260930.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1333274/000119312526450000/merc-20260930.htm",
+  "period": "2026-09-30"
+ },
+ "totals": {
+  "revenue": 1194705000,
+  "revenue_end": "2018-09-30",
+  "op_income": -368907000,
+  "op_income_end": "2026-09-30",
+  "da": 156432000,
+  "da_end": "2026-09-30",
+  "interest": 57918000,
+  "interest_end": "2019-09-30",
+  "cfo": 18649000,
+  "cfo_end": "2026-09-30",
+  "capex": 71910000,
+  "capex_end": "2026-09-30",
+  "net_income": -476316000,
+  "net_income_end": "2026-09-30",
+  "impair_all": 215682000,
+  "impair_all_end": "2025-12-31",
+  "impair_gw": 0,
+  "impair_gw_end": "2025-12-31",
+  "cash": 71007000,
+  "cash_end": "2026-09-30",
+  "debt": 1136454000,
+  "debt_end": "2020-03-31",
+  "debt_nc": 1309770000,
+  "debt_nc_end": "2026-09-30",
+  "debt_c": 0,
+  "debt_c_end": "2015-12-31",
+  "liabilities": 1974055000,
+  "liabilities_end": "2026-09-30",
+  "assets": 1815850000,
+  "assets_end": "2026-09-30",
+  "equity": -158205000,
+  "equity_end": "2026-09-30",
+  "shares": 67018033,
+  "impairments": 215682000,
+  "ebitda": 3207000,
+  "fcf": -53261000
+ },
+ "tranches": [
+  {
+   "tranche": "German Revolving Credit Facility",
+   "member": "merc:GermanJointRevolvingCreditFacilityMember",
+   "amount": 267837000.0,
+   "amount_concept": "ShortTermBorrowings",
+   "maturity": "",
+   "seniority": "Revolver / ABL",
+   "rank": 1
+  },
+  {
+   "tranche": "Canadian joint revolving credit facility",
+   "member": "merc:CanadianJointRevolvingCreditFacilityMember",
+   "amount": 72594000.0,
+   "amount_concept": "ShortTermBorrowings",
+   "maturity": "",
+   "seniority": "Revolver / ABL",
+   "rank": 1
+  },
+  {
+   "tranche": "Rosenthal Credit Facility E U R26 Million",
+   "member": "merc:RosenthalCreditFacilityEUR26MillionMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "capacity": 2600000.0,
+   "available": NaN,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Standby Letters of Credit Facility CAD 13 Million",
+   "member": "merc:StandbyLettersOfCreditFacilityCAD13MillionMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "capacity": 13000000.0,
+   "available": 9900000.0,
+   "seniority": "1st lien / secured",
+   "rank": 2
+  },
+  {
+   "tranche": "Senior Notes",
+   "member": "us-gaap:SeniorNotesMember",
+   "amount": 1269929000.0,
+   "amount_concept": "LongTermDebt",
+   "maturity": "",
+   "fair_value": 370500000.0,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "German Joint R C F E U R 370.1 Million",
+   "member": "merc:GermanJointRCFEUR3701MillionMember",
+   "amount": 267837000.0,
+   "amount_concept": "DebtInstrumentCarryingAmount",
+   "maturity": "",
+   "rate": 6.55,
+   "capacity": 370100000.0,
+   "available": 48655000.0,
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "Canadian Joint R C F C160 Million",
+   "member": "merc:CanadianJointRCFC160MillionMember",
+   "amount": 103000000.0,
+   "amount_concept": "DebtInstrumentCarryingAmount",
+   "maturity": "",
+   "rate": 4.04,
+   "capacity": 160000000.0,
+   "available": 23900000.0,
+   "seniority": "Other debt",
+   "rank": 4
+  },
+  {
+   "tranche": "Repayable Government Contribution",
+   "member": "merc:RepayableGovernmentContributionMember",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "",
+   "rate": 3.0,
+   "capacity": 19000000.0,
+   "available": 10600000.0,
+   "seniority": "Other debt",
+   "rank": 4
+  }
+ ],
+ "bs_date": "2026-09-30",
+ "diag": {
+  "LongTermDebtAndCapitalLeaseObligationsGross | DebtInstrumentAxis": 16,
+  "DebtInstrumentFairValue | FairValueByFairValueHierarchyLevelAxis + LongtermDebtTypeAxis": 12,
+  "LineOfCreditFacilityMaximumBorrowingCapacity | DebtInstrumentAxis": 9,
+  "LineOfCreditFacilityRemainingBorrowingCapacity | DebtInstrumentAxis": 9,
+  "DebtInstrumentFairValue | FairValueByFairValueHierarchyLevelAxis": 6,
+  "InterestExpenseDebt | (no axis)": 4,
+  "DebtCurrent | (no axis)": 4,
+  "LongTermDebtNoncurrent | (no axis)": 4,
+  "DebtInstrumentInterestRateStatedPercentage | DebtInstrumentAxis": 4,
+  "ShortTermBorrowings | DebtInstrumentAxis": 4,
+  "DebtInstrumentCarryingAmount | DebtInstrumentAxis": 4,
+  "DebtInstrumentAmountOfDebtSupportingBankGuarantees | DebtInstrumentAxis": 4,
+  "DebtInstrumentFairValue | LongtermDebtTypeAxis": 4,
+  "InterestExpenseDebt | ConsolidationItemsAxis": 3,
+  "LongTermDebtAndCapitalLeaseObligations | (no axis)": 2,
+  "PercentageOfNewConvertiblePreferredStockSubjectToDilution | FreshStartAdjustmentsTypeOfFreshStartAdjustmentAxis + LongtermDebtTypeAxis + SubsequentEventTypeAxis": 2,
+  "DebtInstrumentFaceAmount | DebtInstrumentAxis + FreshStartAdjustmentsTypeOfFreshStartAdjustmentAxis + LongtermDebtTypeAxis + SubsequentEventTypeAxis": 2,
+  "DebtInstrumentFairValue | (no axis)": 2,
+  "LongTermDebt | LongtermDebtTypeAxis": 2,
+  "DebtInstrumentFaceAmount | (no axis)": 1,
+  "DebtInstrumentUnamortizedDiscount | (no axis)": 1,
+  "PercentageOfExistingEquityInterestsProRataShareOfNewConvertiblePreferredStock | (no axis)": 1,
+  "DebtInstrumentFaceAmount | FreshStartAdjustmentsTypeOfFreshStartAdjustmentAxis + LongtermDebtTypeAxis + SubsequentEventTypeAxis": 1,
+  "DebtInstrumentUnamortizedDiscount | FreshStartAdjustmentsTypeOfFreshStartAdjustmentAxis + LongtermDebtTypeAxis + SubsequentEventTypeAxis": 1,
+  "LongTermDebt | FreshStartAdjustmentsTypeOfFreshStartAdjustmentAxis + LongtermDebtTypeAxis + SubsequentEventTypeAxis": 1,
+  "PercentageOfNewConvertiblePreferredStock | FreshStartAdjustmentsTypeOfFreshStartAdjustmentAxis + LongtermDebtTypeAxis + SubsequentEventTypeAxis": 1,
+  "DebtInstrumentFaceAmount | DebtInstrumentAxis + FreshStartAdjustmentsTypeOfFreshStartAdjustmentAxis + SubsequentEventTypeAxis": 1,
+  "NewConvertiblePreferredStockIssuedAmount | FreshStartAdjustmentsTypeOfFreshStartAdjustmentAxis + SubsequentEventTypeAxis": 1,
+  "LineOfCreditFacilityMaximumCommitmentAmount | CreditFacilityAxis + FreshStartAdjustmentsTypeOfFreshStartAdjustmentAxis + SubsequentEventTypeAxis": 1,
+  "DebtInstrumentIncreaseDecreaseForPeriodNet | DebtInstrumentAxis + FreshStartAdjustmentsTypeOfFreshStartAdjustmentAxis + SubsequentEventTypeAxis": 1,
+  "DebtInstrumentPeriodicPaymentInterest | SubsequentEventTypeAxis": 1
+ },
+ "captable_source": "XBRL tags",
+ "parser": 5
+}

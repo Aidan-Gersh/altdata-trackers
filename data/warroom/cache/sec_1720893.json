@@ -1,0 +1,196 @@
+{
+ "events": [
+  {
+   "date": "2026-12-18",
+   "what": "Bankruptcy filed (8-K item 1.03)",
+   "weight": 5,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1720893/000110465926139112/tm2632303d1_8k.htm"
+  },
+  {
+   "date": "2026-12-18",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1720893/000110465926139112/tm2632303d1_8k.htm"
+  },
+  {
+   "date": "2026-12-10",
+   "what": "Stock delisted from the exchange (Form 25)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1720893/000135445726001170/xslF25X02/primary_doc.xml"
+  },
+  {
+   "date": "2026-11-17",
+   "what": "Late quarterly report (NT 10-Q)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1720893/000110465926129119/tm2630073d1_nt10q.htm"
+  },
+  {
+   "date": "2026-10-30",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1720893/000110465926120737/tm2624733d2_8k.htm"
+  },
+  {
+   "date": "2026-09-01",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1720893/000110465926104106/tm2624539d1_8k.htm"
+  },
+  {
+   "date": "2026-08-28",
+   "what": "Bankruptcy filed (8-K item 1.03)",
+   "weight": 5,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1720893/000110465926102570/tm2624233d1_8k.htm"
+  },
+  {
+   "date": "2026-08-28",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1720893/000110465926102570/tm2624233d1_8k.htm"
+  },
+  {
+   "date": "2026-08-25",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1720893/000110465926100532/tm2623945d1_8k.htm"
+  },
+  {
+   "date": "2026-08-24",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1720893/000110465926099900/tm2623861d1_8k.htm"
+  },
+  {
+   "date": "2026-08-11",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1720893/000110465926093710/tm2622818d1_8k.htm"
+  },
+  {
+   "date": "2026-08-03",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1720893/000110465926089436/tm2622012d1_8k.htm"
+  },
+  {
+   "date": "2026-07-06",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1720893/000110465926080501/tm2619779d1_8k.htm"
+  },
+  {
+   "date": "2026-02-06",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1720893/000110465926011595/tm265449d1_8k.htm"
+  },
+  {
+   "date": "2025-03-21",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1720893/000110465925026708/tm259958d1_8k.htm"
+  },
+  {
+   "date": "2025-01-16",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1720893/000110465925003950/tm253320d1_8k.htm"
+  },
+  {
+   "date": "2025-01-08",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1720893/000110465925001869/tm252221d1_8k.htm"
+  }
+ ],
+ "profile": {
+  "name": "BX Liquidation, Inc.",
+  "sic": "Pharmaceutical Preparations",
+  "tickers": [
+   "BTAIQ"
+  ],
+  "exchanges": [
+   "OTC"
+  ],
+  "state": "DE",
+  "fiscal_year_end": "1231"
+ },
+ "periodic": {
+  "form": "10-Q",
+  "filed": "2026-08-13",
+  "accession": "0001104659-26-095965",
+  "doc": "btai-20260630x10q.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1720893/000110465926095965/btai-20260630x10q.htm",
+  "period": "2026-06-30"
+ },
+ "totals": {
+  "revenue": 704000,
+  "revenue_end": "2026-06-30",
+  "op_income": -44802000,
+  "op_income_end": "2026-06-30",
+  "da": 309000,
+  "da_end": "2022-03-31",
+  "interest": 13554000,
+  "interest_end": "2024-03-31",
+  "cfo": -50904000,
+  "cfo_end": "2026-06-30",
+  "capex": 0,
+  "capex_end": "2026-06-30",
+  "net_income": -65423000,
+  "net_income_end": "2026-06-30",
+  "cash": 12841000,
+  "cash_end": "2026-06-30",
+  "debt": 104451000,
+  "debt_end": "2026-06-30",
+  "debt_nc": 0,
+  "debt_nc_end": "2026-06-30",
+  "debt_c": 104451000,
+  "debt_c_end": "2026-06-30",
+  "liabilities": 144259000,
+  "liabilities_end": "2026-06-30",
+  "assets": 28799000,
+  "assets_end": "2026-06-30",
+  "equity": -115460000,
+  "equity_end": "2026-06-30",
+  "shares": 31305499,
+  "impairments": 0,
+  "ebitda": -44493000,
+  "fcf": -50904000
+ },
+ "tranches": [],
+ "bs_date": "",
+ "diag": {
+  "DebtInstrumentFinancialCovenantMinimumLiquidityRequirement | DebtInstrumentAxis + SubsequentEventTypeAxis": 4,
+  "DebtInstrumentFinancialCovenantMinimumLiquidityRequirement | DebtInstrumentAxis": 3,
+  "LongTermDebtCurrent | (no axis)": 2,
+  "LongTermDebtNoncurrent | (no axis)": 2,
+  "RepaymentsOfLongTermDebt | (no axis)": 2,
+  "DebtInstrumentFairValue | DebtInstrumentAxis": 2,
+  "DebtInstrumentInterestRateStatedPercentage | DebtInstrumentAxis": 1,
+  "DebtInstrumentInterestRateEffectivePercentage | DebtInstrumentAxis": 1,
+  "LineOfCreditFacilityExitFeePercentage | DebtInstrumentAxis": 1,
+  "DebtInstrumentFinancialCovenantChangeInMinimumLiquidityRequirement | DebtInstrumentAxis": 1,
+  "RepaymentsOfLongTermDebt | DebtInstrumentAxis": 1,
+  "DebtInstrumentFeePercent | DebtInstrumentAxis + SubsequentEventTypeAxis": 1,
+  "DebtInstrumentDeferredPrincipalAndInterestPaymentDue | DebtInstrumentAxis + SubsequentEventTypeAxis": 1
+ },
+ "captable_source": "XBRL tags",
+ "parser": 5
+}

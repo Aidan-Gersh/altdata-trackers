@@ -1,0 +1,132 @@
+{
+ "events": [
+  {
+   "date": "2026-12-15",
+   "what": "Bankruptcy filed (8-K item 1.03)",
+   "weight": 5,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1347242/000175392626002420/g086079_8k.htm"
+  },
+  {
+   "date": "2026-12-15",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1347242/000175392626002420/g086079_8k.htm"
+  },
+  {
+   "date": "2026-07-15",
+   "what": "Bankruptcy filed (8-K item 1.03)",
+   "weight": 5,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1347242/000175392626001173/g085807_8k.htm"
+  },
+  {
+   "date": "2026-03-31",
+   "what": "Bankruptcy filed (8-K item 1.03)",
+   "weight": 5,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1347242/000175392626000577/g085465_8k.htm"
+  },
+  {
+   "date": "2026-02-04",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1347242/000175392626000265/g085113_8k.htm"
+  },
+  {
+   "date": "2025-10-21",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1347242/000175392625001636/g084980_8k.htm"
+  },
+  {
+   "date": "2025-10-09",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1347242/000175392625001602/g084974_8k.htm"
+  },
+  {
+   "date": "2025-10-06",
+   "what": "Stock delisted from the exchange (Form 25)",
+   "weight": 3,
+   "source": "SEC",
+   "link": "https://www.sec.gov/Archives/edgar/data/1347242/000135445725000985/xslF25X02/primary_doc.xml"
+  },
+  {
+   "date": "2025-06-20",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1347242/000175392625000984/g084852_8k.htm"
+  },
+  {
+   "date": "2025-05-16",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1347242/000175392625000856/g084822_8k.htm"
+  },
+  {
+   "date": "2025-01-13",
+   "what": "Exchange delisting notice (8-K item 3.01)",
+   "weight": 3,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1347242/000175392625000078/g084656_8k.htm"
+  }
+ ],
+ "profile": {
+  "name": "LIPELLA PHARMACEUTICALS INC.",
+  "sic": "Pharmaceutical Preparations",
+  "tickers": [],
+  "exchanges": [],
+  "state": "DE",
+  "fiscal_year_end": "1231"
+ },
+ "periodic": {
+  "form": "10-Q",
+  "filed": "2025-11-14",
+  "accession": "0001753926-25-001805",
+  "doc": "g084988_10q.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1347242/000175392625001805/g084988_10q.htm",
+  "period": "2025-09-30"
+ },
+ "totals": {
+  "revenue": 389783,
+  "revenue_end": "2025-09-30",
+  "op_income": -4895399,
+  "op_income_end": "2025-09-30",
+  "da": 2886,
+  "da_end": "2025-09-30",
+  "interest": 10848,
+  "interest_end": "2023-12-31",
+  "cfo": -4775734,
+  "cfo_end": "2025-09-30",
+  "capex": 14434,
+  "capex_end": "2023-12-31",
+  "net_income": -4825705,
+  "net_income_end": "2025-09-30",
+  "cash": 1855771,
+  "cash_end": "2025-09-30",
+  "liabilities": 862215,
+  "liabilities_end": "2025-09-30",
+  "assets": 2349810,
+  "assets_end": "2025-09-30",
+  "equity": 1487595,
+  "equity_end": "2025-09-30",
+  "shares": 4620837,
+  "impairments": 0,
+  "ebitda": -4892513,
+  "fcf": -4790168
+ },
+ "tranches": [],
+ "bs_date": "",
+ "diag": {
+  "SharesOfCommonStockIssuableUponConversionOfWarrantsForSeriesConvertibleBPreferredStock | (no axis)": 1
+ },
+ "captable_source": "XBRL tags",
+ "parser": 5
+}

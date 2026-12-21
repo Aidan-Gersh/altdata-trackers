@@ -1,4 +1,4 @@
-# Major Broadband Provider: restructuring case file (2026-12-18)
+# Major Broadband Provider: restructuring case file (2026-12-21)
 
 Stage: **In Chapter 11** · Size: **$50.0bn**
 
@@ -33,7 +33,7 @@ Private company (no SEC filings): the capital structure is in the first-day decl
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from headlines on 2026-12-18. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from headlines on 2026-12-21. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 

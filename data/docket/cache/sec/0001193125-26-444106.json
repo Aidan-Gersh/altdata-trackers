@@ -1,0 +1,157 @@
+{
+ "date": "2026-11-03",
+ "items": [
+  "1.01",
+  "7.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1333274/000119312526444106/d159472d8k.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1333274/000119312526444106/d159472dex991.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "No other subsidiary is directly impacted by the implementation of the plan of reorganization.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "(Nasdaq: MERC) (\u201cMercer\u201d or the \u201cCompany\u201d) today announced that it has entered into restructuring support agreements (the \u201cRSAs\u201d) with holders of more than 87% of the aggregate outstanding principal amount of its 12.875% Senior Notes due 2028 and 5.125% Senior Notes due 2029 (together, the \u201cSenior Notes\u201d), including the members of an ad hoc group of noteholders (the \u201cAd Hoc Group\u201d), and with holders of a majority of the outstanding shares of its common stock.",
+     "tags": [
+      "support",
+      "group"
+     ]
+    },
+    {
+     "s": "The RSAs set out the terms of a comprehensive recapitalization of the Company (the \u201cRecapitalization\u201d) that is expected to significantly reduce Mercer\u2019s debt, extend its maturity runway and provide substantial new liquidity.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Juan Carlos Bueno, President and Chief Executive Officer, stated: \u201cThis transaction is a decisive step forward for Mercer and is the result of constructive and arm\u2019s-length negotiations between Mercer and key stakeholder groups.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "With the support of the majority of our noteholders and shareholders, we are putting in place a much stronger balance sheet and the liquidity to navigate current pulp and lumber market and geopolitical conditions.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Upon emergence, we will be better positioned to invest in, and grow, our business.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "We look forward to completing this process efficiently and emerging as a stronger company.\u201d The Recapitalization The RSAs provide for the following principal terms, among others: \u2022 New money rights offering : Holders of Senior Notes will have the right to purchase their pro rata share of $420.0 million aggregate principal amount of new senior secured notes (the \u201cNew Money Senior Secured Notes\u201d), inclusive of $20.0 million of original issue discount, for aggregate cash proceeds of $400.0 million, subject to the terms of the RSAs (the \u201cRights Offering\u201d).",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "For the first two years after issuance, the Company may elect to pay interest substantially in kind, preserving cash for the business. \u2022 Existing shareholders : Holders of existing common stock will receive their pro rata share of 8.5% of the new common stock and 3.5% of the new convertible preferred stock, in each case subject to dilution only by the management incentive plan and conversion of the new convertible preferred stock.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Existing common stock will be cancelled when the plan of reorganization becomes effective. \u2022 New convertible preferred stock : The reorganized Company will issue $325.0 million of new convertible preferred stock, with dividends payable in kind and convertible into new common stock, on the terms set out in the RSAs. \u2022 Trade and other unsecured creditors: Trade claims and other general unsecured claims are unimpaired and are to be paid in full on the effective date of the plan of reorganization or in the ordinary course of business.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Implementation of the Recapitalization To implement the transactions, Mercer and Mercer International (Texas) LLC, a non-operating U.S. subsidiary, expect to commence voluntary Chapter 11 prepackaged cases under the United States Bankruptcy Code (the \u201cChapter 11 Cases\u201d) and file a plan of reorganization (the \u201cPlan\u201d) in the United States Bankruptcy Court for the Southern District of Texas, Houston Division (the \u201cCourt\u201d).",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "Mercer\u2019s common stock continues to trade on Nasdaq under the symbol \u201cMERC.\u201d Nasdaq has discretionary authority under its listing rules to delist the securities of a company that commences Chapter 11 cases, and Mercer expects that it will receive notice from Nasdaq that it has determined to delist the common stock.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "On or after the effective date of the Plan, the Company intends to apply to list the new common stock on Nasdaq or another national securities exchange, subject to meeting the applicable initial listing requirements, and expects to continue to file periodic reports with the Securities and Exchange Commission.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Shareholders will not need to take any action to receive their new securities, other than voting on the Plan if they wish to do so. 2028 Senior Notes Supplemental Indenture As previously announced, Mercer elected not to make the interest payment due October 1, 2026 on its 12.875% Senior Notes due 2028 and to utilize the applicable grace period.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "On October 30, 2026, Mercer entered into a supplemental indenture extending that grace period from 30 calendar days to 90 calendar days.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Ducera Partners LLC is serving as financial advisor and Paul, Weiss, Rifkind, Wharton & Garrison LLP is serving as legal counsel to the Ad Hoc Group.",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "Stretto, Inc. is serving as claims and solicitation agent under the Recapitalization.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Any such solicitation will be made only pursuant to and in accordance with the disclosure statement and related solicitation materials, and only to the extent permitted by applicable law.",
+     "tags": [
+      "vote",
+      "plan"
+     ]
+    },
+    {
+     "s": "The New Money Senior Secured Notes, put option notes, takeback senior secured notes and any new common stock or new convertible preferred stock to be issued in connection with the Rights Offering have not been and will not be registered under the Securities Act of 1933, as amended (the \u201cSecurities Act\u201d), and may not be offered or sold in the United States absent registration or an applicable exemption from registration.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "Private Securities Litigation Reform Act of 1995 and applicable Canadian securities laws, including statements regarding the Recapitalization and the Plan and its anticipated terms and the Company\u2019s operations, liquidity and business plan.",
+     "tags": [
+      "fight",
+      "distress"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "EX-99.2",
+   "desc": "EX-99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1333274/000119312526444106/d159472dex992.htm",
+   "cleansing": true,
+   "sentences": [
+    {
+     "s": "This Presentation is provided as of the date hereof, and Mercer undertakes no obligation to update or revise the financial 168 information set forth in this Presentation as a result of new information, future events or otherwise, except as otherwise required by law.",
+     "tags": [
+      "cause"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "date": "2025-12-18",
+ "items": [
+  "7.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1333274/000119312525325130/d72517d8k.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1333274/000119312525325130/d72517dex991.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "The pilot project is designed to evaluate Svante\u2019s solid sorbent carbon capture technology on biogenic CO\u2082 emissions from the mill\u2019s recovery boiler flue gas.",
+     "tags": [
+      "plan"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "date": "2026-11-12",
+ "items": [
+  "1.01",
+  "2.03",
+  "5.02",
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "FORM 8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/883902/000110465926125927/tm2629440d3_8k.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EXHIBIT 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/883902/000110465926125927/tm2629440d3_ex99-1.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "The Agreement has the support of an ad hoc group of creditors (the \u201cAd Hoc Group\u201d) who hold in the aggregate approximately 54% of the Company\u2019s outstanding non-asset-based debt as well as CD&R, the Company's existing equity sponsor, which is expected to retain a significant equity ownership interest.",
+     "tags": [
+      "group",
+      "plan"
+     ]
+    },
+    {
+     "s": "Separately, the Company has also secured a new $500 million term loan financing led by global investment firm Monarch Alternative Capital LP that will strengthen the Company's near-term liquidity and financial flexibility.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Paul, Weiss, Rifkind, Wharton & Garrison LLP is serving as legal counsel and Moelis & Company LLC is serving as investment banker to the Ad Hoc Group.",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "Any offer, exchange offer or consent solicitation, if made, will be made only pursuant to the applicable offering, exchange offer or consent solicitation documents and in accordance with applicable law.",
+     "tags": [
+      "vote"
+     ]
+    }
+   ]
+  }
+ ]
+}

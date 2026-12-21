@@ -1,4 +1,4 @@
-# Pyxus International: restructuring case file (2026-12-18)
+# Pyxus International: restructuring case file (2026-12-21)
 
 Stage: **RSA signed (deal agreed before court)** · Size: **$1.9bn** · Ticker: **PYYX**
 
@@ -8,7 +8,7 @@ _Built automatically from free sources: SEC 8-K, bond prices, SEC XBRL. Check nu
 
 ### The 30-second version
 
-**Pyxus International** (PYYX), a wholesale-farm product raw materials company, signed a restructuring support agreement (the main creditors pre-agreed a deal). It came in with about **$1.2bn** of debt, **$180m** of LTM EBITDA (**6.7x** leverage), **$97m** of cash. In its own words: "Pyxus International, Inc. (OTCID: PYYX) (the "Company"), a global value-added agricultural company, announced today the expiration and final results of the previously announced private offer by it and its wholly-owned subsidiary, Pyxus Holdings, Inc. (the "Issuer"), to exchange (the "Exchange Off..."
+**Pyxus International** (PYYX), a wholesale-farm product raw materials company, signed a restructuring support agreement (the main creditors pre-agreed a deal). It came in with about **$1.2bn** of debt, **$180m** of LTM EBITDA (**6.7x** leverage), **$97m** of cash. In its own words: "Pyxus International, Inc. (OTCID: PYYX) (the "Company"), a global value-added agricultural company, announced today that the Company and certain of its subsidiaries, including Pyxus Holdings, Inc. ("Pyxus Holdings"), successfully completed the previously announced transactions (the "Transactions")"
 
 ### Numbers to know cold
 
@@ -17,6 +17,11 @@ LTM revenue $2.4bn; LTM EBITDA $180m; total debt $1.2bn; leverage 6.7x; interest
 ### Where the value breaks
 
 All bonds trade between **87** and **87**: the market reads them as covered.
+
+### Who's at the table
+
+- Company side: Moelis (financial); Simpson Thacher (legal)
+- Other side: Paul Hastings (legal, to certain of the exchanging holders)
 
 ### Questions an interviewer could ask you
 
@@ -74,7 +79,7 @@ _Period ends: income items 2026-09-30, balance sheet 2026-09-30._
 
 ## Stock
 
-Last **$2.20** (2026-12-17), 52-week range $2.20 to $3.88, 1-month change -9%, market cap ~$54m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$1.98** (2026-12-18), 52-week range $1.98 to $3.88, 1-month change -19%, market cap ~$49m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 ## Bonds (FINRA TRACE, latest weekly prices)
 
@@ -87,7 +92,7 @@ Price = cents on the dollar. Rule of thumb: 90+ = expected to be paid; 70-90 = s
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from SEC 8-Ks, headlines on 2026-12-18. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from SEC 8-Ks, headlines on 2026-12-21. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
@@ -117,14 +122,26 @@ Before creditors who signed NDAs can trade again, the company must publish what 
 
 <!-- docket:end -->
 
+<!-- claims:start -->
+## Claims trading: who is buying
+
+No claim transfer notices (Rule 3001(e)) found for this case yet.
+
+> Likely why: (1) a prepack that pays trade creditors in full (nothing worth selling); (2) the case is too new (claims trade after schedules or the bar date); (3) CourtListener has not copied the notices yet.
+> So what: no read-through. Check the plan's treatment of general unsecured claims: 'unimpaired' explains the silence.
+
+<!-- claims:end -->
+
 ## Timeline: the road to here (newest first)
 
 Read it bottom-up: the early warnings (going concern, late filings, executive exits, auditor changes, forbearance, grace periods) usually come 3-12 months before the filing. That lead time is the forensic edge.
 
 | Date | What happened | Source |
 |---|---|---|
+| 2026-12-17 | [8-K: restructuring support agreement](https://www.sec.gov/Archives/edgar/data/939930/000119312526500402/d166316d8k.htm) | SEC 8-K |
 | 2026-12-17 | [Material contract terminated (8-K item 1.02)](https://www.sec.gov/Archives/edgar/data/939930/000119312526500402/d166316d8k.htm) | SEC 8-K |
 | 2026-12-17 | [Material agreement signed (8-K item 1.01)](https://www.sec.gov/Archives/edgar/data/939930/000119312526500402/d166316d8k.htm) | SEC 8-K |
+| 2026-12-15 | [8-K: restructuring support agreement](https://www.sec.gov/Archives/edgar/data/939930/000093993026000067/exhibit991pressreleaseford.htm) | SEC 8-K |
 | 2026-12-15 | [Deregistered with the SEC (Form 15)](https://www.sec.gov/Archives/edgar/data/939930/000093993026000069/form15-december152026.htm) | SEC |
 | 2026-12-11 | [8-K: restructuring support agreement, debt exchange](https://www.sec.gov/Archives/edgar/data/939930/000093993026000063/exhibit991pressreleaseford.htm) | SEC 8-K |
 | 2026-12-03 | [8-K: restructuring support agreement, debt exchange](https://www.sec.gov/Archives/edgar/data/939930/000093993026000058/exhibit991pressreleaseford.htm) | SEC 8-K |
@@ -136,9 +153,17 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 | 2025-03-20 | [Executive or director change (8-K item 5.02)](https://www.sec.gov/Archives/edgar/data/939930/000093993025000016/pyx-20250319.htm) | SEC 8-K |
 | 2025-02-14 | [Executive or director change (8-K item 5.02)](https://www.sec.gov/Archives/edgar/data/939930/000093993025000013/pyx-20250212.htm) | SEC 8-K |
 
+## Advisors (from the press releases)
+
+| Firm | Role | Client | Date |
+|---|---|---|---|
+| Moelis | financial | the Company | 2026-12-15 |
+| Simpson Thacher | legal | the Company | 2026-12-15 |
+| Paul Hastings | legal | certain of the exchanging holders | 2026-12-15 |
+
 ## What to watch next (typical timing, not a schedule)
 
 - Launch of solicitation / Chapter 11 filing to implement the RSA
 - RSA milestones: DIP order, DS approval, confirmation (check the RSA's dates)
 
-Source press release: https://www.sec.gov/Archives/edgar/data/939930/000093993026000063/exhibit991pressreleaseford.htm
+Source press release: https://www.sec.gov/Archives/edgar/data/939930/000093993026000067/exhibit991pressreleaseford.htm

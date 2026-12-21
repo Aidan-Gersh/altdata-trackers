@@ -1,8 +1,8 @@
-# Docket reader: who is fighting whom (2026-12-18)
+# Docket reader: who is fighting whom (2026-12-21)
 
 The court fights in each live war room case: objections, creditor groups, DIP terms and plan votes, read from free court records (CourtListener), SEC 8-Ks, your newsletters and headlines. Full detail sits in each case file and in Pitch HQ.
 
-## Optimum Communications (In Chapter 11)
+## Optimum Communications (Plan confirmed)
 
 - **Company side:** the debtors, backed by Consenting Creditors, Ad Hoc Group, Steering Committee, Consenting Lenders (RSA support: 65% of Optimum’s issued and outstanding common shares).
 - **Pushing back (from SEC EX-99.2):** "Prepetition Litigation In November 2025, Optimum and CSC Holdings filed a complaint (the “ Antitrust Complaint ”) against certain members of the Ad Hoc Group (collectively, the “ Antitrust Defendants ”), in the United S…"
@@ -27,6 +27,18 @@ The court fights in each live war room case: objections, creditor groups, DIP te
 - **Pushing back:** no formal objections found in the free records yet. In a pre-pack with a big RSA that is normal; the fight, if any, is with the classes left out of the deal.
 - 0 objection(s) / lawsuit(s) on file · [docket brief](major-broadband.md) · [case file](../warroom/cases/major-broadband.md)
 
+## Pyxus International (RSA signed (deal agreed before court))
+
+- **Company side:** the company.
+- **Pushing back:** no court case yet. Out of court, watch for a creditor cooperation agreement, lenders left out of an exchange (uptier / drop-down) and lawsuits from them.
+- 0 objection(s) / lawsuit(s) on file · [docket brief](pyxus.md) · [case file](../warroom/cases/pyxus.md)
+
+## Mercer International (Plan confirmed)
+
+- **Company side:** the debtors, backed by Ad Hoc Group (RSA support: 88% of its 12).
+- **Pushing back (from SEC EX-99.1):** "These negotiations included frequent meetings and calls and the exchange of drafts and counterproposals regarding, among other things, the treatment of Claims and Interests, the terms of new financing, including financi…"
+- 0 objection(s) / lawsuit(s) on file · [docket brief](mercer.md) · [case file](../warroom/cases/mercer.md)
+
 ## Caesarstone (In Chapter 11)
 
 - **Company side:** the debtors.
@@ -34,29 +46,11 @@ The court fights in each live war room case: objections, creditor groups, DIP te
 - **Money:** $35m DIP.
 - 0 objection(s) / lawsuit(s) on file · [docket brief](caesarstone.md) · [case file](../warroom/cases/caesarstone.md)
 
-## Pyxus International (RSA signed (deal agreed before court))
+## Cornerstone Building Brands (Plan confirmed)
 
-- **Company side:** the company.
-- **Pushing back:** no court case yet. Out of court, watch for a creditor cooperation agreement, lenders left out of an exchange (uptier / drop-down) and lawsuits from them.
-- 0 objection(s) / lawsuit(s) on file · [docket brief](pyxus.md) · [case file](../warroom/cases/pyxus.md)
-
-## Community Health Systems (Out-of-court LME / exchange)
-
-- **Company side:** the company (RSA support: 52% of Old Notes).
-- **Pushing back:** no court case yet. Out of court, watch for a creditor cooperation agreement, lenders left out of an exchange (uptier / drop-down) and lawsuits from them.
-- 0 objection(s) / lawsuit(s) on file · [docket brief](community-health.md) · [case file](../warroom/cases/community-health.md)
-
-## CRH Public Ltd (Out-of-court LME / exchange)
-
-- **Company side:** the company.
-- **Pushing back:** no court case yet. Out of court, watch for a creditor cooperation agreement, lenders left out of an exchange (uptier / drop-down) and lawsuits from them.
-- 0 objection(s) / lawsuit(s) on file · [docket brief](crh-public.md) · [case file](../warroom/cases/crh-public.md)
-
-## Vivid Seats (RSA signed (deal agreed before court))
-
-- **Company side:** the company.
-- **Pushing back (from cwibc.co.id):** "Baltimore Sues Vivid Seats Over Hidden Ticket Fees"
-- 0 objection(s) / lawsuit(s) on file · [docket brief](vivid-seats.md) · [case file](../warroom/cases/vivid-seats.md)
+- **Company side:** the debtors, backed by Ad Hoc Group, Sponsor / owners.
+- **Pushing back (from 9fin):** "Cornerstone Building Brands nears $500m of drop down financing"
+- 0 objection(s) / lawsuit(s) on file · [docket brief](cornerstone-building.md) · [case file](../warroom/cases/cornerstone-building.md)
 
 ## Getty Images Holdings (In Chapter 11)
 
@@ -73,6 +67,14 @@ The court fights in each live war room case: objections, creditor groups, DIP te
 - **Docket:** [LiveWire Group, Inc. (26-90222, txnb)](https://www.courtlistener.com/docket/75489294/livewire-group-inc/), free on CourtListener.
 - 0 objection(s) / lawsuit(s) on file · [docket brief](livewire.md) · [case file](../warroom/cases/livewire.md)
 
+## Karyopharm Therapeutics (In Chapter 11)
+
+- **Company side:** the debtors, backed by DIP lenders, Ad Hoc Group (RSA support: 100% of Claims in the Voting Classes; 100% of 1L Term Loan Claims).
+- **Pushing back:** no formal objections found in the free records yet. In a pre-pack with a big RSA that is normal; the fight, if any, is with the classes left out of the deal.
+- **Money:** $55m DIP, with a roll-up.
+- **Docket:** [Karyopharm Therapeutics Inc. (26-90827, txsb)](https://www.courtlistener.com/docket/75055943/karyopharm-therapeutics-inc/), free on CourtListener.
+- 0 objection(s) / lawsuit(s) on file · [docket brief](karyopharm-therapeutics.md) · [case file](../warroom/cases/karyopharm-therapeutics.md)
+
 ## Childrens Place (In Chapter 11)
 
 - **Company side:** the debtors.
@@ -81,4 +83,4 @@ The court fights in each live war room case: objections, creditor groups, DIP te
 - 0 objection(s) / lawsuit(s) on file · [docket brief](childrens-place.md) · [case file](../warroom/cases/childrens-place.md)
 
 ---
-_Health: 12 cases · 1 CourtListener calls · CourtListener: not reachable (HTTP 401); add a free API token as repo secret COURTLISTENER_TOKEN · 0 new court PDFs read · 0 new 8-Ks read._
+_Health: 12 cases · 1 CourtListener calls · CourtListener: not reachable (HTTP 401); add a free API token as repo secret COURTLISTENER_TOKEN · 0 new court PDFs read · 16 new 8-Ks read._

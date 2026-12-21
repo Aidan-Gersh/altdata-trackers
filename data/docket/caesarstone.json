@@ -1,7 +1,7 @@
 {
  "slug": "caesarstone",
  "name": "Caesarstone",
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "docket": null,
  "one_look": [
   "**Company side:** the debtors.",
@@ -16,7 +16,7 @@
   "rss": 1,
   "sec": 0,
   "letters": 0,
-  "news": 9
+  "news": 14
  },
  "why": {},
  "parties": [],
@@ -85,37 +85,47 @@
    ]
   },
   {
+   "quote": "Caesarstone Ltd. (CSTE) Files for Chapter 11, Expects Shareholders Little or No Recovery",
+   "date": "2026-12-16",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPXy1ab3FHR042eGVkdDRRZkJhbHRFeEFDVmZZMDdOMk1zeUxLRDBQSjdpbXVwVmxWSzFSb3U0ekxseEpLRGNPUlM0WTVRQl82WTdjTjBiSkxtaEpXS09UTkU5ckNGOEdfVTVFWE1ubzhBZW1UbTFmNm53N1RXOHZHcHNLaXZDdk5SX2dQaWRoa3ByLUZJd0lxME5xcEZtRV9UVVdpNFZDS0t5S2p0Y0swb3N6SUhzbmdKZWh5S0M3b1E3ZnFBRGtKV3lmTUI3ZHBnZTdhNnZWUE1sWHdtLW5r?oc=5",
+   "tags": [
+    "distress",
+    "plan"
+   ]
+  },
+  {
+   "quote": "Caesarstone Files for Chapter 11, Eyes Sale, What Outdoor Kitchen Dealers & Builders Need to Know",
+   "date": "2026-12-19",
+   "source": "CookOut News",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRlU0NWlTdHNPRzJ0UFRTUmVuTUNiSjZoeWZzdDlEQ3dLSExfbnBTNDlHelRXUUZVSWtDTDBoR183UTdibkoyMEJ1RkVYWkJaYUVycEJ4QlI1OUpxSDc1cFk1MDNwNHpfRWdfNEpaRERoTTc1SWRtZTlZQ21BWGxMdE9GVlB3RGp6RHhNcmZ1TDFMRndJXzMwV1hEN1NMMHNDam92dmdLRUt0T2xaSGRHdlQzU29wR1VKMVZKUWZQWQ?oc=5",
+   "tags": [
+    "distress"
+   ]
+  },
+  {
+   "quote": "Caesarstone Enters Chapter 11, Pursues Sale Amid Silica Claims",
+   "date": "2026-12-19",
+   "source": "findarticles.com",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xc1A3RjN3NTVuNThvSmZ6Q1ZwM1JhZUlNZ1pNSGFHQkVBQ1FkUVo0SGdhMjBkTUFzMGRvY2w1WktNaE0tcXhFSy1na21xeDFWR0RrbkJMUFhtMGNEZ1RLM3EybEduQ19WSVlsbi03Vmdac2g4SWY1VjJTOA?oc=5",
+   "tags": [
+    "distress"
+   ]
+  },
+  {
+   "quote": "Caesarstone files for bankruptcy",
+   "date": "2026-12-18",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLUtVMzQ5eTM1R0ZvWGoxNEJCS3o4VUNHdThGWkdOTVpweXdIVlRUMjZwMGgyZ0F1ZlVaRjVRNllnRy1vOG1ISWEzX0xONUYyZDRPTUs5eTNjR2ZDekdOQXo5ZzV6Zzc3V3NsQmdVT243ZU9TWkxfNnhSMkltcmlhS2pLZWpoTU9JNHFaVDgtLVh4NUVGWGs0dQ?oc=5",
+   "tags": [
+    "distress"
+   ]
+  },
+  {
    "quote": "Case Summary: Caesarstone Chapter 11",
    "date": "2026-12-17",
    "source": "Bondoro",
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5veHpqZFA5a3puamI3bTZ6MUx0V09DNkVVSW5DV2FRSUJxNFZlY3FTOXJDYXpJMUtvVTFsaFN2YVJ1X1kzaHhZ?oc=5",
-   "tags": [
-    "distress"
-   ]
-  },
-  {
-   "quote": "Caesarstone files for Chapter 11 protection in US",
-   "date": "2026-12-16",
-   "source": "Globes - Israel Business News",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUk56VDFfTWdiZElsRWtWZmZfQm5UNDZCN01xeUktbEVCQmZISERxaWtXajU2Z3lyaXJiTVBWcW9aa0czekxkREV6N1R1YzNkVXQ0UkdiNmdkQnlYVkREYkJocENmRl9NWTgzSnVGWWoyUnVJZEpuTURKY0NyOTJYVTAwVktQekZBMzl4bkRnWUtodkdITzQzRjhnRQ?oc=5",
-   "tags": [
-    "distress"
-   ]
-  },
-  {
-   "quote": "Caesarstone Files Voluntary Chapter 11 in the U.S. in Support of Ongoing Operations and to Facilitate Sale Process",
-   "date": "2026-12-16",
-   "source": "Quantisnow",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcEpqZTR2YTF1TlE3aHhIdXB3cnptakNKbnkxbEVVcFQtYUNlVzFHWC0tSkI4eWJ5Nkw1d1ZmdklWOGRMLTNxWnVUS2lqbllFY2NyVmt5X2NnSFZWR1F6OVVXaTlXZ3pfV1hJT2YxR211LUNBdEpxNVRVeGR5Z0M4a2kxdVo5all5YU50djg4Wi1wUVhCdExaT0JsNmVkd3FRbml6WQ?oc=5",
-   "tags": [
-    "distress"
-   ]
-  },
-  {
-   "quote": "Caesarstone stock faces reported Chapter 11 filing",
-   "date": "2026-12-16",
-   "source": "AD HOC NEWS",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT1RWeUVTcVNSc3l6cmdyUWo1SWhVOUdNWXRST2FOdTllVDVFWDFRSm5STUVxMlZtY1VCSDVFbHRTOVJvQXEyS3piUGJINW1xYWRvdHZDSEhXYkp1cmtyRklJUVEyczdmRU5lNHMzbU91VGdOdDRQSmtBeGw2bUI1eER0eXY3TXN4LUIyV19VWV9pem4xYVN6OVlMY1pmOG1DLXd5RGNRUWlZMHE5ZUE?oc=5",
    "tags": [
     "distress"
    ]

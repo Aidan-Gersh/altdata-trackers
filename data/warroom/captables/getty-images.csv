@@ -3,7 +3,7 @@ tranche,amount,seniority,rank,maturity,price,cum_debt,turns,amount_concept,capac
 Revolving Credit Facility,150000000.0,Revolver / ABL,1,,,683000000.0,,debt table (HTML),,,
 Line of Credit / Revolving Credit Facility,,Revolver / ABL,1,,,683000000.0,,,150000000.0,,
 10.500 % Senior Secured Notes,628400000.0,1st lien / secured,2,,,1311400000.0,,debt table (HTML),,10.5,
-11.250 % Senior Secured Notes,539944000.0,1st lien / secured,2,,91.5,1851344000.0,,debt table (HTML),,11.25,3.0
+11.250 % Senior Secured Notes,539944000.0,1st lien / secured,2,,91.98,1851344000.0,,debt table (HTML),,11.25,3.0
 2025 EUR Term Loans 1,461629000.0,1st lien / secured,2,,,2312973000.0,,debt table (HTML),,,
 2025 USD Term Loans,40056000.0,1st lien / secured,2,,,2353029000.0,,debt table (HTML),,,
 2025 Senior Unsecured Notes,264686000.0,Senior unsecured,4,,,2617715000.0,,debt table (HTML),,,

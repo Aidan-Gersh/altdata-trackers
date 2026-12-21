@@ -1,0 +1,129 @@
+{
+ "date": "2026-12-21",
+ "items": [
+  "1.01",
+  "2.03",
+  "5.02",
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "FORM 8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/883902/000110465926139282/tm2632134d1_8k.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EXHIBIT 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/883902/000110465926139282/tm2632134d1_ex99-1.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "The RSA formalizes the agreement in principle announced by the Company on November 12, 2026, and represents an important milestone in Cornerstone Building Brands\u2019 ongoing efforts to enhance liquidity, reduce debt, and strengthen its capital structure.",
+     "tags": [
+      "support",
+      "distress"
+     ]
+    },
+    {
+     "s": "Under the terms of the RSA, the transactions are expected to reduce funded net debt by approximately $4.5 billion, reduce annual run-rate cash interest expense by over $300 million, and extend the Company\u2019s major debt maturities to 2033.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "The RSA provides for a $264.5 million new common equity investment by CD&R, who remains committed to supporting the Company and believes in the long-term value creation opportunity.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "I am grateful to our employees for their continued hard work and to our customers and suppliers for their ongoing partnership.\u201d Under the RSA, the transactions are already supported by an ad hoc group of creditors (the 'Ad Hoc Group'), who collectively hold a significant majority of the Company's secured funded debt, and CD&R.",
+     "tags": [
+      "support",
+      "group"
+     ]
+    },
+    {
+     "s": "The Company expects to implement the transactions contemplated by the RSA through a prepackaged plan of reorganization (the 'Plan').",
+     "tags": [
+      "support",
+      "plan"
+     ]
+    },
+    {
+     "s": "Any expedited prepackaged Chapter 11 process would be commenced in the coming weeks.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "December 18, 2026 Operations Continue as Usual Cornerstone Building Brands expects to continue operating in the ordinary course throughout the prepackaged Chapter 11 process, with a continued focus on reliably delivering the quality, service, and support its customers expect.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Upon commencement of any prepackaged Chapter 11 proceedings, the Company will file a series of customary first-day motions that, subject to court approval, will allow the Company to continue to operate uninterrupted in the ordinary course of business while it works to deleverage its capital structure.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "In particular, as part of the prepackaged Chapter 11 process, Cornerstone Building Brands will seek authority to allow the Company to continue to maintain wages and benefits without interruption, satisfy employee-related claims, pay vendors and other business partners in the ordinary course, and perform other critical functions and processes necessary for the Company to continue uninterrupted operations.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Upon the prepackaged Chapter 11 filing, the Company will also provide details on various legal aspects of Cornerstone Building Brands\u2019 restructuring process, including access to Court documents.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Paul, Weiss, Rifkind, Wharton & Garrison LLP is serving as legal counsel and Moelis & Company LLC is serving as investment banker to the Ad Hoc Group.",
+     "tags": [
+      "group"
+     ]
+    },
+    {
+     "s": "It is not an offer to sell or buy, or a solicitation of an offer to sell or buy, any securities.",
+     "tags": [
+      "vote"
+     ]
+    },
+    {
+     "s": "Any solicitation or offer will be made only in compliance with applicable securities laws and/or the provisions of the Bankruptcy Code.",
+     "tags": [
+      "vote",
+      "distress"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "EX-99.2",
+   "desc": "EXHIBIT 99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/883902/000110465926139282/tm2632134d1_ex99-2.htm",
+   "cleansing": true,
+   "sentences": [
+    {
+     "s": "Additionally, we believe that the presentation of our non-GAAP financial measures enables investors to evaluate trends in the business excluding certain items which are not entirely a result of our base operations.",
+     "tags": [
+      "cause"
+     ]
+    },
+    {
+     "s": "The illustrative values and information contained in this Presentation should not be construed as an appraisal, opinion or determination of the value of the Company or any of its assets, securities or indebtedness, or as an indication of the consideration or recoveries that may ultimately be realized in connection with any transaction.",
+     "tags": [
+      "plan"
+     ]
+    }
+   ]
+  }
+ ]
+}

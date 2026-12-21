@@ -1,0 +1,228 @@
+{
+ "events": [
+  {
+   "date": "2026-12-21",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/883902/000110465926139282/tm2632134d1_8k.htm"
+  },
+  {
+   "date": "2026-12-21",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/883902/000110465926139282/tm2632134d1_8k.htm"
+  },
+  {
+   "date": "2026-11-12",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/883902/000110465926125927/tm2629440d3_8k.htm"
+  },
+  {
+   "date": "2026-11-12",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/883902/000110465926125927/tm2629440d3_8k.htm"
+  },
+  {
+   "date": "2026-11-04",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/883902/000088390226000032/cnr-20261029.htm"
+  },
+  {
+   "date": "2026-10-22",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/883902/000088390226000029/cnr-20261016.htm"
+  },
+  {
+   "date": "2026-09-09",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/883902/000110465926106157/tm2625020d1_8k.htm"
+  },
+  {
+   "date": "2026-08-28",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/883902/000162828026059430/cnr-20260825.htm"
+  },
+  {
+   "date": "2026-06-02",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/883902/000110465926069317/tm2616548d1_8k.htm"
+  },
+  {
+   "date": "2026-03-25",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/883902/000088390226000012/cnr-20260319.htm"
+  },
+  {
+   "date": "2026-03-19",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/883902/000088390226000009/cnr-20260318.htm"
+  },
+  {
+   "date": "2026-01-21",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/883902/000110465926005380/tm263687d1_8k.htm"
+  },
+  {
+   "date": "2026-01-02",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/883902/000110465926000235/tm2534594d1_8k.htm"
+  },
+  {
+   "date": "2025-09-17",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/883902/000088390225000031/cnr-20250911.htm"
+  },
+  {
+   "date": "2025-07-21",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/883902/000110465925069312/tm2521270d1_8k.htm"
+  },
+  {
+   "date": "2025-06-02",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/883902/000088390225000022/cnr-20250601.htm"
+  },
+  {
+   "date": "2025-03-21",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/883902/000110465925026632/tm259966d1_8k.htm"
+  }
+ ],
+ "profile": {
+  "name": "Cornerstone Building Brands, Inc.",
+  "sic": "Prefabricated Metal Buildings & Components",
+  "tickers": [],
+  "exchanges": [],
+  "state": "DE",
+  "fiscal_year_end": "1231"
+ },
+ "periodic": {
+  "form": "10-Q",
+  "filed": "2026-11-17",
+  "accession": "0000883902-26-000040",
+  "doc": "cnr-20261003.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/883902/000088390226000040/cnr-20261003.htm",
+  "period": "2026-10-03"
+ },
+ "totals": {
+  "revenue": 5395631000,
+  "revenue_end": "2026-10-03",
+  "op_income": -517297000,
+  "op_income_end": "2026-10-03",
+  "da": 436251000,
+  "da_end": "2026-10-03",
+  "interest": 381415000,
+  "interest_end": "2024-03-30",
+  "cfo": -89892000,
+  "cfo_end": "2026-10-03",
+  "capex": 130744000,
+  "capex_end": "2026-10-03",
+  "net_income": -900607000,
+  "net_income_end": "2026-10-03",
+  "impair_all": 395794000,
+  "impair_all_end": "2026-10-03",
+  "impair_gw": 391600000,
+  "impair_gw_end": "2026-10-03",
+  "impair_int": 0,
+  "impair_int_end": "2012-10-28",
+  "cash": 176033000,
+  "cash_end": "2026-10-03",
+  "debt": 4567389000,
+  "debt_end": "2026-10-03",
+  "debt_nc": 5352389000,
+  "debt_nc_end": "2026-10-03",
+  "debt_c": 34000000,
+  "debt_c_end": "2026-10-03",
+  "liabilities": 7128716000,
+  "liabilities_end": "2026-10-03",
+  "assets": 5689046000,
+  "assets_end": "2026-10-03",
+  "equity": -1439670000,
+  "equity_end": "2026-10-03",
+  "shares": 0,
+  "impairments": 395794000,
+  "ebitda": 314748000,
+  "fcf": -220636000
+ },
+ "tranches": [
+  {
+   "tranche": "ABL Credit Agreement",
+   "member": "us-gaap:LineOfCreditMember / cnr:ABLCreditAgreementMember",
+   "amount": 787000000.0,
+   "amount_concept": "LineOfCredit",
+   "maturity": "",
+   "seniority": "Revolver / ABL",
+   "rank": 1
+  },
+  {
+   "tranche": "Line of Credit / Revolving Credit Facility / Cash Flow Revolver",
+   "member": "us-gaap:LineOfCreditMember / us-gaap:RevolvingCreditFacilityMember / cnr:CashFlowRevolverMember",
+   "amount": 32000000.0,
+   "amount_concept": "LineOfCredit",
+   "maturity": "",
+   "seniority": "Revolver / ABL",
+   "rank": 1
+  }
+ ],
+ "bs_date": "2026-10-03",
+ "diag": {
+  "DebtInstrumentPrepaymentPenaltyPercentage | CreditFacilityAxis + DebtInstrumentAxis + DebtInstrumentPrepaymentTermsAxis + SubsequentEventTypeAxis": 6,
+  "LongTermDebtCurrent | (no axis)": 2,
+  "LongTermDebtNoncurrent | (no axis)": 2,
+  "RepaymentsOfTermLoan | (no axis)": 2,
+  "DebtInstrumentVariableRateFloor | CreditFacilityAxis + DebtInstrumentAxis + SubsequentEventTypeAxis + VariableRateAxis": 2,
+  "DebtInstrumentBasisSpreadOnVariableRate1 | CreditFacilityAxis + DebtInstrumentAxis + SubsequentEventTypeAxis + VariableRateAxis": 2,
+  "RepaymentsOfDebt | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis + SubsequentEventTypeAxis": 2,
+  "DebtInstrumentIncrementalBorrowingCapacityFaceAmount | CreditFacilityAxis + DebtInstrumentAxis + SubsequentEventTypeAxis": 2,
+  "LineOfCreditFacilityRemainingBorrowingCapacity | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentCovenantFixedChargeCoverageRatioMinimum | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentCovenantFixedChargeCoverageRatioSpecifiedAvailabilityTestingThreshold | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentConvertibleThresholdConsecutiveTradingDays1 | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "LineOfCredit | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentCovenantLeverageRatioAdditionalAvailableBorrowingsBeforeTriggeringRatio | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentCovenantSecuredLeverageRatioMaximum | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentCovenantSecuredLeverageRatioReimbursementPercentageOfAuthorizedBorrowings | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "LineOfCredit | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentCovenantLeverageRatioAdditionalAvailableBorrowingsBeforeTriggeringRatio | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "RecapitalizationAndFinancingAgreementPercentageOfAggregatePrincipalAmountOfNonAssetBasedDebtHeldByCreditors | SubsequentEventTypeAxis": 1,
+  "DebtInstrumentFaceAmount | CreditFacilityAxis + DebtInstrumentAxis + SubsequentEventTypeAxis": 1,
+  "DebtInstrumentCollateralAmount | CreditFacilityAxis + DebtInstrumentAxis + SubsequentEventTypeAxis": 1,
+  "ProceedsFromIssuanceOfLongTermDebt | CreditFacilityAxis + DebtInstrumentAxis + SubsequentEventTypeAxis": 1,
+  "LineOfCredit | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis + SubsequentEventTypeAxis": 1,
+  "DebtInstrumentCovenantConsolidatedSecuredLeverageRatioMaximum | CreditFacilityAxis + DebtInstrumentAxis + SubsequentEventTypeAxis": 1
+ },
+ "captable_source": "XBRL tags",
+ "parser": 5
+}
