@@ -1,18 +1,8 @@
-# Korea biologic exports (Samsung Biologics read): 2026-12-15
+# Korea biologic exports (Samsung Biologics read): 2026-12-21
 
 Monthly Korean exports of biologic drugs from customs data. Bulk (not-in-doses) shipments are the CDMO proxy for Samsung Biologics; finished doses are mostly biosimilars (Celltrion, Samsung Bioepis).
 
 Latest month with data: **Dec 2025** (customs data arrives with a lag).
-
-<!-- why:start -->
-> **Why it matters** (what the flags below usually mean, the likely reasons, and what each one means for you. Rule-based and free; edit `why.yaml` to change it.)
->
-> **How this data works:** Samsung Biologics makes drugs for other companies in Korea and ships the bulk drug abroad, so Korean customs data on bulk biologic exports is a monthly, near-real-time read on its revenue, weeks before the company reports. Destination shifts show WHICH client is ramping or fading.
->
-> - **Bulk (CDMO) exports growing much faster than finished doses**. Over the last 3 months bulk beat finished doses by +83 points. _Likely why:_ (1) a big client's product ramping at Samsung's plants (new contract batches shipped); (2) lumpy timing: one huge shipment in a month; (3) biosimilar makers (Celltrion, Bioepis) slowing, which shrinks finished doses rather than growing bulk. _What it means for you:_ Strong bulk growth means plants are busy now; it says nothing yet about Plant 5's NEW orders. _Check next:_ Look at the destination table; one country jumping from ~0% share is a single client ramp.
-> - **One destination's share jumped** (Switzerland, Japan). _Likely why:_ Destination = where the client finishes or sells the drug. Switzerland usually means a Swiss big-pharma client; a new country usually means a new product launch. _What it means for you:_ A share shift is the most specific client clue you can get without the contract list. _Check next:_ Match the country to Samsung's disclosed contract wins (DART contract-win filings in data/LATEST.md).
-> - **Data is old**. Latest month: Dec 2025. _Likely why:_ UN Comtrade publishes with a lag of months; Korea Customs is about 6 weeks fresher. _What it means for you:_ Use it to confirm a trend, not to time a quarter. _Check next:_ Add the free KOREA_CUSTOMS_API_KEY secret for fresher numbers.
-<!-- why:end -->
 
 | Month | All biologics (3002) | YoY | Bulk / CDMO proxy | YoY | Finished doses | YoY |
 |---|---|---|---|---|---|---|
@@ -39,11 +29,17 @@ Gap: +83 points, bulk (CDMO) is outgrowing finished doses: points at Samsung Bio
 | Ireland | $3M | 0% | $4M | 1% |
 | United Kingdom | $2M | 0% | $37M | 5% |
 
+**Does the proxy track the company?** Quarterly bulk exports vs 207940.KS revenue:
+
+| Quarter | Bulk exports | YoY | Revenue (KRW bn) | YoY |
+|---|---|---|---|---|
+| 2025Q3 | $1,110M | +48% | 1,257 | n/a |
+| 2025Q4 | $1,151M | +58% | 1,286 | n/a |
+
 ## Run status
 
-15 steps worked, 0 failed.
+14 steps worked, 0 failed.
 - Korea Customs (optional): skipped: add the free KOREA_CUSTOMS_API_KEY secret for numbers ~6 weeks sooner
-- 207940.KS revenue (Yahoo): skipped: dropped 1 quarter(s) where Yahoo's figure looks wrong (2025Q4)
 - US Census (optional): skipped: the US Census now needs a free key; add the CENSUS_API_KEY secret to turn on the fresher US-import read
 
 Sources: UN Comtrade (free preview API), Korea Customs Service (optional key), Yahoo Finance revenue.
