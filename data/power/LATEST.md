@@ -1,48 +1,76 @@
-# Power queues and data centers: 2026-12-16
+# Power queues and data centers: 2026-12-21
 
 Every new power plant, battery or giant data center must join a public grid waiting line before it can plug in, and utilities report the plants they are building to the government every month. This is the order book for turbines, batteries and solar 1-3 years out, and the clearest public read on how much power data centers really need.
 
-<!-- why:start -->
-> **Why it matters** (what the flags below usually mean, the likely reasons, and what each one means for you. Rule-based and free; edit `why.yaml` to change it.)
->
-> **How this data works:** Nothing big plugs into the US grid without first joining a public interconnection queue, and utilities must tell the EIA every month what they are building and when it switches on. So the queues are an order book for gas turbines, batteries and solar 1-3 years ahead, and slips, withdrawals and postponed coal retirements show where the grid is short of power. Data centers are now the biggest new load, so these files are the public scoreboard for the AI power trade. Caveat: most queue requests are speculative (historically most solar/wind requests withdraw), so trends and big named projects matter more than raw totals.
->
-> - **Gas is a rising share of what developers want to build**. Gas = 41% of new requests by MW over the last 12 months (vs 31% the year before). _Likely why:_ (1) data centers want 24/7 power that solar and batteries can't yet provide alone, so utilities and IPPs file new gas plants (often next to the data center); (2) grid operators (PJM, ERCOT) fast-tracking "dispatchable" capacity after reliability warnings; (3) loss of solar/wind tax credits under the 2025 tax law making renewables pencil worse; (4) one or two giant filings in a cycle-based queue (PJM, MISO open windows) skewing a single year. _What it means for you:_ Rising gas share = more turbine orders: supports GE Vernova, Siemens Energy and Mitsubishi Heavy backlogs (big-turbine delivery slots are booked years ahead) and gas pipelines/producers. A falling share is an early crack in the "gas turbine supercycle" long. _Check next:_ Compare with GE Vernova's gas power orders/slot reservations on its next call and the SEC "turbine reservation" hits below.
-> - **Companies disclosed data center power deals (SEC)**. 5 companies filed 8-Ks mentioning a power deal and a data center. _Likely why:_ (1) a PPA or electric service agreement with a hyperscaler (e.g. CEG-Meta, TLN-Amazon style); (2) turbine slot reservations for new plants; (3) a miner or neocloud signing a lease that depends on power. _What it means for you:_ These are the price-setting deals: contract price and length tell you what hyperscalers will pay for firm power, which re-rates every IPP. _Check next:_ Open the 8-K exhibit for price ($/MWh), term and MW; compare with the IPP's current forward curve.
-> - **Planned plants delayed (EIA)**. 46 planned units (3,220 MW) pushed back 3+ months in the latest EIA survey. _Likely why:_ (1) equipment lead times; (2) interconnection study delays; (3) financing or tariff issues (battery cells, solar modules); (4) a customer pushing back its own timeline. _What it means for you:_ Less new supply on time = tighter power markets; good for existing generators, bad for developers' near-term earnings guidance. _Check next:_ The delays table shows owner and technology; a listed owner (ticker column) with delays may miss its capacity guidance.
-> - **Data center fights at the federal regulator (FERC)**. 3 FERC filings mention data centers or large loads. _Likely why:_ Utilities, grid operators and IPPs arguing over who pays for grid upgrades and whether data centers can sit behind a power plant's meter (co-location). _What it means for you:_ FERC rulings decide whether IPPs (TLN, CEG, VST) can sell power straight to data centers; adverse rulings hit those stocks (Talen and Constellation both fell when FERC rejected Talen's expanded Amazon co-location deal in Nov 2024). _Check next:_ Note the docket number and watch it; comments from PJM's market monitor are usually the toughest read.
-<!-- why:end -->
-
 ## Grid interconnection queues (US grid operators)
 
-- Active projects waiting in line: 3,904 (860.7 GW), across 5 grid operators.
-- Active gas in queues: 148.5 GW (299 projects).
-- Active battery in queues: 208.4 GW (1,149 projects).
-- Active solar in queues: 173.5 GW (993 projects).
+- Active projects waiting in line: 3,583 (779.8 GW), across 5 grid operators.
+- Active gas in queues: 127.2 GW (246 projects).
+- Active gas in queues vs last run: -14.3%.
+- Active battery in queues: 187.4 GW (1,036 projects).
+- Active solar in queues: 154.8 GW (917 projects).
 - Active nuclear in queues: 14.8 GW (16 projects).
-- Gas share of new queue requests: 41% (last 12 months, by MW) vs 31% the year before.
-- Fuel not yet disclosed for 108.2 GW of last-12-month requests (mostly MISO/PJM new cycles); shares above leave them out.
-- Battery share of new queue requests: 25% (last 12 months) vs 24% the year before.
-- Of projects that joined 2-5 years ago, 63% have since withdrawn, 13% are built.
-- New since last run: 0 projects, 0 MW (gas 0 MW).
-- Withdrawn since last run: 0 projects, 0 MW.
-- Finished (now built) since last run: 0 projects, 0 MW.
-- Completion dates pushed later since last run: 0 projects, 0 MW.
+- Gas share of new queue requests: 46% (last 12 months, by MW) vs 34% the year before.
+- Fuel not yet disclosed for 109.1 GW of last-12-month requests (mostly MISO/PJM new cycles); shares above leave them out.
+- Battery share of new queue requests: 18% (last 12 months) vs 24% the year before.
+- Of projects that joined 2-5 years ago, 64% have since withdrawn, 11% are built.
+- New since last run: 13 projects, 1,630 MW (gas 0 MW).
+- Withdrawn since last run: 9 projects, 415 MW.
+- Finished (now built) since last run: 2 projects, 3 MW.
+- Completion dates pushed later since last run: 2 projects, 229 MW.
 
 ### What developers asked to build in the last 12 months, by fuel
 
 | Fuel | Projects | MW | Read-across (who sells into this) |
 |---|---|---|---|
-| Gas | 61 | 46,295 | GEV, Siemens Energy (ENR.DE), Mitsubishi Heavy (7011.T), CAT (turbines/engines); pipelines WMB, KMI, ET; gas EQT, AR |
-| Battery | 156 | 28,560 | FLNC, TSLA (Megapack), EOSE |
-| Solar | 86 | 26,102 | FSLR, NXT, ARRY, SHLS |
-| Solar + battery | 2 | 500 | FSLR, NXT, FLNC, TSLA |
-| Wind | 30 | 8,644 | GEV, Vestas (VWS.CO), TPI |
+| Gas | 60 | 46,261 | GEV, Siemens Energy (ENR.DE), Mitsubishi Heavy (7011.T), CAT (turbines/engines); pipelines WMB, KMI, ET; gas EQT, AR |
+| Battery | 103 | 17,579 | FLNC, TSLA (Megapack), EOSE |
+| Solar | 81 | 25,106 | FSLR, NXT, ARRY, SHLS |
+| Solar + battery | 1 | 100 | FSLR, NXT, FLNC, TSLA |
+| Wind | 19 | 7,872 | GEV, Vestas (VWS.CO), TPI |
 | Nuclear | 2 | 2,657 | CEG, VST, TLN, OKLO, SMR, BWXT, CCJ |
-| Other | 4 | 218 |  |
-| Not disclosed | 397 | 108,244 | fuel not public yet (new MISO/PJM study cycles) |
+| Not disclosed | 401 | 109,079 | fuel not public yet (new MISO/PJM study cycles) |
 
 Read it like an order book 1-3 years out: a project needs a queue spot before it orders turbines, batteries or panels. Most solar/wind requests never get built (see withdrawal line); gas and battery requests backed by utilities convert much more often.
+
+### Biggest new projects since last run
+
+| ISO | Project | Owner / entity | State | Fuel | MW | Status | Queue date | Ticker |
+|---|---|---|---|---|---|---|---|---|
+| MISO |  |  |  | Not disclosed | 490 | Active | 2026-10-10 |  |
+| MISO |  |  |  | Not disclosed | 400 | Active | 2026-11-10 |  |
+| MISO |  |  |  | Not disclosed | 294 | Active | 2026-10-24 |  |
+| MISO |  |  |  | Not disclosed | 250 | Active | 2026-09-11 |  |
+| MISO |  |  |  | Not disclosed | 196 | Active | 2026-10-24 |  |
+| MISO |  |  |  | Not disclosed | 0 | Active | 2026-08-11 |  |
+| MISO |  |  |  | Not disclosed | 0 | Active | 2026-08-11 |  |
+| MISO |  |  |  | Not disclosed | 0 | Active | 2026-08-11 |  |
+| MISO |  |  |  | Not disclosed | 0 | Active | 2026-10-14 |  |
+| MISO |  |  |  | Not disclosed | 0 | Active | 2026-10-01 |  |
+| MISO |  |  |  | Not disclosed | 0 | Active | 2026-11-12 |  |
+| MISO |  |  |  | Not disclosed | 0 | Active | 2026-11-14 |  |
+| MISO |  |  |  | Not disclosed | 0 | Active | 2026-08-29 |  |
+
+### Biggest withdrawals since last run
+
+| ISO | Project | Owner / entity | State | Fuel | MW | Status | Queue date | Ticker |
+|---|---|---|---|---|---|---|---|---|
+| CAISO | WESTON STORAGE |  | CA | Battery | 200 | Withdrawn | 2021-04-15 |  |
+| PJM | New Road 230 kV |  | VA | Battery | 120 | Withdrawn | 2018-12-12 |  |
+| PJM | Bowmans Mill-Scott 69 kV |  | PA | Solar | 35 | Withdrawn | 2019-09-28 |  |
+| PJM | Bloomsburg-Columbia 69 kV |  | PA | Solar | 20 | Withdrawn | 2019-03-23 |  |
+| PJM | Columbia-West Bloomsburg 69 kV |  | PA | Solar | 20 | Withdrawn | 2019-03-03 |  |
+| PJM | West Damascus Tap-West Damascus 69 kV |  | PA | Solar | 20 | Withdrawn | 2020-03-31 |  |
+| MISO |  |  |  | Solar | 0 | Withdrawn | 2022-03-28 |  |
+| MISO |  |  |  | Not disclosed | 0 | Withdrawn | 2024-07-09 |  |
+| MISO |  |  |  | Not disclosed | 0 | Withdrawn | 2024-12-20 |  |
+
+### Biggest finish-date slips since last run
+
+| ISO | Project | Owner / entity | Fuel | MW | Was due | Now due | Ticker |
+|---|---|---|---|---|---|---|---|
+| PJM | Muskingum-W. Millersport 345 kV |  | Solar | 220 | 2028-12-31 | 2029-12-31 |  |
+| PJM | Wattsville 12 kV |  | Battery | 9 | 2026-04-01 | 2027-03-26 |  |
 
 ## Data-center-linked projects in the queues
 
@@ -59,11 +87,11 @@ Read it like an order book 1-3 years out: a project needs a queue spot before it
 
 | Ticker | Active projects | Active MW | Gas MW | Battery MW | Built | Withdrawn | New since last run |
 |---|---|---|---|---|---|---|---|
-| NEE | 12 | 3,817 | 0 | 0 | 14 | 0 | 0 |
+| NEE | 12 | 3,817 | 0 | 0 | 14 | 1 | 0 |
 | CEG | 2 | 1,787 | 450 | 0 | 0 | 0 | 0 |
 | NRG | 1 | 1,174 | 1,174 | 0 | 3 | 3 | 0 |
 | WEC | 5 | 440 | 0 | 0 | 0 | 22 | 0 |
-| AES | 1 | 409 | 0 | 409 | 1 | 0 | 0 |
+| AES | 1 | 409 | 0 | 409 | 1 | 1 | 0 |
 | D | 1 | 74 | 0 | 0 | 0 | 5 | 0 |
 
 In the queues only as finished or withdrawn projects: AEP (0 built, 2 withdrawn), BKH (0 built, 3 withdrawn), NWE (0 built, 1 withdrawn), PPL (0 built, 3 withdrawn).
@@ -145,44 +173,46 @@ Latest month: October 2026 (compared with September 2026). Source: https://www.e
 
 ## SEC filings: power deals naming data centers (8-K / 6-K, last 8 days)
 
-- SEC power-deal filings this week: 5 companies.
+- SEC power-deal filings this week: 9 companies.
 
 | Company | Ticker | Form | Filed | Mentions | Link |
 |---|---|---|---|---|---|
+| Eco Wave Power Global AB | WAVE | 6-K | 2026-12-21 | power purchase agreement data center | [filing](https://www.sec.gov/Archives/edgar/data/1846715/000121390026131135/ea031612301ex99-1.htm) |
+| Vistra Corp. | VST | 8-K | 2026-12-21 | power purchase agreement data center | [filing](https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_ex99-1.htm) |
+| FUELCELL ENERGY INC | FCEL | 8-K | 2026-12-17 | behind-the-meter data center; power purchase agreement data center | [filing](https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/fcel-ex99d2.htm) |
+| Soluna Holdings, Inc | SLNH | 8-K | 2026-12-17 | power purchase agreement data center | [filing](https://www.sec.gov/Archives/edgar/data/64463/000149315226057244/ex10-1.htm) |
+| AIB Data Centers Inc. | AIB | 8-K | 2026-12-16 | electric service agreement data center | [filing](https://www.sec.gov/Archives/edgar/data/2070542/000121390026130132/ea031573901ex99-1.htm) |
+| TECOGEN INC. | TGEN | 8-K | 2026-12-16 | behind-the-meter data center | [filing](https://www.sec.gov/Archives/edgar/data/1537435/000153743526000100/tecogenopusbloomcapitalp.htm) |
+| TerraVolt Holdings, Inc. | GEDC | 8-K | 2026-12-16 | behind-the-meter data center | [filing](https://www.sec.gov/Archives/edgar/data/1174891/000149315226057041/ex99-1.htm) |
 | Applied Digital Corp. | APLD | 8-K | 2026-12-14 | behind-the-meter data center; electric service agreement data center; power purchase agreement data center | [filing](https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/ex4-1.htm) |
 | Launch Two Acquisition Corp. | LPBB | 8-K | 2026-12-14 | behind-the-meter data center | [filing](https://www.sec.gov/Archives/edgar/data/2023676/000121390026129379/ea031542201ex99-1.htm) |
-| Burtech Acquisition Corp II | BRKH | 8-K | 2026-12-10 | behind-the-meter data center; power purchase agreement data center | [filing](https://www.sec.gov/Archives/edgar/data/2098707/000121390026128442/ea031464201ex99-1.htm) |
-| LOUISVILLE GAS & ELECTRIC CO /KY/ | PPL | 8-K | 2026-12-10 | large load data center | [filing](https://www.sec.gov/Archives/edgar/data/60549/000006054926000004/lge-20261210.htm) |
-| HALLADOR ENERGY CO | HNRG | 8-K | 2026-12-08 | interconnection agreement data center | [filing](https://www.sec.gov/Archives/edgar/data/788965/000162828026077808/hnrgtcgfidannouncementpr-f.htm) |
 
 ## FERC filings mentioning data centers or large loads (last 8 days)
 
-- FERC filings mentioning data centers or large loads this week: 3.
+- FERC filings mentioning data centers or large loads this week: 1.
 
 | Notice date | Docket | Filed by | Ticker | What | Link |
 |---|---|---|---|---|---|
 | 2026-12-14 | Docket No. CP27-32-000 | Columbia Gas Transmission, LLC | TRP | Columbia Gas Transmission, LLC; Notice of Application and Establishing Intervention Deadline | [notice](https://www.federalregister.gov/documents/2026/12/14/2026-25356/columbia-gas-transmission-llc-notice-of-application-and-establishing-intervention-deadline) |
-| 2026-12-11 | Docket Nos. RR27-1-000, RD27-3-000 |  |  | Notice of Staff Attendance at North American Electric Reliability Corporation Virtual Technical Conference | [notice](https://www.federalregister.gov/documents/2026/12/11/2026-25207/notice-of-staff-attendance-at-north-american-electric-reliability-corporation-virtual-technical) |
-| 2026-12-10 | Docket No. CP26-581-000 | Natural Gas Pipeline Company of America, LLC | KMI | Natural Gas Pipeline Company of America, LLC; Notice of Schedule for the Preparation of an Environmental Assessment for the Proposed Amarillo Expansion Project | [notice](https://www.federalregister.gov/documents/2026/12/10/2026-25085/natural-gas-pipeline-company-of-america-llc-notice-of-schedule-for-the-preparation-of-an) |
 
 ## Run status
 
 14 steps worked, 2 failed.
+- SPP queue: ConnectionError: HTTPSConnectionPool(host='opsportal.spp.org', port=443): Max retries exceeded with url: /Studies/GenerateSummaryCSV (Caused by NameResolutionError("HTTPSConnect
 - NYISO queue: RuntimeError: GET https://www.nyiso.com/documents/20142/1407078/NYISO-Interconnection-Queue.xlsx failed: <Response [202]>
-- ISONE queue: ConnectTimeout: HTTPSConnectionPool(host='irtt.iso-ne.com', port=443): Max retries exceeded with url: /reports/external (Caused by ConnectTimeoutError(<HTTPSConnection(host='ir
 - ERCOT queue: 1959 projects
 - PJM queue: 9263 projects
-- MISO queue: 4125 projects
-- SPP queue: 3082 projects
+- MISO queue: 4138 projects
 - CAISO queue: 2278 projects
+- ISONE queue: 1751 projects
 - CAISO fuel labels not sorted: {'Steam Turbine Steam Turbine   Geothermal': 34, 'Steam Turbine Steam Turbine   Biofuel': 13, 'Hydro Hydro   Water': 12, 'Steam Turbine + Steam Turbine Steam Tu
 - ERCOT fuel labels not sorted: {'Other - Other Other Other': 4, 'Fuel Oil - Other Fuel Oil Other': 3, 'Hydrogen - Other Hydrogen Other': 1, 'Water - Other Water Other': 1}
+- ISONE fuel labels not sorted: {'SUN': 380, 'BAT': 274, 'WND': 245, 'SUN BAT': 139}
 - MISO fuel labels not sorted: {'Hydro Hydroelectric': 5, 'Waste Heat Recovery Co-gen': 4, 'Diesel Piston (Engine), Internal Combustion (Diesel)': 3, 'Waste Heat Recovery Combined-Cycle – Ste
 - PJM fuel labels not sorted: {'Hydro': 95, 'Biomass': 54, 'Oil': 52, 'Other': 27}
-- SPP fuel labels not sorted: {'Thermal': 36, 'Thermal - Steam': 10, 'Hydro': 10, 'Thermal - CTG': 9}
 - EIA-860M: October 2026 vs September 2026
-- FERC notices 'data center': 2 entries
-- FERC notices 'large load': 1 entries
+- FERC notices 'data center': 1 entries
+- FERC notices 'large load': 0 entries
 - FERC notices 'co-located load': 0 entries
 
 Sources: ERCOT, PJM, MISO, SPP, CAISO, NYISO and ISO-NE interconnection queues (via the open-source gridstatus library); US EIA Form 860M; SEC EDGAR full-text search; FERC notices in the Federal Register.
