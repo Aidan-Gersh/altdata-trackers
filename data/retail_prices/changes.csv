@@ -1350,3 +1350,296 @@ run_date,store,ticker,variant_id,product,variant,core,event,old,new
 2026-12-21,Stanley,private,53974897230184,The Stay Smooth Straw Topper | 2-pack,Ash,True,sold_out,,
 2026-12-21,Stanley,private,53974927704424,The Stanley Charm,Tinsel Twist,True,sold_out,,
 2026-12-21,Stanley,private,53974959456616,Stanley 1913 x FARM Rio Everyday Tumbler | 16 OZ,Farm Rio Painted Farm Red,True,sold_out,,
+2026-12-22,Olipop,private,42897487429791,Lemon Lime,12 Pack,True,restock,,
+2026-12-22,Liquid Death,private,42844174188753,Axe Murderer Pint Glass Set,Transparent,True,removed_item,49.0,
+2026-12-22,Liquid Death,private,42908800286929,Green Guillotine,Green Guillotine / 12oz - 6 pack,True,list_down,27.99,8.49
+2026-12-22,Liquid Death,private,43037620895953,Unsweet Reaper,Unsweet Reaper / 12oz - 6 pack,True,list_down,16.99,8.49
+2026-12-22,Ghost,KDP,42167842144433,GHOST® LOGO SHAKER | INFRARED,1 Bottle / Infrared,True,sold_out,,
+2026-12-22,Ghost,KDP,43589953093809,GHOST® CEREAL BOWL | BLACK,1 Bowl / Black,True,sold_out,,
+2026-12-22,Ghost,KDP,45085887299761,GHOST® UTILITY CANVAS SHERPA JACKET | CAMEL,L / Camel,True,sold_out,,
+2026-12-22,Ghost,KDP,45232471244977,GHOST® ICON HOODIE | HEATHER GREY,S / Heather Grey,False,sold_out,,
+2026-12-22,Ghost,KDP,46701211386033,GHOST® CORE LOGO TEE | IVORY,3XL / Ivory,False,sold_out,,
+2026-12-22,Ghost,KDP,47740297871537,GHOST® PROTEIN DRINK CASE x YOO-HOO® | YOO-HOO®,12 Cans / YOO-HOO®,True,removed_item,39.99,
+2026-12-22,Ghost,KDP,47740482748593,GHOST® PROTEIN DRINK CASE,Default Title,True,removed_item,39.99,
+2026-12-22,Black Rifle Coffee,BRCB,42684871508064,Grenade Waffle Fleece Quarter Zip Pullover,Vintage Tiger Camo / L,True,sold_out,,
+2026-12-22,Black Rifle Coffee,BRCB,42684871573600,Grenade Waffle Fleece Quarter Zip Pullover,Vintage Tiger Camo / XL,True,sold_out,,
+2026-12-22,Black Rifle Coffee,BRCB,42684871606368,Grenade Waffle Fleece Quarter Zip Pullover,Black Tiger Camo / 2XL,True,restock,,
+2026-12-22,Black Rifle Coffee,BRCB,42684872425568,Atomic Llama,Ground / 11oz,True,sold_out,,
+2026-12-22,Black Rifle Coffee,BRCB,42684876849248,Black Rifle Energy 12-Pack,Grape X,True,restock,,
+2026-12-22,Black Rifle Coffee,BRCB,42751721504864,Sunset Elk T-Shirt,M / Vintage Black,False,sold_out,,
+2026-12-22,Black Rifle Coffee,BRCB,42751989579872,ParaMug Company Logo Long Sleeve,S,True,sold_out,,
+2026-12-22,Black Rifle Coffee,BRCB,42958985166944,Liberty Roast,K-Cups® / 22ct,True,restock,,
+2026-12-22,Black Rifle Coffee,BRCB,43012451205216,Pumpkin Spice Roast,Ground / 12oz,True,sold_out,,
+2026-12-22,Black Rifle Coffee,BRCB,43113135341664,Fall Coffee Bundle,Default Title,True,sold_out,,
+2026-12-22,Black Rifle Coffee,BRCB,43140223926368,Just Black Mug,Default Title,True,restock,,
+2026-12-22,Black Rifle Coffee,BRCB,67834039435360,Premium BRCC Pullover Hoodie,Black / 3XL,False,sold_out,,
+2026-12-22,Laird Superfood,LSF,40123237040163,Peppermint Mocha Instant Latte with Adaptogens,1 - 8oz,True,removed_item,19.0,
+2026-12-22,Allbirds,BIRD,33179620900944,Women's Tree Runner - Jet Black (White Sole),6,True,sold_out,,
+2026-12-22,Allbirds,BIRD,39812322689104,Women's Wool Runner Mizzles - Light Grey (Natural White Sole) - 1,5,True,new_item,,62.0
+2026-12-22,Allbirds,BIRD,39812322721872,Women's Wool Runner Mizzles - Light Grey (Natural White Sole) - 1,6,True,new_item,,62.0
+2026-12-22,Allbirds,BIRD,39812322754640,Women's Wool Runner Mizzles - Light Grey (Natural White Sole) - 1,7,True,new_item,,62.0
+2026-12-22,Allbirds,BIRD,39812322787408,Women's Wool Runner Mizzles - Light Grey (Natural White Sole) - 1,8,True,new_item,,62.0
+2026-12-22,Allbirds,BIRD,39812322820176,Women's Wool Runner Mizzles - Light Grey (Natural White Sole) - 1,9,True,new_item,,62.0
+2026-12-22,Allbirds,BIRD,39812322852944,Women's Wool Runner Mizzles - Light Grey (Natural White Sole) - 1,10,True,new_item,,62.0
+2026-12-22,Allbirds,BIRD,39812322885712,Women's Wool Runner Mizzles - Light Grey (Natural White Sole) - 1,11,True,new_item,,62.0
+2026-12-22,Allbirds,BIRD,40873715925072,Women's Tree Topper - Rustic Brown (Stony Cream Sole),5,True,new_item,,115.0
+2026-12-22,Allbirds,BIRD,40873715957840,Women's Tree Topper - Rustic Brown (Stony Cream Sole),6,True,new_item,,115.0
+2026-12-22,Allbirds,BIRD,40873715990608,Women's Tree Topper - Rustic Brown (Stony Cream Sole),7,True,new_item,,115.0
+2026-12-22,Allbirds,BIRD,40873716023376,Women's Tree Topper - Rustic Brown (Stony Cream Sole),8,True,new_item,,115.0
+2026-12-22,Allbirds,BIRD,40873716056144,Women's Tree Topper - Rustic Brown (Stony Cream Sole),9,True,new_item,,115.0
+2026-12-22,Allbirds,BIRD,40873716088912,Women's Tree Topper - Rustic Brown (Stony Cream Sole),10,True,new_item,,115.0
+2026-12-22,Allbirds,BIRD,40873716121680,Women's Tree Topper - Rustic Brown (Stony Cream Sole),11,True,new_item,,115.0
+2026-12-22,Allbirds,BIRD,40941094535248,Anytime Crew Sock - Deep Navy/Rugged Beige (Medium Grey) - Cloudstripe,S (W5-7),True,removed_item,18.0,
+2026-12-22,Allbirds,BIRD,40941094568016,Anytime Crew Sock - Deep Navy/Rugged Beige (Medium Grey) - Cloudstripe,M (W8-10 / M8),True,removed_item,18.0,
+2026-12-22,Allbirds,BIRD,40941094600784,Anytime Crew Sock - Deep Navy/Rugged Beige (Medium Grey) - Cloudstripe,L (W11 / M9-12),True,removed_item,18.0,
+2026-12-22,Allbirds,BIRD,40941094633552,Anytime Crew Sock - Deep Navy/Rugged Beige (Medium Grey) - Cloudstripe,XL (M13-14),True,removed_item,18.0,
+2026-12-22,Allbirds,BIRD,41019291271248,Women's Merino Blend Sweatpant - True Black,S,True,sold_out,,
+2026-12-22,Allbirds,BIRD,41222387433552,Men's Cruiser - Rugged Beige (Rugged Beige Sole),8,True,new_item,,84.0
+2026-12-22,Allbirds,BIRD,41222387466320,Men's Cruiser - Rugged Beige (Rugged Beige Sole),8.5,True,new_item,,84.0
+2026-12-22,Allbirds,BIRD,41222387499088,Men's Cruiser - Rugged Beige (Rugged Beige Sole),9,True,new_item,,84.0
+2026-12-22,Allbirds,BIRD,41222387531856,Men's Cruiser - Rugged Beige (Rugged Beige Sole),9.5,True,new_item,,84.0
+2026-12-22,Allbirds,BIRD,41222387564624,Men's Cruiser - Rugged Beige (Rugged Beige Sole),10,True,new_item,,84.0
+2026-12-22,Allbirds,BIRD,41222387597392,Men's Cruiser - Rugged Beige (Rugged Beige Sole),10.5,True,new_item,,84.0
+2026-12-22,Allbirds,BIRD,41222387630160,Men's Cruiser - Rugged Beige (Rugged Beige Sole),11,True,new_item,,84.0
+2026-12-22,Allbirds,BIRD,41222387662928,Men's Cruiser - Rugged Beige (Rugged Beige Sole),11.5,True,new_item,,84.0
+2026-12-22,Allbirds,BIRD,41222387695696,Men's Cruiser - Rugged Beige (Rugged Beige Sole),12,True,new_item,,84.0
+2026-12-22,Allbirds,BIRD,41222387728464,Men's Cruiser - Rugged Beige (Rugged Beige Sole),12.5,True,new_item,,84.0
+2026-12-22,Allbirds,BIRD,41222387761232,Men's Cruiser - Rugged Beige (Rugged Beige Sole),13,True,new_item,,84.0
+2026-12-22,Allbirds,BIRD,41222387794000,Men's Cruiser - Rugged Beige (Rugged Beige Sole),13.5,True,new_item,,84.0
+2026-12-22,Allbirds,BIRD,41222387826768,Men's Cruiser - Rugged Beige (Rugged Beige Sole),14,True,new_item,,84.0
+2026-12-22,Allbirds,BIRD,41222391103568,"Women's Cruiser - Natural White, Taupe Blush (Blizzard Sole)",6.5,True,restock,,
+2026-12-22,Allbirds,BIRD,41222391332944,"Women's Cruiser - Natural White, Taupe Blush (Blizzard Sole)",10,True,sold_out,,
+2026-12-22,Allbirds,BIRD,41243431764048,Men's Wool Cruiser Slip On - Dark Grey (Light Grey Sole),14,True,sold_out,,
+2026-12-22,Allbirds,BIRD,41243477606480,Men's Wool Cruiser Slip On - Medium Grey (Blizzard Sole),8,True,new_item,,100.0
+2026-12-22,Allbirds,BIRD,41243477639248,Men's Wool Cruiser Slip On - Medium Grey (Blizzard Sole),8.5,True,new_item,,100.0
+2026-12-22,Allbirds,BIRD,41243477672016,Men's Wool Cruiser Slip On - Medium Grey (Blizzard Sole),9,True,new_item,,100.0
+2026-12-22,Allbirds,BIRD,41243477704784,Men's Wool Cruiser Slip On - Medium Grey (Blizzard Sole),9.5,True,new_item,,100.0
+2026-12-22,Allbirds,BIRD,41243477737552,Men's Wool Cruiser Slip On - Medium Grey (Blizzard Sole),10,True,new_item,,100.0
+2026-12-22,Allbirds,BIRD,41243477770320,Men's Wool Cruiser Slip On - Medium Grey (Blizzard Sole),10.5,True,new_item,,100.0
+2026-12-22,Allbirds,BIRD,41243477803088,Men's Wool Cruiser Slip On - Medium Grey (Blizzard Sole),11,True,new_item,,100.0
+2026-12-22,Allbirds,BIRD,41243477835856,Men's Wool Cruiser Slip On - Medium Grey (Blizzard Sole),11.5,True,new_item,,100.0
+2026-12-22,Allbirds,BIRD,41243477868624,Men's Wool Cruiser Slip On - Medium Grey (Blizzard Sole),12,True,new_item,,100.0
+2026-12-22,Allbirds,BIRD,41243477901392,Men's Wool Cruiser Slip On - Medium Grey (Blizzard Sole),12.5,True,new_item,,100.0
+2026-12-22,Allbirds,BIRD,41243477934160,Men's Wool Cruiser Slip On - Medium Grey (Blizzard Sole),13,True,new_item,,100.0
+2026-12-22,Allbirds,BIRD,41243477966928,Men's Wool Cruiser Slip On - Medium Grey (Blizzard Sole),13.5,True,new_item,,100.0
+2026-12-22,Allbirds,BIRD,41243477999696,Men's Wool Cruiser Slip On - Medium Grey (Blizzard Sole),14,True,new_item,,100.0
+2026-12-22,Allbirds,BIRD,41243491795024,Men's Wool Cruiser Slip On - Natural Black (Blizzard Sole),8.5,True,restock,,
+2026-12-22,Allbirds,BIRD,41243612250192,Women's Wool Cruiser Slip On - Medium Grey (Blizzard Sole),6,True,restock,,
+2026-12-22,Allbirds,BIRD,41243621490768,Women's Wool Cruiser Slip On - Natural White (Natural White Sole),5,True,new_item,,80.0
+2026-12-22,Allbirds,BIRD,41243621523536,Women's Wool Cruiser Slip On - Natural White (Natural White Sole),5.5,True,new_item,,80.0
+2026-12-22,Allbirds,BIRD,41243621556304,Women's Wool Cruiser Slip On - Natural White (Natural White Sole),6,True,new_item,,80.0
+2026-12-22,Allbirds,BIRD,41243621589072,Women's Wool Cruiser Slip On - Natural White (Natural White Sole),6.5,True,new_item,,80.0
+2026-12-22,Allbirds,BIRD,41243621621840,Women's Wool Cruiser Slip On - Natural White (Natural White Sole),7,True,new_item,,80.0
+2026-12-22,Allbirds,BIRD,41243621654608,Women's Wool Cruiser Slip On - Natural White (Natural White Sole),7.5,True,new_item,,80.0
+2026-12-22,Allbirds,BIRD,41243621687376,Women's Wool Cruiser Slip On - Natural White (Natural White Sole),8,True,new_item,,80.0
+2026-12-22,Allbirds,BIRD,41243621720144,Women's Wool Cruiser Slip On - Natural White (Natural White Sole),8.5,True,new_item,,80.0
+2026-12-22,Allbirds,BIRD,41243621752912,Women's Wool Cruiser Slip On - Natural White (Natural White Sole),9,True,new_item,,80.0
+2026-12-22,Allbirds,BIRD,41243621785680,Women's Wool Cruiser Slip On - Natural White (Natural White Sole),9.5,True,new_item,,80.0
+2026-12-22,Allbirds,BIRD,41243621818448,Women's Wool Cruiser Slip On - Natural White (Natural White Sole),10,True,new_item,,80.0
+2026-12-22,Allbirds,BIRD,41243621851216,Women's Wool Cruiser Slip On - Natural White (Natural White Sole),10.5,True,new_item,,80.0
+2026-12-22,Allbirds,BIRD,41243621883984,Women's Wool Cruiser Slip On - Natural White (Natural White Sole),11,True,new_item,,80.0
+2026-12-22,Allbirds,BIRD,41243839496272,Men's Strider - Medium Grey (Blizzard Sole),8,True,new_item,,130.0
+2026-12-22,Allbirds,BIRD,41243839529040,Men's Strider - Medium Grey (Blizzard Sole),8.5,True,new_item,,130.0
+2026-12-22,Allbirds,BIRD,41243839561808,Men's Strider - Medium Grey (Blizzard Sole),9,True,new_item,,130.0
+2026-12-22,Allbirds,BIRD,41243839594576,Men's Strider - Medium Grey (Blizzard Sole),9.5,True,new_item,,130.0
+2026-12-22,Allbirds,BIRD,41243839627344,Men's Strider - Medium Grey (Blizzard Sole),10,True,new_item,,130.0
+2026-12-22,Allbirds,BIRD,41243839660112,Men's Strider - Medium Grey (Blizzard Sole),10.5,True,new_item,,130.0
+2026-12-22,Allbirds,BIRD,41243839692880,Men's Strider - Medium Grey (Blizzard Sole),11,True,new_item,,130.0
+2026-12-22,Allbirds,BIRD,41243839725648,Men's Strider - Medium Grey (Blizzard Sole),11.5,True,new_item,,130.0
+2026-12-22,Allbirds,BIRD,41243839758416,Men's Strider - Medium Grey (Blizzard Sole),12,True,new_item,,130.0
+2026-12-22,Allbirds,BIRD,41243839791184,Men's Strider - Medium Grey (Blizzard Sole),12.5,True,new_item,,130.0
+2026-12-22,Allbirds,BIRD,41243839823952,Men's Strider - Medium Grey (Blizzard Sole),13,True,new_item,,130.0
+2026-12-22,Allbirds,BIRD,41243839856720,Men's Strider - Medium Grey (Blizzard Sole),13.5,True,new_item,,130.0
+2026-12-22,Allbirds,BIRD,41243839889488,Men's Strider - Medium Grey (Blizzard Sole),14,True,new_item,,130.0
+2026-12-22,Allbirds,BIRD,41271037821008,Unisex Merino Blend Hoodie - Burnt Olive,XS,True,removed_item,98.0,
+2026-12-22,Allbirds,BIRD,41271037853776,Unisex Merino Blend Hoodie - Burnt Olive,S,True,removed_item,98.0,
+2026-12-22,Allbirds,BIRD,41271037886544,Unisex Merino Blend Hoodie - Burnt Olive,M,True,removed_item,98.0,
+2026-12-22,Allbirds,BIRD,41271037919312,Unisex Merino Blend Hoodie - Burnt Olive,L,True,removed_item,98.0,
+2026-12-22,Allbirds,BIRD,41271037952080,Unisex Merino Blend Hoodie - Burnt Olive,XL,True,removed_item,98.0,
+2026-12-22,Allbirds,BIRD,41271037984848,Unisex Merino Blend Hoodie - Burnt Olive,XXL,True,removed_item,98.0,
+2026-12-22,Allbirds,BIRD,41271107092560,Women's Lounger Lift - Mushroom (Mushroom Sole),5,True,removed_item,110.0,
+2026-12-22,Allbirds,BIRD,41271107125328,Women's Lounger Lift - Mushroom (Mushroom Sole),5.5,True,removed_item,110.0,
+2026-12-22,Allbirds,BIRD,41271107158096,Women's Lounger Lift - Mushroom (Mushroom Sole),6,True,removed_item,110.0,
+2026-12-22,Allbirds,BIRD,41271107190864,Women's Lounger Lift - Mushroom (Mushroom Sole),6.5,True,removed_item,110.0,
+2026-12-22,Allbirds,BIRD,41271107223632,Women's Lounger Lift - Mushroom (Mushroom Sole),7,True,removed_item,110.0,
+2026-12-22,Allbirds,BIRD,41271107256400,Women's Lounger Lift - Mushroom (Mushroom Sole),7.5,True,removed_item,110.0,
+2026-12-22,Allbirds,BIRD,41271107289168,Women's Lounger Lift - Mushroom (Mushroom Sole),8,True,removed_item,110.0,
+2026-12-22,Allbirds,BIRD,41271107321936,Women's Lounger Lift - Mushroom (Mushroom Sole),8.5,True,removed_item,110.0,
+2026-12-22,Allbirds,BIRD,41271107354704,Women's Lounger Lift - Mushroom (Mushroom Sole),9,True,removed_item,110.0,
+2026-12-22,Allbirds,BIRD,41271107387472,Women's Lounger Lift - Mushroom (Mushroom Sole),9.5,True,removed_item,110.0,
+2026-12-22,Allbirds,BIRD,41271107420240,Women's Lounger Lift - Mushroom (Mushroom Sole),10,True,removed_item,110.0,
+2026-12-22,Allbirds,BIRD,41271107453008,Women's Lounger Lift - Mushroom (Mushroom Sole),10.5,True,removed_item,110.0,
+2026-12-22,Allbirds,BIRD,41271107485776,Women's Lounger Lift - Mushroom (Mushroom Sole),11,True,removed_item,110.0,
+2026-12-22,Allbirds,BIRD,41271194026064,Men's Runner NZ Slip On - Dark Navy (Dark Navy Sole),8,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41271194058832,Men's Runner NZ Slip On - Dark Navy (Dark Navy Sole),8.5,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41271194091600,Men's Runner NZ Slip On - Dark Navy (Dark Navy Sole),9,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41271194124368,Men's Runner NZ Slip On - Dark Navy (Dark Navy Sole),9.5,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41271194157136,Men's Runner NZ Slip On - Dark Navy (Dark Navy Sole),10,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41271194189904,Men's Runner NZ Slip On - Dark Navy (Dark Navy Sole),10.5,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41271194222672,Men's Runner NZ Slip On - Dark Navy (Dark Navy Sole),11,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41271194255440,Men's Runner NZ Slip On - Dark Navy (Dark Navy Sole),11.5,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41271194288208,Men's Runner NZ Slip On - Dark Navy (Dark Navy Sole),12,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41271194320976,Men's Runner NZ Slip On - Dark Navy (Dark Navy Sole),12.5,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41271194353744,Men's Runner NZ Slip On - Dark Navy (Dark Navy Sole),13,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41271194386512,Men's Runner NZ Slip On - Dark Navy (Dark Navy Sole),13.5,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41271194419280,Men's Runner NZ Slip On - Dark Navy (Dark Navy Sole),14,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41271234658384,Men's Tree Runner NZ - Burnt Olive (Burnt Olive Sole),8,True,removed_item,80.0,
+2026-12-22,Allbirds,BIRD,41271234691152,Men's Tree Runner NZ - Burnt Olive (Burnt Olive Sole),8.5,True,removed_item,80.0,
+2026-12-22,Allbirds,BIRD,41271234723920,Men's Tree Runner NZ - Burnt Olive (Burnt Olive Sole),9,True,removed_item,80.0,
+2026-12-22,Allbirds,BIRD,41271234756688,Men's Tree Runner NZ - Burnt Olive (Burnt Olive Sole),9.5,True,removed_item,80.0,
+2026-12-22,Allbirds,BIRD,41271234789456,Men's Tree Runner NZ - Burnt Olive (Burnt Olive Sole),10,True,removed_item,80.0,
+2026-12-22,Allbirds,BIRD,41271234822224,Men's Tree Runner NZ - Burnt Olive (Burnt Olive Sole),10.5,True,removed_item,80.0,
+2026-12-22,Allbirds,BIRD,41271234854992,Men's Tree Runner NZ - Burnt Olive (Burnt Olive Sole),11,True,removed_item,80.0,
+2026-12-22,Allbirds,BIRD,41271234887760,Men's Tree Runner NZ - Burnt Olive (Burnt Olive Sole),11.5,True,removed_item,80.0,
+2026-12-22,Allbirds,BIRD,41271234920528,Men's Tree Runner NZ - Burnt Olive (Burnt Olive Sole),12,True,removed_item,80.0,
+2026-12-22,Allbirds,BIRD,41271234953296,Men's Tree Runner NZ - Burnt Olive (Burnt Olive Sole),12.5,True,removed_item,80.0,
+2026-12-22,Allbirds,BIRD,41271234986064,Men's Tree Runner NZ - Burnt Olive (Burnt Olive Sole),13,True,removed_item,80.0,
+2026-12-22,Allbirds,BIRD,41271235018832,Men's Tree Runner NZ - Burnt Olive (Burnt Olive Sole),13.5,True,removed_item,80.0,
+2026-12-22,Allbirds,BIRD,41271235051600,Men's Tree Runner NZ - Burnt Olive (Burnt Olive Sole),14,True,removed_item,80.0,
+2026-12-22,Allbirds,BIRD,41271235084368,Men's Tree Runner NZ - Burnt Olive (Burnt Olive Sole),15,True,removed_item,80.0,
+2026-12-22,Allbirds,BIRD,41271284269136,Men's Varsity - Natural Black (Natural Black Sole),14,True,sold_out,,
+2026-12-22,Allbirds,BIRD,41301555118160,Men's Wool Cruiser - Natural Black (Natural White Sole),11.5,True,sold_out,,
+2026-12-22,Allbirds,BIRD,41301581660240,Women's Wool Cruiser - Natural Black (Natural White Sole),8.5,True,sold_out,,
+2026-12-22,Allbirds,BIRD,41314086060112,Men's Tree Runner NZ - Soft Eucalyptus (Natural White Sole),10,True,sold_out,,
+2026-12-22,Allbirds,BIRD,41315828695120,Women's Wool Cruiser - Soft Eucalyptus (Burnt Olive Sole),5,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41315828727888,Women's Wool Cruiser - Soft Eucalyptus (Burnt Olive Sole),5.5,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41315828760656,Women's Wool Cruiser - Soft Eucalyptus (Burnt Olive Sole),6,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41315828793424,Women's Wool Cruiser - Soft Eucalyptus (Burnt Olive Sole),6.5,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41315828826192,Women's Wool Cruiser - Soft Eucalyptus (Burnt Olive Sole),7,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41315828858960,Women's Wool Cruiser - Soft Eucalyptus (Burnt Olive Sole),7.5,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41315828891728,Women's Wool Cruiser - Soft Eucalyptus (Burnt Olive Sole),8,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41315828924496,Women's Wool Cruiser - Soft Eucalyptus (Burnt Olive Sole),8.5,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41315828957264,Women's Wool Cruiser - Soft Eucalyptus (Burnt Olive Sole),9,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41315828990032,Women's Wool Cruiser - Soft Eucalyptus (Burnt Olive Sole),9.5,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41315829022800,Women's Wool Cruiser - Soft Eucalyptus (Burnt Olive Sole),10,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41315829055568,Women's Wool Cruiser - Soft Eucalyptus (Burnt Olive Sole),10.5,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41315829088336,Women's Wool Cruiser - Soft Eucalyptus (Burnt Olive Sole),11,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41366765109328,Men's Featherbed Insole - Runner - Medium Grey,8,False,removed_item,20.0,
+2026-12-22,Allbirds,BIRD,41366765142096,Men's Featherbed Insole - Runner - Medium Grey,9,False,removed_item,20.0,
+2026-12-22,Allbirds,BIRD,41366765174864,Men's Featherbed Insole - Runner - Medium Grey,10,False,removed_item,20.0,
+2026-12-22,Allbirds,BIRD,41366765207632,Men's Featherbed Insole - Runner - Medium Grey,11,False,removed_item,20.0,
+2026-12-22,Allbirds,BIRD,41366765240400,Men's Featherbed Insole - Runner - Medium Grey,12,False,removed_item,20.0,
+2026-12-22,Allbirds,BIRD,41366765273168,Men's Featherbed Insole - Runner - Medium Grey,13,False,removed_item,20.0,
+2026-12-22,Allbirds,BIRD,41366765305936,Men's Featherbed Insole - Runner - Medium Grey,14,False,removed_item,20.0,
+2026-12-22,Allbirds,BIRD,41376577618000,Women's Featherbed Insole - Runner - Medium Grey,5,False,removed_item,20.0,
+2026-12-22,Allbirds,BIRD,41376577650768,Women's Featherbed Insole - Runner - Medium Grey,6,False,removed_item,20.0,
+2026-12-22,Allbirds,BIRD,41376577683536,Women's Featherbed Insole - Runner - Medium Grey,7,False,removed_item,20.0,
+2026-12-22,Allbirds,BIRD,41376577716304,Women's Featherbed Insole - Runner - Medium Grey,8,False,removed_item,20.0,
+2026-12-22,Allbirds,BIRD,41376577749072,Women's Featherbed Insole - Runner - Medium Grey,9,False,removed_item,20.0,
+2026-12-22,Allbirds,BIRD,41376577781840,Women's Featherbed Insole - Runner - Medium Grey,10,False,removed_item,20.0,
+2026-12-22,Allbirds,BIRD,41376577814608,Women's Featherbed Insole - Runner - Medium Grey,11,False,removed_item,20.0,
+2026-12-22,Allbirds,BIRD,41401699827792,Allbirds Laces - Blizzard - Flat,51 in. (M7-M9.5) (W5-W11),False,removed_item,8.0,
+2026-12-22,Allbirds,BIRD,41401699860560,Allbirds Laces - Blizzard - Flat,55 in. (M10-M15) (W12),False,removed_item,8.0,
+2026-12-22,Allbirds,BIRD,41884564291664,Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole),8,True,removed_item,77.0,
+2026-12-22,Allbirds,BIRD,41884564324432,Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole),8.5,True,removed_item,77.0,
+2026-12-22,Allbirds,BIRD,41884564357200,Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole),9,True,removed_item,77.0,
+2026-12-22,Allbirds,BIRD,41884564389968,Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole),9.5,True,removed_item,77.0,
+2026-12-22,Allbirds,BIRD,41884564422736,Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole),10,True,removed_item,77.0,
+2026-12-22,Allbirds,BIRD,41884564455504,Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole),10.5,True,removed_item,77.0,
+2026-12-22,Allbirds,BIRD,41884564488272,Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole),11,True,removed_item,77.0,
+2026-12-22,Allbirds,BIRD,41884564521040,Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole),11.5,True,removed_item,77.0,
+2026-12-22,Allbirds,BIRD,41884564553808,Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole),12,True,removed_item,77.0,
+2026-12-22,Allbirds,BIRD,41884564586576,Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole),12.5,True,removed_item,77.0,
+2026-12-22,Allbirds,BIRD,41884564619344,Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole),13,True,removed_item,77.0,
+2026-12-22,Allbirds,BIRD,41884564652112,Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole),13.5,True,removed_item,77.0,
+2026-12-22,Allbirds,BIRD,41884564684880,Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole),14,True,removed_item,77.0,
+2026-12-22,Allbirds,BIRD,41906369232976,Men's Runner NZ Terralux™ - Toasted Coconut (Natural White Sole),12,True,sold_out,,
+2026-12-22,Allbirds,BIRD,41979757527120,Women's Featherbed Insole - Dasher NZ - Medium Grey,5,False,removed_item,20.0,
+2026-12-22,Allbirds,BIRD,41979757559888,Women's Featherbed Insole - Dasher NZ - Medium Grey,5.5,False,removed_item,20.0,
+2026-12-22,Allbirds,BIRD,41979757592656,Women's Featherbed Insole - Dasher NZ - Medium Grey,6,False,removed_item,20.0,
+2026-12-22,Allbirds,BIRD,41979757625424,Women's Featherbed Insole - Dasher NZ - Medium Grey,6.5,False,removed_item,20.0,
+2026-12-22,Allbirds,BIRD,41979757658192,Women's Featherbed Insole - Dasher NZ - Medium Grey,7,False,removed_item,20.0,
+2026-12-22,Allbirds,BIRD,41979757690960,Women's Featherbed Insole - Dasher NZ - Medium Grey,7.5,False,removed_item,20.0,
+2026-12-22,Allbirds,BIRD,41979757723728,Women's Featherbed Insole - Dasher NZ - Medium Grey,8,False,removed_item,20.0,
+2026-12-22,Allbirds,BIRD,41979757756496,Women's Featherbed Insole - Dasher NZ - Medium Grey,8.5,False,removed_item,20.0,
+2026-12-22,Allbirds,BIRD,41979757789264,Women's Featherbed Insole - Dasher NZ - Medium Grey,9,False,removed_item,20.0,
+2026-12-22,Allbirds,BIRD,41979757822032,Women's Featherbed Insole - Dasher NZ - Medium Grey,9.5,False,removed_item,20.0,
+2026-12-22,Allbirds,BIRD,41979757854800,Women's Featherbed Insole - Dasher NZ - Medium Grey,10,False,removed_item,20.0,
+2026-12-22,Allbirds,BIRD,41979757887568,Women's Featherbed Insole - Dasher NZ - Medium Grey,10.5,False,removed_item,20.0,
+2026-12-22,Allbirds,BIRD,41979757920336,Women's Featherbed Insole - Dasher NZ - Medium Grey,11,False,removed_item,20.0,
+2026-12-22,Allbirds,BIRD,41990816137296,Women's Wool Cruiser - Port (Port Sole),5,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41990816170064,Women's Wool Cruiser - Port (Port Sole),5.5,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41990816202832,Women's Wool Cruiser - Port (Port Sole),6,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41990816235600,Women's Wool Cruiser - Port (Port Sole),6.5,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41990816268368,Women's Wool Cruiser - Port (Port Sole),7,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41990816301136,Women's Wool Cruiser - Port (Port Sole),7.5,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41990816333904,Women's Wool Cruiser - Port (Port Sole),8,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41990816366672,Women's Wool Cruiser - Port (Port Sole),8.5,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41990816399440,Women's Wool Cruiser - Port (Port Sole),9,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41990816432208,Women's Wool Cruiser - Port (Port Sole),9.5,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41990816464976,Women's Wool Cruiser - Port (Port Sole),10,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41990816497744,Women's Wool Cruiser - Port (Port Sole),10.5,True,removed_item,84.0,
+2026-12-22,Allbirds,BIRD,41990816530512,Women's Wool Cruiser - Port (Port Sole),11,True,removed_item,84.0,
+2026-12-22,Vuori,private,https://vuoriclothing.com/products/aim-short-8-gull-grey-linen-texture#V3130GLR036,"Aim Short 8"" - Gull Grey Linen Texture - 36",,True,sold_out,,
+2026-12-22,Skims,private,https://skims.com/products/airy-cashmere-v-neck-pullover-amethyst#TP-LSL-12503W-AME-S,AIRY CASHMERE V-NECK PULLOVER | AMETHYST | S,,True,restock,,
+2026-12-22,Skims,private,https://skims.com/products/airy-cashmere-v-neck-pullover-toffee#TP-LSL-12503W-TFE-L,AIRY CASHMERE V-NECK PULLOVER | TOFFEE | L,,True,sold_out,,
+2026-12-22,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-blue-black#TP-LSL-13004W-BLB-M,BOYFRIEND FLEECE OVERSIZED POLO  | BLUE BLACK | M,,True,restock,,
+2026-12-22,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-blue-black#TP-LSL-13004W-BLB-XS,BOYFRIEND FLEECE OVERSIZED POLO  | BLUE BLACK | XS,,True,sold_out,,
+2026-12-22,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-grey-heather-multi#TP-LSL-12306W-GHM-M,BOYFRIEND FLEECE OVERSIZED POLO | GREY HEATHER MULTI | M,,True,restock,,
+2026-12-22,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-mini-boxer-set-blue-quartz-merry-skims#ST-SET-12932W-BQMS-XXS,BOYFRIEND LONG SLEEVE AND MINI BOXER SET | BLUE QUARTZ MERRY SKIMS | XXS,,True,sold_out,,
+2026-12-22,Olaplex,OLPX,57610893262920,THE KEY TO SHINE SET,Default Title,True,removed_item,30.0,
+2026-12-22,Rhode,ELF,45362753994990,pocket blush freckle,Default Title,True,restock,,
+2026-12-22,Rhode,ELF,50117002592494,peptide present rhode vanilla,Default Title,True,sold_out,,
+2026-12-22,Kylie Cosmetics,COTY,44389244436722,Crème Lipstick,one for the books,True,removed_item,23.0,
+2026-12-22,Kylie Cosmetics,COTY,44389244469490,Crème Lipstick,not sorry,True,removed_item,23.0,
+2026-12-22,Kylie Cosmetics,COTY,44389244502258,Crème Lipstick,if looks could kill,True,removed_item,23.0,
+2026-12-22,Kylie Cosmetics,COTY,44389244535026,Crème Lipstick,better late than never,True,removed_item,23.0,
+2026-12-22,Kylie Cosmetics,COTY,44389244567794,Crème Lipstick,just livin' life,True,removed_item,23.0,
+2026-12-22,Kylie Cosmetics,COTY,44389244600562,Crème Lipstick,nowhere 2 go,True,removed_item,23.0,
+2026-12-22,Kylie Cosmetics,COTY,44389244633330,Crème Lipstick,cooler in person,True,removed_item,23.0,
+2026-12-22,Kylie Cosmetics,COTY,44389244698866,Crème Lipstick,talk is cheap,True,removed_item,23.0,
+2026-12-22,Kylie Cosmetics,COTY,44389244731634,Crème Lipstick,been a minute,True,removed_item,23.0,
+2026-12-22,Kylie Cosmetics,COTY,44389244764402,Crème Lipstick,in my bag,True,removed_item,23.0,
+2026-12-22,Kylie Cosmetics,COTY,44389244797170,Crème Lipstick,power move,True,removed_item,23.0,
+2026-12-22,Kylie Cosmetics,COTY,44389244829938,Crème Lipstick,the girl in red,True,removed_item,23.0,
+2026-12-22,Kylie Cosmetics,COTY,44661615624434,Mini High Gloss Duo,Default Title,True,removed_item,19.0,
+2026-12-22,Kylie Cosmetics,COTY,46820892115186,Cosmic Travel Case,Default Title,False,removed_item,25.0,
+2026-12-22,Kylie Cosmetics,COTY,47196127658226,Cosmic Kylie Jenner 30ml & Mini Kylash Gift Set,Default Title,True,removed_item,50.0,
+2026-12-22,Kylie Cosmetics,COTY,47270575210738,Mini Cosmic Kylie Jenner,Default Title,False,removed_item,25.0,
+2026-12-22,Kylie Cosmetics,COTY,47857556422898,Mini Mascara Duo Gift Set,Default Title,True,removed_item,22.0,
+2026-12-22,Kylie Cosmetics,COTY,47858184716530,Cosmic Kylie Jenner Mini & Pen Spray Gift Set,Default Title,True,removed_item,29.0,
+2026-12-22,Kylie Cosmetics,COTY,48003594191090,King Kylie Matte Lip Kit,a decade,True,sold_out,,
+2026-12-22,Kylie Cosmetics,COTY,48454639550706,Cosmic Kylie Jenner & Intense Pen Spray Gift Set,Default Title,True,removed_item,39.0,
+2026-12-22,Kylie Cosmetics,COTY,48699297825010,Mini Powder Puffs,Default Title,False,removed_item,25.0,
+2026-12-22,Kylie Cosmetics,COTY,48741122834674,Precision Pout Lip Liner,moody nude,True,sold_out,,
+2026-12-22,Kylie Cosmetics,COTY,49065531638002,Cloud Balm,clear,True,sold_out,,
+2026-12-22,Glossier,private,67991139647733,Every Single Balm Set,Default Title,True,removed_item,150.0,
+2026-12-22,Stanley,private,53973055111528,The IceFlow® Flip Straw Tumbler | 20 OZ - Stanley Create,Frost,True,restock,,
+2026-12-22,Stanley,private,53973477818728,Classic Legendary Camp Mug | 8 OZ,Hammertone Green,True,restock,,
+2026-12-22,Stanley,private,53973867528552,The IceFlow® Flip Straw Jug | 64 OZ,Dark Blossom,True,sold_out,,
+2026-12-22,Stanley,private,53974001025384,The IceFlow® Flip Straw Tumbler | 14 OZ,Soft Orchid,True,restock,,
+2026-12-22,Stanley,private,53974419538280,The IceFlow® Flip Straw Tumbler | 30 OZ - Stanley Create,Dark Navy,True,restock,,
+2026-12-22,Stanley,private,53974452011368,Everyday Camp Cup | 12 OZ,Champagne Gloss,True,sold_out,,
+2026-12-22,Stanley,private,53974460989800,The IceFlow® Flip Straw Tumbler | 20 OZ,Atomic Gradient,True,sold_out,,
+2026-12-22,Stanley,private,53974485041512,The IceFlow® Flip Straw Tumbler | 30 OZ,Dark Navy,True,restock,,
+2026-12-22,Stanley,private,53974485303656,The Quencher® ProTour Flip Straw Tumbler | 30 OZ,Purple Umbra,True,restock,,
+2026-12-22,Stanley,private,53974855516520,The Quencher® ProTour Flip Straw Tumbler | 30 OZ,Marigold Papel Picado,True,restock,,
+2026-12-22,Stanley,private,53974926524776,The Reserve Wine Tumbler | 11 OZ,Shadow Green Night Sky,True,sold_out,,
+2026-12-22,Stanley,private,53974927638888,The All Day Julienne Mini Cooler | 7.4 QT,Shadow Green,True,sold_out,,
+2026-12-22,Stanley,private,53974953197928,The Quencher® H2.0 Flowstate™ Tumbler | 30 OZ,Black Geode,True,sold_out,,
+2026-12-22,Stanley,private,53974983541096,The All Day Julienne Mini Cooler | 10 Can | 7.4 QT | 7.0 L,Sunrise Spiral,True,restock,,
+2026-12-22,Stanley,private,53975058317672,The Café-To-Go Travel Mug | 16 OZ,Sweet Cherry Love Bomb,True,new_item,,28.0
+2026-12-22,Stanley,private,53975058415976,Stay-Hot Stacking Cups Gift Set | 10 OZ,Pink Crush Shimmer/Sweet Cherry Shimmer,True,new_item,,45.0
+2026-12-22,Stanley,private,53975058448744,Stay-Hot Stacking Cups Gift Set | 10 OZ,Lalalavender Shimmer/Soft Maroon Shimmer,True,new_item,,45.0
+2026-12-22,Stanley,private,53975058579816,IceFlow® Bottle with Fast Flow Lid | 16 OZ,Sweet Cherry Love Bomb,True,new_item,,30.0
+2026-12-22,Stanley,private,53975058612584,IceFlow® Bottle with Fast Flow Lid | 16 OZ,Tart Berry Love Bomb,True,new_item,,30.0
+2026-12-22,Stanley,private,53975058710888,The IceFlow® Bottle with Flip Straw Lid | 24 OZ,Tart Berry Love Bomb,True,new_item,,35.0
+2026-12-22,Stanley,private,53975058743656,The IceFlow® Bottle with Flip Straw Lid | 24 OZ,Sweet Cherry Love Bomb,True,new_item,,35.0
+2026-12-22,Stanley,private,53975058841960,The IceFlow® Flip Straw Tumbler | 30 OZ,Pink Crush Cupid Shimmer,True,new_item,,40.0
+2026-12-22,Stanley,private,53975058874728,The IceFlow® Flip Straw Tumbler | 30 OZ,Lalalavender Cupid Shimmer,True,new_item,,40.0
+2026-12-22,Stanley,private,53975059005800,The Quencher® H2.O FlowState™ Tumbler | 20 OZ,Pink Crush Cupid Shimmer,True,new_item,,40.0
+2026-12-22,Stanley,private,53975059038568,The Quencher® H2.O FlowState™ Tumbler | 20 OZ,Lalalavender Cupid Shimmer,True,new_item,,40.0
+2026-12-22,Stanley,private,53975059071336,The Quencher® H2.0 Flowstate™ Tumbler | 30 OZ,Pink Crush Cupid Shimmer,True,new_item,,45.0
+2026-12-22,Stanley,private,53975059104104,The Quencher® H2.0 Flowstate™ Tumbler | 30 OZ,Lalalavender Cupid Shimmer,True,new_item,,50.0
+2026-12-22,Stanley,private,53975059136872,The Quencher® ProTour Flip Straw Tumbler | 40 OZ,Sweet Cherry Love Bomb,True,new_item,,45.0
+2026-12-22,Stanley,private,53975059169640,The Quencher® ProTour Flip Straw Tumbler | 40 OZ,Tart Berry Love Bomb,True,new_item,,45.0
+2026-12-22,Stanley,private,53975059202408,The Quencher® ProTour Flip Straw Tumbler | 30 OZ,Sweet Cherry Love Bomb,True,new_item,,40.0
+2026-12-22,Stanley,private,53975059235176,The Quencher® ProTour Flip Straw Tumbler | 30 OZ,Tart Berry Love Bomb,True,new_item,,40.0
+2026-12-22,Stanley,private,53975059267944,The Quencher® ProTour Flip Straw Tumbler | 20 OZ,Sweet Cherry Love Bomb,True,new_item,,35.0
+2026-12-22,Stanley,private,53975059300712,The Quencher® ProTour Flip Straw Tumbler | 20 OZ,Tart Berry Love Bomb,True,new_item,,35.0
+2026-12-22,Stanley,private,53975059333480,The Stanley Pet Bowl | 3-cup | 24 OZ,Sweet Cherry Love Bomb,True,new_item,,30.0
+2026-12-22,Stanley,private,53975059366248,The Stanley Pet Bowl | 3-cup | 24 OZ,Tart Berry Love Bomb,True,new_item,,30.0
+2026-12-22,Stanley,private,53975059399016,The Transit Flip Top Mug | 16 OZ,Pink Crush Cupid Shimmer,True,new_item,,40.0
+2026-12-22,Stanley,private,53975059431784,The Transit Flip Top Mug | 16 OZ,Lalalavender Cupid Shimmer,True,new_item,,40.0
+2026-12-22,Stanley,private,53975059464552,The Flowstate™ Mini Bottle | 7 OZ,Sweet Cherry Love Bomb,True,new_item,,22.0
+2026-12-22,Stanley,private,53975059497320,The Flowstate™ Mini Bottle | 7 OZ,Tart Berry Love Bomb,True,new_item,,22.0
