@@ -1,7 +1,7 @@
 {
  "slug": "brightspeed",
  "name": "Brightspeed",
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "docket": null,
  "one_look": [
   "**Company side:** the debtors.",
@@ -16,7 +16,7 @@
   "rss": 0,
   "sec": 0,
   "letters": 0,
-  "news": 32
+  "news": 31
  },
  "why": {
   "rsa": "RSA fights are about who was left out: groups that did not sign often get worse terms and object to fees, backstop premiums or special treatment for the signers."
@@ -68,25 +68,6 @@
    ]
   },
   {
-   "quote": "Brightspeed files for Chapter 11 with $2.5B DIP financing By Investing.com",
-   "date": "2026-12-15",
-   "source": "Investing.com Nigeria",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOHZ4cVI4LTdmZUhMYlhKU0tUdnZMcFdlY2pGUnZ3Y0t4bzdPVV9DZ3VHdFR6bkdfcm5UUkQ4bkJJeXdZWE5LQXZLQkx0UFpGV3paYlQyajg3Z2M5UEpPWHN6RnNiQndCNmVBUDgzYmVIZUU2VXpCTnBXd09IUXZ4VzZCSGM3bDhNUnQtbmlZZGhoODd4UTlNMUEzcDE5bHdXWFFKNFpJcXZWRFNiRm1mcXlIaDdlbDA?oc=5",
-   "tags": [
-    "dip",
-    "distress"
-   ]
-  },
-  {
-   "quote": "Brightspeed Files for Chapter 11 With $12 Billion in Debt",
-   "date": "2026-12-18",
-   "source": "www.tokenpost.com",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pMkg4S0Y2d2UwS2RDcGkycDVYNEhDbXJac2pKRmNrNVQ5RmZPaktSaXU0ck1Va2NhZmRUa0lrYTFEdHlVRkZFQ1NmMlVFR2hPYjNEVVhCZ1E?oc=5",
-   "tags": [
-    "distress"
-   ]
-  },
-  {
    "quote": "Apollo $4bn Brightspeed bet at stake in bankruptcy",
    "date": "2026-12-17",
    "source": "Private Equity News",
@@ -127,6 +108,24 @@
    "date": "2026-12-15",
    "source": "Telecompetitor",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUjJXOTlWejJVUmRwTUhtZVB2VlVXNXg1NHFBSjNyM0I3NHJQNF92NkgwS3V4X2FxczRSUHIzRkQtTXdILVYxR0JINmlvQ2xKLXA1M0p5TFViMUtWVHZWZExVa3o1b0hWMlM1TlF2Sm15b1Baa0lNY3NkQzRTb2RVb2hvSG5yVVlrbUJhV2ZaaUU5ZHpnRXBtN2w0M0NhU2c?oc=5",
+   "tags": [
+    "distress"
+   ]
+  },
+  {
+   "quote": "Telecom company Brightspeed approved to draw $600 million in initial bankruptcy funding",
+   "date": "2026-12-15",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdzVEbTJPMjZacjQ3UGY5Z1RrRDI3bV9hNFhmTElnVVNVSW1sYUNuMlg1QkRTc2FrVnRVMzdKSGREVy1XdEl5WGo3Y2JBNVRybU1yLTM5WGZLQWJMbk5MTnR0cXE1MC1Xb0JuZExTMlRPMmgxWG9DOUpGaEhzM2pnU0ZST19IclBOdEVKeGNnaDRVekhQakdLcWtuSGtBM0tUOVRqS1JGZDlRcnZuYUJEVjE1UVBDdHFYMGxYNk90c2FoR190cGhRdWVnSXNNZw?oc=5",
+   "tags": [
+    "distress"
+   ]
+  },
+  {
+   "quote": "Brightspeed files for Chapter 11 bankruptcy, secures $2.5bn restructuring loan",
+   "date": "2026-12-15",
+   "source": "Data Center Dynamics",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLVhhQ1JEbUtFNVNZLWxDTVJwcmR3eV9qNFBIaDlHb3lpU1NPNUhVLVRpOWlRZC1Va0lvZTRZNUxXbnc2LXFvb3luWUo0NWVGTVA4ZExFODYwUndYT1hFQW1hMmQ5T19NcHI5ZlZ1NGJ0a2J6VUpPYTZLUGFyN0NtNDZyMmF3WGNFY2hWZVhYN0xsWGJDZDh1QUdrcWwyUlJpYVFXajBOV28?oc=5",
    "tags": [
     "distress"
    ]

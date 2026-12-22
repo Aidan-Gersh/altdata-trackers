@@ -1,8 +1,8 @@
-# Cornerstone Building Brands: restructuring case file (2026-12-21)
+# Cornerstone Building Brands: restructuring case file (2026-12-22)
 
 Stage: **Plan confirmed** · Size: **$7.1bn**
 
-_Built automatically from free sources: SEC 8-K, SEC XBRL. Check numbers against the filings before you use them._
+_Built automatically from free sources: SEC 8-K, headlines, SEC XBRL. Check numbers against the filings before you use them._
 
 ## Interview brief
 
@@ -41,7 +41,7 @@ No traded bond prices yet: work it out from the cap table and an EV estimate (EB
 
 ## Capital structure
 
-Every debt line the company tagged in the debt note of the 10-Q filed 2026-11-17 (read from the XBRL tags) ([document](https://www.sec.gov/Archives/edgar/data/883902/000088390226000040/cnr-20261003.htm)), balance at 2026-10-03. Seniority is read from the name, so check it against the credit agreements. Turns = debt down to and including that tranche / LTM EBITDA: where the turns pass a fair EV/EBITDA multiple is where value runs out.
+Every debt line the company tagged in the debt note of the 10-Q filed 2026-11-17 ([document](https://www.sec.gov/Archives/edgar/data/883902/000088390226000040/cnr-20261003.htm)), balance at 2026-10-03. Seniority is read from the name, so check it against the credit agreements. Turns = debt down to and including that tranche / LTM EBITDA: where the turns pass a fair EV/EBITDA multiple is where value runs out.
 
 | Tranche | Ranks as | Amount | Coupon | Maturity | Turns thru | Bond price | Fair value (filing) |
 |---|---|---|---|---|---|---|---|
@@ -77,7 +77,7 @@ _Period ends: income items 2026-10-03, balance sheet 2026-10-03._
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from SEC 8-Ks, headlines on 2026-12-21. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from SEC 8-Ks, headlines on 2026-12-22. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
@@ -120,9 +120,12 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 
 | Date | What happened | Source |
 |---|---|---|
+| 2026-12-22 | [News: Cornerstone Building Brands Plans Chapter 11 Restructuring](https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUltcWJaY3Q0SWFBUU5ncFV0cXJ6X19EbC1UT1lhc01oRWRValdzSDJNdW5zTU44NEREeGN4SDlKQXhOWUJpajBDcTRVRnpGYU95VkRHZ0g1M2J6M2UzYkNzTGVTSmhXc1NGWG9ZOEkxZ0tIRVFFWXY1cXdxdVRTZy12R19yMmZ3bXRPZzlNNWt5WjNDbGJLbDZZTGl0Smoyek16NjhtSVU3WDNE?oc=5) | Roofing Contractor |
 | 2026-12-21 | [8-K: restructuring support agreement, plan confirmed / emerged](https://www.sec.gov/Archives/edgar/data/883902/000110465926139282/tm2632134d1_ex99-1.htm) | SEC 8-K |
+| 2026-12-21 | [News: Cornerstone Building Brands Enters Restructuring Agreement](https://news.google.com/rss/articles/CBMihwFBVV95cUxPczJTNEZZOW1nWjg0RldDQktqM054UHFfMnFtZ3VwV2FnNHpnV2w2NXZCWXc5ZjFuQ0kzSnJXdTFRWWFuTUh0WDFxd012RlVCQTh0YzhoSDdaTnBDRFk3MXgwY1hzdTBXNDZJYm82enNaaFpYX1Y3RTNKeENIY0Z5ZW5iVnBtclk?oc=5) | HBS Dealer |
 | 2026-12-21 | [Executive or director change (8-K item 5.02)](https://www.sec.gov/Archives/edgar/data/883902/000110465926139282/tm2632134d1_8k.htm) | SEC 8-K |
 | 2026-12-21 | [Material agreement signed (8-K item 1.01)](https://www.sec.gov/Archives/edgar/data/883902/000110465926139282/tm2632134d1_8k.htm) | SEC 8-K |
+| 2026-12-18 | [News: Cornerstone Building Brands Takes Strategic Action to Recapitalize Balance Sheet and Position Company for Long-Term Success](https://news.google.com/rss/articles/CBMirAFBVV95cUxPeW8zdWVteVhMMEdqSHpxR3B6LXRXRXBOYkMwcVpkclJKTEhmRFhIYmNqMG1wOXEyZHdfQ1NaTlVpVU9HSEtlN3B4cE5QT2IzWWp6aU5vbTdseXE0ZGdPRWlYUnpBSDJBZkM1MlBOMFRmWnFZbHpaQ2tScE12b1c4Sl82dmE4UEtYX2hOU1NORkFXMGZ3TUJhaF9paWM4WC1ZZHhySFFWR19NaF9O?oc=5) | Yahoo Finance |
 | 2026-11-12 | [Executive or director change (8-K item 5.02)](https://www.sec.gov/Archives/edgar/data/883902/000110465926125927/tm2629440d3_8k.htm) | SEC 8-K |
 | 2026-11-12 | [Material agreement signed (8-K item 1.01)](https://www.sec.gov/Archives/edgar/data/883902/000110465926125927/tm2629440d3_8k.htm) | SEC 8-K |
 | 2026-11-04 | [Executive or director change (8-K item 5.02)](https://www.sec.gov/Archives/edgar/data/883902/000088390226000032/cnr-20261029.htm) | SEC 8-K |
@@ -152,6 +155,12 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 | Evercore | financial | CD&R | 2026-12-21 |
 | Paul Weiss | legal | Cornerstone Building Brands | 2026-12-21 |
 | Moelis | financial | the Ad Hoc Group | 2026-12-21 |
+
+## Headlines
+
+- 2026-12-22 · Roofing Contractor: [Cornerstone Building Brands Plans Chapter 11 Restructuring](https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUltcWJaY3Q0SWFBUU5ncFV0cXJ6X19EbC1UT1lhc01oRWRValdzSDJNdW5zTU44NEREeGN4SDlKQXhOWUJpajBDcTRVRnpGYU95VkRHZ0g1M2J6M2UzYkNzTGVTSmhXc1NGWG9ZOEkxZ0tIRVFFWXY1cXdxdVRTZy12R19yMmZ3bXRPZzlNNWt5WjNDbGJLbDZZTGl0Smoyek16NjhtSVU3WDNE?oc=5)
+- 2026-12-21 · HBS Dealer: [Cornerstone Building Brands Enters Restructuring Agreement](https://news.google.com/rss/articles/CBMihwFBVV95cUxPczJTNEZZOW1nWjg0RldDQktqM054UHFfMnFtZ3VwV2FnNHpnV2w2NXZCWXc5ZjFuQ0kzSnJXdTFRWWFuTUh0WDFxd012RlVCQTh0YzhoSDdaTnBDRFk3MXgwY1hzdTBXNDZJYm82enNaaFpYX1Y3RTNKeENIY0Z5ZW5iVnBtclk?oc=5)
+- 2026-12-18 · Yahoo Finance: [Cornerstone Building Brands Takes Strategic Action to Recapitalize Balance Sheet and Position Company for Long-Term Success](https://news.google.com/rss/articles/CBMirAFBVV95cUxPeW8zdWVteVhMMEdqSHpxR3B6LXRXRXBOYkMwcVpkclJKTEhmRFhIYmNqMG1wOXEyZHdfQ1NaTlVpVU9HSEtlN3B4cE5QT2IzWWp6aU5vbTdseXE0ZGdPRWlYUnpBSDJBZkM1MlBOMFRmWnFZbHpaQ2tScE12b1c4Sl82dmE4UEtYX2hOU1NORkFXMGZ3TUJhaF9paWM4WC1ZZHhySFFWR19NaF9O?oc=5)
 
 ## What to watch next (typical timing, not a schedule)
 

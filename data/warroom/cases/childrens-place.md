@@ -1,4 +1,4 @@
-# Childrens Place: restructuring case file (2026-12-21)
+# Childrens Place: restructuring case file (2026-12-22)
 
 Stage: **In Chapter 11** · Size: **$881m** · Ticker: **PLCEQ** · Court: District of New Jersey
 
@@ -8,11 +8,11 @@ _Built automatically from free sources: SEC 8-K, SEC XBRL. Check numbers against
 
 ### The 30-second version
 
-**Childrens Place** (PLCEQ), a retail-family clothing stores company, filed for Chapter 11 in the District of New Jersey. It came in with about **$107m** of debt, **-$14m** of LTM EBITDA, **$7m** of cash. It raised a **$166m DIP loan**: new money that ranks ahead of everyone else; whoever provides it usually steers the case. In its own words: "On November 8, 2026, The Children’s Place, Inc. (the “Company”) and certain subsidiaries (the “Debtors”) filed Chapter 11 petitions in the U.S. Bankruptcy Court for the District of New Jersey (the “Bankruptcy Court”), jointly administered as In re The Children’s Place, Inc., et al. , Case No. 26-..."
+**Childrens Place** (PLCEQ), a retail-family clothing stores company, filed for Chapter 11 in the District of New Jersey. It came in with about **$107m** of debt, **-$29m** of LTM EBITDA, **$6m** of cash. It raised a **$166m DIP loan**: new money that ranks ahead of everyone else; whoever provides it usually steers the case. In its own words: "On November 8, 2026, The Children’s Place, Inc. (the “Company”) and certain subsidiaries (the “Debtors”) filed Chapter 11 petitions in the U.S. Bankruptcy Court for the District of New Jersey (the “Bankruptcy Court”), jointly administered as In re The Children’s Place, Inc., et al. , Case No. 26-..."
 
 ### Numbers to know cold
 
-LTM revenue $1.2bn; LTM EBITDA -$14m; total debt $107m; leverage negative EBITDA; interest coverage -0.5x; LTM free cash flow $23m; DIP $166m.
+LTM revenue $1.2bn; LTM EBITDA -$29m; total debt $107m; leverage negative EBITDA; interest coverage -1.0x; LTM free cash flow $42m; DIP $166m.
 
 ### Where the value breaks
 
@@ -36,16 +36,16 @@ No traded bond prices yet: work it out from the cap table and an EV estimate (EB
 
 ## Capital structure
 
-Every debt line the company tagged in the debt note of the 10-Q filed 2026-09-14 ([document](https://www.sec.gov/Archives/edgar/data/1041859/000162828026061861/plce-20260801.htm)), balance at 2026-08-01. Seniority is read from the name, so check it against the credit agreements. Turns = debt down to and including that tranche / LTM EBITDA: where the turns pass a fair EV/EBITDA multiple is where value runs out.
+Every debt line the company tagged in the debt note of the 10-Q filed 2026-12-21 (read from the XBRL tags) ([document](https://www.sec.gov/Archives/edgar/data/1041859/000162828026080630/plce-20261031.htm)), balance at 2026-10-31. Seniority is read from the name, so check it against the credit agreements. Turns = debt down to and including that tranche / LTM EBITDA: where the turns pass a fair EV/EBITDA multiple is where value runs out.
 
 | Tranche | Ranks as | Amount | Coupon | Maturity | Turns thru | Bond price | Fair value (filing) |
 |---|---|---|---|---|---|---|---|
 | DIP loan (new money, from the 8-K) | DIP (super-priority) | $166m |  |  |  |  |  |
 | First Mithaq Term Loan | 1st lien / secured | $18m |  |  |  |  | $12m |
 | Canadian Credit Facility | 1st lien / secured | $25m facility |  |  |  |  |  |
-| SLR Term Loan | 1st lien / secured | $100m facility | 10.100% |  |  |  |  |
-| Second Mithaq Term Loan | 1st lien / secured | $90m facility | 7.600% |  |  |  |  |
-| Mithaq Credit Facility | 1st lien / secured | $40m facility | 12.600% |  |  |  |  |
+| SLR Term Loan | 1st lien / secured | $100m facility | 10.300% |  |  |  |  |
+| Second Mithaq Term Loan | 1st lien / secured | $90m facility | 12.800% |  |  |  |  |
+| Mithaq Credit Facility | 1st lien / secured | $40m facility |  |  |  |  |  |
 | Standby And Documentary Letters Of Credit | Other debt | $30m facility |  |  |  |  |  |
 
 **Market read:** No traded bond prices yet: work it out from the cap table and an EV estimate (EBITDA x a peer multiple).
@@ -55,30 +55,30 @@ Every debt line the company tagged in the debt note of the 10-Q filed 2026-09-14
 | Item | Value |
 |---|---|
 | Revenue | $1.2bn |
-| EBITDA (operating income + D&A + write-downs) | -$14m |
-| Operating income | -$74m |
-| Write-downs added back (impairments) | $29m |
+| EBITDA (operating income + D&A + write-downs) | -$29m |
+| Operating income | -$109m |
+| Write-downs added back (impairments) | $48m |
 | Interest expense | $30m |
-| Net income | -$114m |
-| Cash from operations | $49m |
-| Capex | $26m |
-| Free cash flow (CFO - capex) | $23m |
-| Cash | $7m |
+| Net income | -$136m |
+| Cash from operations | $64m |
+| Capex | $22m |
+| Free cash flow (CFO - capex) | $42m |
+| Cash | $6m |
 | Total debt (balance sheet) | $107m |
-| Total liabilities | $881m |
-| Shareholders' equity | -$139m |
-| EBITDA / interest | -0.5x |
+| Total liabilities | $839m |
+| Shareholders' equity | -$190m |
+| EBITDA / interest | -1.0x |
 
-_Period ends: income items 2026-08-01, balance sheet 2026-08-01._
+_Period ends: income items 2026-10-31, balance sheet 2026-10-31._
 
 ## Stock
 
-Last **$0.17** (2026-12-18), 52-week range $0.16 to $5.09, 1-month change -61%, market cap ~$4m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$0.18** (2026-12-21), 52-week range $0.16 to $5.09, 1-month change -49%, market cap ~$4m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from CourtListener (free PACER archive), SEC 8-Ks on 2026-12-21. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from CourtListener (free PACER archive), SEC 8-Ks on 2026-12-22. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 

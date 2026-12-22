@@ -1,6 +1,6 @@
-# Major Broadband Provider: docket brief (2026-12-21)
+# Major Broadband Provider: docket brief (2026-12-22)
 
-_Read automatically from headlines on 2026-12-21. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from headlines on 2026-12-22. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 

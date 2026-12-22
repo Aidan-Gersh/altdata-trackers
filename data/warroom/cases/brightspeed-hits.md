@@ -1,4 +1,4 @@
-# Brightspeed Hits: restructuring case file (2026-12-21)
+# Brightspeed Hits: restructuring case file (2026-12-22)
 
 Stage: **In Chapter 11** · Size: **$12.0bn**
 
@@ -29,16 +29,6 @@ _Built automatically from free sources: headlines. Check numbers against the fil
 ## Capital structure
 
 Private company (no SEC filings): the capital structure is in the first-day declaration on the case website and in the newsletters below.
-
-<!-- claims:start -->
-## Claims trading: who is buying
-
-No claim transfer notices (Rule 3001(e)) found for this case yet.
-
-> Likely why: (1) a prepack that pays trade creditors in full (nothing worth selling); (2) the case is too new (claims trade after schedules or the bar date); (3) CourtListener has not copied the notices yet.
-> So what: no read-through. Check the plan's treatment of general unsecured claims: 'unimpaired' explains the silence.
-
-<!-- claims:end -->
 
 ## Timeline: the road to here (newest first)
 

@@ -1,6 +1,6 @@
-# Optimum: docket brief (2026-12-21)
+# Optimum: docket brief (2026-12-22)
 
-_Read automatically from headlines on 2026-12-21. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from headlines on 2026-12-22. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
@@ -16,7 +16,7 @@ _Read automatically from headlines on 2026-12-21. Quotes are verbatim; the sorti
 - "Daily Briefing: Creditors Sue Optimum, Drahi Over Alleged Billion-Dollar Transfers" ([WSJ 2026-09-29](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQl9tTjVMYU1PV0l5YU1HelZDMnUwM2p2QXFTQUl1Z2ZNUU04V1RLQlZGNlhjekVFRkItOUNsSS1TR1hwNloyc2ZxZlIzenlRdUZZVmliV1JUQ0gzVTdXal9WeWFmQ1B2QTR1S0gyZkdlTzV6blAwNXozTzVtWFhvanc1Z2Z1V1lMTXVmYXJkOHVzcGpCck1NbjJSVi1GVWM3RzlkNzVsNlFxWUotbTUyMWtlazhiWnNkYm8zMWlvRUswUQ?oc=5))
 - "Creditors Sue Optimum, Founder Patrick Drahi Over Alleged Fraudulent Transfers" ([WSJ 2026-09-28](https://news.google.com/rss/articles/CBMivgFBVV95cUxQakhSS2M4di1UTmJibWJGZzFUdk91dTk1YUpVZlhjc1VaMWZ5Nl9sSnhTNDhFY0llRDBkUk9MSndCSjZhZi04ODNXN1JrdnMydFNMQTdncDBTRjNnczU0NFZaaGM3aGhUZ093alVDT1YyVGdtZGJjQ184SjUzUElHeVVtWG5BYnB6YkhKRFNKcGFwNHZ3MmhrUkw0SFdxdHJ0Y2ZxcGh1WmZMTGwycEFxTnhPNC02eklSTGM4d0Fn?oc=5))
 - "Lenders sue Optimum over debt maneuvering" ([Fierce Network 2026-09-28](https://news.google.com/rss/articles/CBMiigFBVV95cUxQZjdpY2lKb3ZJbU82aFJ6UU9GUXNMWHVDb0tVNlZYXzhJMVA5U0t0MHRvYjVqVHhGRU5ITFJSRzFETkJLT1J6Rlp5WGU3LUw4SDRQSlM5dTNMUHhZYndkRWlEVnNWRmhHNTFmUWJUNXdpRk1ZSFlvNFltZHNQTmhhVGFOZmlrSWFLdFE?oc=5))
-- "Optimum’s $25 billion Chapter 11 puts the pain on lenders, not the contractors who build its network" ([Wireless Estimator 2026-12-18](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQkUzRVdDS0d3c09NSm5GSWt5UGl3VE0wclhNUUE5dkNYUThZdUlORUFzUzRDVWVxbzRxMENXd2VJYVVwYkZlLVdEQjB1RXBJVlJEZENuczNmLXRkY1U3VDZCOXZlNkUzZ1RaVXVaUGZXLXExVzJRVXd0OHJBMVgxNVhVeVpIX1p6OHdHeU5WU1B1Z3BSZlg1andReG9Ydkp0MUcwcjItdm00cUxNdGJ4MDlhZjlPQ2Ixc2tVVEhfWXhycmx3YlJ5NjI1bEVaUkRzR2VHUDl4U3JFZw?oc=5))
+- "Creditors Sue Optimum, Patrick Drahi Alleging ‘Fraudulent’ Deal-Making" ([Bloomberg.com 2026-09-28](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZHBaUHp3VHFTUEpZZzZucUQwX2thTlBES2NDM0JPcUE0X0tEWWo4UG1TaF9DLVFHTV9ta24zeTgzREdHZjF2TUZjUHQyUWVvaG9iWDA2a1V1bzRfS1ZZNVg1blJOM0tHTGZ5U1AtTkxrTEZDZy0xVlZJYVdDWFFjZTVWVlllV0RaZVROczk1TjNtZ3gtU3prMnltSm00Q0RzekhHdWQ1TlpNT1BFcF9rNzhCOVJ3UnlaZHZYcXFWR0Q2dw?oc=5))
 
 ### Interview questions from this fight
 

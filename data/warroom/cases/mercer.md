@@ -1,4 +1,4 @@
-# Mercer International: restructuring case file (2026-12-21)
+# Mercer International: restructuring case file (2026-12-22)
 
 Stage: **Plan confirmed** · Size: **$2.0bn** · Ticker: **MERCQ** · Court: Southern District of Texas · [Case website (free docket + first-day declaration)](https://cases.stretto.com/Mercer)
 
@@ -41,7 +41,7 @@ All bonds trade between **15** and **20**: the market reads them as fulcrum zone
 
 ## Capital structure
 
-Every debt line the company tagged in the debt note of the 10-Q filed 2026-11-05 (read from the XBRL tags) ([document](https://www.sec.gov/Archives/edgar/data/1333274/000119312526450000/merc-20260930.htm)), balance at 2026-09-30. Seniority is read from the name, so check it against the credit agreements. Turns = debt down to and including that tranche / LTM EBITDA: where the turns pass a fair EV/EBITDA multiple is where value runs out.
+Every debt line the company tagged in the debt note of the 10-Q filed 2026-11-05 ([document](https://www.sec.gov/Archives/edgar/data/1333274/000119312526450000/merc-20260930.htm)), balance at 2026-09-30. Seniority is read from the name, so check it against the credit agreements. Turns = debt down to and including that tranche / LTM EBITDA: where the turns pass a fair EV/EBITDA multiple is where value runs out.
 
 | Tranche | Ranks as | Amount | Coupon | Maturity | Turns thru | Bond price | Fair value (filing) |
 |---|---|---|---|---|---|---|---|
@@ -82,7 +82,7 @@ _Period ends: income items 2018-09-30, balance sheet 2026-09-30._
 
 ## Stock
 
-Last **$0.19** (2026-12-18), 52-week range $0.12 to $2.79, 1-month change -10%, market cap ~$13m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$0.20** (2026-12-21), 52-week range $0.12 to $2.79, 1-month change +11%, market cap ~$13m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 ## Bonds (FINRA TRACE, latest weekly prices)
 
@@ -96,7 +96,7 @@ Price = cents on the dollar. Rule of thumb: 90+ = expected to be paid; 70-90 = s
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from SEC 8-Ks, headlines on 2026-12-21. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from SEC 8-Ks, headlines on 2026-12-22. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
@@ -148,6 +148,7 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 
 | Date | What happened | Source |
 |---|---|---|
+| 2026-12-21 | [Exchange-offer indenture qualified (Form T-3): a debt swap](https://www.sec.gov/Archives/edgar/data/1333274/000119312526505115/d188118dt3.htm) | SEC |
 | 2026-12-17 | [8-K: Chapter 11 filing, plan confirmed / emerged](https://www.sec.gov/Archives/edgar/data/1333274/000119312526501356/d188173dex991.htm) | SEC 8-K |
 | 2026-12-17 | [News: Mercer International wins Chapter 11 court nod to cut $900M debt](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWmFkc2tVelhTVTBfcnFBZ1U2Yl9zZjZCQmdPRDhYWHl1MUhsMFN3eVJtdDRTT1R3NTZLQ09odFlpZ0NTSXVTSWVoU0N3Q1ROSDVXdjRwOVdWZzNOY3dCQ2lJdEZuQTVSWWdHVkZVWVJSVl9VYlFIMkJXU2lfNG5GR29nalJUMnBOOTBJeA?oc=5) | MLQ.ai |
 | 2026-12-17 | [News: Mercer International's Chapter 11 Reorganization Plan Confirmed by Court on December 16, 2026](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTGxMeUFNS1E5bF9oZ3RqU0p0YjNqZUJGbkh3LUE4aDJrTktrM0Q5LU1Kc3IydGF2TjYwLWVndHRhcUhocElNdmJ2alJZVkFmRmt4NDZQSGNhWXRCLTNCQmFWRl95WDJEUUVkNDd3c29feklvakNoenZQTmFReF8tcmpFNEtocERJRlB2bVdFWG5oelRuQllQN080UWFKd2NFaDRCN0FMbjAzZXRTZ3F3TkZnSDJZbkxuMlljNUFoU0R3b29sZHpFLXZTNEdBczhmSzFudg?oc=5) | Kalkine Media |

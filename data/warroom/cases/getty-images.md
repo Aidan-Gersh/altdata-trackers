@@ -1,4 +1,4 @@
-# Getty Images Holdings: restructuring case file (2026-12-21)
+# Getty Images Holdings: restructuring case file (2026-12-22)
 
 Stage: **In Chapter 11** · Size: **$1.9bn** · Ticker: **GETYQ** · Court: District of Delaware · [Case website (free docket + first-day declaration)](https://restructuring.ra.kroll.com/GettyImages)
 
@@ -76,7 +76,7 @@ _Period ends: income items 2022-12-31, balance sheet 2026-09-30._
 
 ## Stock
 
-Last **$0.00** (2026-12-18), 52-week range $0.00 to $1.34, 1-month change -82%, market cap ~$1m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$0.00** (2026-12-21), 52-week range $0.00 to $1.34, 1-month change -94%, market cap ~$422k. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 ## Bonds (FINRA TRACE, latest weekly prices)
 
@@ -93,7 +93,7 @@ Price = cents on the dollar. Rule of thumb: 90+ = expected to be paid; 70-90 = s
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from CourtListener (free PACER archive), SEC 8-Ks, headlines on 2026-12-21. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from CourtListener (free PACER archive), SEC 8-Ks, headlines on 2026-12-22. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
