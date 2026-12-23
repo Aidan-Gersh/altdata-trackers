@@ -1,6 +1,6 @@
-# Credit rating changes: 2026-12-22
+# Credit rating changes: 2026-12-23
 
-Rating actions from 2026-12-15 to 2026-12-22. Downgrades and negative watches come first. **FLAG** = on your watchlist or this week's distressed list.
+Rating actions from 2026-12-16 to 2026-12-23. Downgrades and negative watches come first. **FLAG** = on your watchlist or this week's distressed list.
 
 ## From bond data (exact Moody's / S&P changes)
 
@@ -8,51 +8,61 @@ Issuers whose bonds' rating changed since last week, per FINRA's bond data.
 
 | Issuer | Agency | Old | New | Direction | Bond price (latest) |
 |---|---|---|---|---|---|
-| BBVA MEXICO SA INSTITUCION DE BANCA MULTIPLE GRUPO | Moody's | Baa3 | Baa1 | Upgrade | 101.0 |
-| MORGAN STANLEY | Moody's | A1 | NR | Changed | 56.9 |
-| AIR CDA PASS THRU CTFS SER 2015-2 | Moody's | A1 | Baa2 | Downgrade | 98.5 |
-| AMERICAN AIRLS INC | S&P | A- | AA- | Upgrade | 95.7 |
-| BPCE SA | S&P | BBB+ | A+ | Upgrade | 98.5 |
-| CMS ENERGY CORP | S&P | BBB | BBB- | Downgrade | 97.8 |
-| Enstar Group Limited | S&P | BBB- | BBB | Upgrade | 95.3 |
-| LIBERTY MUTUAL GROUP INC | S&P | BBB+ | BBB- | Downgrade | 98.1 |
-| MAUSER PACKAGING SOLUTIONS HLDG CO | S&P | B | CCC+ | Downgrade | 96.2 |
-| NATIONWIDE BLDG SOC | S&P | A+ | BBB+ | Downgrade | 97.6 |
-| QUEENS HEALTH SYS | S&P | AA- | NR | Changed | 80.2 |
-| RITCHIE BROS HLDGS INC | S&P | BBB- | BB- | Downgrade | 101.2 |
-| SCHLUMBERGER HLDGS CORP | Moody's | A1 | A3 | Downgrade | 97.9 |
-| SINCLAIR TELEVISION GROUP INC | S&P | B+ | B- | Downgrade | 82.8 |
-| SOFTBANK CORP | S&P | BB+ | BBB | Upgrade | 93.5 |
-| TELUS CORP | S&P | BBB- | BB | Downgrade | 93.1 |
-| UNITED AIRLS 2024-1 PASS THRU TR | Moody's | A3 | Aa2 | Upgrade | 92.8 |
-| UNITED AIRLS 2024-1 PASS THRU TR | S&P | A+ | AA | Upgrade | 92.8 |
-| ACRISURE LLC / ACRISURE FIN INC | Moody's | B2 | Caa2 | Downgrade | 84.6 |
-| ANYWHERE REAL ESTATE GROUP LLC / ANYWHERE CO-ISSUE | Moody's | Ba3 | B3 | Downgrade | 98.1 |
-| ANYWHERE REAL ESTATE GROUP LLC / ANYWHERE CO-ISSUE | S&P | BB | BB+ | Upgrade | 98.1 |
-| CARVANA CO | Moody's | B3 | B1 | Upgrade | 100.9 |
-| CENTERPOINT ENERGY INC | Moody's | Baa3 | Baa2 | Upgrade | 98.2 |
-| CENTERPOINT ENERGY INC | S&P | BBB- | BBB | Upgrade | 98.2 |
-| CMS ENERGY CORP | Moody's | Baa2 | Baa3 | Downgrade | 99.1 |
-| CONSOLIDATED ENERGY FIN S A | S&P | B- | B | Upgrade | 104.0 |
-| CP ATLAS BUYER INC | Moody's | B3 | Caa3 | Downgrade | 44.2 |
-| CROCS INC | S&P | BB | BB- | Downgrade | 93.7 |
-| DIVERSIFIED HEALTHCARE TR | Moody's | B2 | B3 | Downgrade | 88.8 |
-| ENTEGRIS ESCROW CORP | S&P | BB | BB+ | Upgrade | 98.1 |
-| ENTERGY CORP NEW | Moody's | Baa3 | Baa2 | Upgrade | 94.4 |
-| ENTERGY CORP NEW | S&P | BBB- | BBB | Upgrade | 94.4 |
-| FIDELIS INS HLDGS LTD | S&P | BB+ | BBB- | Upgrade | 96.0 |
-| MADISON IAQ LLC | S&P | BB | B+ | Downgrade | 98.4 |
-| PARK RIV HLDGS INC | Moody's | B3 | Caa2 | Downgrade | 84.5 |
-| PARK RIV HLDGS INC | S&P | B- | CCC | Downgrade | 84.5 |
-| PROOFPOINT INC | Moody's | B1 | B2 | Downgrade | 103.0 |
-| SOFTBANK CORP | S&P | BBB | BB+ | Downgrade | 89.3 |
-| STAPLES INC | Moody's | Caa2 | B3 | Upgrade | 96.2 |
-| TRIVIUM PACKAGING FIN B V | Moody's | B2 | Caa2 | Downgrade | 107.2 |
+| AAG FH UK LTD & GLOBAL AUTO HLDGS UK LTD | Moody's | B3 | Caa1 | Downgrade | 78.0 |
+| ACRISURE LLC / ACRISURE FIN INC | Moody's | B2 | Caa2 | Downgrade | 86.3 |
+| AI CANDELARIA SPAIN S A | S&P | B- | B+ | Upgrade | 88.3 |
+| AI CANDELARIA SPAIN S L U | S&P | B- | B+ | Upgrade | 100.4 |
+| AMC ENTMT HLDGS INC | S&P | B+ | BB- | Upgrade | 104.4 |
+| AMERICAN AIRLS INC | S&P | AA- | A- | Downgrade | 94.6 |
+| ARDAGH METAL PACKAGING FIN PLC / ARDAGH METAL PACK | Moody's | B2 | Caa2 | Downgrade | 97.3 |
+| ASPEN INS HLDGS LTD | S&P | BBB | BBB+ | Upgrade | 99.7 |
+| BRIGHTHOUSE FINL INC | S&P | BBB | A- | Upgrade | 75.9 |
+| CAPITAL PWR US HLDGS INC | S&P | BBB- | BB | Downgrade | 99.2 |
+| CHS / CMNTY HEALTH SYS INC | Moody's | B3 | Caa1 | Downgrade | 72.2 |
+| CLARIVATE SCIENCE HLDGS CORP | Moody's | B1 | Caa1 | Downgrade | 93.3 |
+| COGENT COMMUNICATIONS GROUP LLC / COGENT FIN INC | Moody's | B2 | Caa3 | Downgrade | 73.1 |
+| CONNECT HLDG II LLC | S&P | CCC+ | D | Downgrade | 62.2 |
+| CONNECTICUT AVE SECS TR 2021-R03 | S&P | BBB | A- | Upgrade | 100.0 |
+| CONNECTICUT AVE SECS TR 2025-R03 | Moody's | Aa1 | A3 | Downgrade | 100.2 |
+| CONNECTICUT AVE SECS TR 2025-R04 | S&P | AA- | A | Downgrade | 100.0 |
+| CORELOGIC INC | S&P | B- | CCC | Downgrade | 86.0 |
+| CRANE CO | S&P | BB | BB+ | Upgrade | 94.1 |
+| CSC HLDGS LLC | S&P | CCC- | D | Downgrade | 44.4 |
+| DELPHI FINL GROUP INC | S&P | BBB | BBB+ | Upgrade | 24.0 |
+| DISH DBS CORP | S&P | B | CCC+ | Downgrade | 97.1 |
+| DIVERSIFIED HEALTHCARE TR | Moody's | B2 | B3 | Downgrade | 89.1 |
+| ENDURANCE SPECIALTY HLDGS LTD | S&P | A- | A | Upgrade | 105.3 |
+| ENEL FIN AMER LLC | S&P | BBB | BBB+ | Upgrade | 66.5 |
+| ENEL FIN INTL N V | S&P | BBB | BBB+ | Upgrade | 95.8 |
+| ENEL FIN INTL N.V., AMSTERDAM | S&P | BBB | BBB+ | Upgrade | 97.6 |
+| ENEL FIN INTL S A | S&P | BBB | BBB+ | Upgrade | 100.8 |
+| ENEL FINANCE INTERNATIONAL N.V., AMSTERDAM | S&P | BBB | BBB+ | Upgrade | 91.2 |
+| ENEL FINANCE INTERNATIONAL SA, LUXEMBOURG | S&P | BBB | BBB+ | Upgrade | 100.7 |
+| ENTERGY CORP NEW | Moody's | Baa2 | Baa3 | Downgrade | 94.9 |
+| ENTERGY CORP NEW | S&P | BBB | BBB- | Downgrade | 94.9 |
+| Enstar Group Limited | S&P | BBB | BBB- | Downgrade | 96.5 |
+| FRANCISCAN MISSIONARIES OUR LADY HEALTH SYS INC | S&P | A+ | AA | Upgrade | 65.3 |
+| GAP INC | Moody's | Ba3 | Ba2 | Upgrade | 93.4 |
+| GARDA WORLD SEC CORP | Moody's | Caa2 | B1 | Upgrade | 100.2 |
+| GOTO GROUP INC | Moody's | B2 | Ca | Downgrade | 51.8 |
+| HA SUSTAINABLE INFRASTRUCTURE CAP INC | Moody's | Ba1 | Baa3 | Upgrade | 97.9 |
+| HANOVER INS GROUP INC | S&P | BBB | BB+ | Downgrade | 94.7 |
+| HLF FING SARL LLC / HERBALIFE INTL INC | S&P | BB- | BB | Upgrade | 98.3 |
 
-## Downgrades and negative watches (28)
+## Downgrades and negative watches (38)
 
 | Date | Agency | Action | Company | New rating | Headline |
 |---|---|---|---|---|---|
+| 2026-12-23 | S&P | Downgrade | Nvidia | AA- | [S&P Downgrades Nvidia to AA-, Warns It May Go Lower If Investigators Find More Dirt](https://news.google.com/rss/articles/CBMisAFBVV95cUxQNjFYSWdNV2JKZTZRVmp4eVVMVVd2UDNYbDdYNXZjRjhiRXQ5WG5EYU45Q3ltYVZnQVFxdUNlUkQ4d1YyME10N1Voc3otVjlXdlZfdVo4U3YwUEhrNnBDdE82UnUxU0dWc1l0X0xqR3lLQVQ0S2oyelptUG52ODRUWVlTV1ZZV0JROVVYWmJBM3RQSjZoTFFsRlhHMXdRMEJiQnp0enpjVFZrdEREUUJ1dQ?oc=5) |
+| 2026-12-23 | S&P | Downgrade | Nvidia as Huang Unveils an Emergency Plan |  | [S&P Downgrades Nvidia as Huang Unveils an Emergency Plan, but No Heir](https://news.google.com/rss/articles/CBMie0FVX3lxTFBHMUJYSzhCVWJibWZwaFhCWXVBWlFscV9uZll4UVVBTFFaYUtHNkliS09SQkxFSFo4bUVRTnpBVkw1VTZLQUVjZnE4TmNHVnJRYTBmem5RX1NYMkFZZl9XUjhadzNRNjY4emRrdmZfV1EzOWktRllWY3lWcw?oc=5) |
+| 2026-12-23 | S&P | Downgrade | Nvidia by one notch amid governance concerns. |  | [S&P downgrades Nvidia by one notch amid governance concerns.](https://news.google.com/rss/articles/CBMiigFBVV95cUxOY2VmTkNhLVo4eXNxamg2c1haeUFBWVZ1Z0Z4R0VMQTdhaDl6VnVFOEZ2NkpQVlJoWENKSlBYZTJQWFpJRGIxMVJjeWg3NFg4dmtyX0dwRDdZSUx2SE5qZEFINmhrT3h2VHc2bFYtaV94c25DSFV5RF9TakF6VXE0T190RW82LVBhSEE?oc=5) |
+| 2026-12-23 | S&P | Downgrade |  |  | [Nvidia Stock Price Falls 4.6% After S&P Credit Downgrade as US Chip Export Curb Raises Fresh China C](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeGNSaFB3VjVjb3hhb0VxV0hfUkh6T0xlWFF1blNWdHoySFZFaEh6Rl9FdnZDTGtPdFdDaVhNRmdWclI1TldLbGllVG5zX0tZbzkzMkxuMi1jY0d6VlZ1eGh0U1U0WGdibDYyMU5rekwwRFZVQURjTF9KQjU0enAzUGFZRjNaR0ZMX2RudFJtTTRfbjhIQ1JCZnBxeXdPVkNMaE5HNHRTeGJmdzZiLXBrVGhyWno0NFJtT0c5aHh3V091ZmNrdmcxZWR1YWJPb1NHVjdLTVJzTDNYQkFmSnc?oc=5) |
+| 2026-12-23 | S&P | Downgrade |  |  | [NVIDIA Hit by Credit Rating Downgrade as S&P Flags Management Concerns and China Chip Probes](https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEVmVXdsMERudTdmMXRmQlAxX3ExNjRkLVBnUHIweV9wRnZkT2ZKVUZQN2c3VkZxT0ZwcjJhdGJsVjIyNmw2RW53UU54eDFxWlV5VThZallRZ0gyQWxiUEFDVVpmRkl2aWY0c21ocS1EMTZVdGJrYlAzT29RRDd0YURvamdrMVdaeGc?oc=5) |
+| 2026-12-22 | S&P | Downgrade |  |  | [Nvidia Stock Falls Nearly 5% as S&P Downgrades Its Credit Rating](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLUxQQy10OWNCWG5OT3RwVXpkRlkwSHFpZVI4bTgyaDM5YVFtbk9FeTFTalR2N3ZKXzFBSlc5SXFZTmxORHZqVWN0cjFGeE9HcTlhVUdoUmtad0MtZGdFSkl5T2JXTzBoa05NLXRobFk5UXhtR3VfcmViQk9FZTlLT1k5TXNLNFZtRUJ4NGxleE5YbnMxaVJiVF9GRGFXYjBkT2pDNk4xTWQ?oc=5) |
+| 2026-12-22 | S&P | Downgrade | CSN | B- | [S&P downgrades CSN's rating to 'CCC+' from 'B-'](https://news.google.com/rss/articles/CBMisAFBVV95cUxQYUJpVTN3VjhweGVxMDladXJCWEcwdDA4YU9nbmczOGljejZBWjFoOVFZb2VqU3pkM05nNHNsWTlOamRmVWhsel8wOUlDZ1dITW8xZU5GNjl1OEU0M1I1YnBaMGZNSV85emI0a2Y2SktIQW1xa0QyYWtVcnNWaTl2M0ZZQWhQTndWc0s0UFU5NlhBa2w0OE56U3psblFvenViUjVUZFIwMlRBUDBoanJrMA?oc=5) |
+| 2026-12-22 | S&P | Downgrade | Nvidia over governance concerns |  | [S&P downgrades Nvidia over governance concerns, warns of further cut](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRzhhQzQ5UXE4RXR5QUxXWU5NQ2pYMThBcy1TNzdVZEQyQW1fZkgwT05xOE0wS0docDNrOEVfdEZackpuRjJNdkdvSDIteldydFoteDA2bDVGdjduanJiblV5OTlOTTNBSlpGb2tKbGFJdUpjQmhzUXE2ZGQ3S1JDcHBJWDZUandrdE1DcngyOTRYV3pF?oc=5) |
+| 2026-12-22 | S&P | Downgrade |  |  | [Nvidia Shares Fall 4.6% After S&P Downgrade and Passage of Export-Control Bill](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CRzI5amlBSVNNV3NwQ3NkUWc2aUNmLXJNa09wdTNIWV9kTjhETEh2SkNjNTZFVjJYOEdaUnVFSE9LNGpNVW8tSWgyelFCSm1CMW9OXzAxRlVDcVl3MFdPWGdR?oc=5) |
+| 2026-12-22 | S&P | Downgrade |  |  | [Why did Nvidia stock crash today after S&P downgrade? Will Trump's decision on the US China chip exp](https://news.google.com/rss/articles/CBMirAJBVV95cUxQRUV1VVJCYUo1UjhreTJwY2FEM3FpWWZqVHFSMEFMUEdId0xqNmdUYW1UODVSUFhoemo2NkVIaW5waHJMY2VvSG5EWkVNY29JbHhySWFSZUc0OWIyT2FoTHhlTUx5MkY2b0luU2J4YXNhaURDbjhkYmdsaWFtUDhXQnpMYUt3RTFRY1BDVURLRVNzLVFZQi1FV1BCSWhxMXVLRHhjM2Y3VEU5NkEyVktwbk9aNTgtQ1RDLVVDU3hxWHhIMVVQQURpYzVveXJ5dFZuN2taN3FwazZTU3lsUVRxbm0tZFRjaEZ0eTJFZVpfRTBjc1MxWU5IM2Nid3hRVUEtNEVpVVVDb2dvbi1zdTgyWWg1WUZaSW9xdm90SEszLVJDdmZGeTZyTGEwNm3SAbICQVVfeXFMTmZnN3pmS1NmWTVaWVJNUmtlNnFUb1RJeVgycDZLR1hWVlhPTnhDR0N5THd5b1F1Si13MzBTVDZ3Y1YzLVRpaEFsWkhLS3BQQldHcWluei1yalN0R0V1bFVadXBPNXVZSXdmY3pfc3FuRGkxMWk2dG1OOWdtVVFBNFdkamZoTnBRdDlaUU9pNnlkNmN0bXBiQXkyQ0p5OWxyN2pyaUhjWWJ3UzdPSmpyNGhpU1d5VUFOZXAyQXV3S0k5dmo5TW54ZVVubFdKNTVOUmRSOURLT3o1SS11Q05DSzVVVWhoZlZoY1BOeE9lMzBXQl9kODFrWHZVaVBtTEJBYnBuU3BWbzlQYjRQczEyRm43RHU0bzFhb1NCRllXMUhHLWVqVDhPYXV5bnk1Q0ZxR0tB?oc=5) |
 | 2026-12-20 | Fitch | Downgrade |  |  | [BMCI stock: Fitch cuts rating after Holmarcom ownership change](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNFBEdDRidC12N1VZQmVtTjh5cFNTNGRCbzB2V195S1pEQ1lGX0FheHBURFR4WllJYzhUMnpuNnhyamNXX0h2SURYTUoxUlFJaE95ZENfUEpabVU3YVhlRF9ER0lXWjh4Z3U0VHlzMzNodDZ3cGZ0UDBfS3ZiMWtOR2NVZGo0WXdBaEw0SUpkSFZLU2cxTFF1MklYcDAxTnhHWE5ROW5nelFmb3R4V0hxaFEta0JkaU9EaXRZcg?oc=5) |
 | 2026-12-19 | Fitch | Downgrade | Kenya |  | [Fitch downgrades Kenya’s credit rating citing tax U-turn](https://news.google.com/rss/articles/CBMibEFVX3lxTFBQMGR2dGk3N3ZGVGdHNFNVN1JvbmlvMmlqOHowcFhQZ1h2cC1ZRTVKUE1acTJDR09GWVNzc2xDR2g4ZU1Sdk9jU0RuWDRBZlU4Y0NOMFZ5a2tENGR1d2ZtZHExaUwxLS1KOGtJVw?oc=5) |
 | 2026-12-18 | Fitch | Downgrade | EquiTrust |  | [Fitch Downgrades EquiTrust, the Insurer Sold by Magic Johnson](https://news.google.com/rss/articles/CBMisAFBVV95cUxOTUUyenJqb3JCcHNyWWRVY1lWdkFnb2RNSEJFaGhSS3lWSC1QeTd6MUViaXY3RUNETUVvcVhpQXZUbDBKc1FLX3pQMnNmQ0t0RFVSb0l4Yk43cFQxUDVUVlBIbm9YdjlBVnZEWWdWelFoMTRvTUl6RHN3X3VtS0t5RkFmMEZzN2lYUWMwVDFPd3VJX1FMc08xQUllYmtaWU50Z3BEZmsxcXFub3FCNnRvag?oc=5) |
@@ -64,9 +74,10 @@ Issuers whose bonds' rating changed since last week, per FINRA's bond data.
 | 2026-12-17 | Moody's | Downgrade | Xavier University |  | [Moody's cuts Xavier University's bond rating, president says this is the groundwork for long-term su](https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ0xxTWw4eDRxSnNxcVNpdUpPOG16Rk5tZ3VLUU56UGpIczFaQjA2aHNQeEdRaFVfMzktSFFGV2x2LXRxOVJXejAyb2Zsd3h3TXo2NG9kN1NRQk96TUNrZ1RBMmNOX3B1czVhQnFDdGl4MlpTRW9kdkV3cFpWcHh1VlZ6dFdGd3BIQTVwSnlHUmh6VG5jaDhJb0sxM25kci1vaEQ2TDdDbGR2RTJ2OEE?oc=5) |
 | 2026-12-16 | Fitch | Downgrade | Canada s |  | [Fitch downgrades Canada s credit rating](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdVp5QXk0SlJaV0M3Y2kwOXltTHhRdUFSMHFkRElrcXNaeVBVeGp1RTk2M1pmWklHUVBKaHhzZGxZRDBFVjR3TmZOY2I0NTVfdUR0RDVDbVBGMGhOTDI2WEJkNDZiLTRfS3RLUnl6WVZseFNycGFUaUFXaXZDOU9FcFpsRzIxMUNZNkhZ?oc=5) |
 | 2026-12-16 | Moody's | Downgrade |  |  | [(IEP) Icahn Enterprises Shares Slide After Brett Icahn Steps Down and Moody's Downgrades Debt](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN0ZZNlNWTWRncTQzLWkxT1Bta0pkMEdCS0VoR2stZzZ5ejZaWnFzY0NNT1ZrckctYnE5NUgtQXlRYWQ3NTlnUFpNNnhpN0J2UExwSlRycE5CZ2x0UFRLdUJpUHh6Q2lMemN3OUxVak03T0tHQ2FRZ2xuYnpsX1ByT1pwQk9mVm9xWUl1ZHBlblgwelNSQWZpbksxUEZKNGs0U09yZkdQZEZ6Z1JDdW1yVVhlSDFKVWJsRDZhb1JYTXFtaE81amFPXw?oc=5) |
-| 2026-12-15 | S&P | Downgrade | Ukraine |  | [S&P downgrades Ukraine credit rating to ‘selective default’](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04SjN1TDFzVEhXWmV1QTRqRU10T2VILUNqRHBiLWg5OXJFa3FZdVVVbl9fR0o4N0VMV0hCMmtwbk00V21uNVgyUGlBU2FIYmFud0NwbnpGR19WZUYtdE1ydFlEdFJCcE0?oc=5) |
 | 2026-12-18 | Moody's | Watch / review for downgrade | Hungary |  | [Moody's puts Hungary's MBH Bank on review for downgrade](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVzM3OGRSV2kxaWVIeThuZXRBa0xRWnR0ZGNlY2lPeWxidGstSUwwNjliaG40ODZGMm52WTZpZHJDU1FSU2tsOWwxMVNEcWRkMVlsdzlaOGh3UDhyd2dlTnlOeTdyamM2aUZFSFJYaWdOemZLb2NHNmw1cnZaSkRQR0hWTGJiM3p2eWNIck1RLVJGVW9XQUlzOTRqamFadW10ODY4ZEMtSG96RmhMdkhVaVlTWjdQMGJfQ2ZVZWUzeVlNdWs?oc=5) |
 | 2026-12-18 | Fitch | Watch / review for downgrade | iifl finance |  | [fitch puts iifl finance on rating watch negative](https://news.google.com/rss/articles/CBMimgFBVV95cUxPN3dCYWFGamZXX3dVMGdNMXR4Si10enlYOVlPTk1GVUVCNTZhUGMwSWd4c1p3elNUVlBRR3pXSEQ1ZTJhdkpneDlVb290UnFraU54czB2U3liUnVPZXdkZ01lY28zWFZGNkRjMVBCRTlCektZdTJ4ZHc5X2xXV3hkRVBzb3NRdi1RQldmd1BheDNhTEhmT0pPUjJR?oc=5) |
+| 2026-12-23 | S&P | Outlook to negative | Nvidia | AA- | [S&P Downgrades Nvidia to ‘AA-’ With Negative Outlook on Governance Concerns](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uRmZFVFZWOWZIMUNPbnBqN1ljZFI1M3M1MG52SHZhUjg5VkpaN0l1M3pORTAwbmRVRU9hMlBQRTBSd2I4U2VnMUJwYmFJZjlIRzVhTldZS0dvc2s1eDMydg?oc=5) |
+| 2026-12-23 | S&P | Outlook to negative |  | AA- | [NVIDIA Dives 4%+ as S&P Downgrades Stock to 'AA-' With Negative Outlook](https://news.google.com/rss/articles/CBMihgFBVV95cUxPSUU1T3FFVkZUbEkzcTV4c0FXbjBxZTNTUmVrYUlaUW5DOU5rdGs4Ym5fcWdWX1ZaRlJyZWZXOXRPSGs3WXNIYWVkVS00UU1Yb3czTms1UUxTVjFOZzQtc1d1X0JWVFVWOGhpVFBaVWVfZkYyei1aeWpYQjNTOWxxb3FZY2FSUQ?oc=5) |
 | 2026-12-21 | Fitch | Outlook to negative | Prudential Financial |  | [Fitch affirms Prudential Financial’s ratings and keeps outlook negative](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR3BRTTRwVDhqMWVNWUNMdEo4QmdFV3NDb3NiRUZGU2dCVDNQU3NTVGJ3ZGtYLXZpRG5sWS1VNFh2Tm9JQmpIU0lraUhsdTZ2Um1WLS10eXpwbzdmYVBRVGJmSHRxTzRyTEZnQkpHR2dGR05YN2dJNExqYklKV0JJVkZ3eVh1aVN3NE83aDBRS2ktWWVib2xIY0huWUk0dk5PLS1kYmVxZy0?oc=5) |
 | 2026-12-19 | Moody's | Outlook to negative | Volkswagen |  | [Moody's Cuts Volkswagen Outlook to Negative](https://news.google.com/rss/articles/CBMifEFVX3lxTE1nTWtSMndOMFdoY0dvcnZMVnNPc2M1WkIwVEhrVXFOSFpyUDByQm1WbzB6cEN6bVh1RFFEYndZYkFwemdRZFBkNzNueEt6OGxvb0g5OUdWa0FiWTVNdzN2bm04OGlneFZyQ2RESVNTVU5SWkVGSEVnbnBmRzc?oc=5) |
 | 2026-12-18 | Fitch | Outlook to negative | Kuaishou | A- | [Fitch Cuts Kuaishou's Outlook to Negative, Affirms 'A-' Rating](https://news.google.com/rss/articles/CBMisAFBVV95cUxNWTc3aEE3SktHamNycUQ0V0pHUnhrQW1BaTFmem1pRVdqMzYwQ1hERlhUS2MtWGtjV0NxNlQxMlkyQk5BVl94WEhuRmNLTE5KaldRbTFTQWJkdDVsSHFZX0s2Nm5QZmRycjZWeFJGVnZMeHc3Uk41Tm5QWEkyNGtXSnZBZXdYNnVRSmFwR2FMOUVlY2F0OUN0SjkwZVZLZjlxQnNNXzZocm9uZ2ZRS2pjMw?oc=5) |
@@ -80,9 +91,8 @@ Issuers whose bonds' rating changed since last week, per FINRA's bond data.
 | 2026-12-17 | Fitch | Outlook to negative |  |  | [Fitch Moves Down KUAISHOU-W Outlook to Negative](https://news.google.com/rss/articles/CBMilgFBVV95cUxPVHpKYTJnempyZ21HS0RnYmtyZTNKZ1JqbXp0UWhyWm5fakpsMy1SV3Q2LW1Pek9mRjV4NnlEYjd0amF5MnNHVlVlUU84Q3RndU8xc0Rld0NxVkE1YzdPa2hONXRkenE1Y1VXcC02aVd0cmp6b3V3dDd0Rzd3S2paSTBHS0M2bGxsU1FSTTBENmJsWHVENlE?oc=5) |
 | 2026-12-17 | Moody's | Outlook to negative | Baa3 |  | [Moody's Ratings Changes Colombia's Outlook To Negative From Stable Affirms Baa3 Ratings](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOR2hBcHJ6NHNvSi1HNHQyNmhrcGN1enRLN3dFMlZ1aGp6V3JnTXA3cXNONmxqMWxXVlhoX0lkZU1GM0NYemF5RWcydllSWVQ3WWZRVk1salNYc3o4VmVmcjRwOVBWNllJU3h5WTZqRUlwWjM5ZHExWm5SdzBmbTY0SGUtS1lXd0w3MWF1aDZNNVBPajFnY1NKbFF2Rlg0aUZuQWwzajZLYktlT2p3VGUyYWtiLVBRbVVZQXRaWi1hZ0xMNmdBTzhkVGo3VGlzblBhYnhDbmVKZ0JUSzNTTE04bXZUOFdhb0FDSEgzanRR?oc=5) |
 | 2026-12-17 | Fitch | Outlook to negative | Roehm |  | [Fitch cuts Roehm’s outlook to negative as Texas plant ramp-up lags](https://news.google.com/rss/articles/CBMimAFBVV95cUxOUzhtYzFLNWtXS2Uwdk1IR0RwczJBUHBRN2dwUVVRckE5a0RTNWxRODVvQ3Rnd0ltSHFaS3ZkUWhieXZvZFdKb1Z0R2VoVGlQWlVIZjRmQVpyekJEMXZJc2tEVTRWZzFvOEJlSGs0MzIwNHZKSjViNjMzRHVnY0VTWGNZMVpZT0RYUm92VGFzTE5wbXoxcXVJdg?oc=5) |
-| 2026-12-15 | Fitch | Outlook to negative | Alupar |  | [Fitch cuts Alupar’s local-currency outlook to negative, affirms ratings](https://news.google.com/rss/articles/CBMilgFBVV95cUxNeFNQOERxNHFMSzlTTUcxV0t4cXFkOWp6dUNTN2FxOXRqN1FNMVNTdWhGaFh3NEZhbWdKVGRjelZDdXhzelBWWDFORFhQbjgxa3lIb2doNGdlZ09maTBWX0VjeXNFb3NodjJzdVM3ckl6RzRNSFZyVUZJUHB4ckRORWlPMWdIVTJlVzh0QTRZT1ZYSzhnVkE?oc=5) |
 
-## Upgrades and positive moves (33)
+## Upgrades and positive moves (27)
 
 | Date | Agency | Action | Company | New rating | Headline |
 |---|---|---|---|---|---|
@@ -113,14 +123,8 @@ Issuers whose bonds' rating changed since last week, per FINRA's bond data.
 | 2026-12-17 | S&P | Upgrade |  |  | [Sompo ratings upgrades continue as S&P lifts International and Aspen subsidiaries](https://news.google.com/rss/articles/CBMipAFBVV95cUxONkFHYXNqeFpxMDB0SW56YkY4RjJyWnA3UWVJSmZiMzZONVJLWGRxNjVsbUFLeHRQbHRxTkRjRFhhVzZoTmN1ZE9rcmxtRUl6U2w2djJXYkVienBFbUJpV0tjZXc1VHdyQWV6c25fTTlkVl81TGVwTXlSY0hJdy1NWkhXbkdUMVRuTnNhalRLYUdfNEZlRkdwWHZoeTczM245Q2lqMQ?oc=5) |
 | 2026-12-16 | Fitch | Upgrade |  | BBB- | [Titan: Fitch Upgrades Credit Rating to BBB-, Above Speculative Grade](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMF9GM2t5bGdpOUNkVHRUc2xlVnVmcDB0TFFsVDNlRnZVdlg3MVNjdkxUWHBhMHh4Z3Y2OUpHQkQwc3RJakUwR01rTmlZaWVuYlhka20yc3hxLURJLU5lcFREWW9mOV9EbFI2bFRtMUQ1VHZidXJ4Z0ZVaHFIblNFV3JVUFdNV1NvRzVEOHk3VzR1UURzYVVJTm5WQ0ZReWdqRnJmbGhVOUNUc2l2LUVCTFoxT3h6TC0xMXh4MEdhZWlGUQ?oc=5) |
 | 2026-12-16 | S&P | Upgrade | Tokio Marine |  | [S&P upgrades Tokio Marine to AA-minus on business and asset diversification](https://news.google.com/rss/articles/CBMivgFBVV95cUxNcFctWVNrR0xjV0JiZHc2SmtSOGk1SVJfUHpyQUJ1d1VORzNlMVczbHYzaGhqRmhJemxYVlBweFQzclQ0aWlGTEY0TTdtNXJ3dGh5SWx5TEo2YzRBZkdweVpFcWZWdkM4aUh0ekJBa2czV3ZlcWlVaVRDTUNaUHV4c3pKNVJqR1l3NlpWY05WU2pyTXBFWFNFME5Wd0x4VWlwV3BtaHFGLVNpVlB4VXFwVTYyWnh2b3JSWGtqOVdR?oc=5) |
-| 2026-12-15 | Fitch | Upgrade | Nokia |  | [Fitch Upgrades Nokia's Rating Outlook as Finnish Job Cuts Wrap Up and AI Network Trials Advance](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOdkFlMEJVZXlrZi1PcDdKYW9Jb1ZHemhGSk9SWGtBS3lITGtuZHlBWjVKV2VXWmFlWVl6YzhZVUYyWElDcGRVTW5OYTRoQVJRSWVISkVYMVgtbU1FMkxtZ0FnTlMtQV93S1JBLWFOQllucWRDZkdrU09ZcE45Z0p5ZHotVUl1aVJ4TFRTbUN6bWVPTUs0djVnMG05czhWWl8weTI0eTNBQzZjajk4eFN6S0tOTkRMdnNLcXY2bXNSMmtDYldyZ0FIOG80UFl5MnlKYWxzNXluLUt4UzhGSER5NzJzaTFrRGRUNEF1TG9hUWpnLTItU2NBTzgxbw?oc=5) |
-| 2026-12-15 | Moody's | Upgrade |  | Baa2 | [Moody's upgrades ratings of Southern Gas Corridor CJSC to 'Baa2'](https://news.google.com/rss/articles/CBMilgFBVV95cUxQWXRiNk9BN2g3U0NhMnJoalRkX3J6ckF6Y1FUWnVZN3JHeVg2cmxHcGd6RjZIUFQ5dV9xWEh1WS1JSDR1b29JVFVUYzNLYVVrN0RDTFY1alVRaklzWkVVdExUMS03b2wydTB5WExxdVNuTmN3UUFhd1dUV0MyMlQ2S290bW9VMGwwVEFNek5HRUREbzFQZmc?oc=5) |
-| 2026-12-15 | Fitch | Upgrade | Kite Realty Group | BBB+ | [Fitch upgrades Kite Realty Group to BBB+ with stable outlook](https://news.google.com/rss/articles/CBMirwFBVV95cUxNalRnNVhlY0tBR3VNejI3aDVrTng0eWg0VU1jY21ELU1BaXV1VndYNTYtNk5oT1RDaEdyVVFXY3o5amJsZE8wOEF3aGVNQm5pLTJPTExubkUwb1RWU21qUVFrdThTRUFXdHpUaWdLZXlqb1k2S2pNSUo1R05qajBYSGwzOExfMkRmcklpNm5USGlRVTdvb1ExR0RHV2ZGOUxER2FSZURNUjMta19LbGxR?oc=5) |
-| 2026-12-15 | S&P | Upgrade | Enel |  | [S&P Upgrades Enel on Operating Performance Strength](https://news.google.com/rss/articles/CBMipwFBVV95cUxObGgwVnJuVzROckJNNnpySXVFT3JPZjBFc3dVdDJLSnBwTDUxWmx2MUtHRGJHaWRqaHhlU2QwaHBSaW92V2pSVFAtdXVGSVhBbUk4WkNSekhXZExfZGdfQ1FPcjlrQndkSjNQTlpSbFZaM2ZqaTNzZmx0ZURORy1RTWxyR21pNXpVbzNXTDFxbHZGeUZuakpEODZ0TnRQN3pqWjBxUFR6MA?oc=5) |
-| 2026-12-15 | Fitch | Upgrade | Titan |  | [Fitch upgrades Titan to investment grade with stable outlook](https://news.google.com/rss/articles/CBMilgFBVV95cUxQTGwtaEo1TmFfOUhDOUVDdmhWdklKOXBFLVVtWndXUzN1REdIWXpBT3RCUFgxcGhIcW9JOVJzTXAzcjE0ekpTWE5OR3J4VnROZjRhZ0tZSXpRRUJkcEU4Y3JHWlF4MkdTaFZma0RfWnVVYW44dEhzRDhaV21hYl9VRVBDZWJZcUJCMDIzbnJKdzQ4dmQwd2c?oc=5) |
-| 2026-12-15 | Fitch | Upgrade | Banco Compartamos’ Long-Term Global | BB+ | [Fitch Upgrades Banco Compartamos’ Long-Term Global IDR to BBB- From BB+](https://news.google.com/rss/articles/CBMivAFBVV95cUxQaWNrRmllMVNyZlRtZk9DeGVVMkZYNHhyTmtHQUtENk93ZlktVWRxeTBTMU43VGFyWDczejFmZlNHQlh5Y2lIMUhLMWI3SmhGWWI1dm9PQVZvaVNYRG1VcXdIcGhqZnkwNDJDak8wYkRkWE80SmQyT3NTMzJWZWJwQ2VvLXY2YXVfZWNobFdZWXh1dlVzN2lsMHJwOFdmTUg3WVN1WDZmUWlvc0VjX19rOTRyU2ZvMzFyb1lXdg?oc=5) |
 
-Left out: 7 structured-finance actions (CMBS / CLO / ABS classes) and 4 government / municipal actions. They're in actions.csv.
+Left out: 9 structured-finance actions (CMBS / CLO / ABS classes) and 4 government / municipal actions. They're in actions.csv.
 
 ## How to read this
 
@@ -133,5 +137,5 @@ Left out: 7 structured-finance actions (CMBS / CLO / ABS classes) and 4 governme
 
 | Source | Result |
 |---|---|
-| Google News | 15/15 searches ok, 71 rating headlines |
-| Bond data rating changes | 133 issuer rating changes |
+| Google News | 15/15 searches ok, 123 rating headlines |
+| Bond data rating changes | 79 issuer rating changes |
