@@ -1643,3 +1643,676 @@ run_date,store,ticker,variant_id,product,variant,core,event,old,new
 2026-12-22,Stanley,private,53975059431784,The Transit Flip Top Mug | 16 OZ,Lalalavender Cupid Shimmer,True,new_item,,40.0
 2026-12-22,Stanley,private,53975059464552,The Flowstate™ Mini Bottle | 7 OZ,Sweet Cherry Love Bomb,True,new_item,,22.0
 2026-12-22,Stanley,private,53975059497320,The Flowstate™ Mini Bottle | 7 OZ,Tart Berry Love Bomb,True,new_item,,22.0
+2026-12-23,Liquid Death,private,42956731842769,Death Western Shirt,Indigo / 2X,True,new_item,,58.0
+2026-12-23,Liquid Death,private,42956731875537,Death Western Shirt,Indigo / 3X,True,new_item,,58.0
+2026-12-23,Liquid Death,private,42956731941073,Death Western Shirt,Indigo / L,True,new_item,,58.0
+2026-12-23,Liquid Death,private,42956731973841,Death Western Shirt,Indigo / M,True,new_item,,58.0
+2026-12-23,Liquid Death,private,42956732006609,Death Western Shirt,Indigo / S,True,new_item,,58.0
+2026-12-23,Liquid Death,private,42956732039377,Death Western Shirt,Indigo / XL,True,new_item,,58.0
+2026-12-23,Ghost,KDP,43125027373233,GHOST® ORNAMENT,Default Title,True,removed_item,14.99,
+2026-12-23,Ghost,KDP,43589910626481,GHOST® CEREAL BOWL,Default Title,True,removed_item,14.99,
+2026-12-23,Ghost,KDP,43589953093809,GHOST® CEREAL BOWL | BLACK,1 Bowl / Black,True,removed_item,14.99,
+2026-12-23,Ghost,KDP,45335871062193,GHOST® GREENS | ACAI BOWL,30 Servings / Acai Bowl,True,sold_out,,
+2026-12-23,Ghost,KDP,46263433822385,GHOST® IN THE PIT TEE | WHITE V2,L / White V2,False,sold_out,,
+2026-12-23,Ghost,KDP,46333146202289,GHOST® CORE WAFFLE HOODIE | CHARCOAL,XXL / Charcoal,False,sold_out,,
+2026-12-23,Ghost,KDP,46434061418673,GHOST® ORNAMENT | OG,1 Ornament / OG,True,removed_item,11.99,
+2026-12-23,Ghost,KDP,46591925682353,GHOST® LOGO SHAKER | WAVELENGTH,1 Bottle / Wavelength,True,removed_item,13.99,
+2026-12-23,Ghost,KDP,46700788809905,GHOST® INSPO HOODIE | BLACK,XL / Black,False,sold_out,,
+2026-12-23,Ghost,KDP,46701210304689,GHOST® CORE LOGO HOODIE | COBALT,L / Cobalt,False,sold_out,,
+2026-12-23,Black Rifle Coffee,BRCB,42684926066784,Vintage Logo Pullover Hoodie,Charcoal / M,False,sold_out,,
+2026-12-23,Black Rifle Coffee,BRCB,42751989579872,ParaMug Company Logo Long Sleeve,S,True,restock,,
+2026-12-23,Black Rifle Coffee,BRCB,42958985166944,Liberty Roast,K-Cups® / 22ct,True,sold_out,,
+2026-12-23,Black Rifle Coffee,BRCB,43140223926368,Just Black Mug,Default Title,True,sold_out,,
+2026-12-23,Black Rifle Coffee,BRCB,68056470421600,Sleighcation Bundle,S,True,new_item,,107.99
+2026-12-23,Black Rifle Coffee,BRCB,68056470454368,Sleighcation Bundle,M,True,new_item,,107.99
+2026-12-23,Black Rifle Coffee,BRCB,68056470487136,Sleighcation Bundle,L,True,new_item,,107.99
+2026-12-23,Black Rifle Coffee,BRCB,68056470519904,Sleighcation Bundle,XL,True,new_item,,107.99
+2026-12-23,Black Rifle Coffee,BRCB,68056470552672,Sleighcation Bundle,2XL,True,new_item,,107.99
+2026-12-23,Black Rifle Coffee,BRCB,68056470585440,Sleighcation Bundle,3XL,True,new_item,,107.99
+2026-12-23,Allbirds,BIRD,32474160758864,Women's Tree Breezer - Jet Black (Black Sole),6,True,restock,,
+2026-12-23,Allbirds,BIRD,32474160988240,Women's Tree Breezer - Jet Black (Black Sole),9.5,True,restock,,
+2026-12-23,Allbirds,BIRD,33179620868176,Women's Tree Runner - Jet Black (White Sole),5,True,removed_item,60.0,
+2026-12-23,Allbirds,BIRD,33179620900944,Women's Tree Runner - Jet Black (White Sole),6,True,removed_item,60.0,
+2026-12-23,Allbirds,BIRD,33179620933712,Women's Tree Runner - Jet Black (White Sole),7,True,removed_item,60.0,
+2026-12-23,Allbirds,BIRD,33179620966480,Women's Tree Runner - Jet Black (White Sole),8,True,removed_item,60.0,
+2026-12-23,Allbirds,BIRD,33179620999248,Women's Tree Runner - Jet Black (White Sole),9,True,removed_item,60.0,
+2026-12-23,Allbirds,BIRD,33179621032016,Women's Tree Runner - Jet Black (White Sole),10,True,removed_item,60.0,
+2026-12-23,Allbirds,BIRD,33179621064784,Women's Tree Runner - Jet Black (White Sole),11,True,removed_item,60.0,
+2026-12-23,Allbirds,BIRD,40208006578256,Women's Soft Merino Tee - Natural White,L,True,sold_out,,
+2026-12-23,Allbirds,BIRD,40356479500368,Anytime No Show Sock - Rugged Beige,S (W5-7),True,new_item,,14.0
+2026-12-23,Allbirds,BIRD,40356479533136,Anytime No Show Sock - Rugged Beige,M (W8-10 / M8),True,new_item,,14.0
+2026-12-23,Allbirds,BIRD,40356479565904,Anytime No Show Sock - Rugged Beige,L (W11 / M9-12),True,new_item,,14.0
+2026-12-23,Allbirds,BIRD,40356479598672,Anytime No Show Sock - Rugged Beige,XL (M13-14),True,new_item,,14.0
+2026-12-23,Allbirds,BIRD,40723166724176,Women's Soft Merino Tee - True Black,L,True,sold_out,,
+2026-12-23,Allbirds,BIRD,40832468058192,Women's Tree Glider - Blizzard (Blizzard Sole),8,True,restock,,
+2026-12-23,Allbirds,BIRD,41206420242512,Men's Tree Runner NZ - Natural Black (Natural Black Sole),11.5,True,restock,,
+2026-12-23,Allbirds,BIRD,41206425223248,Women's Tree Runner NZ - Blizzard (Blizzard Sole),9.5,True,restock,,
+2026-12-23,Allbirds,BIRD,41222391103568,"Women's Cruiser - Natural White, Taupe Blush (Blizzard Sole)",6.5,True,sold_out,,
+2026-12-23,Allbirds,BIRD,41243558772816,Men's Wool Runner NZ - Dark Grey (Light Grey Sole),11,True,sold_out,,
+2026-12-23,Allbirds,BIRD,41243612348496,Women's Wool Cruiser Slip On - Medium Grey (Blizzard Sole),7.5,True,restock,,
+2026-12-23,Allbirds,BIRD,41243786084432,Women's Soft Merino Tee - Deep Navy,L,True,sold_out,,
+2026-12-23,Allbirds,BIRD,41268090306640,Allbirds Wool Slipper - Light Tan,W4.5/M3,True,new_item,,30.0
+2026-12-23,Allbirds,BIRD,41268090339408,Allbirds Wool Slipper - Light Tan,W5.5/M4,True,new_item,,30.0
+2026-12-23,Allbirds,BIRD,41268090372176,Allbirds Wool Slipper - Light Tan,W6.5/M5,True,new_item,,30.0
+2026-12-23,Allbirds,BIRD,41268090404944,Allbirds Wool Slipper - Light Tan,W7.5/M6,True,new_item,,30.0
+2026-12-23,Allbirds,BIRD,41268090437712,Allbirds Wool Slipper - Light Tan,W8.5/M7,True,new_item,,30.0
+2026-12-23,Allbirds,BIRD,41268090470480,Allbirds Wool Slipper - Light Tan,W9.5/M8,True,new_item,,30.0
+2026-12-23,Allbirds,BIRD,41268090503248,Allbirds Wool Slipper - Light Tan,W10.5/M9,True,new_item,,30.0
+2026-12-23,Allbirds,BIRD,41268090536016,Allbirds Wool Slipper - Light Tan,W11.5/M10,True,new_item,,30.0
+2026-12-23,Allbirds,BIRD,41268090568784,Allbirds Wool Slipper - Light Tan,W12.5/M11,True,new_item,,30.0
+2026-12-23,Allbirds,BIRD,41268090601552,Allbirds Wool Slipper - Light Tan,W13.5/M12,True,new_item,,30.0
+2026-12-23,Allbirds,BIRD,41268090634320,Allbirds Wool Slipper - Light Tan,W14.5/M13,True,new_item,,30.0
+2026-12-23,Allbirds,BIRD,41268090667088,Allbirds Wool Slipper - Light Tan,W15.5/M14,True,new_item,,30.0
+2026-12-23,Allbirds,BIRD,41271031660624,Anytime No Show Heel Grip Sock - Blizzard,S (W5-7),True,new_item,,14.0
+2026-12-23,Allbirds,BIRD,41271031693392,Anytime No Show Heel Grip Sock - Blizzard,M (W8-10 / M8),True,new_item,,14.0
+2026-12-23,Allbirds,BIRD,41271031726160,Anytime No Show Heel Grip Sock - Blizzard,L (W11 / M9-12),True,new_item,,14.0
+2026-12-23,Allbirds,BIRD,41271031758928,Anytime No Show Heel Grip Sock - Blizzard,XL (M13-14),True,new_item,,14.0
+2026-12-23,Allbirds,BIRD,41271172563024,Men's Canvas Cruiser Slip On - Anthracite (Natural White Sole),10.5,True,restock,,
+2026-12-23,Allbirds,BIRD,41271253205072,Men's Cruiser Slip On - Mist (Blizzard Sole),9.5,True,restock,,
+2026-12-23,Allbirds,BIRD,41301555019856,Men's Wool Cruiser - Natural Black (Natural White Sole),10,True,restock,,
+2026-12-23,Allbirds,BIRD,41301581758544,Women's Wool Cruiser - Natural Black (Natural White Sole),10,True,restock,,
+2026-12-23,Allbirds,BIRD,41313655783504,Women's Wool Runner NZ Mid Waterproof - Natural Black (Natural Black Sole),6.5,True,sold_out,,
+2026-12-23,Allbirds,BIRD,41364934819920,Men's Canvas Cruiser - Mushroom (Natural White Sole),11,True,sold_out,,
+2026-12-23,Allbirds,BIRD,41376589054032,Women's Featherbed Insole - Cruiser - Medium Grey,5,False,removed_item,20.0,
+2026-12-23,Allbirds,BIRD,41376589086800,Women's Featherbed Insole - Cruiser - Medium Grey,5.5,False,removed_item,20.0,
+2026-12-23,Allbirds,BIRD,41376589119568,Women's Featherbed Insole - Cruiser - Medium Grey,6,False,removed_item,20.0,
+2026-12-23,Allbirds,BIRD,41376589152336,Women's Featherbed Insole - Cruiser - Medium Grey,6.5,False,removed_item,20.0,
+2026-12-23,Allbirds,BIRD,41376589185104,Women's Featherbed Insole - Cruiser - Medium Grey,7,False,removed_item,20.0,
+2026-12-23,Allbirds,BIRD,41376589217872,Women's Featherbed Insole - Cruiser - Medium Grey,7.5,False,removed_item,20.0,
+2026-12-23,Allbirds,BIRD,41376589250640,Women's Featherbed Insole - Cruiser - Medium Grey,8,False,removed_item,20.0,
+2026-12-23,Allbirds,BIRD,41376589283408,Women's Featherbed Insole - Cruiser - Medium Grey,8.5,False,removed_item,20.0,
+2026-12-23,Allbirds,BIRD,41376589316176,Women's Featherbed Insole - Cruiser - Medium Grey,9,False,removed_item,20.0,
+2026-12-23,Allbirds,BIRD,41376589348944,Women's Featherbed Insole - Cruiser - Medium Grey,9.5,False,removed_item,20.0,
+2026-12-23,Allbirds,BIRD,41376589381712,Women's Featherbed Insole - Cruiser - Medium Grey,10,False,removed_item,20.0,
+2026-12-23,Allbirds,BIRD,41376589414480,Women's Featherbed Insole - Cruiser - Medium Grey,10.5,False,removed_item,20.0,
+2026-12-23,Allbirds,BIRD,41376589447248,Women's Featherbed Insole - Cruiser - Medium Grey,11,False,removed_item,20.0,
+2026-12-23,Allbirds,BIRD,41396912586832,Women's Cruiser Terry - Warm White (Warm White Sole),6.5,True,restock,,
+2026-12-23,Allbirds,BIRD,41411368353872,Allbirds Laces - Blizzard - Round,47 in. (M10-M15) (W12),False,sold_out,,
+2026-12-23,Allbirds,BIRD,41949153984592,Men's Tree Runner NZ - Shadow Blue (Natural White Sole),12,True,restock,,
+2026-12-23,Allbirds,BIRD,41981675602000,Men's Allbirds Slide - Mushroom,12,True,restock,,
+2026-12-23,Allbirds,BIRD,41998004387920,Women's Allbirds Slide Terry - Warm White,8,True,restock,,
+2026-12-23,Allbirds,BIRD,42003390857296,Women's Canvas Cruiser - Sea Spray (Natural White Sole),9.5,True,sold_out,,
+2026-12-23,Vuori,private,https://vuoriclothing.com/products/aim-short-8-bay-blue-linen-texture#V3130YLT033,"Aim Short 8"" - Bay Blue Linen Texture - 33",,True,restock,,
+2026-12-23,Vuori,private,https://vuoriclothing.com/products/aim-short-sky-grey#V368SDG033,Aim Short - Sky Grey - 33,,True,restock,,
+2026-12-23,Vuori,private,https://vuoriclothing.com/products/aim-trouser-athletic-slim-fit-30-gull-grey-linen-texture#0,"Aim Trouser Athletic Slim Fit 32"" - Gull Grey Linen Texture - 28",,True,list_down,78.0,68.0
+2026-12-23,Skims,private,https://skims.com/products/airy-cashmere-long-robe-onyx#OW-COA-12510W-ONX-S/M,AIRY CASHMERE LONG ROBE | ONYX | S/M,,True,restock,,
+2026-12-23,Skims,private,https://skims.com/products/airy-cashmere-v-neck-pullover-dark-heather-grey#TP-LSL-12503W-DHG-XS,AIRY CASHMERE V-NECK PULLOVER | DARK HEATHER GREY | XS,,True,restock,,
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-crewneck-blue-black-skims-plaid#TP-LSL-12307W-BUCD-2X,BOYFRIEND FLEECE OVERSIZED CREWNECK | BLUE BLACK SKIMS PLAID | 2X,,True,list_down,89.0,64.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-crewneck-blue-black-skims-plaid#TP-LSL-12307W-BUCD-3X,BOYFRIEND FLEECE OVERSIZED CREWNECK | BLUE BLACK SKIMS PLAID | 3X,,True,list_down,89.0,64.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-crewneck-blue-black-skims-plaid#TP-LSL-12307W-BUCD-4X,BOYFRIEND FLEECE OVERSIZED CREWNECK | BLUE BLACK SKIMS PLAID | 4X,,True,list_down,89.0,64.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-crewneck-blue-black-skims-plaid#TP-LSL-12307W-BUCD-L,BOYFRIEND FLEECE OVERSIZED CREWNECK | BLUE BLACK SKIMS PLAID | L,,True,list_down,89.0,64.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-crewneck-blue-black-skims-plaid#TP-LSL-12307W-BUCD-M,BOYFRIEND FLEECE OVERSIZED CREWNECK | BLUE BLACK SKIMS PLAID | M,,True,list_down,89.0,64.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-crewneck-blue-black-skims-plaid#TP-LSL-12307W-BUCD-S,BOYFRIEND FLEECE OVERSIZED CREWNECK | BLUE BLACK SKIMS PLAID | S,,True,list_down,89.0,64.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-crewneck-blue-black-skims-plaid#TP-LSL-12307W-BUCD-XL,BOYFRIEND FLEECE OVERSIZED CREWNECK | BLUE BLACK SKIMS PLAID | XL,,True,list_down,89.0,64.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-crewneck-blue-black-skims-plaid#TP-LSL-12307W-BUCD-XS,BOYFRIEND FLEECE OVERSIZED CREWNECK | BLUE BLACK SKIMS PLAID | XS,,True,list_down,89.0,64.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-crewneck-blue-black-skims-plaid#TP-LSL-12307W-BUCD-XXS,BOYFRIEND FLEECE OVERSIZED CREWNECK | BLUE BLACK SKIMS PLAID | XXS,,True,list_down,89.0,64.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-blue-black#TP-LSL-13004W-BLB-2X,BOYFRIEND FLEECE OVERSIZED POLO  | BLUE BLACK | 2X,,True,list_down,82.0,59.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-blue-black#TP-LSL-13004W-BLB-3X,BOYFRIEND FLEECE OVERSIZED POLO  | BLUE BLACK | 3X,,True,list_down,82.0,59.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-blue-black#TP-LSL-13004W-BLB-4X,BOYFRIEND FLEECE OVERSIZED POLO  | BLUE BLACK | 4X,,True,list_down,82.0,59.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-blue-black#TP-LSL-13004W-BLB-L,BOYFRIEND FLEECE OVERSIZED POLO  | BLUE BLACK | L,,True,list_down,82.0,59.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-blue-black#TP-LSL-13004W-BLB-M,BOYFRIEND FLEECE OVERSIZED POLO  | BLUE BLACK | M,,True,list_down,82.0,59.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-blue-black#TP-LSL-13004W-BLB-M,BOYFRIEND FLEECE OVERSIZED POLO  | BLUE BLACK | M,,True,sold_out,,
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-blue-black#TP-LSL-13004W-BLB-S,BOYFRIEND FLEECE OVERSIZED POLO  | BLUE BLACK | S,,True,list_down,82.0,59.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-blue-black#TP-LSL-13004W-BLB-S,BOYFRIEND FLEECE OVERSIZED POLO  | BLUE BLACK | S,,True,restock,,
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-blue-black#TP-LSL-13004W-BLB-XL,BOYFRIEND FLEECE OVERSIZED POLO  | BLUE BLACK | XL,,True,list_down,82.0,59.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-blue-black#TP-LSL-13004W-BLB-XS,BOYFRIEND FLEECE OVERSIZED POLO  | BLUE BLACK | XS,,True,list_down,82.0,59.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-blue-black#TP-LSL-13004W-BLB-XXS,BOYFRIEND FLEECE OVERSIZED POLO  | BLUE BLACK | XXS,,True,list_down,82.0,59.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-currant-rugby-stripe#TP-LSL-12306W-CURR-2X,BOYFRIEND FLEECE OVERSIZED POLO | CURRANT RUGBY STRIPE | 2X,,True,list_down,89.0,64.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-currant-rugby-stripe#TP-LSL-12306W-CURR-3X,BOYFRIEND FLEECE OVERSIZED POLO | CURRANT RUGBY STRIPE | 3X,,True,list_down,89.0,64.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-currant-rugby-stripe#TP-LSL-12306W-CURR-4X,BOYFRIEND FLEECE OVERSIZED POLO | CURRANT RUGBY STRIPE | 4X,,True,list_down,89.0,64.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-currant-rugby-stripe#TP-LSL-12306W-CURR-L,BOYFRIEND FLEECE OVERSIZED POLO | CURRANT RUGBY STRIPE | L,,True,list_down,89.0,64.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-currant-rugby-stripe#TP-LSL-12306W-CURR-M,BOYFRIEND FLEECE OVERSIZED POLO | CURRANT RUGBY STRIPE | M,,True,list_down,89.0,64.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-currant-rugby-stripe#TP-LSL-12306W-CURR-S,BOYFRIEND FLEECE OVERSIZED POLO | CURRANT RUGBY STRIPE | S,,True,list_down,89.0,64.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-currant-rugby-stripe#TP-LSL-12306W-CURR-S,BOYFRIEND FLEECE OVERSIZED POLO | CURRANT RUGBY STRIPE | S,,True,restock,,
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-currant-rugby-stripe#TP-LSL-12306W-CURR-XL,BOYFRIEND FLEECE OVERSIZED POLO | CURRANT RUGBY STRIPE | XL,,True,list_down,89.0,64.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-currant-rugby-stripe#TP-LSL-12306W-CURR-XS,BOYFRIEND FLEECE OVERSIZED POLO | CURRANT RUGBY STRIPE | XS,,True,list_down,89.0,64.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-currant-rugby-stripe#TP-LSL-12306W-CURR-XS,BOYFRIEND FLEECE OVERSIZED POLO | CURRANT RUGBY STRIPE | XS,,True,sold_out,,
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-currant-rugby-stripe#TP-LSL-12306W-CURR-XXS,BOYFRIEND FLEECE OVERSIZED POLO | CURRANT RUGBY STRIPE | XXS,,True,list_down,89.0,64.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-grey-heather-multi#TP-LSL-12306W-GHM-2X,BOYFRIEND FLEECE OVERSIZED POLO | GREY HEATHER MULTI | 2X,,True,list_down,89.0,64.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-grey-heather-multi#TP-LSL-12306W-GHM-3X,BOYFRIEND FLEECE OVERSIZED POLO | GREY HEATHER MULTI | 3X,,True,list_down,89.0,64.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-grey-heather-multi#TP-LSL-12306W-GHM-4X,BOYFRIEND FLEECE OVERSIZED POLO | GREY HEATHER MULTI | 4X,,True,list_down,89.0,64.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-grey-heather-multi#TP-LSL-12306W-GHM-L,BOYFRIEND FLEECE OVERSIZED POLO | GREY HEATHER MULTI | L,,True,list_down,89.0,64.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-grey-heather-multi#TP-LSL-12306W-GHM-M,BOYFRIEND FLEECE OVERSIZED POLO | GREY HEATHER MULTI | M,,True,list_down,89.0,64.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-grey-heather-multi#TP-LSL-12306W-GHM-M,BOYFRIEND FLEECE OVERSIZED POLO | GREY HEATHER MULTI | M,,True,sold_out,,
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-grey-heather-multi#TP-LSL-12306W-GHM-S,BOYFRIEND FLEECE OVERSIZED POLO | GREY HEATHER MULTI | S,,True,list_down,89.0,64.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-grey-heather-multi#TP-LSL-12306W-GHM-XL,BOYFRIEND FLEECE OVERSIZED POLO | GREY HEATHER MULTI | XL,,True,list_down,89.0,64.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-grey-heather-multi#TP-LSL-12306W-GHM-XS,BOYFRIEND FLEECE OVERSIZED POLO | GREY HEATHER MULTI | XS,,True,list_down,89.0,64.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-grey-heather-multi#TP-LSL-12306W-GHM-XXS,BOYFRIEND FLEECE OVERSIZED POLO | GREY HEATHER MULTI | XXS,,True,list_down,89.0,64.0
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-loose-pant-set-snow-holiday-animal-print#ST-LON-12875W-SWHA-4X,BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | SNOW HOLIDAY ANIMAL PRINT | 4X,,True,sold_out,,
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-loose-pant-set-snow-holiday-animal-print#ST-LON-12875W-SWHA-XS,BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | SNOW HOLIDAY ANIMAL PRINT | XS,,True,sold_out,,
+2026-12-23,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-mini-boxer-set-blue-quartz-merry-skims#ST-SET-12932W-BQMS-XXS,BOYFRIEND LONG SLEEVE AND MINI BOXER SET | BLUE QUARTZ MERRY SKIMS | XXS,,True,restock,,
+2026-12-23,Olaplex,OLPX,41407991709768,Nº.4CURL BOND SHAPER™ HYDRATING CURL SHAMPOO JUMBO,Jumbo (525ml),True,new_item,,58.0
+2026-12-23,Olaplex,OLPX,41408006193224,Nº.5CURL BOND SHAPER™ HYDRATING CURL CONDITIONER JUMBO,Jumbo (525ml),True,new_item,,58.0
+2026-12-23,Olaplex,OLPX,41408012386376,Nº.4CURL BOND SHAPER™ HYDRATING CURL SHAMPOO JUMBO,Jumbo (525ml),True,new_item,,29.0
+2026-12-23,Olaplex,OLPX,41408015761480,Nº.5CURL BOND SHAPER™ HYDRATING CURL CONDITIONER JUMBO,Jumbo (525ml),True,new_item,,29.0
+2026-12-23,Rhode,ELF,46054388072686,peptide lip shape twist,Default Title,True,restock,,
+2026-12-23,Rhode,ELF,47165887152366,lip case,iphone 14 pro / black,True,sold_out,,
+2026-12-23,Kylie Cosmetics,COTY,43927612391666,Velvet Lip Kit,Bare,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927613112562,The Bronze Palette,Default Title,True,markdown_start,32.0,25.6
+2026-12-23,Kylie Cosmetics,COTY,43927613767922,Coconut Body Lotion,Default Title,True,markdown_start,26.0,20.8
+2026-12-23,Kylie Cosmetics,COTY,43927613997298,Detangling Hair Brush,Default Title,True,markdown_start,12.0,9.6
+2026-12-23,Kylie Cosmetics,COTY,43927614357746,Gloss Drip,underestimated,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,43927614390514,Gloss Drip,besitos,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,43927614423282,Gloss Drip,stop staring,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,43927614456050,Gloss Drip,match my energy,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,43927614587122,Hair Pins,Default Title,True,list_down,14.0,7.0
+2026-12-23,Kylie Cosmetics,COTY,43927614750962,High Gloss,yesss girl,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,43927614783730,High Gloss,posie k,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,43927614816498,High Gloss,slept on,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,43927614849266,High Gloss,crystal,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,43927614882034,High Gloss,always shining,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,43927614914802,High Gloss,sugar plum,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,43927614947570,High Gloss,glamour,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,43927614980338,High Gloss,sweet,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,43927615013106,High Gloss,you are the sun,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,43927615045874,High Gloss,cupid,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,43927615078642,High Gloss,so cute,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,43927615111410,High Gloss,daddys girl,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,43927615144178,High Gloss,one in a billion,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,43927615176946,High Gloss,partner in crime,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,43927615209714,High Gloss,literally,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,43927615242482,High Gloss,lost angel,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,43927615275250,High Gloss,i'm the catch,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,43927615308018,High Gloss,damn gina,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,43927615340786,High Gloss,like,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,43927615373554,High Gloss,23,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,43927615406322,High Gloss,klear,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,43927615439090,High Gloss,poppin,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,43927615471858,High Gloss,story of us,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,43927615504626,High Gloss,oh you fancy,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,43927615537394,High Gloss,candy k,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,43927615570162,High Gloss,my moon and stars,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,43927615602930,High Gloss,diva,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,43927615635698,High Gloss,koko k,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,43927615668466,High Gloss,snatched,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,43927615701234,High Gloss,glitz,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,43927616487666,Hooded Bath Towel,White,True,markdown_start,30.0,24.0
+2026-12-23,Kylie Cosmetics,COTY,43927616520434,Hooded Bath Towel,Pink,True,markdown_start,30.0,24.0
+2026-12-23,Kylie Cosmetics,COTY,43927616553202,Hooded Bath Towel,Blue,True,markdown_start,30.0,24.0
+2026-12-23,Kylie Cosmetics,COTY,43927617339634,Kybrow Brush,Default Title,True,markdown_start,16.0,12.8
+2026-12-23,Kylie Cosmetics,COTY,43927617405170,Kybrow Gel,Default Title,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,43927619240178,Gel Eyeliner Pencil,shimmery grey,True,markdown_start,18.0,14.4
+2026-12-23,Kylie Cosmetics,COTY,43927619272946,Gel Eyeliner Pencil,matte grey,True,markdown_start,18.0,14.4
+2026-12-23,Kylie Cosmetics,COTY,43927619305714,Gel Eyeliner Pencil,shimmery blue,True,markdown_start,18.0,14.4
+2026-12-23,Kylie Cosmetics,COTY,43927619338482,Gel Eyeliner Pencil,matte plum,True,markdown_start,18.0,14.4
+2026-12-23,Kylie Cosmetics,COTY,43927619371250,Gel Eyeliner Pencil,shimmery purple,True,markdown_start,18.0,14.4
+2026-12-23,Kylie Cosmetics,COTY,43927619404018,Gel Eyeliner Pencil,matte green,True,markdown_start,18.0,14.4
+2026-12-23,Kylie Cosmetics,COTY,43927619436786,Gel Eyeliner Pencil,shimmery brown,True,markdown_start,18.0,14.4
+2026-12-23,Kylie Cosmetics,COTY,43927619469554,Gel Eyeliner Pencil,matte dark brown,True,markdown_start,18.0,14.4
+2026-12-23,Kylie Cosmetics,COTY,43927619502322,Gel Eyeliner Pencil,matte blue,True,markdown_start,18.0,14.4
+2026-12-23,Kylie Cosmetics,COTY,43927619535090,Gel Eyeliner Pencil,matte nude,True,markdown_start,18.0,14.4
+2026-12-23,Kylie Cosmetics,COTY,43927619567858,Gel Eyeliner Pencil,shimmery bronze,True,markdown_start,18.0,14.4
+2026-12-23,Kylie Cosmetics,COTY,43927619600626,Gel Eyeliner Pencil,shimmery black,True,markdown_start,18.0,14.4
+2026-12-23,Kylie Cosmetics,COTY,43927619666162,Gel Eyeliner Pencil,shimmery gold,True,markdown_start,18.0,14.4
+2026-12-23,Kylie Cosmetics,COTY,43927619698930,Gel Eyeliner Pencil,matte brown,True,markdown_start,18.0,14.4
+2026-12-23,Kylie Cosmetics,COTY,43927619797234,Kyliner Brush Tip Liquid Eyeliner Pen,Default Title,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,43927620190450,Lip & Cheek Glow Balm,doin the most,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927620223218,Lip & Cheek Glow Balm,feelings neutral,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927620255986,Lip & Cheek Glow Balm,off the clock,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927620288754,Lip & Cheek Glow Balm,pink me up,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927620714738,Lip Liner,forever and always,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,43927620747506,Lip Liner,iced latte,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,43927620780274,Lip Liner,handbag ho,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,43927620813042,Lip Liner,beau,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,43927620845810,Lip Liner,hot chai,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,43927620878578,Lip Liner,coconut,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,43927620911346,Lip Liner,caramel,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,43927620944114,Lip Liner,give me a kiss,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,43927620976882,Lip Liner,souffle,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,43927621435634,Loofah,Default Title,True,markdown_start,4.0,3.2
+2026-12-23,Kylie Cosmetics,COTY,43927621566706,Makeup Sponge,Default Title,True,markdown_start,15.0,12.0
+2026-12-23,Kylie Cosmetics,COTY,43927621599474,Matte Lip Kit,baddie,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927621632242,Matte Lip Kit,brown sugar,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927621665010,Matte Lip Kit,leo,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927621697778,Matte Lip Kit,show off,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927621730546,Matte Lip Kit,posie k,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927621763314,Matte Lip Kit,dolce k,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927621796082,Matte Lip Kit,clove,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927621828850,Matte Lip Kit,bad lil thing,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927621861618,Matte Lip Kit,boss,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927621894386,Matte Lip Kit,snow way bae,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927621927154,Matte Lip Kit,head over heels,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927621959922,Matte Lip Kit,hollyberry,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927621992690,Matte Lip Kit,one wish,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927622025458,Matte Lip Kit,exposed,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927622058226,Matte Lip Kit,queen,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927622090994,Matte Lip Kit,kristen,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927622156530,Matte Lip Kit,ginger,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927622189298,Matte Lip Kit,candy k,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927622222066,Matte Lip Kit,22,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927622254834,Matte Lip Kit,valentine,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927622287602,Matte Lip Kit,angel,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927622320370,Matte Lip Kit,autumn,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927622353138,Matte Lip Kit,sweater weather,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927622385906,Matte Lip Kit,bite me,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927622418674,Matte Lip Kit,no sleep,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927622484210,Matte Lip Kit,maliboo,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927622516978,Matte Lip Kit,mary jo k,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927622549746,Matte Lip Kit,tipsy,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927622582514,Matte Lip Kit,twenty,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927622615282,Matte Lip Kit,extraordinary,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927622648050,Matte Lip Kit,victoria,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927622680818,Matte Lip Kit,true brown k,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927622713586,Matte Lip Kit,dirty peach,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927622746354,Matte Lip Kit,kylie,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927622779122,Matte Lip Kit,Kylie Friday,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,43927622844658,Matte Liquid Lipstick,built to last,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927622877426,Matte Liquid Lipstick,candy k,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927622910194,Matte Liquid Lipstick,not in the mood,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927622942962,Matte Liquid Lipstick,kristen,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927622975730,Matte Liquid Lipstick,bunny,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927623008498,Matte Liquid Lipstick,queen,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927623041266,Matte Liquid Lipstick,koko k,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927623074034,Matte Liquid Lipstick,ginger,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927623106802,Matte Liquid Lipstick,allergic to bullsh*t,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927623139570,Matte Liquid Lipstick,22,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927623172338,Matte Liquid Lipstick,a moment,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927623205106,Matte Liquid Lipstick,on brand,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927623237874,Matte Liquid Lipstick,clove,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927623303410,Matte Liquid Lipstick,commando,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927623336178,Matte Liquid Lipstick,maliboo,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927623368946,Matte Liquid Lipstick,clap back,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927623401714,Matte Liquid Lipstick,twenty,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927623434482,Matte Liquid Lipstick,bare,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927623467250,Matte Liquid Lipstick,high maintenance,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927623500018,Matte Liquid Lipstick,dolce k,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927623532786,Matte Liquid Lipstick,autumn,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927623565554,Matte Liquid Lipstick,apricot,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927623598322,Matte Liquid Lipstick,head over heels,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927623631090,Matte Liquid Lipstick,brown sugar,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927623663858,Matte Liquid Lipstick,baby girl,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927623696626,Matte Liquid Lipstick,call me,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927623729394,Matte Liquid Lipstick,khlo$,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927623762162,Matte Liquid Lipstick,angel,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927623794930,Matte Liquid Lipstick,dirty peach,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927623827698,Matte Liquid Lipstick,posie k,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927623860466,Matte Liquid Lipstick,almost ready,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927623893234,Matte Liquid Lipstick,another day another nude,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927623926002,Matte Liquid Lipstick,love bite,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927623958770,Matte Liquid Lipstick,hazel,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927623991538,Matte Liquid Lipstick,boujee,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927624024306,Matte Liquid Lipstick,one wish,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927624057074,Matte Liquid Lipstick,wish you were here,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927624548594,Pencil Sharpener,Default Title,True,markdown_start,6.0,4.8
+2026-12-23,Kylie Cosmetics,COTY,43927624646898,Pressed Blush Powder,pink dreams,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927624679666,Pressed Blush Powder,kitten baby,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927624712434,Pressed Blush Powder,rosy,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927624777970,Pressed Blush Powder,crush,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927624810738,Pressed Blush Powder,we're going shopping,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927624843506,Pressed Blush Powder,close to perfect,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927624876274,Pressed Blush Powder,pink power,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927624909042,Pressed Blush Powder,winter kissed,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927624941810,Pressed Blush Powder,baddie on the block,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927624974578,Pressed Bronzing Powder,almond,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927625007346,Pressed Bronzing Powder,toasty,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927625072882,Pressed Bronzing Powder,khaki,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927625105650,Pressed Bronzing Powder,tawny mami,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927625138418,Pressed Bronzing Powder,tequila tan,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,43927625695474,Setting Powder,soft pink,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,43927625728242,Setting Powder,deep dark,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,43927625761010,Setting Powder,dark,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,43927625793778,Setting Powder,yellow,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,43927625826546,Setting Powder,beige,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,43927625859314,Setting Powder,translucent - old,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,43927626809586,Vanilla Milk Toner,Default Title,True,markdown_start,23.0,18.4
+2026-12-23,Kylie Cosmetics,COTY,44103761133810,Velvet Lip Kit,Charm,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,44109877149938,Velvet Lip Kit,Party Girl,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,44109902938354,Velvet Lip Kit,Red Velvet,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,44109903692018,Velvet Lip Kit,Posie K,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,44109989216498,Velvet Lip Kit,Say No More,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,44110031651058,Velvet Lip Kit,Harmony,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,44218204979442,Lip Oil Duo,Default Title,True,price_down,45.0,39.0
+2026-12-23,Kylie Cosmetics,COTY,44379326906610,Kylash Volume Mascara,black,True,markdown_start,25.0,20.0
+2026-12-23,Kylie Cosmetics,COTY,44379332051186,Mini Kylash Volume Mascara,Default Title,True,markdown_start,13.0,10.4
+2026-12-23,Kylie Cosmetics,COTY,44493630865650,Tinted Butter Balm,Kylie,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,44493630898418,Tinted Butter Balm,She's Lovely,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,44493630931186,Tinted Butter Balm,Pink Me Up At 8,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,44493630963954,Tinted Butter Balm,Moving On,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,44493630996722,Tinted Butter Balm,Love That 4 U,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,44493631029490,Tinted Butter Balm,That's Tea,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,44515514351858,Plumping Gloss,Rosé and Chill,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,44515514384626,Plumping Gloss,Not Your Bae,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,44515514417394,Plumping Gloss,Bubbly,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,44515514450162,Plumping Gloss,Curve Him,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,44515514482930,Plumping Gloss,Moody Queen,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,44515514515698,Plumping Gloss,On Neutral,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,44544332595442,The Classic Matte Palette,Default Title,True,markdown_start,32.0,25.6
+2026-12-23,Kylie Cosmetics,COTY,44577240088818,High Gloss,kylie,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,44577388658930,High Gloss,gorgeous girls,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,44577389412594,High Gloss,dolce k,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,44577394753778,High Gloss,been about u,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,44577395343602,High Gloss,mary jo k,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,44577397801202,High Gloss,mauve mode,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,44607108022514,Gloss Drip,fall in love,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,44607108055282,Gloss Drip,playfully pink,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,44607108088050,Gloss Drip,sweet like hunny,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,44629419000050,Lip Oil,strawberry,True,markdown_start,25.0,20.0
+2026-12-23,Kylie Cosmetics,COTY,44629419032818,Lip Oil,passion fruit,True,markdown_start,25.0,20.0
+2026-12-23,Kylie Cosmetics,COTY,44629419065586,Lip Oil,pomegranate,True,markdown_start,25.0,20.0
+2026-12-23,Kylie Cosmetics,COTY,44652995772658,Concealer Brush 02,Default Title,True,markdown_start,23.0,18.4
+2026-12-23,Kylie Cosmetics,COTY,44652995805426,Power Plush Longwear Concealer,7WN,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652995838194,Power Plush Longwear Concealer,9.5N,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652995870962,Power Plush Longwear Concealer,9.5WN,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652995903730,Power Plush Longwear Concealer,10WN,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652995936498,Power Plush Longwear Concealer,6.5N,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652995969266,Power Plush Longwear Concealer,5.5WN,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652996002034,Power Plush Longwear Concealer,9.5C,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652996034802,Power Plush Longwear Concealer,2N,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652996067570,Power Plush Longwear Concealer,3.5N,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652996100338,Power Plush Longwear Concealer,8C,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652996133106,Power Plush Longwear Concealer,7.5W,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652996165874,Power Plush Longwear Concealer,4C,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652996198642,Power Plush Longwear Concealer,1N,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652996231410,Power Plush Longwear Concealer,10N,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652996264178,Power Plush Longwear Concealer,8N,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652996296946,Power Plush Longwear Concealer,4.5C,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652996329714,Power Plush Longwear Concealer,5W,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652996362482,Power Plush Longwear Concealer,4WN,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652996395250,Power Plush Longwear Concealer,2W,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652996428018,Power Plush Longwear Concealer,7C,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652996460786,Power Plush Longwear Concealer,10C,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652996493554,Power Plush Longwear Concealer,1C,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652996526322,Power Plush Longwear Concealer,1W,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652996559090,Power Plush Longwear Concealer,6N,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652996591858,Power Plush Longwear Concealer,5WN,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652996624626,Power Plush Longwear Concealer,4W,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652996657394,Power Plush Longwear Concealer,5N,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652996690162,Power Plush Longwear Concealer,7W,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652996722930,Power Plush Longwear Concealer,1.5W,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652996755698,Power Plush Longwear Concealer,3C,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652996788466,Power Plush Longwear Concealer,7.5WN,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652996821234,Power Plush Longwear Concealer,9W,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652996854002,Power Plush Longwear Concealer,2.5N,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652996886770,Power Plush Longwear Concealer,4.5WN,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652996919538,Power Plush Longwear Concealer,6W,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652996952306,Power Plush Longwear Concealer,2C,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652996985074,Power Plush Longwear Concealer,7N,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652997017842,Power Plush Longwear Concealer,9.5W,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652997050610,Power Plush Longwear Concealer,3N,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44652997083378,Power Plush Longwear Concealer,6C,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,44661615689970,Mini Matte Lip Kit,Default Title,True,markdown_start,20.0,16.0
+2026-12-23,Kylie Cosmetics,COTY,44848583606514,Lip & Cheek Glow Balm,comes in cherry,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,44848583639282,Lip & Cheek Glow Balm,moody energy,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,44848583704818,Lip & Cheek Glow Balm,way to glow,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,44848583737586,Lip & Cheek Glow Balm,mellow berry,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,44848583770354,Lip & Cheek Glow Balm,haute pink,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,44851653509362,Precision Pout Lip Liner,smitten,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,44851653542130,Precision Pout Lip Liner,coconut 2.0,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,44851653574898,Precision Pout Lip Liner,lure,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,44851653607666,Precision Pout Lip Liner,cappuccino,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,44851653640434,Precision Pout Lip Liner,stone,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,44851653673202,Precision Pout Lip Liner,comes naturally,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,44851653705970,Precision Pout Lip Liner,cocoa,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,44851653738738,Precision Pout Lip Liner,cinnamon,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,44851653771506,Precision Pout Lip Liner,saturn,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,44851653804274,Precision Pout Lip Liner,sultry,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,44854735700210,Foundation Brush 01,Default Title,True,markdown_start,32.0,25.6
+2026-12-23,Kylie Cosmetics,COTY,44854735732978,Power Plush Longwear Foundation,8.5WN,True,markdown_start,36.0,28.8
+2026-12-23,Kylie Cosmetics,COTY,44854735765746,Power Plush Longwear Foundation,8W,True,markdown_start,36.0,28.8
+2026-12-23,Kylie Cosmetics,COTY,44854735798514,Power Plush Longwear Foundation,10.5N,True,markdown_start,36.0,28.8
+2026-12-23,Kylie Cosmetics,COTY,44854735831282,Power Plush Longwear Foundation,1N,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,44854735864050,Power Plush Longwear Foundation,8.5C,True,markdown_start,36.0,28.8
+2026-12-23,Kylie Cosmetics,COTY,44854735896818,Power Plush Longwear Foundation,4.5C,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,44854735929586,Power Plush Longwear Foundation,6.5N,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,44854735962354,Power Plush Longwear Foundation,9.5WN,True,markdown_start,36.0,28.8
+2026-12-23,Kylie Cosmetics,COTY,44854735995122,Power Plush Longwear Foundation,2.5N,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,44854736027890,Power Plush Longwear Foundation,1C,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,44854736060658,Power Plush Longwear Foundation,9WN,True,markdown_start,36.0,28.8
+2026-12-23,Kylie Cosmetics,COTY,44854736093426,Power Plush Longwear Foundation,3N,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,44854736126194,Power Plush Longwear Foundation,7.5W,True,markdown_start,36.0,28.8
+2026-12-23,Kylie Cosmetics,COTY,44854736158962,Power Plush Longwear Foundation,2.5W,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,44854736191730,Power Plush Longwear Foundation,5WN,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,44854736224498,Power Plush Longwear Foundation,6.5W,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,44854736257266,Power Plush Longwear Foundation,5N,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,44854736290034,Power Plush Longwear Foundation,8WN,True,markdown_start,36.0,28.8
+2026-12-23,Kylie Cosmetics,COTY,44854736322802,Power Plush Longwear Foundation,5W,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,44854736355570,Power Plush Longwear Foundation,1W,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,44854736388338,Power Plush Longwear Foundation,4N,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,44854736421106,Power Plush Longwear Foundation,1.5W,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,44854736453874,Power Plush Longwear Foundation,3.5W,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,44854736486642,Power Plush Longwear Foundation,10N,True,markdown_start,36.0,28.8
+2026-12-23,Kylie Cosmetics,COTY,44854736519410,Power Plush Longwear Foundation,9.5W,True,markdown_start,36.0,28.8
+2026-12-23,Kylie Cosmetics,COTY,44854736552178,Power Plush Longwear Foundation,7N,True,markdown_start,36.0,28.8
+2026-12-23,Kylie Cosmetics,COTY,44854736584946,Power Plush Longwear Foundation,9.5C,True,markdown_start,36.0,28.8
+2026-12-23,Kylie Cosmetics,COTY,44854736617714,Power Plush Longwear Foundation,6W,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,44854736650482,Power Plush Longwear Foundation,9W,True,markdown_start,36.0,28.8
+2026-12-23,Kylie Cosmetics,COTY,44854736683250,Power Plush Longwear Foundation,4.5W,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,44854736716018,Power Plush Longwear Foundation,5.5W,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,44854736748786,Power Plush Longwear Foundation,2C,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,44854736781554,Power Plush Longwear Foundation,2W,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,44854736847090,Power Plush Longwear Foundation,3W,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,44854736879858,Power Plush Longwear Foundation,3C,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,44854736912626,Power Plush Longwear Foundation,10C,True,markdown_start,36.0,28.8
+2026-12-23,Kylie Cosmetics,COTY,44854736945394,Power Plush Longwear Foundation,7.5C,True,markdown_start,36.0,28.8
+2026-12-23,Kylie Cosmetics,COTY,44854736978162,Power Plush Longwear Foundation,7W,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,44854737010930,Power Plush Longwear Foundation,6C,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,44854737043698,Power Plush Longwear Foundation,4C,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,44854764110066,Lip Butter,vanilla caramel,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,44965021810930,Setting Spray,Default Title,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,45096469037298,Power Plush Foundation & Concealer Duo,Default Title,True,price_down,59.4,51.48
+2026-12-23,Kylie Cosmetics,COTY,45096488272114,Power Plush Foundation Trio,Default Title,True,price_down,88.2,76.44
+2026-12-23,Kylie Cosmetics,COTY,45096495481074,Concealer & Foundation Brush Duo,Default Title,True,price_down,49.5,42.9
+2026-12-23,Kylie Cosmetics,COTY,45099881562354,Power Plush Foundation & Brush Duo,Default Title,True,price_down,63.0,54.6
+2026-12-23,Kylie Cosmetics,COTY,45099883299058,Power Plush Concealer & Brush Duo,Default Title,True,price_down,45.9,39.78
+2026-12-23,Kylie Cosmetics,COTY,45150566383858,Powder Blush Stick,never too much,True,markdown_start,26.0,20.8
+2026-12-23,Kylie Cosmetics,COTY,45150566416626,Powder Blush Stick,play for keeps,True,markdown_start,26.0,20.8
+2026-12-23,Kylie Cosmetics,COTY,45150566449394,Powder Blush Stick,make him blush,True,markdown_start,26.0,20.8
+2026-12-23,Kylie Cosmetics,COTY,45150566482162,Powder Blush Stick,meet there,True,markdown_start,26.0,20.8
+2026-12-23,Kylie Cosmetics,COTY,45150566514930,Powder Blush Stick,breakfast in bed,True,markdown_start,26.0,20.8
+2026-12-23,Kylie Cosmetics,COTY,45167939322098,Mini Wisp Lash Mascara,Default Title,True,markdown_start,13.0,10.4
+2026-12-23,Kylie Cosmetics,COTY,45167939354866,Wisp Lash Mascara,Default Title,True,markdown_start,25.0,20.0
+2026-12-23,Kylie Cosmetics,COTY,45209495372018,Supple Kiss Lip Glaze,lover girl,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,45209495404786,Supple Kiss Lip Glaze,rose bloom,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,45209495437554,Supple Kiss Lip Glaze,like magic,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,45209495470322,Supple Kiss Lip Glaze,lovable,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,45209495503090,Supple Kiss Lip Glaze,nude kiss,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,45209495535858,Supple Kiss Lip Glaze,all yours,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,45256526528754,Lip Butter & Precision Pout Lip Liner Duo,Default Title,True,removed_item,36.0,
+2026-12-23,Kylie Cosmetics,COTY,45275805974770,Powder Blush Stick,hey sugar,True,markdown_start,26.0,20.8
+2026-12-23,Kylie Cosmetics,COTY,45767566655730,Kylie's Vacay Look,Default Title,True,removed_item,131.0,
+2026-12-23,Kylie Cosmetics,COTY,46061752615154,Supple Kiss Lip Glaze & Precision Pout Lip Liner Duo,Default Title,True,removed_item,36.0,
+2026-12-23,Kylie Cosmetics,COTY,46141202170098,Glow Balm & Lip Butter Duo,Default Title,True,removed_item,38.7,
+2026-12-23,Kylie Cosmetics,COTY,46141211771122,Tinted Butter Balm & Precision Pout Lip Liner Duo,Default Title,True,removed_item,36.0,
+2026-12-23,Kylie Cosmetics,COTY,46201967902962,Skin Tint Brush 03,Default Title,True,markdown_start,29.0,23.2
+2026-12-23,Kylie Cosmetics,COTY,46202367312114,Face Brush Trio,Default Title,True,price_down,75.6,65.52
+2026-12-23,Kylie Cosmetics,COTY,46326964060402,Transformative Lip Tint,pretty plum,True,markdown_start,26.0,20.8
+2026-12-23,Kylie Cosmetics,COTY,46326964093170,Transformative Lip Tint,always rosy,True,markdown_start,26.0,20.8
+2026-12-23,Kylie Cosmetics,COTY,46601157050610,Lip & Cheek Blush Tint,all things pink,True,markdown_start,26.0,20.8
+2026-12-23,Kylie Cosmetics,COTY,46601157083378,Lip & Cheek Blush Tint,summer feeling,True,markdown_start,26.0,20.8
+2026-12-23,Kylie Cosmetics,COTY,46601157116146,Lip & Cheek Blush Tint,pretty in neutral,True,markdown_start,26.0,20.8
+2026-12-23,Kylie Cosmetics,COTY,46601157148914,Lip & Cheek Blush Tint,glow away,True,markdown_start,26.0,20.8
+2026-12-23,Kylie Cosmetics,COTY,46601157181682,Lip & Cheek Blush Tint,she's it,True,markdown_start,26.0,20.8
+2026-12-23,Kylie Cosmetics,COTY,46601157214450,Lip & Cheek Blush Tint,dazed,True,markdown_start,26.0,20.8
+2026-12-23,Kylie Cosmetics,COTY,46684126216434,Lip Oil Gift Set,Default Title,True,markdown_start,36.0,28.8
+2026-12-23,Kylie Cosmetics,COTY,46721447690482,Lip Oil,chocolate cookie,True,markdown_start,25.0,20.0
+2026-12-23,Kylie Cosmetics,COTY,46721447723250,Lip Oil,crème brûlée,True,markdown_start,25.0,20.0
+2026-12-23,Kylie Cosmetics,COTY,46721447756018,Lip Oil,hazelnut crème,True,markdown_start,25.0,20.0
+2026-12-23,Kylie Cosmetics,COTY,46729513894130,Lip Oil Desserts PR Box,Default Title,True,markdown_start,94.0,75.2
+2026-12-23,Kylie Cosmetics,COTY,46793745891570,Plumping Powder Matte Lip,chocolate teddy,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,46793745924338,Plumping Powder Matte Lip,sweet talk,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,46793745957106,Plumping Powder Matte Lip,unexpected,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,46793745989874,Plumping Powder Matte Lip,nude mood,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,46793746022642,Plumping Powder Matte Lip,craving cherry,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,46793746055410,Plumping Powder Matte Lip,love letter,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,46793746088178,Plumping Powder Matte Lip,special energy,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,46793746120946,Plumping Powder Matte Lip,girl's girl,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,46793752576242,Plumping Lip Liner,toffee,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,46793752609010,Plumping Lip Liner,coconut,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,46793752641778,Plumping Lip Liner,pecan,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,46793752674546,Plumping Lip Liner,iced latte,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,46793752707314,Plumping Lip Liner,risky rose,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,46793752740082,Plumping Lip Liner,kylie,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,46827698487538,Plumping Gloss & Lip Liner Duo,Default Title,True,price_down,36.0,31.2
+2026-12-23,Kylie Cosmetics,COTY,46827712315634,Plumping Powder Matte Lip & Lip Liner Duo,Default Title,True,price_down,36.9,31.98
+2026-12-23,Kylie Cosmetics,COTY,46923087806706,Transformative Lip Tint,black cherry,True,markdown_start,26.0,20.8
+2026-12-23,Kylie Cosmetics,COTY,46923324260594,Gloss Drip,soft spoken,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,46923324293362,Gloss Drip,cranberry craze,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,46923324326130,Gloss Drip,wine kisses,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,46923336319218,Precision Pout Lip Liner,maple,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,46923336351986,Precision Pout Lip Liner,mauve muse,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,47015816921330,Natural Blur Powder Foundation,2N,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,47015816954098,Natural Blur Powder Foundation,1C,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,47015816986866,Natural Blur Powder Foundation,2WN,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,47015817019634,Natural Blur Powder Foundation,8W,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,47015817052402,Natural Blur Powder Foundation,9N,True,markdown_start,36.0,28.8
+2026-12-23,Kylie Cosmetics,COTY,47015817085170,Natural Blur Powder Foundation,6N,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,47015817117938,Natural Blur Powder Foundation,1N,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,47015817150706,Natural Blur Powder Foundation,2C,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,47015817183474,Natural Blur Powder Foundation,9C,True,markdown_start,36.0,28.8
+2026-12-23,Kylie Cosmetics,COTY,47015817216242,Natural Blur Powder Foundation,3W,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,47015817249010,Natural Blur Powder Foundation,8C,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,47015817281778,Natural Blur Powder Foundation,8WN,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,47015817314546,Natural Blur Powder Foundation,1W,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,47015817347314,Natural Blur Powder Foundation,5C,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,47015817380082,Natural Blur Powder Foundation,7W,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,47015817412850,Natural Blur Powder Foundation,9WN,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,47015817445618,Natural Blur Powder Foundation,5N,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,47015817478386,Natural Blur Powder Foundation,8N,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,47015817511154,Natural Blur Powder Foundation,10.5N,True,markdown_start,36.0,28.8
+2026-12-23,Kylie Cosmetics,COTY,47015817543922,Natural Blur Powder Foundation,3WN,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,47015817576690,Natural Blur Powder Foundation,6W,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,47015817609458,Natural Blur Powder Foundation,3C,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,47015817642226,Natural Blur Powder Foundation,7C,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,47015817674994,Natural Blur Powder Foundation,5WN,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,47015817707762,Natural Blur Powder Foundation,4C,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,47015817740530,Natural Blur Powder Foundation,10N,True,markdown_start,36.0,28.8
+2026-12-23,Kylie Cosmetics,COTY,47015817773298,Natural Blur Powder Foundation,4WN,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,47015817806066,Natural Blur Powder Foundation,6WN,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,47015817838834,Natural Blur Powder Foundation,10WN,True,markdown_start,36.0,28.8
+2026-12-23,Kylie Cosmetics,COTY,47015817871602,Natural Blur Powder Foundation,3N,True,markdown_start,38.0,30.4
+2026-12-23,Kylie Cosmetics,COTY,47129303449842,Natural Blur Powder Foundation & Power Plush Concealer Duo,Default Title,True,price_down,59.4,51.48
+2026-12-23,Kylie Cosmetics,COTY,47196127658226,Cosmic Kylie Jenner 30ml & Mini Kylash Gift Set,Default Title,True,new_item,,50.0
+2026-12-23,Kylie Cosmetics,COTY,47211955454194,Cosmic Kylie Jenner 2.0 Eau de Parfum,100ml,True,markdown_start,85.0,68.0
+2026-12-23,Kylie Cosmetics,COTY,47211955486962,Cosmic Kylie Jenner 2.0 Eau de Parfum,50ml,True,markdown_start,65.0,52.0
+2026-12-23,Kylie Cosmetics,COTY,47211955519730,Cosmic Kylie Jenner 2.0 Eau de Parfum,30ml,True,markdown_start,55.0,44.0
+2026-12-23,Kylie Cosmetics,COTY,47211955552498,Cosmic Kylie Jenner 2.0 Eau de Parfum Pen Spray,Default Title,True,markdown_start,29.0,23.2
+2026-12-23,Kylie Cosmetics,COTY,47212184305906,Cosmic Kylie Jenner 2.0 30ml & Pen Spray Duo,Default Title,True,price_down,75.6,65.52
+2026-12-23,Kylie Cosmetics,COTY,47212195152114,Cosmic Kylie Jenner 2.0 100ml & Pen Spray Duo,Default Title,True,price_down,102.6,88.92
+2026-12-23,Kylie Cosmetics,COTY,47264276054258,Lip Butter,toasted marshmallow,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,47402663706866,Tinted Butter Balm,Honey,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,47402663739634,Tinted Butter Balm,Mocha Kiss,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,47402663772402,Tinted Butter Balm,Angel Cake,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,47402663805170,Tinted Butter Balm,Spiced,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,47484619981042,Hybrid Blush,pink please,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,47484620013810,Hybrid Blush,petal,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,47484620046578,Hybrid Blush,slow jam,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,47484620079346,Hybrid Blush,summer sorbet,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,47484620112114,Hybrid Blush,cheeky mood,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,47484620144882,Hybrid Blush,winter kissed 2.0,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,47484620177650,Hybrid Blush,ladybug,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,47484620210418,Hybrid Blush,sienna,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,47542075392242,Hybrid Blush & Lip Butter Duo,Default Title,True,removed_item,38.7,
+2026-12-23,Kylie Cosmetics,COTY,47551460147442,Glossy Lip Kit,dolce k,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,47551460180210,Glossy Lip Kit,coconut 2.0,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,47551460212978,Glossy Lip Kit,comes naturally,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,47551460245746,Glossy Lip Kit,espresso,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,47551460278514,Glossy Lip Kit,candy pink,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,47551460311282,Glossy Lip Kit,kylie,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,47551520047346,Dewy Balm Stick,solar glow,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,47551520080114,Dewy Balm Stick,lunar sky,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,47551520112882,Dewy Balm Stick,peach sun,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,47551520145650,Dewy Balm Stick,rose dusk,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,47627690639602,Supple Kiss Lip Glaze,sunburst,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,47627690672370,Supple Kiss Lip Glaze,pink ice,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,47627690705138,Supple Kiss Lip Glaze,moonstruck,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,47627690737906,Supple Kiss Lip Glaze,rosy ray,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,47644866576626,Glossy Lip Kit & Hybrid Blush Duo,Default Title,True,price_down,51.3,44.46
+2026-12-23,Kylie Cosmetics,COTY,47729141547250,Lip Butter,peach mango,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,47779210985714,Kylash Volume Mascara,true brown,True,markdown_start,25.0,20.0
+2026-12-23,Kylie Cosmetics,COTY,47823905063154,Lip Oil,watermelon,True,markdown_start,25.0,20.0
+2026-12-23,Kylie Cosmetics,COTY,47856869507314,Eyeshadow Crease Blending Brush 08,Default Title,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,47856870686962,Eyeshadow Shader Brush 06,Default Title,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,47856871801074,Eyeshadow Packing Brush 09,Default Title,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,47856874815730,Eyeshadow All-Over Blending Brush 07,Default Title,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,47856899588338,Eyeshadow Brush Bundle,Default Title,True,price_down,79.2,68.64
+2026-12-23,Kylie Cosmetics,COTY,47856917905650,Blush Duo Gift Set,Default Title,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,47857760567538,Tinted Butter Balm Trio Gift Set,Default Title,True,markdown_start,40.0,32.0
+2026-12-23,Kylie Cosmetics,COTY,47857856512242,Lip Butter Duo Gift Set,Default Title,True,markdown_start,32.0,25.6
+2026-12-23,Kylie Cosmetics,COTY,47857878630642,Lip Liner & Lip Oil Duo Gift Set,Default Title,True,markdown_start,32.0,25.6
+2026-12-23,Kylie Cosmetics,COTY,47858184716530,Cosmic Kylie Jenner Mini & Pen Spray Gift Set,Default Title,True,new_item,,29.0
+2026-12-23,Kylie Cosmetics,COTY,47858272895218,Makeup Brush Collection,Default Title,True,price_down,177.3,153.66
+2026-12-23,Kylie Cosmetics,COTY,47886120648946,Matte Lip Kit,koko k,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,47893552595186,Vanilla Dew Hair & Body Mist,236ml,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,47893552627954,Caramel Cloud Hair & Body Mist,236ml,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,47893552660722,Sweet Éclair Hair & Body Mist,236ml,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,47893557706994,Hair & Body Mist Trio,Default Title,True,price_down,75.6,65.52
+2026-12-23,Kylie Cosmetics,COTY,47980086395122,Blush Brush 04,Default Title,True,markdown_start,25.0,20.0
+2026-12-23,Kylie Cosmetics,COTY,47980353257714,Hybrid Blush & Brush Duo,Default Title,True,price_down,42.3,36.66
+2026-12-23,Kylie Cosmetics,COTY,47980353454322,Pressed Blush Powder & Brush Duo,Default Title,True,price_down,42.3,36.66
+2026-12-23,Kylie Cosmetics,COTY,48003570696434,The King Kylie Eyeshadow Palette,Default Title,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,48003575578866,King Kylie Loose Powder Highlighter,Default Title,True,markdown_start,26.0,20.8
+2026-12-23,Kylie Cosmetics,COTY,48003594092786,King Kylie Matte Lip Kit,kylie jenner lips,True,markdown_start,36.0,28.8
+2026-12-23,Kylie Cosmetics,COTY,48003594125554,King Kylie Matte Lip Kit,true brown k,True,markdown_start,36.0,28.8
+2026-12-23,Kylie Cosmetics,COTY,48003594158322,King Kylie Matte Lip Kit,dead of knight,True,markdown_start,36.0,28.8
+2026-12-23,Kylie Cosmetics,COTY,48003594191090,King Kylie Matte Lip Kit,a decade,True,markdown_start,36.0,28.8
+2026-12-23,Kylie Cosmetics,COTY,48003595272434,King Kylie Supple Kiss Lip Glaze,like,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,48003595305202,King Kylie Supple Kiss Lip Glaze,she's back,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,48003595337970,King Kylie Supple Kiss Lip Glaze,literally,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,48018059231474,King Kylie Palette + Matte Lip Kit Duo,Default Title,True,price_down,63.9,55.38
+2026-12-23,Kylie Cosmetics,COTY,48399747481842,Matte Lip Kit,bare,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,48402678644978,Gel Eyeliner Pencil,matte black,True,markdown_start,18.0,14.4
+2026-12-23,Kylie Cosmetics,COTY,48454639550706,Cosmic Kylie Jenner & Intense Pen Spray Gift Set,Default Title,True,new_item,,39.0
+2026-12-23,Kylie Cosmetics,COTY,48679513751794,Matte Lip Kit,better not pout,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,48685504168178,Lip Oil,coconut,True,markdown_start,25.0,20.0
+2026-12-23,Kylie Cosmetics,COTY,48694627729650,Lip Butter,pomegranate,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,48702435492082,Lip Sculpt & Diffuse Brush 10,Default Title,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,48713522086130,Lip Butter Bundle,Default Title,True,removed_item,113.4,
+2026-12-23,Kylie Cosmetics,COTY,48741122834674,Precision Pout Lip Liner,moody nude,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,48741122867442,Precision Pout Lip Liner,cool nude,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,48741122900210,Precision Pout Lip Liner,chill brown,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,48741122932978,Precision Pout Lip Liner,something greige,True,markdown_start,19.0,15.2
+2026-12-23,Kylie Cosmetics,COTY,48741204066546,Lip Butter,butter cake,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,48767494717682,Kylie Lips Pink Travel Case,Default Title,True,markdown_start,27.0,21.6
+2026-12-23,Kylie Cosmetics,COTY,48844296650994,Matte Liquid Lipstick,mary jo k,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,48947267076338,Vanilla Dew Hair & Body Mist,100ml,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,48947290767602,Caramel Cloud Hair & Body Mist,100ml,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,48947647185138,Sweet Éclair Hair & Body Mist,100ml,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,49065521021170,Coconut Water Lip Stain,pink taffy,True,markdown_start,24.0,19.2
+2026-12-23,Kylie Cosmetics,COTY,49065521053938,Coconut Water Lip Stain,cherry burst,True,markdown_start,24.0,19.2
+2026-12-23,Kylie Cosmetics,COTY,49065521086706,Coconut Water Lip Stain,sugar cone,True,markdown_start,24.0,19.2
+2026-12-23,Kylie Cosmetics,COTY,49065521119474,Coconut Water Lip Stain,butterscotch,True,markdown_start,24.0,19.2
+2026-12-23,Kylie Cosmetics,COTY,49065521152242,Coconut Water Lip Stain,blossom,True,markdown_start,24.0,19.2
+2026-12-23,Kylie Cosmetics,COTY,49065531605234,Cloud Balm,tinted,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,49065531638002,Cloud Balm,clear,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,49159890338034,Coconut Water Lip Stain & Precision Pout Lip Liner Duo,Default Title,True,removed_item,38.7,
+2026-12-23,Kylie Cosmetics,COTY,49159916093682,Cloud Balm Duo,Default Title,True,price_down,37.8,32.76
+2026-12-23,Kylie Cosmetics,COTY,49159922122994,Coconut Water Lip Stain Bundle,Default Title,True,price_down,108.0,93.6
+2026-12-23,Kylie Cosmetics,COTY,49459113984242,Plumping Matte Lip Kit,dolce k,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,49459114017010,Plumping Matte Lip Kit,candy k,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,49459114049778,Plumping Matte Lip Kit,true brown k,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,49459114082546,Plumping Matte Lip Kit,kylie,True,markdown_start,35.0,28.0
+2026-12-23,Kylie Cosmetics,COTY,49617363534066,Lip Butter,watermelon,True,markdown_start,21.0,16.8
+2026-12-23,Kylie Cosmetics,COTY,49655064133874,Precise Sculpting Complexion Brush 05,Default Title,True,markdown_start,25.0,20.0
+2026-12-23,Kylie Cosmetics,COTY,49655092805874,Supple Glaze Hydrating Primer,Default Title,True,markdown_start,29.0,23.2
+2026-12-23,Kylie Cosmetics,COTY,49659589361906,Natural Blur Brightening Powder,deep peach,True,markdown_start,24.0,19.2
+2026-12-23,Kylie Cosmetics,COTY,49659589394674,Natural Blur Brightening Powder,translucent,True,markdown_start,24.0,19.2
+2026-12-23,Kylie Cosmetics,COTY,49659589427442,Natural Blur Brightening Powder,soft pink,True,markdown_start,24.0,19.2
+2026-12-23,Kylie Cosmetics,COTY,49659589460210,Natural Blur Brightening Powder,banana yellow,True,markdown_start,24.0,19.2
+2026-12-23,Kylie Cosmetics,COTY,49667608936690,Complexion Essentials Trio,Default Title,True,price_down,70.2,60.84
+2026-12-23,Kylie Cosmetics,COTY,49667622568178,Brightening Powder & Brush Duo,Default Title,True,price_down,44.1,38.22
+2026-12-23,Kylie Cosmetics,COTY,49919436128498,Pressed Bronzing Powder,tanned and gorgeous,True,markdown_start,22.0,17.6
+2026-12-23,Kylie Cosmetics,COTY,50020903649522,Lip Liner & Lip Butter Duo Gift Set,Default Title,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,50020919476466,Hybrid Blush & Supple Kiss Duo Gift Set,Default Title,True,markdown_start,30.0,24.0
+2026-12-23,Kylie Cosmetics,COTY,50020935074034,Kylash Volume Mascara Duo Gift Set,Default Title,True,markdown_start,34.0,27.2
+2026-12-23,Kylie Cosmetics,COTY,67601035690226,Setting Powder,translucent,True,markdown_start,28.0,22.4
+2026-12-23,Kylie Cosmetics,COTY,70040952865010,Lip Butter,peaches n cream,True,markdown_start,21.0,16.8
+2026-12-23,Rare Beauty,private,44555835867271,Selena’s Most-Loved 3 Piece Set,Default Title,True,new_item,,34.0
+2026-12-23,Stanley,private,44560130375807,The Quencher® H2.O FlowState™ Tumbler | 20 OZ,Rose Quartz 2.0,True,restock,,
+2026-12-23,Stanley,private,53972769374568,The IceFlow® Flip Straw Tumbler | 14 OZ,Rose Quartz,True,restock,,
+2026-12-23,Stanley,private,53972777402728,IceFlow® Bottle with Fast Flow Lid | 24 OZ,Toast,True,restock,,
+2026-12-23,Stanley,private,53973061173608,The Café-To-Go Travel Mug | 20 OZ - Stanley Create,Cream Gloss,True,restock,,
+2026-12-23,Stanley,private,53973684322664,The IceFlow® Flip Straw Tumbler | 14 OZ,Dark Blossom,True,restock,,
+2026-12-23,Stanley,private,53973867594088,The IceFlow® Flip Straw Tumbler | 14 OZ,Blue Sky,True,restock,,
+2026-12-23,Stanley,private,53973997125992,The Quencher® ProTour Flip Straw Tumbler | 30 OZ,Orange Sherbet,True,sold_out,,
+2026-12-23,Stanley,private,53974072983912,The Quencher® ProTour Flip Straw Tumbler | 30 OZ,Sea Glass Aura,True,restock,,
+2026-12-23,Stanley,private,53974317367656,Everyday Camp Cup | 12 OZ,Hammertone Green,True,restock,,
+2026-12-23,Stanley,private,53974318776680,The Easy Carry Outdoor Cooler + Strap | 24 QT,Black,True,restock,,
+2026-12-23,Stanley,private,53974484582760,The Vitalize™ Shaker Bottle | 20 OZ,Pale Stone Atomic,True,restock,,
+2026-12-23,Stanley,private,53974485303656,The Quencher® ProTour Flip Straw Tumbler | 30 OZ,Purple Umbra,True,sold_out,,
+2026-12-23,Stanley,private,53974598353256,Classic Legendary Camp Mug | 12 OZ,Champagne,True,restock,,
+2026-12-23,Stanley,private,53974834413928,The IceFlow® Flip Straw Tumbler | 20 OZ,Twilight,True,restock,,
+2026-12-23,Stanley,private,53974855516520,The Quencher® ProTour Flip Straw Tumbler | 30 OZ,Marigold Papel Picado,True,sold_out,,
+2026-12-23,Stanley,private,53974862889320,The Quencher® ProTour Flip Straw Tumbler | 40 OZ,Black Galactic,True,restock,,
+2026-12-23,Stanley,private,53974983541096,The All Day Julienne Mini Cooler | 10 Can | 7.4 QT | 7.0 L,Sunrise Spiral,True,sold_out,,
+2026-12-23,Stanley,private,53975061528936,The Flowstate™ Spring Bottle | 20 OZ,Honeycomb,True,new_item,,30.0
+2026-12-23,Stanley,private,53975061561704,The Flowstate™ Spring Bottle | 20 OZ,Pale Tide,True,new_item,,30.0
