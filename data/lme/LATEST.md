@@ -1,4 +1,4 @@
-# LME tracker: 2026-12-22
+# LME tracker: 2026-12-23
 
 Liability management exercises (uptiers, drop-downs, double-dips, distressed exchanges) found in SEC filings and the news in the last 7 days. These out-of-court deals are now a bigger share of corporate defaults than bankruptcies, and they are what restructuring interviewers ask about most. The primer with every type, the landmark cases and model interview answers is in `LME.md`.
 
@@ -21,6 +21,13 @@ Liability management exercises (uptiers, drop-downs, double-dips, distressed exc
 - **What it is:** S&P ('SD', selective default), Fitch ('RD', restricted default) and Moody's ('/LD', limited default) treat a distressed exchange or LME as a default, then re-rate the company (often to CCC) days later.
 - **Interview angle:** Rating agencies count most recent defaults as LMEs, not bankruptcies. Ask: did the re-rating after the 'SD' come back higher than before? If not, the market expects a second LME or a Chapter 11.
 
+### Kem One: Rating agency calls it a default
+
+- confidence **medium**
+- 2026-12-22 rating agency (Traders Union): [Fitch cuts Kem One to restricted default and withdraws ratings](https://news.google.com/rss/articles/CBMimgFBVV95cUxPc3pRTFRvcUR1bEtzZE5QNW90YlFiY3U2a2NxUk1ROS1WUlNYbHpMc1YwY2lFSlpkam5KSmlGZzhycDBTRlBmNnBOcHlBdmsxTVlBc3ZEbjVUSDg2UzN0XzFKdkc0TEVkVUkwNnNlaVRNaHRhczB5ZmZSQUNEMHRDdEcyMWpXMzJRUzVGZWNmcDhSZ3dFbjlwQjFn?oc=5)
+- **What it is:** S&P ('SD', selective default), Fitch ('RD', restricted default) and Moody's ('/LD', limited default) treat a distressed exchange or LME as a default, then re-rate the company (often to CCC) days later.
+- **Interview angle:** Rating agencies count most recent defaults as LMEs, not bankruptcies. Ask: did the re-rating after the 'SD' come back higher than before? If not, the market expects a second LME or a Chapter 11.
+
 ### Moldova’s largest agribusiness group Trans-Oil: Rating agency calls it a default
 
 - confidence **medium** · war room case file: [here](../warroom/cases/moldovas-largest.md)
@@ -39,6 +46,7 @@ Liability management exercises (uptiers, drop-downs, double-dips, distressed exc
 
 When S&P (SD), Fitch (RD) or Moody's (/LD) say this, a distressed exchange just closed. The new rating a few days later tells you whether the agency thinks the LME fixed the problem.
 
+- 2026-12-22: [Fitch cuts Kem One to restricted default and withdraws ratings](https://news.google.com/rss/articles/CBMimgFBVV95cUxPc3pRTFRvcUR1bEtzZE5QNW90YlFiY3U2a2NxUk1ROS1WUlNYbHpMc1YwY2lFSlpkam5KSmlGZzhycDBTRlBmNnBOcHlBdmsxTVlBc3ZEbjVUSDg2UzN0XzFKdkc0TEVkVUkwNnNlaVRNaHRhczB5ZmZSQUNEMHRDdEcyMWpXMzJRUzVGZWNmcDhSZ3dFbjlwQjFn?oc=5)
 - 2026-12-20: [Weekly Recap: China Vanke downgraded to restricted default and bondholders reject second bid](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWnZISkpNOHJidVFiWGtHTF9BampPM1g4WE01NDRrdFhXMkRnbElCODVyd3lDOEhXZndpSHVFTHg0UDh2SFFEYXBuNmpXX3Y5enlwbU5BSTdvaGV3WjNzR3JfeEw5RzV2YjRLcnV3ODM1dkM3QUd4bzlCdENnUzdBUGZqWUp0ZVo0NHpwWjRXRGtDdVdGNmdYUGRQZ1BmNjlHblFrMGU1TlNKQUkydkRJQjJsbXFEVEJZTkN6bmMwT3FSdHZKdk0tNGtrenVUdFl2UUJBY3gwQk1uMDRwUVZiMHhHQ0NGcFdq?oc=5)
 - 2026-12-18: [Fitch Downgrades China Vanke to Restricted Default After Missed Bond Payment](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeXVBWjZlS01iOVRGOWotMjk2WUhrYTFpUzBGZ2ZQUVZuZ3lqcm42akF0aDhqek1ySXJaY0NzcXB2ZHM4bXJiRHpsZEFTTzFBcENiRF9vckZkZ3puWllvSzB5MDNuVnVxU0JVekI0QlRRQUgxUXl5Q0wxUU5wNUxGWWRGbmpQV2JIamJ1dXhqVHJkZ2NkWGZwQlZoQlBpQXFzaDlGZV9HYndtckt2U0QwclM3amE3QkJ2Wnh3aEtBdlJzdGhiM3BZSg?oc=5)
 - 2026-12-18: [Fitch cuts Vestel to restricted default, then raises it to CCC](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b293571b8334d61bf29ca989ed6b20f&url=https%3a%2f%2ftradersunion.com%2fnews%2fcompanies%2fshow%2f4772690-fitch-vestel-ccc-rating-bond-exchange%2f&c=3000466321148518898&mkt=en-us)
@@ -49,12 +57,11 @@ When S&P (SD), Fitch (RD) or Moody's (/LD) say this, a distressed exchange just 
 
 ## Other LME headlines (no clear company name)
 
+- 2026-12-23 · Distressed exchange: [F J Benjamin Proposes S$10.98m Debt-for-Equity Swap with 51.85% Dilution and New Share Issue Mandate](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bd8af50ad41eab5b2b2279099b378&url=https%3a%2f%2fwww.minichart.com.sg%2f2026%2f12%2f23%2fmc-hkex-77873bd18f149b57303a19e316841011-f-j-benjamin-proposes-s-10-98m-debt-for-equity-swap-with-51-85-dilution-and-new-share-issue-mandate%2f&c=12424046633770900660&mkt=en-us)
+- 2026-12-22 · LME (type not stated): [Mudrick Capital Targets $500 Million Dedicated Co-Investment Fund for Corporate Liability Management Exercises](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOHMzTjZaOFdRRzVqc1c5YzZTdE16V0swUmZla1A1YUZIb3loc2pZbHVFOGxLbkpiTnBzZDFCNThPbUM0bXEtS1d2dWZxQms0RTQ4QjUxTEUwZVFPLUxuUktfcnlZbGtQWTVOQTc2czRwakV0OEhaZHl5QXMyRmFnZDZBSXMzR1dDdXhYOFM5Sktpb2VBVURmSE1kTmZac1VqX0gtNXV3dWNPMFlRTXplSWhIRUE2NlFHTkdWM0piRVpaYjBCRlhMOXowazM5RDhNUmtIcS1tbUNRQUZtNXBzeg?oc=5)
 - 2026-12-20 · Rating agency calls it a default: [Weekly Recap: China Vanke downgraded to restricted default and bondholders reject second bid](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWnZISkpNOHJidVFiWGtHTF9BampPM1g4WE01NDRrdFhXMkRnbElCODVyd3lDOEhXZndpSHVFTHg0UDh2SFFEYXBuNmpXX3Y5enlwbU5BSTdvaGV3WjNzR3JfeEw5RzV2YjRLcnV3ODM1dkM3QUd4bzlCdENnUzdBUGZqWUp0ZVo0NHpwWjRXRGtDdVdGNmdYUGRQZ1BmNjlHblFrMGU1TlNKQUkydkRJQjJsbXFEVEJZTkN6bmMwT3FSdHZKdk0tNGtrenVUdFl2UUJBY3gwQk1uMDRwUVZiMHhHQ0NGcFdq?oc=5)
 - 2026-12-18 · Uptier (priming exchange): [rebecca on X: "didnt uptier the new premium mig 29 with DAS award"](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2935620aca475a8d0320cfd14e8a6a&url=https%3a%2f%2fx.com%2frevyv4%2fstatus%2f2134052255443960248&c=9868924597381294974&mkt=en-us)
 - 2026-12-16 · Lender co-op / fight: [Former Towson Apple Store workers to launch Baltimore’s first tech repair co-op](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b253e86bedd44e3892c2a259aea00d0&url=https%3a%2f%2fbaltimorebeat.com%2fformer-towson-apple-store-workers-launch-baltimores-first-tech-repair-co-op%2f&c=10833136255264210581&mkt=en-us)
-- 2026-12-15 · LME (type not stated): [Wayne Beck Shares Insights on Trends in Liability Management Exercises With Pitchbook](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQWVyUmlVcklrX3l0WnlXbVhaei1LOV9FdVBTTGoxZ1IycVlWT2Nlc053WHNCaVAybnNseGw0OXV2SXdvU0FDdlEwWi1obmRTMHl4VjNzcVhiWTBCWkJpaVlLNTUycmZISlF0aF80eHZKM2tJU3FhQklKYWpMU1VKVGJadm5SblJ5bDhhWU9hanJEVzIyb1ExdE41SmdITmpENHdhTjdmcXZXUUIycm40SUhlSVVGRmVEeDMxXzk5aExPeDBPU1FrLTgtNGFwVXBtOXRlVkt0bzFCS0RObGpROVZn?oc=5)
-- 2026-12-15 · LME (type not stated): [2027 European Distressed Outlook: LMEs outpace the courts](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbXM2RVdLNVg5TVNyNUdRRjNTTmVacnQ5b20zZVgtc1FXLWtkSHc4YnlKYUVoTW1STUd0UVdOZFVjSnZUU0FqQklDVF9UbU9mUnpXS1lfWFJodmIzRHZOSmZsTzI4ek9RWUxjWmNTbXg3N0tlLUZ5dHgzVi1KcnhCdG1lVnMxR2NPVFllLWpNTEhKekpWWWZV?oc=5)
-- 2026-12-15 · LME (type not stated): [What is a liability management exercise (LME)? Types, examples and risks](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b253e8269074454b98ce0ff9fedc77b&url=https%3a%2f%2fwww.9fin.com%2finsights%2fwhat-is-a-lme&c=8255416133363440110&mkt=en-us)
 
 ## Scoreboard: last 120 days
 
@@ -63,7 +70,7 @@ When S&P (SD), Fitch (RD) or Moody's (/LD) say this, a distressed exchange just 
 | Uptier (priming exchange) | 1 | Wesco Aircraft (Incora) |
 | Distressed exchange | 1 | ENERGY FUELS INC |
 | Lender co-op / fight | 1 | Vivid Seats Inc. |
-| Rating agency calls it a default | 3 | China Vanke, Moldova’s largest agribusiness group Trans-Oil, Vestel |
+| Rating agency calls it a default | 4 | China Vanke, Kem One, Moldova’s largest agribusiness group Trans-Oil, Vestel |
 
 ## 30-second cheat sheet
 
@@ -83,4 +90,4 @@ When S&P (SD), Fitch (RD) or Moody's (/LD) say this, a distressed exchange just 
 
 SEC full-text search (8-Ks and SC TO-I exchange offers) + Google News, every weekday. Each filing is labelled by the words it uses (see `TYPES` in lme_watch.py); confidence is high when the LME words AND stress words (liquidity, discount, super-priority, ad hoc group...) both appear. Private companies only show up through headlines, so check the source before you quote it. Edit searches, watch list and ignore list in `lme.yaml`.
 
-Run health:  (all other searches PASS)
+Run health: SEC: first_out: FAIL (all other searches PASS)
