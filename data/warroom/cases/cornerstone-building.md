@@ -1,4 +1,4 @@
-# Cornerstone Building Brands: restructuring case file (2026-12-22)
+# Cornerstone Building Brands: restructuring case file (2026-12-23)
 
 Stage: **Plan confirmed** · Size: **$7.1bn**
 
@@ -77,7 +77,7 @@ _Period ends: income items 2026-10-03, balance sheet 2026-10-03._
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from SEC 8-Ks, headlines on 2026-12-22. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from SEC 8-Ks, headlines on 2026-12-23. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 

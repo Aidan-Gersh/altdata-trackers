@@ -1,4 +1,4 @@
-# Childrens Place: restructuring case file (2026-12-22)
+# Childrens Place: restructuring case file (2026-12-23)
 
 Stage: **In Chapter 11** · Size: **$881m** · Ticker: **PLCEQ** · Court: District of New Jersey
 
@@ -36,7 +36,7 @@ No traded bond prices yet: work it out from the cap table and an EV estimate (EB
 
 ## Capital structure
 
-Every debt line the company tagged in the debt note of the 10-Q filed 2026-12-21 (read from the XBRL tags) ([document](https://www.sec.gov/Archives/edgar/data/1041859/000162828026080630/plce-20261031.htm)), balance at 2026-10-31. Seniority is read from the name, so check it against the credit agreements. Turns = debt down to and including that tranche / LTM EBITDA: where the turns pass a fair EV/EBITDA multiple is where value runs out.
+Every debt line the company tagged in the debt note of the 10-Q filed 2026-12-21 ([document](https://www.sec.gov/Archives/edgar/data/1041859/000162828026080630/plce-20261031.htm)), balance at 2026-10-31. Seniority is read from the name, so check it against the credit agreements. Turns = debt down to and including that tranche / LTM EBITDA: where the turns pass a fair EV/EBITDA multiple is where value runs out.
 
 | Tranche | Ranks as | Amount | Coupon | Maturity | Turns thru | Bond price | Fair value (filing) |
 |---|---|---|---|---|---|---|---|
@@ -78,7 +78,7 @@ Last **$0.18** (2026-12-21), 52-week range $0.16 to $5.09, 1-month change -49%, 
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from CourtListener (free PACER archive), SEC 8-Ks on 2026-12-22. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from CourtListener (free PACER archive), SEC 8-Ks on 2026-12-23. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 

@@ -1,4 +1,4 @@
-# Innventure: restructuring case file (2026-12-22)
+# Innventure: restructuring case file (2026-12-23)
 
 Stage: **In Chapter 11** · Size: **$74m** · Ticker: **INVVQ** · Court: District of Delaware · [Case website (free docket + first-day declaration)](https://restructuring.ra.kroll.com/Innventure/)
 

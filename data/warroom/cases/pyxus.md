@@ -1,4 +1,4 @@
-# Pyxus International: restructuring case file (2026-12-22)
+# Pyxus International: restructuring case file (2026-12-23)
 
 Stage: **RSA signed (deal agreed before court)** · Size: **$1.9bn** · Ticker: **PYYX**
 
@@ -92,7 +92,7 @@ Price = cents on the dollar. Rule of thumb: 90+ = expected to be paid; 70-90 = s
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from SEC 8-Ks, headlines on 2026-12-22. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from SEC 8-Ks, headlines on 2026-12-23. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 

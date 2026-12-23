@@ -1,4 +1,4 @@
-# Docket reader: who is fighting whom (2026-12-22)
+# Docket reader: who is fighting whom (2026-12-23)
 
 The court fights in each live war room case: objections, creditor groups, DIP terms and plan votes, read from free court records (CourtListener), SEC 8-Ks, your newsletters and headlines. Full detail sits in each case file and in Pitch HQ.
 
@@ -12,7 +12,6 @@ The court fights in each live war room case: objections, creditor groups, DIP te
 
 - **Company side:** the debtors.
 - **Pushing back (from 9fin):** "Brightspeed lenders face structural priming as ABS looms"
-- **Money:** $2.5bn DIP.
 - 0 objection(s) / lawsuit(s) on file · [docket brief](brightspeed.md) · [case file](../warroom/cases/brightspeed.md)
 
 ## Major Broadband Provider (In Chapter 11)
@@ -64,8 +63,16 @@ The court fights in each live war room case: objections, creditor groups, DIP te
 
 - **Company side:** the debtors, backed by Ad Hoc Group, Consenting Creditors.
 - **Pushing back (from Reuters):** "US judge approves Getty Images bankruptcy loan over shareholder objections"
+- **Money:** $143m DIP.
 - **Docket:** [Getty Images, Inc. (26-11646, deb)](https://www.courtlistener.com/docket/74995165/getty-images-inc/), free on CourtListener.
 - 0 objection(s) / lawsuit(s) on file · [docket brief](getty-images.md) · [case file](../warroom/cases/getty-images.md)
+
+## Childrens Place (In Chapter 11)
+
+- **Company side:** the debtors.
+- **Pushing back:** no formal objections found in the free records yet. In a pre-pack with a big RSA that is normal; the fight, if any, is with the classes left out of the deal.
+- **Docket:** [The Childrens Place International, LLC (26-22684, njb)](https://www.courtlistener.com/docket/75088630/the-childrens-place-international-llc/), free on CourtListener.
+- 0 objection(s) / lawsuit(s) on file · [docket brief](childrens-place.md) · [case file](../warroom/cases/childrens-place.md)
 
 ## Karyopharm Therapeutics (In Chapter 11)
 
@@ -74,13 +81,6 @@ The court fights in each live war room case: objections, creditor groups, DIP te
 - **Money:** $55m DIP, with a roll-up.
 - **Docket:** [Karyopharm Therapeutics Inc. (26-90827, txsb)](https://www.courtlistener.com/docket/75055943/karyopharm-therapeutics-inc/), free on CourtListener.
 - 0 objection(s) / lawsuit(s) on file · [docket brief](karyopharm-therapeutics.md) · [case file](../warroom/cases/karyopharm-therapeutics.md)
-
-## Childrens Place (In Chapter 11)
-
-- **Company side:** the debtors.
-- **Pushing back:** no formal objections found in the free records yet. In a pre-pack with a big RSA that is normal; the fight, if any, is with the classes left out of the deal.
-- **Docket:** [The Childrens Place International, LLC (26-22684, njb)](https://www.courtlistener.com/docket/75088630/the-childrens-place-international-llc/), free on CourtListener.
-- 0 objection(s) / lawsuit(s) on file · [docket brief](childrens-place.md) · [case file](../warroom/cases/childrens-place.md)
 
 ---
 _Health: 12 cases · 1 CourtListener calls · CourtListener: not reachable (HTTP 401); add a free API token as repo secret COURTLISTENER_TOKEN · 0 new court PDFs read · 0 new 8-Ks read._

@@ -1,6 +1,6 @@
-# Cornerstone Building Brands: docket brief (2026-12-22)
+# Cornerstone Building Brands: docket brief (2026-12-23)
 
-_Read automatically from SEC 8-Ks, headlines on 2026-12-22. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from SEC 8-Ks, headlines on 2026-12-23. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 

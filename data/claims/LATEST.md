@@ -1,4 +1,4 @@
-# Claims trading watch (2026-12-22)
+# Claims trading watch (2026-12-23)
 
 Who is buying bankruptcy claims, read from the free court notices every buyer must file (Bankruptcy Rule 3001(e)). Trade-claim shops buying is routine; distressed funds buying, or one buyer piling into one case, is the signal. Amounts are face value; the prices paid are private.
 
@@ -14,7 +14,7 @@ Who is buying bankruptcy claims, read from the free court notices every buyer mu
 
 | Case | Court | Transfers | $ disclosed | Fund buys | In war room |
 |---|---|---|---|---|---|
-| Ftx Trading | deb | 19 | n/a | 0 | no |
+| Ftx Trading | deb | 20 | n/a | 0 | no |
 | Sangamo Therapeutics | deb | 3 | n/a | 0 | no |
 | Donald Kelly | njb | 1 | n/a | 0 | no |
 | Terraform Labs | deb | 1 | n/a | 0 | no |
@@ -22,4 +22,4 @@ Who is buying bankruptcy claims, read from the free court notices every buyer mu
 _A busy case that is not in the war room yet is a candidate: pin it in warroom.yaml._
 
 ---
-_Health: docket-reader notices 0 · court RSS notices 10 · CourtListener sweep 0 · CourtListener per-case 0 · CourtListener calls 1 · CourtListener not reachable (HTTP 401) · notice PDFs read 0 · new notices 10 · notices kept 24 · buyer named 0/24._
+_Health: docket-reader notices 0 · court RSS notices 1 · CourtListener sweep 0 · CourtListener per-case 0 · CourtListener calls 1 · CourtListener not reachable (HTTP 401) · notice PDFs read 0 · new notices 1 · notices kept 25 · buyer named 0/25._

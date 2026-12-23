@@ -1,12 +1,11 @@
 {
  "slug": "brightspeed",
  "name": "Brightspeed",
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "docket": null,
  "one_look": [
   "**Company side:** the debtors.",
-  "**Pushing back (from 9fin):** \"Brightspeed lenders face structural priming as ABS looms\"",
-  "**Money:** $2.5bn DIP."
+  "**Pushing back (from 9fin):** \"Brightspeed lenders face structural priming as ABS looms\""
  ],
  "questions": [
   "The press says: \"Brightspeed lenders face structural priming as ABS looms\" Who wins that fight, and why? (Hint: it is a RSA / backstop fight.)"
@@ -24,14 +23,7 @@
  "parties": [],
  "fights": [],
  "milestones": [],
- "dip": {
-  "Size": {
-   "value": "$2.5bn",
-   "quote": "Brightspeed files for Chapter 11 with $2.5B DIP financing",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVVVad0kzT3o4dDF1SzIwLTNLTTVnWXZ4UWhxNUdLR05QbUtaWEdZWGF2b2Y0dmxCQnlBbDJtU1BOZDRCSWVqR3JOcTBXYVlxbC0yOTRCeVE1TThtNVA2cXdpZFRCZkcwYldoa21fTGlwTXBqQUdVekNOdmc5MW9NOXBUZXowY2lKMGo1NnloejlaYTVzWmtTcko2SnlPTzNxalVoOHZmQ3B2R2NHT0dzcDFHTGhmNjhE?oc=5",
-   "source": "Investing.com"
-  }
- },
+ "dip": {},
  "support": [],
  "votes": [],
  "vote_lines": [],
@@ -58,12 +50,11 @@
    ]
   },
   {
-   "quote": "Brightspeed files for Chapter 11 with $2.5B DIP financing",
-   "date": "2026-12-15",
-   "source": "Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVVVad0kzT3o4dDF1SzIwLTNLTTVnWXZ4UWhxNUdLR05QbUtaWEdZWGF2b2Y0dmxCQnlBbDJtU1BOZDRCSWVqR3JOcTBXYVlxbC0yOTRCeVE1TThtNVA2cXdpZFRCZkcwYldoa21fTGlwTXBqQUdVekNOdmc5MW9NOXBUZXowY2lKMGo1NnloejlaYTVzWmtTcko2SnlPTzNxalVoOHZmQ3B2R2NHT0dzcDFHTGhmNjhE?oc=5",
+   "quote": "Most of Brightspeed's $308M in NC broadband grants remain unpaid amid bankruptcy",
+   "date": "2026-12-23",
+   "source": "The Business Journals",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNelJTLUhTR2g0MWVsN3RLSWNhdVp6QzB0M0RPNGRhbDFXQlpYaTFfYWVmdHhsUEJ0U0lBUnl1SU41SmJJSHdkVkVEcXJLbHFqZnZybWM0dkdVWGVkVV9lajlZU25KajNRX2pVbW4tdUR2WDRTZkxxLXpvdVA3QnJDQWJCWWNVUWwwMC1MZ0ZYR2s1YkVUN3hzSVNkcUFpcjlTdWZrd0Q4RV9jU2tGb3c?oc=5",
    "tags": [
-    "dip",
     "distress"
    ]
   },
@@ -95,10 +86,10 @@
    ]
   },
   {
-   "quote": "Brightspeed Hits Chapter 11 With Nearly $12 Billion in Debt, Sets Course for Court-Supervised Sale",
-   "date": "2026-12-16",
-   "source": "USA Herald",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU0FhUndjMTdaRkZER3pMNXlNanljdjd5U2JILVhMSE1Sb2E2UzVSb29Zd3VRQVc0NGJmSVcySnRUNURteS1jV1pmVzE2TElSN1cybkp0YUtWMHl3ZHhJeU5NQUluYWpuR1UxQmVsS3h3ZVNVQ28wVzhXNVFFOUZxYnQ5a0F0SDNUeDFERnhQQ25iNUVOMzlRUzlURnB4cnliUDRuQWpWQmlzc2tvYl84MGRVcE9xTG52X21j?oc=5",
+   "quote": "Telecom company Brightspeed approved to draw $600 million in initial bankruptcy funding",
+   "date": "2026-12-15",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdzVEbTJPMjZacjQ3UGY5Z1RrRDI3bV9hNFhmTElnVVNVSW1sYUNuMlg1QkRTc2FrVnRVMzdKSGREVy1XdEl5WGo3Y2JBNVRybU1yLTM5WGZLQWJMbk5MTnR0cXE1MC1Xb0JuZExTMlRPMmgxWG9DOUpGaEhzM2pnU0ZST19IclBOdEVKeGNnaDRVekhQakdLcWtuSGtBM0tUOVRqS1JGZDlRcnZuYUJEVjE1UVBDdHFYMGxYNk90c2FoR190cGhRdWVnSXNNZw?oc=5",
    "tags": [
     "distress"
    ]
@@ -113,19 +104,19 @@
    ]
   },
   {
-   "quote": "Telecom company Brightspeed approved to draw $600 million in initial bankruptcy funding",
+   "quote": "Brightspeed files for Chapter 11 bankruptcy, secures $2.5bn restructuring loan",
    "date": "2026-12-15",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdzVEbTJPMjZacjQ3UGY5Z1RrRDI3bV9hNFhmTElnVVNVSW1sYUNuMlg1QkRTc2FrVnRVMzdKSGREVy1XdEl5WGo3Y2JBNVRybU1yLTM5WGZLQWJMbk5MTnR0cXE1MC1Xb0JuZExTMlRPMmgxWG9DOUpGaEhzM2pnU0ZST19IclBOdEVKeGNnaDRVekhQakdLcWtuSGtBM0tUOVRqS1JGZDlRcnZuYUJEVjE1UVBDdHFYMGxYNk90c2FoR190cGhRdWVnSXNNZw?oc=5",
+   "source": "Data Center Dynamics",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLVhhQ1JEbUtFNVNZLWxDTVJwcmR3eV9qNFBIaDlHb3lpU1NPNUhVLVRpOWlRZC1Va0lvZTRZNUxXbnc2LXFvb3luWUo0NWVGTVA4ZExFODYwUndYT1hFQW1hMmQ5T19NcHI5ZlZ1NGJ0a2J6VUpPYTZLUGFyN0NtNDZyMmF3WGNFY2hWZVhYN0xsWGJDZDh1QUdrcWwyUlJpYVFXajBOV28?oc=5",
    "tags": [
     "distress"
    ]
   },
   {
-   "quote": "Brightspeed files for Chapter 11 bankruptcy, secures $2.5bn restructuring loan",
+   "quote": "Brightspeed files for Chapter 11 with a $2.5 billion financing plan and a proposed sale",
    "date": "2026-12-15",
-   "source": "Data Center Dynamics",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLVhhQ1JEbUtFNVNZLWxDTVJwcmR3eV9qNFBIaDlHb3lpU1NPNUhVLVRpOWlRZC1Va0lvZTRZNUxXbnc2LXFvb3luWUo0NWVGTVA4ZExFODYwUndYT1hFQW1hMmQ5T19NcHI5ZlZ1NGJ0a2J6VUpPYTZLUGFyN0NtNDZyMmF3WGNFY2hWZVhYN0xsWGJDZDh1QUdrcWwyUlJpYVFXajBOV28?oc=5",
+   "source": "ElevenFlo",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeThDdGh2ZTFsREZnQlBwNWtVaGF6ellJVXhmME5kR2l5VDMteHZ6TlZ4dVg3MTNWU1gwazJELXR5Zm1Kd0ZoRTRsVmJUcGtKemVmbVJnOHFqNmItcDRydk9ZbHpqSEQ0UTd6b2xiU1poaktLSHNrR2xtYjhqVFFtblAteDk?oc=5",
    "tags": [
     "distress"
    ]

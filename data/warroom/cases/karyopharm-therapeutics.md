@@ -1,4 +1,4 @@
-# Karyopharm Therapeutics: restructuring case file (2026-12-22)
+# Karyopharm Therapeutics: restructuring case file (2026-12-23)
 
 Stage: **In Chapter 11** · Size: **$441m** · Ticker: **KPTIQ** · Court: Southern District of Texas · [Case website (free docket + first-day declaration)](https://cases.stretto.com/KPTI)
 
@@ -77,7 +77,7 @@ Last **$0.00** (2026-12-21), 52-week range $0.00 to $10.67, 1-month change -94%,
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from CourtListener (free PACER archive), SEC 8-Ks, headlines on 2026-12-22. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from CourtListener (free PACER archive), SEC 8-Ks, headlines on 2026-12-23. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
