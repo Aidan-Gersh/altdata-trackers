@@ -12,7 +12,6 @@ APD,Air Products,"Upper Macungie Township, Pennsylvania",40.57,-75.58,False,AIR 
 ABNB,Airbnb,"San Francisco, California",37.621944,-122.381944,False,AIRBNB
 AKAM,Akamai Technologies,"Cambridge, Massachusetts",42.377045,-71.125611,False,AKAMAI TECHNOLOGIES
 ALB,Albemarle Corporation,"Charlotte, North Carolina",35.2269,-80.8433,False,ALBEMARLE
-ARE,Alexandria Real Estate Equities,"Pasadena, California",34.146762,-118.139119,False,ALEXANDRIA REAL ESTATE EQUITIES
 ALGN,Align Technology,"Tempe, Arizona",33.4273,-111.9307,False,ALIGN TECHNOLOGY
 ALLE,Allegion,"Dublin, Ireland",,,False,ALLEGION
 LNT,Alliant Energy,"Madison, Wisconsin",43.073,-89.3817,False,ALLIANT ENERGY
@@ -96,6 +95,7 @@ CF,CF Industries,"Deerfield, Illinois",42.170494,-87.859033,False,CF INDUSTRIES
 CRL,Charles River Laboratories,"Wilmington, Massachusetts",42.558143,-71.172306,False,CHARLES RIVER LABORATORIES; CHARLES RIVER LABORATORIES INTERNATIONAL
 SCHW,Charles Schwab Corporation,"Westlake, Texas",32.991,-97.195,False,CHARLES SCHWAB; SCHWAB CHARLES
 CHTR,Charter Communications,"Stamford, Connecticut",41.053083,-73.539039,False,CHARTER COMMUNICATIONS
+LNG,Cheniere Energy,"Houston, Texas",29.7652,-95.3657,False,CHENIERE ENERGY
 CVX,Chevron Corporation,"Houston, Texas",29.7652,-95.3657,False,CHEVRON; CHEVRON U S; CHEVRON USA
 CMG,Chipotle Mexican Grill,"Newport Beach, California",33.6398,-117.8643,False,CHIPOTLE MEXICAN GRILL
 CB,Chubb Limited,"Zurich, Switzerland",,,False,CHUBB
@@ -319,7 +319,6 @@ MPWR,Monolithic Power Systems,"Kirkland, Washington",47.678597,-122.189442,False
 MNST,Monster Beverage,"Corona, California",33.8815,-117.6078,False,MONSTER BEVERAGE
 MCO,Moody's Corporation,"New York City, New York",40.74838,-73.996705,False,MOODY S; MOODYS
 MS,Morgan Stanley,"New York City, New York",40.74838,-73.996705,False,MORGAN STANLEY
-MOS,Mosaic Company (The),"Tampa, Florida",27.9428,-82.4549,False,MOSAIC
 MSI,Motorola Solutions,"Chicago, Illinois",41.885847,-87.618123,False,MOTOROLA SOLUTIONS
 MSCI,MSCI,"New York City, New York",40.74838,-73.996705,False,MSCI
 NDAQ,"Nasdaq, Inc.","New York City, New York",40.74838,-73.996705,False,NASDAQ
@@ -393,6 +392,7 @@ RVTY,Revvity,"Waltham, Massachusetts",42.3954,-71.2508,False,REVVITY
 HOOD,Robinhood Markets,"Menlo Park, California",37.453401,-122.179136,False,ROBINHOOD MARKETS
 RKT,Rocket Companies,"Detroit, Michigan",42.347429,-83.060398,False,ROCKET COMPANIES
 ROK,Rockwell Automation,"Milwaukee, Wisconsin",43.0343,-87.9151,False,ROCKWELL AUTOMATION
+ROIV,Roivant Sciences,"New York City, New York",40.74838,-73.996705,False,ROIVANT SCIENCES
 ROL,"Rollins, Inc.","Atlanta, Georgia",33.7564,-84.3918,False,ROLLINS
 ROP,Roper Technologies,"Sarasota, Florida",27.3348,-82.5375,False,ROPER TECHNOLOGIES
 ROST,Ross Stores,"Dublin, California",37.716597,-121.922589,False,ROSS STORES
