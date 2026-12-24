@@ -1,4 +1,4 @@
-# ADPT: footnote changes, 2026-12-16
+# ADPT: footnote changes, 2026-12-24
 
 Comparing **10-Q for period 2026-09-30 (filed 2026-11-04)** with **10-Q for period 2026-06-30 (filed 2026-08-04)** (same form, so like for like). [Open the filing](https://www.sec.gov/Archives/edgar/data/1478320/000119312526447411/adpt-20260930.htm). 18 tagged footnotes/policies read; 11 changed at all; 4 scored 12+.
 

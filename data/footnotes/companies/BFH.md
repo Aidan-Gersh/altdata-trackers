@@ -1,4 +1,4 @@
-# BFH: footnote changes, 2026-12-21
+# BFH: footnote changes, 2026-12-24
 
 Comparing **10-Q for period 2026-09-30 (filed 2026-10-27)** with **10-Q for period 2026-06-30 (filed 2026-07-28)** (same form, so like for like). [Open the filing](https://www.sec.gov/Archives/edgar/data/1101215/000110121526000092/bfh-20260930.htm). 19 tagged footnotes/policies read; 13 changed at all; 3 scored 12+.
 

@@ -1,4 +1,4 @@
-# ASTS: footnote changes, 2026-12-16
+# ASTS: footnote changes, 2026-12-24
 
 Comparing **10-Q for period 2026-09-30 (filed 2026-11-09)** with **10-Q for period 2026-06-30 (filed 2026-08-10)** (same form, so like for like). [Open the filing](https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm). 21 tagged footnotes/policies read; 19 changed at all; 5 scored 12+.
 

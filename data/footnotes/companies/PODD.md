@@ -1,4 +1,4 @@
-# PODD: footnote changes, 2026-12-21
+# PODD: footnote changes, 2026-12-24
 
 Comparing **10-Q for period 2026-09-30 (filed 2026-11-04)** with **10-Q for period 2026-06-30 (filed 2026-08-05)** (same form, so like for like). [Open the filing](https://www.sec.gov/Archives/edgar/data/1145197/000114519726000192/podd-20260930.htm). 20 tagged footnotes/policies read; 14 changed at all; 7 scored 12+.
 

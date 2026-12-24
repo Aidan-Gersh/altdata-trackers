@@ -1,4 +1,4 @@
-# FLNC: footnote changes, 2026-12-21
+# FLNC: footnote changes, 2026-12-24
 
 Comparing **10-K for period 2026-09-30 (filed 2026-11-23)** with **10-K for period 2025-09-30 (filed 2025-11-25)** (same form, so like for like). [Open the filing](https://www.sec.gov/Archives/edgar/data/1868941/000186894126000057/flnc-20260930.htm). 47 tagged footnotes/policies read; 36 changed at all; 21 scored 12+.
 

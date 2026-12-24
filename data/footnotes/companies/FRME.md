@@ -1,4 +1,4 @@
-# FRME: footnote changes, 2026-12-21
+# FRME: footnote changes, 2026-12-24
 
 Comparing **10-Q for period 2026-09-30 (filed 2026-10-30)** with **10-Q for period 2026-06-30 (filed 2026-07-31)** (same form, so like for like). [Open the filing](https://www.sec.gov/Archives/edgar/data/712534/000071253426000077/frme-20260930.htm). 19 tagged footnotes/policies read; 11 changed at all; 5 scored 12+.
 

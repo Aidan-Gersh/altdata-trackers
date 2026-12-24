@@ -1,4 +1,4 @@
-# BNAI: footnote changes, 2026-12-21
+# BNAI: footnote changes, 2026-12-24
 
 Comparing **10-Q for period 2026-09-30 (filed 2026-11-23)** with **10-Q for period 2026-06-30 (filed 2026-08-14)** (same form, so like for like). [Open the filing](https://www.sec.gov/Archives/edgar/data/1838163/000149315226053627/form10-q.htm). 27 tagged footnotes/policies read; 20 changed at all; 11 scored 12+.
 
