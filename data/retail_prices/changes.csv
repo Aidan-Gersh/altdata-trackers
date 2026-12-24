@@ -2316,3 +2316,348 @@ run_date,store,ticker,variant_id,product,variant,core,event,old,new
 2026-12-23,Stanley,private,53974983541096,The All Day Julienne Mini Cooler | 10 Can | 7.4 QT | 7.0 L,Sunrise Spiral,True,sold_out,,
 2026-12-23,Stanley,private,53975061528936,The Flowstate™ Spring Bottle | 20 OZ,Honeycomb,True,new_item,,30.0
 2026-12-23,Stanley,private,53975061561704,The Flowstate™ Spring Bottle | 20 OZ,Pale Tide,True,new_item,,30.0
+2026-12-24,Olipop,private,42897487429791,Lemon Lime,12 Pack,True,sold_out,,
+2026-12-24,Liquid Death,private,41488357425361,Drip Club LED Neon Sign,Violet,True,restock,,
+2026-12-24,Liquid Death,private,42680516182225,Can Coolers of Death Pack,Black,True,removed_item,16.0,
+2026-12-24,Ghost,KDP,42167842144433,GHOST® LOGO SHAKER | INFRARED,1 Bottle / Infrared,True,restock,,
+2026-12-24,Ghost,KDP,42167842406577,GHOST® GLITCH SHAKER | DUCKS,1 Bottle / Ducks,True,restock,,
+2026-12-24,Ghost,KDP,42770542362801,GHOST® GREENS | PINK LEMONADE,30 Servings / Pink Lemonade,True,sold_out,,
+2026-12-24,Ghost,KDP,46333412245681,GHOST® CORE FLANNEL | PLAID,L / Plaid,True,restock,,
+2026-12-24,Ghost,KDP,46660818731185,GHOST® WHEY x TRIX™ | TRIX™ CEREAL MILK®,2lb / TRIX™ CEREAL MILK®,True,restock,,
+2026-12-24,Ghost,KDP,47375408398513,GHOST® HYDRATION | 'MERICA POP,40 Servings / 'Merica Pop,True,sold_out,,
+2026-12-24,Ghost,KDP,48097167638705,GHOST® CORE OVERSIZED HOODIE | BLACK V2,L / Black V2,False,restock,,
+2026-12-24,Black Rifle Coffee,BRCB,42684865052768,M67 Reticle Grenade Ornament,Default Title,True,removed_item,24.99,
+2026-12-24,Black Rifle Coffee,BRCB,42684872753248,Thirty Presents Out,Ground / 12oz,True,markdown_start,17.99,10.79
+2026-12-24,Black Rifle Coffee,BRCB,42684872786016,Thirty Presents Out,Whole Bean / 12oz,True,markdown_start,17.99,10.79
+2026-12-24,Black Rifle Coffee,BRCB,42684875079776,"Ready To Drink Coffee, 300MG 12-Pack",Caramel Vanilla,True,restock,,
+2026-12-24,Black Rifle Coffee,BRCB,42684892446816,Death Pot T-Shirt: Bolt Series,S,False,new_item,,34.99
+2026-12-24,Black Rifle Coffee,BRCB,42684892479584,Death Pot T-Shirt: Bolt Series,M,False,new_item,,34.99
+2026-12-24,Black Rifle Coffee,BRCB,42684892512352,Death Pot T-Shirt: Bolt Series,L,False,new_item,,34.99
+2026-12-24,Black Rifle Coffee,BRCB,42684892545120,Death Pot T-Shirt: Bolt Series,XL,False,new_item,,34.99
+2026-12-24,Black Rifle Coffee,BRCB,42684892577888,Death Pot T-Shirt: Bolt Series,2XL,False,new_item,,34.99
+2026-12-24,Black Rifle Coffee,BRCB,42684892610656,Death Pot T-Shirt: Bolt Series,3XL,False,new_item,,34.99
+2026-12-24,Black Rifle Coffee,BRCB,42684906307680,Grenade Flannel Shirt,Black Light Olive / S,True,new_item,,59.99
+2026-12-24,Black Rifle Coffee,BRCB,42684906340448,Grenade Flannel Shirt,Olive Mustard / S,True,new_item,,59.99
+2026-12-24,Black Rifle Coffee,BRCB,42684906373216,Grenade Flannel Shirt,Black Light Olive / M,True,new_item,,59.99
+2026-12-24,Black Rifle Coffee,BRCB,42684906405984,Grenade Flannel Shirt,Olive Mustard / M,True,new_item,,59.99
+2026-12-24,Black Rifle Coffee,BRCB,42684906438752,Grenade Flannel Shirt,Black Light Olive / L,True,new_item,,59.99
+2026-12-24,Black Rifle Coffee,BRCB,42684906471520,Grenade Flannel Shirt,Olive Mustard / L,True,new_item,,59.99
+2026-12-24,Black Rifle Coffee,BRCB,42684906504288,Grenade Flannel Shirt,Black Light Olive / XL,True,new_item,,59.99
+2026-12-24,Black Rifle Coffee,BRCB,42684906537056,Grenade Flannel Shirt,Olive Mustard / XL,True,new_item,,59.99
+2026-12-24,Black Rifle Coffee,BRCB,42684906569824,Grenade Flannel Shirt,Black Light Olive / 2XL,True,new_item,,59.99
+2026-12-24,Black Rifle Coffee,BRCB,42684906602592,Grenade Flannel Shirt,Olive Mustard / 2XL,True,new_item,,59.99
+2026-12-24,Black Rifle Coffee,BRCB,42684906635360,Grenade Flannel Shirt,Black Light Olive / 3XL,True,new_item,,59.99
+2026-12-24,Black Rifle Coffee,BRCB,42684906668128,Grenade Flannel Shirt,Olive Mustard / 3XL,True,new_item,,59.99
+2026-12-24,Black Rifle Coffee,BRCB,42684921806944,BRCC Sherpa Jacket,Black Tiger Camo / S,True,new_item,,79.99
+2026-12-24,Black Rifle Coffee,BRCB,42684921839712,BRCC Sherpa Jacket,Charcoal Chip Camo / S,True,new_item,,79.99
+2026-12-24,Black Rifle Coffee,BRCB,42684921872480,BRCC Sherpa Jacket,Chocolate Chip Camo / S,True,new_item,,79.99
+2026-12-24,Black Rifle Coffee,BRCB,42684921905248,BRCC Sherpa Jacket,Vintage Tiger Camo / S,True,new_item,,79.99
+2026-12-24,Black Rifle Coffee,BRCB,42684921938016,BRCC Sherpa Jacket,Black Tiger Camo / M,True,new_item,,79.99
+2026-12-24,Black Rifle Coffee,BRCB,42684921970784,BRCC Sherpa Jacket,Charcoal Chip Camo / M,True,new_item,,79.99
+2026-12-24,Black Rifle Coffee,BRCB,42684922003552,BRCC Sherpa Jacket,Chocolate Chip Camo / M,True,new_item,,79.99
+2026-12-24,Black Rifle Coffee,BRCB,42684922036320,BRCC Sherpa Jacket,Vintage Tiger Camo / M,True,new_item,,79.99
+2026-12-24,Black Rifle Coffee,BRCB,42684922069088,BRCC Sherpa Jacket,Black Tiger Camo / L,True,new_item,,79.99
+2026-12-24,Black Rifle Coffee,BRCB,42684922101856,BRCC Sherpa Jacket,Charcoal Chip Camo / L,True,new_item,,79.99
+2026-12-24,Black Rifle Coffee,BRCB,42684922134624,BRCC Sherpa Jacket,Chocolate Chip Camo / L,True,new_item,,79.99
+2026-12-24,Black Rifle Coffee,BRCB,42684922167392,BRCC Sherpa Jacket,Vintage Tiger Camo / L,True,new_item,,79.99
+2026-12-24,Black Rifle Coffee,BRCB,42684922200160,BRCC Sherpa Jacket,Black Tiger Camo / XL,True,new_item,,79.99
+2026-12-24,Black Rifle Coffee,BRCB,42684922232928,BRCC Sherpa Jacket,Charcoal Chip Camo / XL,True,new_item,,79.99
+2026-12-24,Black Rifle Coffee,BRCB,42684922265696,BRCC Sherpa Jacket,Chocolate Chip Camo / XL,True,new_item,,79.99
+2026-12-24,Black Rifle Coffee,BRCB,42684922298464,BRCC Sherpa Jacket,Vintage Tiger Camo / XL,True,new_item,,79.99
+2026-12-24,Black Rifle Coffee,BRCB,42684922331232,BRCC Sherpa Jacket,Black Tiger Camo / 2XL,True,new_item,,79.99
+2026-12-24,Black Rifle Coffee,BRCB,42684922364000,BRCC Sherpa Jacket,Charcoal Chip Camo / 2XL,True,new_item,,79.99
+2026-12-24,Black Rifle Coffee,BRCB,42684922396768,BRCC Sherpa Jacket,Chocolate Chip Camo / 2XL,True,new_item,,79.99
+2026-12-24,Black Rifle Coffee,BRCB,42684922429536,BRCC Sherpa Jacket,Vintage Tiger Camo / 2XL,True,new_item,,79.99
+2026-12-24,Black Rifle Coffee,BRCB,42684922462304,BRCC Sherpa Jacket,Black Tiger Camo / 3XL,True,new_item,,79.99
+2026-12-24,Black Rifle Coffee,BRCB,42684922495072,BRCC Sherpa Jacket,Charcoal Chip Camo / 3XL,True,new_item,,79.99
+2026-12-24,Black Rifle Coffee,BRCB,42684922527840,BRCC Sherpa Jacket,Chocolate Chip Camo / 3XL,True,new_item,,79.99
+2026-12-24,Black Rifle Coffee,BRCB,42684922560608,BRCC Sherpa Jacket,Vintage Tiger Camo / 3XL,True,new_item,,79.99
+2026-12-24,Black Rifle Coffee,BRCB,42684925640800,Grenade Zip-Up Woobie Jacket,Black / 2XL,True,restock,,
+2026-12-24,Black Rifle Coffee,BRCB,42684926263392,Vintage Logo Pullover Hoodie,Charcoal / 2XL,False,restock,,
+2026-12-24,Black Rifle Coffee,BRCB,42884020371552,"BoxBeast T-Shirt, White",White / XS,False,removed_item,30.0,
+2026-12-24,Black Rifle Coffee,BRCB,42884020404320,"BoxBeast T-Shirt, White",White / S,False,removed_item,30.0,
+2026-12-24,Black Rifle Coffee,BRCB,42884020437088,"BoxBeast T-Shirt, White",White / M,False,removed_item,30.0,
+2026-12-24,Black Rifle Coffee,BRCB,42884020469856,"BoxBeast T-Shirt, White",White / L,False,removed_item,30.0,
+2026-12-24,Black Rifle Coffee,BRCB,42884020502624,"BoxBeast T-Shirt, White",White / XL,False,removed_item,30.0,
+2026-12-24,Black Rifle Coffee,BRCB,42884020535392,"BoxBeast T-Shirt, White",White / 2XL,False,removed_item,30.0,
+2026-12-24,Black Rifle Coffee,BRCB,42884020568160,"BoxBeast T-Shirt, White",White / 3XL,False,removed_item,30.0,
+2026-12-24,Black Rifle Coffee,BRCB,42958985461856,Thirty Presents Out,K-Cups® / 22ct,True,markdown_start,21.99,13.19
+2026-12-24,Black Rifle Coffee,BRCB,43012451205216,Pumpkin Spice Roast,Ground / 12oz,True,restock,,
+2026-12-24,Black Rifle Coffee,BRCB,43038058020960,Frag or Fortune T-Shirt,Black / 3XL,False,sold_out,,
+2026-12-24,Black Rifle Coffee,BRCB,43113135341664,Fall Coffee Bundle,Default Title,True,removed_item,34.18,
+2026-12-24,Black Rifle Coffee,BRCB,43140223926368,Just Black Mug,Default Title,True,restock,,
+2026-12-24,Black Rifle Coffee,BRCB,67679985467488,Cartel Christmas Vest,S,True,removed_item,49.99,
+2026-12-24,Black Rifle Coffee,BRCB,67679985500256,Cartel Christmas Vest,M,True,removed_item,49.99,
+2026-12-24,Black Rifle Coffee,BRCB,67679985533024,Cartel Christmas Vest,L,True,removed_item,49.99,
+2026-12-24,Black Rifle Coffee,BRCB,67679985565792,Cartel Christmas Vest,XL,True,removed_item,49.99,
+2026-12-24,Black Rifle Coffee,BRCB,67679985598560,Cartel Christmas Vest,2XL,True,removed_item,49.99,
+2026-12-24,Black Rifle Coffee,BRCB,67679985631328,Cartel Christmas Vest,3XL,True,removed_item,49.99,
+2026-12-24,Black Rifle Coffee,BRCB,67680721928288,Operation Gift Drop Bundle,Ground / 12oz,True,removed_item,78.83,
+2026-12-24,Black Rifle Coffee,BRCB,67680721993824,Operation Gift Drop Bundle,Whole Bean / 12oz,True,removed_item,78.83,
+2026-12-24,Black Rifle Coffee,BRCB,67680722092128,Operation Gift Drop Bundle,K-Cups® / 22ct,True,removed_item,81.69,
+2026-12-24,Black Rifle Coffee,BRCB,67691623481440,Coffee Cozy Bundle,XS,True,removed_item,113.97,
+2026-12-24,Black Rifle Coffee,BRCB,67691623514208,Coffee Cozy Bundle,S,True,removed_item,113.97,
+2026-12-24,Black Rifle Coffee,BRCB,67691623546976,Coffee Cozy Bundle,M,True,removed_item,113.97,
+2026-12-24,Black Rifle Coffee,BRCB,67691623579744,Coffee Cozy Bundle,L,True,removed_item,113.97,
+2026-12-24,Black Rifle Coffee,BRCB,67691623612512,Coffee Cozy Bundle,XL,True,removed_item,113.97,
+2026-12-24,Black Rifle Coffee,BRCB,67707400159328,BRCC x VSSL Company Logo 20oz Tumbler,Black / 20oz,True,sold_out,,
+2026-12-24,Black Rifle Coffee,BRCB,67902467244128,The Holiday Getup Bundle,Ground / 12oz / S,True,removed_item,173.81,
+2026-12-24,Black Rifle Coffee,BRCB,67902467276896,The Holiday Getup Bundle,Ground / 12oz / M,True,removed_item,173.81,
+2026-12-24,Black Rifle Coffee,BRCB,67902467309664,The Holiday Getup Bundle,Ground / 12oz / L,True,removed_item,173.81,
+2026-12-24,Black Rifle Coffee,BRCB,67902467342432,The Holiday Getup Bundle,Ground / 12oz / XL,True,removed_item,173.81,
+2026-12-24,Black Rifle Coffee,BRCB,67902467375200,The Holiday Getup Bundle,Ground / 12oz / 2XL,True,removed_item,173.81,
+2026-12-24,Black Rifle Coffee,BRCB,67902467407968,The Holiday Getup Bundle,Ground / 12oz / 3XL,True,removed_item,173.81,
+2026-12-24,Black Rifle Coffee,BRCB,67902467637344,The Holiday Getup Bundle,Whole Bean / 12oz / S,True,removed_item,173.81,
+2026-12-24,Black Rifle Coffee,BRCB,67902467670112,The Holiday Getup Bundle,Whole Bean / 12oz / M,True,removed_item,173.81,
+2026-12-24,Black Rifle Coffee,BRCB,67902467702880,The Holiday Getup Bundle,Whole Bean / 12oz / L,True,removed_item,173.81,
+2026-12-24,Black Rifle Coffee,BRCB,67902467735648,The Holiday Getup Bundle,Whole Bean / 12oz / XL,True,removed_item,173.81,
+2026-12-24,Black Rifle Coffee,BRCB,67902467768416,The Holiday Getup Bundle,Whole Bean / 12oz / 2XL,True,removed_item,173.81,
+2026-12-24,Black Rifle Coffee,BRCB,67902467801184,The Holiday Getup Bundle,Whole Bean / 12oz / 3XL,True,removed_item,173.81,
+2026-12-24,Black Rifle Coffee,BRCB,67902468227168,The Holiday Getup Bundle,K-Cups® / 22ct / S,True,removed_item,177.61,
+2026-12-24,Black Rifle Coffee,BRCB,67902468259936,The Holiday Getup Bundle,K-Cups® / 22ct / M,True,removed_item,177.61,
+2026-12-24,Black Rifle Coffee,BRCB,67902468292704,The Holiday Getup Bundle,K-Cups® / 22ct / L,True,removed_item,177.61,
+2026-12-24,Black Rifle Coffee,BRCB,67902468325472,The Holiday Getup Bundle,K-Cups® / 22ct / XL,True,removed_item,177.61,
+2026-12-24,Black Rifle Coffee,BRCB,67902468358240,The Holiday Getup Bundle,K-Cups® / 22ct / 2XL,True,removed_item,177.61,
+2026-12-24,Black Rifle Coffee,BRCB,67902468391008,The Holiday Getup Bundle,K-Cups® / 22ct / 3XL,True,removed_item,177.61,
+2026-12-24,Black Rifle Coffee,BRCB,67902778769504,The Christmas Family Pack,Ground / 12oz / S,True,removed_item,159.56,
+2026-12-24,Black Rifle Coffee,BRCB,67902778802272,The Christmas Family Pack,Ground / 12oz / M,True,removed_item,159.56,
+2026-12-24,Black Rifle Coffee,BRCB,67902778835040,The Christmas Family Pack,Ground / 12oz / L,True,removed_item,159.56,
+2026-12-24,Black Rifle Coffee,BRCB,67902778867808,The Christmas Family Pack,Ground / 12oz / XL,True,removed_item,159.56,
+2026-12-24,Black Rifle Coffee,BRCB,67902778900576,The Christmas Family Pack,Ground / 12oz / 2XL,True,removed_item,159.56,
+2026-12-24,Black Rifle Coffee,BRCB,67902778933344,The Christmas Family Pack,Ground / 12oz / 3XL,True,removed_item,159.56,
+2026-12-24,Black Rifle Coffee,BRCB,67902779162720,The Christmas Family Pack,Whole Bean / 12oz / S,True,removed_item,159.56,
+2026-12-24,Black Rifle Coffee,BRCB,67902779195488,The Christmas Family Pack,Whole Bean / 12oz / M,True,removed_item,159.56,
+2026-12-24,Black Rifle Coffee,BRCB,67902779228256,The Christmas Family Pack,Whole Bean / 12oz / L,True,removed_item,159.56,
+2026-12-24,Black Rifle Coffee,BRCB,67902779261024,The Christmas Family Pack,Whole Bean / 12oz / XL,True,removed_item,159.56,
+2026-12-24,Black Rifle Coffee,BRCB,67902779293792,The Christmas Family Pack,Whole Bean / 12oz / 2XL,True,removed_item,159.56,
+2026-12-24,Black Rifle Coffee,BRCB,67902779326560,The Christmas Family Pack,Whole Bean / 12oz / 3XL,True,removed_item,159.56,
+2026-12-24,Black Rifle Coffee,BRCB,67902779752544,The Christmas Family Pack,K-Cups® / 22ct / S,True,removed_item,163.36,
+2026-12-24,Black Rifle Coffee,BRCB,67902779785312,The Christmas Family Pack,K-Cups® / 22ct / M,True,removed_item,163.36,
+2026-12-24,Black Rifle Coffee,BRCB,67902779818080,The Christmas Family Pack,K-Cups® / 22ct / L,True,removed_item,163.36,
+2026-12-24,Black Rifle Coffee,BRCB,67902779850848,The Christmas Family Pack,K-Cups® / 22ct / XL,True,removed_item,163.36,
+2026-12-24,Black Rifle Coffee,BRCB,67902779883616,The Christmas Family Pack,K-Cups® / 22ct / 2XL,True,removed_item,163.36,
+2026-12-24,Black Rifle Coffee,BRCB,67902779916384,The Christmas Family Pack,K-Cups® / 22ct / 3XL,True,removed_item,163.36,
+2026-12-24,Black Rifle Coffee,BRCB,67903359582304,Merry Mayhem Bundle,Ground / 12oz,True,removed_item,69.33,
+2026-12-24,Black Rifle Coffee,BRCB,67903359647840,Merry Mayhem Bundle,Whole Bean / 12oz,True,removed_item,69.33,
+2026-12-24,Black Rifle Coffee,BRCB,67903359746144,Merry Mayhem Bundle,K-Cups® / 22ct,True,removed_item,73.13,
+2026-12-24,Black Rifle Coffee,BRCB,67955081019488,Thirty Presents Out Gift Bundle,Ground / 12oz,True,removed_item,69.99,
+2026-12-24,Black Rifle Coffee,BRCB,67955081150560,Thirty Presents Out Gift Bundle,Whole Bean / 12oz,True,removed_item,69.99,
+2026-12-24,Black Rifle Coffee,BRCB,67955081347168,Thirty Presents Out Gift Bundle,K-Cups® / 22ct,True,removed_item,73.49,
+2026-12-24,Black Rifle Coffee,BRCB,68061203562592,Sleighcation Coffee and Mug Bundle,Default Title,True,new_item,,71.99
+2026-12-24,Black Rifle Coffee,BRCB,68062442094688,Woodland Company Logo T-Shirt,Black / XL,False,new_item,,31.99
+2026-12-24,Allbirds,BIRD,30674260033616,Men's Wool Runner - Natural Grey (Light Grey Sole),10,True,new_item,,110.0
+2026-12-24,Allbirds,BIRD,30674264817744,Men's Wool Runner - Natural Grey (Light Grey Sole),11,True,new_item,,110.0
+2026-12-24,Allbirds,BIRD,30750381375568,Men's Wool Runner - Natural Grey (Light Grey Sole),12,True,new_item,,110.0
+2026-12-24,Allbirds,BIRD,31223893393488,Men's Wool Runner - Natural Grey (Light Grey Sole),13,True,new_item,,110.0
+2026-12-24,Allbirds,BIRD,31243626741840,Men's Wool Runner - Natural Grey (Light Grey Sole),14,True,new_item,,110.0
+2026-12-24,Allbirds,BIRD,31330825109584,Men's Wool Runner - Natural Grey (Light Grey Sole),9,True,new_item,,110.0
+2026-12-24,Allbirds,BIRD,31338073981072,Men's Wool Runner - Natural Grey (Light Grey Sole),8,True,new_item,,110.0
+2026-12-24,Allbirds,BIRD,39480897110096,Men's Tree Runner - Wheat (Beige Sole),8,True,new_item,,100.0
+2026-12-24,Allbirds,BIRD,39480897142864,Men's Tree Runner - Wheat (Beige Sole),9,True,new_item,,100.0
+2026-12-24,Allbirds,BIRD,39480897175632,Men's Tree Runner - Wheat (Beige Sole),10,True,new_item,,100.0
+2026-12-24,Allbirds,BIRD,39480897208400,Men's Tree Runner - Wheat (Beige Sole),11,True,new_item,,100.0
+2026-12-24,Allbirds,BIRD,39480897241168,Men's Tree Runner - Wheat (Beige Sole),12,True,new_item,,100.0
+2026-12-24,Allbirds,BIRD,39480897273936,Men's Tree Runner - Wheat (Beige Sole),13,True,new_item,,100.0
+2026-12-24,Allbirds,BIRD,39480897306704,Men's Tree Runner - Wheat (Beige Sole),14,True,new_item,,100.0
+2026-12-24,Allbirds,BIRD,39812322689104,Women's Wool Runner Mizzles - Light Grey (Natural White Sole) - 1,5,True,removed_item,62.0,
+2026-12-24,Allbirds,BIRD,39812322721872,Women's Wool Runner Mizzles - Light Grey (Natural White Sole) - 1,6,True,removed_item,62.0,
+2026-12-24,Allbirds,BIRD,39812322754640,Women's Wool Runner Mizzles - Light Grey (Natural White Sole) - 1,7,True,removed_item,62.0,
+2026-12-24,Allbirds,BIRD,39812322787408,Women's Wool Runner Mizzles - Light Grey (Natural White Sole) - 1,8,True,removed_item,62.0,
+2026-12-24,Allbirds,BIRD,39812322820176,Women's Wool Runner Mizzles - Light Grey (Natural White Sole) - 1,9,True,removed_item,62.0,
+2026-12-24,Allbirds,BIRD,39812322852944,Women's Wool Runner Mizzles - Light Grey (Natural White Sole) - 1,10,True,removed_item,62.0,
+2026-12-24,Allbirds,BIRD,39812322885712,Women's Wool Runner Mizzles - Light Grey (Natural White Sole) - 1,11,True,removed_item,62.0,
+2026-12-24,Allbirds,BIRD,40356479500368,Anytime No Show Sock - Rugged Beige,S (W5-7),True,removed_item,14.0,
+2026-12-24,Allbirds,BIRD,40356479533136,Anytime No Show Sock - Rugged Beige,M (W8-10 / M8),True,removed_item,14.0,
+2026-12-24,Allbirds,BIRD,40356479565904,Anytime No Show Sock - Rugged Beige,L (W11 / M9-12),True,removed_item,14.0,
+2026-12-24,Allbirds,BIRD,40356479598672,Anytime No Show Sock - Rugged Beige,XL (M13-14),True,removed_item,14.0,
+2026-12-24,Allbirds,BIRD,41222392119376,Women's Cruiser - Natural White (Natural White Sole),9,True,sold_out,,
+2026-12-24,Allbirds,BIRD,41243431436368,Men's Wool Cruiser Slip On - Dark Grey (Light Grey Sole),9,True,restock,,
+2026-12-24,Allbirds,BIRD,41243612250192,Women's Wool Cruiser Slip On - Medium Grey (Blizzard Sole),6,True,sold_out,,
+2026-12-24,Allbirds,BIRD,41243612348496,Women's Wool Cruiser Slip On - Medium Grey (Blizzard Sole),7.5,True,sold_out,,
+2026-12-24,Allbirds,BIRD,41271115120720,Men's Varsity Airy - Blizzard (Blizzard Sole),12,True,sold_out,,
+2026-12-24,Allbirds,BIRD,41271162765392,Women's Cruiser - Verdant Green (Blizzard Sole),7,True,sold_out,,
+2026-12-24,Allbirds,BIRD,41271166337104,Men's Varsity - Parchment (Blizzard Sole),8.5,True,sold_out,,
+2026-12-24,Allbirds,BIRD,41271172464720,Men's Canvas Cruiser Slip On - Anthracite (Natural White Sole),9,True,sold_out,,
+2026-12-24,Allbirds,BIRD,41271198908496,Men's Dasher NZ - Light Burnt Olive (Natural White Sole),10,True,restock,,
+2026-12-24,Allbirds,BIRD,41271243145296,Men's Cruiser Slip On - Deep Navy (Natural White Sole),8,True,new_item,,70.0
+2026-12-24,Allbirds,BIRD,41271243178064,Men's Cruiser Slip On - Deep Navy (Natural White Sole),8.5,True,new_item,,70.0
+2026-12-24,Allbirds,BIRD,41271243210832,Men's Cruiser Slip On - Deep Navy (Natural White Sole),9,True,new_item,,70.0
+2026-12-24,Allbirds,BIRD,41271243243600,Men's Cruiser Slip On - Deep Navy (Natural White Sole),9.5,True,new_item,,70.0
+2026-12-24,Allbirds,BIRD,41271243276368,Men's Cruiser Slip On - Deep Navy (Natural White Sole),10,True,new_item,,70.0
+2026-12-24,Allbirds,BIRD,41271243309136,Men's Cruiser Slip On - Deep Navy (Natural White Sole),10.5,True,new_item,,70.0
+2026-12-24,Allbirds,BIRD,41271243341904,Men's Cruiser Slip On - Deep Navy (Natural White Sole),11,True,new_item,,70.0
+2026-12-24,Allbirds,BIRD,41271243374672,Men's Cruiser Slip On - Deep Navy (Natural White Sole),11.5,True,new_item,,70.0
+2026-12-24,Allbirds,BIRD,41271243407440,Men's Cruiser Slip On - Deep Navy (Natural White Sole),12,True,new_item,,70.0
+2026-12-24,Allbirds,BIRD,41271243440208,Men's Cruiser Slip On - Deep Navy (Natural White Sole),12.5,True,new_item,,70.0
+2026-12-24,Allbirds,BIRD,41271243472976,Men's Cruiser Slip On - Deep Navy (Natural White Sole),13,True,new_item,,70.0
+2026-12-24,Allbirds,BIRD,41271243505744,Men's Cruiser Slip On - Deep Navy (Natural White Sole),13.5,True,new_item,,70.0
+2026-12-24,Allbirds,BIRD,41271243538512,Men's Cruiser Slip On - Deep Navy (Natural White Sole),14,True,new_item,,70.0
+2026-12-24,Allbirds,BIRD,41313650114640,Women's Wool Cruiser Waterproof - Natural Black (Natural White Sole),11,True,restock,,
+2026-12-24,Allbirds,BIRD,41314086060112,Men's Tree Runner NZ - Soft Eucalyptus (Natural White Sole),10,True,restock,,
+2026-12-24,Allbirds,BIRD,41314107818064,Men's Wool Runner NZ - Shadow Blue (Natural White Sole),12,True,restock,,
+2026-12-24,Allbirds,BIRD,41315572809808,Women's Wool Cruiser Waterproof - Natural Black (Natural Black Sole),6.5,True,sold_out,,
+2026-12-24,Allbirds,BIRD,41315647750224,Women's Wool Cruiser Slip On - Shadow Blue (Natural White Sole),5,True,new_item,,110.0
+2026-12-24,Allbirds,BIRD,41315647782992,Women's Wool Cruiser Slip On - Shadow Blue (Natural White Sole),5.5,True,new_item,,110.0
+2026-12-24,Allbirds,BIRD,41315647815760,Women's Wool Cruiser Slip On - Shadow Blue (Natural White Sole),6,True,new_item,,110.0
+2026-12-24,Allbirds,BIRD,41315647848528,Women's Wool Cruiser Slip On - Shadow Blue (Natural White Sole),6.5,True,new_item,,110.0
+2026-12-24,Allbirds,BIRD,41315647881296,Women's Wool Cruiser Slip On - Shadow Blue (Natural White Sole),7,True,new_item,,110.0
+2026-12-24,Allbirds,BIRD,41315647914064,Women's Wool Cruiser Slip On - Shadow Blue (Natural White Sole),7.5,True,new_item,,110.0
+2026-12-24,Allbirds,BIRD,41315647946832,Women's Wool Cruiser Slip On - Shadow Blue (Natural White Sole),8,True,new_item,,110.0
+2026-12-24,Allbirds,BIRD,41315647979600,Women's Wool Cruiser Slip On - Shadow Blue (Natural White Sole),8.5,True,new_item,,110.0
+2026-12-24,Allbirds,BIRD,41315648012368,Women's Wool Cruiser Slip On - Shadow Blue (Natural White Sole),9,True,new_item,,110.0
+2026-12-24,Allbirds,BIRD,41315648045136,Women's Wool Cruiser Slip On - Shadow Blue (Natural White Sole),9.5,True,new_item,,110.0
+2026-12-24,Allbirds,BIRD,41315648077904,Women's Wool Cruiser Slip On - Shadow Blue (Natural White Sole),10,True,new_item,,110.0
+2026-12-24,Allbirds,BIRD,41315648110672,Women's Wool Cruiser Slip On - Shadow Blue (Natural White Sole),10.5,True,new_item,,110.0
+2026-12-24,Allbirds,BIRD,41315648143440,Women's Wool Cruiser Slip On - Shadow Blue (Natural White Sole),11,True,new_item,,110.0
+2026-12-24,Allbirds,BIRD,41411368321104,Allbirds Laces - Blizzard - Round,43 in. (M7-M9.5) (W5-W11),False,removed_item,8.0,
+2026-12-24,Allbirds,BIRD,41411368353872,Allbirds Laces - Blizzard - Round,47 in. (M10-M15) (W12),False,removed_item,8.0,
+2026-12-24,Allbirds,BIRD,41949153984592,Men's Tree Runner NZ - Shadow Blue (Natural White Sole),12,True,sold_out,,
+2026-12-24,Vuori,private,https://vuoriclothing.com/products/aim-pant-navy#V431NVY038,Aim Pant - Navy - 38,,True,restock,,
+2026-12-24,Vuori,private,https://vuoriclothing.com/products/aim-short-8-gravel-slub-stripe#V3130GRU034,"Aim Short 8"" - Gravel Slub Stripe - 34",,True,restock,,
+2026-12-24,Vuori,private,https://vuoriclothing.com/products/aim-short-sky-grey#V368SDG038,Aim Short - Sky Grey - 38,,True,restock,,
+2026-12-24,Skims,private,https://skims.com/products/airy-cashmere-long-robe-onyx#OW-COA-12510W-ONX-S/M,AIRY CASHMERE LONG ROBE | ONYX | S/M,,True,sold_out,,
+2026-12-24,Skims,private,https://skims.com/products/airy-cashmere-v-neck-pullover-amethyst#TP-LSL-12503W-AME-S,AIRY CASHMERE V-NECK PULLOVER | AMETHYST | S,,True,sold_out,,
+2026-12-24,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-blue-black#TP-LSL-13004W-BLB-L,BOYFRIEND FLEECE OVERSIZED POLO  | BLUE BLACK | L,,True,restock,,
+2026-12-24,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-blue-black#TP-LSL-13004W-BLB-S,BOYFRIEND FLEECE OVERSIZED POLO  | BLUE BLACK | S,,True,sold_out,,
+2026-12-24,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-blue-black#TP-LSL-13004W-BLB-XL,BOYFRIEND FLEECE OVERSIZED POLO  | BLUE BLACK | XL,,True,restock,,
+2026-12-24,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-currant-rugby-stripe#TP-LSL-12306W-CURR-S,BOYFRIEND FLEECE OVERSIZED POLO | CURRANT RUGBY STRIPE | S,,True,sold_out,,
+2026-12-24,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-mini-boxer-set-blue-quartz-merry-skims#ST-SET-12932W-BQMS-XXS,BOYFRIEND LONG SLEEVE AND MINI BOXER SET | BLUE QUARTZ MERRY SKIMS | XXS,,True,sold_out,,
+2026-12-24,Naturium,ELF,32359645642807,Niacinamide Cleansing Gelée 3%,Default Title,True,removed_item,18.0,
+2026-12-24,Naturium,ELF,39524944904247,Mini Niacinamide Cleansing Gelée 3%,Default Title,False,removed_item,0.0,
+2026-12-24,Naturium,ELF,40141137543223,The Smoother Glycolic Acid Body Lotion,Default Title,True,removed_item,18.0,
+2026-12-24,Naturium,ELF,67669760737335,The Smoother Glycolic Acid Body Lotion,Default Title,True,new_item,,18.0
+2026-12-24,Naturium,ELF,68045990559799,Niacinamide Cleansing Gelée 3% - Travel Size,Mini - 2 fl oz,True,new_item,,5.0
+2026-12-24,Naturium,ELF,68046017757239,Niacinamide Cleansing Gelée 3%,Standard - 7.1 fl oz,True,new_item,,18.0
+2026-12-24,Kylie Cosmetics,COTY,47015817674994,Natural Blur Powder Foundation,5WN,True,sold_out,,
+2026-12-24,Kylie Cosmetics,COTY,47858212962546,Cosmic Kylie Jenner 3-Piece Gift Set,Default Title,True,sold_out,,
+2026-12-24,Kylie Cosmetics,COTY,49065521021170,Coconut Water Lip Stain,pink taffy,True,sold_out,,
+2026-12-24,Rare Beauty,private,40701186179207,Find Comfort Tinted Clutch,Default Title,True,restock,,
+2026-12-24,Rare Beauty,private,42925873430663,Find Comfort Mini Body Essentials - Awaken Confidence,Default Title,True,restock,,
+2026-12-24,Rare Beauty,private,43734834741383,Positive Light Under Eye Brightener,Light Medium,True,sold_out,,
+2026-12-24,Glossier,private,43781989859573,Lidstar,Herb,True,markdown_start,20.0,12.0
+2026-12-24,Glossier,private,43781990023413,Lidstar,Slip,True,markdown_start,20.0,12.0
+2026-12-24,Glossier,private,43781990088949,Lidstar,Lily,True,markdown_start,20.0,12.0
+2026-12-24,Glossier,private,43781990121717,Lidstar,Bun,True,markdown_start,20.0,12.0
+2026-12-24,Glossier,private,43781990154485,Lidstar,Branch,True,markdown_start,20.0,12.0
+2026-12-24,Glossier,private,43936720847093,Stretch Fluid Foundation,Very Deep 4,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,43936720879861,Stretch Fluid Foundation,Very Deep 3,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,43936720912629,Stretch Fluid Foundation,Very Deep 2,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,43936720945397,Stretch Fluid Foundation,Very Deep 1,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,43936720978165,Stretch Fluid Foundation,Deep 5,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,43936721010933,Stretch Fluid Foundation,Deep 4,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,43936721043701,Stretch Fluid Foundation,Deep 3,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,43936721076469,Stretch Fluid Foundation,Deep 2,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,43936721109237,Stretch Fluid Foundation,Deep 1,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,43936721142005,Stretch Fluid Foundation,Medium Deep 4,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,43936721174773,Stretch Fluid Foundation,Medium Deep 3,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,43936721207541,Stretch Fluid Foundation,Medium Deep 2,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,43936721240309,Stretch Fluid Foundation,Medium Deep 1,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,43936721273077,Stretch Fluid Foundation,Medium Tan 5,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,43936721305845,Stretch Fluid Foundation,Medium Tan 4,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,43936721338613,Stretch Fluid Foundation,Medium Tan 3,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,43936721371381,Stretch Fluid Foundation,Medium Tan 2,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,43936721404149,Stretch Fluid Foundation,Medium Tan 1,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,43936721436917,Stretch Fluid Foundation,Medium 5,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,43936721469685,Stretch Fluid Foundation,Medium 4,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,43936721502453,Stretch Fluid Foundation,Medium 3,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,43936721535221,Stretch Fluid Foundation,Medium 2,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,43936721567989,Stretch Fluid Foundation,Medium 1,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,43936721600757,Stretch Fluid Foundation,Light 5,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,43936721633525,Stretch Fluid Foundation,Light 4,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,43936721666293,Stretch Fluid Foundation,Light 3,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,43936721699061,Stretch Fluid Foundation,Light 2,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,43936721731829,Stretch Fluid Foundation,Light 1,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,43936721764597,Stretch Fluid Foundation,Very Light 4,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,43936721797365,Stretch Fluid Foundation,Very Light 3,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,43936721830133,Stretch Fluid Foundation,Very Light 2,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,43936721862901,Stretch Fluid Foundation,Very Light 1,True,markdown_start,34.0,21.0
+2026-12-24,Glossier,private,44209550557429,Generation G,Cake,True,markdown_start,20.0,14.0
+2026-12-24,Glossier,private,44209550590197,Generation G,Crush,True,markdown_start,20.0,14.0
+2026-12-24,Glossier,private,44209550622965,Generation G,Like,True,markdown_start,20.0,14.0
+2026-12-24,Glossier,private,44209550655733,Generation G,Zip,True,markdown_start,20.0,14.0
+2026-12-24,Glossier,private,44209550688501,Generation G,Leo,True,markdown_start,20.0,14.0
+2026-12-24,Glossier,private,44209550721269,Generation G,Jam,True,markdown_start,20.0,14.0
+2026-12-24,Glossier,private,44209550754037,Generation G,Punch,True,markdown_start,20.0,14.0
+2026-12-24,Glossier,private,45798162628853,Lip Gloss,Clear,True,markdown_start,18.0,14.0
+2026-12-24,Glossier,private,45798162661621,Lip Gloss,Holographic,True,markdown_start,18.0,14.0
+2026-12-24,Glossier,private,45798162694389,Lip Gloss,Red,True,markdown_start,18.0,14.0
+2026-12-24,Glossier,private,45798167675125,Lip Gloss,Pink,True,markdown_start,18.0,14.0
+2026-12-24,Glossier,private,45798167707893,Lip Gloss,Brown,True,markdown_start,18.0,14.0
+2026-12-24,Glossier,private,45798167740661,Lip Gloss,Bronze,True,markdown_start,18.0,14.0
+2026-12-24,Glossier,private,46178059780341,No. 1 Pencil,Ochre,True,markdown_start,20.0,14.0
+2026-12-24,Glossier,private,46178059813109,No. 1 Pencil,Kiln,True,markdown_start,20.0,14.0
+2026-12-24,Glossier,private,46178059845877,No. 1 Pencil,Frame,True,markdown_start,20.0,14.0
+2026-12-24,Glossier,private,46178059878645,No. 1 Pencil,Ink,True,markdown_start,20.0,14.0
+2026-12-24,Glossier,private,46178059911413,No. 1 Pencil,Muse,True,markdown_start,20.0,14.0
+2026-12-24,Glossier,private,46178059944181,No. 1 Pencil,Lapis,True,markdown_start,20.0,14.0
+2026-12-24,Glossier,private,46178059976949,No. 1 Pencil,Patina,True,markdown_start,20.0,14.0
+2026-12-24,Glossier,private,46178060009717,No. 1 Pencil,Fresco,True,markdown_start,20.0,14.0
+2026-12-24,Glossier,private,46178060042485,No. 1 Pencil,Canvas,True,markdown_start,20.0,14.0
+2026-12-24,Glossier,private,46178060075253,No. 1 Pencil,Rococo,True,markdown_start,20.0,14.0
+2026-12-24,Glossier,private,46378215506165,Lip Glaze,Icy,True,markdown_start,22.0,15.0
+2026-12-24,Glossier,private,46378215538933,Lip Glaze,Frosty,True,markdown_start,22.0,15.0
+2026-12-24,Glossier,private,46378215571701,Lip Glaze,Chilly,True,markdown_start,22.0,15.0
+2026-12-24,Glossier,private,46378215604469,Lip Glaze,Tangy,True,markdown_start,22.0,15.0
+2026-12-24,Glossier,private,46378215637237,Lip Glaze,Creamy,True,markdown_start,22.0,15.0
+2026-12-24,Glossier,private,46378215670005,Lip Glaze,Melty,True,markdown_start,22.0,15.0
+2026-12-24,Glossier,private,46731565826293,Balm Dotcom,Espresso,True,markdown_start,16.0,10.0
+2026-12-24,Glossier,private,46783564939509,Skylight,Prism,True,markdown_start,24.0,16.0
+2026-12-24,Glossier,private,46783564972277,Skylight,Starry,True,markdown_start,24.0,16.0
+2026-12-24,Glossier,private,46783565005045,Skylight,Sunlit,True,markdown_start,24.0,16.0
+2026-12-24,Glossier,private,46783565037813,Skylight,Glimmer,True,markdown_start,24.0,16.0
+2026-12-24,Glossier,private,46783565070581,Skylight,Gaze,True,markdown_start,24.0,16.0
+2026-12-24,Glossier,private,47501395853557,Glossier You Soie,50 ml,True,markdown_start,82.0,57.0
+2026-12-24,Glossier,private,47501395886325,Glossier You Soie,8 ml,True,markdown_start,32.0,22.0
+2026-12-24,Glossier,private,48774147571957,Glossier You Duo,Default Title,True,markdown_start,90.0,72.0
+2026-12-24,Glossier,private,48774149112053,Mini Glossier You Wardrobe Kit,Default Title,True,markdown_start,64.0,44.0
+2026-12-24,Glossier,private,48788421476597,Black Cherry Lip Line + Balm Duo,Default Title,True,markdown_start,20.0,12.0
+2026-12-24,Glossier,private,48788429603061,Hot Take Tumbler,Default Title,False,markdown_start,40.0,28.0
+2026-12-24,Glossier,private,48788430094581,Deal With It Playing Cards,Default Title,False,markdown_start,20.0,12.0
+2026-12-24,Glossier,private,67662472970485,Balm Dotcom,Just Baked,True,markdown_start,16.0,10.0
+2026-12-24,Glossier,private,67662857142517,Balm Dotcom,Toasty Nuts,True,markdown_start,16.0,10.0
+2026-12-24,Glossier,private,68791109484789,Your Gift with Purchase,Mini Cloud Paint in Rise,True,new_item,,20.0
+2026-12-24,Glossier,private,68791109517557,Your Gift with Purchase,Mini Ultralip in Storm,True,new_item,,20.0
+2026-12-24,Stanley,private,39681112834107,Classic Legendary Bottle | 1.5 QT,Hammertone Green,True,sold_out,,
+2026-12-24,Stanley,private,44560130375807,The Quencher® H2.O FlowState™ Tumbler | 20 OZ,Rose Quartz 2.0,True,sold_out,,
+2026-12-24,Stanley,private,53972769374568,The IceFlow® Flip Straw Tumbler | 14 OZ,Rose Quartz,True,sold_out,,
+2026-12-24,Stanley,private,53973684322664,The IceFlow® Flip Straw Tumbler | 14 OZ,Dark Blossom,True,sold_out,,
+2026-12-24,Stanley,private,53973685567848,The IceFlow® Bottle with Flip Straw Lid | 24 OZ,Dark Blossom,True,sold_out,,
+2026-12-24,Stanley,private,53973867594088,The IceFlow® Flip Straw Tumbler | 14 OZ,Blue Sky,True,sold_out,,
+2026-12-24,Stanley,private,53973874344296,Classic Legendary Food Jar + Spork | 14 OZ - Stanley Create,Black 2.0,True,restock,,
+2026-12-24,Stanley,private,53973887549800,IceFlow® Bottle with Fast Flow Lid | 16 OZ,Polar,True,sold_out,,
+2026-12-24,Stanley,private,53974072983912,The Quencher® ProTour Flip Straw Tumbler | 30 OZ,Sea Glass Aura,True,sold_out,,
+2026-12-24,Stanley,private,53974317465960,Everyday Camp Cup | 12 OZ,Hammertone Frost,True,restock,,
+2026-12-24,Stanley,private,53974318776680,The Easy Carry Outdoor Cooler + Strap | 24 QT,Black,True,sold_out,,
+2026-12-24,Stanley,private,53974321922408,The Flowstate™ Spring Bottle | 20 OZ - Stanley Create,Blue Sky,True,restock,,
+2026-12-24,Stanley,private,53974415343976,Adventure Fast Flow Water Jug 2G,Daffodil,True,sold_out,,
+2026-12-24,Stanley,private,53974419898728,IceFlow® Bottle with Fast Flow Lid | 36 OZ - Stanley Create,Rose Quartz,True,sold_out,,
+2026-12-24,Stanley,private,53974437560680,The Fresh-To-Table Stay Hot Crock | 3 QT,Frost,True,sold_out,,
+2026-12-24,Stanley,private,53974484582760,The Vitalize™ Shaker Bottle | 20 OZ,Pale Stone Atomic,True,sold_out,,
+2026-12-24,Stanley,private,53974598353256,Classic Legendary Camp Mug | 12 OZ,Champagne,True,sold_out,,
+2026-12-24,Stanley,private,53974834545000,The IceFlow® Flip Straw Tumbler | 30 OZ,Pale Gold Shine,True,sold_out,,
+2026-12-24,Stanley,private,53974855254376,Classic Legendary Camp Mug | 8 OZ,Hammertone Frost,True,restock,,
+2026-12-24,Stanley,private,53974926492008,The Reserve Wine Tumbler | 11 OZ,Salt Ribbon,True,sold_out,,
+2026-12-24,Stanley,private,53974953197928,The Quencher® H2.0 Flowstate™ Tumbler | 30 OZ,Black Geode,True,restock,,
+2026-12-24,Stanley,private,53975058022760,The Café-To-Go Travel Mug | 16 OZ,Tart Berry Love Bomb,True,restock,,
+2026-12-24,Stanley,private,53975058317672,The Café-To-Go Travel Mug | 16 OZ,Sweet Cherry Love Bomb,True,restock,,
+2026-12-24,Stanley,private,53975058415976,Stay-Hot Stacking Cups Gift Set | 10 OZ,Pink Crush Shimmer/Sweet Cherry Shimmer,True,restock,,
+2026-12-24,Stanley,private,53975058448744,Stay-Hot Stacking Cups Gift Set | 10 OZ,Lalalavender Shimmer/Soft Maroon Shimmer,True,restock,,
+2026-12-24,Stanley,private,53975058841960,The IceFlow® Flip Straw Tumbler | 30 OZ,Pink Crush Cupid Shimmer,True,restock,,
+2026-12-24,Stanley,private,53975058874728,The IceFlow® Flip Straw Tumbler | 30 OZ,Lalalavender Cupid Shimmer,True,restock,,
+2026-12-24,Stanley,private,53975059005800,The Quencher® H2.O FlowState™ Tumbler | 20 OZ,Pink Crush Cupid Shimmer,True,restock,,
+2026-12-24,Stanley,private,53975059038568,The Quencher® H2.O FlowState™ Tumbler | 20 OZ,Lalalavender Cupid Shimmer,True,restock,,
+2026-12-24,Stanley,private,53975059071336,The Quencher® H2.0 Flowstate™ Tumbler | 30 OZ,Pink Crush Cupid Shimmer,True,restock,,
+2026-12-24,Stanley,private,53975059104104,The Quencher® H2.0 Flowstate™ Tumbler | 30 OZ,Lalalavender Cupid Shimmer,True,list_down,50.0,45.0
+2026-12-24,Stanley,private,53975059104104,The Quencher® H2.0 Flowstate™ Tumbler | 30 OZ,Lalalavender Cupid Shimmer,True,restock,,
+2026-12-24,Stanley,private,53975059136872,The Quencher® ProTour Flip Straw Tumbler | 40 OZ,Sweet Cherry Love Bomb,True,restock,,
+2026-12-24,Stanley,private,53975059169640,The Quencher® ProTour Flip Straw Tumbler | 40 OZ,Tart Berry Love Bomb,True,restock,,
+2026-12-24,Stanley,private,53975059202408,The Quencher® ProTour Flip Straw Tumbler | 30 OZ,Sweet Cherry Love Bomb,True,restock,,
+2026-12-24,Stanley,private,53975059235176,The Quencher® ProTour Flip Straw Tumbler | 30 OZ,Tart Berry Love Bomb,True,restock,,
+2026-12-24,Stanley,private,53975059267944,The Quencher® ProTour Flip Straw Tumbler | 20 OZ,Sweet Cherry Love Bomb,True,restock,,
+2026-12-24,Stanley,private,53975059300712,The Quencher® ProTour Flip Straw Tumbler | 20 OZ,Tart Berry Love Bomb,True,restock,,
+2026-12-24,Stanley,private,53975059333480,The Stanley Pet Bowl | 3-cup | 24 OZ,Sweet Cherry Love Bomb,True,restock,,
+2026-12-24,Stanley,private,53975059366248,The Stanley Pet Bowl | 3-cup | 24 OZ,Tart Berry Love Bomb,True,restock,,
+2026-12-24,Stanley,private,53975059399016,The Transit Flip Top Mug | 16 OZ,Pink Crush Cupid Shimmer,True,restock,,
+2026-12-24,Stanley,private,53975059431784,The Transit Flip Top Mug | 16 OZ,Lalalavender Cupid Shimmer,True,restock,,
+2026-12-24,Stanley,private,53975059464552,The Flowstate™ Mini Bottle | 7 OZ,Sweet Cherry Love Bomb,True,restock,,
+2026-12-24,Stanley,private,53975059497320,The Flowstate™ Mini Bottle | 7 OZ,Tart Berry Love Bomb,True,restock,,
