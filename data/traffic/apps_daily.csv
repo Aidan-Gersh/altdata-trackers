@@ -191,3 +191,27 @@ date,ticker,store,app_id,name,rating,rating_count,version,url,installs,installs_
 2026-12-23,BMBL,play,com.bumble.app,Bumble Dating App: Meet & Date,3.7814245,1659976,5.497.0,https://play.google.com/store/apps/details?id=com.bumble.app,129421779.0,"100,000,000+"
 2026-12-23,CPRT,play,com.copart.membermobile,Copart - Online Auto Auctions,4.8015475,67271,6.9.3,https://play.google.com/store/apps/details?id=com.copart.membermobile,7433070.0,"5,000,000+"
 2026-12-23,BOOT,play,com.bootbarn.app,Boot Barn,4.88796,5990,4.0.21,https://play.google.com/store/apps/details?id=com.bootbarn.app,562404.0,"500,000+"
+2026-12-24,PODD,apple,1528575090,Omnipod 5 App,3.5195,2077,2.4.0,https://apps.apple.com/us/app/omnipod-5-app/id1528575090,,
+2026-12-24,TNDM,apple,1455916023,Tandem t:slim Mobile App,3.06795,2178,2.13.1,https://apps.apple.com/us/app/tandem-t-slim-mobile-app/id1455916023,,
+2026-12-24,ABNB,apple,401626263,Airbnb,4.75277,703707,26.51.1,https://apps.apple.com/us/app/airbnb/id401626263,,
+2026-12-24,EXPE,apple,427916203,"Expedia: Hotels, Flights, Cars",4.78758,6073566,2026.50,https://apps.apple.com/us/app/expedia-hotels-flights-cars/id427916203,,
+2026-12-24,BKNG,apple,367003839,Booking.com: Hotels & Travel,4.84661,2275494,72.3,https://apps.apple.com/us/app/booking-com-hotels-travel/id367003839,,
+2026-12-24,BROS,apple,1529179884,Dutch Bros,4.93037,869037,3.27.0,https://apps.apple.com/us/app/dutch-bros/id1529179884,,
+2026-12-24,SBUX,apple,331177714,Starbucks,4.88862,8684977,6.138,https://apps.apple.com/us/app/starbucks/id331177714,,
+2026-12-24,MTCH,apple,547702041,Tinder Dating App: Date & Chat,4.20127,1764353,17.48.1,https://apps.apple.com/us/app/tinder-dating-app-date-chat/id547702041,,
+2026-12-24,MTCH,apple,595287172,Hinge Dating App: Match & Date,4.40384,1154767,10.16.0,https://apps.apple.com/us/app/hinge-dating-app-match-date/id595287172,,
+2026-12-24,BMBL,apple,930441707,Bumble Dating App: Meet & Date,4.31719,1777902,5.492.1,https://apps.apple.com/us/app/bumble-dating-app-meet-date/id930441707,,
+2026-12-24,CPRT,apple,414275302,Copart - Online Auto Auctions,4.81773,193610,6.9.4,https://apps.apple.com/us/app/copart-online-auto-auctions/id414275302,,
+2026-12-24,BOOT,apple,6443680217,Boot Barn,4.84152,33370,4.0.21,https://apps.apple.com/us/app/boot-barn/id6443680217,,
+2026-12-24,PODD,play,com.insulet.myblue.pdm,Omnipod 5,3.0584416,1482,4.1.0,https://play.google.com/store/apps/details?id=com.insulet.myblue.pdm,140956.0,"100,000+"
+2026-12-24,TNDM,play,com.tandemdiabetes.tconnect,Tandem t:slim® mobile app,2.1916666,4175,2.13.0 (521arb),https://play.google.com/store/apps/details?id=com.tandemdiabetes.tconnect,225136.0,"100,000+"
+2026-12-24,ABNB,play,com.airbnb.android,Airbnb,4.539447,1993555,26.50,https://play.google.com/store/apps/details?id=com.airbnb.android,303528041.0,"100,000,000+"
+2026-12-24,EXPE,play,com.expedia.bookings,"Expedia: Hotels, Flights, Cars",4.8167987,1774675,2026.50.0,https://play.google.com/store/apps/details?id=com.expedia.bookings,79604586.0,"50,000,000+"
+2026-12-24,BKNG,play,com.booking,Booking.com: Hotels & Travel,4.7989697,6653716,71.8.1,https://play.google.com/store/apps/details?id=com.booking,900190835.0,"500,000,000+"
+2026-12-24,BROS,play,com.dutchbros.loyalty,Dutch Bros,4.502034,120339,3.27.0,https://play.google.com/store/apps/details?id=com.dutchbros.loyalty,5226841.0,"5,000,000+"
+2026-12-24,SBUX,play,com.starbucks.mobilecard,Starbucks,4.825344,1610141,6.138,https://play.google.com/store/apps/details?id=com.starbucks.mobilecard,49102945.0,"10,000,000+"
+2026-12-24,MTCH,play,com.tinder,Tinder: Match & Meet Singles,4.008456,9381439,17.48.2,https://play.google.com/store/apps/details?id=com.tinder,533908054.0,"500,000,000+"
+2026-12-24,MTCH,play,co.hinge.app,Hinge Dating App: Date & Chat,3.5775478,511179,Varies with device,https://play.google.com/store/apps/details?id=co.hinge.app,42880590.0,"10,000,000+"
+2026-12-24,BMBL,play,com.bumble.app,Bumble Dating App: Meet & Date,3.7807808,1660408,5.497.0,https://play.google.com/store/apps/details?id=com.bumble.app,129465109.0,"100,000,000+"
+2026-12-24,CPRT,play,com.copart.membermobile,Copart - Online Auto Auctions,4.8041797,67304,6.9.3,https://play.google.com/store/apps/details?id=com.copart.membermobile,7433070.0,"5,000,000+"
+2026-12-24,BOOT,play,com.bootbarn.app,Boot Barn,4.889256,5997,4.0.21,https://play.google.com/store/apps/details?id=com.bootbarn.app,562408.0,"500,000+"
