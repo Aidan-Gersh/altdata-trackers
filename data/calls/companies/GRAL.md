@@ -1,6 +1,6 @@
 # GRAL: earnings call lie detector, FY2026 Q3 call (2026-11-04)
 
-_GRAIL, Inc.. Why it's here: idea screen: Spinoff mention (8-K). Updated 2026-12-21._
+_GRAIL, Inc.. Why it's here: idea screen: Spinoff mention (8-K). Updated 2026-12-24._
 
 
 Shift score **89/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: non-answers up (30.8 vs usual 9.6); "as you know / obviously" phrases up (5.46 vs usual 2.4).

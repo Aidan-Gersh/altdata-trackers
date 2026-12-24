@@ -1,11 +1,11 @@
 # ARDX: earnings call lie detector, FY2026 Q3 call (2026-11-03)
 
-_ARDELYX, INC.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-21._
+_ARDELYX, INC.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-24._
 
 
 Shift score **80/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: hedging in answers up (19.35 vs usual 11.2); "as you know / obviously" phrases up (4.84 vs usual 3.0); management tone in Q&A down (1.45 vs usual 6.6).
 
-Executives: Sue Hohenleitner (CFO), Mike Raab (CEO). 12 questions from 11 analysts.
+Executives: Mike Raab (CEO), Sue Hohenleitner (CFO). 12 questions from 11 analysts.
 
 ## Score history (oldest to newest)
 

@@ -1,6 +1,6 @@
 # FLG: earnings call lie detector, FY2026 Q3 call (2026-10-23)
 
-_FLAGSTAR BANK, NATIONAL ASSOCIATION. Why it's here: idea screen: Insider buying. Updated 2026-12-21._
+_FLAGSTAR BANK, NATIONAL ASSOCIATION. Why it's here: idea screen: Insider buying. Updated 2026-12-24._
 
 
 Shift score **80/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analyst tone down (-5.87 vs usual -0.4); analyst skepticism up (5.33 vs usual 3.1); management tone in Q&A down (-0.78 vs usual 0.3).

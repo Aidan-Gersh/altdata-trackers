@@ -1,11 +1,11 @@
 # SNDX: earnings call lie detector, FY2026 Q3 call (2026-11-02)
 
-_Syndax Pharmaceuticals Inc. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-21._
+_Syndax Pharmaceuticals Inc. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-24._
 
 
 Shift score **84/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analysts re-asking up (5.6 vs usual 0.0); answers that miss the question up (50 vs usual 20.1); hedging in the script up (4.67 vs usual 3.5).
 
-Executives: Michael Metzger (CEO), Keith Goldan (CFO). 18 questions from 11 analysts.
+Executives: Keith Goldan (CFO), Michael Metzger (CEO). 18 questions from 11 analysts.
 
 ## Score history (oldest to newest)
 

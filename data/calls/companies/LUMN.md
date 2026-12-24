@@ -1,6 +1,6 @@
 # LUMN: earnings call lie detector, FY2026 Q3 call (2026-11-04)
 
-_Lumen Technologies, Inc.. Why it's here: idea screen: Insider buying. Updated 2026-12-21._
+_Lumen Technologies, Inc.. Why it's here: idea screen: Insider buying. Updated 2026-12-24._
 
 
 Shift score **100/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analysts re-asking up (7.1 vs usual 0.0); non-answers up (28.6 vs usual 11.9); script much rosier than Q&A up (5.88 vs usual -0.7).

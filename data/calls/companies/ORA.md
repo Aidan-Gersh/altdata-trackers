@@ -1,11 +1,11 @@
 # ORA: earnings call lie detector, FY2026 Q3 call (2026-11-05)
 
-_ORMAT TECHNOLOGIES, INC.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-21._
+_ORMAT TECHNOLOGIES, INC.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-24._
 
 
 Shift score **84/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: non-answers up (31.2 vs usual 9.3); "as you know / obviously" phrases up (4.46 vs usual 3.0); negations in answers up (12.03 vs usual 6.6).
 
-Executives: Doron Blachar (CEO), Assi Ginzburg (CFO). 16 questions from 7 analysts.
+Executives: Assi Ginzburg (CFO), Doron Blachar (CEO). 16 questions from 7 analysts.
 
 ## Score history (oldest to newest)
 

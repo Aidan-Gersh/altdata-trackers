@@ -1,11 +1,11 @@
 # HEI: earnings call lie detector, FY2026 Q4 call (2026-12-16)
 
-_HEICO CORP. Why it's here: top market-wide flag this week. Updated 2026-12-21._
+_HEICO CORP. Why it's here: top market-wide flag this week. Updated 2026-12-24._
 
 
 Shift score **71/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analyst tone down (-1.27 vs usual 2.7); negations in answers up (18.33 vs usual 12.2); management tone in Q&A down (0.52 vs usual 2.8).
 
-Executives: Eric Mendelson (CEO), Victor Mendelson (CEO). 47 questions from 16 analysts.
+Executives: Victor Mendelson (CEO), Eric Mendelson (CEO). 47 questions from 16 analysts.
 
 ## Score history (oldest to newest)
 

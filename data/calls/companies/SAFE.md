@@ -1,6 +1,6 @@
 # SAFE: earnings call lie detector, FY2026 Q3 call (2026-11-03)
 
-_Safehold Inc.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-21._
+_Safehold Inc.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-24._
 
 
 Shift score **92/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analyst skepticism up (3.81 vs usual 1.2); "as you know / obviously" phrases up (6.61 vs usual 3.5); analyst tone down (-3.81 vs usual -0.0).

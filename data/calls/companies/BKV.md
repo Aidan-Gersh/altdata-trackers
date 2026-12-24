@@ -1,11 +1,11 @@
 # BKV: earnings call lie detector, FY2026 Q3 call (2026-11-05)
 
-_BKV Corp. Why it's here: idea screen: Insider buying. Updated 2026-12-21._
+_BKV Corp. Why it's here: idea screen: Insider buying. Updated 2026-12-24._
 
 
 Shift score **100/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: non-answers up (6.7 vs usual 0.0); answers that miss the question up (60 vs usual 29.8); analyst skepticism up (2.33 vs usual 1.0).
 
-Executives: Chris Kalnin (CEO), David Tameron (CFO). 15 questions from 6 analysts.
+Executives: David Tameron (CFO), Chris Kalnin (CEO). 15 questions from 6 analysts.
 
 ## Score history (oldest to newest)
 

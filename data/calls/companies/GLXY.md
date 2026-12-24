@@ -1,6 +1,6 @@
 # GLXY: earnings call lie detector, FY2026 Q3 call (2026-10-27)
 
-_Galaxy Digital Inc.. Why it's here: idea screen: Insider buying. Updated 2026-12-21._
+_Galaxy Digital Inc.. Why it's here: idea screen: Insider buying. Updated 2026-12-24._
 
 
 Shift score **90/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analyst skepticism up (3.57 vs usual 1.5); extreme-positive words in the script up (1.54 vs usual 0.8); "as you know / obviously" phrases up (2.68 vs usual 1.5).
@@ -16,7 +16,7 @@ Executives: Mike Novogratz (CEO). 17 questions from 14 analysts.
 | FY2025 Q2 | 2025-08-05 |  | 16.2 | 0.0 | 6.2 | 0.8 | 4.1 |  |
 | FY2025 Q3 | 2025-10-21 | 96 | 17.23 | 0.0 | 0.0 | 2.67 | 7.32 | analyst skepticism up (2.67 vs usual 1.2); script much rosier than Q&A up (7.32 vs usual 2.9); analyst tone down (2.67 vs usual 3.9) |
 | FY2025 Q4 | 2026-02-03 | 96 | 16.81 | 20.0 | 0.0 | 1.92 | 2.1 | non-answers up (20 vs usual 3.3); analyst tone down (0.96 vs usual 3.6); "as you know / obviously" phrases up (3.04 vs usual 1.2) |
-| FY2026 Q1 | 2026-04-28 | 24 | 13.07 | 0.0 | 0.0 | 2.36 | -2.62 | analyst tone down (-4.72 vs usual 3.1); hedging in the script up (8.28 vs usual 6.3) |
+| FY2026 Q1 | 2026-04-28 | 23 | 13.07 | 0.0 | 0.0 | 2.36 | -2.62 | analyst tone down (-4.72 vs usual 3.1); hedging in the script up (8.28 vs usual 6.3) |
 | FY2026 Q2 | 2026-08-05 | 1 | 10.14 | 0.0 | 0.0 | 0.0 | 0.09 |  |
 | FY2026 Q3 | 2026-10-27 | 90 | 14.67 | 5.9 | 0.0 | 3.57 | 4.07 | analyst skepticism up (3.57 vs usual 1.5); extreme-positive words in the script up (1.54 vs usual 0.8); "as you know / obviously" phrases up (2.68 vs usual 1.5) |
 

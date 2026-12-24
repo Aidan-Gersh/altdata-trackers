@@ -1,6 +1,6 @@
 # APA: earnings call lie detector, FY2026 Q3 call (2026-11-05)
 
-_APA Corp. Why it's here: idea screen: Insider buying. Updated 2026-12-21._
+_APA Corp. Why it's here: idea screen: Insider buying. Updated 2026-12-24._
 
 
 Shift score **85/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analyst skepticism up (3.76 vs usual 1.1); analysts re-asking up (5.9 vs usual 2.1); extreme-positive words in the script up (0.89 vs usual 0.3).

@@ -1,11 +1,11 @@
 # STEP: earnings call lie detector, FY2027 Q2 call (2026-11-05)
 
-_StepStone Group Inc.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-21._
+_StepStone Group Inc.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-24._
 
 
 Shift score **89/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: non-answers up (25 vs usual 5.2); hedging in the script up (7.31 vs usual 5.1).
 
-Executives: Scott Hart (CEO), David Park (CFO). 16 questions from 8 analysts.
+Executives: David Park (CFO), Scott Hart (CEO). 16 questions from 8 analysts.
 
 ## Score history (oldest to newest)
 

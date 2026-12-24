@@ -1,6 +1,6 @@
 # KMTS: earnings call lie detector, FY2027 Q2 call (2026-12-14)
 
-_KESTRA MEDICAL TECHNOLOGIES, LTD.. Why it's here: idea screen: Earnings drop. Updated 2026-12-21._
+_KESTRA MEDICAL TECHNOLOGIES, LTD.. Why it's here: idea screen: Earnings drop. Updated 2026-12-24._
 
 
 Shift score **94/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analyst skepticism up (6.28 vs usual 2.1); script much rosier than Q&A up (12.1 vs usual 4.6); non-answers up (15.8 vs usual 7.4).

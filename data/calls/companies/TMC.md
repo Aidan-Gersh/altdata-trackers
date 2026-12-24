@@ -1,6 +1,6 @@
 # TMC: earnings call lie detector, FY2026 Q3 call (2026-11-12)
 
-_TMC the metals Co Inc.. Why it's here: idea screen: Insider buying. Updated 2026-12-21._
+_TMC the metals Co Inc.. Why it's here: idea screen: Insider buying. Updated 2026-12-24._
 
 
 Shift score **94/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analyst skepticism up (5.62 vs usual 1.1); analyst tone down (-2.81 vs usual 0.5); hedging in answers up (14.45 vs usual 12.5).

@@ -1,6 +1,6 @@
 # ORCL: earnings call lie detector, FY2027 Q2 call (2026-12-14)
 
-_ORACLE CORP. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-21._
+_ORACLE CORP. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-24._
 
 
 Shift score **85/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: non-answers up (28.6 vs usual 13.5); hedging in answers up (17.33 vs usual 9.3); analyst tone down (-2.56 vs usual 3.5).

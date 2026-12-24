@@ -1,6 +1,6 @@
 # GEV: earnings call lie detector, FY2026 Q3 call (2026-10-28)
 
-_GE Vernova Inc.. Why it's here: idea screen: Insider buying. Updated 2026-12-21._
+_GE Vernova Inc.. Why it's here: idea screen: Insider buying. Updated 2026-12-24._
 
 
 Shift score **85/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: hedging in answers up (12.03 vs usual 8.2); answers that miss the question up (57.1 vs usual 17.9); analyst tone down (-5.88 vs usual 2.8).
@@ -16,7 +16,7 @@ Executives: Scott Strazik (CFO). 7 questions from 6 analysts.
 | FY2025 Q1 | 2025-04-23 |  | 9.58 | 0.0 | 0.0 | 4.49 | 14.32 |  |
 | FY2025 Q2 | 2025-07-23 | 48 | 9.48 | 25.0 | 0.0 | 0.0 | 7.37 | answers that miss the question up (37.5 vs usual 22.5); hedging in answers up (9.48 vs usual 8.2); hedging in the script up (7.41 vs usual 5.5) |
 | FY2025 Q3 | 2025-10-22 | 38 | 9.0 | 9.1 | 0.0 | 3.22 | 9.44 | "as you know / obviously" phrases up (2.64 vs usual 0.9); negations in answers up (9.22 vs usual 5.5) |
-| FY2025 Q4 | 2026-01-28 | 7 | 7.53 | 0.0 | 0.0 | 1.3 | 4.32 | management tone in Q&A down (2.51 vs usual 3.6); "as you know / obviously" phrases up (2.51 vs usual 1.3) |
+| FY2025 Q4 | 2026-01-28 | 8 | 7.53 | 0.0 | 0.0 | 1.3 | 4.32 | management tone in Q&A down (2.51 vs usual 3.6); "as you know / obviously" phrases up (2.51 vs usual 1.3) |
 | FY2026 Q1 | 2026-04-22 | 43 | 6.83 | 0.0 | 0.0 | 4.87 | 8.41 | management tone in Q&A down (1.08 vs usual 3.4); analyst skepticism up (4.87 vs usual 2.2) |
 | FY2026 Q3 | 2026-10-28 | 85 | 12.03 | 14.3 | 0.0 | 1.96 | 9.24 | hedging in answers up (12.03 vs usual 8.2); answers that miss the question up (57.1 vs usual 17.9); analyst tone down (-5.88 vs usual 2.8) |
 

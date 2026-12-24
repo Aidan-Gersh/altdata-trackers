@@ -1,6 +1,6 @@
 # ALHC: earnings call lie detector, FY2026 Q3 call (2026-10-29)
 
-_Alignment Healthcare, Inc.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-21._
+_Alignment Healthcare, Inc.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-24._
 
 
 Shift score **80/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analysts re-asking up (12 vs usual 2.9); non-answers up (20 vs usual 9.9); analyst tone down (-2.87 vs usual 2.2).

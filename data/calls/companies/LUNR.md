@@ -1,6 +1,6 @@
 # LUNR: earnings call lie detector, FY2026 Q3 call (2026-11-12)
 
-_Intuitive Machines, Inc.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-21._
+_Intuitive Machines, Inc.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-24._
 
 
 Shift score **81/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analyst skepticism up (2.9 vs usual 1.5); script much rosier than Q&A up (9.28 vs usual 4.6); management tone in Q&A down (0 vs usual 2.1).

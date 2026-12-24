@@ -1,11 +1,11 @@
 # AD: earnings call lie detector, FY2026 Q3 call (2026-11-06)
 
-_ARRAY DIGITAL INFRASTRUCTURE, INC.. Why it's here: idea screen: Activist 13D. Updated 2026-12-21._
+_ARRAY DIGITAL INFRASTRUCTURE, INC.. Why it's here: idea screen: Activist 13D. Updated 2026-12-24._
 
 
 Shift score **88/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: non-answers up (25 vs usual 9.1); analyst skepticism up (3.75 vs usual 1.1).
 
-Executives: Ken Dixon (CEO), Walter Carlson (CEO), Vicki Villacrez (CFO), Anthony Carlson (CEO). 8 questions from 3 analysts.
+Executives: Walter Carlson (CEO), Vicki Villacrez (CFO), Ken Dixon (CEO), Anthony Carlson (CEO). 8 questions from 3 analysts.
 
 ## Score history (oldest to newest)
 

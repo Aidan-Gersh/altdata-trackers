@@ -1,6 +1,6 @@
 # JMIA: earnings call lie detector, FY2026 Q3 call (2026-11-18)
 
-_Jumia Technologies AG. Why it's here: idea screen: Insider buying. Updated 2026-12-21._
+_Jumia Technologies AG. Why it's here: idea screen: Insider buying. Updated 2026-12-24._
 
 
 Shift score **97/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: non-answers up (40 vs usual 9.3); analyst skepticism up (4 vs usual 2.5); analyst tone down (-4 vs usual 7.3).

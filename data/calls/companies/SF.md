@@ -1,6 +1,6 @@
 # SF: earnings call lie detector, FY2026 Q3 call (2026-10-21)
 
-_STIFEL FINANCIAL CORP. Why it's here: idea screen: Insider buying. Updated 2026-12-21._
+_STIFEL FINANCIAL CORP. Why it's here: idea screen: Insider buying. Updated 2026-12-24._
 
 
 Shift score **83/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analysts re-asking up (12.5 vs usual 0.0); analyst tone down (-5.42 vs usual 3.0); management tone in Q&A down (-0.29 vs usual 0.9).

@@ -1,11 +1,11 @@
 # USAR: earnings call lie detector, FY2026 Q3 call (2026-11-09)
 
-_USA Rare Earth, Inc.. Why it's here: idea screen: Insider buying. Updated 2026-12-21._
+_USA Rare Earth, Inc.. Why it's here: idea screen: Insider buying. Updated 2026-12-24._
 
 
 Shift score **96/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: hedging in answers up (11.28 vs usual 5.7); "as you know / obviously" phrases up (7.25 vs usual 2.6); non-answers up (11.1 vs usual 9.0).
 
-Executives: Thras Moraitis (CEO), Rob Steele (CFO). 9 questions from 5 analysts.
+Executives: Rob Steele (CFO), Thras Moraitis (CEO). 9 questions from 5 analysts.
 
 ## Score history (oldest to newest)
 

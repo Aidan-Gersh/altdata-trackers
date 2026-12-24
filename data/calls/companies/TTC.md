@@ -1,11 +1,11 @@
 # TTC: earnings call lie detector, FY2026 Q4 call (2026-12-16)
 
-_TORO CO. Why it's here: idea screen: Earnings drop. Updated 2026-12-21._
+_TORO CO. Why it's here: idea screen: Earnings drop. Updated 2026-12-24._
 
 
 Shift score **79/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: script much rosier than Q&A up (15.68 vs usual 7.2); hedging in answers up (14.7 vs usual 11.6); analyst tone down (-2.76 vs usual 1.6).
 
-Executives: Edric Funk (CEO), Angie Drake (CFO). 18 questions from 5 analysts.
+Executives: Angie Drake (CFO), Edric Funk (CEO). 18 questions from 5 analysts.
 
 ## Score history (oldest to newest)
 

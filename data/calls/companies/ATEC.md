@@ -1,6 +1,6 @@
 # ATEC: earnings call lie detector, FY2026 Q3 call (2026-10-29)
 
-_Alphatec Holdings, Inc.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-21._
+_Alphatec Holdings, Inc.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-24._
 
 
 Shift score **98/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analyst skepticism up (4.95 vs usual 0.9); extreme-positive words in the script up (2.03 vs usual 0.5); management tone in Q&A down (-0.21 vs usual 3.4).
@@ -16,7 +16,7 @@ Executives: not identified. 24 questions from 13 analysts.
 | FY2025 Q1 | 2025-05-01 |  | 17.25 | 0.0 | 0.0 | 0.0 | 9.33 |  |
 | FY2025 Q2 | 2025-08-01 | 41 | 24.46 | 14.3 | 0.0 | 0.0 | 7.92 | non-answers up (14.3 vs usual 2.8) |
 | FY2025 Q3 | 2025-10-30 | 27 | 22.99 | 0.0 | 0.0 | 0.0 | 8.86 | "as you know / obviously" phrases up (3.36 vs usual 2.5); management tone in Q&A down (2.32 vs usual 2.9) |
-| FY2026 Q1 | 2026-05-05 | 64 | 21.99 | 12.5 | 0.0 | 3.37 | 6.25 | analyst skepticism up (3.37 vs usual 0.2); non-answers up (12.5 vs usual 4.5); negations in answers up (7.92 vs usual 6.8) |
+| FY2026 Q1 | 2026-05-05 | 65 | 21.99 | 12.5 | 0.0 | 3.37 | 6.25 | analyst skepticism up (3.37 vs usual 0.2); non-answers up (12.5 vs usual 4.5); negations in answers up (7.92 vs usual 6.8) |
 | FY2026 Q2 | 2026-08-04 | 71 | 20.3 | 14.3 | 0.0 | 2.2 | 16.41 | script much rosier than Q&A up (16.41 vs usual 9.5); non-answers up (14.3 vs usual 5.9); analyst skepticism up (2.2 vs usual 0.7) |
 | FY2026 Q3 | 2026-10-29 | 98 | 17.29 | 12.5 | 0.0 | 4.95 | 8.32 | analyst skepticism up (4.95 vs usual 0.9); extreme-positive words in the script up (2.03 vs usual 0.5); management tone in Q&A down (-0.21 vs usual 3.4) |
 

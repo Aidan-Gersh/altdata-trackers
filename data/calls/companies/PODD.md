@@ -1,11 +1,11 @@
 # PODD: earnings call lie detector, FY2026 Q3 call (2026-11-04)
 
-_INSULET CORP. Why it's here: watchlist. Updated 2026-12-21._
+_INSULET CORP. Why it's here: watchlist. Updated 2026-12-24._
 
 
 Shift score **95/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analysts re-asking up (7.7 vs usual 1.2); analyst skepticism up (6.29 vs usual 3.7); hedging in answers up (11.05 vs usual 7.5).
 
-Executives: Flavia Pease (CFO), Ashley McEvoy (CEO). 13 questions from 9 analysts.
+Executives: Ashley McEvoy (CEO), Flavia Pease (CFO). 13 questions from 9 analysts.
 
 ## Score history (oldest to newest)
 

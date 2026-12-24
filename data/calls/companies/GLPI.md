@@ -1,6 +1,6 @@
 # GLPI: earnings call lie detector, FY2026 Q3 call (2026-10-30)
 
-_Gaming & Leisure Properties, Inc.. Why it's here: idea screen: Insider buying. Updated 2026-12-21._
+_Gaming & Leisure Properties, Inc.. Why it's here: idea screen: Insider buying. Updated 2026-12-24._
 
 
 Shift score **92/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analyst skepticism up (4.55 vs usual 2.4); answers that miss the question up (58.6 vs usual 44.5); analyst tone down (-1.14 vs usual 1.1).
@@ -15,7 +15,7 @@ Executives: Peter Carlino (CEO), Desiree Burke (CFO). 29 questions from 16 analy
 | FY2025 Q1 | 2025-04-25 |  | 17.13 | 34.5 | 6.9 | 3.01 | -1.56 |  |
 | FY2025 Q2 | 2025-07-25 |  | 23.61 | 7.4 | 3.7 | 3.4 | 1.05 |  |
 | FY2025 Q3 | 2025-10-31 | 2 | 23.26 | 10.0 | 0.0 | 1.14 | -0.87 | extreme-positive words in the script up (1.34 vs usual 0.3) |
-| FY2025 Q4 | 2026-02-20 | 10 | 24.46 | 11.5 | 0.0 | 2.24 | 0.34 |  |
+| FY2025 Q4 | 2026-02-20 | 11 | 24.46 | 11.5 | 0.0 | 2.24 | 0.34 |  |
 | FY2026 Q1 | 2026-04-24 | 23 | 25.96 | 12.8 | 0.0 | 2.71 | -4.26 | hedging in answers up (25.96 vs usual 22.4) |
 | FY2026 Q2 | 2026-07-31 | 35 | 30.02 | 3.8 | 3.8 | 1.49 | 6.03 | hedging in answers up (30.02 vs usual 23.0); script much rosier than Q&A up (6.03 vs usual 0.2) |
 | FY2026 Q3 | 2026-10-30 | 92 | 27.23 | 10.3 | 0.0 | 4.55 | 6.51 | analyst skepticism up (4.55 vs usual 2.4); answers that miss the question up (58.6 vs usual 44.5); analyst tone down (-1.14 vs usual 1.1) |

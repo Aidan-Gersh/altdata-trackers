@@ -1,6 +1,6 @@
 # NKE: earnings call lie detector, FY2027 Q2 call (2026-12-17)
 
-_NIKE, Inc.. Why it's here: idea screen: Earnings drop. Updated 2026-12-21._
+_NIKE, Inc.. Why it's here: idea screen: Earnings drop. Updated 2026-12-24._
 
 
 Shift score **99/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: hedging in answers up (11.9 vs usual 7.1); "as you know / obviously" phrases up (4.37 vs usual 1.1); extreme-positive words in the script up (1.81 vs usual 0.6).
@@ -15,7 +15,7 @@ Executives: Elliott Hill (CFO). 8 questions from 7 analysts.
 | FY2025 Q4 | 2025-06-26 |  | 5.78 | 0.0 | 0.0 | 1.49 | -7.15 |  |
 | FY2026 Q1 | 2025-09-30 | 29 | 8.22 | 0.0 | 0.0 | 4.31 | -8.59 | analyst skepticism up (4.31 vs usual 2.6); hedging in answers up (8.22 vs usual 6.8) |
 | FY2026 Q2 | 2025-12-18 | 75 | 6.72 | 16.7 | 0.0 | 1.41 | -4.99 | non-answers up (16.7 vs usual 2.3); answers that miss the question up (33.3 vs usual 5.4); negations in answers up (3.76 vs usual 2.2) |
-| FY2026 Q3 | 2026-03-31 | 30 | 7.89 | 0.0 | 0.0 | 1.63 | -6.93 | analyst tone down (-6.51 vs usual 1.3); hedging in the script up (3.88 vs usual 2.6) |
+| FY2026 Q3 | 2026-03-31 | 29 | 7.89 | 0.0 | 0.0 | 1.63 | -6.93 | analyst tone down (-6.51 vs usual 1.3); hedging in the script up (3.88 vs usual 2.6) |
 | FY2026 Q4 | 2026-06-30 | 97 | 6.85 | 22.2 | 0.0 | 3.02 | 2.05 | non-answers up (22.2 vs usual 4.3); script much rosier than Q&A up (2.05 vs usual -5.2); answers that miss the question up (33.3 vs usual 11.5) |
 | FY2027 Q1 | 2026-10-01 | 98 | 6.74 | 22.2 | 0.0 | 5.34 | 0.98 | non-answers up (22.2 vs usual 6.9); analyst skepticism up (5.34 vs usual 2.6); "as you know / obviously" phrases up (2.99 vs usual 0.9) |
 | FY2027 Q2 | 2026-12-17 | 99 | 11.9 | 0.0 | 0.0 | 1.46 | 2.7 | hedging in answers up (11.9 vs usual 7.1); "as you know / obviously" phrases up (4.37 vs usual 1.1); extreme-positive words in the script up (1.81 vs usual 0.6) |

@@ -1,11 +1,11 @@
 # COCO: earnings call lie detector, FY2026 Q3 call (2026-10-22)
 
-_Vita Coco Company, Inc.. Why it's here: watchlist. Updated 2026-12-21._
+_Vita Coco Company, Inc.. Why it's here: watchlist. Updated 2026-12-24._
 
 
 Shift score **88/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analyst skepticism up (5.12 vs usual 2.1); non-answers up (21.7 vs usual 14.9); script much rosier than Q&A up (12.73 vs usual 8.1).
 
-Executives: Martin Roper (CEO), Mike Kirban (CEO), Corey Baker (CFO). 23 questions from 9 analysts.
+Executives: Mike Kirban (CEO), Martin Roper (CEO), Corey Baker (CFO). 23 questions from 9 analysts.
 
 ## Score history (oldest to newest)
 
