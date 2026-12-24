@@ -1,4 +1,4 @@
-# Cornerstone To: restructuring case file (2026-12-23)
+# Cornerstone To: restructuring case file (2026-12-24)
 
 Stage: **In Chapter 11** · Size: **$4.5bn**
 
@@ -8,7 +8,7 @@ _Built automatically from free sources: headlines. Check numbers against the fil
 
 ### The 30-second version
 
-**Cornerstone To** filed for Chapter 11. Latest headline: "Cornerstone To File Chapter 11 in Prearranged Plan to Wipe $4.5 Billion Off Its Debt" (USA Herald, 2026-12-21).
+**Cornerstone To** filed for Chapter 11. Latest headline: "Cornerstone Building Brands agrees to USD 4.5 billion debt restructuring through prepackaged Chapter 11" (PropNewsTime, 2026-12-23).
 
 ### Questions an interviewer could ask you
 
@@ -33,7 +33,7 @@ Private company (no SEC filings): the capital structure is in the first-day decl
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from headlines on 2026-12-23. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from headlines on 2026-12-24. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
@@ -67,6 +67,7 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 
 | Date | What happened | Source |
 |---|---|---|
+| 2026-12-23 | [News: Cornerstone Building Brands agrees to USD 4.5 billion debt restructuring through prepackaged Chapter 11](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQemxIYm1NTXA4OWl0ZnUwWmtoWlhkMmdKOTY4T0prbUFETUdnOTBkZ3NVR0NwZTd3Z2pBQ2UxMEpQSUVuWjlFRG5uWlJlaE5WNDg5S3R3UV9nRVpEZGRZa1FMYl9aOXhYV1RDeWx3TDRpYXFwTV8zM0hhUjdBSWdzbVVaM09TN3dtdk00cGo4SnNqLWtjbmlxVm1sQ1RUU0lEMEdVUFR6Um1RUlN5eW5wSWxBdlVNS2dBWF93MF92U1N6cnJsNF9YMGY3eXZWNko2Y1l2d0dCb1JxUnRIdHRZVUxaMDVXZHNsdW4w?oc=5) | PropNewsTime |
 | 2026-12-21 | [News: Cornerstone To File Chapter 11 in Prearranged Plan to Wipe $4.5 Billion Off Its Debt](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcnN6TlFHTXJocXJLdUpBb3EwQlRPNk5obXhnWEVhU09uaUhOcEVzM0Y4dERTelBxa2drZ21nclUyWWJTay1VTDJjSTh4c2YzbVlUTk05U1RfdVMwVGxmQVNFLUNsdk56MU9TSzlINVBfMVpMeU50YU41UU1WM0Q5M1dYd0FZTHp4RHBEN0psVEJFV2M1QkZXVmZtbTVBSTRqRHhfUlRhMmJPUQ?oc=5) | USA Herald |
 | 2026-12-21 | [News: Cornerstone to Reorganize via Prepackaged Chapter 11](https://news.google.com/rss/articles/CBMikgFBVV95cUxOaWdHTHRENnBEeHpVbFlCQ3J2SEU3V2Y5bEJSSmZ1Vm5VTUtlUGc0VlRiVlQtSzlhc250eUQzcXZEeDlPbmVkS0hNZG8yV2tXLTd0ZG9tWUJYNGt2WWo4VlhKRWtVUnVkMnZoRmgwaU9YZlF0MWdoOVlnQjVtblYtMDhnMHp4MGJXRURsUElfTDNqUQ?oc=5) | Briefs Finance |
 | 2026-12-19 | [News: CD&R backs Cornerstone with $265M as builder files to cut $4.5B debt](https://news.google.com/rss/articles/CBMiogFBVV95cUxNM0FmNjdVM1A4SjNYSlNNZlJkVWt4RzlMSjFZSEJMaGFmSmV6MU5ObjlSTFdyLTdiQ1JMSTZzc0lLeUVoVWowQ1ZiOVNUV293VmJoTmZibzVnRkFxdDFacUVLV1NmV0JLRDg2MEYtdnNHaGRyTWxuQW0zbEo3aWJobHZtejhXSS1yd2xESkRzREtneGJoSzJ3MVUzZWtIZ2JDQ0E?oc=5) | Dealroom |
@@ -74,6 +75,7 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 
 ## Headlines
 
+- 2026-12-23 · PropNewsTime: [Cornerstone Building Brands agrees to USD 4.5 billion debt restructuring through prepackaged Chapter 11](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQemxIYm1NTXA4OWl0ZnUwWmtoWlhkMmdKOTY4T0prbUFETUdnOTBkZ3NVR0NwZTd3Z2pBQ2UxMEpQSUVuWjlFRG5uWlJlaE5WNDg5S3R3UV9nRVpEZGRZa1FMYl9aOXhYV1RDeWx3TDRpYXFwTV8zM0hhUjdBSWdzbVVaM09TN3dtdk00cGo4SnNqLWtjbmlxVm1sQ1RUU0lEMEdVUFR6Um1RUlN5eW5wSWxBdlVNS2dBWF93MF92U1N6cnJsNF9YMGY3eXZWNko2Y1l2d0dCb1JxUnRIdHRZVUxaMDVXZHNsdW4w?oc=5)
 - 2026-12-21 · USA Herald: [Cornerstone To File Chapter 11 in Prearranged Plan to Wipe $4.5 Billion Off Its Debt](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcnN6TlFHTXJocXJLdUpBb3EwQlRPNk5obXhnWEVhU09uaUhOcEVzM0Y4dERTelBxa2drZ21nclUyWWJTay1VTDJjSTh4c2YzbVlUTk05U1RfdVMwVGxmQVNFLUNsdk56MU9TSzlINVBfMVpMeU50YU41UU1WM0Q5M1dYd0FZTHp4RHBEN0psVEJFV2M1QkZXVmZtbTVBSTRqRHhfUlRhMmJPUQ?oc=5)
 - 2026-12-21 · Briefs Finance: [Cornerstone to Reorganize via Prepackaged Chapter 11](https://news.google.com/rss/articles/CBMikgFBVV95cUxOaWdHTHRENnBEeHpVbFlCQ3J2SEU3V2Y5bEJSSmZ1Vm5VTUtlUGc0VlRiVlQtSzlhc250eUQzcXZEeDlPbmVkS0hNZG8yV2tXLTd0ZG9tWUJYNGt2WWo4VlhKRWtVUnVkMnZoRmgwaU9YZlF0MWdoOVlnQjVtblYtMDhnMHp4MGJXRURsUElfTDNqUQ?oc=5)
 - 2026-12-19 · Dealroom: [CD&R backs Cornerstone with $265M as builder files to cut $4.5B debt](https://news.google.com/rss/articles/CBMiogFBVV95cUxNM0FmNjdVM1A4SjNYSlNNZlJkVWt4RzlMSjFZSEJMaGFmSmV6MU5ObjlSTFdyLTdiQ1JMSTZzc0lLeUVoVWowQ1ZiOVNUV293VmJoTmZibzVnRkFxdDFacUVLV1NmV0JLRDg2MEYtdnNHaGRyTWxuQW0zbEo3aWJobHZtejhXSS1yd2xESkRzREtneGJoSzJ3MVUzZWtIZ2JDQ0E?oc=5)

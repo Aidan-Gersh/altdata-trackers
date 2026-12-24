@@ -1,48 +1,48 @@
 key,slug,name,ticker,cik,stage,size_usd,dip_usd,court,case_site,last_event,score,featured,sources,bond_names,first_seen,last_seen
-optimum,optimum,Optimum,,,ch11,25290000000.0,0.0,,,2026-12-22,125.9,True,headlines,Optimum,2026-12-17,2026-12-23
-brightspeed,brightspeed,Brightspeed,,,ch11,12000000000.0,2500000000.0,,,2026-12-22,116.6,True,headlines,Brightspeed,2026-12-15,2026-12-23
-optimum communications,optimum-communications,Optimum Communications,OPTU,1702780,confirmed,31495101000.0,0.0,Southern District of Texas,https://dm.epiq11.com/CSCHoldings,2026-12-20,113.7,True,SEC 8-K; bond prices; distress watcher; distressed bonds; headlines,Optimum Communications; Altice USA; CSC Holdings; CSC HLDGS; Cablevision,2026-12-18,2026-12-23
-livewire,livewire,LiveWire Group,LVWR,1898795,ch11,109357000.0,9000000.0,Northern District of Texas,https://www.veritaglobal.net/livewire,2026-12-22,95.2,False,SEC 8-K; distress watcher; headlines,LiveWire Group; LiveWire,2026-12-15,2026-12-23
-major broadband,major-broadband,Major Broadband Provider,,,ch11,50000000000.0,0.0,,,2026-12-15,95.1,False,headlines,Major Broadband Provider,2026-12-15,2026-12-23
-getty images,getty-images,Getty Images Holdings,GETYQ,1898496,ch11,1938131000.0,533000000.0,District of Delaware,https://restructuring.ra.kroll.com/GettyImages,2026-12-16,93.8,False,SEC 8-K; bond prices; headlines,Getty Images Holdings,2026-12-15,2026-12-23
-cornerstone to,cornerstone-to,Cornerstone To,,,ch11,4500000000.0,0.0,,,2026-12-21,93.3,False,headlines,Cornerstone To,2026-12-22,2026-12-23
-brightspeed hits,brightspeed-hits,Brightspeed Hits,,,ch11,12000000000.0,0.0,,,2026-12-16,90.7,False,headlines,Brightspeed Hits,2026-12-17,2026-12-23
-pyxus,pyxus,Pyxus International,PYYX,939930,rsa,1869505000.0,0.0,,,2026-12-17,90.5,False,SEC 8-K; bond prices,Pyxus International,2026-12-15,2026-12-23
-cornerstone building,cornerstone-building,Cornerstone Building Brands,,883902,confirmed,7128716000.0,0.0,,,2026-12-22,84.4,False,SEC 8-K; headlines,Cornerstone Building Brands,2026-12-21,2026-12-23
-caesarstone,caesarstone,Caesarstone,CSTE,1504379,ch11,35000000.0,0.0,,,2026-12-21,83.2,False,headlines,Caesarstone,2026-12-17,2026-12-23
-mercer,mercer,Mercer International,MERCQ,1333274,confirmed,1974055000.0,0.0,Southern District of Texas,https://cases.stretto.com/Mercer,2026-12-17,81.7,False,SEC 8-K; bond prices,Mercer International,2026-12-21,2026-12-23
-childrens place,childrens-place,Childrens Place,PLCEQ,1041859,ch11,881279000.0,166000000.0,District of New Jersey,,2026-12-09,81.3,False,SEC 8-K,Childrens Place; The Children's Place,2026-12-15,2026-12-23
-karyopharm therapeutics,karyopharm-therapeutics,Karyopharm Therapeutics,KPTIQ,1503802,ch11,441485000.0,110000000.0,Southern District of Texas,https://cases.stretto.com/KPTI,2026-12-18,81.2,False,SEC 8-K,Karyopharm Therapeutics,2026-12-15,2026-12-23
-innventure,innventure,Innventure,INVVQ,2001557,ch11,74442000.0,0.0,District of Delaware,https://restructuring.ra.kroll.com/Innventure/,2026-12-18,80.4,False,SEC 8-K; headlines,Innventure,2026-12-15,2026-12-23
-community health,community-health,Community Health Systems,CYH,1108109,lme,13045000000.0,0.0,,,2026-12-14,78.4,False,SEC 8-K; distress watcher,Community Health Systems; CHS/Community Health Systems; CHS Community Health,2026-12-15,2026-12-23
-jeld wen,jeld-wen,JELD-WEN Holding,JELD,1674335,lme,2109993000.0,0.0,,,2026-12-15,77.3,False,bond prices; distress watcher,JELD-WEN Holding,2026-12-15,2026-12-23
-vivid seats,vivid-seats,Vivid Seats,SEAT,1856031,rsa,689106000.0,0.0,,,2026-12-11,75.5,False,LME tracker; SEC 8-K; distress watcher,Vivid Seats,2026-12-15,2026-12-23
-energy fuels,energy-fuels,Energy Fuels,UUUU,1385849,lme,757807000.0,0.0,,,2026-12-16,73.7,False,LME tracker; bond prices; distress watcher,Energy Fuels,2026-12-17,2026-12-23
-sangamo therapeutics,sangamo-therapeutics,Sangamo Therapeutics,SGMOQ,1001233,ch11,78920000.0,25000000.0,District of Delaware,,2026-11-30,68.3,False,SEC 8-K,Sangamo Therapeutics,2026-12-15,2026-12-23
-dream finders,dream-finders,Dream Finders Homes,DFH,1825088,lme,2518291000.0,0.0,,,2026-11-23,67.0,False,bond prices; distress watcher,Dream Finders Homes,2026-12-15,2026-12-23
-innovate,innovate,INNOVATE,VATE,1006837,stressed,1216300000.0,0.0,,,2026-12-18,63.6,False,SEC 8-K; bond prices; distress watcher,INNOVATE,2026-12-15,2026-12-23
-bx liquidation,bx-liquidation,BX Liquidation,BTAIQ,1720893,confirmed,144259000.0,0.0,District of Delaware,https://cases.stretto.com/BioXcel,2026-12-18,60.3,False,SEC 8-K,BX Liquidation,2026-12-21,2026-12-23
-americas carmart,americas-carmart,Americas Carmart,CRMTQ,799850,confirmed,829259000.0,0.0,Southern District of Texas,https://omniagentsolutions.com/ACM,2026-12-03,57.8,False,SEC 8-K,Americas Carmart,2026-12-15,2026-12-23
-kem one,kem-one,Kem One,,,lme,0.0,0.0,,,2026-12-22,49.8,False,LME tracker,Kem One,2026-12-23,2026-12-23
-vestel,vestel,Vestel,,,lme,0.0,0.0,,,2026-12-19,46.7,False,LME tracker,Vestel,2026-12-21,2026-12-23
-bbcms mortgage,bbcms-mortgage,BBCMS Mortgage Trust 2026-5C44,,2168148,confirmed,0.0,0.0,,,2026-12-15,46.1,False,SEC 8-K,BBCMS Mortgage Trust 2026-5C44,2026-12-21,2026-12-23
-luxfer,luxfer,Luxfer Holdings,,1096056,confirmed,161400000.0,0.0,,,2026-11-19,46.0,False,SEC 8-K,Luxfer Holdings,2026-12-15,2026-12-23
-china vanke,china-vanke,China Vanke,,,lme,0.0,0.0,,,2026-12-18,45.7,False,LME tracker,China Vanke,2026-12-17,2026-12-23
-moldovas largest,moldovas-largest,Moldova’s largest agribusiness group Trans-Oil,,,lme,0.0,0.0,,,2026-12-16,43.9,False,LME tracker,Moldova’s largest agribusiness group Trans-Oil,2026-12-17,2026-12-23
-wesco aircraft,wesco-aircraft,Wesco Aircraft (Incora),,,lme,0.0,0.0,,,2026-12-14,42.3,False,LME tracker,Wesco Aircraft (Incora),2026-12-17,2026-12-23
-lipella pharmaceuticals,lipella-pharmaceuticals,Lipella Pharmaceuticals,,1347242,confirmed,862215.0,0.0,Western District of Pennsylvania,,2026-12-15,40.1,False,SEC 8-K,Lipella Pharmaceuticals,2026-12-21,2026-12-23
-xerox,xerox,Xerox,XRX,1770450,stressed,0.0,0.0,,,,23.0,False,bond prices; distressed bonds,Xerox,2026-12-15,2026-12-23
-fmc,fmc,Fmc,FMC,37785,stressed,0.0,0.0,,,,23.0,False,bond prices; distressed bonds,Fmc,2026-12-21,2026-12-23
-discovery communications,discovery-communications,Discovery Communications Llc,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Discovery Communications Llc,2026-12-15,2026-12-23
-braskem neth,braskem-neth,Braskem Neth Fin B V,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Braskem Neth Fin B V,2026-12-15,2026-12-23
-whirlpool,whirlpool,Whirlpool,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Whirlpool,2026-12-15,2026-12-23
-iheartcommunications,iheartcommunications,Iheartcommunications,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Iheartcommunications,2026-12-15,2026-12-23
-viacom new,viacom-new,Viacom Inc New,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Viacom Inc New,2026-12-15,2026-12-23
-time warner,time-warner,Time Warner Inc New,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Time Warner Inc New,2026-12-15,2026-12-23
-warnermedia,warnermedia,Warnermedia Hldgs,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Warnermedia Hldgs,2026-12-15,2026-12-23
-vmed o2,vmed-o2,Vmed O2 Uk Fing I Plc,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Vmed O2 Uk Fing I Plc,2026-12-15,2026-12-23
-owens brockway,owens-brockway,Owens-Brockway Glass Container,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Owens-Brockway Glass Container,2026-12-15,2026-12-23
-cable one,cable-one,Cable One,CABO,1632127,stressed,4794432000.0,0.0,,,2026-12-07,64.6,False,bond prices; distress watcher,Cable One,2026-12-15,2026-12-18
+optimum,optimum,Optimum,,,ch11,25290000000.0,0.0,,,2026-12-22,124.8,True,headlines,Optimum,2026-12-17,2026-12-24
+brightspeed,brightspeed,Brightspeed,,,ch11,12000000000.0,2500000000.0,,,2026-12-22,115.5,True,headlines,Brightspeed,2026-12-15,2026-12-24
+optimum communications,optimum-communications,Optimum Communications,OPTU,1702780,confirmed,31495101000.0,0.0,Southern District of Texas,https://dm.epiq11.com/CSCHoldings,2026-12-20,112.6,True,SEC 8-K; bond prices; distress watcher; distressed bonds; headlines,Optimum Communications; Altice USA; CSC Holdings; CSC HLDGS; Cablevision,2026-12-18,2026-12-24
+cornerstone to,cornerstone-to,Cornerstone To,,,ch11,4500000000.0,0.0,,,2026-12-23,95.4,False,headlines,Cornerstone To,2026-12-22,2026-12-24
+major broadband,major-broadband,Major Broadband Provider,,,ch11,50000000000.0,0.0,,,2026-12-15,94.3,False,headlines,Major Broadband Provider,2026-12-15,2026-12-24
+livewire,livewire,LiveWire Group,LVWR,1898795,ch11,109357000.0,9000000.0,Northern District of Texas,https://www.veritaglobal.net/livewire,2026-12-22,94.1,False,SEC 8-K; distress watcher; headlines,LiveWire Group; LiveWire,2026-12-15,2026-12-24
+getty images,getty-images,Getty Images Holdings,GETYQ,1898496,ch11,1938131000.0,533000000.0,District of Delaware,https://restructuring.ra.kroll.com/GettyImages,2026-12-16,93.0,False,SEC 8-K; bond prices; headlines,Getty Images Holdings,2026-12-15,2026-12-24
+brightspeed hits,brightspeed-hits,Brightspeed Hits,,,ch11,12000000000.0,0.0,,,2026-12-16,89.9,False,headlines,Brightspeed Hits,2026-12-17,2026-12-24
+pyxus,pyxus,Pyxus International,PYYX,939930,rsa,1869505000.0,0.0,,,2026-12-17,89.6,False,SEC 8-K; bond prices,Pyxus International,2026-12-15,2026-12-24
+cornerstone building,cornerstone-building,Cornerstone Building Brands,,883902,confirmed,7128716000.0,0.0,,,2026-12-23,86.4,False,SEC 8-K; headlines,Cornerstone Building Brands,2026-12-21,2026-12-24
+caesarstone,caesarstone,Caesarstone,CSTE,1504379,ch11,35000000.0,0.0,,,2026-12-21,82.1,False,headlines,Caesarstone,2026-12-17,2026-12-24
+mercer,mercer,Mercer International,MERCQ,1333274,confirmed,1974055000.0,0.0,Southern District of Texas,https://cases.stretto.com/Mercer,2026-12-17,80.9,False,SEC 8-K; bond prices,Mercer International,2026-12-21,2026-12-24
+childrens place,childrens-place,Childrens Place,PLCEQ,1041859,ch11,881279000.0,166000000.0,District of New Jersey,,2026-12-09,80.7,False,SEC 8-K,Childrens Place; The Children's Place,2026-12-15,2026-12-24
+karyopharm therapeutics,karyopharm-therapeutics,Karyopharm Therapeutics,KPTIQ,1503802,ch11,441485000.0,110000000.0,Southern District of Texas,https://cases.stretto.com/KPTI,2026-12-18,80.2,False,SEC 8-K,Karyopharm Therapeutics,2026-12-15,2026-12-24
+innventure,innventure,Innventure,INVVQ,2001557,ch11,74442000.0,0.0,District of Delaware,https://restructuring.ra.kroll.com/Innventure/,2026-12-18,79.5,False,SEC 8-K; headlines,Innventure,2026-12-15,2026-12-24
+community health,community-health,Community Health Systems,CYH,1108109,lme,13045000000.0,0.0,,,2026-12-14,77.7,False,SEC 8-K; distress watcher,Community Health Systems; CHS/Community Health Systems; CHS Community Health,2026-12-15,2026-12-24
+jeld wen,jeld-wen,JELD-WEN Holding,JELD,1674335,lme,2109993000.0,0.0,,,2026-12-15,76.5,False,bond prices; distress watcher,JELD-WEN Holding,2026-12-15,2026-12-24
+vivid seats,vivid-seats,Vivid Seats,SEAT,1856031,rsa,689106000.0,0.0,,,2026-12-11,74.8,False,LME tracker; SEC 8-K; distress watcher,Vivid Seats,2026-12-15,2026-12-24
+energy fuels,energy-fuels,Energy Fuels,UUUU,1385849,lme,757807000.0,0.0,,,2026-12-16,72.9,False,LME tracker; bond prices; distress watcher,Energy Fuels,2026-12-17,2026-12-24
+sangamo therapeutics,sangamo-therapeutics,Sangamo Therapeutics,SGMOQ,1001233,ch11,78920000.0,25000000.0,District of Delaware,,2026-11-30,67.9,False,SEC 8-K,Sangamo Therapeutics,2026-12-15,2026-12-24
+dream finders,dream-finders,Dream Finders Homes,DFH,1825088,lme,2518291000.0,0.0,,,2026-11-23,66.7,False,bond prices; distress watcher,Dream Finders Homes,2026-12-15,2026-12-24
+innovate,innovate,INNOVATE,VATE,1006837,stressed,1216300000.0,0.0,,,2026-12-18,62.6,False,SEC 8-K; bond prices; distress watcher,INNOVATE,2026-12-15,2026-12-24
+cable one,cable-one,Cable One,CABO,1632127,stressed,4794432000.0,0.0,,,2026-12-07,60.9,False,bond prices; distress watcher,Cable One,2026-12-15,2026-12-24
+bx liquidation,bx-liquidation,BX Liquidation,BTAIQ,1720893,confirmed,144259000.0,0.0,District of Delaware,https://cases.stretto.com/BioXcel,2026-12-18,59.4,False,SEC 8-K,BX Liquidation,2026-12-21,2026-12-24
+americas carmart,americas-carmart,Americas Carmart,CRMTQ,799850,confirmed,829259000.0,0.0,Southern District of Texas,https://omniagentsolutions.com/ACM,2026-12-03,57.4,False,SEC 8-K,Americas Carmart,2026-12-15,2026-12-24
+kem one,kem-one,Kem One,,,lme,0.0,0.0,,,2026-12-22,48.7,False,LME tracker,Kem One,2026-12-23,2026-12-24
+luxfer,luxfer,Luxfer Holdings,,1096056,confirmed,161400000.0,0.0,,,2026-11-19,45.8,False,SEC 8-K,Luxfer Holdings,2026-12-15,2026-12-24
+vestel,vestel,Vestel,,,lme,0.0,0.0,,,2026-12-19,45.7,False,LME tracker,Vestel,2026-12-21,2026-12-24
+bbcms mortgage,bbcms-mortgage,BBCMS Mortgage Trust 2026-5C44,,2168148,confirmed,0.0,0.0,,,2026-12-15,45.3,False,SEC 8-K,BBCMS Mortgage Trust 2026-5C44,2026-12-21,2026-12-24
+china vanke,china-vanke,China Vanke,,,lme,0.0,0.0,,,2026-12-18,44.8,False,LME tracker,China Vanke,2026-12-17,2026-12-24
+moldovas largest,moldovas-largest,Moldova’s largest agribusiness group Trans-Oil,,,lme,0.0,0.0,,,2026-12-16,43.1,False,LME tracker,Moldova’s largest agribusiness group Trans-Oil,2026-12-17,2026-12-24
+wesco aircraft,wesco-aircraft,Wesco Aircraft (Incora),,,lme,0.0,0.0,,,2026-12-14,41.5,False,LME tracker,Wesco Aircraft (Incora),2026-12-17,2026-12-24
+lipella pharmaceuticals,lipella-pharmaceuticals,Lipella Pharmaceuticals,,1347242,confirmed,862215.0,0.0,Western District of Pennsylvania,,2026-12-15,39.3,False,SEC 8-K,Lipella Pharmaceuticals,2026-12-21,2026-12-24
+xerox,xerox,Xerox,XRX,1770450,stressed,0.0,0.0,,,,23.0,False,bond prices; distressed bonds,Xerox,2026-12-15,2026-12-24
+fmc,fmc,Fmc,FMC,37785,stressed,0.0,0.0,,,,23.0,False,bond prices; distressed bonds,Fmc,2026-12-21,2026-12-24
+discovery communications,discovery-communications,Discovery Communications Llc,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Discovery Communications Llc,2026-12-15,2026-12-24
+braskem neth,braskem-neth,Braskem Neth Fin B V,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Braskem Neth Fin B V,2026-12-15,2026-12-24
+whirlpool,whirlpool,Whirlpool,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Whirlpool,2026-12-15,2026-12-24
+iheartcommunications,iheartcommunications,Iheartcommunications,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Iheartcommunications,2026-12-15,2026-12-24
+viacom new,viacom-new,Viacom Inc New,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Viacom Inc New,2026-12-15,2026-12-24
+time warner,time-warner,Time Warner Inc New,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Time Warner Inc New,2026-12-15,2026-12-24
+warnermedia,warnermedia,Warnermedia Hldgs,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Warnermedia Hldgs,2026-12-15,2026-12-24
+vmed o2,vmed-o2,Vmed O2 Uk Fing I Plc,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Vmed O2 Uk Fing I Plc,2026-12-15,2026-12-24
+owens brockway,owens-brockway,Owens-Brockway Glass Container,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Owens-Brockway Glass Container,2026-12-15,2026-12-24
 mediaco,mediaco,Mediaco Holding,MDIA,1784254,stressed,249088000.0,0.0,,,2026-12-04,43.8,False,distress watcher,Mediaco Holding,2026-12-15,2026-12-18
 raizen fuels,raizen-fuels,Raizen Fuels Fin S A,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Raizen Fuels Fin S A,2026-12-15,2026-12-18
 arbor rlty,arbor-rlty,Arbor Rlty Sr,,,stressed,0.0,0.0,,,,18.0,False,bond prices; distressed bonds,Arbor Rlty Sr,2026-12-15,2026-12-18

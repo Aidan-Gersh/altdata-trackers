@@ -1,4 +1,4 @@
-# LiveWire Group: restructuring case file (2026-12-23)
+# LiveWire Group: restructuring case file (2026-12-24)
 
 Stage: **In Chapter 11** · Size: **$109m** · Ticker: **LVWR** · Court: Northern District of Texas · [Case website (free docket + first-day declaration)](https://www.veritaglobal.net/livewire)
 
@@ -72,12 +72,12 @@ _Period ends: income items 2026-09-30, balance sheet 2026-09-30._
 
 ## Stock
 
-Last **$0.15** (2026-12-21), 52-week range $0.15 to $4.64, 1-month change -76%, market cap ~$32m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$0.08** (2026-12-22), 52-week range $0.08 to $4.64, 1-month change -92%, market cap ~$17m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from CourtListener (free PACER archive), court RSS, SEC 8-Ks, headlines on 2026-12-23. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from CourtListener (free PACER archive), court RSS, SEC 8-Ks, headlines on 2026-12-24. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
@@ -152,6 +152,7 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 
 | Date | What happened | Source |
 |---|---|---|
+| 2026-12-23 | [Stock delisted from the exchange (Form 25)](https://www.sec.gov/Archives/edgar/data/1898795/000087666126001032/xslF25X02/primary_doc.xml) | SEC |
 | 2026-12-22 | [News: Bankrupt LiveWire, owned by Harley-Davidson, to layoff 56 workers](https://news.google.com/rss/articles/CBMizgFBVV95cUxOVXd4SVBra1ZrSHJlWV9vYWJKS01BOEplY3hvbXBDWnY3QlgyS1phNHYyT201Uld4VUVQalFuZEExRE1LalhyNFZJUnJ0ZWxBb1R0UnVQZTJFR0dpaElVSEx5Q1c5bUlPSTNvbTZidkNUbDdhZ29kQWpldy1BcmtVOVFmRmNqcHFxUmk3TEhhMU02MHRXRktSTGRueEk1OE5UZGdOTndjWjhTUlNWeFJrSGtDVFA2cVlWLTJwQWFoNXVzSzZoRHcteTZwXzlYZw?oc=5) | Milwaukee Journal Sentinel |
 | 2026-12-21 | [News: Harley-Davidson-controlled LiveWire Group to lay off 56 amid bankruptcy](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY3dTVnB0R09mNnJtd09zUlRScDBWZnJIMlBoR1A5LUZrWXgza01WMG5hMXd2QWlneGdheGszQWZ0QXJyN2pDMFh5VWZLZUJDdmlJaGRfXzVmRFJxaXB0ZEpGdUNXYW5DLXRaSmYtMV92OWNMemQyWTJ5X1MxbDZmUmJ3Zk9NM1lWNjVuWENFOE10ZmIzRTBUOS1xZlBrTmYxa25WcHZjRU4xUQ?oc=5) | The Business Journals |
 | 2026-12-17 | [News: LiveWire Chapter 11: Harley Bids on Its Electric Spinoff](https://news.google.com/rss/articles/CBMihwFBVV95cUxOVWR1MlRaRnZIMmp0dmtDZkRTd0R5TlJVMVJwMjIwSDVLZXY5eF9aLWc5aXZtS0lKTzlTYjhWc1ppWXZySVlxQnVXREtPVGhTeDVYdEZRV2U3UVlXVmUtRXJ6SUFrNWFub091eHZINS1UQ3M2WmozdTB6U1Z6T3Y1M01mRE9nRlk?oc=5) | Backfire News |

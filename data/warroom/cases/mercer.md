@@ -1,4 +1,4 @@
-# Mercer International: restructuring case file (2026-12-23)
+# Mercer International: restructuring case file (2026-12-24)
 
 Stage: **Plan confirmed** · Size: **$2.0bn** · Ticker: **MERCQ** · Court: Southern District of Texas · [Case website (free docket + first-day declaration)](https://cases.stretto.com/Mercer)
 
@@ -82,7 +82,7 @@ _Period ends: income items 2018-09-30, balance sheet 2026-09-30._
 
 ## Stock
 
-Last **$0.20** (2026-12-21), 52-week range $0.12 to $2.79, 1-month change +11%, market cap ~$13m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$0.20** (2026-12-23), 52-week range $0.12 to $2.79, 1-month change +0%, market cap ~$13m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 ## Bonds (FINRA TRACE, latest weekly prices)
 
@@ -96,7 +96,7 @@ Price = cents on the dollar. Rule of thumb: 90+ = expected to be paid; 70-90 = s
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from SEC 8-Ks, headlines on 2026-12-23. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from SEC 8-Ks, headlines on 2026-12-24. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 

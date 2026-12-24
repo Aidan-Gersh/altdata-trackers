@@ -1,4 +1,4 @@
-# Docket reader: who is fighting whom (2026-12-23)
+# Docket reader: who is fighting whom (2026-12-24)
 
 The court fights in each live war room case: objections, creditor groups, DIP terms and plan votes, read from free court records (CourtListener), SEC 8-Ks, your newsletters and headlines. Full detail sits in each case file and in Pitch HQ.
 
@@ -14,17 +14,17 @@ The court fights in each live war room case: objections, creditor groups, DIP te
 - **Pushing back (from 9fin):** "Brightspeed lenders face structural priming as ABS looms"
 - 0 objection(s) / lawsuit(s) on file · [docket brief](brightspeed.md) · [case file](../warroom/cases/brightspeed.md)
 
-## Major Broadband Provider (In Chapter 11)
-
-- **Company side:** the debtors.
-- **Pushing back:** no formal objections found in the free records yet. In a pre-pack with a big RSA that is normal; the fight, if any, is with the classes left out of the deal.
-- 0 objection(s) / lawsuit(s) on file · [docket brief](major-broadband.md) · [case file](../warroom/cases/major-broadband.md)
-
 ## Cornerstone To (In Chapter 11)
 
 - **Company side:** the debtors.
 - **Pushing back:** no formal objections found in the free records yet. In a pre-pack with a big RSA that is normal; the fight, if any, is with the classes left out of the deal.
 - 0 objection(s) / lawsuit(s) on file · [docket brief](cornerstone-to.md) · [case file](../warroom/cases/cornerstone-to.md)
+
+## Major Broadband Provider (In Chapter 11)
+
+- **Company side:** the debtors.
+- **Pushing back:** no formal objections found in the free records yet. In a pre-pack with a big RSA that is normal; the fight, if any, is with the classes left out of the deal.
+- 0 objection(s) / lawsuit(s) on file · [docket brief](major-broadband.md) · [case file](../warroom/cases/major-broadband.md)
 
 ## Pyxus International (RSA signed (deal agreed before court))
 
