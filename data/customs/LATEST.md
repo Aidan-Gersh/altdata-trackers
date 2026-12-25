@@ -7,10 +7,12 @@ Official monthly US import data (US Census): liters, price paid, freight + insur
 Latest month with data: Oct 2026 (Census lags ~5-6 weeks). Codes: 2009897095, 2009897097. Quantity unit: L.
 
 - Volume, last 3 months vs same 3 a year ago: n/a
-- Product cost per L (value paid to sellers): n/a ($1.225 vs $nan)
-- Freight + insurance per L: n/a ($0.182 vs $nan)
-- Duty (tariff) per L: $0.007 vs $nan
-- Freight as % of product value: 15% vs nan% a year ago
+- Product cost per L (value paid to sellers): n/a ($1.225 vs n/a)
+- Freight + insurance per L: n/a ($0.182 vs n/a)
+- Duty (tariff) per L: $0.007 vs n/a
+- Freight as % of product value: 15% (no year-ago figure)
+- **Closest year-over-year read.** Coconut water got its own customs codes on Feb 1, 2026; before that it shared one code with other juices. Adding the old code and its replacements together (coconut water is 86% of that basket's volume now), last 3 months vs a year ago:
+  - Basket volume +14%; cost per L -3%; freight + insurance per L +23%. Other juices are in there too, so treat it as a direction, not a coconut water number.
 
 | Month | L (m) | YoY | $ per L | Freight per L | Duty per L |
 |---|---:|---:|---:|---:|---:|
@@ -28,14 +30,14 @@ Latest month with data: Oct 2026 (Census lags ~5-6 weeks). Codes: 2009897095, 20
 
 | Country | share | share then | volume YoY | $ per L | freight per L |
 |---|---:|---:|---:|---:|---:|
-| Thailand | 45% | 0% | new | 1.436 | 0.234 |
-| Vietnam | 27% | 0% | new | 1.103 | 0.141 |
-| Philippines | 14% | 0% | new | 0.930 | 0.147 |
-| Brazil | 9% | 0% | new | 1.073 | 0.126 |
-| Indonesia | 2% | 0% | new | 1.282 | 0.128 |
-| Malaysia | 2% | 0% | new | 1.015 | 0.157 |
-| Sri Lanka | 1% | 0% | new | 0.901 | 0.168 |
-| Other | 0% | 0% | new | 1.376 | 0.145 |
+| Thailand | 45% | n/a | n/a | 1.436 | 0.234 |
+| Vietnam | 27% | n/a | n/a | 1.103 | 0.141 |
+| Philippines | 14% | n/a | n/a | 0.930 | 0.147 |
+| Brazil | 9% | n/a | n/a | 1.073 | 0.126 |
+| Indonesia | 2% | n/a | n/a | 1.282 | 0.128 |
+| Malaysia | 2% | n/a | n/a | 1.015 | 0.157 |
+| Sri Lanka | 1% | n/a | n/a | 0.901 | 0.168 |
+| Other | 0% | n/a | n/a | 1.376 | 0.145 |
 
 ## Your hand-downloaded ImportYeti files
 
@@ -44,6 +46,6 @@ None yet. Download exports by hand (bots are against ImportYeti's rules) and upl
 ## Run status
 
 1 steps worked, 0 failed.
-- US Census (coconut_water): 206 rows, codes 2009897095, 2009897097
+- US Census (coconut_water): 4324 rows, codes 2009897091, 2009897095, 2009897097, 2009897099
 
 Sources: US Census international trade API (imports/hs); your own ImportYeti downloads.
