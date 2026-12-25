@@ -276,8 +276,8 @@ def report(cfg, week, today, log, quotes, yt_note):
     wk = f"{week:%b %d}-{week + pd.Timedelta(days=6):%b %d, %Y}"
     L = [f"# Social product buzz: {today}\n",
          f"How much each brand was talked about on Reddit in the week of {wk}, next to its rivals in the SAME "
-         "subreddits (share of voice), plus the tone of those mentions and, if the YouTube part is ever on, new video "
-         "buzz. Share of voice is the number to watch: it is fair across brands, and it moves before sales do "
+         "subreddits (share of voice), plus the tone of those mentions. "
+         "Share of voice is the number to watch: it is fair across brands, and it moves before sales do "
          "for consumer products people talk about."]
 
     L.append("\n## Movers this week\n")
