@@ -15,6 +15,7 @@ on:
       - "buzz_watch.py"
       - "buzz.yaml"
       - "altdata/reddit.py"
+      - "examples/test_buzz.py"
       - ".github/workflows/buzz.yml"
 
 permissions:

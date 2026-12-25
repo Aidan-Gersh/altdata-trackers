@@ -87,7 +87,8 @@ try:
     check("TONE TURNED: **Vita Coco** (COCO) net tone +0 vs +100" in md, "Vita Coco tone turn flagged (from all-love to half complaints)")
     check("Why it matters" in md or "why it matters" in md.lower(), "why box inserted")
     box = why.explain("buzz", md, why.load_rules(ROOT / "why.yaml"))
-    check("volume side of the debate" in box and "lost 17 points" in box, "why box adds the COCO thesis note")
+    # thesis notes live only in the private repo's why.yaml, so here just check the public explanation
+    check("lost 17 points" in box, "why box explains the COCO share move")
     check("YOUTUBE_API_KEY" in md, "report explains the optional YouTube key")
 
     # third week: the time budget runs out before comment counts -> posts-only basis, no crash, no fake drop
