@@ -1,0 +1,67 @@
+# =============================================================================
+# import_lines.yaml: settings for the FDA import shipments tracker (import_lines.py).
+# Read IMPORT_LINES.md for what it does.
+# =============================================================================
+# Plain English: every food, drug, medical device and cosmetic that enters the US has to be
+# declared to the FDA, line by line, with the FOREIGN MAKER's legal name, its country, the
+# product (an FDA product code like "MONOCLONAL ANTIBODIES" or "INSULIN INFUSION PUMP"), the
+# port, the date, and the customs broker who filed it. The FDA publishes every line, free, in
+# one big monthly file (500-800 MB). This is the free, legal version of "bill of lading" data
+# for anything the FDA regulates: who ships what into the US, and whether it's rising or falling.
+#
+# What the counts are: ENTRY LINES (one product line on one customs entry), not dollars or
+# kilos. A rising line count = more shipments or more products; it is a volume PROXY.
+#
+# For each of your names:
+#   makers:   words in the foreign maker's legal name (UPPERCASE, regex OK). Their lines are
+#             counted month by month, and every product code they ship is listed, so a NEW
+#             product (a new client molecule for a CDMO) or a vanished one stands out.
+#   products: regex on the FDA product description. Every maker shipping that product is
+#             counted, so you see the whole category and who is gaining or losing share.
+#   peers:    other makers to count side by side (control group).
+# =============================================================================
+
+watch:
+  207940.KS:
+    label: Samsung Biologics (CDMO)
+    makers: ["SAMSUNG BIOLOGICS"]
+    peers: ["SAMSUNG BIOEPIS", "CELLTRION", "LOTTE BIOLOGICS", "WUXI BIOLOGICS", "FUJIFILM DIOSYNTH", "LONZA", "BOEHRINGER INGELHEIM"]
+    # Every mAb / biologic made in Korea, to see the national category and Samsung's share of it
+    products: ["MONOCLONAL ANTIBOD", "-[A-Z]{4}$"]
+    product_countries: [KR]
+
+  PODD:
+    label: Insulet (Omnipod)
+    makers: ["INSULET"]
+    peers: ["TANDEM DIABETES", "MEDTRONIC", "MINIMED", "DEXCOM", "EMBECTA", "BETA BIONICS", "ABBOTT DIABETES", "ROCHE DIABETES", "YPSOMED", "SEQUEL MED"]
+    products: ["INSULIN INFUSION PUMP", "INSULIN PUMP", "PUMP, INFUSION, INSULIN"]
+
+  COCO:
+    label: Vita Coco (coconut water)
+    makers: ["CB COCONUTS"]        # Copra's Thai factory (Vita Coco's private-label rival)
+    peers: []
+    # Coconut water/drinks of every maker and country: Vita Coco's packers are in here
+    products: ["COCONUT.*(JUICE|WATER|DRINK|NECTAR)"]
+
+# Market-wide screen: makers whose shipments jumped or collapsed vs their prior 3 months.
+movers:
+  min_lines_per_week: 25      # ignore small makers (noise)
+  top_n: 12
+
+# How many past monthly files to load the first time (each is a 500-800 MB download that
+# takes ~15 minutes on GitHub's computers; 13 = a full year plus the same month last year).
+backfill_months: 13
+# How many NEW monthly files a normal weekly run may fetch (FDA posts one a month).
+weekly_new_months: 2
+
+# Fresher mirror data: Eurostat (EU customs) monthly imports, keyless, ~2.5 months behind.
+# reporter EU27_2020 = all EU countries; partner = ISO2 origin country; product = HS/CN code.
+eurostat:
+  - label: EU imports of biologics (HS 3002) from Korea
+    ticker: 207940.KS
+    partner: KR
+    product: "3002"
+  - label: EU imports of finished antibodies/biosimilars in doses (CN 30021500) from Korea
+    ticker: 207940.KS
+    partner: KR
+    product: "30021500"
