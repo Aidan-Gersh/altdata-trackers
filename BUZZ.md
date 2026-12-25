@@ -57,5 +57,5 @@ first alias). Avoid aliases that mean other things ("on running", never "on").
   "most-discussed posts" links to see the why.
 - The archive can lag a few days. If a subreddit shows "no posts returned" in Run status, it
   usually catches up by the next week.
-- Free GitHub minutes: one run takes roughly 20-40 minutes (it's polite to the archive, ~1 request
-  every 2 seconds). It stops itself at 40 minutes.
+- Free GitHub minutes: the first run can take an hour or two (it rebuilds 16 weeks of history), later runs less (it's polite to the archive, ~1 request
+  every 2 seconds). It stops itself before 3 hours. The public repo's minutes are free.
