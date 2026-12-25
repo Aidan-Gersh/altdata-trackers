@@ -2,9 +2,9 @@ key,slug,name,ticker,cik,stage,size_usd,dip_usd,court,case_site,last_event,score
 optimum,optimum,Optimum,,,ch11,25290000000.0,0.0,,,2026-12-22,123.7,True,headlines,Optimum,2026-12-17,2026-12-25
 brightspeed,brightspeed,Brightspeed,,,ch11,12000000000.0,2500000000.0,,,2026-12-22,114.5,True,headlines,Brightspeed,2026-12-15,2026-12-25
 optimum communications,optimum-communications,Optimum Communications,OPTU,1702780,confirmed,31495101000.0,0.0,Southern District of Texas,https://dm.epiq11.com/CSCHoldings,2026-12-20,111.7,True,SEC 8-K; bond prices; distress watcher; distressed bonds; headlines,Optimum Communications; Altice USA; CSC Holdings; CSC HLDGS; Cablevision,2026-12-18,2026-12-25
-cornerstone to,cornerstone-to,Cornerstone To,,,ch11,4500000000.0,0.0,,,2026-12-23,94.3,False,headlines,Cornerstone To,2026-12-22,2026-12-25
+cornerstone to,cornerstone-to,Cornerstone To,,,ch11,4500000000.0,0.0,,,2026-12-23,95.3,False,headlines,Cornerstone To,2026-12-22,2026-12-25
+livewire,livewire,LiveWire Group,LVWR,1898795,ch11,109357000.0,9000000.0,Northern District of Texas,https://www.veritaglobal.net/livewire,2026-12-24,95.2,False,SEC 8-K; distress watcher; headlines,LiveWire Group; LiveWire,2026-12-15,2026-12-25
 major broadband,major-broadband,Major Broadband Provider,,,ch11,50000000000.0,0.0,,,2026-12-15,93.5,False,headlines,Major Broadband Provider,2026-12-15,2026-12-25
-livewire,livewire,LiveWire Group,LVWR,1898795,ch11,109357000.0,9000000.0,Northern District of Texas,https://www.veritaglobal.net/livewire,2026-12-22,93.1,False,SEC 8-K; distress watcher; headlines,LiveWire Group; LiveWire,2026-12-15,2026-12-25
 getty images,getty-images,Getty Images Holdings,GETYQ,1898496,ch11,1938131000.0,533000000.0,District of Delaware,https://restructuring.ra.kroll.com/GettyImages,2026-12-16,92.2,False,SEC 8-K; bond prices; headlines,Getty Images Holdings,2026-12-15,2026-12-25
 brightspeed hits,brightspeed-hits,Brightspeed Hits,,,ch11,12000000000.0,0.0,,,2026-12-16,89.1,False,headlines,Brightspeed Hits,2026-12-17,2026-12-25
 pyxus,pyxus,Pyxus International,PYYX,939930,rsa,1869505000.0,0.0,,,2026-12-17,88.8,False,SEC 8-K; bond prices,Pyxus International,2026-12-15,2026-12-25
@@ -18,6 +18,7 @@ community health,community-health,Community Health Systems,CYH,1108109,lme,13045
 jeld wen,jeld-wen,JELD-WEN Holding,JELD,1674335,lme,2109993000.0,0.0,,,2026-12-15,75.8,False,bond prices; distress watcher,JELD-WEN Holding,2026-12-15,2026-12-25
 vivid seats,vivid-seats,Vivid Seats,SEAT,1856031,rsa,689106000.0,0.0,,,2026-12-11,74.2,False,LME tracker; SEC 8-K; distress watcher,Vivid Seats,2026-12-15,2026-12-25
 energy fuels,energy-fuels,Energy Fuels,UUUU,1385849,lme,757807000.0,0.0,,,2026-12-16,72.1,False,LME tracker; bond prices; distress watcher,Energy Fuels,2026-12-17,2026-12-25
+1819 news,1819-news,1819 News,,,ch11,7000000.0,0.0,,,2026-12-25,69.0,False,headlines,1819 News,2026-12-25,2026-12-25
 sangamo therapeutics,sangamo-therapeutics,Sangamo Therapeutics,SGMOQ,1001233,ch11,78920000.0,25000000.0,District of Delaware,,2026-11-30,67.6,False,SEC 8-K,Sangamo Therapeutics,2026-12-15,2026-12-25
 dream finders,dream-finders,Dream Finders Homes,DFH,1825088,lme,2518291000.0,0.0,,,2026-11-23,66.5,False,bond prices; distress watcher,Dream Finders Homes,2026-12-15,2026-12-25
 innovate,innovate,INNOVATE,VATE,1006837,stressed,1216300000.0,0.0,,,2026-12-18,61.8,False,SEC 8-K; bond prices; distress watcher,INNOVATE,2026-12-15,2026-12-25
@@ -25,12 +26,12 @@ cable one,cable-one,Cable One,CABO,1632127,stressed,4794432000.0,0.0,,,2026-12-0
 bx liquidation,bx-liquidation,BX Liquidation,BTAIQ,1720893,confirmed,144259000.0,0.0,District of Delaware,https://cases.stretto.com/BioXcel,2026-12-18,58.5,False,SEC 8-K,BX Liquidation,2026-12-21,2026-12-25
 americas carmart,americas-carmart,Americas Carmart,CRMTQ,799850,confirmed,829259000.0,0.0,Southern District of Texas,https://omniagentsolutions.com/ACM,2026-12-03,57.0,False,SEC 8-K,Americas Carmart,2026-12-15,2026-12-25
 kem one,kem-one,Kem One,,,lme,0.0,0.0,,,2026-12-22,47.7,False,LME tracker,Kem One,2026-12-23,2026-12-25
+wesco aircraft,wesco-aircraft,Wesco Aircraft (Incora),,,lme,0.0,0.0,,,2026-12-21,46.7,False,LME tracker,Wesco Aircraft (Incora),2026-12-17,2026-12-25
 luxfer,luxfer,Luxfer Holdings,,1096056,confirmed,161400000.0,0.0,,,2026-11-19,45.6,False,SEC 8-K,Luxfer Holdings,2026-12-15,2026-12-25
 vestel,vestel,Vestel,,,lme,0.0,0.0,,,2026-12-19,44.8,False,LME tracker,Vestel,2026-12-21,2026-12-25
 bbcms mortgage,bbcms-mortgage,BBCMS Mortgage Trust 2026-5C44,,2168148,confirmed,0.0,0.0,,,2026-12-15,44.5,False,SEC 8-K,BBCMS Mortgage Trust 2026-5C44,2026-12-21,2026-12-25
 china vanke,china-vanke,China Vanke,,,lme,0.0,0.0,,,2026-12-18,43.9,False,LME tracker,China Vanke,2026-12-17,2026-12-25
 moldovas largest,moldovas-largest,Moldova’s largest agribusiness group Trans-Oil,,,lme,0.0,0.0,,,2026-12-16,42.3,False,LME tracker,Moldova’s largest agribusiness group Trans-Oil,2026-12-17,2026-12-25
-wesco aircraft,wesco-aircraft,Wesco Aircraft (Incora),,,lme,0.0,0.0,,,2026-12-14,40.8,False,LME tracker,Wesco Aircraft (Incora),2026-12-17,2026-12-25
 lipella pharmaceuticals,lipella-pharmaceuticals,Lipella Pharmaceuticals,,1347242,confirmed,862215.0,0.0,Western District of Pennsylvania,,2026-12-15,38.5,False,SEC 8-K,Lipella Pharmaceuticals,2026-12-21,2026-12-25
 xerox,xerox,Xerox,XRX,1770450,stressed,0.0,0.0,,,,23.0,False,bond prices; distressed bonds,Xerox,2026-12-15,2026-12-25
 fmc,fmc,Fmc,FMC,37785,stressed,0.0,0.0,,,,23.0,False,bond prices; distressed bonds,Fmc,2026-12-21,2026-12-25

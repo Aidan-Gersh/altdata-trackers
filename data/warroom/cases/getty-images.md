@@ -99,6 +99,7 @@ _Read automatically from CourtListener (free PACER archive), SEC 8-Ks, headlines
 
 - **Company side:** the debtors, backed by Ad Hoc Group, Consenting Creditors.
 - **Pushing back (from Reuters):** "US judge approves Getty Images bankruptcy loan over shareholder objections"
+- **Money:** $143m DIP.
 - **Docket:** [Getty Images, Inc. (26-11646, deb)](https://www.courtlistener.com/docket/74995165/getty-images-inc/), free on CourtListener.
 
 ### Who's who
@@ -113,6 +114,7 @@ _Read automatically from CourtListener (free PACER archive), SEC 8-Ks, headlines
 
 | Term | Value | What the filing says |
 |---|---|---|
+| Size | $143m | [Up to $143M in bankruptcy financing is available as Getty Images (GETYQ) makes a conditional draw.](https://news.google.com/rss/articles/CBMitgFBVV95cUxQbnEyUW80SGIxaGduSVlUd0dhbXhMaWsxcndWQ3NiSkVfQ09KRmVQLTFTMTJQa0Uya3B6dHYwRkVvcnBKU3paZWNJc2V2TmtCbEtXYVFYY0VTRV9LU3BVSG5KazJET3F0Z1l1MW5HUjFzeGJlSHhqUUlWSVhVQXpjcV8yNTFyZk5ZMDg5NDdITnlYZzdqb3NTZEVZT0lmaDd1OXNlRS1LTlRQdFZzYnJyUWpyMUROZw?oc=5) |
 | Fees |  | ["DIP Exit Fee" has the meaning set forth in the DIP Term Sheet.](https://www.sec.gov/Archives/edgar/data/1898496/000121390026108700/ea030834301ex10-1.htm) |
 
 ### Cleansing materials (private offers made public)

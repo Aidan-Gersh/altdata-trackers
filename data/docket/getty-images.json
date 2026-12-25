@@ -14,6 +14,7 @@
  "one_look": [
   "**Company side:** the debtors, backed by Ad Hoc Group, Consenting Creditors.",
   "**Pushing back (from Reuters):** \"US judge approves Getty Images bankruptcy loan over shareholder objections\"",
+  "**Money:** $143m DIP.",
   "**Docket:** [Getty Images, Inc. (26-11646, deb)](https://www.courtlistener.com/docket/74995165/getty-images-inc/), free on CourtListener."
  ],
  "questions": [
@@ -24,7 +25,7 @@
   "rss": 0,
   "sec": 28,
   "letters": 0,
-  "news": 6
+  "news": 7
  },
  "why": {
   "valuation": "Valuation fights decide who is 'in the money': juniors and shareholders argue the company is worth more (so they get something); seniors argue it is worth less (so they take all the new equity)."
@@ -64,6 +65,12 @@
  "fights": [],
  "milestones": [],
  "dip": {
+  "Size": {
+   "value": "$143m",
+   "quote": "Up to $143M in bankruptcy financing is available as Getty Images (GETYQ) makes a conditional draw.",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbnEyUW80SGIxaGduSVlUd0dhbXhMaWsxcndWQ3NiSkVfQ09KRmVQLTFTMTJQa0Uya3B6dHYwRkVvcnBKU3paZWNJc2V2TmtCbEtXYVFYY0VTRV9LU3BVSG5KazJET3F0Z1l1MW5HUjFzeGJlSHhqUUlWSVhVQXpjcV8yNTFyZk5ZMDg5NDdITnlYZzdqb3NTZEVZT0lmaDd1OXNlRS1LTlRQdFZzYnJyUWpyMUROZw?oc=5",
+   "source": "StockTitan"
+  },
   "Fees": {
    "value": "",
    "quote": "\"DIP Exit Fee\" has the meaning set forth in the DIP Term Sheet.",
@@ -170,12 +177,12 @@
    ]
   },
   {
-   "quote": "No Solicitation or Offer Any new securities to be issued pursuant to the restructuring transactions may not be registered under the Securities Act of 1933, as amended (the \u201cSecurities Act\u201d), or any state securities laws but may be issued pursuant to an exemption from such registration provided in the U.S. bankruptcy code and/or another exemption under the Securities Act and any state securities laws.",
-   "date": "2026-10-13",
-   "source": "SEC EX-99.1",
-   "url": "https://www.sec.gov/Archives/edgar/data/1898496/000121390026108700/ea030834301ex99-1.htm",
+   "quote": "Up to $143M in bankruptcy financing is available as Getty Images (GETYQ) makes a conditional draw.",
+   "date": "2026-10-26",
+   "source": "StockTitan",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbnEyUW80SGIxaGduSVlUd0dhbXhMaWsxcndWQ3NiSkVfQ09KRmVQLTFTMTJQa0Uya3B6dHYwRkVvcnBKU3paZWNJc2V2TmtCbEtXYVFYY0VTRV9LU3BVSG5KazJET3F0Z1l1MW5HUjFzeGJlSHhqUUlWSVhVQXpjcV8yNTFyZk5ZMDg5NDdITnlYZzdqb3NTZEVZT0lmaDd1OXNlRS1LTlRQdFZzYnJyUWpyMUROZw?oc=5",
    "tags": [
-    "vote",
+    "dip",
     "distress"
    ]
   }

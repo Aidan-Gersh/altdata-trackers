@@ -25,4 +25,4 @@ Who is buying bankruptcy claims, read from the free court notices every buyer mu
 _A busy case that is not in the war room yet is a candidate: pin it in warroom.yaml._
 
 ---
-_Health: docket-reader notices 0 · court RSS notices 1 · CourtListener sweep 1 · CourtListener per-case 0 · CourtListener calls 11 · CourtListener working · notice PDFs read 0 · new notices 2 · notices kept 33 · buyer named 0/33._
+_Health: docket-reader notices 0 · court RSS notices 1 · CourtListener sweep 1 · CourtListener per-case 0 · CourtListener calls 11 · CourtListener working · notice PDFs read 0 · new notices 0 · notices kept 33 · buyer named 0/33._
