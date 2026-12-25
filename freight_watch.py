@@ -220,20 +220,15 @@ def pull_carriers(cfg):
 
 
 def pull_fred(cfg):
+    from altdata import fred
     out = {}
-    start = (today() - pd.DateOffset(years=4)).date().isoformat()
+    start = (today() - pd.DateOffset(years=4)).date()
     for item in cfg.get("fred", []):
         try:
-            r = common.get("https://fred.stlouisfed.org/graph/fredgraph.csv",
-                           params={"id": item["code"], "cosd": start}, timeout=60)
-            df = pd.read_csv(io.StringIO(r.text))
-            ser = pd.to_numeric(df[df.columns[1]], errors="coerce")
-            ser.index = pd.to_datetime(df[df.columns[0]])
-            out[item["code"]] = ser.dropna()
-            log(f"FRED {item['code']}", True)
+            out[item["code"]], where = fred.get(item["code"], start)
+            log(f"FRED {item['code']}", True, "" if where == "FRED" else f"FRED refused; used {where}")
         except Exception as e:
             log(f"FRED {item['code']}", False, e)
-        time.sleep(0.5)
     return out
 
 

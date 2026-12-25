@@ -68,16 +68,10 @@ def _get(url, params=None, timeout=40):
 
 
 def fetch_fred(code, start):
-    """One FRED series as a pandas Series (date -> number). Uses FRED's free CSV link, no key."""
-    r = _get("https://fred.stlouisfed.org/graph/fredgraph.csv", params={"id": code, "cosd": start.isoformat()})
-    df = pd.read_csv(io.StringIO(r.text))
-    date_col = df.columns[0]
-    s = pd.to_numeric(df[df.columns[1]], errors="coerce")
-    s.index = pd.to_datetime(df[date_col])
-    s = s.dropna()
-    if s.empty:
-        raise ValueError("no data")
-    return s
+    """One FRED series -> (pandas Series, source name). If FRED refuses, altdata/fred.py asks the
+    agency that publishes the number (Treasury, NY Fed, BLS...) instead."""
+    from altdata import fred
+    return fred.get(code, start)
 
 
 def fetch_yf(codes, period="6y"):
@@ -601,7 +595,17 @@ def build_report(d, sectors, fed, bk, cal, checks, failures):
              "whether the company is headed for a debt swap or Chapter 11.")
     L.append("- **Interviews:** read the 30-second rundown out loud before any superday or coffee chat.")
     L.append("- History of every number: data/macro/history.csv. Change what's tracked: macro.yaml.")
+    backups = [r for r in d.values() if r.get("source") not in (None, "FRED")]
+    if backups:
+        L.append("")
+        L.append("_FRED was refusing requests, so these came straight from the agency that publishes them: "
+                 + ", ".join(f"{r['label']} ({r['source']})" for r in backups) + "._")
     if failures:
+        last = last_known(os.path.join(OUT, "history.csv"))
+        old = [f"{lab}: {last[lab]}" for lab in failures if lab in last]
+        if old:
+            L.append("")
+            L.append("_Last known values for the missing numbers (NOT this week's): " + "; ".join(old) + "._")
         L.append("")
         L.append(f"_Could not reach this week: {', '.join(failures)}. The rest of the report is complete; see data/macro/run_log.csv._")
     return "\n".join(L) + "\n"
@@ -610,6 +614,25 @@ def build_report(d, sectors, fed, bk, cal, checks, failures):
 # ---------------------------------------------------------------------------
 # 7. Saving history
 # ---------------------------------------------------------------------------
+def last_known(hist_path):
+    """label -> 'value (as of date)' from the newest saved run, for numbers that didn't come back."""
+    if not os.path.exists(hist_path):
+        return {}
+    h = pd.read_csv(hist_path)
+    units = {s["id"]: s["unit"] for s in load_cfg()["series"]}
+    h = h[h["id"].isin(units)].sort_values("run_date").drop_duplicates("id", keep="last")
+    return {r["label"]: f"{fmt_value(units[r['id']], r['value'])} (as of {r['obs_date']})" for _, r in h.iterrows()}
+
+
+def needs_retry(path):
+    """Did today's latest attempt miss any FRED number, or use a backup? (No attempt today = yes.)"""
+    if not os.path.exists(path):
+        return True
+    lg = pd.read_csv(path).fillna("")
+    lg = lg[(lg["run_date"] == RUN.isoformat()) & (lg["source"] == "fred")].drop_duplicates("item", keep="last")
+    return bool(lg.empty or (lg["status"] == "FAIL").any() or lg["detail"].astype(str).str.startswith("backup").any())
+
+
 def mark_new_releases(d, hist_path):
     """A monthly number is NEW if its date differs from the one we saved on the previous run."""
     if not os.path.exists(hist_path):
@@ -667,11 +690,13 @@ def collect(cfg):
     start = RUN - dt.timedelta(days=365 * (years + 1) + 30)
     d, failures = {}, []
 
-    # FRED series, one request each.
+    # FRED series, one request each (with official backups, see altdata/fred.py).
     for item in [s for s in cfg["series"] if s["source"] == "fred"]:
         try:
-            d[item["id"]] = describe(item, fetch_fred(item["code"], start), years)
-            log("fred", item["code"], True)
+            series, where = fetch_fred(item["code"], start)
+            d[item["id"]] = describe(item, series, years)
+            d[item["id"]]["source"] = where
+            log("fred", item["code"], True, "" if where == "FRED" else f"backup: {where}")
         except Exception as e:  # noqa: BLE001
             log("fred", item["code"], False, e)
             failures.append(item["label"])
@@ -749,7 +774,11 @@ def collect(cfg):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.parse_args()
+    ap.add_argument("--retry", action="store_true", help="only run if today's earlier run missed FRED numbers")
+    args = ap.parse_args()
+    if args.retry and not needs_retry(os.path.join(OUT, "run_log.csv")):
+        print("Today's earlier run got every FRED number; nothing to redo.")
+        return
     cfg = load_cfg()
     print("Collecting macro and market numbers...")
     d, sectors, fed, spy_pe, bk, cal, failures = collect(cfg)

@@ -396,7 +396,7 @@ What's in it:
 - Tables for **rates, credit, stocks, commodities & FX, the economy** (level, weekly change, 1-month change, 5-year percentile),
   **fed funds futures** (how many hikes/cuts the market expects), a **sector ETF scoreboard**, and **weekly public-company bankruptcy 8-Ks**.
 
-Sources: FRED's free CSV links (no key needed), Yahoo Finance (yfinance), SEC full-text search, federalreserve.gov, BLS and BEA calendars.
+Sources: FRED's free CSV links (no key needed; if FRED refuses, the Treasury, NY Fed, BLS, Cboe and Freddie Mac directly, and two later retries that day), Yahoo Finance (yfinance), SEC full-text search, federalreserve.gov, BLS and BEA calendars.
 To add or remove a number, edit `macro.yaml` (instructions inside). Every number on every run is kept in `data/macro/history.csv`.
 
 ---

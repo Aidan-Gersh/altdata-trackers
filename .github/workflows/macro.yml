@@ -7,10 +7,14 @@ name: Weekly macro dashboard
 on:
   schedule:
     - cron: "15 13 * * 1"    # every Monday 13:15 UTC = 8:15 AM Michigan time (before the 14:00 digest)
+    # Second and third tries: they stop right away unless the first run missed numbers from FRED
+    # (FRED sometimes refuses GitHub's computers for a few hours, and each run gets a new computer).
+    - cron: "15 17 * * 1"
+    - cron: "15 22 * * 1"
   workflow_dispatch:          # "Run workflow" button on the Actions tab
   push:                       # test run when Claude changes the tracker on a claude/ branch
     branches: ["claude/**"]
-    paths: ["macro.py", "macro.yaml", "examples/test_macro.py", ".github/workflows/macro.yml"]
+    paths: ["macro.py", "macro.yaml", "altdata/fred.py", "examples/test_macro.py", ".github/workflows/macro.yml"]
 
 permissions:
   contents: write
@@ -34,12 +38,14 @@ jobs:
       - run: pip install -r requirements.txt
 
       - name: Offline self-test
-        run: python examples/test_macro.py > /dev/null
+        run: |
+          python examples/test_fred.py
+          python examples/test_macro.py > /dev/null
 
       - name: Pull this week's macro and market numbers
         env:
           ALTDATA_CONTACT: ${{ secrets.ALTDATA_CONTACT }}
-        run: python macro.py
+        run: python macro.py ${{ github.event_name == 'schedule' && github.event.schedule != '15 13 * * 1' && '--retry' || '' }}
 
       - name: Show the report in the log
         if: always()
