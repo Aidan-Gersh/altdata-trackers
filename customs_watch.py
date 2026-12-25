@@ -43,6 +43,9 @@ def census(params, log, step):
     r = requests.get(API, params=params, headers={"User-Agent": common.user_agent()}, timeout=90)
     if r.status_code == 204 or not r.text.strip():
         return []
+    if key and "Invalid Key" in r.text[:400]:
+        raise RuntimeError("the Census turned down the saved CENSUS_API_KEY as invalid. Click the activation "
+                           "link in the Census email, then paste the key again if it still fails")
     if "Missing Key" in r.text[:400] or "Invalid Key" in r.text[:400]:
         raise PermissionError("the US Census needs a free key: add the CENSUS_API_KEY secret "
                               "(signup: https://api.census.gov/data/key_signup.html)")
