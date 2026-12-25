@@ -269,3 +269,48 @@ run_date,check,status,note
 2026-12-24,"bing: ""priming"" lenders debt",PASS,8 headlines
 2026-12-24,"google: ""excluded lenders""",PASS,0 headlines
 2026-12-24,"bing: ""excluded lenders""",PASS,0 headlines
+2026-12-25,SEC: lme_words,PASS,0 documents (8 raw hits)
+2026-12-25,SEC: lme_named,PASS,3 documents (7 raw hits)
+2026-12-25,SEC: super_priority,PASS,1 documents (4 raw hits)
+2026-12-25,SEC: first_out,PASS,0 documents (1 raw hits)
+2026-12-25,SEC: exchange_consent,PASS,3 documents (12 raw hits)
+2026-12-25,SEC: non_pro_rata,PASS,3 documents (31 raw hits)
+2026-12-25,SEC: amend_extend,PASS,13 documents (65 raw hits)
+2026-12-25,SEC: tsa_exchange,PASS,4 documents (28 raw hits)
+2026-12-25,SEC documents opened,PASS,20
+2026-12-25,"google: ""uptier""",PASS,2 headlines
+2026-12-25,"bing: ""uptier""",PASS,0 headlines
+2026-12-25,"google: ""up-tier"" debt",PASS,0 headlines
+2026-12-25,"bing: ""up-tier"" debt",PASS,3 headlines
+2026-12-25,"google: ""drop-down"" lenders",PASS,2 headlines
+2026-12-25,"bing: ""drop-down"" lenders",PASS,11 headlines
+2026-12-25,"google: ""dropdown"" lenders",PASS,3 headlines
+2026-12-25,"bing: ""dropdown"" lenders",PASS,9 headlines
+2026-12-25,"google: ""double-dip"" lenders OR financing OR notes",PASS,1 headlines
+2026-12-25,"bing: ""double-dip"" lenders OR financing OR notes",PASS,12 headlines
+2026-12-25,"google: ""liability management"" lenders",PASS,12 headlines
+2026-12-25,"bing: ""liability management"" lenders",PASS,12 headlines
+2026-12-25,"google: ""liability management exercise""",PASS,1 headlines
+2026-12-25,"bing: ""liability management exercise""",PASS,1 headlines
+2026-12-25,"google: ""liability management transaction""",PASS,0 headlines
+2026-12-25,"bing: ""liability management transaction""",PASS,0 headlines
+2026-12-25,"google: ""distressed exchange""",PASS,3 headlines
+2026-12-25,"bing: ""distressed exchange""",PASS,7 headlines
+2026-12-25,"google: ""distressed debt exchange""",PASS,6 headlines
+2026-12-25,"bing: ""distressed debt exchange""",PASS,7 headlines
+2026-12-25,"google: ""selective default""",PASS,8 headlines
+2026-12-25,"bing: ""selective default""",PASS,11 headlines
+2026-12-25,"google: ""restricted default"" Fitch",PASS,10 headlines
+2026-12-25,"bing: ""restricted default"" Fitch",PASS,12 headlines
+2026-12-25,"google: ""limited default"" Moody's",PASS,0 headlines
+2026-12-25,"bing: ""limited default"" Moody's",PASS,1 headlines
+2026-12-25,"google: ""cooperation agreement"" lenders",PASS,8 headlines
+2026-12-25,"bing: ""cooperation agreement"" lenders",PASS,12 headlines
+2026-12-25,"google: ""pari plus""",PASS,0 headlines
+2026-12-25,"bing: ""pari plus""",PASS,10 headlines
+2026-12-25,"google: ""non-pro rata"" lenders",PASS,0 headlines
+2026-12-25,"bing: ""non-pro rata"" lenders",PASS,1 headlines
+2026-12-25,"google: ""priming"" lenders debt",PASS,2 headlines
+2026-12-25,"bing: ""priming"" lenders debt",PASS,1 headlines
+2026-12-25,"google: ""excluded lenders""",PASS,0 headlines
+2026-12-25,"bing: ""excluded lenders""",PASS,0 headlines

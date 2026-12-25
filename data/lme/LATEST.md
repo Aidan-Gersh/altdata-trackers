@@ -1,16 +1,20 @@
-# LME tracker: 2026-12-24
+# LME tracker: 2026-12-25
 
 Liability management exercises (uptiers, drop-downs, double-dips, distressed exchanges) found in SEC filings and the news in the last 7 days. These out-of-court deals are now a bigger share of corporate defaults than bankruptcies, and they are what restructuring interviewers ask about most. The primer with every type, the landmark cases and model interview answers is in `LME.md`.
 
 ## This week's LMEs
 
+### Wesco Aircraft (Incora): Uptier (priming exchange)
+
+- confidence **medium** · war room case file: [here](../warroom/cases/wesco-aircraft.md)
+- 2026-12-21 news (ElevenFlo): [Wesco Aircraft (Incora) noteholder recoveries stay open to reallocation after district court upholds 2022 uptier](https://news.google.com/rss/articles/CBMiggFBVV95cUxNMGFSR20weVJudUdmUTFpY0VDTXBiQW9NdVJZbi1hRnF6RUI4OWlXanJia2VRM3FNcXh3d3p1b2lRbV9oa0FjcVZkQm00VkxfdW9wcWw4NVIzRHhJQ2ctWFJnVk1NVFJ2TGlySWo5djRkT0xBSWN3X1dDMEFqYm5wOF9B?oc=5)
+- **What it is:** A majority lender group swaps its loans for NEW debt that ranks ahead of everyone else, usually with new money on top. Lenders left out of the deal drop down the line: same claim on paper, worse place in the recovery waterfall.
+- **Interview angle:** Who was in the majority group, and who got primed? What vote did the credit agreement need to subordinate liens (simple majority vs. every affected lender)? Compare to Serta (company lost) and Mitel (company won).
+
 ### China Vanke: Rating agency calls it a default
 
 - confidence **medium** · war room case file: [here](../warroom/cases/china-vanke.md)
 - 2026-12-18 rating agency (www.marketscreener.com): [Fitch Downgrades China Vanke to Restricted Default After Missed Bond Payment](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeXVBWjZlS01iOVRGOWotMjk2WUhrYTFpUzBGZ2ZQUVZuZ3lqcm42akF0aDhqek1ySXJaY0NzcXB2ZHM4bXJiRHpsZEFTTzFBcENiRF9vckZkZ3puWllvSzB5MDNuVnVxU0JVekI0QlRRQUgxUXl5Q0wxUU5wNUxGWWRGbmpQV2JIamJ1dXhqVHJkZ2NkWGZwQlZoQlBpQXFzaDlGZV9HYndtckt2U0QwclM3amE3QkJ2Wnh3aEtBdlJzdGhiM3BZSg?oc=5)
-- 2026-12-17 rating agency (AAstocks): [Fitch Downgrades CHINA VANKE to 'RD'Financial News](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWlQtNE5qbEVRWDFhQ1h2Uzl1TnljTGxEZ0VQa2ttY0ZaSTBFQ05NZHNuUDRJeFNQZVRJNTd5SUV6NG1UYkZYX0M5ZnhvcEdIOUhvc1NjeXItZVd5WXVNZUQ2b3hGbldvVEtlTVVSVUp1S0h1OEpFcTdHaTJGT2VLbVNlZUR0dw?oc=5)
-- 2026-12-17 rating agency: [Fitch cuts China Vanke to restricted default after missed bond payment](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23ee43d7f946358a22a58b2346d6b6&url=https%3a%2f%2ftradersunion.com%2fnews%2fcompanies%2fshow%2f4746610-fitch-china-vanke-restricted-default%2f&c=15846369891397264352&mkt=en-us)
-- 2026-12-17 rating agency: [Fitch downgrades China Vanke to 'RD' and expects more debt restructuring or missed payments in the coming weeks](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b253e9375184bca89b8999704d958b8&url=https%3a%2f%2fwww.marketscreener.com%2fnews%2ffitch-downgrades-china-vanke-to-rd-and-expects-more-debt-restructuring-or-missed-payments-in-the-c-ce7850dcd18cf127&c=4937695146443681652&mkt=en-us)
 - **What it is:** S&P ('SD', selective default), Fitch ('RD', restricted default) and Moody's ('/LD', limited default) treat a distressed exchange or LME as a default, then re-rate the company (often to CCC) days later.
 - **Interview angle:** Rating agencies count most recent defaults as LMEs, not bankruptcies. Ask: did the re-rating after the 'SD' come back higher than before? If not, the market expects a second LME or a Chapter 11.
 
@@ -36,9 +40,6 @@ When S&P (SD), Fitch (RD) or Moody's (/LD) say this, a distressed exchange just 
 - 2026-12-20: [Weekly Recap: China Vanke downgraded to restricted default and bondholders reject second bid](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWnZISkpNOHJidVFiWGtHTF9BampPM1g4WE01NDRrdFhXMkRnbElCODVyd3lDOEhXZndpSHVFTHg0UDh2SFFEYXBuNmpXX3Y5enlwbU5BSTdvaGV3WjNzR3JfeEw5RzV2YjRLcnV3ODM1dkM3QUd4bzlCdENnUzdBUGZqWUp0ZVo0NHpwWjRXRGtDdVdGNmdYUGRQZ1BmNjlHblFrMGU1TlNKQUkydkRJQjJsbXFEVEJZTkN6bmMwT3FSdHZKdk0tNGtrenVUdFl2UUJBY3gwQk1uMDRwUVZiMHhHQ0NGcFdq?oc=5)
 - 2026-12-18: [Fitch Downgrades China Vanke to Restricted Default After Missed Bond Payment](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeXVBWjZlS01iOVRGOWotMjk2WUhrYTFpUzBGZ2ZQUVZuZ3lqcm42akF0aDhqek1ySXJaY0NzcXB2ZHM4bXJiRHpsZEFTTzFBcENiRF9vckZkZ3puWllvSzB5MDNuVnVxU0JVekI0QlRRQUgxUXl5Q0wxUU5wNUxGWWRGbmpQV2JIamJ1dXhqVHJkZ2NkWGZwQlZoQlBpQXFzaDlGZV9HYndtckt2U0QwclM3amE3QkJ2Wnh3aEtBdlJzdGhiM3BZSg?oc=5)
 - 2026-12-18: [Fitch cuts Vestel to restricted default, then raises it to CCC](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b293571b8334d61bf29ca989ed6b20f&url=https%3a%2f%2ftradersunion.com%2fnews%2fcompanies%2fshow%2f4772690-fitch-vestel-ccc-rating-bond-exchange%2f&c=3000466321148518898&mkt=en-us)
-- 2026-12-17: [Fitch Downgrades CHINA VANKE to 'RD'Financial News](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWlQtNE5qbEVRWDFhQ1h2Uzl1TnljTGxEZ0VQa2ttY0ZaSTBFQ05NZHNuUDRJeFNQZVRJNTd5SUV6NG1UYkZYX0M5ZnhvcEdIOUhvc1NjeXItZVd5WXVNZUQ2b3hGbldvVEtlTVVSVUp1S0h1OEpFcTdHaTJGT2VLbVNlZUR0dw?oc=5)
-- 2026-12-17: [Fitch cuts China Vanke to restricted default after missed bond payment](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23ee43d7f946358a22a58b2346d6b6&url=https%3a%2f%2ftradersunion.com%2fnews%2fcompanies%2fshow%2f4746610-fitch-china-vanke-restricted-default%2f&c=15846369891397264352&mkt=en-us)
-- 2026-12-17: [Fitch downgrades China Vanke to 'RD' and expects more debt restructuring or missed payments in the coming weeks](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b253e9375184bca89b8999704d958b8&url=https%3a%2f%2fwww.marketscreener.com%2fnews%2ffitch-downgrades-china-vanke-to-rd-and-expects-more-debt-restructuring-or-missed-payments-in-the-c-ce7850dcd18cf127&c=4937695146443681652&mkt=en-us)
 
 ## Other LME headlines (no clear company name)
 
