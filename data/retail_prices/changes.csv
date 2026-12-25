@@ -2661,3 +2661,119 @@ run_date,store,ticker,variant_id,product,variant,core,event,old,new
 2026-12-24,Stanley,private,53975059431784,The Transit Flip Top Mug | 16 OZ,Lalalavender Cupid Shimmer,True,restock,,
 2026-12-24,Stanley,private,53975059464552,The Flowstate™ Mini Bottle | 7 OZ,Sweet Cherry Love Bomb,True,restock,,
 2026-12-24,Stanley,private,53975059497320,The Flowstate™ Mini Bottle | 7 OZ,Tart Berry Love Bomb,True,restock,,
+2026-12-25,Vita Coco,COCO,40501247934652,Extra Coconut,Extra Coconut / 16.9oz Carton (12pk),True,sold_out,,
+2026-12-25,Liquid I.V.,UL,https://www.liquid-iv.com/products/energy-immune-support-bundle#BN-EIB-28,Energy & Immune Support Bundle,,True,sold_out,,
+2026-12-25,Ghost,KDP,45085935272113,GHOST® UTILITY HEAVYWEIGHT HOODIE | ARMY,XXL / Army,False,sold_out,,
+2026-12-25,Ghost,KDP,46660818731185,GHOST® WHEY x TRIX™ | TRIX™ CEREAL MILK®,2lb / TRIX™ CEREAL MILK®,True,sold_out,,
+2026-12-25,Ghost,KDP,47860128022705,GHOST® HYDRATION STICK | LEMON CRUSH,1 Sample Stick / Lemon Crush,False,sold_out,,
+2026-12-25,Ghost,KDP,48097167638705,GHOST® CORE OVERSIZED HOODIE | BLACK V2,L / Black V2,False,sold_out,,
+2026-12-25,Black Rifle Coffee,BRCB,42684864757856,Company Logo PVC Patch,Black and Gray,True,sold_out,,
+2026-12-25,Black Rifle Coffee,BRCB,43012451205216,Pumpkin Spice Roast,Ground / 12oz,True,sold_out,,
+2026-12-25,Black Rifle Coffee,BRCB,43038058020960,Frag or Fortune T-Shirt,Black / 3XL,False,restock,,
+2026-12-25,Black Rifle Coffee,BRCB,43140223926368,Just Black Mug,Default Title,True,sold_out,,
+2026-12-25,Black Rifle Coffee,BRCB,67665551229024,Coffee or Die Lighter,Black,True,sold_out,,
+2026-12-25,Allbirds,BIRD,30674260033616,Men's Wool Runner - Natural Grey (Light Grey Sole),10,True,removed_item,110.0,
+2026-12-25,Allbirds,BIRD,30674264817744,Men's Wool Runner - Natural Grey (Light Grey Sole),11,True,removed_item,110.0,
+2026-12-25,Allbirds,BIRD,30750381375568,Men's Wool Runner - Natural Grey (Light Grey Sole),12,True,removed_item,110.0,
+2026-12-25,Allbirds,BIRD,31223893393488,Men's Wool Runner - Natural Grey (Light Grey Sole),13,True,removed_item,110.0,
+2026-12-25,Allbirds,BIRD,31243626741840,Men's Wool Runner - Natural Grey (Light Grey Sole),14,True,removed_item,110.0,
+2026-12-25,Allbirds,BIRD,31330825109584,Men's Wool Runner - Natural Grey (Light Grey Sole),9,True,removed_item,110.0,
+2026-12-25,Allbirds,BIRD,31338073981072,Men's Wool Runner - Natural Grey (Light Grey Sole),8,True,removed_item,110.0,
+2026-12-25,Allbirds,BIRD,33179630436432,Men's Tree Skipper - Jet Black (White Sole),8,True,new_item,,105.0
+2026-12-25,Allbirds,BIRD,33179630469200,Men's Tree Skipper - Jet Black (White Sole),9,True,new_item,,105.0
+2026-12-25,Allbirds,BIRD,33179630501968,Men's Tree Skipper - Jet Black (White Sole),10,True,new_item,,105.0
+2026-12-25,Allbirds,BIRD,33179630534736,Men's Tree Skipper - Jet Black (White Sole),11,True,new_item,,105.0
+2026-12-25,Allbirds,BIRD,33179630567504,Men's Tree Skipper - Jet Black (White Sole),12,True,new_item,,105.0
+2026-12-25,Allbirds,BIRD,33179630600272,Men's Tree Skipper - Jet Black (White Sole),13,True,new_item,,105.0
+2026-12-25,Allbirds,BIRD,33179630633040,Men's Tree Skipper - Jet Black (White Sole),14,True,new_item,,105.0
+2026-12-25,Allbirds,BIRD,40239476506704,Men's Soft Merino Long Sleeve Tee - Medium Grey,L,True,sold_out,,
+2026-12-25,Allbirds,BIRD,41222390415440,Women's Cruiser - Dark Navy (Blizzard Sole),9,True,sold_out,,
+2026-12-25,Allbirds,BIRD,41243431436368,Men's Wool Cruiser Slip On - Dark Grey (Light Grey Sole),9,True,sold_out,,
+2026-12-25,Allbirds,BIRD,41271031660624,Anytime No Show Heel Grip Sock - Blizzard,S (W5-7),True,removed_item,14.0,
+2026-12-25,Allbirds,BIRD,41271031693392,Anytime No Show Heel Grip Sock - Blizzard,M (W8-10 / M8),True,removed_item,14.0,
+2026-12-25,Allbirds,BIRD,41271031726160,Anytime No Show Heel Grip Sock - Blizzard,L (W11 / M9-12),True,removed_item,14.0,
+2026-12-25,Allbirds,BIRD,41271031758928,Anytime No Show Heel Grip Sock - Blizzard,XL (M13-14),True,removed_item,14.0,
+2026-12-25,Allbirds,BIRD,41271116726352,Men's Cruiser Terralux™ - Light Grey (Light Gum Sole),12,True,restock,,
+2026-12-25,Allbirds,BIRD,41271198908496,Men's Dasher NZ - Light Burnt Olive (Natural White Sole),10,True,sold_out,,
+2026-12-25,Allbirds,BIRD,41314107719760,Men's Wool Runner NZ - Shadow Blue (Natural White Sole),10.5,True,sold_out,,
+2026-12-25,Allbirds,BIRD,41314107818064,Men's Wool Runner NZ - Shadow Blue (Natural White Sole),12,True,sold_out,,
+2026-12-25,Allbirds,BIRD,41393818501200,Men's Cruiser Tweed - Dark Grey (Stormy Grey Sole),8,True,new_item,,55.0
+2026-12-25,Allbirds,BIRD,41393818533968,Men's Cruiser Tweed - Dark Grey (Stormy Grey Sole),8.5,True,new_item,,55.0
+2026-12-25,Allbirds,BIRD,41393818566736,Men's Cruiser Tweed - Dark Grey (Stormy Grey Sole),9,True,new_item,,55.0
+2026-12-25,Allbirds,BIRD,41393818599504,Men's Cruiser Tweed - Dark Grey (Stormy Grey Sole),9.5,True,new_item,,55.0
+2026-12-25,Allbirds,BIRD,41393818632272,Men's Cruiser Tweed - Dark Grey (Stormy Grey Sole),10,True,new_item,,55.0
+2026-12-25,Allbirds,BIRD,41393818665040,Men's Cruiser Tweed - Dark Grey (Stormy Grey Sole),10.5,True,new_item,,55.0
+2026-12-25,Allbirds,BIRD,41393818697808,Men's Cruiser Tweed - Dark Grey (Stormy Grey Sole),11,True,new_item,,55.0
+2026-12-25,Allbirds,BIRD,41393818730576,Men's Cruiser Tweed - Dark Grey (Stormy Grey Sole),11.5,True,new_item,,55.0
+2026-12-25,Allbirds,BIRD,41393818763344,Men's Cruiser Tweed - Dark Grey (Stormy Grey Sole),12,True,new_item,,55.0
+2026-12-25,Allbirds,BIRD,41393818796112,Men's Cruiser Tweed - Dark Grey (Stormy Grey Sole),12.5,True,new_item,,55.0
+2026-12-25,Allbirds,BIRD,41393818828880,Men's Cruiser Tweed - Dark Grey (Stormy Grey Sole),13,True,new_item,,55.0
+2026-12-25,Allbirds,BIRD,41393818861648,Men's Cruiser Tweed - Dark Grey (Stormy Grey Sole),13.5,True,new_item,,55.0
+2026-12-25,Allbirds,BIRD,41393818894416,Men's Cruiser Tweed - Dark Grey (Stormy Grey Sole),14,True,new_item,,55.0
+2026-12-25,Allbirds,BIRD,41397035171920,Men's Cruiser Slip On Terry - Warm White (Warm White Sole),13,True,sold_out,,
+2026-12-25,Vuori,private,https://vuoriclothing.com/products/aim-pant-concrete#V431CON36,Aim Pant - Concrete - 36,,True,restock,,
+2026-12-25,Skims,private,https://skims.com/products/airy-cashmere-v-neck-pullover-toffee#TP-LSL-12503W-TFE-M,AIRY CASHMERE V-NECK PULLOVER | TOFFEE | M,,True,restock,,
+2026-12-25,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-blue-black#TP-LSL-13004W-BLB-L,BOYFRIEND FLEECE OVERSIZED POLO  | BLUE BLACK | L,,True,sold_out,,
+2026-12-25,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-blue-black#TP-LSL-13004W-BLB-XL,BOYFRIEND FLEECE OVERSIZED POLO  | BLUE BLACK | XL,,True,sold_out,,
+2026-12-25,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-loose-pant-set-blue-quartz-merry-skims#ST-LON-12875W-BQMS-4X,BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | BLUE QUARTZ MERRY SKIMS | 4X,,True,sold_out,,
+2026-12-25,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-mini-boxer-set-blue-quartz-merry-skims#ST-SET-12932W-BQMS-4X,BOYFRIEND LONG SLEEVE AND MINI BOXER SET | BLUE QUARTZ MERRY SKIMS | 4X,,True,sold_out,,
+2026-12-25,Kylie Cosmetics,COTY,43927616520434,Hooded Bath Towel,Pink,True,sold_out,,
+2026-12-25,Kylie Cosmetics,COTY,43927617405170,Kybrow Gel,Default Title,True,sold_out,,
+2026-12-25,Kylie Cosmetics,COTY,44652995772658,Concealer Brush 02,Default Title,True,sold_out,,
+2026-12-25,Kylie Cosmetics,COTY,45124251156722,Cosmic Kylie Jenner Eau de Parfum,100ml,True,sold_out,,
+2026-12-25,Kylie Cosmetics,COTY,47980086395122,Blush Brush 04,Default Title,True,sold_out,,
+2026-12-25,Rare Beauty,private,40701186179207,Find Comfort Tinted Clutch,Default Title,True,sold_out,,
+2026-12-25,Rare Beauty,private,42925873430663,Find Comfort Mini Body Essentials - Awaken Confidence,Default Title,True,sold_out,,
+2026-12-25,Glossier,private,43002862010613,Terrazzo Hoodie,S,False,sold_out,,
+2026-12-25,Stanley,private,44559859679359,The Quencher® H2.0 Flowstate™ Tumbler | 40 OZ,Stone,True,restock,,
+2026-12-25,Stanley,private,44560027877503,The Wildfare Pro Fold & Go Utensil Set | 2-piece set,Pale Pebble,True,restock,,
+2026-12-25,Stanley,private,53972777402728,IceFlow® Bottle with Fast Flow Lid | 24 OZ,Toast,True,sold_out,,
+2026-12-25,Stanley,private,53973477818728,Classic Legendary Camp Mug | 8 OZ,Hammertone Green,True,sold_out,,
+2026-12-25,Stanley,private,53973686747496,The Quencher® H2.0 Flowstate™ Tumbler | 40 OZ,Purple Dust,True,sold_out,,
+2026-12-25,Stanley,private,53974029173096,The IceFlow® Flip Straw Jug | 40 OZ,Chalk,True,sold_out,,
+2026-12-25,Stanley,private,53974450110824,The IceFlow® Flip Straw Tumbler | 30 OZ - Stanley Create,Emerald Honeydew,True,sold_out,,
+2026-12-25,Stanley,private,53974460760424,The IceFlow® Flip Straw Tumbler | 30 OZ,Atomic Gradient,True,sold_out,,
+2026-12-25,Stanley,private,53974507651432,The Everyday Slim Can Cooler Cup | 10 OZ,Soft Orchid,True,sold_out,,
+2026-12-25,Stanley,private,53974834413928,The IceFlow® Flip Straw Tumbler | 20 OZ,Twilight,True,sold_out,,
+2026-12-25,Stanley,private,53974873473384,The Quencher® H2.0 Flowstate™ Tumbler | 40 OZ,Cherry Blossom,True,sold_out,,
+2026-12-25,Stanley,private,53974895985000,The Next x Nature Canteen | 25 OZ,Ash,True,restock,,
+2026-12-25,Stanley,private,53974927737192,Stay-Hot Stacking Cups Gift Set | 10 OZ,Salt Bows/Rouge Bows,True,markdown_end,27.0,45.0
+2026-12-25,Stanley,private,53975049666920,The Stay-Hot Camp Mug | 24 OZ - Stanley Create,Pale Tide,True,restock,,
+2026-12-25,Stanley,private,53975049765224,Classic Legendary Camp Mug | 12 OZ - Stanley Create,Pale Tide,True,restock,,
+2026-12-25,Stanley,private,53975049994600,The Everyday Tumbler | 16 OZ - Stanley Create,Pale Tide,True,restock,,
+2026-12-25,Stanley,private,53975061692776,Adventure To-Go Bottle | 1.1 QT,Honeycomb,True,new_item,,30.0
+2026-12-25,Stanley,private,53975061725544,Adventure To-Go Bottle | 1.1 QT,Mellow Melon,True,new_item,,30.0
+2026-12-25,Stanley,private,53975061758312,Adventure To-Go Bottle | 25 OZ,Honeycomb,True,new_item,,28.0
+2026-12-25,Stanley,private,53975061791080,Adventure To-Go Bottle | 25 OZ,Mellow Melon,True,new_item,,28.0
+2026-12-25,Stanley,private,53975061823848,Adventure To-Go Food Jar + Spork | 24 OZ,Mellow Melon,True,new_item,,38.0
+2026-12-25,Stanley,private,53975061922152,The All Day Julienne Midi Cooler | 20 Can | 12 QT | 11.3 L,Pale Tide,True,new_item,,140.0
+2026-12-25,Stanley,private,53975061954920,The All Day Madeleine Mini Cooler Backpack | 20 Can | 14 QT | 13.2 L,Pale Tide,True,new_item,,125.0
+2026-12-25,Stanley,private,53975061987688,The Café-To-Go Travel Mug | 20 OZ,Honeycomb,True,new_item,,39.0
+2026-12-25,Stanley,private,53975062020456,The Café-To-Go Travel Mug | 16 OZ,Mellow Melon,True,new_item,,28.0
+2026-12-25,Stanley,private,53975062053224,The Café-To-Go Travel Mug | 16 OZ,Honeycomb,True,new_item,,28.0
+2026-12-25,Stanley,private,53975062085992,The District Pulse Mug | 16 OZ,Pale Tide,True,new_item,,30.0
+2026-12-25,Stanley,private,53975062118760,The District Pulse Mug | 16 OZ,Mellow Melon,True,new_item,,30.0
+2026-12-25,Stanley,private,53975062151528,The Vitalize™ Tote | 27.6 QT,Pale Tide,False,new_item,,110.0
+2026-12-25,Stanley,private,53975062184296,The Everyday Can Cooler Cup | 10 OZ,Honeycomb,True,new_item,,15.0
+2026-12-25,Stanley,private,53975062217064,The Reserve Wine Tumbler | 11 OZ,Honeycomb,True,new_item,,25.0
+2026-12-25,Stanley,private,53975062249832,The Reserve Wine Tumbler | 11 OZ,Mellow Melon,True,new_item,,25.0
+2026-12-25,Stanley,private,53975062282600,The Reserve Wine Tumbler | 11 OZ,Pale Tide,True,new_item,,25.0
+2026-12-25,Stanley,private,53975062315368,Classic Legendary Camp Mug | 12 OZ,Honeycomb,True,new_item,,25.0
+2026-12-25,Stanley,private,53975062348136,The FlowState™ Spring Bottle | 12 OZ,Honeycomb,True,new_item,,26.0
+2026-12-25,Stanley,private,53975062380904,The FlowState™ Spring Bottle | 12 OZ,Mellow Melon,True,new_item,,26.0
+2026-12-25,Stanley,private,53975062413672,The FlowState™ Spring Bottle | 12 OZ,Pale Tide,True,new_item,,26.0
+2026-12-25,Stanley,private,53975062446440,The IceFlow® Flip Straw Tumbler | 14 OZ,Honeycomb,True,new_item,,20.0
+2026-12-25,Stanley,private,53975062479208,The IceFlow® Flip Straw Tumbler | 14 OZ,Mellow Melon,True,new_item,,20.0
+2026-12-25,Stanley,private,53975062511976,The IceFlow® Flip Straw Tumbler | 14 OZ,Pale Tide,True,new_item,,20.0
+2026-12-25,Stanley,private,53975062544744,The Quencher® ProTour Flip Straw Tumbler | 14 OZ,Honeycomb,True,new_item,,25.0
+2026-12-25,Stanley,private,53975062577512,The Quencher® ProTour Flip Straw Tumbler | 14 OZ,Mellow Melon,True,new_item,,25.0
+2026-12-25,Stanley,private,53975062610280,The Quencher® ProTour Flip Straw Tumbler | 14 OZ,Pale Tide,True,new_item,,25.0
+2026-12-25,Stanley,private,53975062643048,The Quencher® H2.O FlowState™ Tumbler | 14 OZ,Mellow Melon,True,new_item,,25.0
+2026-12-25,Stanley,private,53975062675816,Classic Legendary Food Jar + Spork | 14 OZ,Honeycomb,True,new_item,,28.0
+2026-12-25,Stanley,private,53975062708584,Classic Legendary Food Jar + Spork | 14 OZ,Mellow Melon,True,new_item,,28.0
+2026-12-25,Stanley,private,53975062741352,Classic Legendary Food Jar + Spork | 14 OZ,Pale Tide,True,new_item,,28.0
+2026-12-25,Stanley,private,53975062774120,IceFlow® Bottle with Fast Flow Lid | 16 OZ,Honeycomb,True,new_item,,30.0
+2026-12-25,Stanley,private,53975062806888,The Fresh-To-Table Leakproof Bowl | 16 OZ,Mellow Melon,True,new_item,,30.0
+2026-12-25,Stanley,private,53975062839656,The IceFlow® Bottle with Flip Straw Lid | 16 OZ,Honeycomb,True,new_item,,30.0
+2026-12-25,Stanley,private,53975062872424,The IceFlow® Bottle with Flip Straw Lid | 16 OZ,Mellow Melon,True,new_item,,30.0
+2026-12-25,Stanley,private,53975062905192,The IceFlow® Bottle with Flip Straw Lid | 16 OZ,Pale Tide,True,new_item,,30.0
