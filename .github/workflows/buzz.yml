@@ -28,7 +28,7 @@ concurrency:
 jobs:
   track:
     runs-on: ubuntu-latest
-    timeout-minutes: 55
+    timeout-minutes: 180    # the first run rebuilds 16 weeks of history; later runs are much shorter
     steps:
       - uses: actions/checkout@v4
 

@@ -30,7 +30,9 @@ import yaml
 from altdata import common, reddit
 
 OUT = "data/buzz"
-DEADLINE = time.time() + 40 * 60     # keep each run under ~45 minutes of free GitHub time
+DEADLINE = time.time() + 100 * 60    # stop asking for history counts after this (the public repo's minutes are free)
+HARD_STOP = time.time() + 150 * 60   # stop reading subreddits after this, so the report always gets written
+_POSTS = {}                          # subreddits already read this run (some are in two groups)
 
 
 # ----------------------------------------------------------------------------- small helpers
@@ -110,7 +112,15 @@ def pull_group(group, week, cfg, log, pos_re, neg_re):
     frames = []
     for sub in group["subreddits"]:
         try:
-            posts = reddit.arctic_posts(sub, start=start.strftime("%Y-%m-%d"), end=end.strftime("%Y-%m-%d"), max_posts=6000)
+            key = (sub.lower(), str(start))
+            if key not in _POSTS:
+                if time.time() > HARD_STOP:
+                    log.append({"step": f"r/{sub}", "ok": False, "note": "run took too long; not read this week"})
+                    continue
+                _POSTS[key] = reddit.arctic_posts(sub, start=start.strftime("%Y-%m-%d"), end=end.strftime("%Y-%m-%d"), max_posts=6000)
+                time.sleep(2)
+            posts = _POSTS[key]
+            print(f"[{time.strftime('%H:%M:%S')}] r/{sub}: {len(posts)} posts", flush=True)
             if posts.empty:
                 log.append({"step": f"r/{sub}", "ok": False, "note": "no posts returned (archive lagging or subreddit renamed)"})
                 continue
@@ -118,7 +128,6 @@ def pull_group(group, week, cfg, log, pos_re, neg_re):
             log.append({"step": f"r/{sub}", "ok": True, "note": f"{len(posts)} posts"})
         except Exception as e:
             log.append({"step": f"r/{sub}", "ok": False, "note": str(e)[:160]})
-        time.sleep(2)
     posts = pd.concat(frames, ignore_index=True) if frames else pd.DataFrame(columns=["title", "text", "score", "comments", "subreddit", "url"])
     counts, quotes = count_posts(posts, group, pos_re, neg_re)
     counts["sample_posts"] = len(posts)
@@ -129,6 +138,7 @@ def archive_counts(group, kind, start, log):
     """Weekly mention counts from the archive's count feature, summed over the group's subreddits."""
     rows = []
     for b in group["brands"]:
+        print(f"[{time.strftime('%H:%M:%S')}] {group['name']}: counting {kind} for {b['brand']}", flush=True)
         for sub in group["subreddits"]:
             for alias in b["aliases"][:1]:          # the brand's main name (first alias in buzz.yaml)
                 if time.time() > DEADLINE:
