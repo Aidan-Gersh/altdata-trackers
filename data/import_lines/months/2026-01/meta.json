@@ -1,0 +1,31 @@
+{
+ "month": "2026-01",
+ "weeks": 4,
+ "week_files": [
+  "WEEK - 1",
+  "WEEK - 2",
+  "WEEK - 3",
+  "WEEK - 4"
+ ],
+ "rows": 9947211,
+ "first_date": "2017/06/14",
+ "last_date": "2026/01/25",
+ "makers": 182641,
+ "dispositions": {
+  "OASIS MPro Issued": 9155826,
+  "MPro Issued": 774797,
+  "ACS/ACE Line Cancelled": 4447,
+  "Rel/IB": 4263,
+  "Rel after Detain": 2522,
+  "Released": 2503,
+  "Refuse Inform After Export": 1153,
+  "Refuse Inform Before Export": 1034,
+  "Rel w/Cmnt after Detain": 286,
+  "Released w/Comment": 270,
+  "Recon Matls Released": 100,
+  "OGA Referral Closed/No Further Actn": 9,
+  "Refer to CBP for Seizure/Destr": 1
+ },
+ "source": "https://datadashboard.fda.gov/content/sdata/Shipment-Details-2026-01.zip",
+ "fetched": "2026-12-25"
+}
