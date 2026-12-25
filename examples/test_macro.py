@@ -31,7 +31,7 @@ def fake(code, freq):
 def fake_fred(code, start):
     freq = "MS" if code in ("CPIAUCSL", "CPILFESL", "PCEPILFE", "UNRATE", "PAYEMS", "RSAFS", "UMCSENT") else \
            "QS" if code in ("DRTSCILM", "DRCCLACBS") else "W-THU" if code in ("ICSA", "MORTGAGE30US") else "B"
-    return fake(code, freq)
+    return fake(code, freq), ("US Treasury" if code == "DGS10" else "FRED")
 
 
 def fake_yf(codes, period="6y"):
@@ -69,6 +69,25 @@ for must in ["## What moved this week", "## 30-second market rundown", "## Rates
              "fed funds futures", "## Sector scoreboard", "## Bankruptcy filings", "FOMC rate decision", "| 10-year Treasury |"]:
     assert must in report, must
 assert "nan" not in report.lower().replace("financ", ""), "a nan slipped into the report"
+
+assert "10-year Treasury (US Treasury)" in report, "backup source is not named in the report"
+
+# A blocked number shows its last known value, clearly dated; the retry run only fires when needed.
+with tempfile.TemporaryDirectory() as tmp:
+    M.OUT = tmp
+    pd.DataFrame([{"run_date": "2026-12-15", "id": "hy_oas", "label": "High-yield spread (OAS)", "obs_date": "2026-12-14",
+                   "value": 3.85}]).to_csv(os.path.join(tmp, "history.csv"), index=False)
+    r2 = M.build_report({k: v for k, v in d.items() if k != "hy_oas"}, sectors, fed, bk, cal, checks, ["High-yield spread (OAS)"])
+    assert "High-yield spread (OAS): 385 bp (as of 2026-12-14)" in r2 and "NOT this week's" in r2
+    lg = os.path.join(tmp, "run_log.csv")
+    row = {"run_date": M.RUN.isoformat(), "source": "fred", "item": "DGS10", "status": "FAIL", "detail": "403"}
+    assert M.needs_retry(lg)                                                        # no run yet today
+    pd.DataFrame([row]).to_csv(lg, index=False)
+    assert M.needs_retry(lg)                                                        # failed
+    pd.DataFrame([row, {**row, "status": "PASS", "detail": "backup: US Treasury"}]).to_csv(lg, index=False)
+    assert M.needs_retry(lg)                                                        # backup used, FRED still wanted
+    pd.DataFrame([row, {**row, "status": "PASS", "detail": ""}]).to_csv(lg, index=False)
+    assert not M.needs_retry(lg)                                                    # a later run fixed it
 
 # Saving + "NEW release" detection on a second run.
 with tempfile.TemporaryDirectory() as tmp:

@@ -40,3 +40,9 @@ show Copra's monthly volume, not which retailer buys its private label. That nee
 
 Edit `customs.yaml`: add another product with its heading (`hts_prefix`) and a word from the
 official description (`hts_search`), e.g. for avocados, olive oil or another import-heavy pitch.
+
+## Named-company shipments (no key needed)
+
+For WHO is shipping (by named foreign factory) see [IMPORT_LINES.md](IMPORT_LINES.md): the FDA's
+monthly import-line files cover coconut water packers (including CB Coconuts, Copra's factory),
+Samsung Biologics and Insulet, with no key and no bot rules to break.

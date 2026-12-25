@@ -1,1 +1,127 @@
-
+run_date,company,kind,term,window,now,year_ago
+2026-12-25,Insulet,types,Malfunction,Sep-Nov 2026,22894,19006
+2026-12-25,Insulet,types,Injury,Sep-Nov 2026,3005,1603
+2026-12-25,Insulet,types,Other,Sep-Nov 2026,68,0
+2026-12-25,Insulet,types,Death,Sep-Nov 2026,22,12
+2026-12-25,Insulet,problems,Unintended Movement,Sep-Nov 2026,11929,10439
+2026-12-25,Insulet,problems,Loss of or Failure to Bond,Sep-Nov 2026,10896,9663
+2026-12-25,Insulet,problems,Material Twisted/Bent,Sep-Nov 2026,4207,3520
+2026-12-25,Insulet,problems,Fluid/Blood Leak,Sep-Nov 2026,4126,2395
+2026-12-25,Insulet,problems,Insufficient Device Problem Information,Sep-Nov 2026,3378,1897
+2026-12-25,Insulet,problems,Difficult to Insert,Sep-Nov 2026,2438,1395
+2026-12-25,Insulet,problems,Failure to Fire,Sep-Nov 2026,1696,1782
+2026-12-25,Insulet,problems,"Activation, Positioning or Separation Problem",Sep-Nov 2026,1578,892
+2026-12-25,Insulet,problems,Premature Activation,Sep-Nov 2026,789,688
+2026-12-25,Insulet,problems,Obstruction of Flow,Sep-Nov 2026,539,135
+2026-12-25,Insulet,problems,Retraction Problem,Sep-Nov 2026,514,202
+2026-12-25,Insulet,problems,Communication or Transmission Problem,Sep-Nov 2026,348,160
+2026-12-25,Insulet,problems,Difficult or Delayed Activation,Sep-Nov 2026,242,319
+2026-12-25,Insulet,problems,"Material Split, Cut or Torn",Sep-Nov 2026,179,224
+2026-12-25,Insulet,problems,Overheating of Device,Sep-Nov 2026,110,82
+2026-12-25,Insulet,problems,Battery Problem,Sep-Nov 2026,101,23
+2026-12-25,Insulet,problems,Failure to Deliver,Sep-Nov 2026,88,12
+2026-12-25,Insulet,problems,Application Program Problem: Medication Error,Sep-Nov 2026,86,5
+2026-12-25,Insulet,problems,Excess Flow or Over-Infusion,Sep-Nov 2026,82,22
+2026-12-25,Insulet,problems,Unintended System Motion,Sep-Nov 2026,70,15
+2026-12-25,Insulet,problems,"Incorrect, Inadequate or Imprecise Result or Readings",Sep-Nov 2026,66,25
+2026-12-25,Insulet,problems,Use of Device Problem,Sep-Nov 2026,64,23
+2026-12-25,Insulet,problems,Nonstandard Device,Sep-Nov 2026,42,0
+2026-12-25,Insulet,problems,Patient Device Interaction Problem,Sep-Nov 2026,31,0
+2026-12-25,Insulet,problems,Improper or Incorrect Procedure or Method,Sep-Nov 2026,24,8
+2026-12-25,Insulet,problems,Leak/Splash,Sep-Nov 2026,23,20
+2026-12-25,Insulet,problems,Thermal Decomposition of Device,Sep-Nov 2026,22,15
+2026-12-25,Insulet,problems,Component Missing,Sep-Nov 2026,20,0
+2026-12-25,Insulet,problems,Use of Incorrect Control/Treatment Settings,Sep-Nov 2026,19,6
+2026-12-25,Insulet,problems,Off-Label Use,Sep-Nov 2026,16,0
+2026-12-25,Insulet,problems,Application Program Problem,Sep-Nov 2026,15,5
+2026-12-25,Insulet,problems,Therapeutic or Diagnostic Output Failure,Sep-Nov 2026,14,3
+2026-12-25,Insulet,problems,Defective Component,Sep-Nov 2026,13,0
+2026-12-25,Insulet,problems,Smoking,Sep-Nov 2026,13,7
+2026-12-25,Insulet,problems,Wireless Communication Problem,Sep-Nov 2026,13,0
+2026-12-25,Insulet,problems,Air/Gas in Device,Sep-Nov 2026,13,0
+2026-12-25,Insulet,problems,Device Emits Odor,Sep-Nov 2026,12,0
+2026-12-25,Insulet,problems,No Audible Prompt/Feedback,Sep-Nov 2026,12,4
+2026-12-25,Insulet,problems,Product Quality Problem,Sep-Nov 2026,12,0
+2026-12-25,Insulet,problems,Fire,Sep-Nov 2026,11,6
+2026-12-25,Insulet,problems,Insufficient Flow or Under Infusion,Sep-Nov 2026,11,0
+2026-12-25,Insulet,problems,Device Alarm System,Sep-Nov 2026,11,10
+2026-12-25,Insulet,problems,Problem with Software Installation,Sep-Nov 2026,10,9
+2026-12-25,Insulet,problems,Application Program Freezes or Fails to Launch,Sep-Nov 2026,10,12
+2026-12-25,Insulet,problems,Failure to Power Up,Sep-Nov 2026,10,10
+2026-12-25,Insulet,problems,Failure to Align,Sep-Nov 2026,10,0
+2026-12-25,Insulet,problems,Power Problem,Sep-Nov 2026,9,3
+2026-12-25,Insulet,problems,"Noise, Audible",Sep-Nov 2026,8,0
+2026-12-25,Insulet,problems,Display Difficult to Read,Sep-Nov 2026,8,4
+2026-12-25,Insulet,problems,Stretched,Sep-Nov 2026,8,20
+2026-12-25,Insulet,problems,Adverse Event Without Identified Device or Use Problem,Sep-Nov 2026,7,25
+2026-12-25,Insulet,problems,Human-Device Interface Problem,Sep-Nov 2026,7,3
+2026-12-25,Insulet,problems,Premature Discharge of Battery,Sep-Nov 2026,7,42
+2026-12-25,Insulet,problems,Patient-Device Incompatibility,Sep-Nov 2026,7,0
+2026-12-25,Insulet,problems,Delayed Program or Algorithm Execution,Sep-Nov 2026,6,0
+2026-12-25,Insulet,problems,Detachment of Device or Device Component,Sep-Nov 2026,6,4
+2026-12-25,Insulet,problems,Inaccurate Delivery,Sep-Nov 2026,6,0
+2026-12-25,Insulet,problems,Sparking,Sep-Nov 2026,5,0
+2026-12-25,Insulet,problems,Device Dislodged or Dislocated,Sep-Nov 2026,5,51
+2026-12-25,Insulet,problems,Activation Failure,Sep-Nov 2026,4,0
+2026-12-25,Insulet,problems,Activation Problem,Sep-Nov 2026,0,2
+2026-12-25,Insulet,problems,Complete Blockage,Sep-Nov 2026,0,42
+2026-12-25,Insulet,problems,Application Program Version or Upgrade Problem,Sep-Nov 2026,0,3
+2026-12-25,Insulet,problems,Application Program Problem: Dose Calculation Error,Sep-Nov 2026,0,2
+2026-12-25,Insulet,problems,Crack,Sep-Nov 2026,0,3
+2026-12-25,Insulet,problems,Defective Device,Sep-Nov 2026,0,11
+2026-12-25,Insulet,problems,Complete Loss of Power,Sep-Nov 2026,0,11
+2026-12-25,Insulet,problems,Corroded,Sep-Nov 2026,0,9
+2026-12-25,Insulet,problems,Device-Device Incompatibility,Sep-Nov 2026,0,3
+2026-12-25,Insulet,problems,Intermittent Communication Failure,Sep-Nov 2026,0,4
+2026-12-25,Insulet,problems,Infusion or Flow Problem,Sep-Nov 2026,0,15
+2026-12-25,Insulet,problems,Incomplete or Inadequate Connection,Sep-Nov 2026,0,9
+2026-12-25,Insulet,problems,Partial Blockage,Sep-Nov 2026,0,22
+2026-12-25,Insulet,problems,Loss of Data,Sep-Nov 2026,0,5
+2026-12-25,Insulet,problems,Output Problem,Sep-Nov 2026,0,11
+2026-12-25,Insulet,problems,Melted,Sep-Nov 2026,0,11
+2026-12-25,Insulet,problems,No Display/Image,Sep-Nov 2026,0,3
+2026-12-25,Insulet,patient,Hyperglycemia,Sep-Nov 2026,20215,16429
+2026-12-25,Insulet,patient,"No Clinical Signs, Symptoms or Conditions",Sep-Nov 2026,4177,3493
+2026-12-25,Insulet,patient,Erythema,Sep-Nov 2026,1032,466
+2026-12-25,Insulet,patient,Hemorrhage/Blood Loss/Bleeding,Sep-Nov 2026,889,469
+2026-12-25,Insulet,patient,Elevated Ketones/ Diabetic Ketoacidosis,Sep-Nov 2026,794,505
+2026-12-25,Insulet,patient,Pain,Sep-Nov 2026,750,355
+2026-12-25,Insulet,patient,Swelling/ Edema,Sep-Nov 2026,713,286
+2026-12-25,Insulet,patient,Skin Inflammation/ Irritation,Sep-Nov 2026,622,237
+2026-12-25,Insulet,patient,Vomiting,Sep-Nov 2026,603,382
+2026-12-25,Insulet,patient,Hypoglycemia,Sep-Nov 2026,514,232
+2026-12-25,Insulet,patient,Nausea,Sep-Nov 2026,376,239
+2026-12-25,Insulet,patient,Skin Infection,Sep-Nov 2026,341,163
+2026-12-25,Insulet,patient,Scar Tissue,Sep-Nov 2026,260,27
+2026-12-25,Insulet,patient,Itching Sensation,Sep-Nov 2026,250,60
+2026-12-25,Insulet,patient,Purulent Discharge,Sep-Nov 2026,229,91
+2026-12-25,Insulet,patient,Loss of consciousness,Sep-Nov 2026,223,115
+2026-12-25,Insulet,patient,Malaise,Sep-Nov 2026,218,62
+2026-12-25,Insulet,patient,Dizziness,Sep-Nov 2026,211,117
+2026-12-25,Insulet,patient,Fatigue,Sep-Nov 2026,206,115
+2026-12-25,Insulet,patient,Cognitive Changes,Sep-Nov 2026,179,62
+2026-12-25,Insulet,patient,Headache,Sep-Nov 2026,171,97
+2026-12-25,Insulet,patient,Bruise/Contusion,Sep-Nov 2026,154,53
+2026-12-25,Insulet,patient,Polydipsia,Sep-Nov 2026,114,68
+2026-12-25,Insulet,patient,Dehydration,Sep-Nov 2026,92,84
+2026-12-25,Insulet,patient,Alteration in Body Temperature,Sep-Nov 2026,90,0
+2026-12-25,Insulet,patient,Burning Sensation,Sep-Nov 2026,87,0
+2026-12-25,Insulet,patient,Abscess,Sep-Nov 2026,78,46
+2026-12-25,Insulet,patient,Insufficient Information,Sep-Nov 2026,75,22
+2026-12-25,Insulet,patient,Discomfort,Sep-Nov 2026,71,30
+2026-12-25,Insulet,patient,Rash,Sep-Nov 2026,71,0
+2026-12-25,Insulet,patient,Hypersensitivity/Allergic reaction,Sep-Nov 2026,70,0
+2026-12-25,Insulet,patient,Dyspnea,Sep-Nov 2026,67,33
+2026-12-25,Insulet,patient,Cellulitis,Sep-Nov 2026,63,46
+2026-12-25,Insulet,patient,Convulsion/Seizure,Sep-Nov 2026,62,37
+2026-12-25,Insulet,patient,Unspecified Infection,Sep-Nov 2026,61,34
+2026-12-25,Insulet,patient,Urticaria,Sep-Nov 2026,59,30
+2026-12-25,Insulet,patient,Abdominal Cramps,Sep-Nov 2026,58,26
+2026-12-25,Insulet,patient,Urinary Frequency / Polyuria,Sep-Nov 2026,57,35
+2026-12-25,Insulet,patient,Ambulation or Postural Difficulties,Sep-Nov 2026,48,0
+2026-12-25,Insulet,patient,Chest Pain,Sep-Nov 2026,44,27
+2026-12-25,Insulet,patient,Diarrhea,Sep-Nov 2026,0,29
+2026-12-25,Insulet,patient,Dysphasia,Sep-Nov 2026,0,22
+2026-12-25,Insulet,patient,Dry Mouth,Sep-Nov 2026,0,20
+2026-12-25,Insulet,patient,Fever,Sep-Nov 2026,0,32
+2026-12-25,Insulet,patient,Syncope/Fainting,Sep-Nov 2026,0,23

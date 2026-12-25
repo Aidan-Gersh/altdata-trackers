@@ -1,0 +1,111 @@
+# FDA import shipments (import_lines.py): free "bill of lading" data for food, drugs, devices and
+# cosmetics entering the US, by named foreign maker. Free on GitHub's computers, no Claude credits,
+# feeds the Monday digest email and Pitch HQ. Guide: IMPORT_LINES.md. You never need to edit this file.
+#
+# How it runs: (1) "plan" asks the FDA which monthly files exist and which we haven't saved yet;
+# (2) "fetch" downloads each missing file on its own computer at the same time (each is 500-800 MB
+# and takes ~15 minutes) and saves only small summaries; (3) "report" writes LATEST.md.
+# Most weeks there is no new FDA file, so the run takes about a minute.
+name: FDA import shipments
+
+on:
+  schedule:
+    - cron: "5 11 * * 1"     # every Monday 11:05 UTC = 6:05 AM Michigan time (done before the 14:00 digest)
+  workflow_dispatch:
+    inputs:
+      months:
+        description: "How many missing monthly files to fetch (blank = automatic: 13 the first time, then 2)"
+        required: false
+        default: ""
+  push:                       # test run when Claude changes this tool on a claude/ branch
+    branches: ["claude/**"]
+    paths:
+      - "import_lines.py"
+      - "import_lines.yaml"
+      - ".github/workflows/import_lines.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: import-lines-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      months: ${{ steps.p.outputs.months }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - id: p
+        run: |
+          M=$(python import_lines.py --plan ${{ github.event.inputs.months }} | tail -1)
+          echo "Months to fetch: $M"
+          echo "months=$M" >> "$GITHUB_OUTPUT"
+
+  fetch:
+    needs: plan
+    if: needs.plan.outputs.months != '[]' && needs.plan.outputs.months != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 7
+      matrix:
+        month: ${{ fromJson(needs.plan.outputs.months) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Download and summarise ${{ matrix.month }}
+        run: python -u import_lines.py --month ${{ matrix.month }}
+      - name: Save this month's summary into the repo (right away, so a later failure can't lose it)
+        run: |
+          git config user.name "altdata-watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/import_lines/months/${{ matrix.month }}
+          git commit -m "FDA import shipments: month ${{ matrix.month }}" || exit 0
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase -q && git push -q && exit 0
+            sleep $((RANDOM % 20 + 10))
+          done
+          exit 1
+
+  report:
+    needs: [plan, fetch]
+    if: always() && needs.plan.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}     # the newest commit, including the months the fetch jobs just saved
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Write the report
+        run: python import_lines.py --report
+      - name: Save the new data into the repo
+        run: |
+          git config user.name "altdata-watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/import_lines
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "FDA import shipments $(date -u +%Y-%m-%d)"
+            git pull --rebase
+            git push
+          fi

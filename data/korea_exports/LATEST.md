@@ -1,4 +1,4 @@
-# Korea biologic exports (Samsung Biologics read): 2026-12-21
+# Korea biologic exports (Samsung Biologics read): 2026-12-25
 
 Monthly Korean exports of biologic drugs from customs data. Bulk (not-in-doses) shipments are the CDMO proxy for Samsung Biologics; finished doses are mostly biosimilars (Celltrion, Samsung Bioepis).
 
@@ -38,8 +38,12 @@ Gap: +83 points, bulk (CDMO) is outgrowing finished doses: points at Samsung Bio
 
 ## Run status
 
-14 steps worked, 0 failed.
+13 steps worked, 5 failed.
+- US Census 3002: Census sent a non-table reply (200): '<html style="font-size: 14px;">\n\n<head>\n    <title>Invalid Key</title>\n    <link rel="icon" type="image/x-icon" href="favicon.ico">\n    <link rel="stylesheet
+- US Census 300213: Census sent a non-table reply (200): '<html style="font-size: 14px;">\n\n<head>\n    <title>Invalid Key</title>\n    <link rel="icon" type="image/x-icon" href="favicon.ico">\n    <link rel="stylesheet
+- US Census 300214: Census sent a non-table reply (200): '<html style="font-size: 14px;">\n\n<head>\n    <title>Invalid Key</title>\n    <link rel="icon" type="image/x-icon" href="favicon.ico">\n    <link rel="stylesheet
+- US Census 300215: Census sent a non-table reply (200): '<html style="font-size: 14px;">\n\n<head>\n    <title>Invalid Key</title>\n    <link rel="icon" type="image/x-icon" href="favicon.ico">\n    <link rel="stylesheet
+- US Census 300241: Census sent a non-table reply (200): '<html style="font-size: 14px;">\n\n<head>\n    <title>Invalid Key</title>\n    <link rel="icon" type="image/x-icon" href="favicon.ico">\n    <link rel="stylesheet
 - Korea Customs (optional): skipped: add the free KOREA_CUSTOMS_API_KEY secret for numbers ~6 weeks sooner
-- US Census (optional): skipped: the US Census now needs a free key; add the CENSUS_API_KEY secret to turn on the fresher US-import read
 
 Sources: UN Comtrade (free preview API), Korea Customs Service (optional key), Yahoo Finance revenue.

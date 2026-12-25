@@ -477,6 +477,112 @@ trackers:
         why: (1) build-out or expansion of the plant; (2) routine maintenance (roofing, HVAC); (3) tenant changes on a shared campus.
         means: Spending at a known plant shows whether capacity is being added and how fast.
         check: Read the permit descriptions and declared values; big dollars + process words (clean room, suite, bioreactor) = expansion.
+  import_lines:
+    about: >-
+      Every food, drug, device and cosmetic entering the US is declared to the FDA line by line with
+      the foreign maker's legal name, so the FDA's monthly shipment file is a free bill-of-lading
+      record: it shows WHO is shipping WHAT into the US, weeks before any earnings report. Counts are
+      entry lines (a volume proxy, not dollars): trust a move that lasts 2+ monthly files and lines up
+      with another source (Korea exports, Eurostat, company guidance). Product names matter as much
+      as counts: a CDMO's lines name the client's molecule.
+    signals:
+      - title: Samsung Biologics' US-bound shipments jumped
+        ticker: 207940.KS
+        match: {section: "207940.ks", line: '(?P<who>[^\[]+?) \[\w+\]: (?P<now>[\d.]+) lines/week in \w+ \d{4} vs [\d.]+ prior 3 months \((?P<n>[+-]\d+)%\)', above: 20}
+        priority: 1
+        what: '{who}: {now} lines/week, {n}% vs the prior 3 files.'
+        why: >-
+          (1) a client's drug moving from validation batches to commercial supply (new molecule lines
+          show up below); (2) a client restocking or a launch (US launches pull bulk drug substance
+          ahead of demand); (3) timing: shipments bunch before quarter-end or holidays; (4) more lines
+          per entry (paperwork), not more product: check the product list.
+        means: >-
+          More US-bound product from Songdo means Plant 4/5 capacity is being used for US clients, which
+          is revenue 1-2 quarters out. It argues against an order drought.
+        check: 'Look at "Products shipped": is the rise one molecule (one client) or broad? Then compare the Eurostat Korea line.'
+      - title: Samsung Biologics' US-bound shipments fell
+        ticker: 207940.KS
+        match: {section: "207940.ks", line: '(?P<who>[^\[]+?) \[\w+\]: (?P<now>[\d.]+) lines/week in \w+ \d{4} vs [\d.]+ prior 3 months \((?P<n>[+-]\d+)%\)', below: -20}
+        priority: 1
+        what: '{who}: {now} lines/week, {n}% vs the prior 3 files.'
+        why: >-
+          (1) a client destocking or a product losing share/patent (biosimilar entry); (2) a client
+          moving a product to another CDMO or in-house (e.g. BIOSECURE-driven reshoring, Lilly/Novo
+          building their own capacity); (3) QC/QA disruption (strikes) delaying batch release;
+          (4) normal lumpiness: CDMO batches ship in campaigns.
+        means: Fewer US shipments 1-2 quarters before revenue is reported; for a short it is early evidence.
+        check: Which molecule disappeared? Then look for that client's 10-Q/8-K comments on supply or inventory.
+      - title: A product appeared for the first time
+        match: {line: 'NEW product: (?P<who>.+?) \((?P<n>\d+) lines in'}
+        priority: 2
+        what: 'New product in the files: {who} ({n} lines).'
+        why: >-
+          (1) a new client molecule reaching commercial supply (for a CDMO, a tech transfer finishing);
+          (2) a new product launch by the company; (3) FDA re-coded an existing product (same goods,
+          new product code): check whether an old code vanished the same month.
+        means: For a CDMO, a named new molecule tells you WHICH client is ramping, which the company never discloses.
+        check: Search the molecule name + "Samsung Biologics" (or the company) and the client's launch timeline.
+      - title: A product stopped shipping
+        match: {line: 'VANISHED product: (?P<who>.+?) \(shipped'}
+        priority: 2
+        what: '{who} stopped shipping this month.'
+        why: '(1) a manufacturing campaign ended (normal for biologics); (2) a client moved the product elsewhere; (3) the product lost demand or was discontinued; (4) FDA re-coded it.'
+        means: One missing month is usually a campaign gap; two or three in a row is a lost or moved product.
+        check: Watch the next file. If it stays gone, check the client's filings for a supply change.
+      - title: FDA held or refused the company's shipments
+        match: {line: 'FDA held or refused: (?P<n>\d+) lines of (?P<who>.+?) \('}
+        priority: 1
+        what: 'FDA held or refused {n} lines of {who}.'
+        why: '(1) a labeling or paperwork error (most common, fixed in days); (2) a failed sample or manufacturing (GMP) concern; (3) an import alert on the plant.'
+        means: Repeated refusals at a plant are an early quality red flag (warning letters, delayed supply); a one-off is usually paperwork.
+        check: Look up the plant's FEI in the FDA import refusal and import alert lists, and in data/device_complaints/ for devices.
+      - title: Insulet's Malaysia shipments moved a lot
+        ticker: PODD
+        match: {section: "podd", line: '(?P<who>INSULET[^\[]*?) \[\w+\]: (?P<now>[\d.]+) lines/week in \w+ \d{4} vs [\d.]+ prior 3 months \((?P<n>[+-](?:[2-9]\d|\d{3,}))%\)'}
+        priority: 2
+        what: '{who}: {now} lines/week, {n}% vs the prior 3 files.'
+        why: >-
+          (1) Omnipod demand (new starts, international launches pull more pods);
+          (2) capacity shifting between Acton MA and Malaysia; (3) inventory build before a product
+          change (e.g. Omnipod 6) or a price change; (4) shipping batches.
+        means: Pods are a consumable, so steady growth in imported pods tracks installed-base growth; a sharp drop with no plant news is a demand or inventory flag.
+        check: Compare with the category table (rivals' pump imports) and Insulet's next 10-Q inventory line.
+      - title: Coconut drink imports moved a lot
+        ticker: COCO
+        match: {section: "coco", line: 'Category volume: (?P<now>[\d.]+) lines/week in \w+ \d{4}, (?P<n>[+-](?:[2-9]\d|\d{3,}))% vs prior 3 months'}
+        priority: 3
+        what: 'Coconut drink import lines: {now}/week, {n}% vs the prior 3 files.'
+        why: '(1) seasonality (summer stock-up ships in spring); (2) supply (El Nino coconut shortage, packer capacity); (3) importers front-running tariffs or freight spikes; (4) demand.'
+        means: The whole US category's supply, by named packer, weeks before Vita Coco or Copra report.
+        check: Compare with data/customs/ (liters and price per liter, once the Census key is in) and the packer table here.
+      - title: A new maker entered a watched category
+        match: {line: 'NEW maker in the category: (?P<who>.+?) \[(?P<iso>\w+)\] \((?P<n>\d+) lines'}
+        priority: 4
+        what: '{who} ({iso}) shipped {n} lines, its first in the files.'
+        why: '(1) a new supplier qualifying (private label, a new CDMO site); (2) an existing maker under a new legal name or plant; (3) a one-off trial shipment.'
+        means: New entrants in a category are where share shifts start; for COCO, a new packer can mean a new private-label program.
+        check: Search the maker name; see if it ships again next month.
+      - title: A big maker's US shipments jumped
+        match: {section: "market-wide", column: change, above: 150}
+        priority: 6
+        why: '(1) a new customer or product launch; (2) restocking or tariff front-running; (3) a supplier taking share from a rival; (4) a re-registration that moved lines from another legal name.'
+        means: An idea generator. If the maker supplies a listed company (or is one), it is unpriced volume evidence.
+        check: Search the maker's name with "supplier" or "customer"; check data/supply_chain/ for listed companies that name it.
+      - title: A big maker's US shipments collapsed
+        match: {section: "market-wide", column: change, below: -60}
+        priority: 6
+        why: '(1) an FDA import alert (detention without examination); (2) a lost customer; (3) tariffs making that origin uneconomic; (4) a plant shutdown or re-registration under a new name.'
+        means: An idea generator for shorts (the listed buyer loses supply) or longs (the rival gaining).
+        check: Search the maker name on the FDA import alert list; look for who it supplies.
+      - title: EU imports of Korean biologics moved a lot
+        ticker: 207940.KS
+        match: {section: "eurostat", line: 'Last 3 months EUR (?P<m>[\d,]+)m, (?P<n>[+-](?:[2-9]\d|\d{3,}))% vs a year ago'}
+        priority: 3
+        what: 'EU imports from Korea, last 3 months: EUR {m}m, {n}% vs a year ago.'
+        why: '(1) Samsung Biologics / Celltrion / Bioepis shipping more to EU clients and partners; (2) biosimilar launches in Europe; (3) price and FX (EUR per kg is shown).'
+        means: Mirror data (EU customs) is about 10 months fresher than UN Comtrade's Korea data and confirms the Korea exports tracker.
+        check: Compare with data/korea_exports/ (bulk vs finished doses) and Samsung's own US lines above.
+
   satship:
     about: >-
       Ships and satellites measure physical activity directly, before any company reports it.
