@@ -6,10 +6,6 @@ these three per-liter costs are the "weather report" for its gross margin, about
 each month ends and well before the company reports.
 
 **Where to read it:** `data/customs/LATEST.md` (also on Pitch HQ and in the Monday email).
-**Why some year-over-year cells say n/a:** coconut water only got its own US customs codes on Feb 1,
-2026. Until Feb 2027 the report compares a "basket" instead: the old mixed juice code against the
-three codes it was split into (coconut water plus other juices). Read it as a direction.
-
 History: `data/customs/monthly.csv` (one row per month x product code x country).
 
 **How it works:** Every Monday a free GitHub Actions job (`customs_watch.py`) asks the US Census
@@ -22,7 +18,7 @@ COCONUT, for every country. It keeps the value paid to the seller, the "import c
 1. Go to https://api.census.gov/data/key_signup.html, enter your organization ("University of
    Michigan") and your email, and accept the terms. The key arrives by email in a few minutes.
    Click the activation link in that email.
-2. In GitHub: repo `altdata-trackers` > **Settings** > **Secrets and variables** > **Actions** >
+2. In GitHub: repo `altdata-watchers` > **Settings** > **Secrets and variables** > **Actions** >
    **New repository secret**. Name: `CENSUS_API_KEY`. Secret: paste the key. **Add secret**.
 3. Go to **Actions** > **US customs imports** > **Run workflow**. The report fills in.
    (The same key also turns on the US-import part of the Korea exports tracker.)

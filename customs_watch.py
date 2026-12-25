@@ -57,9 +57,8 @@ def census(params, log, step):
 
 def pull(name, p, log):
     start = (pd.Period(common.today(), "M") - 12 * int(p.get("years", 4))).strftime("%Y-%m")
-    want = [str(c) for c in p.get("extra_codes", [])]
-    basket = {str(c) for c in p.get("basket_codes", [])}
-    rows, brows = [], []
+    want = [str(c) for c in p.get("extra_codes", []) + p.get("legacy_codes", []) + p.get("legacy_successors", [])]
+    rows = []
     try:
         # One call with a wildcard: every 10-digit code under the heading, all countries.
         got = census({"get": ",".join(FIELDS), "COMM_LVL": "HS10",
@@ -74,15 +73,11 @@ def pull(name, p, log):
         desc = (d.get("I_COMMODITY_SDESC") or "").upper()
         if p["hts_search"].upper() in desc or d["I_COMMODITY"] in want:
             rows.append(d)
-        if d["I_COMMODITY"] in basket:
-            brows.append(d)
     df = pd.DataFrame(rows)
     if df.empty:
         log.append({"step": f"US Census ({name})", "ok": False,
                     "note": f"no codes under {p['hts_prefix']} mention {p['hts_search']}; set extra_codes"})
         return df
-    # The basket (old mixed code + the codes it was split into) is saved under its own product name
-    df = pd.concat([df.assign(product=name), pd.DataFrame(brows).assign(product=name + BASKET)], ignore_index=True)
     df = df.rename(columns={"time": "month", "I_COMMODITY": "hts", "I_COMMODITY_SDESC": "desc",
                             "CTY_CODE": "cty_code", "CTY_NAME": "country", "GEN_VAL_MO": "value_usd",
                             "GEN_CHA_MO": "freight_ins_usd", "GEN_QY1_MO": "qty",
@@ -91,31 +86,11 @@ def pull(name, p, log):
         df[c] = pd.to_numeric(df[c], errors="coerce").fillna(0)
     # Keep single countries only (Census also sends totals and groups like "EUROPEAN UNION")
     df = df[df["cty_code"].str.fullmatch(r"\d{4}") & (df["cty_code"].astype(str) >= "1000")]
+    df["product"] = name
     log.append({"step": f"US Census ({name})", "ok": True,
                 "note": f"{len(df)} rows, codes {', '.join(sorted(df['hts'].unique()))}"})
     return df[["product", "month", "hts", "desc", "cty_code", "country", "qty", "unit",
                "value_usd", "freight_ins_usd", "duty_usd"]]
-
-
-BASKET = "__basket"
-
-
-def basket_lines(b, last, r3, unit):
-    """Like-for-like YoY for the old mixed code vs the codes it was split into."""
-    if b is None or b.empty:
-        return []
-    m = b.groupby("month")[["qty", "value_usd", "freight_ins_usd"]].sum()
-    m.index = pd.PeriodIndex(m.index, freq="M")
-    n, o = m.loc[lambda x: (x.index >= last - 2) & (x.index <= last)], m.loc[lambda x: (x.index >= last - 14) & (x.index <= last - 12)]
-    if len(n) < 3 or len(o) < 3:
-        return []
-    n, o = n.sum(), o.sum()
-    return ["- **Closest year-over-year read.** Coconut water got its own customs codes on Feb 1, 2026; before that it "
-            "shared one code with other juices. Adding the old code and its replacements together "
-            f"(coconut water is {100 * r3.qty / n.qty:.0f}% of that basket's volume now), last 3 months vs a year ago:",
-            f"  - Basket volume {fp(pct(n.qty, o.qty))}; cost per {unit} {fp(pct(per_l(n.value_usd, n.qty), per_l(o.value_usd, o.qty)))}; "
-            f"freight + insurance per {unit} {fp(pct(per_l(n.freight_ins_usd, n.qty), per_l(o.freight_ins_usd, o.qty)))}. "
-            "Other juices are in there too, so treat it as a direction, not a coconut water number."]
 
 
 def per_l(a, b):
@@ -126,19 +101,31 @@ def pct(a, b):
     return (a / b - 1) * 100 if b and b == b and a == a else float("nan")
 
 
-def usd(x):
-    return "n/a" if x != x else f"${x:.3f}"
-
-
 def fp(x):
     return "n/a" if x != x else f"{x:+.0f}%"
 
 
-def section(name, p, df, basket=None):
+def like_for_like(p, df):
+    """Old catch-all code (to legacy_until) + its successor codes (after), coconut countries only."""
+    if not p.get("legacy_codes"):
+        return pd.DataFrame()
+    cut = pd.Period(p["legacy_until"], freq="M")
+    cty = set(c.upper() for c in p.get("legacy_countries", []))
+    d = df[df["country"].str.upper().isin(cty)].copy()
+    mon = pd.PeriodIndex(d["month"], freq="M")
+    keep = (d["hts"].isin([str(c) for c in p["legacy_codes"]]) & (mon <= cut)) | \
+           (d["hts"].isin([str(c) for c in p.get("legacy_successors", [])]) & (mon > cut))
+    return d[keep]
+
+
+def section(name, p, df):
     L = [f"\n## {p.get('label', name)} ({p.get('ticker', '')})\n"]
     if df.empty:
         L.append("No data yet (see Run status).")
         return L
+    lfl = like_for_like(p, df)
+    df = df[df["desc"].str.upper().str.contains(p["hts_search"].upper(), na=False)
+            | df["hts"].isin([str(c) for c in p.get("extra_codes", [])])]
     m = df.groupby("month")[["qty", "value_usd", "freight_ins_usd", "duty_usd"]].sum().sort_index()
     m.index = pd.PeriodIndex(m.index, freq="M")
     last = m.index.max()
@@ -147,25 +134,52 @@ def section(name, p, df, basket=None):
              f"Codes: {', '.join(sorted(df['hts'].unique()))}. Quantity unit: {unit}.\n")
     r3 = m.loc[last - 2:last].sum()
     p3 = m.loc[last - 14:last - 12].sum()
-    has_ly = p3.qty > 0
+    basis = "coconut-water codes"
+    if not p3.qty and len(lfl):
+        # No year-ago data on the new codes: compare on the like-for-like series instead
+        f = lfl.groupby("month")[["qty", "value_usd", "freight_ins_usd", "duty_usd"]].sum().sort_index()
+        f.index = pd.PeriodIndex(f.index, freq="M")
+        r3, p3 = f.loc[last - 2:last].sum(), f.loc[last - 14:last - 12].sum()
+        basis = (f"like-for-like series ({', '.join(p.get('legacy_countries', []))}): old code "
+                 f"{', '.join(p['legacy_codes'])} until {p['legacy_until']}, its successor codes after")
+    L.append(f"Year-on-year lines below use the {basis}.\n")
     vol = pct(r3.qty, p3.qty)
     cost = pct(per_l(r3.value_usd, r3.qty), per_l(p3.value_usd, p3.qty))
     frt = pct(per_l(r3.freight_ins_usd, r3.qty), per_l(p3.freight_ins_usd, p3.qty))
     L.append(f"- Volume, last 3 months vs same 3 a year ago: {fp(vol)}")
     L.append(f"- Product cost per {unit} (value paid to sellers): {fp(cost)} "
-             f"(${per_l(r3.value_usd, r3.qty):.3f} vs {usd(per_l(p3.value_usd, p3.qty))})")
+             f"(${per_l(r3.value_usd, r3.qty):.3f} vs ${per_l(p3.value_usd, p3.qty):.3f})")
     L.append(f"- Freight + insurance per {unit}: {fp(frt)} "
-             f"(${per_l(r3.freight_ins_usd, r3.qty):.3f} vs {usd(per_l(p3.freight_ins_usd, p3.qty))})")
-    L.append(f"- Duty (tariff) per {unit}: ${per_l(r3.duty_usd, r3.qty):.3f} vs {usd(per_l(p3.duty_usd, p3.qty))}")
+             f"(${per_l(r3.freight_ins_usd, r3.qty):.3f} vs ${per_l(p3.freight_ins_usd, p3.qty):.3f})")
+    L.append(f"- Duty (tariff) per {unit}: ${per_l(r3.duty_usd, r3.qty):.3f} vs ${per_l(p3.duty_usd, p3.qty):.3f}")
     L.append(f"- Freight as % of product value: {100 * per_l(r3.freight_ins_usd, r3.value_usd):.0f}% "
-             + (f"vs {100 * per_l(p3.freight_ins_usd, p3.value_usd):.0f}% a year ago" if has_ly else "(no year-ago figure)"))
-    if not has_ly:
-        L += basket_lines(basket, last, r3, unit)
+             f"vs {100 * per_l(p3.freight_ins_usd, p3.value_usd):.0f}% a year ago")
     L.append(f"\n| Month | {unit} (m) | YoY | $ per {unit} | Freight per {unit} | Duty per {unit} |\n|---|---:|---:|---:|---:|---:|")
     for mon in m.index[-12:][::-1]:
         v, ly = m.loc[mon], m.loc[mon - 12] if (mon - 12) in m.index else None
         L.append(f"| {mon.strftime('%b %Y')} | {v.qty / 1e6:,.1f} | {fp(pct(v.qty, ly.qty)) if ly is not None else 'n/a'} | "
                  f"{per_l(v.value_usd, v.qty):.3f} | {per_l(v.freight_ins_usd, v.qty):.3f} | {per_l(v.duty_usd, v.qty):.3f} |")
+    if len(lfl):
+        f = lfl.groupby("month")[["qty", "value_usd", "freight_ins_usd"]].sum().sort_index()
+        f.index = pd.PeriodIndex(f.index, freq="M")
+        L.append(f"\n**Like-for-like series, coconut countries** (old catch-all code through "
+                 f"{p['legacy_until']}, its successors after; mostly coconut water)\n")
+        L.append(f"| Month | {unit} (m) | YoY | $ per {unit} | YoY | Freight per {unit} | YoY |\n|---|---:|---:|---:|---:|---:|---:|")
+        for mon in f.index[-12:][::-1]:
+            v = f.loc[mon]
+            ly = f.loc[mon - 12] if (mon - 12) in f.index else None
+            c, fr = per_l(v.value_usd, v.qty), per_l(v.freight_ins_usd, v.qty)
+            if ly is not None:
+                yq, yc, yf = fp(pct(v.qty, ly.qty)), fp(pct(c, per_l(ly.value_usd, ly.qty))), fp(pct(fr, per_l(ly.freight_ins_usd, ly.qty)))
+            else:
+                yq = yc = yf = "n/a"
+            L.append(f"| {mon.strftime('%b %Y')} | {v.qty / 1e6:,.1f} | {yq} | {c:.3f} | {yc} | {fr:.3f} | {yf} |")
+        new = df[pd.PeriodIndex(df["month"], freq="M") == last]
+        fam = lfl[pd.PeriodIndex(lfl["month"], freq="M") == last]
+        cc = new[new["country"].str.upper().isin(set(x.upper() for x in p.get("legacy_countries", [])))]["qty"].sum()
+        if fam["qty"].sum():
+            L.append(f"\nCheck on the stand-in: in {last.strftime('%b %Y')}, coconut-water codes were "
+                     f"{100 * cc / fam['qty'].sum():.0f}% of the like-for-like series from these countries.")
     # Countries over the last 3 months
     d = df.copy()
     d["mon"] = pd.PeriodIndex(d["month"], freq="M")
@@ -173,6 +187,12 @@ def section(name, p, df, basket=None):
     d["c"] = d["country"].str.upper().where(d["country"].str.upper().isin(focus), "OTHER")
     a = d[d.mon.between(last - 2, last)].groupby("c")[["qty", "value_usd", "freight_ins_usd"]].sum()
     b = d[d.mon.between(last - 14, last - 12)].groupby("c")[["qty", "value_usd"]].sum()
+    if b.empty and len(lfl):   # no year-ago rows on the new codes: use the like-for-like series
+        e = lfl.copy()
+        e["mon"] = pd.PeriodIndex(e["month"], freq="M")
+        e["c"] = e["country"].str.upper().where(e["country"].str.upper().isin(focus), "OTHER")
+        b = e[e.mon.between(last - 14, last - 12)].groupby("c")[["qty", "value_usd"]].sum()
+        L.append("_Year-ago columns use the like-for-like series (coconut countries only)._\n")
     a["share"] = 100 * a.qty / a.qty.sum()
     b["share"] = 100 * b.qty / b.qty.sum() if b.qty.sum() else 0
     L.append(f"\n**By country, last 3 months** (share of liters; a supplier country losing share often means a crop or capacity problem there)\n")
@@ -181,7 +201,7 @@ def section(name, p, df, basket=None):
         if c in b.index:
             then, yoy = f"{b.loc[c, 'share']:.0f}%", fp(pct(v.qty, b.loc[c, "qty"]))
         else:
-            then, yoy = ("0%", "new") if has_ly else ("n/a", "n/a")
+            then, yoy = "0%", "new"
         L.append(f"| {c.title()} | {v.share:.0f}% | {then} | {yoy} | "
                  f"{per_l(v.value_usd, v.qty):.3f} | {per_l(v.freight_ins_usd, v.qty):.3f} |")
     return L
@@ -233,8 +253,7 @@ def main():
          "Official monthly US import data (US Census): liters, price paid, freight + insurance, and duty. "
          "Per-liter cost of product, freight and tariff is the category's gross-margin weather report."]
     for name, p in cfg["products"].items():
-        L += section(name, p, df[df["product"] == name] if len(df) else pd.DataFrame(),
-                     df[df["product"] == name + BASKET] if len(df) else None)
+        L += section(name, p, df[df["product"] == name] if len(df) else pd.DataFrame())
     L += manual(cfg, log)
     bad = [l for l in log if not l["ok"]]
     L.append("\n## Run status\n")

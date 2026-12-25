@@ -13,13 +13,18 @@ products:
     hts_search: COCONUT
     hts_prefix: "200989"
     extra_codes: []
-    # Coconut water only got its own codes on Feb 1, 2026. Before that it was mixed with other
-    # juices in 2009.89.7091, which the US then split into these three. Adding all of them up gives
-    # a fair year-over-year comparison (coconut water + other juices) until Feb 2027.
-    basket_codes: ["2009897091", "2009897095", "2009897097", "2009897099"]
     # Countries to call out by name in the report (the rest are summed as "Other")
     focus_countries: [Philippines, Thailand, Vietnam, Indonesia, Brazil, Sri Lanka, Malaysia]
     years: 4
+    # Coconut water only got its own codes in Feb 2026 (2009.89.70.95 organic, .97 other). Before
+    # that it sat inside 2009.89.70.91, "juice of any other single fruit", which split into .95,
+    # .97 and .99. From coconut-growing countries that old code is almost all coconut water, so the
+    # tracker joins old code (to Jan 2026) + its three successors (from Feb 2026) for those
+    # countries into one "like-for-like" series. That is what makes year-on-year numbers possible.
+    legacy_codes: ["2009897091"]
+    legacy_until: "2026-01"
+    legacy_successors: ["2009897095", "2009897097", "2009897099"]
+    legacy_countries: [Philippines, Thailand, Vietnam, Indonesia, Sri Lanka, Malaysia]
 
 # ImportYeti exports you download BY HAND (their free-account rules ban bots) go in
 # data/customs/manual/ as .csv or .xlsx. The tracker counts shipments per month in them.
