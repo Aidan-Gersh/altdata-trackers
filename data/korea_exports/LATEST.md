@@ -36,14 +36,22 @@ Gap: +83 points, bulk (CDMO) is outgrowing finished doses: points at Samsung Bio
 | 2025Q3 | $1,110M | +48% | 1,257 | n/a |
 | 2025Q4 | $1,151M | +58% | 1,286 | n/a |
 
+**Fresher read: US imports from Korea** (US Census, through **Oct 2026**). Covers only US-bound shipments, but arrives about 5 weeks after month-end instead of ~a year:
+
+| Month | All biologics | YoY | Bulk / CDMO proxy | YoY | Finished doses | YoY |
+|---|---|---|---|---|---|---|
+| Oct 2026 | $475M | +6% | $52M | -72% | $404M | +73% |
+| Sep 2026 | $1,085M | +61% | $356M | -33% | $711M | +473% |
+| Aug 2026 | $859M | +132% | $154M | -39% | $673M | +480% |
+| Jul 2026 | $528M | +88% | $149M | +19% | $339M | +135% |
+| Jun 2026 | $615M | +5% | $113M | -18% | $470M | +9% |
+| May 2026 | $626M | +35% | $197M | +46% | $407M | +36% |
+
+Last 3 months vs a year ago (US-bound): bulk -42% ($563M), finished doses +277% ($1,789M). Lumpy: one client's batch can swing a month, so read the 3-month line.
+
 ## Run status
 
-13 steps worked, 5 failed.
-- US Census 3002: Census sent a non-table reply (200): '<html style="font-size: 14px;">\n\n<head>\n    <title>Invalid Key</title>\n    <link rel="icon" type="image/x-icon" href="favicon.ico">\n    <link rel="stylesheet
-- US Census 300213: Census sent a non-table reply (200): '<html style="font-size: 14px;">\n\n<head>\n    <title>Invalid Key</title>\n    <link rel="icon" type="image/x-icon" href="favicon.ico">\n    <link rel="stylesheet
-- US Census 300214: Census sent a non-table reply (200): '<html style="font-size: 14px;">\n\n<head>\n    <title>Invalid Key</title>\n    <link rel="icon" type="image/x-icon" href="favicon.ico">\n    <link rel="stylesheet
-- US Census 300215: Census sent a non-table reply (200): '<html style="font-size: 14px;">\n\n<head>\n    <title>Invalid Key</title>\n    <link rel="icon" type="image/x-icon" href="favicon.ico">\n    <link rel="stylesheet
-- US Census 300241: Census sent a non-table reply (200): '<html style="font-size: 14px;">\n\n<head>\n    <title>Invalid Key</title>\n    <link rel="icon" type="image/x-icon" href="favicon.ico">\n    <link rel="stylesheet
+14 steps worked, 0 failed.
 - Korea Customs (optional): skipped: add the free KOREA_CUSTOMS_API_KEY secret for numbers ~6 weeks sooner
 
 Sources: UN Comtrade (free preview API), Korea Customs Service (optional key), Yahoo Finance revenue.
