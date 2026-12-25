@@ -106,6 +106,17 @@ def count_posts(posts, group, pos_re, neg_re):
     return pd.DataFrame(rows), quotes
 
 
+def source_down(today):
+    """The Reddit archive isn't answering: say so plainly, save no numbers, keep the old history."""
+    md = (f"# Social product buzz: {today}\n\n**No reading this week: the Reddit archive this tracker reads "
+          "(Arctic Shift) is not answering.** Nothing was saved, so past weeks stay correct and no brand shows a "
+          "false zero. The tracker tries again every Monday and picks up by itself if the archive returns. "
+          "Background: BUZZ.md.\n")
+    with open(p("LATEST.md"), "w") as f:
+        f.write(md)
+    print(md)
+
+
 def pull_group(group, week, cfg, log, pos_re, neg_re):
     """Last week's posts in each subreddit of the group, counted per brand."""
     start, end = week, week + pd.Timedelta(days=7)
@@ -350,6 +361,12 @@ def main():
 
     for g in cfg["groups"]:
         counts, q = pull_group(g, week, cfg, log, pos_re, neg_re)
+        if not counts["sample_posts"].iloc[0]:
+            # Nothing at all came back: that means "couldn't look", not "nobody talked". Save no zeros.
+            log.append({"step": g["name"], "ok": False, "note": "no subreddit answered; nothing saved for this group"})
+            if not rows and g is not cfg["groups"][0]:     # the first two groups (12 subreddits) all silent
+                return source_down(today)
+            continue
         quotes += q
         counts["group"], counts["week"] = g["name"], week.strftime("%Y-%m-%d")
         counts["comment_mentions"] = 0
@@ -400,6 +417,8 @@ def main():
         counts["mentions"] = counts["posts"] + counts["comment_mentions"].fillna(0)
         counts["source"] = "posts read directly" + (" + archive comment count" if g.get("comments") else "")
         rows.append(counts[["week", "group", "brand", "ticker", "posts", "comment_mentions", "mentions", "pos", "neg", "source"]])
+    if not rows:
+        return source_down(today)
 
     upsert("buzz_weekly.csv", pd.concat(rows, ignore_index=True), ["week", "group", "brand"])
     if quotes:

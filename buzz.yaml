@@ -68,7 +68,7 @@ groups:
     comments: false
     subreddits: [running, RunningShoeGeeks, AdvancedRunning, trailrunning, Sneakers]
     brands:
-      - {brand: On, ticker: ONON, aliases: ["on running", "on cloud", cloudmonster, cloudsurfer, cloudflyer, cloudboom, cloudeclipse, cloudrunner, "on clouds"]}
+      - {brand: "On", ticker: ONON, aliases: ["on running", "on cloud", cloudmonster, cloudsurfer, cloudflyer, cloudboom, cloudeclipse, cloudrunner, "on clouds"]}
       - {brand: Hoka, ticker: DECK, aliases: [hoka, hokas, "clifton", "bondi", "mach 6", "mach x"]}
       - {brand: Nike, ticker: NKE, aliases: [nike, pegasus, vaporfly, alphafly, vomero]}
       - {brand: Brooks, ticker: BRK.B, aliases: [brooks, ghost 17, glycerin, adrenaline gts]}

@@ -57,5 +57,7 @@ first alias). Avoid aliases that mean other things ("on running", never "on").
   "most-discussed posts" links to see the why.
 - The archive can lag a few days. If a subreddit shows "no posts returned" in Run status, it
   usually catches up by the next week.
-- Free GitHub minutes: the first run can take an hour or two (it rebuilds 16 weeks of history), later runs less (it's polite to the archive, ~1 request
-  every 2 seconds). It stops itself before 3 hours. The public repo's minutes are free.
+- **The source can disappear.** Arctic Shift stopped collecting on Dec 17, 2026 (its maintainer says
+  [Reddit started blocking something](https://github.com/ArthurHeitmann/arctic_shift/issues/99)) and its
+  API then went down with no return date. While it is down the report says so and saves nothing.
+- The run stops itself before 3 hours. The public repo's minutes are free.

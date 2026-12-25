@@ -101,6 +101,15 @@ try:
     r = h[(h["week"] == "2026-12-21") & (h["brand"] == "Vita Coco")].iloc[0]
     check(pd.isna(r["comment_mentions"]) and r["mentions"] == 10, "out of time: comments marked unknown, posts still counted")
     check("time budget used up" in md3, "run status says the time budget ran out")
+
+    # the archive goes down: no zeros saved, plain message, no crash
+    before = open("data/buzz/buzz_weekly.csv").read()
+    bw._POSTS.clear()
+    bw.reddit.arctic_posts = lambda *a, **k: pd.DataFrame()
+    common.today = lambda: pd.Timestamp("2027-01-04").date()
+    bw.main()
+    check(open("data/buzz/buzz_weekly.csv").read() == before, "archive down: history untouched, no false zeros")
+    check("not answering" in open("data/buzz/LATEST.md").read(), "archive down: report says so")
     print("\n" + md[:3000])
 finally:
     os.chdir(cwd)
