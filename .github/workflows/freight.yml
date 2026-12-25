@@ -6,12 +6,15 @@ name: Freight and trucking
 on:
   schedule:
     - cron: "50 12 * * 1"    # every Monday 12:50 UTC = 7:50 AM Michigan time (before the 14:00 digest)
+    # Second try: stops right away unless the first run missed numbers from FRED (see altdata/fred.py).
+    - cron: "50 17 * * 1"
   workflow_dispatch:          # "Run workflow" button on the Actions tab
   push:                       # test run when Claude changes this tool on a claude/ branch
     branches: ["claude/**"]
     paths:
       - "freight_watch.py"
       - "freight.yaml"
+      - "altdata/fred.py"
       - "examples/test_freight.py"
       - ".github/workflows/freight.yml"
 
@@ -42,7 +45,14 @@ jobs:
       - name: Run the tracker
         env:
           ALTDATA_CONTACT: ${{ secrets.ALTDATA_CONTACT }}
-        run: python freight_watch.py
+        run: |
+          if [ "${{ github.event.schedule }}" = "50 17 * * 1" ] \
+             && grep -q "^# .*: $(date -u +%Y-%m-%d)" data/freight/LATEST.md \
+             && ! grep -q "FAILED FRED" data/freight/LATEST.md; then
+            echo "Today's earlier run got every FRED number; nothing to redo."
+            exit 0
+          fi
+          python freight_watch.py
 
       - name: Save the new data into the repo
         if: always()
