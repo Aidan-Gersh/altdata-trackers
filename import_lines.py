@@ -225,6 +225,24 @@ def load_months():
     return meta, cat(watch), cat(makers)
 
 
+def norm(name):
+    """One key per company however its legal name is typed: 'CB COCONUTS CO.LTD.' = 'CB Coconuts Co Ltd'."""
+    n = re.sub(r"[^A-Z0-9 ]", " ", str(name).upper())
+    n = re.sub(r"\b(CO|COMPANY|LTD|LIMITED|INC|CORP|CORPORATION|SDN|BHD|PLC|LLC|SA|AG|GMBH|KG|THE)\b", " ", n)
+    return re.sub(r"\s+", " ", n).strip()
+
+
+def tidy(df):
+    """Merge spellings of the same maker: keys become the most common spelling."""
+    if not len(df):
+        return df
+    df = df.copy()
+    df["key"] = df["maker"].map(norm)
+    best = df.groupby(["key", "maker"])["lines"].sum().reset_index().sort_values("lines").drop_duplicates("key", keep="last")
+    df["maker"] = df["key"].map(dict(zip(best.key, best.maker)))
+    return df
+
+
 def per_week(series, meta):
     """lines -> lines per week (FDA files cover 4 or 5 weeks)."""
     return {m: v / max(1, meta[m]["weeks"]) for m, v in series.items() if m in meta}
@@ -245,7 +263,7 @@ def compare(pw, months):
 
 def name_section(t, w, wdf, meta, months):
     L = [f"\n## {w.get('label', t)} ({t})\n"]
-    x = wdf[wdf.ticker == t] if len(wdf) else pd.DataFrame()
+    x = tidy(wdf[wdf.ticker == t]) if len(wdf) else pd.DataFrame()
     if not len(x):
         return L + ["No matching import lines yet (or no months fetched yet)."]
     cur = months[-1]
@@ -255,9 +273,11 @@ def name_section(t, w, wdf, meta, months):
     own = x[x.role == "maker"]
     L.append("**Shipments by the company's own plants** (lines per week; latest file vs prior 3 files and vs a year ago):\n")
     if len(own):
-        for (fei, maker, iso), g in own.groupby(["fei", "maker", "iso"]):
+        for (maker, iso), g in own.groupby(["maker", "iso"]):
             pw = per_week(g.groupby("month")["lines"].sum(), meta)
             now, avg3, yago, _ = compare(pw, months)
+            if now < 0.5 and (avg3 or 0) < 0.5:
+                continue      # tiny one-off shipments under another legal name
             L.append(f"- {maker} [{iso}]: {now:.1f} lines/week in {mlabel(cur)} vs {avg3 or 0:.1f} prior 3 months "
                      f"({fp(pct(now, avg3))}); year ago {'n/a' if yago is None else f'{yago:.1f}'} ({fp(pct(now, yago))})")
         hist = per_week(own.groupby("month")["lines"].sum(), meta)
@@ -267,7 +287,7 @@ def name_section(t, w, wdf, meta, months):
         # new / vanished products: the CDMO "which client's drug is shipping" read
         pm = own.groupby(["product", "month"])["lines"].sum().unstack(fill_value=0)
         new = [p for p in pm.index if pm.loc[p].get(cur, 0) > 0 and pm.loc[p, [m for m in months[:-1] if m in pm.columns]].sum() == 0] if len(months) > 1 else []
-        gone = [p for p in pm.index if pm.loc[p].get(cur, 0) == 0 and pm.loc[p, [m for m in months[-4:-1] if m in pm.columns]].sum() >= 3]
+        gone = [p for p in pm.index if pm.loc[p].get(cur, 0) == 0 and pm.loc[p, [m for m in months[-4:-1] if m in pm.columns]].sum() >= 6]
         L.append("\nProducts shipped in the latest file (lines): " +
                  "; ".join(f"{p} ({int(pm.loc[p].get(cur, 0))})" for p in pm[cur].sort_values(ascending=False).index[:12]
                            if pm.loc[p].get(cur, 0) > 0) if cur in pm.columns else "\nNo own-plant lines in the latest file.")
@@ -292,6 +312,8 @@ def name_section(t, w, wdf, meta, months):
         for (maker, iso), g in peers.groupby(["maker", "iso"]):
             pw = per_week(g.groupby("month")["lines"].sum(), meta)
             now, avg3, yago, _ = compare(pw, months)
+            if now < 0.5 and (avg3 or 0) < 0.5:
+                continue
             rows.append((now, f"| {maker} | {iso} | {now:.1f} | {avg3 or 0:.1f} | {fp(pct(now, avg3))} | {fp(pct(now, yago))} |"))
         L += [r for _, r in sorted(rows, reverse=True)[:12]]
 
@@ -310,7 +332,7 @@ def name_section(t, w, wdf, meta, months):
         share_then = pv / max(1, pv.sum()) * 100
         L.append(f"| Maker | Country | share | share then | lines {mlabel(cur)} |")
         L.append("|---|---|---|---|---|")
-        for (maker, iso) in share_now.sort_values(ascending=False).index[:12]:
+        for (maker, iso) in [k for k in share_now.sort_values(ascending=False).index if by.loc[k].get(cur, 0) > 0][:12]:
             L.append(f"| {maker} | {iso} | {share_now[(maker, iso)]:.0f}% | {share_then.get((maker, iso), 0):.0f}% | "
                      f"{int(by.loc[(maker, iso)].get(cur, 0))} |")
         newm = [k for k in by.index if by.loc[k].get(cur, 0) >= 5 and (by.loc[k, [m for m in months[:-1] if m in by.columns]].sum() if len(months) > 1 else 1) == 0]
@@ -331,11 +353,13 @@ def movers(mk, meta, months, cfg):
     now = piv[cur] / w[cur]
     base = sum(piv[m] / w[m] for m in prev) / len(prev)
     df = pd.DataFrame({"now": now, "base": base})
+    skip = {str(i) for i in c.get("exclude_industries", [])}
+    df = df[[str(k[2]) not in skip for k in df.index]]
     df = df[(df.base >= c.get("min_lines_per_week", 25)) | (df.now >= c.get("min_lines_per_week", 25))]
     df["chg"] = (df.now / df.base - 1) * 100
     n = c.get("top_n", 12)
     L.append(f"Lines per week in {mlabel(cur)} vs the prior 3 files; makers with at least "
-             f"{c.get('min_lines_per_week', 25)} lines/week. Industry = FDA industry code (e.g. 57 = biologics, "
+             f"{c.get('min_lines_per_week', 25)} lines/week" + (f", leaving out industries {', '.join(map(str, c.get('exclude_industries', [])))} (cosmetics, housewares, gadgets: thousands of tiny online-seller shipments)" if c.get("exclude_industries") else "") + f". Industry = FDA industry code (e.g. 57 = biologics, "
              f"80/73/74/78 = devices, 20-24 = fruit/veg/nuts, 29 = soft drinks/water, 53 = cosmetics, 56/60-66 = drugs).\n")
     for title, part in (("Biggest jumps", df[df.chg > 0].sort_values("chg", ascending=False).head(n)),
                         ("Biggest drops", df[df.chg < 0].sort_values("chg").head(n))):
