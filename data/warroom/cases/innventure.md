@@ -1,4 +1,4 @@
-# Innventure: restructuring case file (2026-12-24)
+# Innventure: restructuring case file (2026-12-25)
 
 Stage: **In Chapter 11** · Size: **$74m** · Ticker: **INVVQ** · Court: District of Delaware · [Case website (free docket + first-day declaration)](https://restructuring.ra.kroll.com/Innventure/)
 
@@ -75,7 +75,7 @@ _Period ends: income items 2026-09-30, balance sheet 2026-09-30._
 
 ## Stock
 
-Last **$0.34** (2026-12-23), 52-week range $0.05 to $7.32, 1-month change +143%, market cap ~$36m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$0.38** (2026-12-24), 52-week range $0.05 to $7.32, 1-month change +204%, market cap ~$40m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 ## Timeline: the road to here (newest first)
 

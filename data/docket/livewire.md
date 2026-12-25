@@ -1,57 +1,31 @@
-# LiveWire Group: docket brief (2026-12-24)
+# LiveWire Group: docket brief (2026-12-25)
 
-_Read automatically from CourtListener (free PACER archive), court RSS, SEC 8-Ks, headlines on 2026-12-24. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from CourtListener (free PACER archive), court RSS, SEC 8-Ks, headlines on 2026-12-25. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
-- **Company side:** the debtors, backed by DIP lenders.
+- **Company side:** the debtors.
 - **Pushing back:** no formal objections found in the free records yet. In a pre-pack with a big RSA that is normal; the fight, if any, is with the classes left out of the deal.
-- **Money:** $9m DIP, no roll-up.
-- **Docket:** [LiveWire Group, Inc. (26-90222, txnb)](https://www.courtlistener.com/docket/75489294/livewire-group-inc/), free on CourtListener.
-
-### Who's who
-
-| Party | Side (machine guess) | Seen in |
-|---|---|---|
-| DIP lenders | with the company | court |
+- **Money:** $9m DIP.
+- **Docket:** [LiveWire EV, LLC (26-90223, txnb)](https://www.courtlistener.com/docket/75489293/livewire-ev-llc/), free on CourtListener.
 
 ### DIP terms (from the filings)
 
 | Term | Value | What the filing says |
 |---|---|---|
 | Size | $9m | [(“Harley-Davidson”) has committed to provide up to $9 million in debtor-in-possession financing (the “DIP Financing”) and agreed to serve as the “stalking hors…](https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/lvwrexhibit99112-09x2026.htm) |
-| New money |  | [A superpriority senior secured “new money” multi- draw term loan facility in an aggregate principal amount of $9.0 million (the “DIP Commitment Amount”), with…](https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.16.0.pdf) |
-| Roll-up | none | [A superpriority senior secured “new money” multi- draw term loan facility in an aggregate principal amount of $9.0 million (the “DIP Commitment Amount”), with…](https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.16.0.pdf) |
-| Pricing |  | [DIP Term Sheet, “Conditions Precedent to Each Draw.” Interest Rate Bankruptcy Rule 4001(c)(1)(B) 10% per annum, payable (i) in kind and to be credit bid under…](https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.16.0.pdf) |
-| Fees |  | [DIP Term Sheet, “Carve Out.” Fees and Expenses Bankruptcy Rule 4001(c)(1)(B) Upfront Fee: 3% of the $9.0 million DIP Commitment Amount (i.e., $270,000), payabl…](https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.16.0.pdf) |
-| Lenders |  | [The Milestones were required by the DIP Lender and track the period funded by the Approved Budget, and I believe they are reasonable and achievable given the D…](https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.20.0.pdf) |
-| Court approval |  | [Scheduling a final hearing (the “Final Hearing”) to consider final approval of the DIP Facility such that the Final Order is entered on or before the date that…](https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.16.0.pdf) |
+| Lenders |  | [LiveWire Group - Court Approves Interim Dip Facility Provided By Harley-Davidson - SEC Filing](https://news.google.com/rss/articles/CBMi8AFBVV95cUxONHhzR2x3aHlTZFZNVVo3LW5TcHJXaVR5SkdpNXY4Q3VqQ1ppcWxCX2VXUmExd1lCRGNtNlIxckJfZUw1aDJQcHBIUkFXX0VTLWFCT09vX1JVQ2Z3XzNVazdwWXJsRmFDWlJtSndOOEdTTkpDNnhvbk1KQzNGamN3SVVkdVpqOVNQUkVNamRwSWEzZjV0ZXI4ODk5YnhpX193aUljbEI5c1dHNHVfdlhIaHVTYkNnN20teXpGMnBDZ3piMUxDaWdvajRnbm82MmtpQ1laT2FvekJVMGU3UUJ1MGRMMV9vbnY4WXVBN3JNbDE?oc=5) |
 
 ### In their own words
 
-- "DIP Lender Liens and Superpriority Claims Bankruptcy Rule 4001(c)(1)(B) DIP Liens: Subject and subordinate to the Carve Out, automatically perfected (a) first- priority senior liens under section 364(c)(2) on all Previously Unencumbered Property and (b) first-priority senior priming liens under sec…" ([DIP financing 2026-12-10](https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.16.0.pdf))
-- "No DIP proceeds, DIP Collateral (including, without limitation, Cash Collateral and other Prepetition Collateral), or Carve Out may be used to investigate or prosecute claims against, or impair the rights of, the DIP Lender or the Prepetition Secured Party, except that up to $100,000 of Cash Collat…" ([DIP financing 2026-12-10](https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.16.0.pdf))
-- "Approving the Debtors’ Stipulations and, subject to entry of the Final Order and the Challenge Period (as defined below), the Debtors’ release of the DIP Lender, the Prepetition Secured Party, and their respective related parties (the “Release”);" ([DIP financing 2026-12-10](https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.16.0.pdf))
-- "No party was willing to extend unsecured credit, credit allowable only as an administrative expense, or credit secured by a junior or pari passu lien on any assets, and no party other than H-D provided a priming DIP proposal." ([First-day declaration 2026-12-10](https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.20.0.pdf))
-- "The Special Restructuring Committee’s investigation of the claims being sold to H-D under the Stalking Horse APA has substantially progressed, but is not completed, and is expected to conclude on or around the end of 2026, well in advance of the January 26, 2027 expiration of the Challenge Period (…" ([First-day declaration 2026-12-10](https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.20.0.pdf))
-- "No request for the appointment of a trustee or examiner has been made in these Chapter 11 Cases, and no committee has been appointed." ([First-day declaration 2026-12-10](https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.20.0.pdf))
 - "LiveWire’s proposed sale timeline, which is subject to court approval, contemplates that bids are due January 25, 2027, with an auction to be held on January 28, 2027, if qualified competing bids are received." ([SEC EX-99.1 2026-12-10](https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/lvwrexhibit99112-09x2026.htm))
 - "LiveWire Group Commences Voluntary Chapter 11 Cases, Secures $9MM DIP Financing" ([ABF Journal 2026-12-11](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcjJkckNDTllkRi1PelB4VmJpSzJkTUdSay1HRG9DVEFZTE92UUJqc0RSNHl0ODd2bXJ5VVVWcDdKMko0R3RlbUZTQ1lYOXhobWR0VGpPMGRkak1lR2w2SXVqWjJNeDUzMmZSckoyUjFRQkR6VXljbHJOOTJOb1RRcE5lbW9OMjdza3FiX2dibGx5OW1GVGw3Qk9RdXdCU18wbnY5cGpDUjk?oc=5))
-
-### What went wrong (the company's own first-day story)
-
-- [In its Quarterly Report on Form 10-Q for the quarter ended September 30, 2026 (the “Third Quarter 2026 Report”), the Company disclosed substantial doubt about…](https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.20.0.pdf)
-- [On September 26, 2022, LiveWire consummated a business combination with AEA-Bridges Impact Corp., H-D, and LiveWire EV, LLC (the “Business Combination”), as a…](https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.20.0.pdf)
-- [The Third Quarter 2026 Report was the first periodic report in which the Company reported that substantial doubt exists about its ability to continue as a goin…](https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.20.0.pdf)
-
-### Docket milestones
-
-| Date | What | Filing |
-|---|---|---|
-| 2026-12-10 | Sale process (free PDF) | [Declaration re: Declaration of John DAmico in Support of Debtors' Emergency Motion for Entry of (I) an Order (A) Approving Bidding Procedures and Designating a…](https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.22.0.pdf) |
-| 2026-12-10 | Sale process | [Motion to sell property free and clear of liens under Section 363(f) Debtors' Emergency Motion for Entry of (I) an Order (A) Approving Bidding Procedures and D…](https://www.courtlistener.com/docket/75489294/21/livewire-group-inc/) |
-| 2026-12-10 | First-day declaration (free PDF) | [Declaration re: Declaration of Roy Gallagher, Chief Restructuring Officer, in Support of Chapter 11 Petitions and First Day Motions filed by Debtor LiveWire Gr…](https://storage.courtlistener.com/recap/gov.uscourts.txnb.550746/gov.uscourts.txnb.550746.20.0.pdf) |
-| 2026-12-10 | Sale process | [Notice of hearing filed by Debtor LiveWire Group, Inc. (RE: related document(s)21 Motion to sell property free and clear of liens under Section 363(f) Debtors'…](https://www.courtlistener.com/docket/75489294/23/livewire-group-inc/) |
+- "EX-99.1 3 lvwrexhibit99112-09x2026.htm EX-99.1 Document LiveWire Group Commences Voluntary Chapter 11 Cases to Conduct Court-Supervised Sale Process Harley-Davidson Agrees to Provide DIP Financing and Serve as Stalking Horse Bidder to Support Orderly Sale Process STACYC Continues to Operate as Usua…" ([SEC EX-99.1 2026-12-10](https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/lvwrexhibit99112-09x2026.htm))
+- "Subject to court approval, the DIP Financing, together with cash from operations, is expected to provide sufficient liquidity to support the Company through the Chapter 11 process." ([SEC EX-99.1 2026-12-10](https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/lvwrexhibit99112-09x2026.htm))
+- "LiveWire Secures Up to $9 Million in DIP Financing From Harley-Davidson" ([TradingView 2026-12-16](https://news.google.com/rss/articles/CBMizAFBVV95cUxQMlFEZXNTb1A3OGtJMUFYc2lFUjFoRDU3cUowTjlHNHBpMHNZQ0xEMzlrLVFYQ3R0QW9WV2t6dElLMjFfUG9yUm5sY0NSV2xLc09TZ3lvUUFyTGFwMEEwVjFyVjJuZjZZdFlzMkFtWTduTE56YkhveWE4bEVlcUFRdHFrSDR1M0sycFZndDF4d2lnNUZoM2V4cUVha0IxckdyMC13ak5KZnJnSEE5eDJvenE3b0haa2RZcGRGaUZSdzBQcUE3Z0NHWjJpbko?oc=5))
+- "LiveWire files for bankruptcy as Harley bids $25 million credit for its IP" ([MLQ.ai 2026-12-10](https://news.google.com/rss/articles/CBMimwFBVV95cUxQMmJNZmgwV1hiWThFdS1TdlhmOTNjVTRIbVV3Z0lRY05iaWZIRENBenQ1dktRRkVtNjEtOUdNdnJzdzc0bDVySGtQZW5TaVNRZnpGSHRudlhOMW1FSzhOcHhFMFhLdmNGNjhpZFVsblVoc2VuU3RoV0t0Tzg2LWw3Q0JWVTE0QkhOaTZUZVZ5SzdmYVN0NlE0RW9hMA?oc=5))
+- "LiveWire Group - Court Approves Interim Dip Facility Provided By Harley-Davidson - SEC Filing" ([TradingView 2026-12-16](https://news.google.com/rss/articles/CBMi8AFBVV95cUxONHhzR2x3aHlTZFZNVVo3LW5TcHJXaVR5SkdpNXY4Q3VqQ1ppcWxCX2VXUmExd1lCRGNtNlIxckJfZUw1aDJQcHBIUkFXX0VTLWFCT09vX1JVQ2Z3XzNVazdwWXJsRmFDWlJtSndOOEdTTkpDNnhvbk1KQzNGamN3SVVkdVpqOVNQUkVNamRwSWEzZjV0ZXI4ODk5YnhpX193aUljbEI5c1dHNHVfdlhIaHVTYkNnN20teXpGMnBDZ3piMUxDaWdvajRnbm82MmtpQ1laT2FvekJVMGU3UUJ1MGRMMV9vbnY4WXVBN3JNbDE?oc=5))
+- "LiveWire shares surge 411% after Chapter 11 filing and NYSE delisting notice" ([scanx.trade 2026-12-19](https://news.google.com/rss/articles/CBMixAFBVV95cUxOaU03VXhrVjE5LV9MTjQ2M3hla1dXamJkZXVPTFdzY0dnYWh2TndxdGoyRC1KNlJZQkxZX0NONFZLX25ROS1VdnpfU2RWRzAxaG9haHNUU3Q3NFNHOVRqXzJUOWFEeVY2cGp4RkEydzZOSWhJSlI2ODZaSGFuZ25fdGVyV0tqYkoxajhvblYzMVVpVFJkZGQ0Zm1aR1RUckJpTGpsOGtVR3p0SHZNemZDaVlUMkNhUHdoS0F5WXlZRG41VjU3?oc=5))
 
 ### Interview questions from this fight
 

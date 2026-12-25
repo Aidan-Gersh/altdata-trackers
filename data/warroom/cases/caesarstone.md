@@ -1,4 +1,4 @@
-# Caesarstone: restructuring case file (2026-12-24)
+# Caesarstone: restructuring case file (2026-12-25)
 
 Stage: **In Chapter 11** · Size: **$35m** · Ticker: **CSTE**
 
@@ -69,18 +69,19 @@ _Period ends: income items 2025-12-31, balance sheet 2025-12-31._
 
 ## Stock
 
-Last **$0.02** (2026-12-23), 52-week range $0.02 to $0.07, 1-month change -64%, market cap ~$847k. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$0.02** (2026-12-24), 52-week range $0.02 to $0.07, 1-month change -74%, market cap ~$626k. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from court RSS, headlines on 2026-12-24. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from CourtListener (free PACER archive), court RSS, headlines on 2026-12-25. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
 - **Company side:** the debtors.
 - **Pushing back:** no formal objections found in the free records yet. In a pre-pack with a big RSA that is normal; the fight, if any, is with the classes left out of the deal.
 - **Money:** $35m DIP.
+- **Docket:** [Caesarstone USA, Inc. (26-11994, deb)](https://www.courtlistener.com/docket/75520514/caesarstone-usa-inc/), free on CourtListener.
 
 ### DIP terms (from the filings)
 

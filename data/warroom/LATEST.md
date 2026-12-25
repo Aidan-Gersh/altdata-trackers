@@ -1,4 +1,4 @@
-# Restructuring war room: 2026-12-24
+# Restructuring war room: 2026-12-25
 
 The live restructuring cases worth knowing cold for interviews and pitches. 3 featured, 44 tracked. Each case has a full case file (cap table, bond prices, timeline, advisors, newsletter coverage, interview brief) in data/warroom/cases/. Pin or hide cases in warroom.yaml.
 
@@ -26,39 +26,39 @@ The live restructuring cases worth knowing cold for interviews and pitches. 3 fe
 
 | Case | Stage | Size | Last event | Bonds | Newsletters | Score |
 |---|---|---|---|---|---|---|
-| ★ [Optimum](cases/optimum.md) | In Chapter 11 | $25.3bn | 2026-12-22 |  |  | 125 |
-| ★ [Brightspeed](cases/brightspeed.md) | In Chapter 11 | $12.0bn | 2026-12-22 |  |  | 116 |
-| ★ [Optimum Communications](cases/optimum-communications.md) (OPTU) | Plan confirmed | $31.5bn | 2026-12-20 | 16-98 |  | 113 |
-| [Cornerstone To](cases/cornerstone-to.md) | In Chapter 11 | $4.5bn | 2026-12-23 |  |  | 95 |
+| ★ [Optimum](cases/optimum.md) | In Chapter 11 | $25.3bn | 2026-12-22 |  |  | 124 |
+| ★ [Brightspeed](cases/brightspeed.md) | In Chapter 11 | $12.0bn | 2026-12-22 |  |  | 114 |
+| ★ [Optimum Communications](cases/optimum-communications.md) (OPTU) | Plan confirmed | $31.5bn | 2026-12-20 | 16-98 |  | 112 |
+| [Cornerstone To](cases/cornerstone-to.md) | In Chapter 11 | $4.5bn | 2026-12-23 |  |  | 94 |
 | [Major Broadband Provider](cases/major-broadband.md) | In Chapter 11 | $50.0bn | 2026-12-15 |  |  | 94 |
-| [LiveWire Group](cases/livewire.md) (LVWR) | In Chapter 11 | $109m | 2026-12-22 |  |  | 94 |
-| [Getty Images Holdings](cases/getty-images.md) (GETYQ) | In Chapter 11 | $1.9bn | 2026-12-16 | 61-93 |  | 93 |
-| [Brightspeed Hits](cases/brightspeed-hits.md) | In Chapter 11 | $12.0bn | 2026-12-16 |  |  | 90 |
-| [Pyxus International](cases/pyxus.md) (PYYX) | RSA signed (deal agreed before court) | $1.9bn | 2026-12-17 | 87-87 |  | 90 |
-| [Cornerstone Building Brands](cases/cornerstone-building.md) | Plan confirmed | $7.1bn | 2026-12-23 |  |  | 86 |
-| [Caesarstone](cases/caesarstone.md) (CSTE) | In Chapter 11 | $35m | 2026-12-21 |  |  | 82 |
-| [Mercer International](cases/mercer.md) (MERCQ) | Plan confirmed | $2.0bn | 2026-12-17 | 15-20 |  | 81 |
-| [Childrens Place](cases/childrens-place.md) (PLCEQ) | In Chapter 11 | $881m | 2026-12-09 |  |  | 81 |
-| [Karyopharm Therapeutics](cases/karyopharm-therapeutics.md) (KPTIQ) | In Chapter 11 | $441m | 2026-12-18 |  |  | 80 |
-| [Innventure](cases/innventure.md) (INVVQ) | In Chapter 11 | $74m | 2026-12-18 |  |  | 80 |
-| Community Health Systems (CYH) | Out-of-court LME / exchange | $13.0bn | 2026-12-14 |  |  | 78 |
+| [LiveWire Group](cases/livewire.md) (LVWR) | In Chapter 11 | $109m | 2026-12-22 |  |  | 93 |
+| [Getty Images Holdings](cases/getty-images.md) (GETYQ) | In Chapter 11 | $1.9bn | 2026-12-16 | 61-93 |  | 92 |
+| [Brightspeed Hits](cases/brightspeed-hits.md) | In Chapter 11 | $12.0bn | 2026-12-16 |  |  | 89 |
+| [Pyxus International](cases/pyxus.md) (PYYX) | RSA signed (deal agreed before court) | $1.9bn | 2026-12-17 | 87-87 |  | 89 |
+| [Cornerstone Building Brands](cases/cornerstone-building.md) | Plan confirmed | $7.1bn | 2026-12-23 |  |  | 85 |
+| [Caesarstone](cases/caesarstone.md) (CSTE) | In Chapter 11 | $35m | 2026-12-21 |  |  | 81 |
+| [Childrens Place](cases/childrens-place.md) (PLCEQ) | In Chapter 11 | $881m | 2026-12-09 |  |  | 80 |
+| [Mercer International](cases/mercer.md) (MERCQ) | Plan confirmed | $2.0bn | 2026-12-17 | 15-20 |  | 80 |
+| [Karyopharm Therapeutics](cases/karyopharm-therapeutics.md) (KPTIQ) | In Chapter 11 | $441m | 2026-12-18 |  |  | 79 |
+| [Innventure](cases/innventure.md) (INVVQ) | In Chapter 11 | $74m | 2026-12-18 |  |  | 79 |
+| Community Health Systems (CYH) | Out-of-court LME / exchange | $13.0bn | 2026-12-14 |  |  | 77 |
 | JELD-WEN Holding (JELD) | Out-of-court LME / exchange | $2.1bn | 2026-12-15 | 45-92 |  | 76 |
-| Vivid Seats (SEAT) | RSA signed (deal agreed before court) | $689m | 2026-12-11 |  |  | 75 |
-| Energy Fuels (UUUU) | Out-of-court LME / exchange | $758m | 2026-12-16 | 51-51 |  | 73 |
+| Vivid Seats (SEAT) | RSA signed (deal agreed before court) | $689m | 2026-12-11 |  |  | 74 |
+| Energy Fuels (UUUU) | Out-of-court LME / exchange | $758m | 2026-12-16 | 51-51 |  | 72 |
 | Sangamo Therapeutics (SGMOQ) | In Chapter 11 | $79m | 2026-11-30 |  |  | 68 |
-| Dream Finders Homes (DFH) | Out-of-court LME / exchange | $2.5bn | 2026-11-23 | 64-88 |  | 67 |
-| INNOVATE (VATE) | Stressed (warning signs) | $1.2bn | 2026-12-18 | 90-90 |  | 63 |
-| Cable One (CABO) | Stressed (warning signs) | $4.8bn | 2026-12-07 | 13-21 |  | 61 |
-| BX Liquidation (BTAIQ) | Plan confirmed | $144m | 2026-12-18 |  |  | 59 |
+| Dream Finders Homes (DFH) | Out-of-court LME / exchange | $2.5bn | 2026-11-23 | 64-88 |  | 66 |
+| INNOVATE (VATE) | Stressed (warning signs) | $1.2bn | 2026-12-18 | 90-90 |  | 62 |
+| Cable One (CABO) | Stressed (warning signs) | $4.8bn | 2026-12-07 | 13-21 |  | 60 |
+| BX Liquidation (BTAIQ) | Plan confirmed | $144m | 2026-12-18 |  |  | 58 |
 | Americas Carmart (CRMTQ) | Plan confirmed | $829m | 2026-12-03 |  |  | 57 |
-| Kem One | Out-of-court LME / exchange | $0 | 2026-12-22 |  |  | 49 |
+| Kem One | Out-of-court LME / exchange | $0 | 2026-12-22 |  |  | 48 |
 | Luxfer Holdings | Plan confirmed | $161m | 2026-11-19 |  |  | 46 |
-| Vestel | Out-of-court LME / exchange | $0 | 2026-12-19 |  |  | 46 |
-| BBCMS Mortgage Trust 2026-5C44 | Plan confirmed | $0 | 2026-12-15 |  |  | 45 |
-| China Vanke | Out-of-court LME / exchange | $0 | 2026-12-18 |  |  | 45 |
-| Moldova’s largest agribusiness group Tr… | Out-of-court LME / exchange | $0 | 2026-12-16 |  |  | 43 |
-| Wesco Aircraft (Incora) | Out-of-court LME / exchange | $0 | 2026-12-14 |  |  | 42 |
-| Lipella Pharmaceuticals | Plan confirmed | $862k | 2026-12-15 |  |  | 39 |
+| Vestel | Out-of-court LME / exchange | $0 | 2026-12-19 |  |  | 45 |
+| BBCMS Mortgage Trust 2026-5C44 | Plan confirmed | $0 | 2026-12-15 |  |  | 44 |
+| China Vanke | Out-of-court LME / exchange | $0 | 2026-12-18 |  |  | 44 |
+| Moldova’s largest agribusiness group Tr… | Out-of-court LME / exchange | $0 | 2026-12-16 |  |  | 42 |
+| Wesco Aircraft (Incora) | Out-of-court LME / exchange | $0 | 2026-12-14 |  |  | 41 |
+| Lipella Pharmaceuticals | Plan confirmed | $862k | 2026-12-15 |  |  | 38 |
 | Xerox (XRX) | Stressed (warning signs) | $0 |  | 8-54 |  | 23 |
 | Fmc (FMC) | Stressed (warning signs) | $0 |  | 26-84 |  | 23 |
 | Discovery Communications Llc | Stressed (warning signs) | $0 |  | 33-93 |  | 18 |
