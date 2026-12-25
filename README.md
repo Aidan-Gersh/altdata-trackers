@@ -55,7 +55,7 @@ folder of this repo. Your Mac can be off.
 | `data/lme/LATEST.md` | LME tracker: uptiers, drop-downs, double-dips and distressed exchanges as they happen, each with a plain-English "what it is" and "interview angle". Weekdays; primer with the landmark cases in `LME.md`. |
 | `data/ratings/LATEST.md` | Credit rating downgrades, upgrades, watches and outlook changes (section 0h). |
 | `data/traffic/LATEST.md` | Web traffic + app ranks: App Store new ratings (download proxy), exact Google Play installs, Apple chart ranks, a screen of public-company apps climbing/falling, website traffic rank, and years of ratings vs revenue. Daily (`TRAFFIC.md`). |
-| `data/buzz/LATEST.md` | Social product buzz: Reddit share of voice for consumer brands vs their rivals in the same subreddits (pumps, coconut water, coffee, running shoes, western wear, rentals, dating apps, bowls), tone of the mentions, the most-discussed posts, and optional YouTube video buzz. Mondays (`BUZZ.md`). |
+| `data/buzz/LATEST.md` | Social product buzz: Reddit share of voice for consumer brands vs their rivals in the same subreddits (pumps, coconut water, coffee, running shoes, western wear, rentals, dating apps, bowls), tone of the mentions, and the most-discussed posts. Mondays (`BUZZ.md`). |
 | `data/contagion/LATEST.md` | Distress contagion map: for every distressed company, the public suppliers, landlords, lenders (BDCs) and rivals that name it in their own 10-K/10-Q, with the % exposure and what it means in a Chapter 11. Mondays; guide in `CONTAGION.md`. |
 | `data/trials/LATEST.md` | Clinical trial registry changes: every listed drug/device company's ClinicalTrials.gov edits vs the previous version (endpoint swaps, delays, enrollment changes, dropped arms, stopped trials), scored, with the stock move vs XBI and a 'quiet' check. Mondays (`TRIALS.md`). |
 
@@ -446,8 +446,8 @@ All free, every Monday morning, all in the Monday email. Each has its own plain-
   rating counts lined up against revenue. Companies and peers are in `traffic.yaml`.
 - **Social product buzz** ([BUZZ.md](BUZZ.md)), Mondays: how often each consumer brand is
   talked about on Reddit vs its rivals in the same subreddits (share of voice), the tone of those
-  mentions (bought / love / switched to vs cancel / returned / switched from), the posts to read,
-  and new-video views on YouTube once the free key is added. Groups and brands are in `buzz.yaml`.
+  mentions (bought / love / switched to vs cancel / returned / switched from), and the posts to read.
+  Groups and brands are in `buzz.yaml`.
 - **Clinical trial registry changes** ([TRIALS.md](TRIALS.md)): compares every changed
   ClinicalTrials.gov record of a listed company with its previous version. Flags swapped primary
   endpoints, delayed readouts, raised/cut enrollment targets, dropped dose arms and stopped trials
@@ -496,9 +496,8 @@ flags on 22 brand online stores (Vita Coco, Alani Nu (Celsius), Zevia, Liquid I.
 Laird, Allbirds, Olaplex, e.l.f.'s Rhode and Naturium, Kylie (Coty), Lovesac) next to private peers as
 a control group (Harmless Harvest, Olipop, Liquid Death, Hint, Vuori, Skims, Rare Beauty, Glossier,
 Stanley). Flags list price increases (pricing power), markdowns jumping or running above peers,
-cosmetic "was" prices, long stock-outs and range cuts, each with a "Why it matters" note. Kroger
-shelves (promo + in-stock at 10 stores, private-label price gap) and Best Buy turn on with two free
-keys you add (steps in the guide).
+cosmetic "was" prices, long stock-outs and range cuts, each with a "Why it matters" note.
+Kroger and Best Buy are off on purpose: their API rules ban saving a price history.
 Output `data/retail_prices/`. Follows each site's robots.txt; never scrapes Amazon/Walmart/Target.
 
 ## 0h2b. Job posting teardown (what companies hire people to DO)

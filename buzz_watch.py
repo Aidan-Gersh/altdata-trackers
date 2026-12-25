@@ -12,7 +12,7 @@ What it does, in plain English (runs every Monday on GitHub's free computers):
      everyone equally and the SHARE stays fair. Share gains/losses are the signal.
   4. Tone: of the posts that mention a brand, how many use love/bought/"switched to" words vs
      cancel/returned/"switched from" words. Net tone = (positive - negative) / mentions.
-  5. Video buzz (optional, needs the free YOUTUBE_API_KEY secret): new YouTube videos about each
+  5. Video buzz (OFF: YouTube rules ban keeping the history, see BUZZ.md): new YouTube videos about each
      brand last week and their views. TikTok has no free data feed (see BUZZ.md for why).
   Writes data/buzz/LATEST.md (with a "Why it matters" box from why.yaml) + CSV history.
 
@@ -30,7 +30,9 @@ import yaml
 from altdata import common, reddit
 
 OUT = "data/buzz"
-DEADLINE = time.time() + 40 * 60     # keep each run under ~45 minutes of free GitHub time
+DEADLINE = time.time() + 100 * 60    # stop asking for history counts after this (the public repo's minutes are free)
+HARD_STOP = time.time() + 150 * 60   # stop reading subreddits after this, so the report always gets written
+_POSTS = {}                          # subreddits already read this run (some are in two groups)
 
 
 # ----------------------------------------------------------------------------- small helpers
@@ -104,13 +106,32 @@ def count_posts(posts, group, pos_re, neg_re):
     return pd.DataFrame(rows), quotes
 
 
+def source_down(today):
+    """The Reddit archive isn't answering: say so plainly, save no numbers, keep the old history."""
+    md = (f"# Social product buzz: {today}\n\n**No reading this week: the Reddit archive this tracker reads "
+          "(Arctic Shift) is not answering.** Nothing was saved, so past weeks stay correct and no brand shows a "
+          "false zero. The tracker tries again every Monday and picks up by itself if the archive returns. "
+          "Background: BUZZ.md.\n")
+    with open(p("LATEST.md"), "w") as f:
+        f.write(md)
+    print(md)
+
+
 def pull_group(group, week, cfg, log, pos_re, neg_re):
     """Last week's posts in each subreddit of the group, counted per brand."""
     start, end = week, week + pd.Timedelta(days=7)
     frames = []
     for sub in group["subreddits"]:
         try:
-            posts = reddit.arctic_posts(sub, start=start.strftime("%Y-%m-%d"), end=end.strftime("%Y-%m-%d"), max_posts=6000)
+            key = (sub.lower(), str(start))
+            if key not in _POSTS:
+                if time.time() > HARD_STOP:
+                    log.append({"step": f"r/{sub}", "ok": False, "note": "run took too long; not read this week"})
+                    continue
+                _POSTS[key] = reddit.arctic_posts(sub, start=start.strftime("%Y-%m-%d"), end=end.strftime("%Y-%m-%d"), max_posts=6000)
+                time.sleep(2)
+            posts = _POSTS[key]
+            print(f"[{time.strftime('%H:%M:%S')}] r/{sub}: {len(posts)} posts", flush=True)
             if posts.empty:
                 log.append({"step": f"r/{sub}", "ok": False, "note": "no posts returned (archive lagging or subreddit renamed)"})
                 continue
@@ -118,7 +139,6 @@ def pull_group(group, week, cfg, log, pos_re, neg_re):
             log.append({"step": f"r/{sub}", "ok": True, "note": f"{len(posts)} posts"})
         except Exception as e:
             log.append({"step": f"r/{sub}", "ok": False, "note": str(e)[:160]})
-        time.sleep(2)
     posts = pd.concat(frames, ignore_index=True) if frames else pd.DataFrame(columns=["title", "text", "score", "comments", "subreddit", "url"])
     counts, quotes = count_posts(posts, group, pos_re, neg_re)
     counts["sample_posts"] = len(posts)
@@ -129,6 +149,7 @@ def archive_counts(group, kind, start, log):
     """Weekly mention counts from the archive's count feature, summed over the group's subreddits."""
     rows = []
     for b in group["brands"]:
+        print(f"[{time.strftime('%H:%M:%S')}] {group['name']}: counting {kind} for {b['brand']}", flush=True)
         for sub in group["subreddits"]:
             for alias in b["aliases"][:1]:          # the brand's main name (first alias in buzz.yaml)
                 if time.time() > DEADLINE:
@@ -276,8 +297,8 @@ def report(cfg, week, today, log, quotes, yt_note):
     wk = f"{week:%b %d}-{week + pd.Timedelta(days=6):%b %d, %Y}"
     L = [f"# Social product buzz: {today}\n",
          f"How much each brand was talked about on Reddit in the week of {wk}, next to its rivals in the SAME "
-         "subreddits (share of voice), plus the tone of those mentions and, when the YouTube key is set, new video "
-         "buzz. Share of voice is the number to watch: it is fair across brands, and it moves before sales do "
+         "subreddits (share of voice), plus the tone of those mentions. "
+         "Share of voice is the number to watch: it is fair across brands, and it moves before sales do "
          "for consumer products people talk about."]
 
     L.append("\n## Movers this week\n")
@@ -323,7 +344,7 @@ def report(cfg, week, today, log, quotes, yt_note):
     L.append("\nHow to read it: mentions are Reddit posts (and comments where noted) naming the brand. Net tone runs "
              "from -100 (every mention negative) to +100. Tiny brands (under "
              f"{cfg.get('min_mentions', 8)} mentions a week) are shown but never flagged as movers.")
-    L.append("\nSources: Arctic Shift Reddit archive (free, no key), YouTube Data API (free key, optional). "
+    L.append("\nSources: Arctic Shift Reddit archive (free, no key). "
              "CSV history in data/buzz/ (buzz_weekly.csv, video_weekly.csv, quotes.csv). Guide: BUZZ.md.")
     return "\n".join(L) + "\n"
 
@@ -340,6 +361,12 @@ def main():
 
     for g in cfg["groups"]:
         counts, q = pull_group(g, week, cfg, log, pos_re, neg_re)
+        if not counts["sample_posts"].iloc[0]:
+            # Nothing at all came back: that means "couldn't look", not "nobody talked". Save no zeros.
+            log.append({"step": g["name"], "ok": False, "note": "no subreddit answered; nothing saved for this group"})
+            if not rows and g is not cfg["groups"][0]:     # the first two groups (12 subreddits) all silent
+                return source_down(today)
+            continue
         quotes += q
         counts["group"], counts["week"] = g["name"], week.strftime("%Y-%m-%d")
         counts["comment_mentions"] = 0
@@ -390,6 +417,8 @@ def main():
         counts["mentions"] = counts["posts"] + counts["comment_mentions"].fillna(0)
         counts["source"] = "posts read directly" + (" + archive comment count" if g.get("comments") else "")
         rows.append(counts[["week", "group", "brand", "ticker", "posts", "comment_mentions", "mentions", "pos", "neg", "source"]])
+    if not rows:
+        return source_down(today)
 
     upsert("buzz_weekly.csv", pd.concat(rows, ignore_index=True), ["week", "group", "brand"])
     if quotes:
@@ -399,7 +428,9 @@ def main():
 
     # optional video buzz
     key, yt = os.environ.get("YOUTUBE_API_KEY", ""), cfg.get("youtube") or {}
-    yt_note = ("Not set up yet: add the free YOUTUBE_API_KEY secret (3 minutes, steps in BUZZ.md) to count new videos "
+    yt_note = ("Off on purpose: YouTube's API rules don't allow keeping a weekly history of its numbers (see BUZZ.md). "
+               "TikTok has no free data feed for this either." if not yt.get("enabled", True) else
+               "Not set up yet: add the free YOUTUBE_API_KEY secret (3 minutes, steps in BUZZ.md) to count new videos "
                "and views per brand each week. TikTok itself has no free data feed for this.")
     if key and yt.get("enabled", True):
         vrows = []

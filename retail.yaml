@@ -69,29 +69,6 @@ thresholds:
 wayback: true
 wayback_backfills_per_run: 4
 
-# KROGER (official free API: shelf price, promo price, in-stock level at real stores).
-# Needs secrets KROGER_CLIENT_ID + KROGER_CLIENT_SECRET (steps in RETAIL_PRICES.md).
-kroger:
-  zips: ["48104", "45202", "30305", "75201", "77002", "90012", "80202", "98109", "28202", "46204"]
-  searches:
-    - term: coconut water
-    - term: energy drink
-    - term: prebiotic soda
-  brands:                       # brand names as Kroger writes them -> ticker
-    COCO: [Vita Coco]
-    CELH: [Celsius, Alani Nu]
-    ZVIA: [Zevia]
-    PEP: [poppi, Poppi]
-    KDP: [Ghost]
-    MNST: [Monster Energy, Monster, Reign]
-  store_brands: [Kroger, Simple Truth, Simple Truth Organic, Private Selection]
-
-# BEST BUY (official free API: price, sale price, sold out online).
-# Needs secret BESTBUY_API_KEY (steps in RETAIL_PRICES.md).
-bestbuy:
-  manufacturers:                # ticker: manufacturer name as Best Buy writes it
-    SONO: Sonos
-    GPRO: GoPro
-    LOGI: Logitech
-    CRSR: Corsair
-    GRMN: Garmin
+# KROGER and BEST BUY: off on purpose (checked Dec 2026). Both companies' API rules ban saving
+# their prices as a history (Kroger: no databases or permanent copies; Best Buy: 72 hours max),
+# which is exactly what this tracker does. No keys needed. Why: RETAIL_PRICES.md.

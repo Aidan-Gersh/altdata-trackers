@@ -911,9 +911,8 @@ trackers:
       deeper markdowns, shows inventory piling up or demand softening, weeks before gross margin and
       inventory days show it in a 10-Q. Sold-outs that last weeks mean supply problems (lost sales).
       Private brands in the same group are the control: if everyone is discounting it's the season
-      or the category; if only your company is, it's the company. Kroger shelf data (once the free
-      key is in) adds what shoppers actually see in stores, including promo frequency and the price
-      gap to Kroger's own store brands.
+      or the category; if only your company is, it's the company. For in-store
+      shelves, check a few prices by hand.
     signals:
       - title: List prices raised
         match: {line: '\((?P<who>[A-Z]{1,5})\): list prices raised on (?P<n>\d+) core items'}
@@ -968,7 +967,7 @@ trackers:
         priority: 2
         why: (1) a real supply gap; (2) the brand quietly discontinued the item but left the page up; (3) it sells mainly through retailers and lets its own store run dry.
         means: For brands that sell mostly through retailers, check the retailer before concluding anything.
-        check: Search the item at Kroger (once the key is in) or the retailer's site by hand.
+        check: Search the item on Kroger's or another retailer's site by hand.
       - title: Items removed
         match: {line: '\((?P<who>[A-Z]{1,5})\): (?P<n>\d+) core items removed from the store'}
         priority: 3
@@ -987,12 +986,6 @@ trackers:
         why: The price premium a brand holds over the retailer's own label is its brand power. A narrowing gap means the brand is cutting price or the store brand is moving up.
         means: A shrinking premium is a warning for a branded long.
         check: Track the gap week to week in kroger_daily.csv.
-      - title: Retailer keys not added yet
-        match: {line: 'Waiting on a free (?:Kroger|Best Buy) developer key'}
-        priority: 9
-        why: Kroger and Best Buy share their data only through free official developer keys, which you need to request yourself.
-        means: The brand-store part works without them; the in-store shelf part waits on the keys.
-        check: RETAIL_PRICES.md, "One-time setup".
 
   supply_chain:
     about: >-
