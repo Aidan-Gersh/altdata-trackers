@@ -1,18 +1,27 @@
 {
  "slug": "caesarstone",
  "name": "Caesarstone",
- "date": "2026-12-24",
- "docket": null,
+ "date": "2026-12-25",
+ "docket": {
+  "id": 75520514,
+  "name": "Caesarstone USA, Inc.",
+  "number": "26-11994",
+  "court": "deb",
+  "filed": "2026-12-16",
+  "url": "https://www.courtlistener.com/docket/75520514/caesarstone-usa-inc/",
+  "n_docs": 3
+ },
  "one_look": [
   "**Company side:** the debtors.",
   "**Pushing back:** no formal objections found in the free records yet. In a pre-pack with a big RSA that is normal; the fight, if any, is with the classes left out of the deal.",
-  "**Money:** $35m DIP."
+  "**Money:** $35m DIP.",
+  "**Docket:** [Caesarstone USA, Inc. (26-11994, deb)](https://www.courtlistener.com/docket/75520514/caesarstone-usa-inc/), free on CourtListener."
  ],
  "questions": [
   "Read the first-day declaration for Caesarstone: what went wrong, and who is lending the DIP?"
  ],
  "health": {
-  "court": 0,
+  "court": 6,
   "rss": 1,
   "sec": 0,
   "letters": 0,
@@ -113,19 +122,19 @@
    ]
   },
   {
-   "quote": "Caesarstone files for bankruptcy",
+   "quote": "Caesarstone Technologies USA Inc. bankruptcy",
    "date": "2026-12-18",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLUtVMzQ5eTM1R0ZvWGoxNEJCS3o4VUNHdThGWkdOTVpweXdIVlRUMjZwMGgyZ0F1ZlVaRjVRNllnRy1vOG1ISWEzX0xONUYyZDRPTUs5eTNjR2ZDekdOQXo5ZzV6Zzc3V3NsQmdVT243ZU9TWkxfNnhSMkltcmlhS2pLZWpoTU9JNHFaVDgtLVh4NUVGWGs0dQ?oc=5",
+   "source": "ElevenFlo",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iZ0tUbGNHaDd6LWw0Z2VjbGtkb2hBSDJvcVNnRTNpWlhkOVdSdDM4azktTW9DOFhyQk14X3B2U0RPR0k1TExIMHhKcjllWDNBdzNMUXlZaGQ5enYzMmJDOEl6aGhpRDFXM2I2c2p0a3dRREhSX2c?oc=5",
    "tags": [
     "distress"
    ]
   },
   {
-   "quote": "Case Summary: Caesarstone Chapter 11",
-   "date": "2026-12-17",
-   "source": "Bondoro",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5veHpqZFA5a3puamI3bTZ6MUx0V09DNkVVSW5DV2FRSUJxNFZlY3FTOXJDYXpJMUtvVTFsaFN2YVJ1X1kzaHhZ?oc=5",
+   "quote": "Caesarstone files for bankruptcy",
+   "date": "2026-12-18",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLUtVMzQ5eTM1R0ZvWGoxNEJCS3o4VUNHdThGWkdOTVpweXdIVlRUMjZwMGgyZ0F1ZlVaRjVRNllnRy1vOG1ISWEzX0xONUYyZDRPTUs5eTNjR2ZDekdOQXo5ZzV6Zzc3V3NsQmdVT243ZU9TWkxfNnhSMkltcmlhS2pLZWpoTU9JNHFaVDgtLVh4NUVGWGs0dQ?oc=5",
    "tags": [
     "distress"
    ]

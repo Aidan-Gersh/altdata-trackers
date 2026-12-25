@@ -1,4 +1,4 @@
-# Getty Images Holdings: restructuring case file (2026-12-24)
+# Getty Images Holdings: restructuring case file (2026-12-25)
 
 Stage: **In Chapter 11** · Size: **$1.9bn** · Ticker: **GETYQ** · Court: District of Delaware · [Case website (free docket + first-day declaration)](https://restructuring.ra.kroll.com/GettyImages)
 
@@ -76,7 +76,7 @@ _Period ends: income items 2022-12-31, balance sheet 2026-09-30._
 
 ## Stock
 
-Last **$0.00** (2026-12-23), 52-week range $0.00 to $1.34, 1-month change -50%, market cap ~$843k. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$0.00** (2026-12-24), 52-week range $0.00 to $1.34, 1-month change -88%, market cap ~$422k. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 ## Bonds (FINRA TRACE, latest weekly prices)
 
@@ -93,13 +93,12 @@ Price = cents on the dollar. Rule of thumb: 90+ = expected to be paid; 70-90 = s
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from CourtListener (free PACER archive), SEC 8-Ks, headlines on 2026-12-24. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from CourtListener (free PACER archive), SEC 8-Ks, headlines on 2026-12-25. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
 - **Company side:** the debtors, backed by Ad Hoc Group, Consenting Creditors.
 - **Pushing back (from Reuters):** "US judge approves Getty Images bankruptcy loan over shareholder objections"
-- **Money:** $143m DIP.
 - **Docket:** [Getty Images, Inc. (26-11646, deb)](https://www.courtlistener.com/docket/74995165/getty-images-inc/), free on CourtListener.
 
 ### Who's who
@@ -114,7 +113,6 @@ _Read automatically from CourtListener (free PACER archive), SEC 8-Ks, headlines
 
 | Term | Value | What the filing says |
 |---|---|---|
-| Size | $143m | [Up to $143M in bankruptcy financing is available as Getty Images (GETYQ) makes a conditional draw.](https://news.google.com/rss/articles/CBMitgFBVV95cUxQbnEyUW80SGIxaGduSVlUd0dhbXhMaWsxcndWQ3NiSkVfQ09KRmVQLTFTMTJQa0Uya3B6dHYwRkVvcnBKU3paZWNJc2V2TmtCbEtXYVFYY0VTRV9LU3BVSG5KazJET3F0Z1l1MW5HUjFzeGJlSHhqUUlWSVhVQXpjcV8yNTFyZk5ZMDg5NDdITnlYZzdqb3NTZEVZT0lmaDd1OXNlRS1LTlRQdFZzYnJyUWpyMUROZw?oc=5) |
 | Fees |  | ["DIP Exit Fee" has the meaning set forth in the DIP Term Sheet.](https://www.sec.gov/Archives/edgar/data/1898496/000121390026108700/ea030834301ex10-1.htm) |
 
 ### Cleansing materials (private offers made public)

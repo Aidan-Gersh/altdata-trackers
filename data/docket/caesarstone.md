@@ -1,12 +1,13 @@
-# Caesarstone: docket brief (2026-12-24)
+# Caesarstone: docket brief (2026-12-25)
 
-_Read automatically from court RSS, headlines on 2026-12-24. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from CourtListener (free PACER archive), court RSS, headlines on 2026-12-25. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
 - **Company side:** the debtors.
 - **Pushing back:** no formal objections found in the free records yet. In a pre-pack with a big RSA that is normal; the fight, if any, is with the classes left out of the deal.
 - **Money:** $35m DIP.
+- **Docket:** [Caesarstone USA, Inc. (26-11994, deb)](https://www.courtlistener.com/docket/75520514/caesarstone-usa-inc/), free on CourtListener.
 
 ### DIP terms (from the filings)
 

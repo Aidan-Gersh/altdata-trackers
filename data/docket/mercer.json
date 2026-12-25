@@ -1,36 +1,90 @@
 {
  "slug": "mercer",
  "name": "Mercer International",
- "date": "2026-12-24",
- "docket": null,
+ "date": "2026-12-25",
+ "docket": {
+  "id": 75093617,
+  "name": "Mercer International Inc.",
+  "number": "26-90829",
+  "court": "txsb",
+  "filed": "2026-11-09",
+  "url": "https://www.courtlistener.com/docket/75093617/mercer-international-inc/",
+  "n_docs": 3
+ },
  "one_look": [
   "**Company side:** the debtors, backed by Ad Hoc Group (RSA support: 88% of its 12).",
-  "**Pushing back (from SEC EX-99.1):** \"These negotiations included frequent meetings and calls and the exchange of drafts and counterproposals regarding, among other things, the treatment of Claims and Interests, the terms of new financing, including financi\u2026\""
+  "**Pushing back:** US Trustee (against the plan / disclosure statement); First Founders Assurance Company, Trisura Guarantee Insurance Company, Trisura Insurance (against the plan / disclosure statement); Mercer International Inc (against the RSA / backstop, other relief); Stretto (against the plan / disclosure statement).",
+  "**Flashpoints:** plan / disclosure statement (4 filings), RSA / backstop (1 filing), other relief (1 filing).",
+  "**Docket:** [Mercer International Inc. (26-90829, txsb)](https://www.courtlistener.com/docket/75093617/mercer-international-inc/), free on CourtListener."
  ],
  "questions": [
+  "Why would US Trustee object to the plan / disclosure statement at Mercer International? What are they really trying to get?",
   "The RSA has 88% of its 12. Who is NOT in the deal, and what leverage do they have?",
-  "The press says: \"These negotiations included frequent meetings and calls and the exchange of drafts and counterproposals regarding, among other things, the\u2026\" Who wins that fight, and why? (Hint: it is a DIP financing fight.)"
+  "If you represented Mercer International Inc, what would you ask the company for, and what is your fallback?"
  ],
  "health": {
-  "court": 0,
+  "court": 60,
   "rss": 0,
   "sec": 22,
   "letters": 0,
   "news": 7
  },
  "why": {
+  "adversary": "Lawsuits and standing motions usually mean the committee wants to sue the lenders or the sponsor (lien challenges, fraudulent transfers from an earlier LME or dividend).",
+  "plan": "Plan fights are about who gets the value: recoveries by class, third-party releases, and whether a junior class gets something while a senior class is not paid in full (absolute priority).",
   "dip": "DIP fights are about control: roll-ups lift old debt to the top of the line, liens on unencumbered assets squeeze unsecureds, and tight milestones force a quick sale or plan on the lenders' terms.",
-  "adversary": "Lawsuits and standing motions usually mean the committee wants to sue the lenders or the sponsor (lien challenges, fraudulent transfers from an earlier LME or dividend)."
+  "rsa": "RSA fights are about who was left out: groups that did not sign often get worse terms and object to fees, backstop premiums or special treatment for the signers."
  },
  "parties": [
   {
    "name": "Ad Hoc Group",
    "side": "with the company",
-   "mentions": 5,
+   "mentions": 12,
    "fight": 0,
    "support": 2,
    "sources": [
+    "docket",
     "sec"
+   ]
+  },
+  {
+   "name": "Mercer International Inc",
+   "side": "pushing back",
+   "mentions": 2,
+   "fight": 2,
+   "support": 0,
+   "sources": [
+    "docket"
+   ]
+  },
+  {
+   "name": "US Trustee",
+   "side": "pushing back",
+   "mentions": 5,
+   "fight": 1,
+   "support": 0,
+   "sources": [
+    "docket"
+   ]
+  },
+  {
+   "name": "First Founders Assurance Company, Trisura Guarantee Insurance Company, Trisura Insurance",
+   "side": "pushing back",
+   "mentions": 1,
+   "fight": 1,
+   "support": 0,
+   "sources": [
+    "docket"
+   ]
+  },
+  {
+   "name": "Stretto",
+   "side": "pushing back",
+   "mentions": 1,
+   "fight": 1,
+   "support": 0,
+   "sources": [
+    "docket"
    ]
   },
   {
@@ -44,8 +98,77 @@
    ]
   }
  ],
- "fights": [],
- "milestones": [],
+ "fights": [
+  {
+   "date": "2026-12-10",
+   "who": "US Trustee",
+   "kind": "Objection",
+   "against": "plan / disclosure statement",
+   "target": "plan",
+   "text": "Objection to Confirmation of Plan Filed by US Trustee. (Related document(s):13 Chapter 11 Plan) (Attachments: # 1 Proposed Order) (Ruff, Jayson) (Entered: 12/10/2026)",
+   "url": "https://www.courtlistener.com/docket/75093617/121/mercer-international-inc/",
+   "soft": false
+  },
+  {
+   "date": "2026-12-08",
+   "who": "First Founders Assurance Company, Trisura Guarantee Insurance Company, Trisura Insurance",
+   "kind": "Objection",
+   "against": "plan / disclosure statement",
+   "target": "plan",
+   "text": "Objection to Confirmation of Plan Filed by First Founders Assurance Company, Trisura Guarantee Insurance Company, Trisura Insurance Company. (Related document(s):13 Chapter 11 Plan) (Attachments: # 1 Declaration of Justin Thatch in Support Thereof # 2 Exhibit\u2026",
+   "url": "https://www.courtlistener.com/docket/75093617/117/mercer-international-inc/",
+   "soft": false
+  },
+  {
+   "date": "2026-11-30",
+   "who": "Mercer International Inc",
+   "kind": "Objection",
+   "against": "RSA / backstop",
+   "target": "rsa",
+   "text": "Certificate of No Objection Regarding Motion of Debtors for Entry of an Order (I) Authorizing the Debtors' Entry Into the Backstop Commitment Letter and Performance of Related Obligations, (II) Granting Administrative Expense Status to the Backstop Commitment\u2026",
+   "url": "https://www.courtlistener.com/docket/75093617/93/mercer-international-inc/",
+   "soft": false
+  },
+  {
+   "date": "2026-11-30",
+   "who": "Mercer International Inc",
+   "kind": "Objection",
+   "against": "other relief",
+   "target": "other",
+   "text": "Certificate of No Objection Regarding Final Order (I) Authorizing Debtors to (A) Continue Existing Cash Management System, (B) Maintain Existing Business Forms and Intercompany Arrangements, and (C) Continue Intercompany Transactions; and (II) Granting Relate\u2026",
+   "url": "https://www.courtlistener.com/docket/75093617/92/mercer-international-inc/",
+   "soft": false
+  },
+  {
+   "date": "2026-11-17",
+   "who": "Stretto",
+   "kind": "Objection",
+   "against": "plan / disclosure statement",
+   "target": "plan",
+   "text": "Affidavit Re: Affidavit of Publication of the Notice of (I) Commencement of Chapter 11 Cases, (II) Combined Hearing on Disclosure Statement and Confirmation of Joint Prepackaged Chapter 11 Plan, and (III) Objection Deadline (Filed By Stretto ).(Related docume\u2026",
+   "url": "https://www.courtlistener.com/docket/75093617/76/mercer-international-inc/",
+   "soft": false
+  },
+  {
+   "date": "2026-11-09",
+   "who": "Debtors",
+   "kind": "Objection",
+   "against": "plan / disclosure statement",
+   "target": "plan",
+   "text": "Emergency Motion of Debtors for Entry of an Order (I) Scheduling Combined Hearing on (A) Adequacy of Disclosure Statement, (B) Confirmation of Plan; (II) Approving (A) Solicitation Procedures, (B) Form and Manner of Notice of Commencement, Combined Hearing, a\u2026",
+   "url": "https://www.courtlistener.com/docket/75093617/15/1/mercer-international-inc/",
+   "soft": false
+  }
+ ],
+ "milestones": [
+  {
+   "date": "2026-11-09",
+   "kind": "First-day declaration",
+   "text": "Declaration re: / Declaration of Richard Short in Support of Debtors' Chapter 11 Petitions and First Day Relief (Filed By Mercer International Inc. ). (Davidson, Timothy) (Entered: 11/09/2026)",
+   "url": "https://www.courtlistener.com/docket/75093617/6/mercer-international-inc/",
+   "free_pdf": false
+  }
+ ],
  "dip": {},
  "support": [
   {

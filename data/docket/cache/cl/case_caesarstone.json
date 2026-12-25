@@ -1,0 +1,86 @@
+{
+ "docket": {
+  "id": 75520514,
+  "name": "Caesarstone USA, Inc.",
+  "number": "26-11994",
+  "court": "deb",
+  "filed": "2026-12-16",
+  "url": "https://www.courtlistener.com/docket/75520514/caesarstone-usa-inc/",
+  "n_docs": 3
+ },
+ "entries": [
+  {
+   "id": 505502677,
+   "date": "2026-12-17",
+   "entry": 3,
+   "doc": 3,
+   "desc": "Order (I) Authorizing Joint Administration of Chapter 11 Cases and (II) Granting Related Relief. An order has been entered in this case consolidating this case with the case of Caesarstone Technologies USA Inc., Case No. 26-11992 (KBO), for procedural purposes only and providing for its joint administration in accordance with the terms thereof. The docket in Case No. 26-11992 (KBO) should be consulted for all matters affecting this case. Order Signed on 12/17/2026 (Mml) (Entered: 12/17/2026)",
+   "short": "Order-Joint Admin",
+   "url": "https://www.courtlistener.com/docket/75520514/3/caesarstone-usa-inc/",
+   "pdf": "",
+   "pages": null,
+   "available": false
+  },
+  {
+   "id": 505680719,
+   "date": "2026-12-16",
+   "entry": 2,
+   "doc": 2,
+   "desc": "Receipt of filing fee for Voluntary Petition (Chapter 11)( 26-11994) [misc,volp11a] (1738.00). Receipt Number A12940231, amount $1738.00. (U.S. Treasury) (Entered: 12/16/2026)",
+   "short": "",
+   "url": "https://www.courtlistener.com/docket/75520514/2/caesarstone-usa-inc/",
+   "pdf": "",
+   "pages": null,
+   "available": false
+  },
+  {
+   "id": 505680718,
+   "date": "2026-12-16",
+   "entry": null,
+   "doc": null,
+   "desc": "Judge Karen B Owens added to case (SJS)",
+   "short": "",
+   "url": "https://www.courtlistener.com",
+   "pdf": "",
+   "pages": null,
+   "available": false
+  },
+  {
+   "id": 505362695,
+   "date": "2026-12-16",
+   "entry": null,
+   "doc": null,
+   "desc": "none",
+   "short": "none",
+   "url": "https://www.courtlistener.com",
+   "pdf": "",
+   "pages": null,
+   "available": false
+  },
+  {
+   "id": 505334699,
+   "date": "2026-12-16",
+   "entry": null,
+   "doc": null,
+   "desc": "Case Assigned",
+   "short": "Case Assigned",
+   "url": "https://www.courtlistener.com",
+   "pdf": "",
+   "pages": null,
+   "available": false
+  },
+  {
+   "id": 505320672,
+   "date": "2026-12-16",
+   "entry": 1,
+   "doc": 1,
+   "desc": "Chapter 11 Voluntary Petition . Fee Amount $1738. Filed by Caesarstone USA, Inc.. (Brady, Robert) (Entered: 12/16/2026)",
+   "short": "RETIRED - Voluntary Petition (Chapter 11)",
+   "url": "https://www.courtlistener.com/docket/75520514/1/caesarstone-usa-inc/",
+   "pdf": "https://storage.courtlistener.com/recap/gov.uscourts.deb.203619/gov.uscourts.deb.203619.1.0.pdf",
+   "pages": 19,
+   "available": true
+  }
+ ],
+ "fetched": "2026-12-25"
+}
