@@ -1,0 +1,47 @@
+# One-off helper (safe to delete): lists every 10-digit US import code under 2009.89 by year,
+# to find coconut water's codes before the 2026 code change. Runs only on this claude/ branch.
+name: One-off customs code history
+on:
+  push:
+    branches: ["claude/customs-code-history"]
+    paths: [".github/workflows/oneoff_customs_codes.yml"]
+permissions:
+  contents: write
+jobs:
+  codes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ask Census
+        env:
+          CENSUS_API_KEY: ${{ secrets.CENSUS_API_KEY }}
+        run: |
+          mkdir -p research/customs
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.parse, collections
+          key = os.environ["CENSUS_API_KEY"].strip()
+          out = collections.defaultdict(lambda: {"desc": "", "first": "9999", "last": "0000", "liters": 0.0, "usd": 0.0})
+          for yr in range(2021, 2027):
+              q = urllib.parse.urlencode({"get": "I_COMMODITY,I_COMMODITY_SDESC,GEN_VAL_MO,GEN_QY1_MO,UNIT_QY1",
+                                          "COMM_LVL": "HS10", "I_COMMODITY": "200989*", "CTY_CODE": "-",
+                                          "time": f"from {yr}-01 to {yr}-12", "key": key})
+              try:
+                  data = json.load(urllib.request.urlopen("https://api.census.gov/data/timeseries/intltrade/imports/hs?" + q, timeout=120))
+              except Exception as e:
+                  print(yr, "error", e); continue
+              h = data[0]
+              for row in data[1:]:
+                  d = dict(zip(h, row)); o = out[(d["I_COMMODITY"], yr)]
+                  o["desc"] = d["I_COMMODITY_SDESC"]; o["first"] = min(o["first"], d["time"]); o["last"] = max(o["last"], d["time"])
+                  o["liters"] += float(d["GEN_QY1_MO"] or 0); o["usd"] += float(d["GEN_VAL_MO"] or 0)
+          lines = ["code,year,first,last,million_liters,usd_m,desc"]
+          for (c, y), o in sorted(out.items()):
+              lines.append(f'{c},{y},{o["first"]},{o["last"]},{o["liters"]/1e6:.1f},{o["usd"]/1e6:.1f},"{o["desc"]}"')
+          open("research/customs/hts_200989_codes.csv", "w").write("\n".join(lines) + "\n")
+          print("\n".join(lines))
+          PY
+      - name: Save
+        run: |
+          git config user.name "altdata-watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research && git commit -m "customs code history" && git push
