@@ -6,6 +6,10 @@ these three per-liter costs are the "weather report" for its gross margin, about
 each month ends and well before the company reports.
 
 **Where to read it:** `data/customs/LATEST.md` (also on Pitch HQ and in the Monday email).
+**Why some year-over-year cells say n/a:** coconut water only got its own US customs codes on Feb 1,
+2026. Until Feb 2027 the report compares a "basket" instead: the old mixed juice code against the
+three codes it was split into (coconut water plus other juices). Read it as a direction.
+
 History: `data/customs/monthly.csv` (one row per month x product code x country).
 
 **How it works:** Every Monday a free GitHub Actions job (`customs_watch.py`) asks the US Census

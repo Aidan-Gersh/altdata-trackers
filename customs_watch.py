@@ -58,7 +58,8 @@ def census(params, log, step):
 def pull(name, p, log):
     start = (pd.Period(common.today(), "M") - 12 * int(p.get("years", 4))).strftime("%Y-%m")
     want = [str(c) for c in p.get("extra_codes", [])]
-    rows = []
+    basket = {str(c) for c in p.get("basket_codes", [])}
+    rows, brows = [], []
     try:
         # One call with a wildcard: every 10-digit code under the heading, all countries.
         got = census({"get": ",".join(FIELDS), "COMM_LVL": "HS10",
@@ -73,11 +74,15 @@ def pull(name, p, log):
         desc = (d.get("I_COMMODITY_SDESC") or "").upper()
         if p["hts_search"].upper() in desc or d["I_COMMODITY"] in want:
             rows.append(d)
+        if d["I_COMMODITY"] in basket:
+            brows.append(d)
     df = pd.DataFrame(rows)
     if df.empty:
         log.append({"step": f"US Census ({name})", "ok": False,
                     "note": f"no codes under {p['hts_prefix']} mention {p['hts_search']}; set extra_codes"})
         return df
+    # The basket (old mixed code + the codes it was split into) is saved under its own product name
+    df = pd.concat([df.assign(product=name), pd.DataFrame(brows).assign(product=name + BASKET)], ignore_index=True)
     df = df.rename(columns={"time": "month", "I_COMMODITY": "hts", "I_COMMODITY_SDESC": "desc",
                             "CTY_CODE": "cty_code", "CTY_NAME": "country", "GEN_VAL_MO": "value_usd",
                             "GEN_CHA_MO": "freight_ins_usd", "GEN_QY1_MO": "qty",
@@ -86,11 +91,31 @@ def pull(name, p, log):
         df[c] = pd.to_numeric(df[c], errors="coerce").fillna(0)
     # Keep single countries only (Census also sends totals and groups like "EUROPEAN UNION")
     df = df[df["cty_code"].str.fullmatch(r"\d{4}") & (df["cty_code"].astype(str) >= "1000")]
-    df["product"] = name
     log.append({"step": f"US Census ({name})", "ok": True,
                 "note": f"{len(df)} rows, codes {', '.join(sorted(df['hts'].unique()))}"})
     return df[["product", "month", "hts", "desc", "cty_code", "country", "qty", "unit",
                "value_usd", "freight_ins_usd", "duty_usd"]]
+
+
+BASKET = "__basket"
+
+
+def basket_lines(b, last, r3, unit):
+    """Like-for-like YoY for the old mixed code vs the codes it was split into."""
+    if b is None or b.empty:
+        return []
+    m = b.groupby("month")[["qty", "value_usd", "freight_ins_usd"]].sum()
+    m.index = pd.PeriodIndex(m.index, freq="M")
+    n, o = m.loc[lambda x: (x.index >= last - 2) & (x.index <= last)], m.loc[lambda x: (x.index >= last - 14) & (x.index <= last - 12)]
+    if len(n) < 3 or len(o) < 3:
+        return []
+    n, o = n.sum(), o.sum()
+    return ["- **Closest year-over-year read.** Coconut water got its own customs codes on Feb 1, 2026; before that it "
+            "shared one code with other juices. Adding the old code and its replacements together "
+            f"(coconut water is {100 * r3.qty / n.qty:.0f}% of that basket's volume now), last 3 months vs a year ago:",
+            f"  - Basket volume {fp(pct(n.qty, o.qty))}; cost per {unit} {fp(pct(per_l(n.value_usd, n.qty), per_l(o.value_usd, o.qty)))}; "
+            f"freight + insurance per {unit} {fp(pct(per_l(n.freight_ins_usd, n.qty), per_l(o.freight_ins_usd, o.qty)))}. "
+            "Other juices are in there too, so treat it as a direction, not a coconut water number."]
 
 
 def per_l(a, b):
@@ -101,11 +126,15 @@ def pct(a, b):
     return (a / b - 1) * 100 if b and b == b and a == a else float("nan")
 
 
+def usd(x):
+    return "n/a" if x != x else f"${x:.3f}"
+
+
 def fp(x):
     return "n/a" if x != x else f"{x:+.0f}%"
 
 
-def section(name, p, df):
+def section(name, p, df, basket=None):
     L = [f"\n## {p.get('label', name)} ({p.get('ticker', '')})\n"]
     if df.empty:
         L.append("No data yet (see Run status).")
@@ -118,17 +147,20 @@ def section(name, p, df):
              f"Codes: {', '.join(sorted(df['hts'].unique()))}. Quantity unit: {unit}.\n")
     r3 = m.loc[last - 2:last].sum()
     p3 = m.loc[last - 14:last - 12].sum()
+    has_ly = p3.qty > 0
     vol = pct(r3.qty, p3.qty)
     cost = pct(per_l(r3.value_usd, r3.qty), per_l(p3.value_usd, p3.qty))
     frt = pct(per_l(r3.freight_ins_usd, r3.qty), per_l(p3.freight_ins_usd, p3.qty))
     L.append(f"- Volume, last 3 months vs same 3 a year ago: {fp(vol)}")
     L.append(f"- Product cost per {unit} (value paid to sellers): {fp(cost)} "
-             f"(${per_l(r3.value_usd, r3.qty):.3f} vs ${per_l(p3.value_usd, p3.qty):.3f})")
+             f"(${per_l(r3.value_usd, r3.qty):.3f} vs {usd(per_l(p3.value_usd, p3.qty))})")
     L.append(f"- Freight + insurance per {unit}: {fp(frt)} "
-             f"(${per_l(r3.freight_ins_usd, r3.qty):.3f} vs ${per_l(p3.freight_ins_usd, p3.qty):.3f})")
-    L.append(f"- Duty (tariff) per {unit}: ${per_l(r3.duty_usd, r3.qty):.3f} vs ${per_l(p3.duty_usd, p3.qty):.3f}")
+             f"(${per_l(r3.freight_ins_usd, r3.qty):.3f} vs {usd(per_l(p3.freight_ins_usd, p3.qty))})")
+    L.append(f"- Duty (tariff) per {unit}: ${per_l(r3.duty_usd, r3.qty):.3f} vs {usd(per_l(p3.duty_usd, p3.qty))}")
     L.append(f"- Freight as % of product value: {100 * per_l(r3.freight_ins_usd, r3.value_usd):.0f}% "
-             f"vs {100 * per_l(p3.freight_ins_usd, p3.value_usd):.0f}% a year ago")
+             + (f"vs {100 * per_l(p3.freight_ins_usd, p3.value_usd):.0f}% a year ago" if has_ly else "(no year-ago figure)"))
+    if not has_ly:
+        L += basket_lines(basket, last, r3, unit)
     L.append(f"\n| Month | {unit} (m) | YoY | $ per {unit} | Freight per {unit} | Duty per {unit} |\n|---|---:|---:|---:|---:|---:|")
     for mon in m.index[-12:][::-1]:
         v, ly = m.loc[mon], m.loc[mon - 12] if (mon - 12) in m.index else None
@@ -149,7 +181,7 @@ def section(name, p, df):
         if c in b.index:
             then, yoy = f"{b.loc[c, 'share']:.0f}%", fp(pct(v.qty, b.loc[c, "qty"]))
         else:
-            then, yoy = "0%", "new"
+            then, yoy = ("0%", "new") if has_ly else ("n/a", "n/a")
         L.append(f"| {c.title()} | {v.share:.0f}% | {then} | {yoy} | "
                  f"{per_l(v.value_usd, v.qty):.3f} | {per_l(v.freight_ins_usd, v.qty):.3f} |")
     return L
@@ -201,7 +233,8 @@ def main():
          "Official monthly US import data (US Census): liters, price paid, freight + insurance, and duty. "
          "Per-liter cost of product, freight and tariff is the category's gross-margin weather report."]
     for name, p in cfg["products"].items():
-        L += section(name, p, df[df["product"] == name] if len(df) else pd.DataFrame())
+        L += section(name, p, df[df["product"] == name] if len(df) else pd.DataFrame(),
+                     df[df["product"] == name + BASKET] if len(df) else None)
     L += manual(cfg, log)
     bad = [l for l in log if not l["ok"]]
     L.append("\n## Run status\n")

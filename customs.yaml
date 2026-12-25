@@ -13,6 +13,10 @@ products:
     hts_search: COCONUT
     hts_prefix: "200989"
     extra_codes: []
+    # Coconut water only got its own codes on Feb 1, 2026. Before that it was mixed with other
+    # juices in 2009.89.7091, which the US then split into these three. Adding all of them up gives
+    # a fair year-over-year comparison (coconut water + other juices) until Feb 2027.
+    basket_codes: ["2009897091", "2009897095", "2009897097", "2009897099"]
     # Countries to call out by name in the report (the rest are summed as "Other")
     focus_countries: [Philippines, Thailand, Vietnam, Indonesia, Brazil, Sri Lanka, Malaysia]
     years: 4
