@@ -1,5 +1,5 @@
 # DAILY retail price + stock-out tracker (retail_watch.py). Brand store prices, markdowns and
-# sold-outs, plus Kroger and Best Buy once their free keys are added.
+# sold-outs.
 # Free on GitHub's computers, no Claude credits, feeds the Monday digest email.
 # You never need to edit this file; to change WHAT it tracks, edit retail.yaml.
 name: Retail prices and stock-outs
@@ -39,9 +39,6 @@ jobs:
       - name: Run the tracker
         env:
           ALTDATA_CONTACT: ${{ secrets.ALTDATA_CONTACT }}
-          KROGER_CLIENT_ID: ${{ secrets.KROGER_CLIENT_ID }}
-          KROGER_CLIENT_SECRET: ${{ secrets.KROGER_CLIENT_SECRET }}
-          BESTBUY_API_KEY: ${{ secrets.BESTBUY_API_KEY }}
         run: python retail_watch.py
 
       - name: Keep a copy of the report on the run page

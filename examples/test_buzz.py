@@ -89,7 +89,7 @@ try:
     box = why.explain("buzz", md, why.load_rules(ROOT / "why.yaml"))
     # thesis notes live only in the private repo's why.yaml, so here just check the public explanation
     check("lost 17 points" in box, "why box explains the COCO share move")
-    check("YOUTUBE_API_KEY" in md, "report explains the optional YouTube key")
+    check("Off on purpose" in md, "report says the YouTube part is off and why")
 
     # third week: the time budget runs out before comment counts -> posts-only basis, no crash, no fake drop
     STATE["week"] = 0

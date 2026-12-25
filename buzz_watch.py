@@ -12,7 +12,7 @@ What it does, in plain English (runs every Monday on GitHub's free computers):
      everyone equally and the SHARE stays fair. Share gains/losses are the signal.
   4. Tone: of the posts that mention a brand, how many use love/bought/"switched to" words vs
      cancel/returned/"switched from" words. Net tone = (positive - negative) / mentions.
-  5. Video buzz (optional, needs the free YOUTUBE_API_KEY secret): new YouTube videos about each
+  5. Video buzz (OFF: YouTube rules ban keeping the history, see BUZZ.md): new YouTube videos about each
      brand last week and their views. TikTok has no free data feed (see BUZZ.md for why).
   Writes data/buzz/LATEST.md (with a "Why it matters" box from why.yaml) + CSV history.
 
@@ -276,7 +276,7 @@ def report(cfg, week, today, log, quotes, yt_note):
     wk = f"{week:%b %d}-{week + pd.Timedelta(days=6):%b %d, %Y}"
     L = [f"# Social product buzz: {today}\n",
          f"How much each brand was talked about on Reddit in the week of {wk}, next to its rivals in the SAME "
-         "subreddits (share of voice), plus the tone of those mentions and, when the YouTube key is set, new video "
+         "subreddits (share of voice), plus the tone of those mentions and, if the YouTube part is ever on, new video "
          "buzz. Share of voice is the number to watch: it is fair across brands, and it moves before sales do "
          "for consumer products people talk about."]
 
@@ -323,7 +323,7 @@ def report(cfg, week, today, log, quotes, yt_note):
     L.append("\nHow to read it: mentions are Reddit posts (and comments where noted) naming the brand. Net tone runs "
              "from -100 (every mention negative) to +100. Tiny brands (under "
              f"{cfg.get('min_mentions', 8)} mentions a week) are shown but never flagged as movers.")
-    L.append("\nSources: Arctic Shift Reddit archive (free, no key), YouTube Data API (free key, optional). "
+    L.append("\nSources: Arctic Shift Reddit archive (free, no key). "
              "CSV history in data/buzz/ (buzz_weekly.csv, video_weekly.csv, quotes.csv). Guide: BUZZ.md.")
     return "\n".join(L) + "\n"
 
@@ -399,7 +399,9 @@ def main():
 
     # optional video buzz
     key, yt = os.environ.get("YOUTUBE_API_KEY", ""), cfg.get("youtube") or {}
-    yt_note = ("Not set up yet: add the free YOUTUBE_API_KEY secret (3 minutes, steps in BUZZ.md) to count new videos "
+    yt_note = ("Off on purpose: YouTube's API rules don't allow keeping a weekly history of its numbers (see BUZZ.md). "
+               "TikTok has no free data feed for this either." if not yt.get("enabled", True) else
+               "Not set up yet: add the free YOUTUBE_API_KEY secret (3 minutes, steps in BUZZ.md) to count new videos "
                "and views per brand each week. TikTok itself has no free data feed for this.")
     if key and yt.get("enabled", True):
         vrows = []

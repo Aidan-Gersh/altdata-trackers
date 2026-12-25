@@ -797,14 +797,14 @@ def main():
         L += ["", "## Longer history from the Wayback Machine (first page of each store's product list)\n"] + wb
     L += ["", "## Kroger shelves (official API)\n"]
     try:
-        L += kroger(cfg, log) or ["- Not set up (add kroger: in retail.yaml)."]
+        L += kroger(cfg, log) or ["- Off on purpose: Kroger's rules ban saving its prices as a history (see RETAIL_PRICES.md)."]
     except Exception as e:
         traceback.print_exc()
         log.append({"step": "kroger", "ok": False, "note": str(e)[:200]})
         L.append(f"- Kroger failed today: {str(e)[:150]}")
     L += ["", "## Best Buy (official API)\n"]
     try:
-        L += bestbuy(cfg, log) or ["- Not set up (add bestbuy: in retail.yaml)."]
+        L += bestbuy(cfg, log) or ["- Off on purpose: Best Buy's rules ban keeping its data over 72 hours (see RETAIL_PRICES.md)."]
     except Exception as e:
         traceback.print_exc()
         log.append({"step": "bestbuy", "ok": False, "note": str(e)[:200]})

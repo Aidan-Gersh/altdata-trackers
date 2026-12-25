@@ -45,7 +45,6 @@ jobs:
       - name: Run the tracker
         env:
           ALTDATA_CONTACT: ${{ secrets.ALTDATA_CONTACT }}
-          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: python buzz_watch.py
 
       - name: Save the new data into the repo

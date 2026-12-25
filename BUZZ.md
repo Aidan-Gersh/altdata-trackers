@@ -32,21 +32,16 @@ Report: `data/buzz/LATEST.md` (also on Pitch HQ and in the Monday email). Runs e
 
 There is no free, allowed way to read TikTok counts from a script. TikTok's Research API is only
 for approved academic projects; TikTok's Creative Center shows just the top 3 trending hashtags to
-logged-out visitors, and reading its hidden endpoints would break its rules. So the tracker uses
-**YouTube** (which includes Shorts, the closest public cousin of TikTok) as the short-video stand-in,
-through Google's official free API. If you ever get TikTok Research API access through a Michigan
+logged-out visitors, and reading its hidden endpoints would break its rules. So the tracker
+sticks to Reddit. If you ever get TikTok Research API access through a Michigan
 faculty project, it can be added as another source.
 
-### Turning on YouTube video buzz (optional, free, about 3 minutes; waits on you)
+### YouTube video buzz is off on purpose
 
-1. Go to https://console.cloud.google.com/ and sign in with any Google account.
-2. Top bar: **Select a project > New project**, name it `altdata`, click **Create**.
-3. Search bar: type **YouTube Data API v3**, open it, click **Enable**.
-4. Left menu: **Credentials > Create credentials > API key**. Copy the key.
-5. On github.com open this repo: **Settings > Secrets and variables > Actions > New repository
-   secret**. Name: `YOUTUBE_API_KEY`, value: paste the key, click **Add secret**.
-
-It uses about 4,700 of the 10,000 free daily units, once a week, so it never costs money.
+Checked Dec 2026: [YouTube's API rules](https://developers.google.com/youtube/terms/developer-policies)
+say an app like this can't keep view statistics for more than 30 days (III.E.4.b) or add up numbers
+across different channels (III.E.2.a). This tracker saves a weekly history in a public repo, so it
+would break both. No key is needed; the Reddit part is the tracker.
 
 ## Changing what it tracks
 

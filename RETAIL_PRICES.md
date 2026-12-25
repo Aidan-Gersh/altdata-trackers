@@ -2,8 +2,7 @@
 
 **What it answers:** Is a brand raising prices (pricing power), discounting more (demand or
 inventory trouble), or running out of stock (supply trouble), and is it the brand or the whole
-category? Every day, for 22 brand online stores (13 owned by public companies, 9 private peers), plus real Kroger store shelves and Best Buy once
-you add two free keys.
+category? Every day, for 22 brand online stores (13 owned by public companies, 9 private peers).
 
 **Where to read it:** `data/retail_prices/LATEST.md` (also on Pitch HQ and in the Monday email).
 The top section, "What moved", lists only things that crossed a threshold; each comes with a
@@ -27,7 +26,7 @@ row per store per day.
 **Being polite:** it reads each site's robots.txt first and skips anything it disallows, waits at
 least a second between requests, and sends an honest name tag (never pretends to be a browser).
 Amazon, Walmart, Target, Costco and other retailers whose terms ban robots are never scraped; the
-Kroger and Best Buy parts use their official APIs instead.
+Kroger and Best Buy are left out because their API rules ban saving a price history (see below).
 
 ## How to read the scoreboard
 
@@ -56,33 +55,20 @@ copies of that store's product list (last 3 years). On Dec 16 it found none for 
 checked (the Archive rarely saves these lists), so in practice history starts on Dec 16, 2026 and
 builds every day.
 
-## One-time setup (waiting on you, optional): two free keys
+## Kroger and Best Buy: off on purpose (no keys needed)
 
-The brand-store part works now. These two add real store shelves:
+Checked Dec 2026. Both offer free keys, but their rules ban what this tracker does, which is save
+a daily price history in a public repo:
+- [Kroger](https://developer.kroger.com/terms), section 5e: no building databases or permanent copies.
+- [Best Buy](https://developer.bestbuy.com/legal): nothing stored for more than 72 hours, no redistributing.
 
-**Kroger** (shelf price, promo price, in stock / low / out of stock at 10 Kroger-family stores
-across the country: Kroger, Ralphs, King Soopers, Harris Teeter, QFC...)
-1. Go to https://developer.kroger.com, click **Sign up**, make a free account with your email.
-2. Click **Register an application** (or "Create App"). Name: `altdata-watchers`. Environment:
-   **Production**. Tick the **Product** API (and Locations if listed). Redirect URL: `http://localhost`.
-3. Copy the **Client ID** and **Client Secret** it shows.
-4. In GitHub: repo `altdata-watchers` > **Settings** > **Secrets and variables** > **Actions** >
-   **New repository secret**. Add `KROGER_CLIENT_ID` (paste the ID), then `KROGER_CLIENT_SECRET`
-   (paste the secret).
-
-**Best Buy** (price, sale price, sold out online for Sonos, GoPro, Logitech, Corsair, Garmin)
-1. Go to https://developer.bestbuy.com, click **Get API Key**, sign up with your email and confirm it.
-2. Copy the key from your dashboard.
-3. Add it as repository secret `BESTBUY_API_KEY` (same steps as above).
-
-Then **Actions** > **Retail prices and stock-outs** > **Run workflow**.
+For a pitch, check a few shelf prices by hand on kroger.com or in a store and note the date.
 
 ## Change what it tracks (`retail.yaml`)
 
 - Add a brand: one line under `stores:` with its site, the ticker that owns it (or `private` for a
   peer) and a `group:` so it's compared with the right peers.
 - Change what counts as "notable" under `thresholds:`.
-- Add Kroger categories under `kroger: searches:` and map brand names to tickers under `brands:`.
 
 ## Limits (read before quoting a number)
 - A brand's own store is a small share of sales for most consumer brands (Vita Coco sells mostly
