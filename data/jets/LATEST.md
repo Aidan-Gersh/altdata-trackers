@@ -1,8 +1,8 @@
-# Corporate jet tracker: 2026-12-25
+# Corporate jet tracker: 2026-12-26
 
 Where company-owned jets flew, from free open flight data (adsb.lol). A company jet landing again and again near ANOTHER company's headquarters is a classic early sign of deal talks (M&A, partnerships, activist or financing meetings). Only company-registered planes; planes on the FAA privacy lists are skipped.
 
-Data through 2026-12-24 (18 days in this report, 18 days of history). 57 company planes from 22 companies made 1496 flights.
+Data through 2026-12-25 (19 days in this report, 19 days of history). 57 company planes from 22 companies made 1573 flights.
 
 ## Deal trips (a company's jet landed near another company's HQ)
 
@@ -35,6 +35,9 @@ Data through 2026-12-24 (18 days in this report, 18 days of history). 57 company
 | Bank of America (BAC) | Palantir Technologies (PLTR) | 1 | 2026-12-22 | North Perry Airport (KHWO) | too early to tell | 0 | N453BA |
 | Cummins (CMI) | Palantir Technologies (PLTR) | 1 | 2026-12-21 | Fort Lauderdale Hollywood International Airport (KFLL) | too early to tell | 0 | N304CE |
 | Jack Henry & Associates (JKHY) | Deckers Brands (DECK) | 1 | 2026-12-20 | Santa Barbara Municipal Airport (KSBA) | too early to tell | 0 | N897JH |
+| Jack Henry & Associates (JKHY) | Las Vegas Sands (LVS) | 1 | 2026-12-25 | Henderson Executive Airport (KHND) | too early to tell | 2 | N897JH |
+| Jack Henry & Associates (JKHY) | MGM Resorts (MGM) | 1 | 2026-12-25 | Henderson Executive Airport (KHND) | too early to tell | 2 | N897JH |
+| Jack Henry & Associates (JKHY) | Wynn Resorts (WYNN) | 1 | 2026-12-25 | Henderson Executive Airport (KHND) | too early to tell | 2 | N897JH |
 | Amazon (AMZN) | Fifth Third Bancorp (FITB) | 1 | 2026-12-23 | Cincinnati Northern Kentucky International Airport (KCVG) | too early to tell | 2 | N661AZ |
 | Amazon (AMZN) | Kroger (KR) | 1 | 2026-12-23 | Cincinnati Northern Kentucky International Airport (KCVG) | too early to tell | 2 | N661AZ |
 | Amazon (AMZN) | Procter & Gamble (PG) | 1 | 2026-12-23 | Cincinnati Northern Kentucky International Airport (KCVG) | too early to tell | 2 | N661AZ |
@@ -44,9 +47,6 @@ Data through 2026-12-24 (18 days in this report, 18 days of history). 57 company
 | Jack Henry & Associates (JKHY) | Walt Disney Company (The) (DIS) | 1 | 2026-12-21 | Van Nuys Airport (KVNY) | too early to tell | 2 | N897JH |
 | Jack Henry & Associates (JKHY) | Live Nation Entertainment (LYV) | 1 | 2026-12-21 | Van Nuys Airport (KVNY) | too early to tell | 2 | N897JH |
 | Jack Henry & Associates (JKHY) | Public Storage (PSA) | 1 | 2026-12-21 | Van Nuys Airport (KVNY) | too early to tell | 2 | N897JH |
-| Cummins (CMI) | Erie Indemnity (ERIE) | 1 | 2026-12-17 | Erie International Tom Ridge Field (KERI) | too early to tell | 0 | N804CE |
-| Huntington Bancshares (HBAN) | Darden Restaurants (DRI) | 1 | 2026-12-13 | Orlando International Airport (KMCO) | too early to tell | 0 | N866HB |
-| Chevron Corporation (CVX) | Entergy (ETR) | 1 | 2026-12-11 | Amax Metals Recovery Inc. Heliport (LS73) | too early to tell | 0 | N639NA |
 
 ## Your names
 
@@ -54,7 +54,7 @@ No company jets owned by or visiting your watchlist names this period (many smal
 
 ## Flying much more than usual
 
-Needs 5+ weeks of history to compare (have 18 days).
+Needs 5+ weeks of history to compare (have 19 days).
 
 ## Trips abroad (last 7 days)
 
@@ -76,7 +76,7 @@ Landings near 4+ headquarters (New York, Chicago, Bay Area...): bankers, lawyers
 
 ## Fleet followed
 
-22 companies with a jet seen flying this period. Busiest: Quest Diagnostics (17 planes, 1031 flights), Jack Henry & Associates (6 planes, 126 flights), Chevron Corporation (7 planes, 58 flights), Micron Technology (3 planes, 50 flights), Cummins (5 planes, 38 flights), ConocoPhillips (1 planes, 33 flights), Amazon (1 planes, 27 flights), Weyerhaeuser (1 planes, 22 flights), Quanta Services (1 planes, 16 flights), Brown & Brown (3 planes, 16 flights), Huntington Bancshares (1 planes, 15 flights), Globe Life (1 planes, 9 flights)
+22 companies with a jet seen flying this period. Busiest: Quest Diagnostics (17 planes, 1103 flights), Jack Henry & Associates (6 planes, 129 flights), Chevron Corporation (7 planes, 59 flights), Micron Technology (3 planes, 50 flights), Cummins (5 planes, 38 flights), ConocoPhillips (1 planes, 33 flights), Amazon (1 planes, 27 flights), Weyerhaeuser (1 planes, 22 flights), Quanta Services (1 planes, 16 flights), Brown & Brown (3 planes, 16 flights), Huntington Bancshares (1 planes, 15 flights), Globe Life (1 planes, 9 flights)
 
 Full flight log: `data/jets/flights/`. Owner names matched to each ticker: `data/jets/owners_seen.csv` (spot a wrong match? add the word to skip_owner_words in jets.yaml).
 
@@ -84,6 +84,6 @@ Full flight log: `data/jets/flights/`. Owner names matched to each ticker: `data
 
 2 steps worked, 0 failed.
 - companies: 506 companies; HQ found for 481 (no US map spot, mostly based abroad: ACN, ALLE, AMCR, AON, APTV, ACGL, XYZ, CB, CRH, ETN, EG, GRMN)
-- archive 2026-12-24: 41,709 planes read (2.8 GB), 19,163 with an owner name, 16 company planes kept, 8 skipped for FAA privacy (LADD/PIA)
+- archive 2026-12-25: 34,407 planes read (2.3 GB), 14,887 with an owner name, 16 company planes kept, 2 skipped for FAA privacy (LADD/PIA)
 
 Sources: adsb.lol open flight archive (github.com/adsblol, ODbL 1.0); owner names from the FAA registry as carried in that archive; S&P 500 list + HQ cities (github.com/datasets); airports (OurAirports); SEC company names. Caveats: executives also fly charter and fractional jets (invisible here), many companies own jets through trusts, and a trip can be a customer, a board seat, a banker, or a vacation.
