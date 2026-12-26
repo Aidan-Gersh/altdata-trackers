@@ -188,6 +188,7 @@ BOOT,bootbarn.com,2026-11-12,13906
 BOOT,bootbarn.com,2026-11-11,13883
 BOOT,bootbarn.com,2026-11-10,14054
 BOOT,bootbarn.com,2026-11-09,14214
+PODD,omnipod.com,2026-12-25,130894
 PODD,omnipod.com,2026-12-24,130891
 PODD,omnipod.com,2026-12-23,131020
 PODD,omnipod.com,2026-12-22,132224
@@ -227,6 +228,7 @@ PODD,omnipod.com,2026-11-19,136721
 PODD,omnipod.com,2026-11-18,136822
 PODD,omnipod.com,2026-11-17,137207
 PODD,omnipod.com,2026-11-16,137665
+PODD,insulet.com,2026-12-25,170630
 PODD,insulet.com,2026-12-24,171705
 PODD,insulet.com,2026-12-23,175092
 PODD,insulet.com,2026-12-22,179619
@@ -266,6 +268,7 @@ PODD,insulet.com,2026-11-19,161442
 PODD,insulet.com,2026-11-18,162419
 PODD,insulet.com,2026-11-17,163830
 PODD,insulet.com,2026-11-16,162268
+TNDM,tandemdiabetes.com,2026-12-25,43865
 TNDM,tandemdiabetes.com,2026-12-24,43838
 TNDM,tandemdiabetes.com,2026-12-23,43877
 TNDM,tandemdiabetes.com,2026-12-22,44220
@@ -305,6 +308,7 @@ TNDM,tandemdiabetes.com,2026-11-19,44455
 TNDM,tandemdiabetes.com,2026-11-18,44521
 TNDM,tandemdiabetes.com,2026-11-17,44645
 TNDM,tandemdiabetes.com,2026-11-16,44741
+COCO,vitacoco.com,2026-12-25,405924
 COCO,vitacoco.com,2026-12-24,408402
 COCO,vitacoco.com,2026-12-23,409951
 COCO,vitacoco.com,2026-12-22,414410
@@ -344,6 +348,7 @@ COCO,vitacoco.com,2026-11-19,394258
 COCO,vitacoco.com,2026-11-18,396691
 COCO,vitacoco.com,2026-11-17,398229
 COCO,vitacoco.com,2026-11-16,400751
+HARMLESS (private),harmlessharvest.com,2026-12-25,678183
 HARMLESS (private),harmlessharvest.com,2026-12-24,673759
 HARMLESS (private),harmlessharvest.com,2026-12-23,668552
 HARMLESS (private),harmlessharvest.com,2026-12-22,663191
@@ -383,6 +388,7 @@ HARMLESS (private),harmlessharvest.com,2026-11-19,941900
 HARMLESS (private),harmlessharvest.com,2026-11-18,980844
 HARMLESS (private),harmlessharvest.com,2026-11-17,989995
 HARMLESS (private),harmlessharvest.com,2026-11-16,1000818
+207940.KS,samsungbiologics.com,2026-12-25,434097
 207940.KS,samsungbiologics.com,2026-12-24,437862
 207940.KS,samsungbiologics.com,2026-12-23,443641
 207940.KS,samsungbiologics.com,2026-12-22,447652
@@ -422,6 +428,7 @@ HARMLESS (private),harmlessharvest.com,2026-11-16,1000818
 207940.KS,samsungbiologics.com,2026-11-18,480533
 207940.KS,samsungbiologics.com,2026-11-17,479680
 207940.KS,samsungbiologics.com,2026-11-16,475665
+LONN.SW,lonza.com,2026-12-25,65207
 LONN.SW,lonza.com,2026-12-24,64632
 LONN.SW,lonza.com,2026-12-23,64166
 LONN.SW,lonza.com,2026-12-22,63696
@@ -461,6 +468,7 @@ LONN.SW,lonza.com,2026-11-19,58796
 LONN.SW,lonza.com,2026-11-18,59286
 LONN.SW,lonza.com,2026-11-17,59813
 LONN.SW,lonza.com,2026-11-16,60335
+ABNB,airbnb.com,2026-12-25,767
 ABNB,airbnb.com,2026-12-24,775
 ABNB,airbnb.com,2026-12-23,755
 ABNB,airbnb.com,2026-12-22,777
@@ -500,6 +508,7 @@ ABNB,airbnb.com,2026-11-19,748
 ABNB,airbnb.com,2026-11-18,767
 ABNB,airbnb.com,2026-11-17,769
 ABNB,airbnb.com,2026-11-16,768
+EXPE,vrbo.com,2026-12-25,3333
 EXPE,vrbo.com,2026-12-24,3335
 EXPE,vrbo.com,2026-12-23,3363
 EXPE,vrbo.com,2026-12-22,3361
@@ -539,6 +548,7 @@ EXPE,vrbo.com,2026-11-19,3169
 EXPE,vrbo.com,2026-11-18,3160
 EXPE,vrbo.com,2026-11-17,3156
 EXPE,vrbo.com,2026-11-16,3155
+EXPE,expedia.com,2026-12-25,2557
 EXPE,expedia.com,2026-12-24,2555
 EXPE,expedia.com,2026-12-23,2505
 EXPE,expedia.com,2026-12-22,2507
@@ -578,6 +588,7 @@ EXPE,expedia.com,2026-11-19,2401
 EXPE,expedia.com,2026-11-18,2410
 EXPE,expedia.com,2026-11-17,2401
 EXPE,expedia.com,2026-11-16,2376
+BKNG,booking.com,2026-12-25,302
 BKNG,booking.com,2026-12-24,302
 BKNG,booking.com,2026-12-23,302
 BKNG,booking.com,2026-12-22,303
@@ -617,6 +628,7 @@ BKNG,booking.com,2026-11-19,296
 BKNG,booking.com,2026-11-18,296
 BKNG,booking.com,2026-11-17,297
 BKNG,booking.com,2026-11-16,295
+BROS,dutchbros.com,2026-12-25,36630
 BROS,dutchbros.com,2026-12-24,36378
 BROS,dutchbros.com,2026-12-23,36517
 BROS,dutchbros.com,2026-12-22,36474
@@ -656,6 +668,7 @@ BROS,dutchbros.com,2026-11-19,37066
 BROS,dutchbros.com,2026-11-18,37075
 BROS,dutchbros.com,2026-11-17,37096
 BROS,dutchbros.com,2026-11-16,37020
+SBUX,starbucks.com,2026-12-25,2991
 SBUX,starbucks.com,2026-12-24,3023
 SBUX,starbucks.com,2026-12-23,3027
 SBUX,starbucks.com,2026-12-22,3021
@@ -695,6 +708,7 @@ SBUX,starbucks.com,2026-11-19,2576
 SBUX,starbucks.com,2026-11-18,2595
 SBUX,starbucks.com,2026-11-17,2596
 SBUX,starbucks.com,2026-11-16,2595
+MTCH,tinder.com,2026-12-25,4080
 MTCH,tinder.com,2026-12-24,4153
 MTCH,tinder.com,2026-12-23,4216
 MTCH,tinder.com,2026-12-22,4288
@@ -734,6 +748,7 @@ MTCH,tinder.com,2026-11-19,10231
 MTCH,tinder.com,2026-11-18,10246
 MTCH,tinder.com,2026-11-17,10251
 MTCH,tinder.com,2026-11-16,10257
+MTCH,hinge.co,2026-12-25,53310
 MTCH,hinge.co,2026-12-24,53344
 MTCH,hinge.co,2026-12-23,53327
 MTCH,hinge.co,2026-12-22,53385
@@ -773,6 +788,7 @@ MTCH,hinge.co,2026-11-19,67634
 MTCH,hinge.co,2026-11-18,68478
 MTCH,hinge.co,2026-11-17,69545
 MTCH,hinge.co,2026-11-16,70565
+MTCH,match.com,2026-12-25,3061
 MTCH,match.com,2026-12-24,3195
 MTCH,match.com,2026-12-23,3398
 MTCH,match.com,2026-12-22,3556
@@ -812,6 +828,7 @@ MTCH,match.com,2026-11-19,3885
 MTCH,match.com,2026-11-18,3879
 MTCH,match.com,2026-11-17,3821
 MTCH,match.com,2026-11-16,3834
+BMBL,bumble.com,2026-12-25,3793
 BMBL,bumble.com,2026-12-24,3570
 BMBL,bumble.com,2026-12-23,3672
 BMBL,bumble.com,2026-12-22,3465
@@ -851,6 +868,7 @@ BMBL,bumble.com,2026-11-19,3573
 BMBL,bumble.com,2026-11-18,3695
 BMBL,bumble.com,2026-11-17,3667
 BMBL,bumble.com,2026-11-16,3490
+SIG,kay.com,2026-12-25,32501
 SIG,kay.com,2026-12-24,32413
 SIG,kay.com,2026-12-23,32262
 SIG,kay.com,2026-12-22,32208
@@ -890,6 +908,7 @@ SIG,kay.com,2026-11-19,33104
 SIG,kay.com,2026-11-18,33113
 SIG,kay.com,2026-11-17,33014
 SIG,kay.com,2026-11-16,33037
+SIG,zales.com,2026-12-25,33574
 SIG,zales.com,2026-12-24,33582
 SIG,zales.com,2026-12-23,33528
 SIG,zales.com,2026-12-22,33372
@@ -929,6 +948,7 @@ SIG,zales.com,2026-11-19,40138
 SIG,zales.com,2026-11-18,40502
 SIG,zales.com,2026-11-17,40897
 SIG,zales.com,2026-11-16,41273
+SIG,jared.com,2026-12-25,38245
 SIG,jared.com,2026-12-24,38472
 SIG,jared.com,2026-12-23,38256
 SIG,jared.com,2026-12-22,38243
@@ -968,6 +988,7 @@ SIG,jared.com,2026-11-19,47118
 SIG,jared.com,2026-11-18,47681
 SIG,jared.com,2026-11-17,48172
 SIG,jared.com,2026-11-16,49033
+CPRT,copart.com,2026-12-25,6197
 CPRT,copart.com,2026-12-24,6202
 CPRT,copart.com,2026-12-23,6227
 CPRT,copart.com,2026-12-22,6258
@@ -1007,6 +1028,7 @@ CPRT,copart.com,2026-11-19,5996
 CPRT,copart.com,2026-11-18,6013
 CPRT,copart.com,2026-11-17,6023
 CPRT,copart.com,2026-11-16,6030
+RBA,iaai.com,2026-12-25,12213
 RBA,iaai.com,2026-12-24,12281
 RBA,iaai.com,2026-12-23,12364
 RBA,iaai.com,2026-12-22,12455
@@ -1046,6 +1068,7 @@ RBA,iaai.com,2026-11-19,13055
 RBA,iaai.com,2026-11-18,13130
 RBA,iaai.com,2026-11-17,13314
 RBA,iaai.com,2026-11-16,13316
+DRVN,take5.com,2026-12-25,204920
 DRVN,take5.com,2026-12-24,205192
 DRVN,take5.com,2026-12-23,204287
 DRVN,take5.com,2026-12-22,204119
@@ -1085,6 +1108,7 @@ DRVN,take5.com,2026-11-19,210061
 DRVN,take5.com,2026-11-18,209819
 DRVN,take5.com,2026-11-17,210308
 DRVN,take5.com,2026-11-16,212173
+DRVN,drivenbrands.com,2026-12-25,286584
 DRVN,drivenbrands.com,2026-12-24,285531
 DRVN,drivenbrands.com,2026-12-23,285038
 DRVN,drivenbrands.com,2026-12-22,284900
@@ -1124,6 +1148,7 @@ DRVN,drivenbrands.com,2026-11-19,277268
 DRVN,drivenbrands.com,2026-11-18,277103
 DRVN,drivenbrands.com,2026-11-17,279590
 DRVN,drivenbrands.com,2026-11-16,279444
+ONON,on.com,2026-12-25,10277
 ONON,on.com,2026-12-24,10291
 ONON,on.com,2026-12-23,10324
 ONON,on.com,2026-12-22,10381
@@ -1163,6 +1188,7 @@ ONON,on.com,2026-11-19,11900
 ONON,on.com,2026-11-18,11829
 ONON,on.com,2026-11-17,11788
 ONON,on.com,2026-11-16,11676
+DECK,hoka.com,2026-12-25,9125
 DECK,hoka.com,2026-12-24,9538
 DECK,hoka.com,2026-12-23,10100
 DECK,hoka.com,2026-12-22,10325
@@ -1202,6 +1228,7 @@ DECK,hoka.com,2026-11-19,15474
 DECK,hoka.com,2026-11-18,15454
 DECK,hoka.com,2026-11-17,15424
 DECK,hoka.com,2026-11-16,15406
+BOOT,bootbarn.com,2026-12-25,12948
 BOOT,bootbarn.com,2026-12-24,12886
 BOOT,bootbarn.com,2026-12-23,12869
 BOOT,bootbarn.com,2026-12-22,12846
