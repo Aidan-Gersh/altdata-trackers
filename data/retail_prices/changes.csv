@@ -2777,3 +2777,661 @@ run_date,store,ticker,variant_id,product,variant,core,event,old,new
 2026-12-25,Stanley,private,53975062839656,The IceFlow® Bottle with Flip Straw Lid | 16 OZ,Honeycomb,True,new_item,,30.0
 2026-12-25,Stanley,private,53975062872424,The IceFlow® Bottle with Flip Straw Lid | 16 OZ,Mellow Melon,True,new_item,,30.0
 2026-12-25,Stanley,private,53975062905192,The IceFlow® Bottle with Flip Straw Lid | 16 OZ,Pale Tide,True,new_item,,30.0
+2026-12-26,Olipop,private,42468536975519,Crisp Apple,12 Pack,True,sold_out,,
+2026-12-26,Ghost,KDP,46333412245681,GHOST® CORE FLANNEL | PLAID,L / Plaid,True,sold_out,,
+2026-12-26,Ghost,KDP,47212650365105,GHOST® IVY HOODIE | BONE,L / Bone,False,sold_out,,
+2026-12-26,Ghost,KDP,47660491145393,GHOST® COASTLINE TEE | DUSTY ACAI,L / Dusty Acai,False,sold_out,,
+2026-12-26,Black Rifle Coffee,BRCB,42684862038112,Black Rifle AR PVC Patch,Default Title,True,markdown_end,5.59,7.99
+2026-12-26,Black Rifle Coffee,BRCB,42684862103648,Ghost Army Sticker Pack,Default Title,False,new_item,,10.0
+2026-12-26,Black Rifle Coffee,BRCB,42684863610976,"Die-Cut Gun Sheet (8.5x11"")",Default Title,True,new_item,,10.0
+2026-12-26,Black Rifle Coffee,BRCB,42684865282144,Bad Moon x BRCC Sticker Pack 66,Default Title,False,new_item,,10.0
+2026-12-26,Black Rifle Coffee,BRCB,42684867739744,Christmas Morning Sticker Pack,Default Title,False,new_item,,10.0
+2026-12-26,Black Rifle Coffee,BRCB,42684869050464,Yeti Reticle Rambler Jr Kids Water Bottle,Navy / 12 oz,True,new_item,,35.0
+2026-12-26,Black Rifle Coffee,BRCB,42684869083232,Yeti Reticle Rambler Jr Kids Water Bottle,Seafoam / 12 oz,True,new_item,,35.0
+2026-12-26,Black Rifle Coffee,BRCB,42684869214304,BRCC Bolt Midweight Pullover Hoodie,Heather Gray / S,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684869247072,BRCC Bolt Midweight Pullover Hoodie,Military Green / S,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684869279840,BRCC Bolt Midweight Pullover Hoodie,Heather Gray / M,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684869312608,BRCC Bolt Midweight Pullover Hoodie,Military Green / M,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684869345376,BRCC Bolt Midweight Pullover Hoodie,Heather Gray / L,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684869378144,BRCC Bolt Midweight Pullover Hoodie,Military Green / L,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684869410912,BRCC Bolt Midweight Pullover Hoodie,Heather Gray / XL,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684869443680,BRCC Bolt Midweight Pullover Hoodie,Military Green / XL,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684869476448,BRCC Bolt Midweight Pullover Hoodie,Heather Gray / 2XL,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684869509216,BRCC Bolt Midweight Pullover Hoodie,Military Green / 2XL,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684869541984,BRCC Bolt Midweight Pullover Hoodie,Heather Gray / 3XL,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684869574752,BRCC Bolt Midweight Pullover Hoodie,Military Green / 3XL,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684871606368,Grenade Waffle Fleece Quarter Zip Pullover,Black Tiger Camo / 2XL,True,sold_out,,
+2026-12-26,Black Rifle Coffee,BRCB,42684872753248,Thirty Presents Out,Ground / 12oz,True,markdown_end,10.79,17.99
+2026-12-26,Black Rifle Coffee,BRCB,42684872786016,Thirty Presents Out,Whole Bean / 12oz,True,markdown_end,10.79,17.99
+2026-12-26,Black Rifle Coffee,BRCB,42684873343072,30 Seconds Out x BRCC Sticker Pack 64,Default Title,False,new_item,,10.0
+2026-12-26,Black Rifle Coffee,BRCB,42684875210848,Marine 250th 2025 Sticker Pack 87,Default Title,False,new_item,,10.0
+2026-12-26,Black Rifle Coffee,BRCB,42684878815328,Team Room Design Sticker Pack,Default Title,False,new_item,,10.0
+2026-12-26,Black Rifle Coffee,BRCB,42684879437920,"BRCC 6"" Shorts",Chocolate Chip / S,True,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684879470688,"BRCC 6"" Shorts",Tiger Camo / S,True,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684879503456,"BRCC 6"" Shorts",Chocolate Chip / M,True,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684879536224,"BRCC 6"" Shorts",Tiger Camo / M,True,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684879568992,"BRCC 6"" Shorts",Chocolate Chip / L,True,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684879601760,"BRCC 6"" Shorts",Tiger Camo / L,True,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684879634528,"BRCC 6"" Shorts",Chocolate Chip / XL,True,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684879667296,"BRCC 6"" Shorts",Desert Tiger Camo / XL,True,new_item,,54.99
+2026-12-26,Black Rifle Coffee,BRCB,42684879700064,"BRCC 6"" Shorts",Tiger Camo / XL,True,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684879732832,"BRCC 6"" Shorts",Chocolate Chip / 2XL,True,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684879765600,"BRCC 6"" Shorts",Desert Tiger Camo / 2XL,True,new_item,,54.99
+2026-12-26,Black Rifle Coffee,BRCB,42684879798368,"BRCC 6"" Shorts",Tiger Camo / 2XL,True,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684879831136,"BRCC 6"" Shorts",Black Tiger Camo / XL,True,new_item,,54.99
+2026-12-26,Black Rifle Coffee,BRCB,42684879863904,"BRCC 6"" Shorts",Black Tiger Camo / 2XL,True,new_item,,54.99
+2026-12-26,Black Rifle Coffee,BRCB,42684881010784,Vanitas or Vanquish Sticker Pack 68,Default Title,False,new_item,,10.0
+2026-12-26,Black Rifle Coffee,BRCB,42684881240160,Spooky Brew Sticker Pack,Default Title,False,new_item,,10.0
+2026-12-26,Black Rifle Coffee,BRCB,42684882387040,BRCC Bolt Snapback Hat,Default Title,False,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42684883173472,Arrowhead Jogger Sweatshorts (Yellow Print),XS,True,new_item,,39.99
+2026-12-26,Black Rifle Coffee,BRCB,42684883206240,Arrowhead Jogger Sweatshorts (Yellow Print),S,True,new_item,,39.99
+2026-12-26,Black Rifle Coffee,BRCB,42684883304544,BRCC Polo,Black / S,True,new_item,,49.99
+2026-12-26,Black Rifle Coffee,BRCB,42684883337312,BRCC Polo,Navy / S,True,new_item,,49.99
+2026-12-26,Black Rifle Coffee,BRCB,42684883501152,"BRCC 18"" X 24"" Poster",Just Black,True,new_item,,19.99
+2026-12-26,Black Rifle Coffee,BRCB,42684883533920,"BRCC 18"" X 24"" Poster",Wakin' The Neighbors,True,new_item,,19.99
+2026-12-26,Black Rifle Coffee,BRCB,42684883566688,"BRCC 18"" X 24"" Poster",Death Pot,True,new_item,,19.99
+2026-12-26,Black Rifle Coffee,BRCB,42684883599456,"BRCC 18"" X 24"" Poster",Tactisquatch,True,new_item,,19.99
+2026-12-26,Black Rifle Coffee,BRCB,42684883632224,"BRCC 18"" X 24"" Poster",Dictator Geisha,True,new_item,,19.99
+2026-12-26,Black Rifle Coffee,BRCB,42684883959904,BRCC 69 Operator T-Shirt,S,False,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42684883992672,BRCC 69 Operator T-Shirt,M,False,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42684884025440,BRCC 69 Operator T-Shirt,L,False,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42684884058208,BRCC 69 Operator T-Shirt,XL,False,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42684884090976,BRCC 69 Operator T-Shirt,2XL,False,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42684884123744,BRCC 69 Operator T-Shirt,3XL,False,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42684884811872,BRCC 69 Operator Pullover Hoodie,S,False,new_item,,54.99
+2026-12-26,Black Rifle Coffee,BRCB,42684884844640,BRCC 69 Operator Pullover Hoodie,M,False,new_item,,54.99
+2026-12-26,Black Rifle Coffee,BRCB,42684884877408,BRCC 69 Operator Pullover Hoodie,L,False,new_item,,54.99
+2026-12-26,Black Rifle Coffee,BRCB,42684884910176,BRCC 69 Operator Pullover Hoodie,XL,False,new_item,,54.99
+2026-12-26,Black Rifle Coffee,BRCB,42684884942944,BRCC 69 Operator Pullover Hoodie,2XL,False,new_item,,54.99
+2026-12-26,Black Rifle Coffee,BRCB,42684884975712,BRCC 69 Operator Pullover Hoodie,3XL,False,new_item,,54.99
+2026-12-26,Black Rifle Coffee,BRCB,42684885467232,Grim Sipper T-Shirt 2.0,S,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684885500000,Grim Sipper T-Shirt 2.0,M,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684885532768,Grim Sipper T-Shirt 2.0,L,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684885565536,Grim Sipper T-Shirt 2.0,XL,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684885598304,Grim Sipper T-Shirt 2.0,2XL,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684885631072,Grim Sipper T-Shirt 2.0,3XL,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684886057056,Blackbeard Flag T-Shirt,S,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,42684886089824,Blackbeard Flag T-Shirt,M,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,42684886122592,Blackbeard Flag T-Shirt,3XL,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,42684886188128,CAF Skull T-Shirt,Coal / S,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684886220896,CAF Skull T-Shirt,Coal / M,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684886253664,CAF Skull T-Shirt,Coal / L,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684886286432,CAF Skull T-Shirt,Coal / XL,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684886319200,CAF Skull T-Shirt,Coal / 2XL,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684886351968,CAF Skull T-Shirt,Coal / 3XL,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684890480736,Give Me Coffee Secret Water T-Shirt,S,False,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42684890513504,Give Me Coffee Secret Water T-Shirt,M,False,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42684890546272,Give Me Coffee Secret Water T-Shirt,L,False,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42684890579040,Give Me Coffee Secret Water T-Shirt,XL,False,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42684890611808,Give Me Coffee Secret Water T-Shirt,2XL,False,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42684890644576,Give Me Coffee Secret Water T-Shirt,3XL,False,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42684893560928,Cup of Death 2.0 T-Shirt,S,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,42684893593696,Cup of Death 2.0 T-Shirt,M,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,42684893626464,Cup of Death 2.0 T-Shirt,L,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,42684893659232,Cup of Death 2.0 T-Shirt,XL,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,42684893692000,Cup of Death 2.0 T-Shirt,2XL,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,42684893724768,Cup of Death 2.0 T-Shirt,3XL,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,42684893986912,Grizzly T-Shirt,Coal / S,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684894019680,Grizzly T-Shirt,Coal / M,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684894052448,Grizzly T-Shirt,Coal / L,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684894085216,Grizzly T-Shirt,Coal / XL,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684894117984,Grizzly T-Shirt,Coal / 2XL,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684894150752,Grizzly T-Shirt,Coal / 3XL,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684898082912,Black Rifle AR T-Shirt,Black / S,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,42684898115680,Black Rifle AR T-Shirt,Heather Grey / L,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,42684898148448,Black Rifle AR T-Shirt,Military Green / L,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,42684898279520,Black Rifle AR T-Shirt,Military Green / 3XL,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,42684898312288,Black Rifle AR T-Shirt,Heather Grey / XL,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,42684898345056,Black Rifle AR T-Shirt,Heather Grey / 3XL,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,42684900442208,BRCC Cuff Beanie,Black,False,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42684900474976,BRCC Cuff Beanie,Black Tiger Camo,False,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42684900507744,BRCC Cuff Beanie,Vintage Tiger Camo,False,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42684902965344,Company Logo Pullover Hoodie,S,False,new_item,,49.99
+2026-12-26,Black Rifle Coffee,BRCB,42684902998112,Company Logo Pullover Hoodie,M,False,new_item,,49.99
+2026-12-26,Black Rifle Coffee,BRCB,42684903030880,Company Logo Pullover Hoodie,L,False,new_item,,49.99
+2026-12-26,Black Rifle Coffee,BRCB,42684903063648,Company Logo Pullover Hoodie,XL,False,new_item,,49.99
+2026-12-26,Black Rifle Coffee,BRCB,42684903096416,Company Logo Pullover Hoodie,2XL,False,new_item,,49.99
+2026-12-26,Black Rifle Coffee,BRCB,42684903129184,Company Logo Pullover Hoodie,3XL,False,new_item,,49.99
+2026-12-26,Black Rifle Coffee,BRCB,42684903620704,Elk Badge T-Shirt,Army / S,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684903653472,Elk Badge T-Shirt,Army / M,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684903686240,Elk Badge T-Shirt,Army / L,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684903719008,Elk Badge T-Shirt,Army / XL,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684903751776,Elk Badge T-Shirt,Army / 2XL,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684903817312,Elk Badge T-Shirt,Black / S,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684903850080,Elk Badge T-Shirt,Black / M,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684903915616,Elk Badge T-Shirt,Black / 2XL,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684904013920,Established Arrowhead LC T-Shirt,Black / S,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684904046688,Established Arrowhead LC T-Shirt,Granite / S,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684904079456,Established Arrowhead LC T-Shirt,Black / M,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684904112224,Established Arrowhead LC T-Shirt,Granite / M,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684904144992,Established Arrowhead LC T-Shirt,Black / L,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684904177760,Established Arrowhead LC T-Shirt,Granite / L,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684904210528,Established Arrowhead LC T-Shirt,Black / XL,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684904243296,Established Arrowhead LC T-Shirt,Granite / XL,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684904276064,Established Arrowhead LC T-Shirt,Black / 2XL,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684904308832,Established Arrowhead LC T-Shirt,Granite / 2XL,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684904341600,Established Arrowhead LC T-Shirt,Black / 3XL,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684904374368,Established Arrowhead LC T-Shirt,Granite / 3XL,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684905226336,Burn the Boats T-Shirt,S,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684905259104,Burn the Boats T-Shirt,M,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684905291872,Burn the Boats T-Shirt,L,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684905324640,Burn the Boats T-Shirt,XL,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684905357408,Burn the Boats T-Shirt,3XL,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684905390176,Airflow Buttondown,Black Tiger Camo / S,True,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684905422944,Airflow Buttondown,Tiger Camo / S,True,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684905455712,Airflow Buttondown,Tropical Thunder / S,True,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684905488480,Airflow Buttondown,Black Tiger Camo / M,True,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684905521248,Airflow Buttondown,Tiger Camo / M,True,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684905554016,Airflow Buttondown,Tropical Thunder / M,True,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684905586784,Airflow Buttondown,Black Tiger Camo / L,True,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684905619552,Airflow Buttondown,Tiger Camo / L,True,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684905652320,Airflow Buttondown,Tropical Thunder / L,True,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684905685088,Airflow Buttondown,Black Tiger Camo / XL,True,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684905717856,Airflow Buttondown,Tiger Camo / XL,True,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684905750624,Airflow Buttondown,Tropical Thunder / XL,True,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684905783392,Airflow Buttondown,Black Tiger Camo / 2XL,True,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684905816160,Airflow Buttondown,Tiger Camo / 2XL,True,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684905848928,Airflow Buttondown,Tropical Thunder / 2XL,True,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684907487328,Grenade Outdoor Snap Shirt,Charcoal Chip Camo / S,True,new_item,,69.99
+2026-12-26,Black Rifle Coffee,BRCB,42684907520096,Grenade Outdoor Snap Shirt,Vintage Woodland Camo / S,True,new_item,,69.99
+2026-12-26,Black Rifle Coffee,BRCB,42684907552864,Grenade Outdoor Snap Shirt,Charcoal Chip Camo / M,True,new_item,,69.99
+2026-12-26,Black Rifle Coffee,BRCB,42684907585632,Grenade Outdoor Snap Shirt,Vintage Woodland Camo / M,True,new_item,,69.99
+2026-12-26,Black Rifle Coffee,BRCB,42684907618400,Grenade Outdoor Snap Shirt,Charcoal Chip Camo / L,True,new_item,,69.99
+2026-12-26,Black Rifle Coffee,BRCB,42684907651168,Grenade Outdoor Snap Shirt,Vintage Woodland Camo / L,True,new_item,,69.99
+2026-12-26,Black Rifle Coffee,BRCB,42684907683936,Grenade Outdoor Snap Shirt,Charcoal Chip Camo / XL,True,new_item,,69.99
+2026-12-26,Black Rifle Coffee,BRCB,42684907716704,Grenade Outdoor Snap Shirt,Vintage Woodland Camo / XL,True,new_item,,69.99
+2026-12-26,Black Rifle Coffee,BRCB,42684907749472,Grenade Outdoor Snap Shirt,Charcoal Chip Camo / 2XL,True,new_item,,69.99
+2026-12-26,Black Rifle Coffee,BRCB,42684907782240,Grenade Outdoor Snap Shirt,Vintage Woodland Camo / 2XL,True,new_item,,69.99
+2026-12-26,Black Rifle Coffee,BRCB,42684907815008,Grenade Outdoor Snap Shirt,Charcoal Chip Camo / 3XL,True,new_item,,69.99
+2026-12-26,Black Rifle Coffee,BRCB,42684907847776,Grenade Outdoor Snap Shirt,Vintage Woodland Camo / 3XL,True,new_item,,69.99
+2026-12-26,Black Rifle Coffee,BRCB,42684907978848,Black Rifle Reticle Pullover Hoodie,Black / S,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684908011616,Black Rifle Reticle Pullover Hoodie,Military Green / S,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684908044384,Black Rifle Reticle Pullover Hoodie,Black / M,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684908077152,Black Rifle Reticle Pullover Hoodie,Military Green / M,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684908109920,Black Rifle Reticle Pullover Hoodie,Black / L,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684908142688,Black Rifle Reticle Pullover Hoodie,Military Green / L,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684908175456,Black Rifle Reticle Pullover Hoodie,Black / XL,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684908208224,Black Rifle Reticle Pullover Hoodie,Military Green / XL,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684908240992,Black Rifle Reticle Pullover Hoodie,Black / 2XL,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684908273760,Black Rifle Reticle Pullover Hoodie,Military Green / 2XL,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684908306528,Black Rifle Reticle Pullover Hoodie,Black / 3XL,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684908339296,Black Rifle Reticle Pullover Hoodie,Military Green / 3XL,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684910108768,SF Paracrest Zip-Up Hoodie,S,False,new_item,,57.99
+2026-12-26,Black Rifle Coffee,BRCB,42684910141536,SF Paracrest Zip-Up Hoodie,M,False,new_item,,57.99
+2026-12-26,Black Rifle Coffee,BRCB,42684910174304,SF Paracrest Zip-Up Hoodie,L,False,new_item,,57.99
+2026-12-26,Black Rifle Coffee,BRCB,42684910207072,SF Paracrest Zip-Up Hoodie,XL,False,new_item,,57.99
+2026-12-26,Black Rifle Coffee,BRCB,42684910239840,SF Paracrest Zip-Up Hoodie,2XL,False,new_item,,57.99
+2026-12-26,Black Rifle Coffee,BRCB,42684910501984,BRCC Vintage Logo T-Shirt,S,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,42684910534752,BRCC Vintage Logo T-Shirt,M,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,42684910567520,BRCC Vintage Logo T-Shirt,2XL,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,42684910600288,Women's Black Rifle AR Crop Tee,L,False,new_item,,24.99
+2026-12-26,Black Rifle Coffee,BRCB,42684910633056,Women's Black Rifle AR Crop Tee,XL,False,new_item,,24.99
+2026-12-26,Black Rifle Coffee,BRCB,42684910665824,Women's Black Rifle AR Crop Tee,2XL,False,new_item,,24.99
+2026-12-26,Black Rifle Coffee,BRCB,42684910796896,Wild Side T-Shirt,Black / M,False,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42684911517792,Women's ParaMug Crop Zip-up Hoodie,M,False,new_item,,33.99
+2026-12-26,Black Rifle Coffee,BRCB,42684911550560,Women's ParaMug Crop Zip-up Hoodie,L,False,new_item,,33.99
+2026-12-26,Black Rifle Coffee,BRCB,42684911583328,Women's ParaMug Crop Zip-up Hoodie,2XL,False,new_item,,33.99
+2026-12-26,Black Rifle Coffee,BRCB,42684911616096,Women's ParaMug Crop Zip-up Hoodie,3XL,False,new_item,,33.99
+2026-12-26,Black Rifle Coffee,BRCB,42684912238688,Secret Water Society Long Sleeve T-Shirt,S,False,new_item,,39.99
+2026-12-26,Black Rifle Coffee,BRCB,42684912271456,Secret Water Society Long Sleeve T-Shirt,M,False,new_item,,39.99
+2026-12-26,Black Rifle Coffee,BRCB,42684912304224,Secret Water Society Long Sleeve T-Shirt,L,False,new_item,,39.99
+2026-12-26,Black Rifle Coffee,BRCB,42684912336992,Secret Water Society Long Sleeve T-Shirt,XL,False,new_item,,39.99
+2026-12-26,Black Rifle Coffee,BRCB,42684912369760,Secret Water Society Long Sleeve T-Shirt,2XL,False,new_item,,39.99
+2026-12-26,Black Rifle Coffee,BRCB,42684912402528,Secret Water Society Long Sleeve T-Shirt,3XL,False,new_item,,39.99
+2026-12-26,Black Rifle Coffee,BRCB,42684913942624,BRCC Classic Logo Pullover Hoodie,Black / S,False,new_item,,47.99
+2026-12-26,Black Rifle Coffee,BRCB,42684915220576,Shot Machine 2.0 T-Shirt,S,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684915253344,Shot Machine 2.0 T-Shirt,M,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684915286112,Shot Machine 2.0 T-Shirt,L,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684915318880,Shot Machine 2.0 T-Shirt,XL,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684915351648,Shot Machine 2.0 T-Shirt,2XL,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684915384416,Shot Machine 2.0 T-Shirt,3XL,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,42684915777632,Women's Freedom Company Logo Tank Top,S,True,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42684915810400,Women's Freedom Company Logo Tank Top,M,True,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42684915843168,Women's Freedom Company Logo Tank Top,L,True,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42684915875936,Women's Freedom Company Logo Tank Top,XL,True,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42684915908704,Women's Freedom Company Logo Tank Top,2XL,True,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42684922298464,BRCC Sherpa Jacket,Vintage Tiger Camo / XL,True,sold_out,,
+2026-12-26,Black Rifle Coffee,BRCB,42684922396768,BRCC Sherpa Jacket,Chocolate Chip Camo / 2XL,True,sold_out,,
+2026-12-26,Black Rifle Coffee,BRCB,42684922462304,BRCC Sherpa Jacket,Black Tiger Camo / 3XL,True,sold_out,,
+2026-12-26,Black Rifle Coffee,BRCB,42684922560608,BRCC Sherpa Jacket,Vintage Tiger Camo / 3XL,True,sold_out,,
+2026-12-26,Black Rifle Coffee,BRCB,42684923347040,Article 15 Stars SBR T-Shirt,S,False,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42684923379808,Article 15 Stars SBR T-Shirt,M,False,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42684923412576,Article 15 Stars SBR T-Shirt,L,False,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42684923445344,Article 15 Stars SBR T-Shirt,XL,False,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42684923478112,Article 15 Stars SBR T-Shirt,2XL,False,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42684923510880,Article 15 Stars SBR T-Shirt,3XL,False,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42684924690528,Midweight Performance Hoodie,Black/Duck Blind Camo / XS,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684924723296,Midweight Performance Hoodie,Military Green / XS,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684925608032,Grenade Zip-Up Woobie Jacket,Vintage Tiger Camo / XL,True,sold_out,,
+2026-12-26,Black Rifle Coffee,BRCB,42684925640800,Grenade Zip-Up Woobie Jacket,Black / 2XL,True,sold_out,,
+2026-12-26,Black Rifle Coffee,BRCB,42684928917600,Women's Black Rifle Reticle Pullover Hoodie,Black / S,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684928950368,Women's Black Rifle Reticle Pullover Hoodie,Faded Olive / S,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684928983136,Women's Black Rifle Reticle Pullover Hoodie,Black / M,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684929015904,Women's Black Rifle Reticle Pullover Hoodie,Faded Olive / M,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684929048672,Women's Black Rifle Reticle Pullover Hoodie,Black / L,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684929081440,Women's Black Rifle Reticle Pullover Hoodie,Faded Olive / L,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684929114208,Women's Black Rifle Reticle Pullover Hoodie,Black / XL,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684929146976,Women's Black Rifle Reticle Pullover Hoodie,Faded Olive / XL,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684929179744,Women's Black Rifle Reticle Pullover Hoodie,Black / 2XL,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684929212512,Women's Black Rifle Reticle Pullover Hoodie,Faded Olive / 2XL,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684929245280,Women's Black Rifle Reticle Pullover Hoodie,Black / 3XL,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42684929278048,Women's Black Rifle Reticle Pullover Hoodie,Faded Olive / 3XL,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42737843404896,Texas SBR Flag T-Shirt,S,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,42737843437664,Texas SBR Flag T-Shirt,M,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,42737843470432,Texas SBR Flag T-Shirt,L,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,42737843503200,Texas SBR Flag T-Shirt,XL,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,42737843535968,Texas SBR Flag T-Shirt,2XL,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,42737843568736,Texas SBR Flag T-Shirt,3XL,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,42751731892320,COTUS Logo T-Shirt,Vintage Black / S,False,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42751731925088,COTUS Logo T-Shirt,Vintage Black / M,False,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42751731957856,COTUS Logo T-Shirt,Vintage Black / L,False,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42751731990624,COTUS Logo T-Shirt,Vintage Black / XL,False,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42751732023392,COTUS Logo T-Shirt,Vintage Black / 2XL,False,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42751732056160,COTUS Logo T-Shirt,Vintage Black / 3XL,False,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42751732285536,Secret Water Society T-Shirt,S / Black,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,42751732318304,Secret Water Society T-Shirt,M / Black,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,42751732351072,Secret Water Society T-Shirt,L / Black,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,42751732383840,Secret Water Society T-Shirt,XL / Black,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,42751732416608,Secret Water Society T-Shirt,2XL / Black,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,42751732449376,Secret Water Society T-Shirt,3XL / Black,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,42751998197856,Arrowhead Jogger Shorts,XS,True,new_item,,17.99
+2026-12-26,Black Rifle Coffee,BRCB,42751998296160,BRCC Freedom Tank,S,True,new_item,,13.99
+2026-12-26,Black Rifle Coffee,BRCB,42783735251040,BRCC Bolt Tactical Golf Polo,Black / S,True,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42783735283808,BRCC Bolt Tactical Golf Polo,Black / M,True,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42783735316576,BRCC Bolt Tactical Golf Polo,Black / L,True,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42783735349344,BRCC Bolt Tactical Golf Polo,Black / XL,True,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42783735382112,BRCC Bolt Tactical Golf Polo,Black / 2XL,True,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42783735414880,BRCC Bolt Tactical Golf Polo,Black / 3XL,True,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,42870843310176,"Tank Tank, Tank Top",S,True,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42870843342944,"Tank Tank, Tank Top",M,True,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42870843375712,"Tank Tank, Tank Top",L,True,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42870843408480,"Tank Tank, Tank Top",XL,True,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42870843441248,"Tank Tank, Tank Top",2XL,True,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42958985461856,Thirty Presents Out,K-Cups® / 22ct,True,markdown_end,13.19,21.99
+2026-12-26,Black Rifle Coffee,BRCB,42991523004512,Woman's Company Logo Tank Top,Black / S,True,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42991523037280,Woman's Company Logo Tank Top,Black / M,True,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42991523070048,Woman's Company Logo Tank Top,Black / L,True,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42991523102816,Woman's Company Logo Tank Top,Black / XL,True,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,42991523135584,Woman's Company Logo Tank Top,Black / 2XL,True,new_item,,29.99
+2026-12-26,Black Rifle Coffee,BRCB,43069616848992,Hunting Tacticock T-Shirt,2XL,False,sold_out,,
+2026-12-26,Black Rifle Coffee,BRCB,67659196301408,BRCC Freedom Tank,2XL,True,new_item,,13.99
+2026-12-26,Black Rifle Coffee,BRCB,67809795342432,Women's CAF T-Shirt,2XL,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,67809795375200,Women's CAF T-Shirt,M,False,new_item,,31.99
+2026-12-26,Black Rifle Coffee,BRCB,67860943700064,Elk Badge T-Shirt,Black / 3XL,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,67860955725920,Burn the Boats T-Shirt,2XL,False,new_item,,34.99
+2026-12-26,Black Rifle Coffee,BRCB,67863014998112,"BRCC 6"" Shorts",Black Tiger Camo / S,True,new_item,,54.99
+2026-12-26,Black Rifle Coffee,BRCB,67863015358560,Midweight Performance Hoodie,Light Grey / S,False,new_item,,59.99
+2026-12-26,Black Rifle Coffee,BRCB,68035782017120,Women's Vintage Logo T-Shirt (Size 3XL),2XL,False,new_item,,31.99
+2026-12-26,Allbirds,BIRD,32474160988240,Women's Tree Breezer - Jet Black (Black Sole),9.5,True,sold_out,,
+2026-12-26,Allbirds,BIRD,33179630436432,Men's Tree Skipper - Jet Black (White Sole),8,True,restock,,
+2026-12-26,Allbirds,BIRD,40239472246864,Men's Soft Merino Tee - Natural White,XL,True,sold_out,,
+2026-12-26,Allbirds,BIRD,40941135528016,Anytime No Show Sock - Natural Grey Heather/Light Grey,S (W5-7),True,removed_item,14.0,
+2026-12-26,Allbirds,BIRD,40941135560784,Anytime No Show Sock - Natural Grey Heather/Light Grey,M (W8-10 / M8),True,removed_item,14.0,
+2026-12-26,Allbirds,BIRD,40941135593552,Anytime No Show Sock - Natural Grey Heather/Light Grey,L (W11 / M9-12),True,removed_item,14.0,
+2026-12-26,Allbirds,BIRD,40941135626320,Anytime No Show Sock - Natural Grey Heather/Light Grey,XL (M13-14),True,removed_item,14.0,
+2026-12-26,Allbirds,BIRD,40941137035344,Recycled Shoe Bag - True Black,One Size,True,sold_out,,
+2026-12-26,Allbirds,BIRD,41243784806480,Men's Soft Merino Tee - Deep Navy,XL,True,sold_out,,
+2026-12-26,Allbirds,BIRD,41271169318992,Men's Strider - Warm Red (Mushroom Sole),10,True,sold_out,,
+2026-12-26,Allbirds,BIRD,41301554888784,Men's Wool Cruiser - Natural Black (Natural White Sole),8,True,restock,,
+2026-12-26,Allbirds,BIRD,41314086060112,Men's Tree Runner NZ - Soft Eucalyptus (Natural White Sole),10,True,sold_out,,
+2026-12-26,Allbirds,BIRD,41883073904720,Men's Canvas Cruiser - Deep Navy Stripes (Blizzard Sole),9,True,sold_out,,
+2026-12-26,Allbirds,BIRD,41884564291664,Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole),8,True,new_item,,77.0
+2026-12-26,Allbirds,BIRD,41884564324432,Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole),8.5,True,new_item,,77.0
+2026-12-26,Allbirds,BIRD,41884564357200,Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole),9,True,new_item,,77.0
+2026-12-26,Allbirds,BIRD,41884564389968,Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole),9.5,True,new_item,,77.0
+2026-12-26,Allbirds,BIRD,41884564422736,Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole),10,True,new_item,,77.0
+2026-12-26,Allbirds,BIRD,41884564455504,Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole),10.5,True,new_item,,77.0
+2026-12-26,Allbirds,BIRD,41884564488272,Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole),11,True,new_item,,77.0
+2026-12-26,Allbirds,BIRD,41884564521040,Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole),11.5,True,new_item,,77.0
+2026-12-26,Allbirds,BIRD,41884564553808,Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole),12,True,new_item,,77.0
+2026-12-26,Allbirds,BIRD,41884564586576,Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole),12.5,True,new_item,,77.0
+2026-12-26,Allbirds,BIRD,41884564619344,Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole),13,True,new_item,,77.0
+2026-12-26,Allbirds,BIRD,41884564652112,Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole),13.5,True,new_item,,77.0
+2026-12-26,Allbirds,BIRD,41884564684880,Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole),14,True,new_item,,77.0
+2026-12-26,Allbirds,BIRD,41949320609872,Women's Cruiser Terralux™ - Light Grey (Light Gum Sole),11,True,sold_out,,
+2026-12-26,Allbirds,BIRD,41981675602000,Men's Allbirds Slide - Mushroom,12,True,sold_out,,
+2026-12-26,Allbirds,BIRD,41998004387920,Women's Allbirds Slide Terry - Warm White,8,True,sold_out,,
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/ace-polo-raindrop#0,Ace Polo - Ink - XXS,,True,removed_item,78.0,
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/ace-polo-raindrop#V164RDP3XL,Ace Polo - Raindrop - 3XL,,True,removed_item,78.0,
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/ace-polo-raindrop#V164RDPLRG,Ace Polo - Raindrop - L,,True,removed_item,78.0,
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/ace-polo-raindrop#V164RDPMED,Ace Polo - Raindrop - M,,True,removed_item,78.0,
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/ace-polo-raindrop#V164RDPSML,Ace Polo - Raindrop - S,,True,removed_item,78.0,
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/ace-polo-raindrop#V164RDPXLG,Ace Polo - Raindrop - XL,,True,removed_item,78.0,
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/ace-polo-raindrop#V164RDPXSM,Ace Polo - Raindrop - XS,,True,removed_item,78.0,
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/ace-polo-raindrop#V164RDPXXL,Ace Polo - Raindrop - XXL,,True,removed_item,78.0,
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/ace-polo-raindrop#V164RDPXXS,Ace Polo - Raindrop - XXS,,True,removed_item,78.0,
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-elastic-waist-short-7-navy-houndstooth-linen-texture#V3085VHXXSM,"Aim Elastic Waist Short 7"" - Navy Houndstooth LT - XS",,True,sold_out,,
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-pant-30-charcoal#0,Aim Pant - Khaki - 28,,True,removed_item,71.0,
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-pant-30-charcoal#V431-SCCL028,"Aim Pant 30"" - Charcoal - 28",,True,removed_item,71.0,
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-pant-30-charcoal#V431-SCCL030,"Aim Pant 30"" - Charcoal - 30",,True,removed_item,71.0,
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-pant-30-charcoal#V431-SCCL031,"Aim Pant 30"" - Charcoal - 31",,True,removed_item,71.0,
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-pant-30-charcoal#V431-SCCL032,"Aim Pant 30"" - Charcoal - 32",,True,removed_item,71.0,
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-pant-30-charcoal#V431-SCCL033,"Aim Pant 30"" - Charcoal - 33",,True,removed_item,71.0,
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-pant-30-charcoal#V431-SCCL034,"Aim Pant 30"" - Charcoal - 34",,True,removed_item,71.0,
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-pant-30-charcoal#V431-SCCL036,"Aim Pant 30"" - Charcoal - 36",,True,removed_item,71.0,
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-pant-30-charcoal#V431-SCCL038,"Aim Pant 30"" - Charcoal - 38",,True,removed_item,71.0,
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-pant-30-khaki#0,Aim Pant - Khaki - 28,,True,removed_item,71.0,
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-pant-30-khaki#V431-SKHK028,"Aim Pant 30"" - Khaki - 28",,True,removed_item,71.0,
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-pant-30-khaki#V431-SKHK030,"Aim Pant 30"" - Khaki - 30",,True,removed_item,71.0,
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-pant-30-khaki#V431-SKHK031,"Aim Pant 30"" - Khaki - 31",,True,removed_item,71.0,
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-pant-30-khaki#V431-SKHK032,"Aim Pant 30"" - Khaki - 32",,True,removed_item,71.0,
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-pant-30-khaki#V431-SKHK033,"Aim Pant 30"" - Khaki - 33",,True,removed_item,71.0,
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-pant-30-khaki#V431-SKHK034,"Aim Pant 30"" - Khaki - 34",,True,removed_item,71.0,
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-pant-30-khaki#V431-SKHK036,"Aim Pant 30"" - Khaki - 36",,True,removed_item,71.0,
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-pant-30-khaki#V431-SKHK038,"Aim Pant 30"" - Khaki - 38",,True,removed_item,71.0,
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-pant-concrete#V431CON36,Aim Pant - Concrete - 36,,True,sold_out,,
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-short-8-bay-blue-linen-texture#0,"Aim Short 8"" - Slate Rock - 28",,True,list_down,62.0,46.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-short-8-blue-sea-slub-stripe#0,"Aim Short 8"" - Slate Rock - 28",,True,list_down,62.0,46.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-short-8-blue-sea-slub-stripe#V3130EAU030,"Aim Short 8"" - Blue Sea Slub Stripe - 30",,True,sold_out,,
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-short-8-gravel-slub-stripe#0,"Aim Short 8"" - Slate Rock - 28",,True,list_down,62.0,46.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-short-8-mauve#0,"Aim Short 8"" - Slate Rock - 28",,True,list_down,62.0,46.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-short-8-river-rock-slub-stripe#0,"Aim Short 8"" - Slate Rock - 28",,True,list_down,62.0,46.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-short-8-slate-rock#V3130SLR028,"Aim Short 8"" - Slate Rock - 28",,True,list_down,62.0,46.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-short-8-slate-rock#V3130SLR030,"Aim Short 8"" - Slate Rock - 30",,True,list_down,62.0,46.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-short-8-slate-rock#V3130SLR031,"Aim Short 8"" - Slate Rock - 31",,True,list_down,62.0,46.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-short-8-slate-rock#V3130SLR032,"Aim Short 8"" - Slate Rock - 32",,True,list_down,62.0,46.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-short-8-slate-rock#V3130SLR033,"Aim Short 8"" - Slate Rock - 33",,True,list_down,62.0,46.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-short-8-slate-rock#V3130SLR034,"Aim Short 8"" - Slate Rock - 34",,True,list_down,62.0,46.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-short-8-slate-rock#V3130SLR036,"Aim Short 8"" - Slate Rock - 36",,True,list_down,62.0,46.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-short-8-slate-rock#V3130SLR038,"Aim Short 8"" - Slate Rock - 38",,True,list_down,62.0,46.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-trouser-athletic-slim-fit-30-khaki-linen-texture#0,"Aim Trouser Athletic Slim Fit 32"" - Khaki Linen Texture - 28",,True,new_item,,98.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-trouser-athletic-slim-fit-30-khaki-linen-texture#V4110-30KLT028,"Aim Trouser Athletic Slim Fit 30"" - Khaki Linen Texture - 28",,True,new_item,,98.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-trouser-athletic-slim-fit-30-khaki-linen-texture#V4110-30KLT030,"Aim Trouser Athletic Slim Fit 30"" - Khaki Linen Texture - 30",,True,new_item,,98.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-trouser-athletic-slim-fit-30-khaki-linen-texture#V4110-30KLT031,"Aim Trouser Athletic Slim Fit 30"" - Khaki Linen Texture - 31",,True,new_item,,98.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-trouser-athletic-slim-fit-30-khaki-linen-texture#V4110-30KLT032,"Aim Trouser Athletic Slim Fit 30"" - Khaki Linen Texture - 32",,True,new_item,,98.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-trouser-athletic-slim-fit-30-khaki-linen-texture#V4110-30KLT033,"Aim Trouser Athletic Slim Fit 30"" - Khaki Linen Texture - 33",,True,new_item,,98.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-trouser-athletic-slim-fit-30-khaki-linen-texture#V4110-30KLT034,"Aim Trouser Athletic Slim Fit 30"" - Khaki Linen Texture - 34",,True,new_item,,98.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-trouser-athletic-slim-fit-30-khaki-linen-texture#V4110-30KLT036,"Aim Trouser Athletic Slim Fit 30"" - Khaki Linen Texture - 36",,True,new_item,,98.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-trouser-athletic-slim-fit-30-khaki-linen-texture#V4110-30KLT038,"Aim Trouser Athletic Slim Fit 30"" - Khaki Linen Texture - 38",,True,new_item,,98.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-trouser-athletic-slim-fit-30-navy-linen-texture#0,"Aim Trouser Athletic Slim Fit 32"" - Khaki Linen Texture - 28",,True,new_item,,98.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-trouser-athletic-slim-fit-30-navy-linen-texture#V4110-30NLT028,Aim Trouser Athletic Slim Fit 30” - Navy Linen Texture - 28,,True,new_item,,98.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-trouser-athletic-slim-fit-30-navy-linen-texture#V4110-30NLT030,Aim Trouser Athletic Slim Fit 30” - Navy Linen Texture - 30,,True,new_item,,98.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-trouser-athletic-slim-fit-30-navy-linen-texture#V4110-30NLT031,Aim Trouser Athletic Slim Fit 30” - Navy Linen Texture - 31,,True,new_item,,98.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-trouser-athletic-slim-fit-30-navy-linen-texture#V4110-30NLT032,Aim Trouser Athletic Slim Fit 30” - Navy Linen Texture - 32,,True,new_item,,98.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-trouser-athletic-slim-fit-30-navy-linen-texture#V4110-30NLT033,Aim Trouser Athletic Slim Fit 30” - Navy Linen Texture - 33,,True,new_item,,98.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-trouser-athletic-slim-fit-30-navy-linen-texture#V4110-30NLT034,Aim Trouser Athletic Slim Fit 30” - Navy Linen Texture - 34,,True,new_item,,98.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-trouser-athletic-slim-fit-30-navy-linen-texture#V4110-30NLT036,Aim Trouser Athletic Slim Fit 30” - Navy Linen Texture - 36,,True,new_item,,98.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-trouser-athletic-slim-fit-30-navy-linen-texture#V4110-30NLT038,Aim Trouser Athletic Slim Fit 30” - Navy Linen Texture - 38,,True,new_item,,98.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-trouser-athletic-slim-fit-30-river-rock#0,"Aim Trouser Athletic Slim Fit 32"" - Gull Grey Linen Texture - 28",,True,new_item,,68.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-trouser-athletic-slim-fit-30-river-rock#V4110-30RRK028,Aim Trouser Athletic Slim Fit 30” - River Rock - 28,,True,new_item,,78.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-trouser-athletic-slim-fit-30-river-rock#V4110-30RRK030,Aim Trouser Athletic Slim Fit 30” - River Rock - 30,,True,new_item,,78.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-trouser-athletic-slim-fit-30-river-rock#V4110-30RRK031,Aim Trouser Athletic Slim Fit 30” - River Rock - 31,,True,new_item,,78.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-trouser-athletic-slim-fit-30-river-rock#V4110-30RRK032,Aim Trouser Athletic Slim Fit 30” - River Rock - 32,,True,new_item,,78.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-trouser-athletic-slim-fit-30-river-rock#V4110-30RRK033,Aim Trouser Athletic Slim Fit 30” - River Rock - 33,,True,new_item,,78.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-trouser-athletic-slim-fit-30-river-rock#V4110-30RRK034,Aim Trouser Athletic Slim Fit 30” - River Rock - 34,,True,new_item,,78.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-trouser-athletic-slim-fit-30-river-rock#V4110-30RRK036,Aim Trouser Athletic Slim Fit 30” - River Rock - 36,,True,new_item,,78.0
+2026-12-26,Vuori,private,https://vuoriclothing.com/products/aim-trouser-athletic-slim-fit-30-river-rock#V4110-30RRK038,Aim Trouser Athletic Slim Fit 30” - River Rock - 38,,True,new_item,,78.0
+2026-12-26,Skims,private,https://skims.com/products/airy-cashmere-v-neck-pullover-toffee#TP-LSL-12503W-TFE-M,AIRY CASHMERE V-NECK PULLOVER | TOFFEE | M,,True,sold_out,,
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-cardigan-light-heather-grey#TP-SCL-13339W-LHG-2X,BOUCLE KNIT CARDIGAN | LIGHT HEATHER GREY | 2X,,True,new_item,,138.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-cardigan-light-heather-grey#TP-SCL-13339W-LHG-3X,BOUCLE KNIT CARDIGAN | LIGHT HEATHER GREY | 3X,,True,new_item,,138.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-cardigan-light-heather-grey#TP-SCL-13339W-LHG-4X,BOUCLE KNIT CARDIGAN | LIGHT HEATHER GREY | 4X,,True,new_item,,138.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-cardigan-light-heather-grey#TP-SCL-13339W-LHG-L,BOUCLE KNIT CARDIGAN | LIGHT HEATHER GREY | L,,True,new_item,,138.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-cardigan-light-heather-grey#TP-SCL-13339W-LHG-M,BOUCLE KNIT CARDIGAN | LIGHT HEATHER GREY | M,,True,new_item,,138.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-cardigan-light-heather-grey#TP-SCL-13339W-LHG-S,BOUCLE KNIT CARDIGAN | LIGHT HEATHER GREY | S,,True,new_item,,138.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-cardigan-light-heather-grey#TP-SCL-13339W-LHG-XL,BOUCLE KNIT CARDIGAN | LIGHT HEATHER GREY | XL,,True,new_item,,138.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-cardigan-light-heather-grey#TP-SCL-13339W-LHG-XS,BOUCLE KNIT CARDIGAN | LIGHT HEATHER GREY | XS,,True,new_item,,138.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-cardigan-light-heather-grey#TP-SCL-13339W-LHG-XXS,BOUCLE KNIT CARDIGAN | LIGHT HEATHER GREY | XXS,,True,new_item,,138.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-cardigan-obsidian#TP-SCL-13339W-OBD-2X,BOUCLE KNIT CARDIGAN | OBSIDIAN | 2X,,True,new_item,,138.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-cardigan-obsidian#TP-SCL-13339W-OBD-3X,BOUCLE KNIT CARDIGAN | OBSIDIAN | 3X,,True,new_item,,138.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-cardigan-obsidian#TP-SCL-13339W-OBD-4X,BOUCLE KNIT CARDIGAN | OBSIDIAN | 4X,,True,new_item,,138.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-cardigan-obsidian#TP-SCL-13339W-OBD-L,BOUCLE KNIT CARDIGAN | OBSIDIAN | L,,True,new_item,,138.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-cardigan-obsidian#TP-SCL-13339W-OBD-M,BOUCLE KNIT CARDIGAN | OBSIDIAN | M,,True,new_item,,138.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-cardigan-obsidian#TP-SCL-13339W-OBD-S,BOUCLE KNIT CARDIGAN | OBSIDIAN | S,,True,new_item,,138.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-cardigan-obsidian#TP-SCL-13339W-OBD-XL,BOUCLE KNIT CARDIGAN | OBSIDIAN | XL,,True,new_item,,138.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-cardigan-obsidian#TP-SCL-13339W-OBD-XS,BOUCLE KNIT CARDIGAN | OBSIDIAN | XS,,True,new_item,,138.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-cardigan-obsidian#TP-SCL-13339W-OBD-XXS,BOUCLE KNIT CARDIGAN | OBSIDIAN | XXS,,True,new_item,,138.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-mini-skirt-light-heather-grey#BT-SKT-13341W-LHG-2X,BOUCLE KNIT MINI SKIRT | LIGHT HEATHER GREY | 2X,,True,new_item,,98.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-mini-skirt-light-heather-grey#BT-SKT-13341W-LHG-3X,BOUCLE KNIT MINI SKIRT | LIGHT HEATHER GREY | 3X,,True,new_item,,98.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-mini-skirt-light-heather-grey#BT-SKT-13341W-LHG-4X,BOUCLE KNIT MINI SKIRT | LIGHT HEATHER GREY | 4X,,True,new_item,,98.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-mini-skirt-light-heather-grey#BT-SKT-13341W-LHG-L,BOUCLE KNIT MINI SKIRT | LIGHT HEATHER GREY | L,,True,new_item,,98.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-mini-skirt-light-heather-grey#BT-SKT-13341W-LHG-M,BOUCLE KNIT MINI SKIRT | LIGHT HEATHER GREY | M,,True,new_item,,98.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-mini-skirt-light-heather-grey#BT-SKT-13341W-LHG-S,BOUCLE KNIT MINI SKIRT | LIGHT HEATHER GREY | S,,True,new_item,,98.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-mini-skirt-light-heather-grey#BT-SKT-13341W-LHG-XL,BOUCLE KNIT MINI SKIRT | LIGHT HEATHER GREY | XL,,True,new_item,,98.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-mini-skirt-light-heather-grey#BT-SKT-13341W-LHG-XS,BOUCLE KNIT MINI SKIRT | LIGHT HEATHER GREY | XS,,True,new_item,,98.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-mini-skirt-light-heather-grey#BT-SKT-13341W-LHG-XXS,BOUCLE KNIT MINI SKIRT | LIGHT HEATHER GREY | XXS,,True,new_item,,98.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-mini-skirt-obsidian#BT-SKT-13341W-OBD-2X,BOUCLE KNIT MINI SKIRT | OBSIDIAN | 2X,,True,new_item,,98.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-mini-skirt-obsidian#BT-SKT-13341W-OBD-3X,BOUCLE KNIT MINI SKIRT | OBSIDIAN | 3X,,True,new_item,,98.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-mini-skirt-obsidian#BT-SKT-13341W-OBD-4X,BOUCLE KNIT MINI SKIRT | OBSIDIAN | 4X,,True,new_item,,98.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-mini-skirt-obsidian#BT-SKT-13341W-OBD-L,BOUCLE KNIT MINI SKIRT | OBSIDIAN | L,,True,new_item,,98.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-mini-skirt-obsidian#BT-SKT-13341W-OBD-M,BOUCLE KNIT MINI SKIRT | OBSIDIAN | M,,True,new_item,,98.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-mini-skirt-obsidian#BT-SKT-13341W-OBD-S,BOUCLE KNIT MINI SKIRT | OBSIDIAN | S,,True,new_item,,98.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-mini-skirt-obsidian#BT-SKT-13341W-OBD-XL,BOUCLE KNIT MINI SKIRT | OBSIDIAN | XL,,True,new_item,,98.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-mini-skirt-obsidian#BT-SKT-13341W-OBD-XS,BOUCLE KNIT MINI SKIRT | OBSIDIAN | XS,,True,new_item,,98.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-mini-skirt-obsidian#BT-SKT-13341W-OBD-XXS,BOUCLE KNIT MINI SKIRT | OBSIDIAN | XXS,,True,new_item,,98.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-straight-leg-pant-light-heather-grey#BT-PNT-13342W-LHG-2X,BOUCLE KNIT STRAIGHT LEG PANT | LIGHT HEATHER GREY | 2X,,True,new_item,,128.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-straight-leg-pant-light-heather-grey#BT-PNT-13342W-LHG-3X,BOUCLE KNIT STRAIGHT LEG PANT | LIGHT HEATHER GREY | 3X,,True,new_item,,128.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-straight-leg-pant-light-heather-grey#BT-PNT-13342W-LHG-4X,BOUCLE KNIT STRAIGHT LEG PANT | LIGHT HEATHER GREY | 4X,,True,new_item,,128.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-straight-leg-pant-light-heather-grey#BT-PNT-13342W-LHG-L,BOUCLE KNIT STRAIGHT LEG PANT | LIGHT HEATHER GREY | L,,True,new_item,,128.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-straight-leg-pant-light-heather-grey#BT-PNT-13342W-LHG-M,BOUCLE KNIT STRAIGHT LEG PANT | LIGHT HEATHER GREY | M,,True,new_item,,128.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-straight-leg-pant-light-heather-grey#BT-PNT-13342W-LHG-S,BOUCLE KNIT STRAIGHT LEG PANT | LIGHT HEATHER GREY | S,,True,new_item,,128.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-straight-leg-pant-light-heather-grey#BT-PNT-13342W-LHG-XL,BOUCLE KNIT STRAIGHT LEG PANT | LIGHT HEATHER GREY | XL,,True,new_item,,128.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-straight-leg-pant-light-heather-grey#BT-PNT-13342W-LHG-XS,BOUCLE KNIT STRAIGHT LEG PANT | LIGHT HEATHER GREY | XS,,True,new_item,,128.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-straight-leg-pant-light-heather-grey#BT-PNT-13342W-LHG-XXS,BOUCLE KNIT STRAIGHT LEG PANT | LIGHT HEATHER GREY | XXS,,True,new_item,,128.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-straight-leg-pant-obsidian#BT-PNT-13342W-OBD-2X,BOUCLE KNIT STRAIGHT LEG PANT | OBSIDIAN | 2X,,True,new_item,,128.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-straight-leg-pant-obsidian#BT-PNT-13342W-OBD-3X,BOUCLE KNIT STRAIGHT LEG PANT | OBSIDIAN | 3X,,True,new_item,,128.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-straight-leg-pant-obsidian#BT-PNT-13342W-OBD-4X,BOUCLE KNIT STRAIGHT LEG PANT | OBSIDIAN | 4X,,True,new_item,,128.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-straight-leg-pant-obsidian#BT-PNT-13342W-OBD-L,BOUCLE KNIT STRAIGHT LEG PANT | OBSIDIAN | L,,True,new_item,,128.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-straight-leg-pant-obsidian#BT-PNT-13342W-OBD-M,BOUCLE KNIT STRAIGHT LEG PANT | OBSIDIAN | M,,True,new_item,,128.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-straight-leg-pant-obsidian#BT-PNT-13342W-OBD-S,BOUCLE KNIT STRAIGHT LEG PANT | OBSIDIAN | S,,True,new_item,,128.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-straight-leg-pant-obsidian#BT-PNT-13342W-OBD-XL,BOUCLE KNIT STRAIGHT LEG PANT | OBSIDIAN | XL,,True,new_item,,128.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-straight-leg-pant-obsidian#BT-PNT-13342W-OBD-XS,BOUCLE KNIT STRAIGHT LEG PANT | OBSIDIAN | XS,,True,new_item,,128.0
+2026-12-26,Skims,private,https://skims.com/products/boucle-knit-straight-leg-pant-obsidian#BT-PNT-13342W-OBD-XXS,BOUCLE KNIT STRAIGHT LEG PANT | OBSIDIAN | XXS,,True,new_item,,128.0
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-fleece-oversized-polo-currant-rugby-stripe#TP-LSL-12306W-CURR-XL,BOYFRIEND FLEECE OVERSIZED POLO | CURRANT RUGBY STRIPE | XL,,True,sold_out,,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-loose-pant-set-blue-quartz-merry-skims#ST-LON-12875W-BQMS-2X,BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | BLUE QUARTZ MERRY SKIMS | 2X,,True,removed_item,76.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-loose-pant-set-blue-quartz-merry-skims#ST-LON-12875W-BQMS-3X,BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | BLUE QUARTZ MERRY SKIMS | 3X,,True,removed_item,76.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-loose-pant-set-blue-quartz-merry-skims#ST-LON-12875W-BQMS-4X,BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | BLUE QUARTZ MERRY SKIMS | 4X,,True,removed_item,76.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-loose-pant-set-blue-quartz-merry-skims#ST-LON-12875W-BQMS-L,BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | BLUE QUARTZ MERRY SKIMS | L,,True,removed_item,76.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-loose-pant-set-blue-quartz-merry-skims#ST-LON-12875W-BQMS-M,BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | BLUE QUARTZ MERRY SKIMS | M,,True,removed_item,76.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-loose-pant-set-blue-quartz-merry-skims#ST-LON-12875W-BQMS-S,BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | BLUE QUARTZ MERRY SKIMS | S,,True,removed_item,76.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-loose-pant-set-blue-quartz-merry-skims#ST-LON-12875W-BQMS-XL,BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | BLUE QUARTZ MERRY SKIMS | XL,,True,removed_item,76.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-loose-pant-set-blue-quartz-merry-skims#ST-LON-12875W-BQMS-XS,BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | BLUE QUARTZ MERRY SKIMS | XS,,True,removed_item,76.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-loose-pant-set-blue-quartz-merry-skims#ST-LON-12875W-BQMS-XXS,BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | BLUE QUARTZ MERRY SKIMS | XXS,,True,removed_item,76.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-loose-pant-set-snow-holiday-animal-print#ST-LON-12875W-SWHA-2X,BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | SNOW HOLIDAY ANIMAL PRINT | 2X,,True,removed_item,76.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-loose-pant-set-snow-holiday-animal-print#ST-LON-12875W-SWHA-3X,BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | SNOW HOLIDAY ANIMAL PRINT | 3X,,True,removed_item,76.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-loose-pant-set-snow-holiday-animal-print#ST-LON-12875W-SWHA-4X,BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | SNOW HOLIDAY ANIMAL PRINT | 4X,,True,removed_item,76.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-loose-pant-set-snow-holiday-animal-print#ST-LON-12875W-SWHA-L,BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | SNOW HOLIDAY ANIMAL PRINT | L,,True,removed_item,76.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-loose-pant-set-snow-holiday-animal-print#ST-LON-12875W-SWHA-M,BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | SNOW HOLIDAY ANIMAL PRINT | M,,True,removed_item,76.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-loose-pant-set-snow-holiday-animal-print#ST-LON-12875W-SWHA-S,BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | SNOW HOLIDAY ANIMAL PRINT | S,,True,removed_item,76.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-loose-pant-set-snow-holiday-animal-print#ST-LON-12875W-SWHA-XL,BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | SNOW HOLIDAY ANIMAL PRINT | XL,,True,removed_item,76.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-loose-pant-set-snow-holiday-animal-print#ST-LON-12875W-SWHA-XS,BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | SNOW HOLIDAY ANIMAL PRINT | XS,,True,removed_item,76.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-loose-pant-set-snow-holiday-animal-print#ST-LON-12875W-SWHA-XXS,BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | SNOW HOLIDAY ANIMAL PRINT | XXS,,True,removed_item,76.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-mini-boxer-set-blue-quartz-merry-skims#ST-SET-12932W-BQMS-2X,BOYFRIEND LONG SLEEVE AND MINI BOXER SET | BLUE QUARTZ MERRY SKIMS | 2X,,True,removed_item,64.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-mini-boxer-set-blue-quartz-merry-skims#ST-SET-12932W-BQMS-3X,BOYFRIEND LONG SLEEVE AND MINI BOXER SET | BLUE QUARTZ MERRY SKIMS | 3X,,True,removed_item,64.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-mini-boxer-set-blue-quartz-merry-skims#ST-SET-12932W-BQMS-4X,BOYFRIEND LONG SLEEVE AND MINI BOXER SET | BLUE QUARTZ MERRY SKIMS | 4X,,True,removed_item,64.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-mini-boxer-set-blue-quartz-merry-skims#ST-SET-12932W-BQMS-L,BOYFRIEND LONG SLEEVE AND MINI BOXER SET | BLUE QUARTZ MERRY SKIMS | L,,True,removed_item,64.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-mini-boxer-set-blue-quartz-merry-skims#ST-SET-12932W-BQMS-M,BOYFRIEND LONG SLEEVE AND MINI BOXER SET | BLUE QUARTZ MERRY SKIMS | M,,True,removed_item,64.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-mini-boxer-set-blue-quartz-merry-skims#ST-SET-12932W-BQMS-S,BOYFRIEND LONG SLEEVE AND MINI BOXER SET | BLUE QUARTZ MERRY SKIMS | S,,True,removed_item,64.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-mini-boxer-set-blue-quartz-merry-skims#ST-SET-12932W-BQMS-XL,BOYFRIEND LONG SLEEVE AND MINI BOXER SET | BLUE QUARTZ MERRY SKIMS | XL,,True,removed_item,64.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-mini-boxer-set-blue-quartz-merry-skims#ST-SET-12932W-BQMS-XS,BOYFRIEND LONG SLEEVE AND MINI BOXER SET | BLUE QUARTZ MERRY SKIMS | XS,,True,removed_item,64.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-mini-boxer-set-blue-quartz-merry-skims#ST-SET-12932W-BQMS-XXS,BOYFRIEND LONG SLEEVE AND MINI BOXER SET | BLUE QUARTZ MERRY SKIMS | XXS,,True,removed_item,64.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-mini-boxer-set-snow-holiday-animal-print#ST-SET-12932W-SWHA-2X,BOYFRIEND LONG SLEEVE AND MINI BOXER SET | SNOW HOLIDAY ANIMAL PRINT | 2X,,True,removed_item,64.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-mini-boxer-set-snow-holiday-animal-print#ST-SET-12932W-SWHA-3X,BOYFRIEND LONG SLEEVE AND MINI BOXER SET | SNOW HOLIDAY ANIMAL PRINT | 3X,,True,removed_item,64.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-mini-boxer-set-snow-holiday-animal-print#ST-SET-12932W-SWHA-4X,BOYFRIEND LONG SLEEVE AND MINI BOXER SET | SNOW HOLIDAY ANIMAL PRINT | 4X,,True,removed_item,64.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-mini-boxer-set-snow-holiday-animal-print#ST-SET-12932W-SWHA-L,BOYFRIEND LONG SLEEVE AND MINI BOXER SET | SNOW HOLIDAY ANIMAL PRINT | L,,True,removed_item,64.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-mini-boxer-set-snow-holiday-animal-print#ST-SET-12932W-SWHA-M,BOYFRIEND LONG SLEEVE AND MINI BOXER SET | SNOW HOLIDAY ANIMAL PRINT | M,,True,removed_item,64.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-mini-boxer-set-snow-holiday-animal-print#ST-SET-12932W-SWHA-S,BOYFRIEND LONG SLEEVE AND MINI BOXER SET | SNOW HOLIDAY ANIMAL PRINT | S,,True,removed_item,64.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-mini-boxer-set-snow-holiday-animal-print#ST-SET-12932W-SWHA-XL,BOYFRIEND LONG SLEEVE AND MINI BOXER SET | SNOW HOLIDAY ANIMAL PRINT | XL,,True,removed_item,64.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-mini-boxer-set-snow-holiday-animal-print#ST-SET-12932W-SWHA-XS,BOYFRIEND LONG SLEEVE AND MINI BOXER SET | SNOW HOLIDAY ANIMAL PRINT | XS,,True,removed_item,64.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-and-mini-boxer-set-snow-holiday-animal-print#ST-SET-12932W-SWHA-XXS,BOYFRIEND LONG SLEEVE AND MINI BOXER SET | SNOW HOLIDAY ANIMAL PRINT | XXS,,True,removed_item,64.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-t-shirt-and-short-boxer-set-marble-heart-banner#ST-SST-10124W-MHB-2X,BOYFRIEND LONG SLEEVE T-SHIRT AND SHORT BOXER SET | MARBLE HEART BANNER | 2X,,True,removed_item,60.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-t-shirt-and-short-boxer-set-marble-heart-banner#ST-SST-10124W-MHB-3X,BOYFRIEND LONG SLEEVE T-SHIRT AND SHORT BOXER SET | MARBLE HEART BANNER | 3X,,True,removed_item,60.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-t-shirt-and-short-boxer-set-marble-heart-banner#ST-SST-10124W-MHB-4X,BOYFRIEND LONG SLEEVE T-SHIRT AND SHORT BOXER SET | MARBLE HEART BANNER | 4X,,True,removed_item,60.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-t-shirt-and-short-boxer-set-marble-heart-banner#ST-SST-10124W-MHB-5X,BOYFRIEND LONG SLEEVE T-SHIRT AND SHORT BOXER SET | MARBLE HEART BANNER | 5X,,True,removed_item,60.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-t-shirt-and-short-boxer-set-marble-heart-banner#ST-SST-10124W-MHB-L,BOYFRIEND LONG SLEEVE T-SHIRT AND SHORT BOXER SET | MARBLE HEART BANNER | L,,True,removed_item,60.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-t-shirt-and-short-boxer-set-marble-heart-banner#ST-SST-10124W-MHB-M,BOYFRIEND LONG SLEEVE T-SHIRT AND SHORT BOXER SET | MARBLE HEART BANNER | M,,True,removed_item,60.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-t-shirt-and-short-boxer-set-marble-heart-banner#ST-SST-10124W-MHB-S,BOYFRIEND LONG SLEEVE T-SHIRT AND SHORT BOXER SET | MARBLE HEART BANNER | S,,True,removed_item,60.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-t-shirt-and-short-boxer-set-marble-heart-banner#ST-SST-10124W-MHB-XL,BOYFRIEND LONG SLEEVE T-SHIRT AND SHORT BOXER SET | MARBLE HEART BANNER | XL,,True,removed_item,60.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-t-shirt-and-short-boxer-set-marble-heart-banner#ST-SST-10124W-MHB-XS,BOYFRIEND LONG SLEEVE T-SHIRT AND SHORT BOXER SET | MARBLE HEART BANNER | XS,,True,removed_item,60.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-t-shirt-and-short-boxer-set-marble-heart-banner#ST-SST-10124W-MHB-XXS,BOYFRIEND LONG SLEEVE T-SHIRT AND SHORT BOXER SET | MARBLE HEART BANNER | XXS,,True,removed_item,60.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-t-shirt-light-heather-grey#AP-LGS-0585-LHG-2X,BOYFRIEND LONG SLEEVE T-SHIRT | LIGHT HEATHER GREY | 2X,,True,removed_item,58.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-t-shirt-light-heather-grey#AP-LGS-0585-LHG-3X,BOYFRIEND LONG SLEEVE T-SHIRT | LIGHT HEATHER GREY | 3X,,True,removed_item,58.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-t-shirt-light-heather-grey#AP-LGS-0585-LHG-4X,BOYFRIEND LONG SLEEVE T-SHIRT | LIGHT HEATHER GREY | 4X,,True,removed_item,58.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-t-shirt-light-heather-grey#AP-LGS-0585-LHG-L,BOYFRIEND LONG SLEEVE T-SHIRT | LIGHT HEATHER GREY | L,,True,removed_item,58.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-t-shirt-light-heather-grey#AP-LGS-0585-LHG-M,BOYFRIEND LONG SLEEVE T-SHIRT | LIGHT HEATHER GREY | M,,True,removed_item,58.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-t-shirt-light-heather-grey#AP-LGS-0585-LHG-S,BOYFRIEND LONG SLEEVE T-SHIRT | LIGHT HEATHER GREY | S,,True,removed_item,58.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-t-shirt-light-heather-grey#AP-LGS-0585-LHG-XL,BOYFRIEND LONG SLEEVE T-SHIRT | LIGHT HEATHER GREY | XL,,True,removed_item,58.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-t-shirt-light-heather-grey#AP-LGS-0585-LHG-XS,BOYFRIEND LONG SLEEVE T-SHIRT | LIGHT HEATHER GREY | XS,,True,removed_item,58.0,
+2026-12-26,Skims,private,https://skims.com/products/boyfriend-long-sleeve-t-shirt-light-heather-grey#AP-LGS-0585-LHG-XXS,BOYFRIEND LONG SLEEVE T-SHIRT | LIGHT HEATHER GREY | XXS,,True,removed_item,58.0,
+2026-12-26,Naturium,ELF,67704571953207,Firming Retinol Roller Serum,Default Title,True,new_item,,26.0
+2026-12-26,Naturium,ELF,67704577523767,Multi-Active Growth Factor Moisturizer,Default Title,True,new_item,,24.0
+2026-12-26,Naturium,ELF,67927838883895,Multi-Active Renewal Bundle,Default Title,True,new_item,,46.0
+2026-12-26,Naturium,ELF,67927845568567,The Retinol Renewal Bundle,Default Title,True,new_item,,47.0
+2026-12-26,Stanley,private,44560027877503,The Wildfare Pro Fold & Go Utensil Set | 2-piece set,Pale Pebble,True,sold_out,,
+2026-12-26,Stanley,private,53973693399400,The Quencher® ProTour Flip Straw Tumbler | 40 OZ,Spring Green,True,restock,,
+2026-12-26,Stanley,private,53974415573352,Classic Legendary Bottle | 1.1 QT - Stanley Create,Red Brick,True,markdown_start,36.0,21.6
+2026-12-26,Stanley,private,53974415769960,The Everyday Can Cooler Cup | 10 OZ - Stanley Create,Champagne,True,price_down,18.75,15.0
+2026-12-26,Stanley,private,53974415802728,The Everyday Can Cooler Cup | 10 OZ - Stanley Create,Blue Dream Stone,True,price_down,18.75,15.0
+2026-12-26,Stanley,private,53974416097640,The Everyday Slim Can Cooler Cup | 10 OZ - Stanley Create,Champagne,True,price_down,18.75,15.0
+2026-12-26,Stanley,private,53974416130408,The Everyday Slim Can Cooler Cup | 10 OZ - Stanley Create,Blue Dream Stone,True,price_down,18.75,15.0
+2026-12-26,Stanley,private,53974416163176,The Reserve Wine Tumbler | 11 OZ - Stanley Create,Champagne,True,price_down,18.75,15.0
+2026-12-26,Stanley,private,53974416195944,The Reserve Wine Tumbler | 11 OZ - Stanley Create,Blue Dream Stone,True,price_down,18.75,15.0
+2026-12-26,Stanley,private,53974416359784,Everyday Camp Cup | 12 OZ - Stanley Create,Champagne Gloss,True,price_down,18.75,15.0
+2026-12-26,Stanley,private,53974416392552,Everyday Camp Cup | 12 OZ - Stanley Create,Blue Dream Gloss,True,price_down,18.75,15.0
+2026-12-26,Stanley,private,53974416621928,Classic Legendary Camp Mug | 12 OZ - Stanley Create,Coffee,True,price_down,18.75,15.0
+2026-12-26,Stanley,private,53974416654696,Classic Legendary Camp Mug | 12 OZ - Stanley Create,Champagne,True,price_down,18.75,15.0
+2026-12-26,Stanley,private,53974416785768,The Café-To-Go Travel Mug | 16 OZ - Stanley Create,Champagne,True,price_down,18.75,15.0
+2026-12-26,Stanley,private,53974416818536,The Café-To-Go Travel Mug | 16 OZ - Stanley Create,Blue Dream Stone,True,price_down,18.75,15.0
+2026-12-26,Stanley,private,53974416949608,The Everyday Suburban Mug | 16 OZ - Stanley Create,Champagne Gloss,True,price_down,22.5,18.0
+2026-12-26,Stanley,private,53974416982376,The Everyday Suburban Mug | 16 OZ - Stanley Create,Blue Dream Gloss,True,price_down,22.5,18.0
+2026-12-26,Stanley,private,53974417178984,The Transit Flip Top Mug | 16 OZ - Stanley Create,Champagne,True,price_down,26.25,21.0
+2026-12-26,Stanley,private,53974417211752,The Transit Flip Top Mug | 16 OZ - Stanley Create,Blue Dream Stone,True,price_down,26.25,21.0
+2026-12-26,Stanley,private,53974417310056,All Day Slim Bottle | 20 OZ - Stanley Create,Champagne Gloss,True,price_down,22.5,18.0
+2026-12-26,Stanley,private,53974417342824,All Day Slim Bottle | 20 OZ - Stanley Create,Blue Dream Gloss,True,price_down,22.5,18.0
+2026-12-26,Stanley,private,53974417408360,The Café-To-Go Travel Mug | 20 OZ - Stanley Create,Champagne,True,price_down,22.5,18.0
+2026-12-26,Stanley,private,53974417441128,The Café-To-Go Travel Mug | 20 OZ - Stanley Create,Blue Dream Stone,True,price_down,22.5,18.0
+2026-12-26,Stanley,private,53974417637736,The IceFlow® Flip Straw Tumbler | 20 OZ - Stanley Create,Champagne,True,price_down,22.5,18.0
+2026-12-26,Stanley,private,53974417670504,The IceFlow® Flip Straw Tumbler | 20 OZ - Stanley Create,Blue Dream,True,price_down,22.5,18.0
+2026-12-26,Stanley,private,53974417867112,The Transit Flip Top Mug | 20 OZ - Stanley Create,Champagne,True,price_down,26.25,21.0
+2026-12-26,Stanley,private,53974417899880,The Transit Flip Top Mug | 20 OZ - Stanley Create,Blue Dream Stone,True,price_down,26.25,21.0
+2026-12-26,Stanley,private,53974417965416,The Stay-Hot Camp Mug | 24 OZ - Stanley Create,Red Brick,True,price_down,22.5,18.0
+2026-12-26,Stanley,private,53974418030952,The Stay-Hot Camp Mug | 24 OZ - Stanley Create,Coffee,True,price_down,22.5,18.0
+2026-12-26,Stanley,private,53974418063720,The Stay-Hot Camp Mug | 24 OZ - Stanley Create,Champagne,True,price_down,22.5,18.0
+2026-12-26,Stanley,private,53974418096488,The Stay-Hot Camp Mug | 24 OZ - Stanley Create,Blue Dream Stone,True,price_down,22.5,18.0
+2026-12-26,Stanley,private,53974418162024,The Everyday Suburban Mug | 24 OZ - Stanley Create,Champagne Gloss,True,price_down,26.25,21.0
+2026-12-26,Stanley,private,53974418194792,The Everyday Suburban Mug | 24 OZ - Stanley Create,Blue Dream Gloss,True,price_down,26.25,21.0
+2026-12-26,Stanley,private,53974418227560,IceFlow® Bottle with Fast Flow Lid | 24 OZ - Stanley Create,Hot Pink,True,price_down,26.25,21.0
+2026-12-26,Stanley,private,53974418358632,The IceFlow® Bottle with Flip Straw Lid | 24 OZ - Stanley Create,Hot Pink,True,price_down,26.25,21.0
+2026-12-26,Stanley,private,53974418522472,The IceFlow® Bottle with Flip Straw Lid | 24 OZ - Stanley Create,Blue Dream,True,price_down,26.25,21.0
+2026-12-26,Stanley,private,53974419472744,The Everyday Suburban Mug | 30 OZ - Stanley Create,Champagne Gloss,True,price_down,30.0,24.0
+2026-12-26,Stanley,private,53974419505512,The Everyday Suburban Mug | 30 OZ - Stanley Create,Blue Dream Gloss,True,price_down,30.0,24.0
+2026-12-26,Stanley,private,53974419571048,The IceFlow® Flip Straw Tumbler | 30 OZ - Stanley Create,Champagne,True,price_down,26.25,21.0
+2026-12-26,Stanley,private,53974419603816,The IceFlow® Flip Straw Tumbler | 30 OZ - Stanley Create,Blue Dream,True,price_down,26.25,21.0
+2026-12-26,Stanley,private,53974420488552,The Quencher® ProTour Flip Straw Tumbler | 40 OZ - Stanley Create,Blue Dream,True,price_down,33.75,27.0
+2026-12-26,Stanley,private,53974420881768,Adventure To-Go Bottle | 1.1 QT - Stanley Create,Champagne,True,markdown_start,30.0,18.0
+2026-12-26,Stanley,private,53974421307752,The Everyday Tumbler | 16 OZ - Stanley Create,Champagne,True,price_down,22.5,18.0
+2026-12-26,Stanley,private,53974421340520,The Everyday Tumbler | 16 OZ - Stanley Create,Blue Dream Stone,True,price_down,22.5,18.0
+2026-12-26,Stanley,private,53974421930344,The Everyday Tumbler | 20 OZ - Stanley Create,Champagne,True,price_down,26.25,21.0
+2026-12-26,Stanley,private,53974421963112,The Everyday Tumbler | 20 OZ - Stanley Create,Blue Dream Stone,True,price_down,26.25,21.0
+2026-12-26,Stanley,private,53974451618152,Adventure To-Go Bottle | 1.1 QT,Champagne,True,markdown_start,30.0,18.0
+2026-12-26,Stanley,private,53974451683688,Classic Legendary Bottle | 1.1 QT,Red Brick,True,markdown_start,36.0,21.6
+2026-12-26,Stanley,private,53974451716456,Classic Legendary Bottle | 1.5 QT,Sahara Recon,True,price_down,33.75,27.0
+2026-12-26,Stanley,private,53974451814760,The Everyday Slim Can Cooler Cup | 10 OZ,Blue Dream Stone,True,price_down,18.75,15.0
+2026-12-26,Stanley,private,53974451847528,The Everyday Slim Can Cooler Cup | 10 OZ,Champagne,True,price_down,18.75,15.0
+2026-12-26,Stanley,private,53974451913064,The Reserve Wine Tumbler | 11 OZ,Blue Dream Stone,True,price_down,18.75,15.0
+2026-12-26,Stanley,private,53974451945832,The Reserve Wine Tumbler | 11 OZ,Champagne,True,price_down,18.75,15.0
+2026-12-26,Stanley,private,53974451978600,Everyday Camp Cup | 12 OZ,Blue Dream Gloss,True,price_down,18.75,15.0
+2026-12-26,Stanley,private,53974452011368,Everyday Camp Cup | 12 OZ,Champagne Gloss,True,price_down,18.75,15.0
+2026-12-26,Stanley,private,53974452175208,The Café-To-Go Travel Mug | 16 OZ,Blue Dream Stone,True,price_down,18.75,15.0
+2026-12-26,Stanley,private,53974452207976,The Café-To-Go Travel Mug | 16 OZ,Champagne,True,price_down,18.75,15.0
+2026-12-26,Stanley,private,53974452240744,The Everyday Suburban Mug | 16 OZ,Blue Dream Gloss,True,price_down,22.5,18.0
+2026-12-26,Stanley,private,53974452273512,The Everyday Suburban Mug | 16 OZ,Champagne Gloss,True,price_down,22.5,18.0
+2026-12-26,Stanley,private,53974452535656,Adventure To-Go Food Jar | 18 OZ,Blue Dream Stone,True,markdown_start,30.0,18.0
+2026-12-26,Stanley,private,53974452568424,Adventure To-Go Food Jar | 18 OZ,Champagne,True,markdown_start,30.0,18.0
+2026-12-26,Stanley,private,53974452601192,All Day Slim Bottle | 20 OZ,Blue Dream Gloss,True,price_down,22.5,18.0
+2026-12-26,Stanley,private,53974452633960,All Day Slim Bottle | 20 OZ,Champagne Gloss,True,price_down,22.5,18.0
+2026-12-26,Stanley,private,53974452666728,The Café-To-Go Travel Mug | 20 OZ,Blue Dream Stone,True,price_down,22.5,18.0
+2026-12-26,Stanley,private,53974452699496,The Café-To-Go Travel Mug | 20 OZ,Champagne,True,price_down,22.5,18.0
+2026-12-26,Stanley,private,53974452797800,The IceFlow® Flip Straw Tumbler | 20 OZ,Blue Dream,True,price_down,22.5,18.0
+2026-12-26,Stanley,private,53974452830568,The IceFlow® Flip Straw Tumbler | 20 OZ,Champagne,True,price_down,22.5,18.0
+2026-12-26,Stanley,private,53974452961640,The Quencher® ProTour Flip Straw Tumbler | 20 OZ,Blue Dream,True,price_down,26.25,21.0
+2026-12-26,Stanley,private,53974452994408,The Quencher® ProTour Flip Straw Tumbler | 20 OZ,Champagne,True,price_down,26.25,21.0
+2026-12-26,Stanley,private,53974453059944,The Quencher® ProTour Flip Straw Tumbler | 20 OZ,Hot Pink,True,price_down,26.25,21.0
+2026-12-26,Stanley,private,53974460760424,The IceFlow® Flip Straw Tumbler | 30 OZ,Atomic Gradient,True,restock,,
+2026-12-26,Stanley,private,53974463316328,The Quencher® ProTour Flip Straw Tumbler | 30 OZ,Atomic Gradient,True,sold_out,,
+2026-12-26,Stanley,private,53974484320616,The Everyday Tumbler | 20 OZ,Blue Dream Stone,True,price_down,26.25,21.0
+2026-12-26,Stanley,private,53974484353384,The Everyday Tumbler | 20 OZ,Champagne,True,price_down,26.25,21.0
+2026-12-26,Stanley,private,53974484582760,The Vitalize™ Shaker Bottle | 20 OZ,Pale Stone Atomic,True,price_down,30.0,24.0
+2026-12-26,Stanley,private,53974484615528,The Vitalize™ Shaker Bottle | 20 OZ,Purple Umbra,True,price_down,30.0,24.0
+2026-12-26,Stanley,private,53974484648296,The Stay-Hot Camp Mug | 24 OZ,Blue Dream Stone,True,price_down,22.5,18.0
+2026-12-26,Stanley,private,53974484681064,The Stay-Hot Camp Mug | 24 OZ,Champagne,True,price_down,22.5,18.0
+2026-12-26,Stanley,private,53974484713832,The Everyday Suburban Mug | 24 OZ,Champagne Gloss,True,price_down,26.25,21.0
+2026-12-26,Stanley,private,53974484746600,The Everyday Suburban Mug | 24 OZ,Blue Dream Gloss,True,price_down,26.25,21.0
+2026-12-26,Stanley,private,53974484779368,IceFlow® Bottle with Fast Flow Lid | 24 OZ,Hot Pink,True,price_down,26.25,21.0
+2026-12-26,Stanley,private,53974484844904,The IceFlow® Bottle with Flip Straw Lid | 24 OZ,Hot Pink,True,price_down,26.25,21.0
+2026-12-26,Stanley,private,53974484943208,The Everyday Suburban Mug | 30 OZ,Champagne Gloss,True,price_down,30.0,24.0
+2026-12-26,Stanley,private,53974484975976,The Everyday Suburban Mug | 30 OZ,Blue Dream Gloss,True,price_down,30.0,24.0
+2026-12-26,Stanley,private,53974485008744,The IceFlow® Flip Straw Tumbler | 30 OZ,Blue Dream,True,price_down,26.25,21.0
+2026-12-26,Stanley,private,53974485205352,The Quencher® ProTour Flip Straw Tumbler | 30 OZ,Champagne,True,price_down,30.0,24.0
+2026-12-26,Stanley,private,53974485238120,The Quencher® ProTour Flip Straw Tumbler | 30 OZ,Blue Dream,True,price_down,30.0,24.0
+2026-12-26,Stanley,private,53974485303656,The Quencher® ProTour Flip Straw Tumbler | 30 OZ,Purple Umbra,True,price_down,30.0,24.0
+2026-12-26,Stanley,private,53974485533032,The Quencher® ProTour Flip Straw Tumbler | 40 OZ,Purple Umbra,True,price_down,33.75,27.0
+2026-12-26,Stanley,private,53974495920488,The Vitalize™ Backpack | 30.9 QT,Pale Stone Atomic,True,price_down,82.5,66.0
+2026-12-26,Stanley,private,53974495953256,The IceFlow® Flip Straw Tumbler | 30 OZ,Champagne,True,price_down,26.25,21.0
+2026-12-26,Stanley,private,53974496018792,All Day Mini Lunch Box | 4.2 QT,Blue Dream Stone,True,price_down,33.75,27.0
+2026-12-26,Stanley,private,53974505161064,The FlowState™ Duo Lunchbox | 8.2 QT,Blue Dream Stone,False,price_down,33.75,27.0
+2026-12-26,Stanley,private,53974507684200,The Everyday Slim Can Cooler Cup | 10 OZ,Frost Sprinkle,True,price_down,18.75,15.0
+2026-12-26,Stanley,private,53974592094568,The Quencher® ProTour Flip Straw Tumbler | 40 OZ,Champagne,True,price_down,33.75,27.0
+2026-12-26,Stanley,private,53974592127336,The Quencher® ProTour Flip Straw Tumbler | 40 OZ,Blue Dream,True,price_down,33.75,27.0
+2026-12-26,Stanley,private,53974593110376,The Stay-Hot Camp Mug | 24 OZ,Red Brick,True,price_down,22.5,18.0
+2026-12-26,Stanley,private,53974593143144,The Stay-Hot Camp Mug | 24 OZ,Coffee,True,price_down,22.5,18.0
+2026-12-26,Stanley,private,53974593175912,Adventure To-Go Food Jar + Spork | 24 OZ,Blue Dream Stone,True,markdown_start,38.0,22.8
+2026-12-26,Stanley,private,53974593405288,The Fresh-To-Table Stay Hot Crock | 3 QT,Blue Dream Stone,True,markdown_start,75.0,45.0
+2026-12-26,Stanley,private,53974593438056,All Day Midi Lunch Box | 6.3 QT,Blue Dream Stone,True,price_down,45.0,36.0
+2026-12-26,Stanley,private,53974598353256,Classic Legendary Camp Mug | 12 OZ,Champagne,True,price_down,18.75,15.0
+2026-12-26,Stanley,private,53974792274280,The Vitalize™ Backpack | 30.9 QT,Charcoal Hot Pink,True,price_down,82.5,66.0
+2026-12-26,Stanley,private,53974793060712,The Vitalize™ Tote | 27.6 QT,Black Interfusion,False,price_down,82.5,66.0
+2026-12-26,Stanley,private,53974793126248,The Vitalize™ Tote | 27.6 QT,Charcoal Hot Pink,False,price_down,82.5,66.0
+2026-12-26,Stanley,private,53974793224552,Classic Legendary Camp Mug | 12 OZ,Red Brick,True,price_down,18.75,15.0
+2026-12-26,Stanley,private,53974833463656,The IceFlow® Bottle with Flip Straw Lid | 24 OZ,Blue Dream,True,price_down,26.25,21.0
+2026-12-26,Stanley,private,53974855254376,Classic Legendary Camp Mug | 8 OZ,Hammertone Frost,True,sold_out,,
+2026-12-26,Stanley,private,53974862889320,The Quencher® ProTour Flip Straw Tumbler | 40 OZ,Black Galactic,True,price_down,37.5,30.0
+2026-12-26,Stanley,private,53974895985000,The Next x Nature Canteen | 25 OZ,Ash,True,sold_out,,
+2026-12-26,Stanley,private,53974897459560,The Quencher® ProTour Flip Straw Tumbler | 30 OZ,Black Galactic,True,price_down,33.75,27.0
+2026-12-26,Stanley,private,53974897492328,The IceFlow® Flip Straw Tumbler | 30 OZ,Black Galactic,True,markdown_start,35.0,24.0
+2026-12-26,Stanley,private,53974897492328,The IceFlow® Flip Straw Tumbler | 30 OZ,Black Galactic,True,was_inflated,35.0,40.0
+2026-12-26,Stanley,private,53974926098792,Classic Legendary Camp Mug | 8 OZ,Coffee,True,price_down,15.0,12.0
+2026-12-26,Stanley,private,53974928327016,Classic Legendary Camp Mug | 12 OZ,Coffee,True,price_down,18.75,15.0
+2026-12-26,Stanley,private,53974953558376,The Everyday Tumbler | 16 OZ,Blue Dream Stone,True,price_down,22.5,18.0
+2026-12-26,Stanley,private,53974953591144,The Everyday Tumbler | 16 OZ,Champagne,True,price_down,22.5,18.0
+2026-12-26,Stanley,private,53974972629352,The Everyday Can Cooler Cup | 10 OZ,Blue Dream Stone,True,price_down,18.75,15.0
+2026-12-26,Stanley,private,53974972662120,The Everyday Can Cooler Cup | 10 OZ,Champagne,True,price_down,18.75,15.0
+2026-12-26,Stanley,private,53974972727656,The Everyday Can Cooler Cup | 10 OZ,Frost Sprinkle,True,price_down,18.75,15.0
+2026-12-26,Stanley,private,53974976233832,The Transit Flip Top Mug | 16 OZ,Blue Dream Stone,True,price_down,26.25,21.0
+2026-12-26,Stanley,private,53974976266600,The Transit Flip Top Mug | 16 OZ,Champagne,True,price_down,26.25,21.0
+2026-12-26,Stanley,private,53974978003304,The Transit Flip Top Mug | 20 OZ,Blue Dream Stone,True,price_down,26.25,21.0
+2026-12-26,Stanley,private,53974978036072,The Transit Flip Top Mug | 20 OZ,Champagne,True,price_down,26.25,21.0
+2026-12-26,Stanley,private,53974984458600,The All Day Madeleine Mini Cooler Backpack | 20 Can | 14 QT | 13.2 L,Blue Dream Stone,True,price_down,93.75,75.0
+2026-12-26,Stanley,private,53975036068200,Adventure Cold For Days Outdoor Cooler | 50 QT,Dried Pine,True,sold_out,,
+2026-12-26,Stanley,private,53975062937960,IceFlow® Bottle with Fast Flow Lid | 16 OZ,Mellow Melon,True,new_item,,30.0
+2026-12-26,Stanley,private,53975062970728,IceFlow® Bottle with Fast Flow Lid | 16 OZ,Pale Tide,True,new_item,,30.0
+2026-12-26,Stanley,private,53975063003496,Adventure Stacking Beer Pint | 16 OZ,Honeycomb,True,new_item,,20.0
+2026-12-26,Stanley,private,53975063036264,Adventure Stacking Beer Pint | 16 OZ,Mellow Melon,True,new_item,,20.0
+2026-12-26,Stanley,private,53975063069032,Adventure Stacking Beer Pint | 16 OZ,Pale Tide,True,new_item,,20.0
+2026-12-26,Stanley,private,53975063101800,The Transit Flip Top Mug | 16 OZ,Honeycomb,True,new_item,,30.0
+2026-12-26,Stanley,private,53975063134568,The Transit Flip Top Mug | 16 OZ,Mellow Melon,True,new_item,,30.0
+2026-12-26,Stanley,private,53975063167336,The Easy Carry Outdoor Cooler | 16 QT,Honeycomb,True,new_item,,80.0
+2026-12-26,Stanley,private,53975063200104,The Easy Carry Outdoor Cooler | 16 QT,Pale Tide,True,new_item,,80.0
+2026-12-26,Stanley,private,53975063232872,The IceFlow® Flip Straw Tumbler | 20 OZ,Honeycomb,True,new_item,,30.0
+2026-12-26,Stanley,private,53975063265640,The IceFlow® Flip Straw Tumbler | 20 OZ,Pale Tide,True,new_item,,30.0
+2026-12-26,Stanley,private,53975063298408,The Transit Flip Top Mug | 20 OZ,Honeycomb,True,new_item,,35.0
+2026-12-26,Stanley,private,53975063331176,The Transit Flip Top Mug | 20 OZ,Pale Tide,True,new_item,,35.0
+2026-12-26,Stanley,private,53975063363944,The Vitalize™ Shaker Bottle | 20 OZ,Honeycomb,True,new_item,,40.0
+2026-12-26,Stanley,private,53975063396712,The Vitalize™ Shaker Bottle | 20 OZ,Pale Tide,True,new_item,,40.0
+2026-12-26,Stanley,private,53975063462248,IceFlow® Bottle with Fast Flow Lid | 24 OZ,Honeycomb,True,new_item,,35.0
+2026-12-26,Stanley,private,53975063495016,IceFlow® Bottle with Fast Flow Lid | 24 OZ,Pale Tide,True,new_item,,35.0
+2026-12-26,Stanley,private,53975063527784,The Stanley Pet Bowl | 3-cup | 24 OZ,Honeycomb,True,new_item,,35.0
+2026-12-26,Stanley,private,53975063560552,The Vitalize™ Backpack | 30.9 QT,Mellow Melon,True,new_item,,110.0
+2026-12-26,Stanley,private,53975063593320,The IceFlow® Flip Straw Tumbler | 30 OZ,Honeycomb,True,new_item,,35.0
+2026-12-26,Stanley,private,53975063626088,The IceFlow® Flip Straw Tumbler | 30 OZ,Pale Tide,True,new_item,,35.0
+2026-12-26,Stanley,private,53975063658856,IceFlow® Bottle with Fast Flow Lid | 36 OZ,Pale Tide,True,new_item,,45.0
+2026-12-26,Stanley,private,53975063691624,The Quencher® H2.0 Flowstate™ Tumbler | 40 OZ,Pale Tide,True,new_item,,45.0
+2026-12-26,Stanley,private,53975063724392,The Quencher® ProTour Flip Straw Tumbler | 40 OZ,Pale Tide,True,new_item,,45.0
+2026-12-26,Stanley,private,53975063757160,The IceFlow® Flip Straw Tumbler | 40 OZ,Mellow Melon,True,new_item,,45.0
+2026-12-26,Stanley,private,53975063789928,The IceFlow® Flip Straw Jug | 40 OZ,Pale Tide,True,new_item,,45.0
+2026-12-26,Stanley,private,53975063822696,IceFlow® Bottle with Fast Flow Lid | 36 OZ,Mellow Melon,True,new_item,,45.0
+2026-12-26,Stanley,private,53975063855464,The IceFlow® Bottle with Flip Straw Lid | 36 OZ,Honeycomb,True,new_item,,45.0
+2026-12-26,Stanley,private,53975063888232,The IceFlow® Bottle with Flip Straw Lid | 36 OZ,Mellow Melon,True,new_item,,45.0
+2026-12-26,Stanley,private,53975063921000,The IceFlow® Bottle with Flip Straw Lid | 36 OZ,Pale Tide,True,new_item,,45.0
+2026-12-26,Stanley,private,53975063953768,The IceFlow® Flip Straw Tumbler | 30 OZ,Mellow Melon,True,new_item,,35.0
+2026-12-26,Stanley,private,53975063986536,Adventure Fast Flow Water Jug 2G,Pale Tide,True,new_item,,55.0
+2026-12-26,Stanley,private,53975064019304,The District Pulse Mug | 20 OZ,Mellow Melon,True,new_item,,35.0
