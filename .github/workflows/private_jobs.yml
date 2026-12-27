@@ -18,9 +18,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "daily = usual run (digest only on Mondays); digest = also send the digest now"
+        description: "daily = usual run (digest only on Mondays); digest = also send the digest now; refresh = rebuild the pages, send no emails"
         type: choice
-        options: ["daily", "digest"]
+        options: ["daily", "digest", "refresh"]
         default: "daily"
 
 permissions:
