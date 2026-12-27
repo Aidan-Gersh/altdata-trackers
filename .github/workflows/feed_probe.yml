@@ -1,0 +1,15 @@
+name: Feed probe
+on:
+  push:
+    branches: [claude/project-thread-2ablf8]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          for u in https://thebearcave.substack.com/feed "https://thebearcave.substack.com/api/v1/archive?sort=new&limit=5" https://www.petition11.com/feed "https://substack.com/api/v1/publication/search?query=distressed%20debt&page=0&limit=5" https://substack.com/api/v1/user/thebearcave/public_profile; do
+            echo "== $u"; curl -sSL -m 25 -A "altdata-trackers feed reader" -o out -w '%{http_code} %{content_type} %{size_download}\n' "$u" || true; head -c 700 out; echo; sleep 2
+          done
