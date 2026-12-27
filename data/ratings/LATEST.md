@@ -1,6 +1,6 @@
-# Credit rating changes: 2026-12-26
+# Credit rating changes: 2026-12-27
 
-Rating actions from 2026-12-19 to 2026-12-26. Downgrades and negative watches come first. **FLAG** = on your watchlist or this week's distressed list.
+Rating actions from 2026-12-20 to 2026-12-27. Downgrades and negative watches come first. **FLAG** = on your watchlist or this week's distressed list.
 
 ## From bond data (exact Moody's / S&P changes)
 
@@ -49,7 +49,7 @@ Issuers whose bonds' rating changed since last week, per FINRA's bond data.
 | HANOVER INS GROUP INC | S&P | BBB | BB+ | Downgrade | 94.7 |
 | HLF FING SARL LLC / HERBALIFE INTL INC | S&P | BB- | BB | Upgrade | 98.3 |
 
-## Downgrades and negative watches (26)
+## Downgrades and negative watches (25)
 
 | Date | Agency | Action | Company | New rating | Headline |
 |---|---|---|---|---|---|
@@ -72,15 +72,14 @@ Issuers whose bonds' rating changed since last week, per FINRA's bond data.
 | 2026-12-22 | S&P | Downgrade |  |  | [Why did Nvidia stock crash today after S&P downgrade? Will Trump's decision on the US China chip exp](https://news.google.com/rss/articles/CBMirAJBVV95cUxQRUV1VVJCYUo1UjhreTJwY2FEM3FpWWZqVHFSMEFMUEdId0xqNmdUYW1UODVSUFhoemo2NkVIaW5waHJMY2VvSG5EWkVNY29JbHhySWFSZUc0OWIyT2FoTHhlTUx5MkY2b0luU2J4YXNhaURDbjhkYmdsaWFtUDhXQnpMYUt3RTFRY1BDVURLRVNzLVFZQi1FV1BCSWhxMXVLRHhjM2Y3VEU5NkEyVktwbk9aNTgtQ1RDLVVDU3hxWHhIMVVQQURpYzVveXJ5dFZuN2taN3FwazZTU3lsUVRxbm0tZFRjaEZ0eTJFZVpfRTBjc1MxWU5IM2Nid3hRVUEtNEVpVVVDb2dvbi1zdTgyWWg1WUZaSW9xdm90SEszLVJDdmZGeTZyTGEwNm3SAbICQVVfeXFMTmZnN3pmS1NmWTVaWVJNUmtlNnFUb1RJeVgycDZLR1hWVlhPTnhDR0N5THd5b1F1Si13MzBTVDZ3Y1YzLVRpaEFsWkhLS3BQQldHcWluei1yalN0R0V1bFVadXBPNXVZSXdmY3pfc3FuRGkxMWk2dG1OOWdtVVFBNFdkamZoTnBRdDlaUU9pNnlkNmN0bXBiQXkyQ0p5OWxyN2pyaUhjWWJ3UzdPSmpyNGhpU1d5VUFOZXAyQXV3S0k5dmo5TW54ZVVubFdKNTVOUmRSOURLT3o1SS11Q05DSzVVVWhoZlZoY1BOeE9lMzBXQl9kODFrWHZVaVBtTEJBYnBuU3BWbzlQYjRQczEyRm43RHU0bzFhb1NCRllXMUhHLWVqVDhPYXV5bnk1Q0ZxR0tB?oc=5) |
 | 2026-12-22 | Fitch | Downgrade | CSN | CCC+ | [Fitch downgrades CSN's IDRs to 'CCC' from 'CCC+'](https://news.google.com/rss/articles/CBMiswFBVV95cUxQeFZpanNwRjgtcEVkNTdHODY4MkVIcVotYTZvZHBkUWFmUjRhN3hXRUNNSHJXQTBTbzJ1bHNybHR1REFKTHJieTctcndKV21ZRlRpekJQMWx4eE1ZeG1ocTdDSWZ1SThXZWwzNm0tNnhNOE56UmxKRW1YWTE0Y3otSld2bFpwMUdRa1lhZUdJaVJUQThvTWZuVHYxZFN2RExzeTBFZll2VDM2QktvdTRxRFlTYw?oc=5) |
 | 2026-12-22 | S&P | Downgrade |  |  | [Nvidia stock extends losses as S&P cuts chip giant's credit rating](https://news.google.com/rss/articles/CBMigAFBVV95cUxNczlEUlM3VWRxUzhNSC1OeTBHYVh1dXdwS215QUJacFFZaU84cG05VFAyTXEwTVp0SExKRkEzeGw0UGRTdWZiSGE2WWUyYzdyMDExNzhBYmRCLVV0WHV0VHFxZkZ2REdadlJCcG15VGtmVFVQZ0pWV2NSVWVxX1VhRw?oc=5) |
+| 2026-12-22 | Fitch | Downgrade | Kenya |  | [Fitch downgrades Kenya’s credit rating citing tax U-turn](https://news.google.com/rss/articles/CBMibEFVX3lxTFBMaVY1ZmgxU2JnZF9qTHA4c0kzQ3dqdjJxR3FvTDRDMDJfUVdGR3FRcklja1h0bHFMaEEyYm1pc2xnRVRORGJsTW42dVZrdXVhcHY0UDBWZ0N3SXBUZGFjR1NWX0JvQ1ROQW9CSA?oc=5) |
 | 2026-12-20 | Fitch | Downgrade |  |  | [BMCI stock: Fitch cuts rating after Holmarcom ownership change](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNFBEdDRidC12N1VZQmVtTjh5cFNTNGRCbzB2V195S1pEQ1lGX0FheHBURFR4WllJYzhUMnpuNnhyamNXX0h2SURYTUoxUlFJaE95ZENfUEpabVU3YVhlRF9ER0lXWjh4Z3U0VHlzMzNodDZ3cGZ0UDBfS3ZiMWtOR2NVZGo0WXdBaEw0SUpkSFZLU2cxTFF1MklYcDAxTnhHWE5ROW5nelFmb3R4V0hxaFEta0JkaU9EaXRZcg?oc=5) |
-| 2026-12-19 | Fitch | Downgrade | Kenya |  | [Fitch downgrades Kenya’s credit rating citing tax U-turn](https://news.google.com/rss/articles/CBMibEFVX3lxTFBQMGR2dGk3N3ZGVGdHNFNVN1JvbmlvMmlqOHowcFhQZ1h2cC1ZRTVKUE1acTJDR09GWVNzc2xDR2g4ZU1Sdk9jU0RuWDRBZlU4Y0NOMFZ5a2tENGR1d2ZtZHExaUwxLS1KOGtJVw?oc=5) |
 | 2026-12-24 | S&P | Outlook to negative | Nvidia |  | [Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating,](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDd2VWszUDk2WkctNjVLMFBtZUVsLWROeTJqQUx1cXA3ZnhGdWtta0FULUkxUjNoU0dYMmFvdEZ4eUVQTUlQcHBqc1MtMU1xRmE4LUJPckk1bUpYTW4zMXl3akc3S0JHN0NMS1QwY2ZmbjI1eDJxcm9HMTRvRGxBY2Z2SU9ySWRTcllWTk5MSGgyTF9zYV9V?oc=5) |
 | 2026-12-23 | S&P | Outlook to negative |  | AA- | [NVIDIA Dives 4%+ as S&P Downgrades Stock to 'AA-' With Negative Outlook](https://news.google.com/rss/articles/CBMihgFBVV95cUxPSUU1T3FFVkZUbEkzcTV4c0FXbjBxZTNTUmVrYUlaUW5DOU5rdGs4Ym5fcWdWX1ZaRlJyZWZXOXRPSGs3WXNIYWVkVS00UU1Yb3czTms1UUxTVjFOZzQtc1d1X0JWVFVWOGhpVFBaVWVfZkYyei1aeWpYQjNTOWxxb3FZY2FSUQ?oc=5) |
 | 2026-12-21 | Fitch | Outlook to negative | Prudential Financial |  | [Fitch affirms Prudential Financial’s ratings and keeps outlook negative](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR3BRTTRwVDhqMWVNWUNMdEo4QmdFV3NDb3NiRUZGU2dCVDNQU3NTVGJ3ZGtYLXZpRG5sWS1VNFh2Tm9JQmpIU0lraUhsdTZ2Um1WLS10eXpwbzdmYVBRVGJmSHRxTzRyTEZnQkpHR2dGR05YN2dJNExqYklKV0JJVkZ3eVh1aVN3NE83aDBRS2ktWWVib2xIY0huWUk0dk5PLS1kYmVxZy0?oc=5) |
 | 2026-12-21 | Fitch | Outlook to negative | Sysco Holdings | BBB | [Fitch affirms Sysco Holdings at BBB with negative outlook](https://news.google.com/rss/articles/CBMimgFBVV95cUxPV202d0VDX2dlTDVwZjZObHB0aGpRQWNwSlpXUDZOTzZYeVdNM3E3ckhHN2FRM2JxRW1kaHdGMTFpclpSOFdGUkZBWlZCWHBENER5QzVNRW5qVHhwcmdkQ1ZsMTF3czBtclF4Rk5PQW0tWXNzWm1iUkgxcllMQlJHaFlCR1R6UXlqUkhkTDNpOXIwV08xTklRVV9B?oc=5) |
-| 2026-12-19 | Moody's | Outlook to negative | Volkswagen |  | [Moody's Cuts Volkswagen Outlook to Negative](https://news.google.com/rss/articles/CBMifEFVX3lxTE1nTWtSMndOMFdoY0dvcnZMVnNPc2M1WkIwVEhrVXFOSFpyUDByQm1WbzB6cEN6bVh1RFFEYndZYkFwemdRZFBkNzNueEt6OGxvb0g5OUdWa0FiWTVNdzN2bm04OGlneFZyQ2RESVNTVU5SWkVGSEVnbnBmRzc?oc=5) |
 
-## Upgrades and positive moves (17)
+## Upgrades and positive moves (12)
 
 | Date | Agency | Action | Company | New rating | Headline |
 |---|---|---|---|---|---|
@@ -96,13 +95,8 @@ Issuers whose bonds' rating changed since last week, per FINRA's bond data.
 | 2026-12-21 | Moody's | Upgrade | First Horizon |  | [Moody's Upgrades First Horizon's Credit Rating: What Lies Ahead?](https://news.google.com/rss/articles/CBMilwFBVV95cUxNYjI5Qm1oTVNnS2hiZFZrQk85RXJJd1N6UFNISUxkN1g2VlpZRXQxX2cwTE5TNzRFSmhYZGtHOEJiX0FHT3hiTkdxUFJ5VmZMaDBOcWQ2dXFydERRTHQwOVc1RlNvZGR0NFJFM2pRRHBrVjlTc2k2ZzVwUzBjbFhiMWFMS1g5YWw0MVY1b3BUeE04ZUJacjNB?oc=5) |
 | 2026-12-21 | S&P | Upgrade |  |  | [Adani Ports Q1FY27 profit rises 10%; S&P upgrades rating to BBB](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdUtoQzlNZ29NOEhNakVOcW5yVDQ3Ty1ydGdJWUJjQTlCNVBSTGd1c0pfNjdfMzVwUGtCdm0tQ1RKbkJMYTF3Y2VIQ0hVaFEzbDZMQ2lJMkp2UnlhcEZUellZMXMyekk2U2daejQ1bzVkZmR2bE90eTJiS05SY1lSNnM4TkNMOWVQTXFWeThMdTc2aVlwODVhUW91NTQ4UlNXaDVUNWNral9oSTZvVU42RUxmNEh0dWZiMWs0a1ZPTk56SzRITHM0?oc=5) |
 | 2026-12-21 | S&P | Upgrade | Saipem Long-Term Issuer | BB+ | [S&P Upgrades Saipem Long-Term Issuer Credit Rating To BBB- From BB+](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX3ZMNnB4ZldrWU1helFtakhlN2daZDZSNHY1SW1DWTdnbm5oenBVdmZFdjRDeHVZT3J0aXZGNDdPN2JGWjNkMk1fdVA4Um9TOF9FVHdsRGxLNF9CMTBTTktzT3RkLS03Z0FVTjYxbGZrTVFWNVVpb2U2bHBFT3UxVUV3Z3dyUWkxUFJ0aTYxNm83WjlsZzNIMS04NEJuaXlpSWxGZ0ZYODdVQnJuNDlxaFZnTlY3Nmc2SThTaFc3bnNwR3ltemhKcS1nOXFZUk1o?oc=5) |
-| 2026-12-19 | Fitch | Upgrade | Vestel | CCC | [Fitch upgrades Vestel's credit rating to CCC after $500M debt restructuring](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWmR3YUR4WmctcDZ5WHZmdjVJVHdHMEQwVWRHX3Rna2I5RlM5alFLcUFybmI2THA0ZkM3aUE5OVRqY2dpcV92OGNMa1g0TXZQNlVnSS1oVmVQWWF2N3VXQk1VelFrSm14bzdvOTNKOTVab2l6QW1BMVpJRUNZeFBzZVotNnRqdnJ5R0ZtWW5RNUgwV18tVFV4bk5xU2o3dWZaZzBackZtelpaV1ktZzNUMWFxZGZyZjd1WmlV?oc=5) |
-| 2026-12-19 | Fitch | Upgrade |  | CCC+ | [Fitch lifts Ethiopia from restricted default to CCC+ after Moody’s and S&P upgrades](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5JQlZlRTF3cHpBTG5kOURzSXlWczJKaFV2NGhSaEtwY08zMko0TWJIM2FjRXRxTU05SGJyY200a0hKRHVxaFE?oc=5) |
-| 2026-12-19 | Fitch | Upgrade |  | CCC+ | [Ethiopia exits default as Fitch upgrades rating to CCC+, completing big-three Sweep](https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ2xJYk4wMjhxUFhWeUctd19WMUJaRG9kVGdKcVBDa1VDb3pRRjJaM0hsSWFLWGxYbDFHaWY4bThyNVpJblkzV2d5UEFselZoSmU5VVRrdDJaSF8zN3dORFF4Y3R6ZGh2aUdDcTNNN0cyZ1ZORDlIUlFCYUV2Mldxd0dvTnhiMU52ZWN5VkMwMXpuX3IxZnZrMjRJQjZ0bHdfSFdIMk5yaUVGZ2plUFpiM1FlQ0xJNlhLZGF4SDFR?oc=5) |
-| 2026-12-19 | Fitch | Upgrade | Ethiopia |  | [Fitch Upgrades Ethiopia’s Credit Rating as Three Global Agencies Recognize Debt Deal](https://news.google.com/rss/articles/CBMivwFBVV95cUxPM1ZfdWdRMlZYYURycnZCTnJ5WFAycWV6eXBRUWIteC11WWtoaFRTaTk2cmI3Znk2VDZuRXdGSi05cGxxZm53U0M2LXpTd1NEVDRpTEVaMElrLXpEbm5yb2RlZndNdHplOWdDa3JPVXhrUC1kbjNLSk10Y3hmWHFydmNaNExfZms3OFJCNlY4NEZnQU1FUFdtV3FKcnRFV3pQMXo2SnphU3lFSGlLMkV3WWFnOTIwLXA2ZWYxN0tCSQ?oc=5) |
-| 2026-12-19 | Moody's | Upgrade | Turkey |  | [Moody's upgrades Turkey's GDP outlook](https://news.google.com/rss/articles/CBMiggFBVV95cUxQZnlMcUxEUlh1YThiQXpnRlA3TnNHQTgxdTcyZS0yT0xsUGdnTnVVRndUSW5kRG8wNFV0STdmQkxSOExycExJZ0dyaTNROUp2bXNMWm0waHZYOVpTN0ZYc05uS2JPUVRqOXROUjJaNGxWNEdUOWZvOENFV3B1OVRPVkR3?oc=5) |
 
-Left out: 8 structured-finance actions (CMBS / CLO / ABS classes) and 1 government / municipal actions. They're in actions.csv.
+Left out: 8 structured-finance actions (CMBS / CLO / ABS classes) and 2 government / municipal actions. They're in actions.csv.
 
 ## How to read this
 
@@ -115,5 +109,5 @@ Left out: 8 structured-finance actions (CMBS / CLO / ABS classes) and 1 governme
 
 | Source | Result |
 |---|---|
-| Google News | 15/15 searches ok, 102 rating headlines |
+| Google News | 15/15 searches ok, 97 rating headlines |
 | Bond data rating changes | 79 issuer rating changes |

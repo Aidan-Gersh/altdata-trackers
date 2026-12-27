@@ -1,6 +1,6 @@
-# Bankruptcy docket watch: 2026-12-26
+# Bankruptcy docket watch: 2026-12-27
 
-New Chapter 11 cases, first-day filings, DIP loans and plan milestones from 2026-12-19 to 2026-12-26, read from the free public docket feeds of 9 bankruptcy courts, plus bankruptcy headlines and public companies' bankruptcy 8-Ks. Court feeds only show the last day or so, so this runs daily and builds its own history (docket.csv). People's personal cases are left out. **PUBLIC** = listed company; **BIG** = several affiliates filed together or jointly administered.
+New Chapter 11 cases, first-day filings, DIP loans and plan milestones from 2026-12-20 to 2026-12-27, read from the free public docket feeds of 9 bankruptcy courts, plus bankruptcy headlines and public companies' bankruptcy 8-Ks. Court feeds only show the last day or so, so this runs daily and builds its own history (docket.csv). People's personal cases are left out. **PUBLIC** = listed company; **BIG** = several affiliates filed together or jointly administered.
 
 ## New cases
 
@@ -42,7 +42,6 @@ The day-one motions. Read the first-day declaration first: it is the company's o
 | [Crow District, LLC](https://ecf.nysb.uscourts.gov/cgi-bin/DktRpt.pl?338338) (26-36239) | New York Southern (Manhattan) | Cash collateral | 2026-12-21 |
 | [West End Hotel, LLC](https://ecf.txnb.uscourts.gov/cgi-bin/DktRpt.pl?550401) (26-50475) | Texas Northern (Dallas) | Cash collateral | 2026-12-21 |
 | [Colonial Funeral Home of Leesburg, Inc.](https://ecf.vaeb.uscourts.gov/cgi-bin/DktRpt.pl?795487) (26-12994) | Virginia Eastern (Richmond) | Cash collateral | 2026-12-21 |
-| ...and 1 more in docket.csv | | | |
 
 ## Case milestones
 
@@ -80,7 +79,7 @@ RSAs, asset sales, plans, committees: where each case is heading.
 | [Custom Pet LLC](https://ecf.flsb.uscourts.gov/cgi-bin/DktRpt.pl?848443) (26-17431) | Florida Southern (Miami) | Plan confirmed | 2026-12-21 |
 | [Highland Homes of Sebastian, Inc.](https://ecf.flsb.uscourts.gov/cgi-bin/DktRpt.pl?848833) (26-17749) | Florida Southern (Miami) | Plan confirmed | 2026-12-21 |
 | [Bespoke Aesthetics, Inc.](https://ecf.flsb.uscourts.gov/cgi-bin/DktRpt.pl?849201) (26-18111) | Florida Southern (Miami) | Plan confirmed | 2026-12-21 |
-| ...and 8 more in docket.csv | | | |
+| ...and 7 more in docket.csv | | | |
 
 ## Public companies (from their SEC filings, via the deal tracker)
 
@@ -94,40 +93,40 @@ Headlines that say a company filed. Catches private companies and other courts.
 
 | Date | Headline | Outlet |
 |---|---|---|
+| 2026-12-27 | [Two acclaimed Wisconsin restaurants file for bankruptcy, what happens now](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNc1lHMl9QYmNzX3BtSmticm5GMWRzWEE0V3ZQcDFnVG1iUWVsanNUaUQxV2dNQWJYZHYyenF6RC1ldE55X01KeWFOaHdJS2gxODhkaHppVUpYZEotNTVaNTVWYXl5TWJNRlVWZlFDdnhMTFV1RUk2S0JXSkFQU3h1Q2JpNGRPYUVyeDd1YkFPalNuMEthdEtVTHlhRzBJanZ4S1hUTGcxOHBINU5QUEZVVXZkTGIzc25vTnUyd19ueXNMMllmV1hjSVA1bFVhR0VlM3pmeWF3?oc=5) | NewsBreak: Local News & Alerts |
+| 2026-12-27 | [Florida sourdough pizza chain that grew from a tent to three restaurants has filed for Chapter 11 after i](https://news.google.com/rss/articles/CBMi0gNBVV95cUxPS3lDelU0UmtqdTBBMC0xQTJtQVBmTDNpOGxzS28zUC1POHBJcG5CQlFIaHQyanZVd1VrcF9lRFpieFBJYXZ6WjJEeGRqa2tMRHR0RmR4UElNQWFOMlB1Szc4OVFBVHJoUDc5ck1FMFJGOUh6SmY2LWhyeUlUWWQ3Zi1vUFJ1WVhyQ0VnTGJFSlVjUXhZeWVISXI0NXhveUxxbkJ0b0pDUU1UZFVhZHEwbkhyM3psS1Q0ZU5raWwyRWlCYXlncThaaDRJWElhWmJ0ZmFBNGZEdURMR0RrakZ6THBmcHRlM2k3NmVNVFpMd0xmMFNmVUxiVTE2UGtuWHlDNUE2OG51R2NmNE5zU3lKcnVuM0E0NmlCNEduSlk3UUo3X1p4elhobjlFVGpXU09wVEhFYWhpZlJfa0s3Xy1VZVRHX3pnNVozaG5YVWR2WFRoM0VvS0l0U0lMdkE5Y3E2T001czgxODhlY2c0ZFp2Mmo2NlhibHhvVXIwb3k3eVlya2N6TTdPTkVHenZ5SUZTb1U2MEJtOFBaZEd1NmQ0SVQ2V3dicHMzQXhVeENMa0NCOFY3eHUxWUNsRFAwbm84RGRSai1QMURzNlZvSkFOMl9n0gHXA0FVX3lxTFByWE4wOTRYVEpVSDdtWUxsNjJKdV9jYUN4dnVlUHZUNGUzYXFNWEtuWkdZS0JDVjNhVDk3My1vNWM1ajZIbC1fcTFnOUtDT3JtaUI1aVZkbVFnQk5KZWdYREpRN2FreGRVQ1Vyb3FxVHNIMHo3b2M4THI4ZldOU19mVkZDdm5Hc3NLR04zd3ROTjFLdlpmd3U3cUlTQzBnLU5KT2o4R2NRcTJyNVBqUU1hN1Z5M2RUUlNsVGJPdW1IY0d0THZHY3hkcFN0TVd6VDQyR3BxZS05MFRldEpyOVVvUFdPUHk5dXB3cFN0bDd4WUlPM21jaVZ2SmRFTFR6dVUtSC1ITmY5SjlXeU8tem9FVTFHamFPdl9HVVpJQmpFMV9uUW91UFFCQnZLNU1hMWllaEtwZjVQbVByWl9YaUhrQ0ZwMzQzM0toaTNLYnprN01HSnlFNmlZcV9Wd3VjU0V6Q2N1bEFObGVpOTllNVZtSHltcW5XNjhueF9lVVNXUHpIVlFvN3pjQW1YZEg4bkRKcmVZa1FRU1VVY2ZDN240LVhmeWRhUWx5Vmt2dXNPenFiUUNrNlVqSnhmaXZfeFR3RVZYNEgwczhrX1FjcTFNOWpfMURyOA?oc=5) | The Times of India |
 | 2026-12-26 | [Picklr Franchise files Chapter 11 after parent company](https://news.google.com/rss/articles/CBMib0FVX3lxTFBYRWowY1gwS1pOMWJKQ1NCd083bEtWWVN2TjZQQmlsYlR4cWVYRFR0UldHZndqeDFmdW5qVjhYanJ4Y0tUU29CZGtkMjZaY2JWTjZMaXlNREpnaF9tUENPQnEyM3Y2OGU3UkVOSUMzaw?oc=5) | ThePickleBase |
+| 2026-12-26 | [North Carolina wine bar group Foxcroft files for bankruptcy after closing two locations](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOGJSS2VpazlTZFFSdk95WnVia2tfSjFXby1RM3FFLVVzUUxjUWlBX2hoRVE5Y2VRakNsa2o4anpVRUZzcGw0QnV6cVlHMUtYRkpDX20yRDdLWThBU3cxbUV4MEl6c1puaTlndkVubDFMX29TMm5PbjY5N3p4OE5ucV9tTlg4bjdBNWZUMzN0dmVqWERIdkctcXlEZllibVo3ZkxEZlV1VFJVTG1IUW9obklPX1ItLWVfRmNDWWFPdEY1a2N2WjhPaEFUNDhZcm5MZ0prWXl0aElGOFlIS0ZwYlFNd3VEampHUGc?oc=5) | NewsBreak: Local News & Alerts |
 | 2026-12-26 | [Costco and Nordstrom supplier files for Chapter 11 bankruptcy](https://news.google.com/rss/articles/CBMipwFBVV95cUxOUTlrY29wMEpNUXMtN1Nlejl6MTJ2empMVkRhWmluZmo3R3p1ZWwtdHV6TURrVWRWOHhYTHhpRERyZER5SFpZbFpoM2dRSjJOY1VJVTIyc3JXX1NjeUhhNUtaTm52YlZTaGhvOVh5OFY0dFFoaGR4WXUtOFJMeDFrTEtESXM4TldTRmZneVhfdzRsNVlSVmxWaUpPSDRhdHNvSDNaS3FyOA?oc=5) | TheStreet |
-| 2026-12-25 | [California poke chain Sweetfin files for bankruptcy, aims to keep all 13 restaurants open](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWlNlcEpKRUZrLTVEVzVNLThyaEF3Xzl5dXRZNGpHcGFvSG1kdGF0b0x5d19jall0RmdzQnkyXzFaaC1nblJfZFluZjFESmNQd0VWMVZKZ0o3bEFsY0FFejhXYmlqQ1REX01ka0pkMkctX2ZCQ3lHMnFOTTV5dzRLMXpvdm9Ja1FVMGEwQnNjQUQzUzhVdVFKQWhiLWJsM1N1cXVGcGNtYmxoZVRQN1JzUEkyOXpYRktJQWd6X0FTRU1ENV9JZzhIc1dYQjRfMmJwUEg5VWhuY21wWUItWVg2ZW5uTWUwcjAzR244?oc=5) | NewsBreak: Local News & Alerts |
-| 2026-12-25 | [‘Killing small restaurants’: Florida pizza chain blames lenders as it files for bankruptcy](https://news.google.com/rss/articles/CBMiswFBVV95cUxNQzU4TWgzZE1yTEwzbzNsakctWktDQU1zYk5jTXAxMzRabnRmdVZwWExoSTBweWZyc2M4dEt2SnFfSHBvbVp6dW56Y284R2xVUTd1YnRxZzdXZUIwTjBxS1otV2hkQmFfWVlRTWthNGRBUUZIWlhsNWNpOXU2YzU0NVpsVlZDLVJOdjNTWmltTE92ekNvNmkwYklIRWc4XzVQSFprVU01OVZmNU95YTBPUDZMSQ?oc=5) | The American Bazaar |
 | 2026-12-25 | [1819 News files for Chapter 11 / Cullman Today Shorts](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZW5iNDN2SDhPeWZyMjdtNG0zY3NkcklnWmhmM0NrM011ZFlKS2hGaDZuUVpJMnBsUFFVSkNBSkJrcndWbEdfcVFlYlI2WVVXZHdOOGVnNUNXM1pHdE1yVGR6UUJJRVZCYnAzNktZNDdGQVdyc0E2VXFtaEVZbHd3dXpvc2JmZ1ZYSkhnYW1zQ1JkSHVj?oc=5) | The Cullman Tribune |
+| 2026-12-25 | [California poke chain Sweetfin files for bankruptcy, aims to keep all 13 restaurants open](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWlNlcEpKRUZrLTVEVzVNLThyaEF3Xzl5dXRZNGpHcGFvSG1kdGF0b0x5d19jall0RmdzQnkyXzFaaC1nblJfZFluZjFESmNQd0VWMVZKZ0o3bEFsY0FFejhXYmlqQ1REX01ka0pkMkctX2ZCQ3lHMnFOTTV5dzRLMXpvdm9Ja1FVMGEwQnNjQUQzUzhVdVFKQWhiLWJsM1N1cXVGcGNtYmxoZVRQN1JzUEkyOXpYRktJQWd6X0FTRU1ENV9JZzhIc1dYQjRfMmJwUEg5VWhuY21wWUItWVg2ZW5uTWUwcjAzR244?oc=5) | NewsBreak: Local News & Alerts |
 | 2026-12-24 | [Florida pizza chain files for bankruptcy, blaming high-interest lenders](https://news.google.com/rss/articles/CBMipwFBVV95cUxOeVB5NlptbzU0dGNoSnR0dG5hWnpUb2FSU1lVYUZ0LVA5eS1LYUx3YkE3ZG9PclVXQVhneWkza1dHbGUydFJDN09UUmJRSm9Eb1JudXZQTEdvNUp6TUpJWlM3RFBvQVllaVYteExiSnRNU1BHNDlvRXNwMUdDdWliOUZ6NFRYc2hmXzJ5ekRpSVY1WXhKbnpsNG1nQjNLTklzeWprOG00UdIBrAFBVV95cUxOVmpxNFo3dzdjUHR5TldEWjFBY280cVRsSEx3d3hpd085VkxwVGtQVmFTenp2cXdoeHEybE9vcDNpcG15VmFOeUoteXVuS0dfa2R1aUxXYmQyS0xrVG5jUnFoZjVyN2h0UnYxVVhBTzA2Qk83Vk5rbGEzWU9ab1E2ZW9VOC1oYlYtRWNVVklMaHpYRFFFVDRPb0czWF80b19NLUJhSzB1cVVvcGRV?oc=5) | Fox Business |
 | 2026-12-24 | [Florida Pizza chain Rustic Doughworks files for Chapter 11 bankruptcy](https://news.google.com/rss/articles/CBMirAFBVV95cUxNOTRlTll6LVhNRVlrb2JPdlhUZC1jSG9GYm9ZbFFuUHFvNnVpdEljejVFXzZDMmdwUmJFU3p3Vk5LR1B5cTBnSkxpNHdfMWg3RXIwY00yNVBiSzJPYjVvQ2hCeFdUZEF5MmhhN1E3aGtwY1dKSlNJM0dhcGk0ZlJMWERFREJSOU1aTzhueDNTYVNWRmY1T2tDRFlZdGxGV09RUVI5RjN5Sm5QcTh0?oc=5) | Pizza Marketplace |
-| 2026-12-24 | [Costco, Nordstrom jewelry supplier files for bankruptcy - Puget Sound Business Journal](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9pWHNfWmdpSGYtRXJ0WmxKY2k4Rks4MlFId3JnblRBZzVZSjdISGZfa0tvU18yMXhRbjhR?oc=5) | Howl.link |
-| 2026-12-23 | [Pizza chain files for bankruptcy & admits ‘ticking clock’](https://news.google.com/rss/articles/CBMihAFBVV95cUxQOTN4eGhHZ3I2eTFzTnFoc3VsMzF6eVBnSHZGN250QmtMd1hJaE5iWjhGT2hkSE9ZdzlLUkJ0Zm5uNTVqUUN2ckFiTTV4ak9fNkxnSzZzZ1pSclVUME5SZTJycXFLNThJelB2NDVYRmFkMTNfQ3VmZGNvMTdJWWVEMlVKeTE?oc=5) | AOL.ca |
-| 2026-12-23 | [U.S. Securities and Exchange Commission files objection to Car-Mart’s bankruptcy plan](https://news.google.com/rss/articles/CBMilwFBVV95cUxNOXAxOEZvNmI2MkN6VEhXWFdsUTRBek01bE5iRGlRQkRpYmxWR2liMVozYlRWRmN5dS1VU0lGeDA4U01uUkxwNGdmM2NYNC1RZmVYLVZfVFRQOWl2aGVQbjVVblZYamFpU05sRlVkOTFZZWU3MGNkbG5lNVVNTmhPSlBocDV1NDFnMmd4R21oNTNVOG9SaTlz?oc=5) | The Arkansas Democrat-Gazette |
-| 2026-12-23 | [Chesapeake Energy Corporation filed for Chapter 11 in Houston on June 28, 2020](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTWdIcm1aS3c3OVJXOUhjdmFaOGpIM1NDYkFhclZzV1l1ODNZMU9yakFqOW5RRGF4MjBDMnZweWlRTmVQdGpIM2NEcVRacjFMUExFOFM5WUhiVGw5Z1E2c2hZbGRhSElEVTdza3V2V2swejZRVTExRG9kSTNKYmFHZHJ4Uy1OTVY3TXlFaFZrdk1XRXlVWWc?oc=5) | ElevenFlo |
-| 2026-12-23 | [Farm Fresh Produce files for Chapter 11 bankruptcy](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRWxLQzkxU2t5V0pWQVhmdzg0VHVDQVNsMndkOUNSeXFQeVQ1Z2FTSVNDMi1iVl9FTGpOdlVGV0lMS3hoMmUwSVNlbHA2dFB3VlJCU2NFSFUtekpCQzl6WjF4NnlKQXBMLXg1SWZkazgtMFlfeWgzM1hxN2VvR2prdm1mY1NhcUlyY3hiUHp5Y051TThuZzN6alZqSFdPaXhnalRYNHFoQzNLbHVl?oc=5) | FreshPlaza |
+| 2026-12-24 | [Costco, Nordstrom jewelry supplier files for bankruptcy - Puget Sound Business Journal](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBwUTR4RVQ5VnZHeXhVX3plbUh3LWtWTWM3YTRUMXotVGMtUXdlM3UxejlUVW9UVUpQNVk4?oc=5) | Howl.link |
+| 2026-12-23 | [Florida GameTime restaurant and arcade operator files for bankruptcy again](https://news.google.com/rss/articles/CBMi2AFBVV95cUxObUJ0VnR3S0o0dzBVeFJMU3NNYllwTVU1NlVpRF82V0hOekkwaHl1MUdBREhwRExHc1BFMnVIZld4by1vM2tyNUpWeUVYZ2lkNlVTVGlxbEhYeG1SZEdENG5rc3EwbFJVVzFGSjJ6UThtOU1fTWk5TTRneFlxZzFHTEx4Q1pTaXVzRG9GemZ1N3FXNnUyZFZscmYzWDNKanA3bnByVlVrdVJmMHVMYTJPTnhreDVXamgxNFE2M1RuXzRtM2NfWGp6c2ttQWJST1NVWFZtTDZBVTk?oc=5) | NewsBreak: Local News & Alerts |
+| 2026-12-23 | [Invitae genetic-privacy plaintiff seeks leave to pursue class suit; bankruptcy court hearing set for February 11, 2027](https://news.google.com/rss/articles/CBMibkFVX3lxTFBxT3JOTVBVS25vWWI1NUQ5c0V2SGNVZ1NRWFQyZWhGNzZibmpmbVJTQXZac2xNMXl0eWpzQ1lBajFaTFEtdkNYc08tYUZJZHE1ZTVRSWpnVzFianhQT0RBNEdsOHZEWTZfQndEMGFn?oc=5) | ElevenFlo |
 | 2026-12-23 | [Optimum files for Chapter 11 bankruptcy](https://news.google.com/rss/articles/CBMitAFBVV95cUxQOFhCOVMwX25JQlJnLW9TVjRGdnBjM0lya0Q2UlFTeUhSMGp4amNOZnNGZm9Ca1k5cHFRWXM3OWthd3Z4ZWY2azBFcS0tY1B6WVJqQ2tDSHJlUzhITENPclF5SmN1bllIbDNPSjBuQVBBblg2RlY2V2dXVFc0cExOZ3N1a3FrWlJSc3VYUVBqRFNSaHFraDNVbUFRSUhMU2xlR2U3NWtNbUxJdjFaa2JMRl9rQWk?oc=5) | cbs19.tv |
-| 2026-12-22 | [Outstate Brewing files for Chapter 11 bankruptcy, receives liquor license revocation notice](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdkhCS3dQSzQxYkVfaXFCUmp0Ukp1ZGdHdmNvRVJaWVFrN3RxUk82WWVUSWVIM1drdXRLSTB3OFZKNmhuUXAtY3cyUnlqY0w0VkVHRFpNRjFFQUFPNlFkdWhmaU1NNFdZT0ZFbmp5N2VPTk1pbE1tajFxbDR5dWE2Zy04UDJvWGZRQl9YSTI4bVZZcDVycUhaaDRMSHp3SVJtbTNaRWl5QUdId2RLcHgtWHNXZVh6TXFtNDhvXzB3bGM?oc=5) | InForum |
-| 2026-12-22 | [Brightspeed files for Chapter 11 bankruptcy](https://news.google.com/rss/articles/CBMihwFBVV95cUxPRUk3T0JwZ0VqNHZzb0t1MHVSTDBIbzJfVmd0Q3lQMmlJWTJTRXFsTHF2S3loNEpPVHhQMGZZZ0Z6T2d1Vk81dDFiRkI5bGZRUF9jdkdFYWpBX0w0a1VkcG5XNWUxUnF5Smg0RVU3bGtEd1JZNFVQWG1UTVhfMEEzMVlOZThhUzg?oc=5) | The Tomahawk |
+| 2026-12-23 | [U.S. Securities and Exchange Commission files objection to Car-Mart’s bankruptcy plan](https://news.google.com/rss/articles/CBMilwFBVV95cUxNOXAxOEZvNmI2MkN6VEhXWFdsUTRBek01bE5iRGlRQkRpYmxWR2liMVozYlRWRmN5dS1VU0lGeDA4U01uUkxwNGdmM2NYNC1RZmVYLVZfVFRQOWl2aGVQbjVVblZYamFpU05sRlVkOTFZZWU3MGNkbG5lNVVNTmhPSlBocDV1NDFnMmd4R21oNTNVOG9SaTlz?oc=5) | The Arkansas Democrat-Gazette |
+| 2026-12-23 | [Farm Fresh Produce files for Chapter 11 bankruptcy](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRWxLQzkxU2t5V0pWQVhmdzg0VHVDQVNsMndkOUNSeXFQeVQ1Z2FTSVNDMi1iVl9FTGpOdlVGV0lMS3hoMmUwSVNlbHA2dFB3VlJCU2NFSFUtekpCQzl6WjF4NnlKQXBMLXg1SWZkazgtMFlfeWgzM1hxN2VvR2prdm1mY1NhcUlyY3hiUHp5Y051TThuZzN6alZqSFdPaXhnalRYNHFoQzNLbHVl?oc=5) | FreshPlaza |
+| 2026-12-23 | [Chesapeake Energy Corporation filed for Chapter 11 in Houston on June 28, 2020](https://news.google.com/rss/articles/CBMilgFBVV95cUxPTWdIcm1aS3c3OVJXOUhjdmFaOGpIM1NDYkFhclZzV1l1ODNZMU9yakFqOW5RRGF4MjBDMnZweWlRTmVQdGpIM2NEcVRacjFMUExFOFM5WUhiVGw5Z1E2c2hZbGRhSElEVTdza3V2V2swejZRVTExRG9kSTNKYmFHZHJ4Uy1OTVY3TXlFaFZrdk1XRXlVWWc?oc=5) | ElevenFlo |
+| 2026-12-23 | [Pizza chain files for bankruptcy & admits ‘ticking clock’](https://news.google.com/rss/articles/CBMihAFBVV95cUxQOTN4eGhHZ3I2eTFzTnFoc3VsMzF6eVBnSHZGN250QmtMd1hJaE5iWjhGT2hkSE9ZdzlLUkJ0Zm5uNTVqUUN2ckFiTTV4ak9fNkxnSzZzZ1pSclVUME5SZTJycXFLNThJelB2NDVYRmFkMTNfQ3VmZGNvMTdJWWVEMlVKeTE?oc=5) | AOL.ca |
 | 2026-12-22 | [48-year-old boat company files for bankruptcy protection](https://news.google.com/rss/articles/CBMilAFBVV95cUxPTjl4UEhFSVpJa19lUDktZERTeURlQlN4VVdObzZ2UmpSXzdGMV8yWkM4TVdQZk1wMUF1cVRxdzdmTG9uLV9sanpoaTgzMEF0dUE5R0otQWlmSlcwNC1vUjEyQlBneTlmNTdRcWVyTzFpalpmMUlqVzJfdkY5a1NRVTFGSFNqMWU3cU5OcWY3clBHLWhJ?oc=5) | Yahoo Finance |
-| 2026-12-22 | [Beloved pizza chain files Chapter 11 bankruptcy to cut high debt](https://news.google.com/rss/articles/CBMiogFBVV95cUxQRWtSMGJSSzRDVDR4QjBOajBjMllvaUxYa252Q2x5TUlUWGZRbjFjUUMzaE1wWnl0LV9haWZQZklPMFF1dnVjNDlxS29zNmxaeEF2bHMwa3dVQUhMN1Vya0c4UVY5dFZwRnkyRzRZbzBWdVBzdTFDZm9BZ2tBUC1mVWE0d1hqY1kyRVJkS3BTSTl5Y1J4RW9FVjFyNVZGWndMOVE?oc=5) | TheStreet |
 | 2026-12-22 | [Four Florida restaurant companies file for bankruptcy, affecting three Asian dining concepts](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPR2hOa2c1akJ6enRlcE9CNWtDSEh4WkZkWTRJRGhKd3U1U0tlamRtWkhfbmwxLUhCRHVxZ21LM2tid3hlMGZxbnBIbUl6ZkFEQ051T085bEV0Z1VHdHRoYUc0dTJ4SndTQ3l1MC1tbkFQNmJxVzAxUmFOcmlXVEdSMC1yR3pEM28xLXplbXpVc09abFFNMHBISXdXSDlpTHZnMkd5eGo3Ylh1N1ljZW5GMEktTmpLc3NXWjJwbmducVZ6anZuWVZmelVZVjZaU0xOQ0Myb3pfVlFOaUYya1ZZSkFnS1lERFNId2dSMS1LNA?oc=5) | NewsBreak: Local News & Alerts |
-| 2026-12-21 | [Auburn-based Knee Deep Brewing files for bankruptcy, puts expansion plans on hold](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPb0FnSlFMcG40TXZWSnpBYUY3MWxfVjl1M3VQQnJNS2NNeDJnckp4TmcyZ002ZFJsT1h1WVF0ZTl4T1ZoRnJubU5XVFVIOUxPTW5EMVd1UmJOUFg5d3Nfd29XZlhqNUtDeGZ6dVBhX1VkM1U4dC1pMGFpekNHWDB4UTQ0bEVxRVdMM2VNTDFYenhFVVhaMkxWOHVoUlhwYTJOV2ZWdlJBWXZ0Uk5EUTdvLXRfVjlEckdpVHQ0MmdEZFFmZGdfRU9GWkhGRTN1eVFadm43WUw3MWF0QXpqQTdZRQ?oc=5) | NewsBreak: Local News & Alerts |
-| 2026-12-21 | [Auburn-based Knee Deep Brewing Company files for Chapter 11 bankruptcy](https://news.google.com/rss/articles/CBMikgFBVV95cUxNNzg2MkloeWd4Y2hEU09QVTF0a3JUeGRycWMxN2l6YmItZGxTU1dDYTNJR3VFVFZldWloT2R2TEdvMGtucFZjWEQ0SFZSNEpfUE9lRDAwVmdFR1BaUE5CUmpRZXdseXBBZGp1NHlXZTBMSEZxQVFUaHhBaXdpalMySWtHN2s4dHI2QXN5cTlTbGk4QQ?oc=5) | The Business Journals |
+| 2026-12-22 | [Outstate Brewing files for Chapter 11 bankruptcy, receives liquor license revocation notice](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZkxvSU00X2ZYYzcxekIwdG00c1ZudTJVMFJvdzJTQVo0LVl6ZXpWWjRPZVQ2OEtPalMwc2tWYWUza1FSSm05U3ZXdzdHaW5ka0lvZU9SOGZmaC1maXpDRzVNNnlON2ppOWdIWWI1WmlxUEdZbjZ2MURLZG5Felh6TjhySWN3Wko4MkFZN2FtQzRiTlFLU0ZmR2E4MXBmcGYzd09YaDFhMWJYREtXYkFidkRFVUV4UnpxWnVBaUtGdjhUWE0?oc=5) | Detroit Lakes Tribune |
 
 ## How the scan went
 
 | Source | Result |
 |---|---|
-| Court feed: Delaware | ok: 72 entries, 0 kept |
-| Court feed: New Jersey | ok: 540 entries, 0 kept |
-| Court feed: New York Southern (Manhattan) | ok: 187 entries, 0 kept |
-| Court feed: Virginia Eastern (Richmond) | ok: 431 entries, 0 kept |
-| Court feed: Texas Northern (Dallas) | ok: 222 entries, 0 kept |
-| Court feed: Illinois Northern (Chicago) | ok: 270 entries, 0 kept |
-| Court feed: Florida Southern (Miami) | ok: 423 entries, 4 kept |
-| Court feed: Georgia Middle | ok: 240 entries, 0 kept |
-| Court feed: Missouri Eastern (St. Louis) | ok: 162 entries, 0 kept |
-| Google News | 5/5 searches ok, 178 headlines |
+| Court feed: Delaware | ok: 12 entries, 0 kept |
+| Court feed: New Jersey | ok: 33 entries, 0 kept |
+| Court feed: New York Southern (Manhattan) | ok: 16 entries, 0 kept |
+| Court feed: Virginia Eastern (Richmond) | ok: 74 entries, 0 kept |
+| Court feed: Texas Northern (Dallas) | ok: 185 entries, 0 kept |
+| Court feed: Illinois Northern (Chicago) | ok: 116 entries, 0 kept |
+| Court feed: Florida Southern (Miami) | ok: 72 entries, 0 kept |
+| Court feed: Georgia Middle | ok: 122 entries, 0 kept |
+| Court feed: Missouri Eastern (St. Louis) | ok: 33 entries, 0 kept |
+| Google News | 5/5 searches ok, 176 headlines |
 
 How to use it: pick a big case, open its first-day declaration (linked in the docket), then ask Claude to run the restructuring-analysis or restructuring-case-sim skill on it. Rating moves are in data/ratings/LATEST.md.
