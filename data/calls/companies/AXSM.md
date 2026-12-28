@@ -1,11 +1,11 @@
 # AXSM: earnings call lie detector, FY2026 Q3 call (2026-11-02)
 
-_Axsome Therapeutics, Inc.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-24._
+_Axsome Therapeutics, Inc.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-28._
 
 
 Shift score **95/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analyst skepticism up (2.56 vs usual 1.0); analyst tone down (0.64 vs usual 5.1); answers that miss the question up (45.5 vs usual 32.3).
 
-Executives: Nick Pizzie (CFO), Herriot Tabuteau (CEO). 22 questions from 22 analysts.
+Executives: Herriot Tabuteau (CEO), Nick Pizzie (CFO). 22 questions from 22 analysts.
 
 ## Score history (oldest to newest)
 
@@ -14,10 +14,10 @@ Executives: Nick Pizzie (CFO), Herriot Tabuteau (CEO). 22 questions from 22 anal
 | FY2024 Q3 | 2024-11-12 |  | 9.66 | 0.0 | 0.0 | 1.68 | 1.45 |  |
 | FY2025 Q1 | 2025-05-05 |  | 8.22 | 26.3 | 0.0 | 1.1 | -1.26 |  |
 | FY2025 Q2 | 2025-08-04 |  | 10.5 | 4.8 | 0.0 | 1.56 | 3.14 |  |
-| FY2025 Q3 | 2025-11-03 | 43 | 12.35 | 20.0 | 0.0 | 0.0 | 4.7 | hedging in answers up (12.35 vs usual 9.5); script much rosier than Q&A up (4.7 vs usual 1.1) |
+| FY2025 Q3 | 2025-11-03 | 44 | 12.35 | 20.0 | 0.0 | 0.0 | 4.7 | hedging in answers up (12.35 vs usual 9.5); script much rosier than Q&A up (4.7 vs usual 1.1) |
 | FY2025 Q4 | 2026-02-23 | 91 | 14.69 | 15.8 | 0.0 | 0.71 | 6.65 | hedging in answers up (14.69 vs usual 10.2); script much rosier than Q&A up (6.65 vs usual 2.0); management tone in Q&A down (2.23 vs usual 5.4) |
-| FY2026 Q1 | 2026-05-04 | 62 | 10.55 | 9.1 | 0.0 | 0.66 | 7.98 | "as you know / obviously" phrases up (8.2 vs usual 4.1); script much rosier than Q&A up (7.98 vs usual 2.9); hedging in the script up (7.01 vs usual 5.7) |
-| FY2026 Q2 | 2026-08-10 | 65 | 11.48 | 15.0 | 0.0 | 1.41 | 6.42 | hedging in the script up (8.48 vs usual 5.9) |
+| FY2026 Q1 | 2026-05-04 | 63 | 10.55 | 9.1 | 0.0 | 0.66 | 7.98 | "as you know / obviously" phrases up (8.2 vs usual 4.1); script much rosier than Q&A up (7.98 vs usual 2.9); hedging in the script up (7.01 vs usual 5.7) |
+| FY2026 Q2 | 2026-08-10 | 66 | 11.48 | 15.0 | 0.0 | 1.41 | 6.42 | hedging in the script up (8.48 vs usual 5.9) |
 | FY2026 Q3 | 2026-11-02 | 95 | 10.41 | 13.6 | 0.0 | 2.56 | 7.19 | analyst skepticism up (2.56 vs usual 1.0); analyst tone down (0.64 vs usual 5.1); answers that miss the question up (45.5 vs usual 32.3) |
 
 ## Most evasive answers on this call

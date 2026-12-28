@@ -1,6 +1,6 @@
 # GRAL: earnings call lie detector, FY2026 Q3 call (2026-11-04)
 
-_GRAIL, Inc.. Why it's here: idea screen: Spinoff mention (8-K). Updated 2026-12-24._
+_GRAIL, Inc.. Why it's here: idea screen: Spinoff mention (8-K). Updated 2026-12-28._
 
 
 Shift score **89/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: non-answers up (30.8 vs usual 9.6); "as you know / obviously" phrases up (5.46 vs usual 2.4).
@@ -13,7 +13,7 @@ Executives: Josh Ofman (CEO), Aaron Freidin (CFO). 13 questions from 7 analysts.
 |---|---|---|---|---|---|---|---|---|
 | FY2024 Q4 | 2025-02-20 |  | 17.3 | 14.3 | 0.0 | 3.17 | 0.96 |  |
 | FY2025 Q1 | 2025-05-13 |  | 10.89 | 0.0 | 0.0 | 2.21 | -1.27 |  |
-| FY2025 Q2 | 2025-08-12 | 12 | 16.31 | 0.0 | 0.0 | 0.0 | 0.38 |  |
+| FY2025 Q2 | 2025-08-12 | 13 | 16.31 | 0.0 | 0.0 | 0.0 | 0.38 |  |
 | FY2025 Q3 | 2025-11-12 | 6 | 14.98 | 0.0 | 0.0 | 0.0 | -14.27 | hedging in the script up (7.65 vs usual 4.0) |
 | FY2025 Q4 | 2026-02-19 | 88 | 16.07 | 0.0 | 14.3 | 1.01 | 1.77 | analysts re-asking up (14.3 vs usual 0.0); extreme-positive words in the script up (1.18 vs usual 0.2); negations in answers up (12.39 vs usual 7.8) |
 | FY2026 Q1 | 2026-05-05 | 76 | 14.95 | 13.3 | 0.0 | 1.82 | 2.89 | extreme-positive words in the script up (2.11 vs usual 0.4) |

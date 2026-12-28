@@ -1,6 +1,6 @@
 # SYM: earnings call lie detector, FY2026 Q4 call (2026-11-23)
 
-_Symbotic Inc.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-24._
+_Symbotic Inc.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-28._
 
 
 Shift score **80/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analysts re-asking up (9.4 vs usual 1.3); hedging in answers up (17.04 vs usual 12.5); answers that miss the question up (68.8 vs usual 55.8).
@@ -15,7 +15,7 @@ Executives: Izzy Martins (CFO), Rick Cohen (CEO). 32 questions from 14 analysts.
 | FY2025 Q2 | 2025-05-07 |  | 10.66 | 6.9 | 0.0 | 0.59 | 14.32 |  |
 | FY2025 Q3 | 2025-08-07 | 44 | 11.35 | 3.7 | 0.0 | 4.88 | 7.78 | extreme-positive words in the script up (2.31 vs usual 0.3); "as you know / obviously" phrases up (1.62 vs usual 0.7); analyst skepticism up (4.88 vs usual 2.7) |
 | FY2025 Q4 | 2025-11-24 | 82 | 14.06 | 11.1 | 0.0 | 1.65 | 7.8 | non-answers up (11.1 vs usual 6.9); hedging in answers up (14.06 vs usual 10.1); negations in answers up (14.55 vs usual 7.4) |
-| FY2026 Q1 | 2026-02-04 | 83 | 15.46 | 19.2 | 0.0 | 1.2 | 17.29 | non-answers up (19.2 vs usual 7.7); hedging in answers up (15.46 vs usual 10.9); script much rosier than Q&A up (17.29 vs usual 8.0) |
+| FY2026 Q1 | 2026-02-04 | 84 | 15.46 | 19.2 | 0.0 | 1.2 | 17.29 | non-answers up (19.2 vs usual 7.7); hedging in answers up (15.46 vs usual 10.9); script much rosier than Q&A up (17.29 vs usual 8.0) |
 | FY2026 Q2 | 2026-05-06 | 90 | 14.77 | 11.1 | 3.7 | 0.67 | 14.46 | analysts re-asking up (3.7 vs usual 1.1); "as you know / obviously" phrases up (2.11 vs usual 1.0); hedging in answers up (14.77 vs usual 11.7) |
 | FY2026 Q3 | 2026-08-05 | 77 | 15.48 | 14.3 | 0.0 | 2.48 | 11.46 | "as you know / obviously" phrases up (2.44 vs usual 1.2); management tone in Q&A down (-2.99 vs usual 1.0); hedging in answers up (15.48 vs usual 12.1) |
 | FY2026 Q4 | 2026-11-23 | 80 | 17.04 | 12.5 | 9.4 | 0.0 | 7.96 | analysts re-asking up (9.4 vs usual 1.3); hedging in answers up (17.04 vs usual 12.5); answers that miss the question up (68.8 vs usual 55.8) |

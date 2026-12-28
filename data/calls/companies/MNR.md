@@ -1,6 +1,6 @@
 # MNR: earnings call lie detector, FY2026 Q3 call (2026-11-06)
 
-_MACH NATURAL RESOURCES LP. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-24._
+_MACH NATURAL RESOURCES LP. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-28._
 
 
 Shift score **80/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analysts re-asking up (5.9 vs usual 1.0); script much rosier than Q&A up (2.71 vs usual 0.6); management tone in Q&A down (-2.71 vs usual -1.0).
@@ -15,8 +15,8 @@ Executives: not identified. 17 questions from 6 analysts.
 | FY2024 Q3 | 2024-11-13 |  | 15.08 | 0.0 | 0.0 | 1.5 | 1.33 |  |
 | FY2024 Q4 | 2025-03-14 |  | 14.43 | 6.2 | 0.0 | 1.18 | 1.55 |  |
 | FY2025 Q2 | 2025-08-09 | 99 | 17.32 | 11.8 | 5.9 | 2.83 | 0.28 | analysts re-asking up (5.9 vs usual 0.0); analyst tone down (-2.83 vs usual -0.4); non-answers up (11.8 vs usual 5.8) |
-| FY2025 Q3 | 2025-11-07 | 92 | 25.53 | 28.6 | 0.0 | 2.1 | -1.93 | non-answers up (28.6 vs usual 7.3); hedging in answers up (25.53 vs usual 15.5); hedging in the script up (8.84 vs usual 3.7) |
-| FY2025 Q4 | 2026-03-13 | 21 | 12.3 | 13.3 | 0.0 | 1.32 | -0.59 | "as you know / obviously" phrases up (1.17 vs usual 0.2); negations in answers up (19.32 vs usual 12.1) |
+| FY2025 Q3 | 2025-11-07 | 93 | 25.53 | 28.6 | 0.0 | 2.1 | -1.93 | non-answers up (28.6 vs usual 7.3); hedging in answers up (25.53 vs usual 15.5); hedging in the script up (8.84 vs usual 3.7) |
+| FY2025 Q4 | 2026-03-13 | 22 | 12.3 | 13.3 | 0.0 | 1.32 | -0.59 | "as you know / obviously" phrases up (1.17 vs usual 0.2); negations in answers up (19.32 vs usual 12.1) |
 | FY2026 Q3 | 2026-11-06 | 80 | 19.0 | 5.9 | 5.9 | 1.89 | 2.71 | analysts re-asking up (5.9 vs usual 1.0); script much rosier than Q&A up (2.71 vs usual 0.6); management tone in Q&A down (-2.71 vs usual -1.0) |
 
 ## Most evasive answers on this call

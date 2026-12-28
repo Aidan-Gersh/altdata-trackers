@@ -1,6 +1,6 @@
 # FLG: earnings call lie detector, FY2026 Q3 call (2026-10-23)
 
-_FLAGSTAR BANK, NATIONAL ASSOCIATION. Why it's here: idea screen: Insider buying. Updated 2026-12-24._
+_FLAGSTAR BANK, NATIONAL ASSOCIATION. Why it's here: idea screen: Insider buying. Updated 2026-12-28._
 
 
 Shift score **80/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analyst tone down (-5.87 vs usual -0.4); analyst skepticism up (5.33 vs usual 3.1); management tone in Q&A down (-0.78 vs usual 0.3).
@@ -17,7 +17,7 @@ Executives: Rich Raffetto (CFO). 33 questions from 14 analysts.
 | FY2025 Q3 | 2025-10-24 | 25 | 20.42 | 0.0 | 0.0 | 1.19 | -2.23 | answers that miss the question up (53.1 vs usual 39.3); hedging in answers up (20.42 vs usual 16.8); hedging in the script up (7.08 vs usual 5.6) |
 | FY2025 Q4 | 2026-01-30 | 78 | 25.45 | 0.0 | 0.0 | 2.5 | 1.5 | hedging in answers up (25.45 vs usual 17.5); script much rosier than Q&A up (1.5 vs usual -0.5) |
 | FY2026 Q1 | 2026-04-24 | 21 | 18.03 | 0.0 | 0.0 | 4.98 | -4.92 | analyst skepticism up (4.98 vs usual 2.8); analyst tone down (-2.49 vs usual 0.3) |
-| FY2026 Q2 | 2026-07-24 | 28 | 14.25 | 0.0 | 0.0 | 2.81 | -1.02 | answers that miss the question up (54.1 vs usual 39.9); analyst tone down (-2.25 vs usual -0.1) |
+| FY2026 Q2 | 2026-07-24 | 29 | 14.25 | 0.0 | 0.0 | 2.81 | -1.02 | answers that miss the question up (54.1 vs usual 39.9); analyst tone down (-2.25 vs usual -0.1) |
 | FY2026 Q3 | 2026-10-23 | 80 | 15.98 | 0.0 | 0.0 | 5.33 | 0.78 | analyst tone down (-5.87 vs usual -0.4); analyst skepticism up (5.33 vs usual 3.1); management tone in Q&A down (-0.78 vs usual 0.3) |
 
 ## Most evasive answers on this call

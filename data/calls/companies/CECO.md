@@ -1,6 +1,6 @@
 # CECO: earnings call lie detector, FY2026 Q3 call (2026-11-09)
 
-_CECO ENVIRONMENTAL CORP. Why it's here: idea screen: Insider buying. Updated 2026-12-24._
+_CECO ENVIRONMENTAL CORP. Why it's here: idea screen: Insider buying. Updated 2026-12-28._
 
 
 Shift score **98/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: non-answers up (18.8 vs usual 8.7); analyst skepticism up (4.49 vs usual 1.0); extreme-positive words in the script up (2.59 vs usual 1.4).
@@ -15,7 +15,7 @@ Executives: Todd Gleason (CEO), Peter Johansson (CFO). 16 questions from 6 analy
 | FY2025 Q2 | 2025-07-29 |  | 11.3 | 13.3 | 0.0 | 0.0 | 10.61 |  |
 | FY2025 Q3 | 2025-10-28 |  | 14.85 | 13.3 | 0.0 | 2.21 | 8.73 |  |
 | FY2025 Q4 | 2026-02-24 | 3 | 11.01 | 6.2 | 0.0 | 0.0 | 11.2 | extreme-positive words in the script up (2.09 vs usual 1.2) |
-| FY2026 Q1 | 2026-04-28 | 40 | 12.83 | 5.6 | 0.0 | 3.66 | 14.59 | analyst skepticism up (3.66 vs usual 0.6); script much rosier than Q&A up (14.59 vs usual 10.2) |
+| FY2026 Q1 | 2026-04-28 | 41 | 12.83 | 5.6 | 0.0 | 3.66 | 14.59 | analyst skepticism up (3.66 vs usual 0.6); script much rosier than Q&A up (14.59 vs usual 10.2) |
 | FY2026 Q2 | 2026-08-10 | 17 | 12.6 | 0.0 | 0.0 | 0.0 | 21.09 | script much rosier than Q&A up (21.09 vs usual 11.1); hedging in the script up (10.35 vs usual 7.5) |
 | FY2026 Q3 | 2026-11-09 | 98 | 13.76 | 18.8 | 0.0 | 4.49 | 10.46 | non-answers up (18.8 vs usual 8.7); analyst skepticism up (4.49 vs usual 1.0); extreme-positive words in the script up (2.59 vs usual 1.4) |
 

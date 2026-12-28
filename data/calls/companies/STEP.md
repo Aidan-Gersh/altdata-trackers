@@ -1,6 +1,6 @@
 # STEP: earnings call lie detector, FY2027 Q2 call (2026-11-05)
 
-_StepStone Group Inc.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-24._
+_StepStone Group Inc.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-28._
 
 
 Shift score **89/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: non-answers up (25 vs usual 5.2); hedging in the script up (7.31 vs usual 5.1).
@@ -14,7 +14,7 @@ Executives: David Park (CFO), Scott Hart (CEO). 16 questions from 8 analysts.
 | FY2024 Q4 | 2024-05-23 |  | 22.5 | 0.0 | 0.0 | 0.0 | 0.64 |  |
 | FY2025 Q2 | 2024-11-09 |  | 17.68 | 12.5 | 0.0 | 0.0 | 0.19 |  |
 | FY2025 Q3 | 2025-02-06 |  | 10.42 | 10.0 | 0.0 | 1.36 | 4.32 |  |
-| FY2026 Q2 | 2025-11-07 | 67 | 8.55 | 0.0 | 0.0 | 1.65 | 4.48 | extreme-positive words in the script up (1.79 vs usual 0.5); analyst skepticism up (1.65 vs usual 0.5); management tone in Q&A down (0 vs usual 4.1) |
+| FY2026 Q2 | 2025-11-07 | 68 | 8.55 | 0.0 | 0.0 | 1.65 | 4.48 | extreme-positive words in the script up (1.79 vs usual 0.5); analyst skepticism up (1.65 vs usual 0.5); management tone in Q&A down (0 vs usual 4.1) |
 | FY2026 Q3 | 2026-02-05 | 100 | 19.67 | 0.0 | 0.0 | 8.68 | 14.88 | analyst skepticism up (8.68 vs usual 0.8); script much rosier than Q&A up (14.88 vs usual 2.4); analyst tone down (-3.72 vs usual 5.7) |
 | FY2026 Q4 | 2026-05-20 | 45 | 12.2 | 6.7 | 0.0 | 3.99 | 4.28 | extreme-positive words in the script up (1.72 vs usual 1.0) |
 | FY2027 Q1 | 2026-08-06 | 64 | 17.28 | 7.1 | 0.0 | 0.0 | 5.05 | answers that miss the question up (42.9 vs usual 26.1); negations in answers up (9.33 vs usual 6.6) |

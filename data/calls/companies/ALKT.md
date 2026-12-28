@@ -1,6 +1,6 @@
 # ALKT: earnings call lie detector, FY2026 Q3 call (2026-10-28)
 
-_ALKAMI TECHNOLOGY, INC.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-24._
+_ALKAMI TECHNOLOGY, INC.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-28._
 
 
 Shift score **82/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analyst skepticism up (6.26 vs usual 1.6); analyst tone down (-2.09 vs usual 3.9); answers that miss the question up (52.9 vs usual 38.9).

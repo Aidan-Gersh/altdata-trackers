@@ -1,11 +1,11 @@
 # ARDX: earnings call lie detector, FY2026 Q3 call (2026-11-03)
 
-_ARDELYX, INC.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-24._
+_ARDELYX, INC.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-28._
 
 
 Shift score **80/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: hedging in answers up (19.35 vs usual 11.2); "as you know / obviously" phrases up (4.84 vs usual 3.0); management tone in Q&A down (1.45 vs usual 6.6).
 
-Executives: Mike Raab (CEO), Sue Hohenleitner (CFO). 12 questions from 11 analysts.
+Executives: Sue Hohenleitner (CFO), Mike Raab (CEO). 12 questions from 11 analysts.
 
 ## Score history (oldest to newest)
 
@@ -17,7 +17,7 @@ Executives: Mike Raab (CEO), Sue Hohenleitner (CFO). 12 questions from 11 analys
 | FY2025 Q2 | 2025-08-04 | 13 | 12.01 | 6.2 | 0.0 | 0.9 | 4.3 | "as you know / obviously" phrases up (5.3 vs usual 2.3) |
 | FY2025 Q4 | 2026-02-20 | 49 | 8.21 | 0.0 | 0.0 | 3.47 | 4.23 | analyst tone down (1.16 vs usual 6.2) |
 | FY2026 Q1 | 2026-04-30 | 49 | 12.01 | 15.4 | 0.0 | 0.0 | 5.62 | management tone in Q&A down (3.2 vs usual 8.0); script much rosier than Q&A up (5.62 vs usual 4.2); analyst tone down (0.97 vs usual 5.2) |
-| FY2026 Q2 | 2026-08-06 | 35 | 7.51 | 0.0 | 0.0 | 1.37 | 7.26 | script much rosier than Q&A up (7.26 vs usual 4.4); analyst tone down (0 vs usual 4.5); management tone in Q&A down (2.89 vs usual 7.2) |
+| FY2026 Q2 | 2026-08-06 | 36 | 7.51 | 0.0 | 0.0 | 1.37 | 7.26 | script much rosier than Q&A up (7.26 vs usual 4.4); analyst tone down (0 vs usual 4.5); management tone in Q&A down (2.89 vs usual 7.2) |
 | FY2026 Q3 | 2026-11-03 | 80 | 19.35 | 16.7 | 0.0 | 1.32 | 5.88 | hedging in answers up (19.35 vs usual 11.2); "as you know / obviously" phrases up (4.84 vs usual 3.0); management tone in Q&A down (1.45 vs usual 6.6) |
 
 ## Most evasive answers on this call
