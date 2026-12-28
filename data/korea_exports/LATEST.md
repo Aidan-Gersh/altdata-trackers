@@ -1,4 +1,4 @@
-# Korea biologic exports (Samsung Biologics read): 2026-12-25
+# Korea biologic exports (Samsung Biologics read): 2026-12-28
 
 Monthly Korean exports of biologic drugs from customs data. Bulk (not-in-doses) shipments are the CDMO proxy for Samsung Biologics; finished doses are mostly biosimilars (Celltrion, Samsung Bioepis).
 
