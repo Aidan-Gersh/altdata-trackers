@@ -1,44 +1,35 @@
 cik,company,ticker,exchange,public_float,score,signals,new,first_flagged
-1702780,"Optimum Communications, Inc.",OPTU,NYSE,588401093.0,45,"chapter11, elected_not_to_pay, acceleration, rsa, tsa, strategic_alternatives",True,2026-12-21
-1006837,INNOVATE Corp.,VATE,NYSE,27200000.0,15,"acceleration, forbearance",True,2026-12-14
-1505952,"Huckleberry.ai, Inc.",HUCK,Nasdaq,579100000.0,10,"forbearance, going_concern",True,2026-12-14
-1673481,Sports Entertainment Gaming Global Corp,SEGG,Nasdaq,5200000.0,10,"forbearance, going_concern",True,2026-12-14
-1385849,ENERGY FUELS INC,UUUU,NYSE,1130000000.0,7,forbearance,True,2026-12-21
-1045742,LIVE VENTURES Inc,LIVE,Nasdaq,10400000.0,7,forbearance,True,2026-12-21
-82473,INNSUITES HOSPITALITY TRUST,IHT,NYSE,3716836.0,6,"late_filing, going_concern",True,2026-12-21
-1108109,COMMUNITY HEALTH SYSTEMS INC,CYH,NYSE,415200800.0,5,exchange_offer,True,2026-12-14
-1758766,"STEM, INC.",STEM,NYSE,50000000.0,5,"strategic_alternatives, delisting_notice",False,2026-12-14
-1713863,"Rafael Holdings, Inc.",RFL,NYSE,37200000.0,5,"going_concern, delisting_notice",True,2026-12-14
-866374,FLEX LTD.,FLEX,Nasdaq,21100000000.0,3,strategic_alternatives,False,2026-12-14
-38264,"Forward Industries, Inc.",FWDI,Nasdaq,261000000.0,3,going_concern,True,2026-12-21
-27093,U.S. GOLD CORP.,USAU,Nasdaq,209628891.0,3,going_concern,False,2026-12-14
-1674440,AIRWA INC.,YYAI,Nasdaq,42529584.0,3,late_filing,True,2026-12-21
-1500198,NEUROONE MEDICAL TECHNOLOGIES Corp,NMTC,Nasdaq,38000000.0,3,going_concern,True,2026-12-14
-1610820,BriaCell Therapeutics Corp.,BCTX,Nasdaq,37400450.0,3,going_concern,True,2026-12-21
-1649989,"Outlook Therapeutics, Inc.",OTLK,Nasdaq,18300000.0,3,going_concern,True,2026-12-21
-1468492,HeartSciences Inc.,HSCS,Nasdaq,10400000.0,3,going_concern,True,2026-12-21
-1892292,Maison Solutions Inc.,MSS,Nasdaq,,3,late_filing,True,2026-12-14
-2026353,"Aether Holdings, Inc.",ATHR,Nasdaq,18912109.0,3,going_concern,True,2026-12-21
-2030522,"Marwynn Holdings, Inc.",MWYN,Nasdaq,7558490.0,3,going_concern,True,2026-12-21
-1278021,MARKETAXESS HOLDINGS INC,MKTX,Nasdaq,7300000000.0,2,delisting_notice,True,2026-12-21
-1418819,Iridium Communications Inc.,IRDM,Nasdaq,2643200000.0,2,delisting_notice,True,2026-12-21
-1674335,"JELD-WEN Holding, Inc.",JELD,NYSE,324400000.0,2,delisting_notice,True,2026-12-14
-1499832,"Townsquare Media, Inc.",TSQ,NYSE,111530114.0,2,delisting_notice,False,2026-12-14
-1898795,"LiveWire Group, Inc.",LVWR,NYSE,105000000.0,2,delisting_notice,True,2026-12-14
-1836754,Legacy Education Inc.,LGCY,NYSE,101063014.0,2,delisting_notice,True,2026-12-21
-1512762,"Coherus Oncology, Inc.",CHRS,Nasdaq,81900000.0,2,delisting_notice,True,2026-12-21
-1983736,Eva Live Inc,GOAI,Nasdaq,51059288.0,2,delisting_notice,False,2026-12-14
-1576885,"Acumen Pharmaceuticals, Inc.",ABOS,Nasdaq,45300000.0,2,delisting_notice,True,2026-12-21
-1668010,"Digital Brands Group, Inc.",DBGI,Nasdaq,40197117.0,2,delisting_notice,True,2026-12-14
-1095981,"CERENOME, INC.",CNSY,Nasdaq,31900000.0,2,delisting_notice,True,2026-12-21
-1385818,"AYTU BIOPHARMA, INC",AYTU,Nasdaq,23965607.0,2,delisting_notice,True,2026-12-21
-921299,"KYNTRA BIO, INC.",KYNB,Nasdaq,21000000.0,2,delisting_notice,True,2026-12-21
-1971532,"Telomir Pharmaceuticals, Inc.",TELO,Nasdaq,18100000.0,2,delisting_notice,True,2026-12-21
-1651721,"GENERATION INCOME PROPERTIES, INC.",GIPR,Nasdaq,9400000.0,2,delisting_notice,True,2026-12-14
-1740279,"IN8BIO, INC.",INAB,Nasdaq,7600000.0,2,delisting_notice,True,2026-12-21
-1840416,Sono Group N.V.,SSM,Nasdaq,7200000.0,2,delisting_notice,True,2026-12-21
-1460702,FF EAI Robotics Ecosystem Inc.,FFR,Nasdaq,5581476.0,2,delisting_notice,True,2026-12-14
-1960355,"Exyn Technologies, Inc.",EXYN,Nasdaq,,2,delisting_notice,True,2026-12-14
-1963685,RICHTECH ROBOTICS INC.,RR,Nasdaq,0.0,2,delisting_notice,True,2026-12-21
-2017758,Linkhome Holdings Inc.,LHAI,Nasdaq,0.0,2,delisting_notice,True,2026-12-21
-2140859,Talawar Tx Inc.,TLWR,Nasdaq,,2,delisting_notice,True,2026-12-21
+1084961,ENCORE CAPITAL GROUP INC,ECPG,Nasdaq,876500000.0,12,"grace_period, covenant_waiver",True,2026-12-28
+1752828,Celularity Inc,CELU,Nasdaq,28400000.0,10,"forbearance, going_concern",True,2026-12-14
+910406,HAIN CELESTIAL GROUP INC,HAIN,Nasdaq,95637022.0,7,forbearance,True,2026-12-28
+1066923,Future FinTech Group Inc.,FTFT,Nasdaq,12970000.0,7,forbearance,True,2026-12-14
+1108205,CURIS INC,CRIS,Nasdaq,24800000.0,5,"strategic_alternatives, delisting_notice",True,2026-12-28
+1590715,American Resources Corp,AREC,Nasdaq,63949282.0,3,going_concern,True,2026-12-14
+1855467,"MOBIX LABS, INC",MOBX,Nasdaq,31200000.0,3,going_concern,True,2026-12-28
+1506251,"Citius Pharmaceuticals, Inc.",CTXR,Nasdaq,19695000.0,3,going_concern,True,2026-12-28
+1378140,"Ocean Power Technologies, Inc.",OPTT,NYSE,18700000.0,3,going_concern,True,2026-12-14
+1851484,"CITIUS ONCOLOGY, INC.",CTOR,Nasdaq,16684000.0,3,going_concern,True,2026-12-28
+1961847,INNO HOLDINGS INC.,INHD,Nasdaq,7657644.0,3,going_concern,True,2026-12-28
+2096362,AIAI Holdings Corp,AIAI,Nasdaq,,3,going_concern,True,2026-12-14
+1831481,Sable Offshore Corp.,SOC,NYSE,1200000000.0,2,delisting_notice,True,2026-12-28
+1632127,"Cable One, Inc.",CABO,NYSE,572000000.0,2,delisting_notice,True,2026-12-14
+1854139,Zevia PBC,ZVIA,NYSE,163200000.0,2,delisting_notice,True,2026-12-28
+1259429,Oxford Square Capital Corp.,OXSQ,Nasdaq,155451737.0,2,delisting_notice,True,2026-12-28
+1235912,"CVRx, Inc.",CVRX,Nasdaq,112400000.0,2,delisting_notice,True,2026-12-28
+1500435,"GoPro, Inc.",GPRO,Nasdaq,99478000.0,2,delisting_notice,True,2026-12-14
+1571776,Cherry Hill Mortgage Investment Corp,CHMI,NYSE,97400000.0,2,delisting_notice,True,2026-12-28
+12239,Dominari Holdings Inc.,DOMH,Nasdaq,54480644.0,2,delisting_notice,True,2026-12-28
+1436229,BTCS Inc.,BTCS,Nasdaq,33925000.0,2,delisting_notice,True,2026-12-28
+883107,"SOLESENCE, INC.",SLSN,Nasdaq,27254231.0,2,delisting_notice,True,2026-12-28
+1860657,"Allarity Therapeutics, Inc.",ALLR,Nasdaq,14730848.0,2,delisting_notice,True,2026-12-28
+31667,EDUCATIONAL DEVELOPMENT CORP,EDUC,Nasdaq,9597100.0,2,delisting_notice,True,2026-12-28
+1533743,"Processa Pharmaceuticals, Inc.",PCSA,Nasdaq,8100000.0,2,delisting_notice,True,2026-12-14
+1962011,"Kairos Pharma, LTD.",KAPA,NYSE,6900000.0,2,delisting_notice,True,2026-12-14
+923601,"Algorhythm Holdings, Inc.",RIME,Nasdaq,6101120.0,2,delisting_notice,True,2026-12-14
+1938109,Pineapple Financial Inc.,PTIV,NYSE,5391000.0,2,delisting_notice,True,2026-12-14
+1787740,"Valion Bio, Inc.",VBIO,Nasdaq,4000000.0,2,delisting_notice,True,2026-12-14
+1425355,SUI Group Holdings Ltd.,SUIG,Nasdaq,3496000.0,2,delisting_notice,True,2026-12-28
+1174940,ORAGENICS INC,OGEN,NYSE,3126135.0,2,delisting_notice,True,2026-12-28
+1780201,"Lulu's Fashion Lounge Holdings, Inc.",LVLU,Nasdaq,2900000.0,2,delisting_notice,True,2026-12-28
+1414767,Netcapital Inc.,NCPL,Nasdaq,2861671.0,2,delisting_notice,True,2026-12-28
+1892292,Maison Solutions Inc.,MSS,Nasdaq,,2,delisting_notice,True,2026-12-14

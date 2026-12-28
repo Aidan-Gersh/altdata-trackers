@@ -1,6 +1,6 @@
-# Distressed company watch: 2026-12-21
+# Distressed company watch: 2026-12-28
 
-Filings from 2026-12-13 to 2026-12-21, searched in SEC full text. 43 listed companies showed at least one warning sign. Ranked by distress score (sum of the weights of their different signs; see distress_signals.yaml). **NEW** = first time this filing was flagged.
+Filings from 2026-12-20 to 2026-12-28, searched in SEC full text. 34 listed companies showed at least one warning sign. Ranked by distress score (sum of the weights of their different signs; see distress_signals.yaml). **NEW** = first time this filing was flagged.
 
 ## Best practice cases this week
 
@@ -8,55 +8,31 @@ Companies with a serious sign (bankruptcy, skipped coupon, RSA, acceleration, fo
 
 | # | Company | Ticker | Public float | Score | Signs | First flagged |
 |---|---|---|---|---|---|---|
-| 1 | Optimum Communications, Inc. **NEW** | OPTU (NYSE) | $588M | 45 | Filed for bankruptcy (Chapter 11); Chose not to pay interest; Debt accelerated / event of default; Restructuring support agreement; Transaction support agreement; Hired restructuring advisors / strategic alternatives | 2026-12-21 |
-| 2 | INNOVATE Corp. **NEW** | VATE (NYSE) | $27M | 15 | Debt accelerated / event of default; Forbearance agreement | 2026-12-14 |
-| 3 | Huckleberry.ai, Inc. **NEW** | HUCK (Nasdaq) | $579M | 10 | Forbearance agreement; Going-concern warning | 2026-12-14 |
-| 4 | Sports Entertainment Gaming Global Corp **NEW** | SEGG (Nasdaq) | $5M | 10 | Forbearance agreement; Going-concern warning | 2026-12-14 |
-| 5 | ENERGY FUELS INC **NEW** | UUUU (NYSE) | $1.1B | 7 | Forbearance agreement | 2026-12-21 |
-| 6 | LIVE VENTURES Inc **NEW** | LIVE (Nasdaq) | $10M | 7 | Forbearance agreement | 2026-12-21 |
-| 7 | INNSUITES HOSPITALITY TRUST **NEW** | IHT (NYSE) | $4M | 6 | Late filing notice; Going-concern warning | 2026-12-21 |
-| 8 | STEM, INC. | STEM (NYSE) | $50M | 5 | Hired restructuring advisors / strategic alternatives; Exchange delisting warning | 2026-12-14 |
-| 9 | Rafael Holdings, Inc. **NEW** | RFL (NYSE) | $37M | 5 | Going-concern warning; Exchange delisting warning | 2026-12-14 |
+| 1 | ENCORE CAPITAL GROUP INC **NEW** | ECPG (Nasdaq) | $876M | 12 | Skipped an interest payment (grace period); Covenant waiver or relief | 2026-12-28 |
+| 2 | Celularity Inc **NEW** | CELU (Nasdaq) | $28M | 10 | Forbearance agreement; Going-concern warning | 2026-12-14 |
+| 3 | HAIN CELESTIAL GROUP INC **NEW** | HAIN (Nasdaq) | $96M | 7 | Forbearance agreement | 2026-12-28 |
+| 4 | Future FinTech Group Inc. **NEW** | FTFT (Nasdaq) | $13M | 7 | Forbearance agreement | 2026-12-14 |
+| 5 | CURIS INC **NEW** | CRIS (Nasdaq) | $25M | 5 | Hired restructuring advisors / strategic alternatives; Exchange delisting warning | 2026-12-28 |
 
 ### The filings behind each case
 
-**Optimum Communications, Inc. (OPTU)**
-- 2026-12-17 8-K: Filed for bankruptcy (Chapter 11) ([filing](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea0315776-8k_optimum.htm))
-- 2026-12-17 8-K: Restructuring support agreement ([filing](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea0315776-8k_optimum.htm))
-- 2026-12-17 8-K: Transaction support agreement ([filing](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex10-1.htm))
-- 2026-12-17 8-K: Chose not to pay interest ([filing](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea0315776-8k_optimum.htm))
-- 2026-12-17 8-K: Debt accelerated / event of default ([filing](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea0315776-8k_optimum.htm))
-- 2026-12-17 8-K: Hired restructuring advisors / strategic alternatives ([filing](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-2.htm))
+**ENCORE CAPITAL GROUP INC (ECPG)**
+- 2026-12-22 8-K: Skipped an interest payment (grace period) ([filing](https://www.sec.gov/Archives/edgar/data/1084961/000108496126000072/ex991-2026arasfa.htm))
+- 2026-12-22 8-K: Covenant waiver or relief ([filing](https://www.sec.gov/Archives/edgar/data/1084961/000108496126000072/ex991-2026arasfa.htm))
 
-**INNOVATE Corp. (VATE)**
-- 2026-12-18 8-K: Debt accelerated / event of default ([filing](https://www.sec.gov/Archives/edgar/data/1006837/000100683726000147/hchc-20261218.htm))
-- 2026-12-18 8-K: Forbearance agreement ([filing](https://www.sec.gov/Archives/edgar/data/1006837/000100683726000147/hchc-20261218.htm))
+**Celularity Inc (CELU)**
+- 2026-12-21 10-Q: Forbearance agreement ([filing](https://www.sec.gov/Archives/edgar/data/1752828/000149315226057659/form10-q.htm))
+- 2026-12-21 10-Q: Going-concern warning ([filing](https://www.sec.gov/Archives/edgar/data/1752828/000149315226057659/form10-q.htm))
 
-**Huckleberry.ai, Inc. (HUCK)**
-- 2026-12-15 10-Q: Forbearance agreement ([filing](https://www.sec.gov/Archives/edgar/data/1505952/000162828026079360/huckleberry-20261031.htm))
-- 2026-12-15 10-Q: Going-concern warning ([filing](https://www.sec.gov/Archives/edgar/data/1505952/000162828026079360/huckleberry-20261031.htm))
+**HAIN CELESTIAL GROUP INC (HAIN)**
+- 2026-12-22 8-K: Forbearance agreement ([filing](https://www.sec.gov/Archives/edgar/data/910406/000119312526506169/hain-20261217.htm))
 
-**Sports Entertainment Gaming Global Corp (SEGG)**
-- 2026-12-16 10-Q: Forbearance agreement ([filing](https://www.sec.gov/Archives/edgar/data/1673481/000149315226056963/form10-q.htm))
-- 2026-12-16 10-Q: Going-concern warning ([filing](https://www.sec.gov/Archives/edgar/data/1673481/000149315226056963/form10-q.htm))
+**Future FinTech Group Inc. (FTFT)**
+- 2026-12-22 8-K: Forbearance agreement ([filing](https://www.sec.gov/Archives/edgar/data/1066923/000121390026131954/ea0316162-8k_future.htm))
 
-**ENERGY FUELS INC (UUUU)**
-- 2026-12-16 8-K: Forbearance agreement ([filing](https://www.sec.gov/Archives/edgar/data/1385849/000106299326006578/form8k.htm))
-
-**LIVE VENTURES Inc (LIVE)**
-- 2026-12-15 10-K: Forbearance agreement ([filing](https://www.sec.gov/Archives/edgar/data/1045742/000143774926039854/live20260930_10k.htm))
-
-**INNSUITES HOSPITALITY TRUST (IHT)**
-- 2026-12-18 10-Q: Going-concern warning ([filing](https://www.sec.gov/Archives/edgar/data/82473/000149315226057506/form10-q.htm))
-- 2026-12-16 NT 10-Q: Late filing notice ([filing](https://www.sec.gov/Archives/edgar/data/82473/000149315226057078/formnt10-q.htm))
-
-**STEM, INC. (STEM)**
-- 2026-12-14 8-K: Exchange delisting warning ([filing](https://www.sec.gov/Archives/edgar/data/1758766/000175876626000100/stem-20261211.htm))
-- 2026-12-14 8-K: Hired restructuring advisors / strategic alternatives ([filing](https://www.sec.gov/Archives/edgar/data/1758766/000175876626000100/stem_nyselistingstandardre.htm))
-
-**Rafael Holdings, Inc. (RFL)**
-- 2026-12-14 10-Q: Going-concern warning ([filing](https://www.sec.gov/Archives/edgar/data/1713863/000121390026129343/ea0314744-10q_rafael.htm))
-- 2026-12-14 8-K: Exchange delisting warning ([filing](https://www.sec.gov/Archives/edgar/data/1713863/000121390026129319/ea0315361-8k_rafael.htm))
+**CURIS INC (CRIS)**
+- 2026-12-21 8-K: Exchange delisting warning ([filing](https://www.sec.gov/Archives/edgar/data/1108205/000110465926139431/tm2632432d1_8k.htm))
+- 2026-12-21 8-K: Hired restructuring advisors / strategic alternatives ([filing](https://www.sec.gov/Archives/edgar/data/1108205/000110465926139431/tm2632432d1_8k.htm))
 
 ## Watch list (one milder sign)
 
@@ -64,40 +40,35 @@ Mostly going-concern warnings, late filings and delisting notices. Worth a glanc
 
 | Company | Ticker | Public float | Sign | Filing |
 |---|---|---|---|---|
-| FLEX LTD. | FLEX | $21.1B | Hired restructuring advisors / strategic alternatives | [8-K 2026-12-14](https://www.sec.gov/Archives/edgar/data/866374/000119312526495915/d176167dex991.htm) |
-| MARKETAXESS HOLDINGS INC **NEW** | MKTX | $7.3B | Exchange delisting warning | [8-K 2026-12-18](https://www.sec.gov/Archives/edgar/data/1278021/000119312526502190/d192178d8k.htm) |
-| Iridium Communications Inc. **NEW** | IRDM | $2.6B | Exchange delisting warning | [8-K 2026-12-17](https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_8k.htm) |
-| COMMUNITY HEALTH SYSTEMS INC **NEW** | CYH | $415M | Debt exchange offer + consent solicitation | [8-K 2026-12-14](https://www.sec.gov/Archives/edgar/data/1108109/000119312526496043/d151414d8k.htm) |
-| JELD-WEN Holding, Inc. **NEW** | JELD | $324M | Exchange delisting warning | [8-K 2026-12-15](https://www.sec.gov/Archives/edgar/data/1674335/000167433526000149/jeld-20261211.htm) |
-| Forward Industries, Inc. **NEW** | FWDI | $261M | Going-concern warning | [10-K 2026-12-18](https://www.sec.gov/Archives/edgar/data/38264/000168316826009669/forward_i10k-093026.htm) |
-| U.S. GOLD CORP. | USAU | $210M | Going-concern warning | [10-Q 2026-12-14](https://www.sec.gov/Archives/edgar/data/27093/000149315226056505/form10-q.htm) |
-| Townsquare Media, Inc. | TSQ | $112M | Exchange delisting warning | [8-K 2026-12-14](https://www.sec.gov/Archives/edgar/data/1499832/000143774926039548/tsqr20261213_8k.htm) |
-| LiveWire Group, Inc. **NEW** | LVWR | $105M | Exchange delisting warning | [8-K 2026-12-16](https://www.sec.gov/Archives/edgar/data/1898795/000189879526000148/lvwr-20261210.htm) |
-| Legacy Education Inc. **NEW** | LGCY | $101M | Exchange delisting warning | [8-K 2026-12-18](https://www.sec.gov/Archives/edgar/data/1836754/000149315226057455/form8-k.htm) |
-| Coherus Oncology, Inc. **NEW** | CHRS | $82M | Exchange delisting warning | [8-K 2026-12-16](https://www.sec.gov/Archives/edgar/data/1512762/000110465926137651/chrs-20261211x8k.htm) |
-| Eva Live Inc | GOAI | $51M | Exchange delisting warning | [8-K 2026-12-14](https://www.sec.gov/Archives/edgar/data/1983736/000149315226056668/form8-k.htm) |
-| Acumen Pharmaceuticals, Inc. **NEW** | ABOS | $45M | Exchange delisting warning | [8-K 2026-12-18](https://www.sec.gov/Archives/edgar/data/1576885/000162828026080412/abos-20261214.htm) |
-| AIRWA INC. **NEW** | YYAI | $43M | Late filing notice | [NT 10-Q 2026-12-15](https://www.sec.gov/Archives/edgar/data/1674440/000149315226056905/formnt10-q.htm) |
-| Digital Brands Group, Inc. **NEW** | DBGI | $40M | Exchange delisting warning | [8-K 2026-12-16](https://www.sec.gov/Archives/edgar/data/1668010/000149315226057035/form8-k.htm) |
-| NEUROONE MEDICAL TECHNOLOGIES Corp **NEW** | NMTC | $38M | Going-concern warning | [10-K 2026-12-17](https://www.sec.gov/Archives/edgar/data/1500198/000121390026130265/ea0314621-10k_neuroone.htm) |
-| BriaCell Therapeutics Corp. **NEW** | BCTX | $37M | Going-concern warning | [10-Q 2026-12-15](https://www.sec.gov/Archives/edgar/data/1610820/000149315226056857/form10-q.htm) |
-| CERENOME, INC. **NEW** | CNSY | $32M | Exchange delisting warning | [8-K 2026-12-15](https://www.sec.gov/Archives/edgar/data/1095981/000119312526497578/cnsy-20261209.htm) |
-| AYTU BIOPHARMA, INC **NEW** | AYTU | $24M | Exchange delisting warning | [8-K 2026-12-17](https://www.sec.gov/Archives/edgar/data/1385818/000143774926040098/aytu20261217_8k.htm) |
-| KYNTRA BIO, INC. **NEW** | KYNB | $21M | Exchange delisting warning | [8-K 2026-12-14](https://www.sec.gov/Archives/edgar/data/921299/000119312526496026/kynb-20261210.htm) |
-| Aether Holdings, Inc. **NEW** | ATHR | $19M | Going-concern warning | [10-K 2026-12-15](https://www.sec.gov/Archives/edgar/data/2026353/000149315226056873/form10-k.htm) |
-| Outlook Therapeutics, Inc. **NEW** | OTLK | $18M | Going-concern warning | [10-K 2026-12-18](https://www.sec.gov/Archives/edgar/data/1649989/000110465926139146/otlk-20260930x10k.htm) |
-| Telomir Pharmaceuticals, Inc. **NEW** | TELO | $18M | Exchange delisting warning | [8-K 2026-12-18](https://www.sec.gov/Archives/edgar/data/1971532/000149315226057437/form8-k.htm) |
-| HeartSciences Inc. **NEW** | HSCS | $10M | Going-concern warning | [10-Q 2026-12-15](https://www.sec.gov/Archives/edgar/data/1468492/000143774926039781/hscs20261031_10q.htm) |
-| Maison Solutions Inc. **NEW** | MSS | n/a | Late filing notice | [NT 10-Q 2026-12-15](https://www.sec.gov/Archives/edgar/data/1892292/000121390026129690/ea0315562-nt10q_maison.htm) |
-| GENERATION INCOME PROPERTIES, INC. **NEW** | GIPR | $9M | Exchange delisting warning | [8-K 2026-12-17](https://www.sec.gov/Archives/edgar/data/1651721/000119312526501466/2026.12.17_nasdaq_mvphs_.htm) |
-| IN8BIO, INC. **NEW** | INAB | $8M | Exchange delisting warning | [8-K 2026-12-18](https://www.sec.gov/Archives/edgar/data/1740279/000119312526502173/inab-20261218.htm) |
-| Marwynn Holdings, Inc. **NEW** | MWYN | $8M | Going-concern warning | [10-Q 2026-12-15](https://www.sec.gov/Archives/edgar/data/2030522/000121390026129747/ea0315284-10q_marwynn.htm) |
-| Sono Group N.V. **NEW** | SSM | $7M | Exchange delisting warning | [8-K 2026-12-18](https://www.sec.gov/Archives/edgar/data/1840416/000117184326008167/f8k_121826.htm) |
-| FF EAI Robotics Ecosystem Inc. **NEW** | FFR | $6M | Exchange delisting warning | [8-K 2026-12-18](https://www.sec.gov/Archives/edgar/data/1460702/000149315226057420/form8-k.htm) |
-| Exyn Technologies, Inc. **NEW** | EXYN | n/a | Exchange delisting warning | [8-K 2026-12-17](https://www.sec.gov/Archives/edgar/data/1960355/000168316826009615/exyn_8k.htm) |
-| RICHTECH ROBOTICS INC. **NEW** | RR | $0K | Exchange delisting warning | [8-K 2026-12-16](https://www.sec.gov/Archives/edgar/data/1963685/000121390026130133/ea0315789-8k_richtech.htm) |
-| Linkhome Holdings Inc. **NEW** | LHAI | $0K | Exchange delisting warning | [8-K 2026-12-16](https://www.sec.gov/Archives/edgar/data/2017758/000121390026130120/ea0315756-8k_linkhome.htm) |
-| Talawar Tx Inc. **NEW** | TLWR | n/a | Exchange delisting warning | [8-K 2026-12-14](https://www.sec.gov/Archives/edgar/data/2140859/000119312526496157/tlwr-20261208.htm) |
+| American Resources Corp **NEW** | AREC | $64M | Going-concern warning | [10-Q 2026-12-23](https://www.sec.gov/Archives/edgar/data/1590715/000147793226007697/arec_10q.htm) |
+| MOBIX LABS, INC **NEW** | MOBX | $31M | Going-concern warning | [10-K 2026-12-23](https://www.sec.gov/Archives/edgar/data/1855467/000149315226058204/form10-k.htm) |
+| Citius Pharmaceuticals, Inc. **NEW** | CTXR | $20M | Going-concern warning | [10-K 2026-12-23](https://www.sec.gov/Archives/edgar/data/1506251/000121390026132574/ea0316059-10k_citius.htm) |
+| Ocean Power Technologies, Inc. **NEW** | OPTT | $19M | Going-concern warning | [10-Q 2026-12-23](https://www.sec.gov/Archives/edgar/data/1378140/000149315226058232/form10-q.htm) |
+| CITIUS ONCOLOGY, INC. **NEW** | CTOR | $17M | Going-concern warning | [10-K 2026-12-23](https://www.sec.gov/Archives/edgar/data/1851484/000121390026132572/ea0316062-10k_citius.htm) |
+| INNO HOLDINGS INC. **NEW** | INHD | $8M | Going-concern warning | [10-K 2026-12-21](https://www.sec.gov/Archives/edgar/data/1961847/000149315226057690/form10-k.htm) |
+| AIAI Holdings Corp **NEW** | AIAI | n/a | Going-concern warning | [10-Q 2026-12-23](https://www.sec.gov/Archives/edgar/data/2096362/000149315226058213/form10-q.htm) |
+| Sable Offshore Corp. **NEW** | SOC | $1.2B | Exchange delisting warning | [8-K 2026-12-22](https://www.sec.gov/Archives/edgar/data/1831481/000183148126000127/socc-20261221.htm) |
+| Cable One, Inc. **NEW** | CABO | $572M | Exchange delisting warning | [8-K 2026-12-23](https://www.sec.gov/Archives/edgar/data/1632127/000095015726001383/form8-k.htm) |
+| Zevia PBC **NEW** | ZVIA | $163M | Exchange delisting warning | [8-K 2026-12-23](https://www.sec.gov/Archives/edgar/data/1854139/000143774926040700/zvia20261223_8k.htm) |
+| Oxford Square Capital Corp. **NEW** | OXSQ | $155M | Exchange delisting warning | [8-K 2026-12-23](https://www.sec.gov/Archives/edgar/data/1259429/000121390026132127/ea0316163-01_8k.htm) |
+| CVRx, Inc. **NEW** | CVRX | $112M | Exchange delisting warning | [8-K 2026-12-23](https://www.sec.gov/Archives/edgar/data/1235912/000110465926140611/tm2632626d1_8k.htm) |
+| GoPro, Inc. **NEW** | GPRO | $99M | Exchange delisting warning | [8-K 2026-12-21](https://www.sec.gov/Archives/edgar/data/1500435/000162828026080657/gpro-20261215.htm) |
+| Cherry Hill Mortgage Investment Corp **NEW** | CHMI | $97M | Exchange delisting warning | [8-K 2026-12-21](https://www.sec.gov/Archives/edgar/data/1571776/000114036126049043/ef20088250_8-k.htm) |
+| Dominari Holdings Inc. **NEW** | DOMH | $54M | Exchange delisting warning | [8-K 2026-12-23](https://www.sec.gov/Archives/edgar/data/12239/000121390026132386/ea0316498-8k_dominari.htm) |
+| BTCS Inc. **NEW** | BTCS | $34M | Exchange delisting warning | [8-K 2026-12-23](https://www.sec.gov/Archives/edgar/data/1436229/000149315226058165/form8-k.htm) |
+| SOLESENCE, INC. **NEW** | SLSN | $27M | Exchange delisting warning | [8-K 2026-12-22](https://www.sec.gov/Archives/edgar/data/883107/000117184326008213/f8k_122226.htm) |
+| Allarity Therapeutics, Inc. **NEW** | ALLR | $15M | Exchange delisting warning | [8-K 2026-12-23](https://www.sec.gov/Archives/edgar/data/1860657/000121390026132110/ea0316365-8k_allarity.htm) |
+| EDUCATIONAL DEVELOPMENT CORP **NEW** | EDUC | $10M | Exchange delisting warning | [8-K 2026-12-23](https://www.sec.gov/Archives/edgar/data/31667/000118518526006224/educ8k122326.htm) |
+| Processa Pharmaceuticals, Inc. **NEW** | PCSA | $8M | Exchange delisting warning | [8-K 2026-12-22](https://www.sec.gov/Archives/edgar/data/1533743/000114036126049236/ef20088386_8k.htm) |
+| Kairos Pharma, LTD. **NEW** | KAPA | $7M | Exchange delisting warning | [8-K 2026-12-23](https://www.sec.gov/Archives/edgar/data/1962011/000149315226058235/form8-k.htm) |
+| Algorhythm Holdings, Inc. **NEW** | RIME | $6M | Exchange delisting warning | [8-K 2026-12-23](https://www.sec.gov/Archives/edgar/data/923601/000149315226058201/form8-k.htm) |
+| Pineapple Financial Inc. **NEW** | PTIV | $5M | Exchange delisting warning | [8-K 2026-12-22](https://www.sec.gov/Archives/edgar/data/1938109/000149315226057890/form8-k.htm) |
+| Valion Bio, Inc. **NEW** | VBIO | $4M | Exchange delisting warning | [8-K 2026-12-22](https://www.sec.gov/Archives/edgar/data/1787740/000168316826009736/valion_8k.htm) |
+| SUI Group Holdings Ltd. **NEW** | SUIG | $3M | Exchange delisting warning | [8-K 2026-12-23](https://www.sec.gov/Archives/edgar/data/1425355/000114036126049475/ef20088406_8k.htm) |
+| ORAGENICS INC **NEW** | OGEN | $3M | Exchange delisting warning | [8-K 2026-12-23](https://www.sec.gov/Archives/edgar/data/1174940/000149315226058147/form8-k.htm) |
+| Lulu's Fashion Lounge Holdings, Inc. **NEW** | LVLU | $3M | Exchange delisting warning | [8-K 2026-12-21](https://www.sec.gov/Archives/edgar/data/1780201/000110465926139427/tm2632099d1_8k.htm) |
+| Netcapital Inc. **NEW** | NCPL | $3M | Exchange delisting warning | [8-K 2026-12-23](https://www.sec.gov/Archives/edgar/data/1414767/000149315226058176/form8-k.htm) |
+| Maison Solutions Inc. **NEW** | MSS | n/a | Exchange delisting warning | [8-K 2026-12-23](https://www.sec.gov/Archives/edgar/data/1892292/000121390026132461/ea0316317-8k_maison.htm) |
 
 ## What each sign means
 
@@ -128,17 +99,17 @@ Mostly going-concern warnings, late filings and delisting notices. Worth a glanc
 
 | Check | Status | Note |
 |---|---|---|
-| chapter11 | PASS | 4 filings (30 raw search hits) |
-| rsa | PASS | 4 filings (11 raw search hits) |
-| tsa | PASS | 3 filings (6 raw search hits) |
-| grace_period | FAIL | HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22grace+period%22+%22interest+payment%22&forms=8-K&dateRange=custom&startdt=2026-12-13&enddt=202 |
-| elected_not_to_pay | PASS | 1 filings (1 raw search hits) |
-| acceleration | PASS | 4 filings (291 raw search hits) |
-| forbearance | PASS | 6 filings (19 raw search hits) |
-| covenant_waiver | PASS | 0 filings (39 raw search hits) |
-| exchange_offer | PASS | 2 filings (12 raw search hits) |
-| cooperation_agreement | PASS | 0 filings (21 raw search hits) |
-| going_concern | PASS | 45 filings (50 raw search hits) |
-| late_filing | PASS | 20 filings (20 raw search hits) |
-| delisting_notice | PASS | 31 filings (90 raw search hits) |
-| strategic_alternatives | PASS | 4 filings (4 raw search hits) |
+| chapter11 | PASS | 0 filings (13 raw search hits) |
+| rsa | PASS | 1 filings (3 raw search hits) |
+| tsa | FAIL | HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22transaction+support+agreement%22&forms=8-K&dateRange=custom&startdt=2026-12-20&enddt=2026-12-2 |
+| grace_period | PASS | 2 filings (31 raw search hits) |
+| elected_not_to_pay | PASS | 0 filings (0 raw search hits) |
+| acceleration | PASS | 1 filings (139 raw search hits) |
+| forbearance | PASS | 3 filings (10 raw search hits) |
+| covenant_waiver | PASS | 1 filings (28 raw search hits) |
+| exchange_offer | PASS | 1 filings (3 raw search hits) |
+| cooperation_agreement | PASS | 0 filings (6 raw search hits) |
+| going_concern | PASS | 27 filings (31 raw search hits) |
+| late_filing | PASS | 0 filings (0 raw search hits) |
+| delisting_notice | PASS | 26 filings (57 raw search hits) |
+| strategic_alternatives | PASS | 1 filings (5 raw search hits) |
