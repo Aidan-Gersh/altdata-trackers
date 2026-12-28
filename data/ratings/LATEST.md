@@ -1,6 +1,6 @@
-# Credit rating changes: 2026-12-27
+# Credit rating changes: 2026-12-28
 
-Rating actions from 2026-12-20 to 2026-12-27. Downgrades and negative watches come first. **FLAG** = on your watchlist or this week's distressed list.
+Rating actions from 2026-12-21 to 2026-12-28. Downgrades and negative watches come first. **FLAG** = on your watchlist or this week's distressed list.
 
 ## From bond data (exact Moody's / S&P changes)
 
@@ -53,6 +53,7 @@ Issuers whose bonds' rating changed since last week, per FINRA's bond data.
 
 | Date | Agency | Action | Company | New rating | Headline |
 |---|---|---|---|---|---|
+| 2026-12-28 | DBRS | Downgrade | Parc OL | BB | [Morningstar DBRS downgrades Parc OL debt rating to BB](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeEtMMFZUX0NSdFdtLVFRVUdSVXlhQ2hVQm1XSHFNTDdXRnhWY0hVZXluV3dWbEVIc241OW9tNXg4Q1dEaExVU0lWNUM3eUpPQ0VDaWJmNGlSRDFxSWFiWHF6ZS13VlhyT2Y1Um1IRzcxam91ZE5fUWEzZV9pWGtSSkJKQTFGa1Nma1lYQk9lcWgzRE5WTVpGWmRwWXg?oc=5) |
 | 2026-12-25 | S&P | Downgrade | Nvidia |  | [S&P downgrades Nvidia’s credit rating, flags governance concerns](https://news.google.com/rss/articles/CBMipAFBVV95cUxPRnRSeDlNdUJjZThYSzA1cUo3S195RFNON3NUZEJ1S0dCcmliQ3ZBbGVVOVZCRmZPOTFoVGdvNlNXbUR2X2pwUm5DbGtuRzBYZzBMMFVwSDNTRTM5YjRLb1FqYzR1aW5UVnRaVERKT1J4Vm9sY2FabHBwNWtTMGtiejB5SmdNdHRmTDB6U1Q4VkVqUFhyMUZUZERFbF9rR0ZuVVFFVQ?oc=5) |
 | 2026-12-25 | S&P | Downgrade |  |  | [Nvidia Faces Governance Pressure as S&P Downgrades Credit Rating](https://news.google.com/rss/articles/CBMibkFVX3lxTE1ITmVZXzNfMHZUMVdtWlJnWm9vUjV1eUFSdnVQV0xwbGlnLUU5YXBTV21jLUswYkY3VFNwTUoyemFxSWQzODZ4ZTd5UHNKd0tqaUN4cVdacFdzNHRabVhQaEtxUHUyWVZieEtsQWVB?oc=5) |
 | 2026-12-24 | Fitch | Downgrade | CSN Siderurgica stock | CCC | [CSN Siderurgica stock downgraded to CCC by Fitch amid debt strain](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOXdsT0cwR2FOdXY1QkdoRWdJUjNlbkZKSzhUWUN5SDB6QmI1NVhna1NVa2xCODdoSG5pZ1kwUWg3MzRKX3E5WTdhckJzX3hPZTNFZzJqSkVLUUhFVkx1Wkx6VUZwQ010YV91LXlRVVI5dWdjc19MaHY1cEs2YnNHeDlIX00tVGZDdEhNSk5DRldydE1waG1uX1pWUV8yLUQ3S0Z0MnBna0Y5NkdzMEEwZV9wRHk4Q2ZrZmIxU2J6bmZwdw?oc=5) |
@@ -73,17 +74,19 @@ Issuers whose bonds' rating changed since last week, per FINRA's bond data.
 | 2026-12-22 | Fitch | Downgrade | CSN | CCC+ | [Fitch downgrades CSN's IDRs to 'CCC' from 'CCC+'](https://news.google.com/rss/articles/CBMiswFBVV95cUxQeFZpanNwRjgtcEVkNTdHODY4MkVIcVotYTZvZHBkUWFmUjRhN3hXRUNNSHJXQTBTbzJ1bHNybHR1REFKTHJieTctcndKV21ZRlRpekJQMWx4eE1ZeG1ocTdDSWZ1SThXZWwzNm0tNnhNOE56UmxKRW1YWTE0Y3otSld2bFpwMUdRa1lhZUdJaVJUQThvTWZuVHYxZFN2RExzeTBFZll2VDM2QktvdTRxRFlTYw?oc=5) |
 | 2026-12-22 | S&P | Downgrade |  |  | [Nvidia stock extends losses as S&P cuts chip giant's credit rating](https://news.google.com/rss/articles/CBMigAFBVV95cUxNczlEUlM3VWRxUzhNSC1OeTBHYVh1dXdwS215QUJacFFZaU84cG05VFAyTXEwTVp0SExKRkEzeGw0UGRTdWZiSGE2WWUyYzdyMDExNzhBYmRCLVV0WHV0VHFxZkZ2REdadlJCcG15VGtmVFVQZ0pWV2NSVWVxX1VhRw?oc=5) |
 | 2026-12-22 | Fitch | Downgrade | Kenya |  | [Fitch downgrades Kenya’s credit rating citing tax U-turn](https://news.google.com/rss/articles/CBMibEFVX3lxTFBMaVY1ZmgxU2JnZF9qTHA4c0kzQ3dqdjJxR3FvTDRDMDJfUVdGR3FRcklja1h0bHFMaEEyYm1pc2xnRVRORGJsTW42dVZrdXVhcHY0UDBWZ0N3SXBUZGFjR1NWX0JvQ1ROQW9CSA?oc=5) |
-| 2026-12-20 | Fitch | Downgrade |  |  | [BMCI stock: Fitch cuts rating after Holmarcom ownership change](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNFBEdDRidC12N1VZQmVtTjh5cFNTNGRCbzB2V195S1pEQ1lGX0FheHBURFR4WllJYzhUMnpuNnhyamNXX0h2SURYTUoxUlFJaE95ZENfUEpabVU3YVhlRF9ER0lXWjh4Z3U0VHlzMzNodDZ3cGZ0UDBfS3ZiMWtOR2NVZGo0WXdBaEw0SUpkSFZLU2cxTFF1MklYcDAxTnhHWE5ROW5nelFmb3R4V0hxaFEta0JkaU9EaXRZcg?oc=5) |
 | 2026-12-24 | S&P | Outlook to negative | Nvidia |  | [Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating,](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDd2VWszUDk2WkctNjVLMFBtZUVsLWROeTJqQUx1cXA3ZnhGdWtta0FULUkxUjNoU0dYMmFvdEZ4eUVQTUlQcHBqc1MtMU1xRmE4LUJPckk1bUpYTW4zMXl3akc3S0JHN0NMS1QwY2ZmbjI1eDJxcm9HMTRvRGxBY2Z2SU9ySWRTcllWTk5MSGgyTF9zYV9V?oc=5) |
 | 2026-12-23 | S&P | Outlook to negative |  | AA- | [NVIDIA Dives 4%+ as S&P Downgrades Stock to 'AA-' With Negative Outlook](https://news.google.com/rss/articles/CBMihgFBVV95cUxPSUU1T3FFVkZUbEkzcTV4c0FXbjBxZTNTUmVrYUlaUW5DOU5rdGs4Ym5fcWdWX1ZaRlJyZWZXOXRPSGs3WXNIYWVkVS00UU1Yb3czTms1UUxTVjFOZzQtc1d1X0JWVFVWOGhpVFBaVWVfZkYyei1aeWpYQjNTOWxxb3FZY2FSUQ?oc=5) |
 | 2026-12-21 | Fitch | Outlook to negative | Prudential Financial |  | [Fitch affirms Prudential Financial’s ratings and keeps outlook negative](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR3BRTTRwVDhqMWVNWUNMdEo4QmdFV3NDb3NiRUZGU2dCVDNQU3NTVGJ3ZGtYLXZpRG5sWS1VNFh2Tm9JQmpIU0lraUhsdTZ2Um1WLS10eXpwbzdmYVBRVGJmSHRxTzRyTEZnQkpHR2dGR05YN2dJNExqYklKV0JJVkZ3eVh1aVN3NE83aDBRS2ktWWVib2xIY0huWUk0dk5PLS1kYmVxZy0?oc=5) |
 | 2026-12-21 | Fitch | Outlook to negative | Sysco Holdings | BBB | [Fitch affirms Sysco Holdings at BBB with negative outlook](https://news.google.com/rss/articles/CBMimgFBVV95cUxPV202d0VDX2dlTDVwZjZObHB0aGpRQWNwSlpXUDZOTzZYeVdNM3E3ckhHN2FRM2JxRW1kaHdGMTFpclpSOFdGUkZBWlZCWHBENER5QzVNRW5qVHhwcmdkQ1ZsMTF3czBtclF4Rk5PQW0tWXNzWm1iUkgxcllMQlJHaFlCR1R6UXlqUkhkTDNpOXIwV08xTklRVV9B?oc=5) |
 
-## Upgrades and positive moves (12)
+## Upgrades and positive moves (15)
 
 | Date | Agency | Action | Company | New rating | Headline |
 |---|---|---|---|---|---|
-| 2026-12-25 | Fitch | Upgrade | Sri Lanka Insurance Life | AA- | [Fitch upgrades Sri Lanka Insurance Life to ’AA-(lka)’ National IFS Rating with Stable Outlook](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZWk5Y1dHbk5GY0RJSGFWaXdseEVYcThXTUFSVXNFU29BeEF2bjNOSlN6aVlBUmZBaHNIVXB1WFVEVlBrQXlGRUZUV3BIMHZ2bHZwelN0OWRYbVcxWGg3SFJvMGZzRDZsQjZrRHh5UUthSXhXRExxQzRQVVdRTEl5dENpb1lidm80bk5la1BRSXRsRkV0Nmh2NXV6b1lLNlNtdGowLVgyY1lIVnZrbmhQYXY1S0lOZzAxSV9IMlVkVjRtMVA4QXhFZ2ctUEZPLWFrNXc?oc=5) |
+| 2026-12-28 | Fitch | Upgrade |  | CCC+ | [Ethiopia: Eurobond Exchange Completed, Fitch Upgrades Rating to CCC+](https://news.google.com/rss/articles/CBMisAFBVV95cUxNSjJMbmxGOGVEemhib19JRDVjbjZhQVJMZThNM3FfeXVwT1B1bGdzOENuUzZwYXFnUmdQMDI5Xzh4bS1xaFNxSTFFRnBZU25QVWtkMW13emgxZHY3RWx0NWJpV2toOVhVRkR0Wm1fN1JUN2pOU2hraGRjeXhYXzZlWVFNS0l0YkZKeTY4V1ZtQUI3cEtibW1BMTFSY0daVnVvUFNKVDJIb1FYZGQ5OF93Rw?oc=5) |
+| 2026-12-28 | Moody's | Upgrade | Azerbaijan | Baa2 | [Moody's upgrades Azerbaijan to Baa2, its highest rating on record](https://news.google.com/rss/articles/CBMikgFBVV95cUxOUE9PVzZ0NEEzdUxjR1V2Uk11OVR2WWpxeWtLR3QyLXhmWWZxRUZXX3U0YUxOd0dLclFiWXRZYTR5Mzc1NEl1Q3A4ekhaQ2lycHhyUnVraTc5WDRyVS1XM0FtMTdnaTAwb2FxTDlVVVAyX0xrenpodUZiei1DSWp0RnRzTFlVbW1FQloyN1hYSF9nUQ?oc=5) |
+| 2026-12-28 | Fitch | Upgrade | Sri Lanka Insurance Life | AA- | [Fitch upgrades Sri Lanka Insurance Life to ‘AA-(lka)’ National IFS Rating with a Stable Outlook](https://news.google.com/rss/articles/CBMirwFBVV95cUxOeU9rX2V0WGtwQkpYeFhvQldHbU80cUd3YW40UU5PalBFZlNaVjNFZE5tM1FIeF9jUldUTDlvYkFENnd0blVmN0xmTnpCQU9PQ1dCSHU2ZTFuTE9mMVlINXY2bTRLQ1Z5QlcwektoUVFGSWRXR3V6RkpuMDJ3d1IySVJKMzZuLVR5cFh5WFlmSWxoS2p4czVvNHA5QjBsYTl4WGcweEs2bnp5cEZ0b1Rv?oc=5) |
+| 2026-12-28 | Moody's | Upgrade | SQM senior unsecured | Baa2 | [Sociedad Quimica y Minera (SQM): Moody's upgrades SQM senior unsecured rating to Baa2](https://news.google.com/rss/articles/CBMimAFBVV95cUxORHEzZkw0ZlJrai1MRVJPcWZ2UmJidE1DTG1EUmxmNFdwY1c3anBYWVJSWGY0TFdWdHJIMnEybU9JNk5OU1VfM3NVZy1tYnVwdTNYd1ROdVhONW1yWW5FUjlzc1NuY0VlSS1CS2gyTjJ6ZDhodVF1a3dXUTZBby1ZUkxENVRvU0E0WXBMZ3M0N1BUZFowUUVGdg?oc=5) |
 | 2026-12-24 | Fitch | Upgrade | Flowers Foods’ revolver and term loan | BB+ | [Fitch upgrades Flowers Foods’ revolver and term loan to BB+](https://news.google.com/rss/articles/CBMinAFBVV95cUxOeTNXaXZRTmtadmxrTHZJWjRmRzNuZ01yOHJST25vNkdXcU51ZWVneHd2T0FlcS1peG1KTXh4eUJWNFh5TmE1UkRjUWxVM0NHYk1mbE1BRkkyS3BUN2k5LU8wN3F3aDdZYk9tRUp0YVNYQ0tvNHF5SEgtZC1sVzBGeUt0c0J6amduV3YxWnJmVHdneWZqSm5acTJxNWw?oc=5) |
 | 2026-12-23 | Fitch | Upgrade | Scripps Research | AA- | [Fitch upgrades Scripps Research’s credit rating to ‘AA-’, citing balance sheet strength and a more d](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdFVENmZEUHctbG9JcVJnMHhTRkZwaDh3YTZ6LTJHT3JaOFNJTFlvd05RSjFUUU9VY0pKMDlNTkVHcmRuN2thaGkyMTM4ZzA3amp6NTJDX0NhZEFaX1dNei14a2JJT0F4RDhXYWp6dHZlaDJiVkliRndSQ09PVjNPdVQ1QUhFVFRf?oc=5) |
 | 2026-12-22 | S&P | Upgrade | long-term | BB+ | [S&P upgrades long-term rating of Azerbaijan Business Development Fund to 'BB+'](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQkJScF9sNXRZRWtnbVJJR01sMTE5Xy1VQURKYWZQMWgxcEd3ejZreGJ6MnhnclpIdG1qREtEYXU3bmJ2ZTd4WVpObEI2WDN5MDZPMEFldHNpSjZkb1ZQVDRIRXVLLWxsRVJEalp6NzhRX0k3NElrbTBYNHlXSnMwaExuMHBFYTVQTE1JbDNSWThYZ2FvS3pLbVhPdW9hbjhaWExYbkJ4bw?oc=5) |
@@ -109,5 +112,5 @@ Left out: 8 structured-finance actions (CMBS / CLO / ABS classes) and 2 governme
 
 | Source | Result |
 |---|---|
-| Google News | 15/15 searches ok, 97 rating headlines |
-| Bond data rating changes | 79 issuer rating changes |
+| Google News | 15/15 searches ok, 94 rating headlines |
+| Bond data rating changes | 157 issuer rating changes |
