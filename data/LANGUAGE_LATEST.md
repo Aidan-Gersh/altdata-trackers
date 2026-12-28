@@ -1,4 +1,4 @@
-# Management language changes: 2026-12-21
+# Management language changes: 2026-12-28
 
 Each row compares a company's newest document with the older one named in its report. Similarity = share of the wording that carried over; 'last time' = the same number for the previous comparison, so a big drop vs. last time is the alert. Tone columns = change in mentions per 10,000 words (hedging up + confident down = management getting nervous). Click the ticker's report for the actual sentences.
 
