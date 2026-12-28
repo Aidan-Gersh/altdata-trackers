@@ -325,3 +325,80 @@ run_date,ticker,company,screen,score,detail,link,mcap_musd
 2026-12-21,LTGO,"Latigo Biotherapeutics, Inc.",Spinoff mention (8-K),1,"8-K mentions a spin-off (read it: could be planned, completed, or just boilerplate)",https://www.sec.gov/Archives/edgar/data/2056611/000119312526496297/ltgo-ex99_1.htm,784.3212699517612
 2026-12-21,IACQ,Irenic Acquisition Corp.,Spinoff mention (8-K),1,"8-K mentions a spin-off (read it: could be planned, completed, or just boilerplate)",https://www.sec.gov/Archives/edgar/data/2122505/000110465926139299/tm2632156d1_ex10-5.htm,345.30556814469054
 2026-12-21,TLWR,Talawar Tx Inc.,Spinoff mention (8-K),1,"8-K mentions a spin-off (read it: could be planned, completed, or just boilerplate)",https://www.sec.gov/Archives/edgar/data/2140859/000119312526496157/tlwr-ex10_14.htm,346.6664201030292
+2026-12-28,XZO,"Exzeo Group, Inc.",Insider buying,4,"3 insider(s) bought $0.45M (CFO, GC, Pres)",http://openinsider.com/XZO,1240.7873216847524
+2026-12-28,PRLD,Prelude Therapeutics Inc,Insider buying,3,"2 insider(s) bought $16.00M (Dir, 10%)",http://openinsider.com/PRLD,375.4948888678198
+2026-12-28,GLNG,Golar Lng Ltd,Insider buying,4,"2 insider(s) bought $5.20M (CEO, Dir)",http://openinsider.com/GLNG,4704.629946945191
+2026-12-28,NNI,Nelnet Inc,Insider buying,3,"1 insider(s) bought $171.18M (Exec COB, 10%)",http://openinsider.com/NNI,4021.7691192427674
+2026-12-28,KOD,Kodiak Sciences Inc.,Insider buying,3,"1 insider(s) bought $163.80M (Dir, 10%)",http://openinsider.com/KOD,7917.338387635895
+2026-12-28,KNOP,Knot Offshore Partners LP,Insider buying,3,1 insider(s) bought $50.46M (Dir),http://openinsider.com/KNOP,404.9614622266531
+2026-12-28,DMRA,"Damora Therapeutics, Inc.",Insider buying,3,"1 insider(s) bought $10.00M (Dir, 10%)",http://openinsider.com/DMRA,2501.367899230362
+2026-12-28,APEI,American Public Education Inc,Insider buying,3,1 insider(s) bought $6.48M (See Footnotes),http://openinsider.com/APEI,863.3814336651993
+2026-12-28,CRH,Crh Public Ltd Co,Insider buying,3,1 insider(s) bought $5.34M (See Remarks),http://openinsider.com/CRH,58872.9214635
+2026-12-28,TEAM,Atlassian Corp,Insider buying,4,"1 insider(s) bought $5.15M (CEO, Co-Founder, 10%)",http://openinsider.com/TEAM,32408.438849693724
+2026-12-28,NAT,Nordic American Tankers Ltd,Insider buying,3,1 insider(s) bought $3.49M (Dir),http://openinsider.com/NAT,1611.4225737017637
+2026-12-28,BORR,Borr Drilling Ltd,Insider buying,3,1 insider(s) bought $2.50M (Dir),http://openinsider.com/BORR,1497.8921543208571
+2026-12-28,MCHP,Microchip Technology Inc,Insider buying,4,"1 insider(s) bought $1.98M (Pres, CEO, Chair of Bd)",http://openinsider.com/MCHP,36626.251757938706
+2026-12-28,UTI,Universal Technical Institute Inc,Insider buying,3,1 insider(s) bought $1.69M (Dir),http://openinsider.com/UTI,1460.0236215
+2026-12-28,ANGX,"Angel Studios, Inc.",Insider buying,2,1 insider(s) bought $0.84M (Dir),http://openinsider.com/ANGX,1008.077864748373
+2026-12-28,GLP,Global Partners LP,Insider buying,2,1 insider(s) bought $0.40M (General Partner),http://openinsider.com/GLP,1511.78272810849
+2026-12-28,NXRT,"Nexpoint Residential Trust, Inc.",Insider buying,3,"1 insider(s) bought $0.27M (Pres, 10%)",http://openinsider.com/NXRT,430.00335084070394
+2026-12-28,GLUE,"Monte Rosa Therapeutics, Inc.",Beaten-down grower,3,"-63% off 52-wk high, 7% above low; revenue +326% YoY (Q3 2026)",https://finance.yahoo.com/quote/GLUE,792.9770815023566
+2026-12-28,ARWR,"ARROWHEAD PHARMACEUTICALS, INC.",Beaten-down grower,3,"-51% off 52-wk high, 7% above low; revenue +171% YoY (Q2 2026)",https://finance.yahoo.com/quote/ARWR,6258.361601793136
+2026-12-28,JOBY,"Joby Aviation, Inc.",Beaten-down grower,3,"-78% off 52-wk high, 7% above low; revenue +144% YoY (Q3 2026)",https://finance.yahoo.com/quote/JOBY,3659.912035445439
+2026-12-28,AAOI,"APPLIED OPTOELECTRONICS, INC.",Beaten-down grower,3,"-86% off 52-wk high, 2% above low; revenue +127% YoY (Q3 2026)",https://finance.yahoo.com/quote/AAOI,2921.909738425369
+2026-12-28,BUR,Burford Capital Ltd,Beaten-down grower,3,"-68% off 52-wk high, 4% above low; revenue +110% YoY (Q3 2026)",https://finance.yahoo.com/quote/BUR,687.3342562607222
+2026-12-28,ONTO,ONTO INNOVATION INC.,Beaten-down grower,3,"-55% off 52-wk high, 8% above low; revenue +88% YoY (Q3 2026)",https://finance.yahoo.com/quote/ONTO,8281.507711357392
+2026-12-28,SNDX,Syndax Pharmaceuticals Inc,Beaten-down grower,3,"-68% off 52-wk high, 1% above low; revenue +82% YoY (Q3 2026)",https://finance.yahoo.com/quote/SNDX,715.269679298481
+2026-12-28,QXO,"QXO, Inc.",Beaten-down grower,3,"-60% off 52-wk high, 7% above low; revenue +79% YoY (Q3 2026)",https://finance.yahoo.com/quote/QXO,11241.953475314018
+2026-12-28,STEP,StepStone Group Inc.,Beaten-down grower,3,"-42% off 52-wk high, 9% above low; revenue +70% YoY (Q3 2026)",https://finance.yahoo.com/quote/STEP,3512.912464710594
+2026-12-28,IONS,IONIS PHARMACEUTICALS INC,Beaten-down grower,3,"-69% off 52-wk high, 2% above low; revenue +55% YoY (Q3 2026)",https://finance.yahoo.com/quote/IONS,4491.721232642555
+2026-12-28,LRCX,LAM RESEARCH CORP,Beaten-down grower,3,"-59% off 52-wk high, 5% above low; revenue +54% YoY (Q3 2026)",https://finance.yahoo.com/quote/LRCX,223664.07136216736
+2026-12-28,ROCK,"GIBRALTAR INDUSTRIES, INC.",Beaten-down grower,3,"-57% off 52-wk high, 5% above low; revenue +54% YoY (Q3 2026)",https://finance.yahoo.com/quote/ROCK,742.3632790607414
+2026-12-28,PWP,Perella Weinberg Partners,Beaten-down grower,3,"-66% off 52-wk high, 3% above low; revenue +53% YoY (Q3 2026)",https://finance.yahoo.com/quote/PWP,653.0164060570936
+2026-12-28,CENX,CENTURY ALUMINUM CO,Beaten-down grower,3,"-60% off 52-wk high, 6% above low; revenue +52% YoY (Q3 2026)",https://finance.yahoo.com/quote/CENX,2705.486744797411
+2026-12-28,MBC,"MasterBrand, Inc.",Beaten-down grower,3,"-63% off 52-wk high, 4% above low; revenue +48% YoY (Q3 2026)",https://finance.yahoo.com/quote/MBC,1052.3377108393993
+2026-12-28,LYTS,LSI INDUSTRIES INC,Beaten-down grower,3,"-48% off 52-wk high, 3% above low; revenue +44% YoY (Q3 2026)",https://finance.yahoo.com/quote/LYTS,518.027185111146
+2026-12-28,FIG,"Figma, Inc.",Beaten-down grower,3,"-63% off 52-wk high, 0% above low; revenue +43% YoY (Q3 2026)",https://finance.yahoo.com/quote/FIG,7568.513398538486
+2026-12-28,DY,DYCOM INDUSTRIES INC,Beaten-down grower,3,"-66% off 52-wk high, 6% above low; revenue +42% YoY (Q3 2026)",https://finance.yahoo.com/quote/DY,5417.812853180298
+2026-12-28,ACMR,"ACM Research, Inc.",Beaten-down grower,3,"-71% off 52-wk high, 1% above low; revenue +37% YoY (Q3 2026)",https://finance.yahoo.com/quote/ACMR,2561.708281902855
+2026-12-28,WLFC,WILLIS LEASE FINANCE CORP,Beaten-down grower,3,"-50% off 52-wk high, 8% above low; revenue +34% YoY (Q3 2026)",https://finance.yahoo.com/quote/WLFC,843.1024097890968
+2026-12-28,OMDA,"Omada Health, Inc.",Beaten-down grower,3,"-55% off 52-wk high, 7% above low; revenue +34% YoY (Q3 2026)",https://finance.yahoo.com/quote/OMDA,697.92440625
+2026-12-28,BLBD,Blue Bird Corp,Beaten-down grower,3,"-53% off 52-wk high, 3% above low; revenue +30% YoY (Q2 2026)",https://finance.yahoo.com/quote/BLBD,1201.1553408794402
+2026-12-28,ABX,"Abacus Global Management, Inc.",Beaten-down grower,3,"-48% off 52-wk high, 2% above low; revenue +30% YoY (Q2 2026)",https://finance.yahoo.com/quote/ABX,590.6651802295218
+2026-12-28,BROS,Dutch Bros Inc.,Beaten-down grower,3,"-56% off 52-wk high, 1% above low; revenue +30% YoY (Q3 2026)",https://finance.yahoo.com/quote/BROS,4488.914082057587
+2026-12-28,ROAD,"Construction Partners, Inc.",Beaten-down grower,3,"-47% off 52-wk high, 7% above low; revenue +28% YoY (Q2 2026)",https://finance.yahoo.com/quote/ROAD,4252.558151328278
+2026-12-28,HE,HAWAIIAN ELECTRIC INDUSTRIES INC,Beaten-down grower,3,"-54% off 52-wk high, 5% above low; revenue +28% YoY (Q3 2026)",https://finance.yahoo.com/quote/HE,1347.2784641452522
+2026-12-28,FICO,FAIR ISAAC CORP,Beaten-down grower,3,"-64% off 52-wk high, 7% above low; revenue +26% YoY (Q2 2026)",https://finance.yahoo.com/quote/FICO,13580.524307533264
+2026-12-28,AA,Alcoa Corp,Beaten-down grower,2,"-57% off 52-wk high, 7% above low; revenue +24% YoY (Q3 2026)",https://finance.yahoo.com/quote/AA,9473.878616745575
+2026-12-28,WERN,WERNER ENTERPRISES INC,Beaten-down grower,2,"-44% off 52-wk high, 8% above low; revenue +24% YoY (Q3 2026)",https://finance.yahoo.com/quote/WERN,1574.400345
+2026-12-28,SAFE,Safehold Inc.,Beaten-down grower,2,"-49% off 52-wk high, 5% above low; revenue +23% YoY (Q3 2026)",https://finance.yahoo.com/quote/SAFE,603.2832254706859
+2026-12-28,BELFA,BEL FUSE INC /NJ,Beaten-down grower,2,"-43% off 52-wk high, 10% above low; revenue +23% YoY (Q3 2026)",https://finance.yahoo.com/quote/BELFA,2407.0206376341553
+2026-12-28,DKS,"DICK'S SPORTING GOODS, INC.",Beaten-down grower,2,"-46% off 52-wk high, 6% above low; revenue +23% YoY (Q3 2026)",https://finance.yahoo.com/quote/DKS,10594.782719790841
+2026-12-28,NOW,"ServiceNow, Inc.",Beaten-down grower,2,"-50% off 52-wk high, 6% above low; revenue +21% YoY (Q3 2026)",https://finance.yahoo.com/quote/NOW,83309.88221740723
+2026-12-28,ALKT,"ALKAMI TECHNOLOGY, INC.",Beaten-down grower,2,"-48% off 52-wk high, 10% above low; revenue +19% YoY (Q3 2026)",https://finance.yahoo.com/quote/ALKT,1315.5500964266596
+2026-12-28,ALB,ALBEMARLE CORP,Beaten-down grower,2,"-61% off 52-wk high, 8% above low; revenue +19% YoY (Q3 2026)",https://finance.yahoo.com/quote/ALB,9760.594502748756
+2026-12-28,ARKO,ARKO Corp.,Beaten-down grower,2,"-61% off 52-wk high, 9% above low; revenue +18% YoY (Q3 2026)",https://finance.yahoo.com/quote/ARKO,374.6658798119068
+2026-12-28,MNR,MACH NATURAL RESOURCES LP,Beaten-down grower,2,"-47% off 52-wk high, 6% above low; revenue +17% YoY (Q3 2026)",https://finance.yahoo.com/quote/MNR,1231.9615432600417
+2026-12-28,HUBS,HUBSPOT INC,Beaten-down grower,2,"-60% off 52-wk high, 3% above low; revenue +17% YoY (Q3 2026)",https://finance.yahoo.com/quote/HUBS,7862.182124656692
+2026-12-28,ARDX,"ARDELYX, INC.",Beaten-down grower,2,"-60% off 52-wk high, 10% above low; revenue +16% YoY (Q3 2026)",https://finance.yahoo.com/quote/ARDX,794.3372890554792
+2026-12-28,OLED,UNIVERSAL DISPLAY CORP PA,Beaten-down grower,2,"-41% off 52-wk high, 8% above low; revenue +15% YoY (Q3 2026)",https://finance.yahoo.com/quote/OLED,3416.8569134196473
+2026-12-28,CRM,"Salesforce, Inc.",Beaten-down grower,2,"-41% off 52-wk high, 5% above low; revenue +13% YoY (Q3 2026)",https://finance.yahoo.com/quote/CRM,128939.40849304199
+2026-12-28,ADBE,ADOBE INC.,Beaten-down grower,2,"-41% off 52-wk high, 8% above low; revenue +13% YoY (Q3 2026)",https://finance.yahoo.com/quote/ADBE,81459.56118774414
+2026-12-28,PATH,"UiPath, Inc.",Beaten-down grower,2,"-50% off 52-wk high, 3% above low; revenue +12% YoY (Q3 2026)",https://finance.yahoo.com/quote/PATH,4866.440100609856
+2026-12-28,NPKI,NPK International Inc.,Beaten-down grower,2,"-45% off 52-wk high, 10% above low; revenue +11% YoY (Q3 2026)",https://finance.yahoo.com/quote/NPKI,748.594245722826
+2026-12-28,LGIH,"LGI Homes, Inc.",Beaten-down grower,2,"-48% off 52-wk high, 4% above low; revenue +10% YoY (Q3 2026)",https://finance.yahoo.com/quote/LGIH,801.6638508538742
+2026-12-28,(new) Sagard Private Incom,Sagard Private Income Fund Inc.,Spinoff (Form 10),3,10-12G/A filed Dec 22: new company registering shares,https://www.sec.gov/Archives/edgar/data/2133018/000119312526506845/0001193125-26-506845-index.htm,
+2026-12-28,(new) DUO WORLD INC,DUO WORLD INC,Spinoff (Form 10),3,10-12G/A filed Dec 21: new company registering shares,https://www.sec.gov/Archives/edgar/data/1635136/000163513626000010/0001635136-26-000010-index.htm,
+2026-12-28,BN,Brookfield Corp Ltd.,Activist 13D,3,"New 5%+ stake with intent to influence, filed Dec 23 by Brookfield Renewable Partners Inc.",https://www.sec.gov/Archives/edgar/data/2154631/000110465926140593/0001104659-26-140593-index.htm,95047.39472835307
+2026-12-28,FLO,FLOWERS FOODS INC,Activist 13D,3,"New 5%+ stake with intent to influence, filed Dec 22 by Hestia Capital Management, LLC",https://www.sec.gov/Archives/edgar/data/1128928/000119380526001666/0001193805-26-001666-index.htm,1102.8234215486764
+2026-12-28,CVI,CVR ENERGY INC,Activist 13D,3,"New 5%+ stake with intent to influence, filed Dec 22 by Trafigura US Holdings, Inc.",https://www.sec.gov/Archives/edgar/data/1376139/000119312526507184/0001193125-26-507184-index.htm,2587.6575952503717
+2026-12-28,CSV,CARRIAGE SERVICES INC,Activist 13D,3,"New 5%+ stake with intent to influence, filed Dec 22 by ENGINE CAPITAL, L.P.",https://www.sec.gov/Archives/edgar/data/1016281/000092189526003369/0000921895-26-003369-index.htm,522.672424008255
+2026-12-28,SLTE,"Fulcrum Slate Medicines, Inc.",Activist 13D,3,"New 5%+ stake with intent to influence, filed Dec 21 by RA CAPITAL MANAGEMENT, L.P.",https://www.sec.gov/Archives/edgar/data/1680581/000134682426000315/0001346824-26-000315-index.htm,382.6096428695612
+2026-12-28,SLTE,"Fulcrum Slate Medicines, Inc.",Activist 13D,3,"New 5%+ stake with intent to influence, filed Dec 21 by ForGrowth IV PA B.V.",https://www.sec.gov/Archives/edgar/data/1680581/000119312526505416/0001193125-26-505416-index.htm,382.6096428695612
+2026-12-28,AIR,AAR CORP,Spinoff mention (8-K),1,"8-K mentions a spin-off (read it: could be planned, completed, or just boilerplate)",https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex3-1.htm,4477.635166731498
+2026-12-28,AB,ALLIANCEBERNSTEIN HOLDING L.P.,Spinoff mention (8-K),1,"8-K mentions a spin-off (read it: could be planned, completed, or just boilerplate)",https://www.sec.gov/Archives/edgar/data/825313/000082531326000093/exh101ab2026longtermincent.htm,2873.405872964195
+2026-12-28,YUM,YUM BRANDS INC,Spinoff mention (8-K),1,"8-K mentions a spin-off (read it: could be planned, completed, or just boilerplate)",https://www.sec.gov/Archives/edgar/data/1041061/000110465926140715/tm2632125d1_ex10-1.htm,45035.264647016724
+2026-12-28,CARS,Cars.com Inc.,Spinoff mention (8-K),1,"8-K mentions a spin-off (read it: could be planned, completed, or just boilerplate)",https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/d157020dex21.htm,885.8118703892384
+2026-12-28,ZLAB,Zai Lab Ltd,Spinoff mention (8-K),1,"8-K mentions a spin-off (read it: could be planned, completed, or just boilerplate)",https://www.sec.gov/Archives/edgar/data/1704292/000162828026080654/ex102-ciblineofcreditcontr.htm,3096.1125791521567
+2026-12-28,SANA,"Sana Biotechnology, Inc.",Spinoff mention (8-K),1,"8-K mentions a spin-off (read it: could be planned, completed, or just boilerplate)",https://www.sec.gov/Archives/edgar/data/1770121/000119312526505350/sana-ex4_1.htm,809.0143819877079
+2026-12-28,IACQ,Irenic Acquisition Corp.,Spinoff mention (8-K),1,"8-K mentions a spin-off (read it: could be planned, completed, or just boilerplate)",https://www.sec.gov/Archives/edgar/data/2122505/000110465926139299/tm2632156d1_ex10-5.htm,334.3332365604429
