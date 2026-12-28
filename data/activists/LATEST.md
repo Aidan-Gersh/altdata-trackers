@@ -1,55 +1,39 @@
-# Activists and top funds: week of 2026-12-21
+# Activists and top funds: week of 2026-12-28
 
 New activist stakes (13D) are ready-made catalysts: read Item 4 of the filing for their demands. Fund moves (13F) are up to 45 days old, so use them for ideas and 'who owns this', not timing.
 
 ## New stakes from known activists
 
-None this week.
+| Ticker | Company | Investor | Form | Filed |
+|---|---|---|---|---|
+| [USA](https://www.sec.gov/Archives/edgar/data/799195/000106299326006686/0001062993-26-006686-index.htm) | LIBERTY ALL STAR EQUITY FUND | Saba Capital Management, L.P. | SCHEDULE 13D | Dec 28 |
+| [MPA](https://www.sec.gov/Archives/edgar/data/891038/000106299326006667/0001062993-26-006667-index.htm) | BLACKROCK MUNIYIELD PENNSYLVAN | Saba Capital Management, L.P. | SCHEDULE 13D | Dec 22 |
+| [CSV](https://www.sec.gov/Archives/edgar/data/1016281/000092189526003369/0000921895-26-003369-index.htm) | CARRIAGE SERVICES INC | ENGINE CAPITAL, L.P. | SCHEDULE 13D | Dec 22 |
 
 ## Known activists stepping up an existing campaign (13D/A)
 
 | Ticker | Company | Investor | Form | Filed |
 |---|---|---|---|---|
+| [BPRE](https://www.sec.gov/Archives/edgar/data/1551047/000106299326006690/0001062993-26-006690-index.htm) | Bluerock Private Real Estate F | Saba Capital Management, L.P. | SCHEDULE 13D/A | Dec 28 |
+| [OXLC](https://www.sec.gov/Archives/edgar/data/1495222/000106299326006688/0001062993-26-006688-index.htm) | Oxford Lane Capital Corp. | Saba Capital Management, L.P. | SCHEDULE 13D/A | Dec 28 |
+| [ECAT](https://www.sec.gov/Archives/edgar/data/1864843/000106299326006670/0001062993-26-006670-index.htm) | BlackRock ESG Capital Allocati | Saba Capital Management, L.P. | SCHEDULE 13D/A | Dec 22 |
+| [DSM](https://www.sec.gov/Archives/edgar/data/855887/000106299326006643/0001062993-26-006643-index.htm) | BNY MELLON STRATEGIC MUNICIPAL | Saba Capital Management, L.P. | SCHEDULE 13D/A | Dec 21 |
 | [MXF](https://www.sec.gov/Archives/edgar/data/65433/000106299326006626/0001062993-26-006626-index.htm) | MEXICO FUND INC | Saba Capital Management, L.P. | SCHEDULE 13D/A | Dec 21 |
-| [CTRI](https://www.sec.gov/Archives/edgar/data/1981599/000153949726003365/0001539497-26-003365-index.htm) | Centuri Holdings, Inc. | ICAHN CARL C | SCHEDULE 13D/A | Dec 17 |
-| [MNRO](https://www.sec.gov/Archives/edgar/data/876427/000153949726003364/0001539497-26-003364-index.htm) | MONRO, INC. | ICAHN CARL C | SCHEDULE 13D/A | Dec 17 |
-| [LEO](https://www.sec.gov/Archives/edgar/data/818972/000106299326006606/0001062993-26-006606-index.htm) | BNY MELLON STRATEGIC MUNICIPAL | Saba Capital Management, L.P. | SCHEDULE 13D/A | Dec 17 |
-| [RSVR](https://www.sec.gov/Archives/edgar/data/1824403/000092189526003351/0000921895-26-003351-index.htm) | Reservoir Media, Inc. | Irenic Capital Management LP | SCHEDULE 13D/A | Dec 17 |
-| [GF](https://www.sec.gov/Archives/edgar/data/858706/000106299326006584/0001062993-26-006584-index.htm) | NEW GERMANY FUND INC | Saba Capital Management, L.P. | SCHEDULE 13D/A | Dec 16 |
-| [CVI](https://www.sec.gov/Archives/edgar/data/1376139/000119312526498040/0001193125-26-498040-index.htm) | CVR ENERGY INC | ICAHN CARL C | SCHEDULE 13D/A | Dec 15 |
-| [LOVE](https://www.sec.gov/Archives/edgar/data/1701758/000119312526497494/0001193125-26-497494-index.htm) | Lovesac Co | Anson Funds Management LP | SCHEDULE 13D/A | Dec 15 |
-| [JOF](https://www.sec.gov/Archives/edgar/data/859796/000106299326006555/0001062993-26-006555-index.htm) | JAPAN SMALLER CAPITALIZATION F | Saba Capital Management, L.P. | SCHEDULE 13D/A | Dec 15 |
-| [GF](https://www.sec.gov/Archives/edgar/data/858706/000106299326006520/0001062993-26-006520-index.htm) | NEW GERMANY FUND INC | Saba Capital Management, L.P. | SCHEDULE 13D/A | Dec 14 |
 
-## Other new 13D stakes (25)
+## Other new 13D stakes (10)
 
 | Ticker | Company | Investor | Form | Filed |
 |---|---|---|---|---|
-| [AVRX](https://www.sec.gov/Archives/edgar/data/1661059/000173804826000102/0001738048-26-000102-index.htm) | Avere Therapeutics, Inc. | Venrock Healthcare Capital Partners III, L.P. | SCHEDULE 13D | Dec 18 |
-| [FUSE](https://www.sec.gov/Archives/edgar/data/2033383/000121390026130845/0001213900-26-130845-index.htm) | Fusemachines Inc. | Consilium Investment Management, LLC | SCHEDULE 13D | Dec 18 |
-| [AVRX](https://www.sec.gov/Archives/edgar/data/1661059/000119312526503598/0001193125-26-503598-index.htm) | Avere Therapeutics, Inc. | HANSOH PHARMA INTERNATIONAL Ltd | SCHEDULE 13D | Dec 18 |
-| [AVRX](https://www.sec.gov/Archives/edgar/data/1661059/000119312526503277/0001193125-26-503277-index.htm) | Avere Therapeutics, Inc. | Fairmount Funds Management LLC | SCHEDULE 13D | Dec 18 |
-| [FBYD](https://www.sec.gov/Archives/edgar/data/1937987/000119312526503215/0001193125-26-503215-index.htm) | Falcon's Beyond Global, Inc. | Infinite Acquisitions Partners LLC | SCHEDULE 13D | Dec 18 |
-| [SYY](https://www.sec.gov/Archives/edgar/data/2134688/000114036126048879/0001140361-26-048879-index.htm) | Sysco Holdings Corp | Cherry Hill Investments S.a r.l. | SCHEDULE 13D | Dec 18 |
-| [LIMN](https://www.sec.gov/Archives/edgar/data/1971387/000110465926139284/0001104659-26-139284-index.htm) | Liminatus Pharma, Inc. | Quantinum Investment Co., Ltd. | SCHEDULE 13D | Dec 18 |
-| [SVM](https://www.sec.gov/Archives/edgar/data/1340677/000110465926138496/0001104659-26-138496-index.htm) | SILVERCORP METALS INC | Feng Rui | SCHEDULE 13D | Dec 17 |
-| [NEWP](https://www.sec.gov/Archives/edgar/data/1369085/000110465926138490/0001104659-26-138490-index.htm) | NEW PACIFIC METALS CORP | Feng Rui | SCHEDULE 13D | Dec 17 |
-| [AD](https://www.sec.gov/Archives/edgar/data/821130/000110465926138316/0001104659-26-138316-index.htm) | ARRAY DIGITAL INFRASTRUCTURE,  | HAWK RIDGE CAPITAL MANAGEMENT LP | SCHEDULE 13D | Dec 17 |
-| [WATR](https://www.sec.gov/Archives/edgar/data/2092314/000092963826004744/0000929638-26-004744-index.htm) | Air Water Ventures Ltd | Tau Capital Holding Ltd | SCHEDULE 13D | Dec 17 |
-| [FLUX](https://www.sec.gov/Archives/edgar/data/1083743/000091957426008494/0000919574-26-008494-index.htm) | Flux Power Holdings, Inc. | Cleveland Capital Management, L.L.C. | SCHEDULE 13D | Dec 17 |
-| [GVAI](https://www.sec.gov/Archives/edgar/data/2026767/000149315226057098/0001493152-26-057098-index.htm) | Goodvision AI Holding Ltd | Zheng Yushan J. | SCHEDULE 13D | Dec 16 |
-| [GVAI](https://www.sec.gov/Archives/edgar/data/2026767/000149315226057097/0001493152-26-057097-index.htm) | Goodvision AI Holding Ltd | Wang David Yi | SCHEDULE 13D | Dec 16 |
-| [IVA](https://www.sec.gov/Archives/edgar/data/1756594/000092189526003350/0000921895-26-003350-index.htm) | Inventiva S.A. | BIOTECHNOLOGY VALUE FUND L P | SCHEDULE 13D | Dec 16 |
-| [ITP](https://www.sec.gov/Archives/edgar/data/1358190/000217018026000001/0002170180-26-000001-index.htm) | IT TECH PACKAGING, INC. | Stevens Gregg | SCHEDULE 13D | Dec 15 |
-| [AMAC](https://www.sec.gov/Archives/edgar/data/2110119/000121390026129748/0001213900-26-129748-index.htm) | AMR Resources Acquisition Corp | Fitzgerald Matthew Leslie | SCHEDULE 13D | Dec 15 |
-| [TRLN](https://www.sec.gov/Archives/edgar/data/1162194/000119312526498097/0001193125-26-498097-index.htm) | TREELINE BIOSCIENCES, INC. | ACCESS INDUSTRIES MANAGEMENT, LLC | SCHEDULE 13D | Dec 15 |
-| [TLWR](https://www.sec.gov/Archives/edgar/data/2140859/000119312526498009/0001193125-26-498009-index.htm) | Talawar Tx Inc. | ACCESS INDUSTRIES MANAGEMENT, LLC | SCHEDULE 13D | Dec 15 |
-| [TRLN](https://www.sec.gov/Archives/edgar/data/1162194/000114036126048171/0001140361-26-048171-index.htm) | TREELINE BIOSCIENCES, INC. | KKR Group Partnership L.P. | SCHEDULE 13D | Dec 15 |
-| [TRLN](https://www.sec.gov/Archives/edgar/data/1162194/000110465926137361/0001104659-26-137361-index.htm) | TREELINE BIOSCIENCES, INC. | GV 2021, L.P. | SCHEDULE 13D | Dec 15 |
-| [TRLN](https://www.sec.gov/Archives/edgar/data/1162194/000110465926137357/0001104659-26-137357-index.htm) | TREELINE BIOSCIENCES, INC. | Bilenker Joshua H. | SCHEDULE 13D | Dec 15 |
-| [TRLN](https://www.sec.gov/Archives/edgar/data/1162194/000101297526001180/0001012975-26-001180-index.htm) | TREELINE BIOSCIENCES, INC. | ARCH Venture Fund XI, L.P. | SCHEDULE 13D | Dec 15 |
-| [TRLN](https://www.sec.gov/Archives/edgar/data/1162194/000094787126001102/0000947871-26-001102-index.htm) | TREELINE BIOSCIENCES, INC. | ORBIMED ADVISORS LLC | SCHEDULE 13D | Dec 15 |
-| [SMDS](https://www.sec.gov/Archives/edgar/data/2145470/000162828026079064/0001628280-26-079064-index.htm) | DS SMITH PLC | INTERNATIONAL PAPER CO /NEW/ | SCHEDULE 13D | Dec 14 |
+| [SCAT](https://www.sec.gov/Archives/edgar/data/2133239/000192998026000669/0001929980-26-000669-index.htm) | Southern Cross Acquisition II  | XIAO Yanbing | SCHEDULE 13D | Dec 23 |
+| [RNGR](https://www.sec.gov/Archives/edgar/data/1699039/000149315226058138/0001493152-26-058138-index.htm) | Ranger Energy Services, Inc. | IES Holdings, Inc. | SCHEDULE 13D | Dec 23 |
+| [ITOC](https://www.sec.gov/Archives/edgar/data/1970544/000121390026132089/0001213900-26-132089-index.htm) | iTonic Holdings Ltd | ZJW | SCHEDULE 13D | Dec 23 |
+| [MINE](https://www.sec.gov/Archives/edgar/data/1823255/000110465926140686/0001104659-26-140686-index.htm) | MAYFAIR GOLD CORP. | Muddy Waters Capital LLC | SCHEDULE 13D | Dec 23 |
+| [BN](https://www.sec.gov/Archives/edgar/data/2154631/000110465926140593/0001104659-26-140593-index.htm) | Brookfield Corp Ltd. | Brookfield Renewable Partners Inc. | SCHEDULE 13D | Dec 23 |
+| [FLO](https://www.sec.gov/Archives/edgar/data/1128928/000119380526001666/0001193805-26-001666-index.htm) | FLOWERS FOODS INC | Hestia Capital Management, LLC | SCHEDULE 13D | Dec 22 |
+| [CVI](https://www.sec.gov/Archives/edgar/data/1376139/000119312526507184/0001193125-26-507184-index.htm) | CVR ENERGY INC | Trafigura US Holdings, Inc. | SCHEDULE 13D | Dec 22 |
+| [EVGO](https://www.sec.gov/Archives/edgar/data/1821159/000090266426004953/0000902664-26-004953-index.htm) | EVgo Inc. | SOROS FUND MANAGEMENT LLC | SCHEDULE 13D | Dec 22 |
+| [SLTE](https://www.sec.gov/Archives/edgar/data/1680581/000134682426000315/0001346824-26-000315-index.htm) | Fulcrum Slate Medicines, Inc. | RA CAPITAL MANAGEMENT, L.P. | SCHEDULE 13D | Dec 21 |
+| [SLTE](https://www.sec.gov/Archives/edgar/data/1680581/000119312526505416/0001193125-26-505416-index.htm) | Fulcrum Slate Medicines, Inc. | ForGrowth IV PA B.V. | SCHEDULE 13D | Dec 21 |
 
 ## Top funds (13F): what they bought and sold last quarter
 

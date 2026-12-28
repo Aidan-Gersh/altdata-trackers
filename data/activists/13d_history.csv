@@ -230,3 +230,91 @@ run_date,filed,form,amendment,ticker,company,investor,known_activist,link
 2026-12-21,2026-12-15,SCHEDULE 13D/A,True,UEIC,UNIVERSAL ELECTRONICS INC,TORO 18 HOLDINGS LLC,,https://www.sec.gov/Archives/edgar/data/101984/000092189526003342/0000921895-26-003342-index.htm
 2026-12-21,2026-12-15,SCHEDULE 13D/A,True,GME,GameStop Corp.,Cohen Ryan,,https://www.sec.gov/Archives/edgar/data/1326380/000092189526003336/0000921895-26-003336-index.htm
 2026-12-21,2026-12-15,SCHEDULE 13D/A,True,XPRO,Expro Ltd,OAK HILL ADVISORS LP,,https://www.sec.gov/Archives/edgar/data/2126198/000091957426008464/0000919574-26-008464-index.htm
+2026-12-28,2026-12-28,SCHEDULE 13D/A,True,PW,Power REIT,Bradley & Daytona Railway & Land Co. LLC,,https://www.sec.gov/Archives/edgar/data/1532619/000200513826000018/0002005138-26-000018-index.htm
+2026-12-28,2026-12-28,SCHEDULE 13D/A,True,NTRP,"NextTrip, Inc.",KERBY WILLIAM,,https://www.sec.gov/Archives/edgar/data/788611/000149315226058308/0001493152-26-058308-index.htm
+2026-12-28,2026-12-28,SCHEDULE 13D/A,True,NTRP,"NextTrip, Inc.",Monaco Donald P,,https://www.sec.gov/Archives/edgar/data/788611/000149315226058307/0001493152-26-058307-index.htm
+2026-12-28,2026-12-28,SCHEDULE 13D/A,True,NTRP,"NextTrip, Inc.",Jiang David T,,https://www.sec.gov/Archives/edgar/data/788611/000149315226058306/0001493152-26-058306-index.htm
+2026-12-28,2026-12-28,SCHEDULE 13D/A,True,IDT,IDT CORP,JONAS HOWARD S,,https://www.sec.gov/Archives/edgar/data/1005731/000121390026132702/0001213900-26-132702-index.htm
+2026-12-28,2026-12-28,SCHEDULE 13D/A,True,BPRE,Bluerock Private Real Estate Fund,"Saba Capital Management, L.P.",Saba Capital,https://www.sec.gov/Archives/edgar/data/1551047/000106299326006690/0001062993-26-006690-index.htm
+2026-12-28,2026-12-28,SCHEDULE 13D/A,True,OXLC,Oxford Lane Capital Corp.,"Saba Capital Management, L.P.",Saba Capital,https://www.sec.gov/Archives/edgar/data/1495222/000106299326006688/0001062993-26-006688-index.htm
+2026-12-28,2026-12-28,SCHEDULE 13D,False,USA,LIBERTY ALL STAR EQUITY FUND,"Saba Capital Management, L.P.",Saba Capital,https://www.sec.gov/Archives/edgar/data/799195/000106299326006686/0001062993-26-006686-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D/A,True,TPST,"Tempest Therapeutics, Inc.",Factor Bioscience LLC,,https://www.sec.gov/Archives/edgar/data/1544227/000208818326000005/0002088183-26-000005-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D/A,True,SCAT,Southern Cross Acquisition II Corp.,Southern Cross Acquisition II Sponsor Corp.,,https://www.sec.gov/Archives/edgar/data/2133239/000192998026000670/0001929980-26-000670-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D,False,SCAT,Southern Cross Acquisition II Corp.,XIAO Yanbing,,https://www.sec.gov/Archives/edgar/data/2133239/000192998026000669/0001929980-26-000669-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D/A,True,VMAR,Vision Marine Technologies Inc.,Greenland Energy Co,,https://www.sec.gov/Archives/edgar/data/1813783/000182912626013784/0001829126-26-013784-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D/A,True,ILAG,Intelligent Living Application Group Inc.,Lau Bong Yu,,https://www.sec.gov/Archives/edgar/data/1814963/000149315226058247/0001493152-26-058247-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D/A,True,DKI,DarkIris Inc.,Hong Zhifang,,https://www.sec.gov/Archives/edgar/data/2058584/000149315226058200/0001493152-26-058200-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D,False,RNGR,"Ranger Energy Services, Inc.","IES Holdings, Inc.",,https://www.sec.gov/Archives/edgar/data/1699039/000149315226058138/0001493152-26-058138-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D/A,True,RCT,RedCloud Holdings plc,Byland Christina Elisabeth,,https://www.sec.gov/Archives/edgar/data/2027360/000149315226058095/0001493152-26-058095-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D/A,True,RCT,RedCloud Holdings plc,Senn Nikolaus Beat,,https://www.sec.gov/Archives/edgar/data/2027360/000149315226058092/0001493152-26-058092-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D/A,True,AMS,AMERICAN SHARED HOSPITAL SERVICES,Stachowiak Raymond C,,https://www.sec.gov/Archives/edgar/data/744825/000143774926040681/0001437749-26-040681-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D/A,True,AGLT,"Agility Robotics, Inc.",CHURCHILL SPONSOR XI LLC,,https://www.sec.gov/Archives/edgar/data/2074973/000121390026132672/0001213900-26-132672-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D/A,True,NAMI,Jinxin Technology Holding Co,Xu Jin Justing,,https://www.sec.gov/Archives/edgar/data/1967631/000121390026132655/0001213900-26-132655-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D/A,True,WYFI,"WhiteFiber, Inc.","Bit Digital, Inc",,https://www.sec.gov/Archives/edgar/data/2042022/000121390026132444/0001213900-26-132444-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D/A,True,NAMI,Jinxin Technology Holding Co,"HK EDUCATION VISION HOLDING CO., Ltd",,https://www.sec.gov/Archives/edgar/data/1967631/000121390026132143/0001213900-26-132143-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D,False,ITOC,iTonic Holdings Ltd,ZJW,,https://www.sec.gov/Archives/edgar/data/1970544/000121390026132089/0001213900-26-132089-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D/A,True,LONA,"LeonaBio, Inc.",PERCEPTIVE ADVISORS LLC,,https://www.sec.gov/Archives/edgar/data/1620463/000119312526508755/0001193125-26-508755-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D/A,True,FANG,"Diamondback Energy, Inc.",Greth Lyndal,,https://www.sec.gov/Archives/edgar/data/1539838/000114036126049449/0001140361-26-049449-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D/A,True,TDW,TIDEWATER INC,ROBOTTI ROBERT,,https://www.sec.gov/Archives/edgar/data/98222/000114036126049378/0001140361-26-049378-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D/A,True,XWEL,"XWELL, Inc.",Bernstein Bruce,,https://www.sec.gov/Archives/edgar/data/1410428/000110465926140709/0001104659-26-140709-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D/A,True,AGRO,Adecoagro S.A.,"Tether Global Investments Fund, S.I.C.A.F., S.A.",,https://www.sec.gov/Archives/edgar/data/1499505/000110465926140695/0001104659-26-140695-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D,False,MINE,MAYFAIR GOLD CORP.,Muddy Waters Capital LLC,,https://www.sec.gov/Archives/edgar/data/1823255/000110465926140686/0001104659-26-140686-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D/A,True,PLBY,"Playboy, Inc.",RIZVI SUHAIL,,https://www.sec.gov/Archives/edgar/data/1803914/000110465926140612/0001104659-26-140612-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D/A,True,PRLD,Prelude Therapeutics Inc,BAKER BROS. ADVISORS LP,,https://www.sec.gov/Archives/edgar/data/1678660/000110465926140607/0001104659-26-140607-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D/A,True,BEPC,Brookfield Renewable Corp,BROOKFIELD Corp /ON/,,https://www.sec.gov/Archives/edgar/data/1791863/000110465926140597/0001104659-26-140597-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D/A,True,BEP,Brookfield Renewable Partners L.P.,BROOKFIELD Corp /ON/,,https://www.sec.gov/Archives/edgar/data/1533232/000110465926140596/0001104659-26-140596-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D,False,BN,Brookfield Corp Ltd.,Brookfield Renewable Partners Inc.,,https://www.sec.gov/Archives/edgar/data/2154631/000110465926140593/0001104659-26-140593-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D/A,True,GECC,Great Elm Capital Corp.,"Great Elm Group, Inc.",,https://www.sec.gov/Archives/edgar/data/1675033/000095010326019776/0000950103-26-019776-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D/A,True,PRLD,Prelude Therapeutics Inc,ORBIMED ADVISORS LLC,,https://www.sec.gov/Archives/edgar/data/1678660/000094787126001129/0000947871-26-001129-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D/A,True,SRXH,SRX Global Inc.,EGAN KEVIN,,https://www.sec.gov/Archives/edgar/data/1471727/000092189526003397/0000921895-26-003397-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D/A,True,MPAA,MOTORCAR PARTS OF AMERICA INC,325 CAPITAL LLC,,https://www.sec.gov/Archives/edgar/data/918251/000092189526003388/0000921895-26-003388-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D/A,True,BTMD,biote Corp.,325 CAPITAL LLC,,https://www.sec.gov/Archives/edgar/data/1819253/000092189526003387/0000921895-26-003387-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D/A,True,BAK,BRASKEM SA,HELU CARLOS SLIM,,https://www.sec.gov/Archives/edgar/data/1071438/000092189526003386/0000921895-26-003386-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D/A,True,RGR,STURM RUGER & CO INC,Beretta Holding S.A.,,https://www.sec.gov/Archives/edgar/data/95029/000092189526003384/0000921895-26-003384-index.htm
+2026-12-28,2026-12-23,SCHEDULE 13D/A,True,DSX,DIANA SHIPPING INC.,Paliou Semiramis,,https://www.sec.gov/Archives/edgar/data/1318885/000091957426008604/0000919574-26-008604-index.htm
+2026-12-28,2026-12-22,SCHEDULE 13D/A,True,NXL,"Nexalin Technology, Inc.","Greenlight Ventures, LLC",,https://www.sec.gov/Archives/edgar/data/1527352/000182912626013727/0001829126-26-013727-index.htm
+2026-12-28,2026-12-22,SCHEDULE 13D/A,True,RMSG,Real Messenger Corp,Ma Kwai Hoi,,https://www.sec.gov/Archives/edgar/data/1983324/000149315226057819/0001493152-26-057819-index.htm
+2026-12-28,2026-12-22,SCHEDULE 13D/A,True,SIF,SIFCO INDUSTRIES INC,Silk Mark J,,https://www.sec.gov/Archives/edgar/data/90168/000145162226000010/0001451622-26-000010-index.htm
+2026-12-28,2026-12-22,SCHEDULE 13D/A,True,HERZ,"Herzfeld Credit Income Fund, Inc",HERZFELD THOMAS J,,https://www.sec.gov/Archives/edgar/data/880406/000139834426022159/0001398344-26-022159-index.htm
+2026-12-28,2026-12-22,SCHEDULE 13D/A,True,HERZ,"Herzfeld Credit Income Fund, Inc",Herzfeld Erik Mervin,,https://www.sec.gov/Archives/edgar/data/880406/000139834426022158/0001398344-26-022158-index.htm
+2026-12-28,2026-12-22,SCHEDULE 13D/A,True,BL,"BLACKLINE, INC.","Fivespan Partners, LP",,https://www.sec.gov/Archives/edgar/data/1666134/000121390026132042/0001213900-26-132042-index.htm
+2026-12-28,2026-12-22,SCHEDULE 13D,False,FLO,FLOWERS FOODS INC,"Hestia Capital Management, LLC",,https://www.sec.gov/Archives/edgar/data/1128928/000119380526001666/0001193805-26-001666-index.htm
+2026-12-28,2026-12-22,SCHEDULE 13D/A,True,KLXE,"KLX Energy Services Holdings, Inc.",STEEL PARTNERS HOLDINGS L.P.,,https://www.sec.gov/Archives/edgar/data/1738827/000119380526001665/0001193805-26-001665-index.htm
+2026-12-28,2026-12-22,SCHEDULE 13D,False,CVI,CVR ENERGY INC,"Trafigura US Holdings, Inc.",,https://www.sec.gov/Archives/edgar/data/1376139/000119312526507184/0001193125-26-507184-index.htm
+2026-12-28,2026-12-22,SCHEDULE 13D/A,True,DH,Definitive Healthcare Corp.,Krantz Jason Ronald,,https://www.sec.gov/Archives/edgar/data/1861795/000119312526507173/0001193125-26-507173-index.htm
+2026-12-28,2026-12-22,SCHEDULE 13D/A,True,PLBY,"Playboy, Inc.",Docler Holding S.a r.l.,,https://www.sec.gov/Archives/edgar/data/1803914/000119312526506817/0001193125-26-506817-index.htm
+2026-12-28,2026-12-22,SCHEDULE 13D/A,True,DH,Definitive Healthcare Corp.,"ADVENT INTERNATIONAL, L.P.",,https://www.sec.gov/Archives/edgar/data/1861795/000114036126049301/0001140361-26-049301-index.htm
+2026-12-28,2026-12-22,SCHEDULE 13D/A,True,KOD,Kodiak Sciences Inc.,BAKER BROS. ADVISORS LP,,https://www.sec.gov/Archives/edgar/data/1468748/000110465926140130/0001104659-26-140130-index.htm
+2026-12-28,2026-12-22,SCHEDULE 13D/A,True,DMRA,"Damora Therapeutics, Inc.",Fairmount Funds Management LLC,,https://www.sec.gov/Archives/edgar/data/1800315/000110465926140123/0001104659-26-140123-index.htm
+2026-12-28,2026-12-22,SCHEDULE 13D/A,True,DRD,DRDGOLD LTD,Sibanye Stillwater Ltd,,https://www.sec.gov/Archives/edgar/data/1023512/000110465926140033/0001104659-26-140033-index.htm
+2026-12-28,2026-12-22,SCHEDULE 13D/A,True,ECAT,BlackRock ESG Capital Allocation Term Trust,"Saba Capital Management, L.P.",Saba Capital,https://www.sec.gov/Archives/edgar/data/1864843/000106299326006670/0001062993-26-006670-index.htm
+2026-12-28,2026-12-22,SCHEDULE 13D,False,MPA,BLACKROCK MUNIYIELD PENNSYLVANIA QUALITY FUND,"Saba Capital Management, L.P.",Saba Capital,https://www.sec.gov/Archives/edgar/data/891038/000106299326006667/0001062993-26-006667-index.htm
+2026-12-28,2026-12-22,SCHEDULE 13D/A,True,BOLD,"Serapha Bio, Inc.","ARCH Venture Fund IX, L.P.",,https://www.sec.gov/Archives/edgar/data/1782303/000101297526001215/0001012975-26-001215-index.htm
+2026-12-28,2026-12-22,SCHEDULE 13D,False,CSV,CARRIAGE SERVICES INC,"ENGINE CAPITAL, L.P.",Engine Capital,https://www.sec.gov/Archives/edgar/data/1016281/000092189526003369/0000921895-26-003369-index.htm
+2026-12-28,2026-12-22,SCHEDULE 13D/A,True,XPOF,"Xponential Fitness, Inc.","Fund 1 Investments, LLC",,https://www.sec.gov/Archives/edgar/data/1802156/000092189526003367/0000921895-26-003367-index.htm
+2026-12-28,2026-12-22,SCHEDULE 13D/A,True,DCM,"DeFi Capital Markets, Inc.","Hyperscale Data, Inc.",,https://www.sec.gov/Archives/edgar/data/102109/000092189526003360/0000921895-26-003360-index.htm
+2026-12-28,2026-12-22,SCHEDULE 13D/A,True,CGNT,Cognyte Software Ltd.,"Edenbrook Capital, LLC",,https://www.sec.gov/Archives/edgar/data/1824814/000091957426008544/0000919574-26-008544-index.htm
+2026-12-28,2026-12-22,SCHEDULE 13D/A,True,BETR,Better Home & Finance Holding Co,"Activant Ventures Advisors III, LLC",,https://www.sec.gov/Archives/edgar/data/1835856/000090883426000632/0000908834-26-000632-index.htm
+2026-12-28,2026-12-22,SCHEDULE 13D,False,EVGO,EVgo Inc.,SOROS FUND MANAGEMENT LLC,,https://www.sec.gov/Archives/edgar/data/1821159/000090266426004953/0000902664-26-004953-index.htm
+2026-12-28,2026-12-22,SCHEDULE 13D/A,True,MTN,VAIL RESORTS INC,Oasis Management Co Ltd.,,https://www.sec.gov/Archives/edgar/data/812011/000090266426004946/0000902664-26-004946-index.htm
+2026-12-28,2026-12-21,SCHEDULE 13D/A,True,UWMC,UWM Holdings Corp,SFS HOLDING CORP,,https://www.sec.gov/Archives/edgar/data/1783398/000184200226000032/0001842002-26-000032-index.htm
+2026-12-28,2026-12-21,SCHEDULE 13D/A,True,VOR,Vor Biopharma Inc.,"RA CAPITAL MANAGEMENT, L.P.",,https://www.sec.gov/Archives/edgar/data/1817229/000134682426000318/0001346824-26-000318-index.htm
+2026-12-28,2026-12-21,SCHEDULE 13D,False,SLTE,"Fulcrum Slate Medicines, Inc.","RA CAPITAL MANAGEMENT, L.P.",,https://www.sec.gov/Archives/edgar/data/1680581/000134682426000315/0001346824-26-000315-index.htm
+2026-12-28,2026-12-21,SCHEDULE 13D/A,True,URBN,URBAN OUTFITTERS INC,HAYNE RICHARD A,,https://www.sec.gov/Archives/edgar/data/912615/000119312526505961/0001193125-26-505961-index.htm
+2026-12-28,2026-12-21,SCHEDULE 13D/A,True,URBN,URBAN OUTFITTERS INC,HAYNE DAVID,,https://www.sec.gov/Archives/edgar/data/912615/000119312526505960/0001193125-26-505960-index.htm
+2026-12-28,2026-12-21,SCHEDULE 13D/A,True,BRK-B,BERKSHIRE HATHAWAY INC,"Estate of Warren E. Buffett, Deceased, Personal Corepresentatives",,https://www.sec.gov/Archives/edgar/data/1067983/000119312526505717/0001193125-26-505717-index.htm
+2026-12-28,2026-12-21,SCHEDULE 13D/A,True,OSCR,"Oscar Health, Inc.","Thrive Capital Partners III, L.P.",,https://www.sec.gov/Archives/edgar/data/1568651/000119312526505592/0001193125-26-505592-index.htm
+2026-12-28,2026-12-21,SCHEDULE 13D,False,SLTE,"Fulcrum Slate Medicines, Inc.",ForGrowth IV PA B.V.,,https://www.sec.gov/Archives/edgar/data/1680581/000119312526505416/0001193125-26-505416-index.htm
+2026-12-28,2026-12-21,SCHEDULE 13D/A,True,CMP,COMPASS MINERALS INTERNATIONAL INC,"KM&T Investment Holdings, LLC",,https://www.sec.gov/Archives/edgar/data/1227654/000119312526505285/0001193125-26-505285-index.htm
+2026-12-28,2026-12-21,SCHEDULE 13D/A,True,TVGN,Tevogen Inc.,Saadi Ryan H.,,https://www.sec.gov/Archives/edgar/data/1860871/000112329226001716/0001123292-26-001716-index.htm
+2026-12-28,2026-12-21,SCHEDULE 13D/A,True,AYTU,"AYTU BIOPHARMA, INC","Nantahala Capital Management, LLC",,https://www.sec.gov/Archives/edgar/data/1385818/000110465926139761/0001104659-26-139761-index.htm
+2026-12-28,2026-12-21,SCHEDULE 13D/A,True,VOD,VODAFONE GROUP PUBLIC LTD CO,Vega SAS,,https://www.sec.gov/Archives/edgar/data/839923/000110465926139741/0001104659-26-139741-index.htm
+2026-12-28,2026-12-21,SCHEDULE 13D/A,True,ORKA,"Oruka Therapeutics, Inc.",Fairmount Funds Management LLC,,https://www.sec.gov/Archives/edgar/data/907654/000110465926139695/0001104659-26-139695-index.htm
+2026-12-28,2026-12-21,SCHEDULE 13D/A,True,KNOP,KNOT Offshore Partners LP,Knutsen NYK Offshore Tankers AS,,https://www.sec.gov/Archives/edgar/data/1564180/000110465926139629/0001104659-26-139629-index.htm
+2026-12-28,2026-12-21,SCHEDULE 13D/A,True,KNOP,KNOT Offshore Partners LP,"683 Capital Partners, LP",,https://www.sec.gov/Archives/edgar/data/1564180/000108514626000970/0001085146-26-000970-index.htm
+2026-12-28,2026-12-21,SCHEDULE 13D/A,True,DSM,"BNY MELLON STRATEGIC MUNICIPAL BOND FUND, INC.","Saba Capital Management, L.P.",Saba Capital,https://www.sec.gov/Archives/edgar/data/855887/000106299326006643/0001062993-26-006643-index.htm
+2026-12-28,2026-12-21,SCHEDULE 13D/A,True,NNI,NELNET INC,DUNLAP MICHAEL S,,https://www.sec.gov/Archives/edgar/data/1258602/000100888626000275/0001008886-26-000275-index.htm
+2026-12-28,2026-12-21,SCHEDULE 13D/A,True,NRC,NRC HEALTH,Common Property Trust,,https://www.sec.gov/Archives/edgar/data/70487/000100888626000270/0001008886-26-000270-index.htm
+2026-12-28,2026-12-21,SCHEDULE 13D/A,True,BRSP,"BrightSpire Capital, Inc.","CWRE SSF Securities Holding, LP",,https://www.sec.gov/Archives/edgar/data/1717547/000092189526003355/0000921895-26-003355-index.htm
+2026-12-28,2026-12-21,SCHEDULE 13D/A,True,BNC,BNB Standard Corp,YZILabs Management Ltd.,,https://www.sec.gov/Archives/edgar/data/1482541/000092189526003354/0000921895-26-003354-index.htm
+2026-12-28,2026-12-21,SCHEDULE 13D/A,True,XBP,"XBP Global Holdings, Inc.","Gates Capital Management, Inc.",,https://www.sec.gov/Archives/edgar/data/1839530/000090266426004923/0000902664-26-004923-index.htm
