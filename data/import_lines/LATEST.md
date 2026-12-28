@@ -1,4 +1,4 @@
-# FDA import shipments: 2026-12-25
+# FDA import shipments: 2026-12-28
 
 Free 'bill of lading' data for FDA-regulated goods: every US import line of food, drugs, devices and cosmetics, with the foreign maker's name, product, port and FDA's decision. Counts are entry lines (a volume proxy), per week so 4- and 5-week files compare fairly.
 
