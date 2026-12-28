@@ -1,4 +1,4 @@
-# LiveWire Group: restructuring case file (2026-12-25)
+# LiveWire Group: restructuring case file (2026-12-28)
 
 Stage: **In Chapter 11** · Size: **$109m** · Ticker: **LVWR** · Court: Northern District of Texas · [Case website (free docket + first-day declaration)](https://www.veritaglobal.net/livewire)
 
@@ -77,7 +77,7 @@ Last **$0.02** (2026-12-24), 52-week range $0.02 to $0.02, market cap ~$5m. In C
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from CourtListener (free PACER archive), court RSS, SEC 8-Ks, headlines on 2026-12-25. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from CourtListener (free PACER archive), court RSS, SEC 8-Ks, headlines on 2026-12-28. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
@@ -91,6 +91,7 @@ _Read automatically from CourtListener (free PACER archive), court RSS, SEC 8-Ks
 | Term | Value | What the filing says |
 |---|---|---|
 | Size | $9m | [(“Harley-Davidson”) has committed to provide up to $9 million in debtor-in-possession financing (the “DIP Financing”) and agreed to serve as the “stalking hors…](https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/lvwrexhibit99112-09x2026.htm) |
+| Lenders |  | [LiveWire Group - Court Approves Interim Dip Facility Provided By Harley-Davidson - SEC Filing](https://news.google.com/rss/articles/CBMi8AFBVV95cUxONHhzR2x3aHlTZFZNVVo3LW5TcHJXaVR5SkdpNXY4Q3VqQ1ppcWxCX2VXUmExd1lCRGNtNlIxckJfZUw1aDJQcHBIUkFXX0VTLWFCT09vX1JVQ2Z3XzNVazdwWXJsRmFDWlJtSndOOEdTTkpDNnhvbk1KQzNGamN3SVVkdVpqOVNQUkVNamRwSWEzZjV0ZXI4ODk5YnhpX193aUljbEI5c1dHNHVfdlhIaHVTYkNnN20teXpGMnBDZ3piMUxDaWdvajRnbm82MmtpQ1laT2FvekJVMGU3UUJ1MGRMMV9vbnY4WXVBN3JNbDE?oc=5) |
 
 ### In their own words
 
@@ -98,10 +99,10 @@ _Read automatically from CourtListener (free PACER archive), court RSS, SEC 8-Ks
 - "LiveWire Group Commences Voluntary Chapter 11 Cases, Secures $9MM DIP Financing" ([ABF Journal 2026-12-11](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcjJkckNDTllkRi1PelB4VmJpSzJkTUdSay1HRG9DVEFZTE92UUJqc0RSNHl0ODd2bXJ5VVVWcDdKMko0R3RlbUZTQ1lYOXhobWR0VGpPMGRkak1lR2w2SXVqWjJNeDUzMmZSckoyUjFRQkR6VXljbHJOOTJOb1RRcE5lbW9OMjdza3FiX2dibGx5OW1GVGw3Qk9RdXdCU18wbnY5cGpDUjk?oc=5))
 - "EX-99.1 3 lvwrexhibit99112-09x2026.htm EX-99.1 Document LiveWire Group Commences Voluntary Chapter 11 Cases to Conduct Court-Supervised Sale Process Harley-Davidson Agrees to Provide DIP Financing and Serve as Stalking Horse Bidder to Support Orderly Sale Process STACYC Continues to Operate as Usua…" ([SEC EX-99.1 2026-12-10](https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/lvwrexhibit99112-09x2026.htm))
 - "Subject to court approval, the DIP Financing, together with cash from operations, is expected to provide sufficient liquidity to support the Company through the Chapter 11 process." ([SEC EX-99.1 2026-12-10](https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/lvwrexhibit99112-09x2026.htm))
-- "LiveWire files for bankruptcy as Harley bids $25 million credit for its IP" ([MLQ.ai 2026-12-10](https://news.google.com/rss/articles/CBMimwFBVV95cUxQMmJNZmgwV1hiWThFdS1TdlhmOTNjVTRIbVV3Z0lRY05iaWZIRENBenQ1dktRRkVtNjEtOUdNdnJzdzc0bDVySGtQZW5TaVNRZnpGSHRudlhOMW1FSzhOcHhFMFhLdmNGNjhpZFVsblVoc2VuU3RoV0t0Tzg2LWw3Q0JWVTE0QkhOaTZUZVZ5SzdmYVN0NlE0RW9hMA?oc=5))
+- "LiveWire Secures Up to $9 Million in DIP Financing From Harley-Davidson" ([TradingView 2026-12-16](https://news.google.com/rss/articles/CBMizAFBVV95cUxQMlFEZXNTb1A3OGtJMUFYc2lFUjFoRDU3cUowTjlHNHBpMHNZQ0xEMzlrLVFYQ3R0QW9WV2t6dElLMjFfUG9yUm5sY0NSV2xLc09TZ3lvUUFyTGFwMEEwVjFyVjJuZjZZdFlzMkFtWTduTE56YkhveWE4bEVlcUFRdHFrSDR1M0sycFZndDF4d2lnNUZoM2V4cUVha0IxckdyMC13ak5KZnJnSEE5eDJvenE3b0haa2RZcGRGaUZSdzBQcUE3Z0NHWjJpbko?oc=5))
+- "LiveWire Group - Court Approves Interim Dip Facility Provided By Harley-Davidson - SEC Filing" ([TradingView 2026-12-16](https://news.google.com/rss/articles/CBMi8AFBVV95cUxONHhzR2x3aHlTZFZNVVo3LW5TcHJXaVR5SkdpNXY4Q3VqQ1ppcWxCX2VXUmExd1lCRGNtNlIxckJfZUw1aDJQcHBIUkFXX0VTLWFCT09vX1JVQ2Z3XzNVazdwWXJsRmFDWlJtSndOOEdTTkpDNnhvbk1KQzNGamN3SVVkdVpqOVNQUkVNamRwSWEzZjV0ZXI4ODk5YnhpX193aUljbEI5c1dHNHVfdlhIaHVTYkNnN20teXpGMnBDZ3piMUxDaWdvajRnbm82MmtpQ1laT2FvekJVMGU3UUJ1MGRMMV9vbnY4WXVBN3JNbDE?oc=5))
+- "LiveWire files for bankruptcy; NYSE to delist its stock on Jan. 4" ([MLQ.ai 2026-12-23](https://news.google.com/rss/articles/CBMimwFBVV95cUxQMmJNZmgwV1hiWThFdS1TdlhmOTNjVTRIbVV3Z0lRY05iaWZIRENBenQ1dktRRkVtNjEtOUdNdnJzdzc0bDVySGtQZW5TaVNRZnpGSHRudlhOMW1FSzhOcHhFMFhLdmNGNjhpZFVsblVoc2VuU3RoV0t0Tzg2LWw3Q0JWVTE0QkhOaTZUZVZ5SzdmYVN0NlE0RW9hMA?oc=5))
 - "LiveWire shares surge 411% after Chapter 11 filing and NYSE delisting notice" ([scanx.trade 2026-12-19](https://news.google.com/rss/articles/CBMixAFBVV95cUxOaU03VXhrVjE5LV9MTjQ2M3hla1dXamJkZXVPTFdzY0dnYWh2TndxdGoyRC1KNlJZQkxZX0NONFZLX25ROS1VdnpfU2RWRzAxaG9haHNUU3Q3NFNHOVRqXzJUOWFEeVY2cGp4RkEydzZOSWhJSlI2ODZaSGFuZ25fdGVyV0tqYkoxajhvblYzMVVpVFJkZGQ0Zm1aR1RUckJpTGpsOGtVR3p0SHZNemZDaVlUMkNhUHdoS0F5WXlZRG41VjU3?oc=5))
-- "Case Summary: LiveWire Chapter 11" ([Bondoro 2026-12-11](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8tRk5YbXU0YV9fNGVUY0VGRFNkeUtvSXdNd3JFeGdTaE9WTEwxaVJEUHp2V192bkdBLTBJaksxUGVFOWc?oc=5))
-- "Harley-backed electric motorcycle brand LiveWire files for bankruptcy, seeks business sale under Chapter 11" ([Webike Japan 2026-12-11](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNmxQYmZPY2hULUdlS3otamJzWjd4YzEzdHRJTzh5QTc2YUk5ZlNrOGpSSHgzN0Y2cnBqWWpUMzFHOEFacHNjWjJ5N1JCXy1fTmZjaXJHMl9GckVQOXZEY1haR2FSVlJWVzFaVU10dVdwYXF3aEVSbVhlcXdaXzFKWG1LbGhnZVRSX1BlLUFDdk1Uam1xSmF0NFYzdmdoOGxTbTA1WE1xa0I2RmJkU3hYRzRLMXRLM2lfd2lpSlQ4VmItNnVpeEl0RmplUXRpbGRoYnFPRU5jZXAyZw?oc=5))
 
 ### Interview questions from this fight
 
@@ -125,14 +126,14 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 
 | Date | What happened | Source |
 |---|---|---|
+| 2026-12-24 | [News: LiveWire Group (OTCPK:LVWR.Q) - Stock Analysis](https://news.google.com/rss/articles/CBMieEFVX3lxTE0xc1RTZXBZVTVGM2g2VmFuUXU3WmI4RHBEY1BhdTg4TGIxLTc1c3FHTDhRS2ROS2h1ZC1ycFgycjMxU29GeURrTHdsc200V2lGMElFQ3YyUFY1cFVXWF9iTlhjaUFyYjh5QUNUWTk4RFVhS2hpcjF5Ng?oc=5) | Simply Wall St |
 | 2026-12-24 | [News: NYSE suspends trading of Harley-Davidson-controlled LiveWire Group's stock](https://news.google.com/rss/articles/CBMioAFBVV95cUxPNzBlNWNsU1ZFSXlpcEx4NW9MTUtFSERmS2lrRmJNZFE5OXo4UkhoTGV2c1FXOWJmMGJOcGx4UVZIXzhSR2x2b1Rib3NpcExVdWs2T2V1WUNSenhTS21Wb3A1bVJTaENKZXdFSmJ6N3VBaWZESmVGOHRsb1JzS1ZoM0lzY1BybFFXLVRCWjF3M2JEcXRab0dDZE5NckVfX3By?oc=5) | The Business Journals |
+| 2026-12-23 | [News: LiveWire Trading Suspended by NYSE](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVRXS1FrdDRFd3RSenR6ckY1cXg4ZFJkQ0hfSS1URVoycWIwMUkxRGNqVjBMb0h3amZLTjJvUzU4TENaWEFpM25mZlVVNE5jbW1UYmgtTVZFODZsWkVFaWFZem93a3lhcTBfSGp1R1dPaEM2OTB6ZGx2Rk15V3JHeE82TXVaRmg2Zm00WUJhWEgwb1dpcmpONE1xU2RzdGl0Zm5SbzRtSEp4d3o1UlBjdWt5TS0?oc=5) | Kalkine India |
 | 2026-12-23 | [Stock delisted from the exchange (Form 25)](https://www.sec.gov/Archives/edgar/data/1898795/000087666126001032/xslF25X02/primary_doc.xml) | SEC |
 | 2026-12-22 | [News: Bankrupt LiveWire, owned by Harley-Davidson, to layoff 56 workers](https://news.google.com/rss/articles/CBMizgFBVV95cUxOVXd4SVBra1ZrSHJlWV9vYWJKS01BOEplY3hvbXBDWnY3QlgyS1phNHYyT201Uld4VUVQalFuZEExRE1LalhyNFZJUnJ0ZWxBb1R0UnVQZTJFR0dpaElVSEx5Q1c5bUlPSTNvbTZidkNUbDdhZ29kQWpldy1BcmtVOVFmRmNqcHFxUmk3TEhhMU02MHRXRktSTGRueEk1OE5UZGdOTndjWjhTUlNWeFJrSGtDVFA2cVlWLTJwQWFoNXVzSzZoRHcteTZwXzlYZw?oc=5) | Milwaukee Journal Sentinel |
 | 2026-12-21 | [News: Harley-Davidson-controlled LiveWire Group to lay off 56 amid bankruptcy](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY3dTVnB0R09mNnJtd09zUlRScDBWZnJIMlBoR1A5LUZrWXgza01WMG5hMXd2QWlneGdheGszQWZ0QXJyN2pDMFh5VWZLZUJDdmlJaGRfXzVmRFJxaXB0ZEpGdUNXYW5DLXRaSmYtMV92OWNMemQyWTJ5X1MxbDZmUmJ3Zk9NM1lWNjVuWENFOE10ZmIzRTBUOS1xZlBrTmYxa25WcHZjRU4xUQ?oc=5) | The Business Journals |
 | 2026-12-17 | [News: LiveWire Chapter 11: Harley Bids on Its Electric Spinoff](https://news.google.com/rss/articles/CBMihwFBVV95cUxOVWR1MlRaRnZIMmp0dmtDZkRTd0R5TlJVMVJwMjIwSDVLZXY5eF9aLWc5aXZtS0lKTzlTYjhWc1ppWXZySVlxQnVXREtPVGhTeDVYdEZRV2U3UVlXVmUtRXJ6SUFrNWFub091eHZINS1UQ3M2WmozdTB6U1Z6T3Y1M01mRE9nRlk?oc=5) | Backfire News |
 | 2026-12-16 | [8-K: DIP financing](https://www.sec.gov/Archives/edgar/data/1898795/000189879526000148/lvwr-20261210.htm) | SEC 8-K |
-| 2026-12-16 | [News: LiveWire Group files for Chapter 11 bankruptcy, secures $9M financing](https://news.google.com/rss/articles/CBMizAFBVV95cUxOTjd5U3BEMFd6QVFRN3pGLVdxdnNycjNydmVMamtiUC1nY2U2MHY5RTlVZnAzb0pDYTRnVzFhTDRXcGFybFIyUVRyRGxCd042Ykp4SWQ3U0UyNWVLWkprdi00dzExWEdnd0FPa2lKT1NXMXNGOEtkLVJXSlFsbTk3RUp4WjZhQ0Y3YmFDckRCN0VpSGo4WHQ4ZTdzRE9FdkwtRFk4QXVlSTk2WVdMZTYwdHYzeEpabGV2UVhza1E2d1BWWFF0WWVtR3hfaXA?oc=5) | StreetInsider |
-| 2026-12-16 | [News: LiveWire Group files for Chapter 11 and faces NYSE delisting as Harley-Davidson offers financing](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSzNZbkUwd0NBSWJLbDdzVUw4Rk9QbUoxMzFpaHh3a1hSdERwYmNSdTNzZU5kdUhYTHhBdHlRTVBWeWpvUzc0dGxVOWxlTUFOY3ljbjZNVjgtME4zSWNyNGhNQmN5Qy1mend3c2w4dDViVlhrRWU3WVRuLVZaZ1Aza005V1JZc05HZGtVcFFHZTFVb19SU2lDaHdNTHl4NXVLT2JDbjF0WkVyUThwcm1wUjdJQUk0V3N6Q1Y5TGFNeVNzaG4taGYxZk1aV0JfMG54bmVrS2F2SzNTME5jOWljWVFxU1FzUQ?oc=5) | Investing.com |
 | 2026-12-16 | [Exchange delisting notice](https://www.sec.gov/Archives/edgar/data/1898795/000189879526000148/lvwr-20261210.htm) | SEC filing |
 | 2026-12-16 | [Exchange delisting notice (8-K item 3.01)](https://www.sec.gov/Archives/edgar/data/1898795/000189879526000148/lvwr-20261210.htm) | SEC 8-K |
 | 2026-12-16 | [Material agreement signed (8-K item 1.01)](https://www.sec.gov/Archives/edgar/data/1898795/000189879526000148/lvwr-20261210.htm) | SEC 8-K |
@@ -168,7 +169,9 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 
 ## Headlines
 
+- 2026-12-24 · Simply Wall St: [LiveWire Group (OTCPK:LVWR.Q) - Stock Analysis](https://news.google.com/rss/articles/CBMieEFVX3lxTE0xc1RTZXBZVTVGM2g2VmFuUXU3WmI4RHBEY1BhdTg4TGIxLTc1c3FHTDhRS2ROS2h1ZC1ycFgycjMxU29GeURrTHdsc200V2lGMElFQ3YyUFY1cFVXWF9iTlhjaUFyYjh5QUNUWTk4RFVhS2hpcjF5Ng?oc=5)
 - 2026-12-24 · The Business Journals: [NYSE suspends trading of Harley-Davidson-controlled LiveWire Group's stock](https://news.google.com/rss/articles/CBMioAFBVV95cUxPNzBlNWNsU1ZFSXlpcEx4NW9MTUtFSERmS2lrRmJNZFE5OXo4UkhoTGV2c1FXOWJmMGJOcGx4UVZIXzhSR2x2b1Rib3NpcExVdWs2T2V1WUNSenhTS21Wb3A1bVJTaENKZXdFSmJ6N3VBaWZESmVGOHRsb1JzS1ZoM0lzY1BybFFXLVRCWjF3M2JEcXRab0dDZE5NckVfX3By?oc=5)
+- 2026-12-23 · Kalkine India: [LiveWire Trading Suspended by NYSE](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVRXS1FrdDRFd3RSenR6ckY1cXg4ZFJkQ0hfSS1URVoycWIwMUkxRGNqVjBMb0h3amZLTjJvUzU4TENaWEFpM25mZlVVNE5jbW1UYmgtTVZFODZsWkVFaWFZem93a3lhcTBfSGp1R1dPaEM2OTB6ZGx2Rk15V3JHeE82TXVaRmg2Zm00WUJhWEgwb1dpcmpONE1xU2RzdGl0Zm5SbzRtSEp4d3o1UlBjdWt5TS0?oc=5)
 - 2026-12-22 · Milwaukee Journal Sentinel: [Bankrupt LiveWire, owned by Harley-Davidson, to layoff 56 workers](https://news.google.com/rss/articles/CBMizgFBVV95cUxOVXd4SVBra1ZrSHJlWV9vYWJKS01BOEplY3hvbXBDWnY3QlgyS1phNHYyT201Uld4VUVQalFuZEExRE1LalhyNFZJUnJ0ZWxBb1R0UnVQZTJFR0dpaElVSEx5Q1c5bUlPSTNvbTZidkNUbDdhZ29kQWpldy1BcmtVOVFmRmNqcHFxUmk3TEhhMU02MHRXRktSTGRueEk1OE5UZGdOTndjWjhTUlNWeFJrSGtDVFA2cVlWLTJwQWFoNXVzSzZoRHcteTZwXzlYZw?oc=5)
 - 2026-12-21 · The Business Journals: [Harley-Davidson-controlled LiveWire Group to lay off 56 amid bankruptcy](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY3dTVnB0R09mNnJtd09zUlRScDBWZnJIMlBoR1A5LUZrWXgza01WMG5hMXd2QWlneGdheGszQWZ0QXJyN2pDMFh5VWZLZUJDdmlJaGRfXzVmRFJxaXB0ZEpGdUNXYW5DLXRaSmYtMV92OWNMemQyWTJ5X1MxbDZmUmJ3Zk9NM1lWNjVuWENFOE10ZmIzRTBUOS1xZlBrTmYxa25WcHZjRU4xUQ?oc=5)
 - 2026-12-17 · Backfire News: [LiveWire Chapter 11: Harley Bids on Its Electric Spinoff](https://news.google.com/rss/articles/CBMihwFBVV95cUxOVWR1MlRaRnZIMmp0dmtDZkRTd0R5TlJVMVJwMjIwSDVLZXY5eF9aLWc5aXZtS0lKTzlTYjhWc1ppWXZySVlxQnVXREtPVGhTeDVYdEZRV2U3UVlXVmUtRXJ6SUFrNWFub091eHZINS1UQ3M2WmozdTB6U1Z6T3Y1M01mRE9nRlk?oc=5)
@@ -177,9 +180,7 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 - 2026-12-14 · TradingView: [Weekly Recap: LiveWire files for Chapter 11 and plans asset sale and Harley-Davidson limits future capital](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPb1B4b0dkNkN6aHVvZGl4ZGZvWTByWkRrNXQzMGp2ZHdzalJpUzJ4STAwcTU5N2tKNGgxclNGSUhtLTdQanJaTC1XZWYySXFuU25pdDIzcGRtUDlwUTBRTVlibHM0Ymp1cWpma0piVVdMaV83SnlCdDNiQ1B4UE9va2hhbm5HdXVCa05ORXctTlRncmNLLWxMNjN0SFRSaWctUXR1TUUwbFh4YmIzTHk5ZUVhNS1pc1g3OWVGRTZtdGNjOXNPaVd6RFZrblhkLW5fdVhqRjNKdTRLZVY3bUgtREpJQ0F5NGdkVEIxWHVCMFFtMVR6Um4xdGVjRQ?oc=5)
 - 2026-12-14 · New Atlas: [LiveWire files for bankruptcy as Harley-Davidson eyes its assets](https://news.google.com/rss/articles/CBMihAFBVV95cUxNUDVraW92UDkzNGxDNE9QYjAyalAyN3hYQmtRSk45RFhKazRzX09PY0EtbWI3S3JJTkJvYlRNLWFrNnYxdzNBbzFtTlYtTTNYQ1h2SVA5dGRzTXNsOWpTcWQ3YUFRX3RZQnJZbHR2NHY4c0pjeEpQYXZDU2dMUWFBYzBnMmU?oc=5)
 - 2026-12-14 · Briefs Finance: [LiveWire Group Files for Chapter 11 to Start Court-Supervised Sale](https://news.google.com/rss/articles/CBMikgFBVV95cUxNb2VzSWV3cWRGb1NNd0hQRjdOcG9TWlJnYkt0ajBGVG1CM3BYTVZ6U1ZYUFVmc3ltMW1HZk5oQ2VOZ0NjMTRxNF9BRHBiLVFlck1NYzdzbEpDaU5GU2ZnYVQyX0QyakJvSTBmTnB6Mk5SR0pKVDBoaWxsS0ZIVVN2Y3B4cFlmVi04bVdfUnJGQk9IQQ?oc=5)
-- 2026-12-12 · Periskopi: [Harley-Davidson’s LiveWire Files for Chapter 11 as Sales Fall Far Short of 100,000-Bike Goal](https://news.google.com/rss/articles/CBMisgFBVV95cUxPRlRDREZGMWxneUYzSGdxRlF0S3NKZlQ2SHd5LXZpLU9qc3JXNWpxbDhaV01ETjlUbVdhTnRVbkx3SjFsSVo1TGVhd3F6bFcxWVpnZVBmN05JREY1MWlTYnFPUzMwVHdDNFJjdElMQVd4amVEc1FHZXU1Z3R6NEhsTjR4ajVrYmUtSG85QW1hX1QxekJ4R3c2anN0WURIeURwNW16bTdKTnFobW1GdFNMTkhR?oc=5)
 - 2026-12-12 · NewsBytes: [Harley-Davidson-backed LiveWire files for Chapter 11 bankruptcy](https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzM0OFVZUnJpVUZkeTZDUEVaZk9Wa1NwQ2YzZ1JJZmRzcDlLZ01kdGFrX29HTDEySVgyNFdpVno3X0hDS1RCRGIwTUQtN1R2SDBpVHNKZ3dPVTJkU3dtSUdlYk1kQ2FFREQ1SmR5VkNSalNvUjctNC1JYTNnMHZiRGo4dmd5ZlNXd3NhbVBjYmZwWEhxT3RIOW9MOGp0VkVRQ1RZcVd1S2JwVW55UmNjMXp3NDI?oc=5)
-- 2026-12-11 · Adventure Rider - Ride the Wo…: [Chapter 11 Bankruptcy Protection / LiveWire Gets Zapped](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VNXVKTHZDY1pyZEpWcmZoZFdCZ1lZU0lhUlpUNWlMV0RrUTl5YVBYUTdnU2s1SENKMUZUblBka0hRVWNUVkpxZHVZMUNGdTg2YnVQNHlrRUVqQQ?oc=5)
 
 ## What to watch next (typical timing, not a schedule)
 

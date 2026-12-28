@@ -1,0 +1,135 @@
+{
+ "date": "2026-08-12",
+ "items": [
+  "7.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1001233/000119312526346796/d21956d8k.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001233/000119312526346796/d21956dex991.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "Debtor\u2019s professional fees & expenses (bankruptcy) Aggregate Total Itemized Breakdown by Firm Firm Name Role i ii iii iv v vi vii viii ix x xi xii xiii xiv xv xvi xvii xviii xix xx xxi xxii xxiii xxiv xxv xxvi xxvii xxviii xxix xxx xxxi xxxii xxxiii xxxiv xxxv xxxvi UST Form 11-MOR (12/01/2021) 3 Debtor\u2019s Name SANGAMO THERAPEUTICS, INC.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Debtor\u2019s professional fees & expenses (nonbankruptcy) Aggregate Total Itemized Breakdown by Firm Firm Name Role i ii iii iv v vi vii viii ix x xi xii xiii xiv UST Form 11-MOR (12/01/2021) 5 Debtor\u2019s Name SANGAMO THERAPEUTICS, INC.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Has a plan of reorganization been filed with the court?",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Has a disclosure statement been filed with the court?",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Case No. 26-10989 Part 8: Individual Chapter 11 Debtors (Only) a.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The United States Trustee will also use this information to evaluate a chapter 11 debtor\u2019s progress through the bankruptcy system, including the likelihood of a plan of reorganization being confirmed and whether the case is being prosecuted in good faith.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "This information may be disclosed to a bankruptcy trustee or examiner when the information is needed to perform the trustee\u2019s or examiner\u2019s duties or to the appropriate federal, state, local, regulatory, tribal, or foreign law enforcement agency when the information indicates a violation or potential violation of law.",
+     "tags": [
+      "fight",
+      "distress"
+     ]
+    },
+    {
+     "s": "For a discussion of the types of routine disclosures that may be made, you may consult the Executive Office for United States Trustee\u2019s systems of records notice, UST-001, \u201cBankruptcy Case Files and Associated Records.\u201d See 71 Fed.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "(the \u201c Debtor \u201d) commenced the above-captioned chapter 11 case by filing a voluntary petition for relief under chapter 11 of title 11 of the United States Code (the \u201c Bankruptcy Code \u201d) with the United States Bankruptcy Court for the District of Delaware (the \u201c Court \u201d).",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Accordingly, the Debtor hereby reserves all rights to dispute the nature, validity, status, enforceability, or executory nature of any claim amount, agreement, representation, or other statement set forth in the MOR.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Each signatory to the MOR has necessarily relied upon the efforts, statements, advice, and representations of personnel of the Debtor and the Debtor\u2019s advisors and professionals.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Each signatory has not (and could not have) personally verified the accuracy of each such statement, representation, and answer contained in the MOR.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Please refer to the motion [Docket No. 10] seeking entry of the Initial Interim DIP Order for additional information regarding the Initial DIP Facility.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "Payment of Prepetition Claims Pursuant to First Day Orders Pursuant to certain orders of the Court in the Debtor\u2019s chapter 11 case entered on or about June 24, 2026 (the \u201c First Day Orders \u201d), the Debtor is authorized (but not directed) to pay, among other things, certain prepetition claims of employees and taxing authorities.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Such transfer was treated as a transfer between Debtor accounts, and, therefore, was not treated as a distribution in Part 1(c). 2 The Initial DIP Facility was replaced following the reporting period pursuant to the Interim Order (A) Authorizing the Debtor to Obtain Replacement Postpetition Financing, (B) Granting Liens and Providing Claims with Superpriority Administrative Expense Status, (C) Modifying Automatic Stay, (D) Scheduling Final Hearing, and (E) Granting Related Relief [Docket No. 176].",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "Regarding Part 7g , the Debtor drew $10,500,000 under the Initial DIP Facility during the Reporting Period.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "The Debtor utilized the funds drawn under the DIP Facility to fund, among other things, the Debtor\u2019s business operations and its chapter 11 case.",
+     "tags": [
+      "dip",
+      "distress"
+     ]
+    },
+    {
+     "s": "No non-cash transfers were made during this reporting period. /s/ Nikunj Jain August 6, 2026 Signature of Authorized Individual Date Nikunj Jain Interim Chief Financial Officer Printed Name of Authorized Individual Title of Authorized Individual UNITED STATES BANKRUPTCY COURT DISTRICT OF DELAWARE Sangamo Therapeutics, Inc.",
+     "tags": [
+      "distress"
+     ]
+    }
+   ]
+  }
+ ]
+}

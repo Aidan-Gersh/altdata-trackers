@@ -1,4 +1,4 @@
-# Brightspeed Hits: restructuring case file (2026-12-25)
+# Brightspeed Hits: restructuring case file (2026-12-28)
 
 Stage: **In Chapter 11** · Size: **$12.0bn**
 

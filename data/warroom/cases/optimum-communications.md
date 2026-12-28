@@ -1,4 +1,4 @@
-# Optimum Communications: restructuring case file (2026-12-25)
+# Optimum Communications: restructuring case file (2026-12-28)
 
 **FEATURED** · Stage: **Plan confirmed** · Size: **$31.5bn** · Ticker: **OPTU** · Court: Southern District of Texas · [Case website (free docket + first-day declaration)](https://dm.epiq11.com/CSCHoldings)
 
@@ -12,11 +12,11 @@ _Built automatically from free sources: SEC 8-K, bond prices, distress watcher, 
 
 ### Numbers to know cold
 
-LTM revenue $8.5bn; LTM EBITDA $1.3bn; total debt $27.6bn; leverage 21.5x; interest coverage 1.0x; LTM free cash flow -$298m; bonds 16-98 cents.
+LTM revenue $8.5bn; LTM EBITDA $1.3bn; total debt $27.6bn; leverage 21.5x; interest coverage 1.0x; LTM free cash flow -$298m; bonds 16-99 cents.
 
 ### Where the value breaks
 
-The company's bonds trade from **16** to **98**: a wide spread like that means the market sees a clear line between covered and impaired debt. Match each bond to its lien to find the fulcrum.
+The company's bonds trade from **16** to **99**: a wide spread like that means the market sees a clear line between covered and impaired debt. Match each bond to its lien to find the fulcrum.
 
 ### Who's at the table
 
@@ -54,7 +54,7 @@ Every debt line the company tagged in the debt note of the 10-Q filed 2026-11-06
 | Lightpath Variable Funding Notes | Senior unsecured | $100m facility |  |  | 21.5x |  |  |
 | Lightpath Liquidity Funding Notes | Senior unsecured | $45m facility |  |  | 21.5x |  |  |
 
-**Market read:** The company's bonds trade from **16** to **98**: a wide spread like that means the market sees a clear line between covered and impaired debt. Match each bond to its lien to find the fulcrum.
+**Market read:** The company's bonds trade from **16** to **99**: a wide spread like that means the market sees a clear line between covered and impaired debt. Match each bond to its lien to find the fulcrum.
 
 ## Financial snapshot (SEC XBRL, last twelve months)
 
@@ -82,7 +82,7 @@ _Period ends: income items 2026-09-30, balance sheet 2026-09-30._
 
 ## Stock
 
-Last **$0.53** (2026-12-24), 52-week range $0.42 to $1.94, 1-month change -16%, market cap ~$145m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$0.38** (2026-12-28), 52-week range $0.38 to $1.94, 1-month change -44%, market cap ~$105m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 ## Bonds (FINRA TRACE, latest weekly prices)
 
@@ -90,32 +90,32 @@ Price = cents on the dollar. Rule of thumb: 90+ = expected to be paid; 70-90 = s
 
 | Issuer | Coupon | Maturity | Price | Yield | Wk chg | Moody's / S&P | Last trade |
 |---|---|---|---|---|---|---|---|
-| CSC HLDGS LLC | 5.500% | 2027-04-15 | **50.5** |  | -3.4 | Caa2 / D | 2026-12-18 |
-| ALTICE FING S A | 9.625% | 2027-07-15 | **46.0** | 207% | +0.0 | Caa2 / CCC | 2026-12-14 |
-| ALTICE FING S A | 5.000% | 2028-01-15 | **45.8** | 96% | -1.2 | Caa2 / CCC | 2026-12-16 |
+| CSC HLDGS LLC | 5.500% | 2027-04-15 | **47.4** |  | -3.1 | NR / D | 2026-12-28 |
+| ALTICE FING S A | 9.625% | 2027-07-15 | **44.5** | 231% | -1.5 | Caa2 / CCC | 2026-12-22 |
+| ALTICE FING S A | 5.000% | 2028-01-15 | **45.2** | 99% | -0.5 | Caa2 / CCC | 2026-12-21 |
 | ALTICE FING S A |  | 2028-01-15 | **47.0** |  | +0.0 | - / CCC | 2026-12-08 |
-| CSC HLDGS LLC | 5.375% | 2028-02-01 | **46.5** |  | -5.6 | Caa2 / D | 2026-12-18 |
-| CSC HLDGS LLC | 5.375% | 2028-02-01 | **49.2** |  | +0.0 | - / D | 2026-11-24 |
-| CSC HLDGS LLC | 7.500% | 2028-04-01 | **19.8** |  | +1.2 | Ca / D | 2026-12-18 |
-| CSC HLDGS LLC | 11.250% | 2028-05-15 | **49.8** |  | -6.0 | Caa2 / D | 2026-12-18 |
+| CSC HLDGS LLC | 5.375% | 2028-02-01 | **44.7** |  | -1.8 | NR / D | 2026-12-28 |
+| CSC HLDGS LLC | 7.500% | 2028-04-01 | **18.0** |  | -1.8 | NR / D | 2026-12-23 |
+| CSC HLDGS LLC | 11.250% | 2028-05-15 | **48.0** |  | -1.8 | NR / D | 2026-12-28 |
 | CSC HLDGS LLC | 11.250% | 2028-05-15 | **55.1** |  | +0.0 | - / D | 2026-12-09 |
-| CSC HLDGS LLC | 11.750% | 2029-01-31 | **44.0** |  | -8.2 | Caa2 / D | 2026-12-18 |
-| CSC HLDGS LLC | 6.500% | 2029-02-01 | **43.7** |  | -7.8 | Caa2 / D | 2026-12-18 |
+| CSC HLDGS LLC | 11.750% | 2029-01-31 | **43.0** |  | -1.0 | NR / D | 2026-12-28 |
+| CSC HLDGS LLC | 11.750% | 2029-01-31 | **43.5** |  |  | - / D | 2026-12-23 |
+| CSC HLDGS LLC | 6.500% | 2029-02-01 | **42.8** |  | -0.9 | NR / D | 2026-12-28 |
 | CSC HLDGS LLC | 6.500% | 2029-02-01 | **51.8** |  | +0.0 | - / D | 2026-12-10 |
+| ALTICE FING S A | 5.750% | 2029-08-15 | **45.0** | 42% |  | Caa2 / CCC | 2026-12-21 |
 | ALTICE FING S A | 5.750% | 2029-08-15 | **47.5** |  | +0.0 | - / CCC | 2026-12-01 |
-| ALTICE FRANCE SAS | 9.500% | 2029-11-01 | **97.7** | 10% | +0.4 | Caa1 / CCC+ | 2026-12-18 |
-| CSC HLDGS LLC | 5.750% | 2030-01-15 | **16.0** |  | +0.0 | - / D | 2026-11-23 |
-| CSC HLDGS LLC | 5.750% | 2030-01-15 | **17.7** |  | -0.3 | Ca / D | 2026-12-18 |
-| ALTICE FRANCE SAS | 6.875% | 2030-10-15 | **96.3** | 8% | +0.8 | Caa1 / CCC+ | 2026-12-18 |
-| CSC HLDGS LLC | 4.125% | 2030-12-01 | **44.8** |  | -6.0 | Caa2 / D | 2026-12-18 |
-| CSC HLDGS LLC | 4.625% | 2030-12-01 | **18.2** |  | +0.1 | Ca / D | 2026-12-18 |
+| ALTICE FRANCE SAS | 9.500% | 2029-11-01 | **98.8** | 10% | +1.1 | Caa1 / CCC+ | 2026-12-28 |
+| CSC HLDGS LLC | 5.750% | 2030-01-15 | **16.5** |  | -1.2 | NR / D | 2026-12-28 |
+| CSC HLDGS LLC | 5.750% | 2030-01-15 | **17.2** |  | +1.2 | - / D | 2026-12-23 |
+| ALTICE FRANCE SAS | 6.875% | 2030-10-15 | **96.0** |  |  | - / CCC+ | 2026-12-22 |
+| ALTICE FRANCE SAS | 6.875% | 2030-10-15 | **96.5** | 8% | +0.2 | Caa1 / CCC+ | 2026-12-28 |
+| CSC HLDGS LLC | 4.125% | 2030-12-01 | **43.8** |  | -1.0 | NR / D | 2026-12-28 |
+| CSC HLDGS LLC | 4.625% | 2030-12-01 | **17.8** |  | -0.5 | NR / D | 2026-12-28 |
 | CSC HLDGS LLC |  | 2030-12-01 | **17.5** |  | +0.0 | - / D | 2026-12-09 |
-| CSC HLDGS LLC | 3.375% | 2031-02-15 | **43.5** |  | -7.0 | Caa2 / D | 2026-12-18 |
-| ALTICE FRANCE SAS | 6.500% | 2031-10-15 | **95.5** | 8% |  | Caa1 / CCC+ | 2026-12-18 |
-| CSC HLDGS LLC | 4.500% | 2031-11-15 | **44.8** |  | -6.5 | Caa2 / D | 2026-12-18 |
-| CSC HLDGS LLC | 4.500% | 2031-11-15 | **51.0** |  | +0.0 | - / D | 2026-12-09 |
-| CSC HLDGS LLC | 5.000% | 2031-11-15 | **18.5** |  | +0.5 | Ca / D | 2026-12-18 |
-| … 4 more in data/bonds/prices.csv | | | | | | | |
+| CSC HLDGS LLC |  | 2030-12-01 | **44.4** |  |  | - / D | 2026-12-23 |
+| CSC HLDGS LLC | 3.375% | 2031-02-15 | **42.8** |  | -0.8 | NR / D | 2026-12-28 |
+| ALTICE FRANCE SAS | 6.500% | 2031-10-15 | **92.1** |  |  | - / CCC+ | 2026-12-28 |
+| … 10 more in data/bonds/prices.csv | | | | | | | |
 
 <!-- claims:start -->
 ## Claims trading: who is buying
@@ -133,13 +133,13 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 
 | Date | What happened | Source |
 |---|---|---|
+| 2026-12-28 | [News: Optimum Communications, Inc. Reports Material Event](https://news.google.com/rss/articles/CBMitgFBVV95cUxOX2NFRHhxalhLN2xqdkhnc1dwcDAtQmhDUmY5Z0RxNndicDhvRTl4aFNOZFE3Y19MYlpfUTdTYUlBT2o0SXAxamJVaGxZUjFoeURPME1XclBDOFBMYUNWeGNIdUkyeXVqZlJvUXhuS0hoLXJfb3V2QXVxMDdxeWJLTjh4U0xpcGRxc0lVMHUwX0R2MGs2dTRqcFV1V0dLWGllTGliM25JNW1FekZWSWZwcXU2RTBDUQ?oc=5) | StockTitan |
+| 2026-12-28 | [News: Optimum Communications disputes Empyrean's $193M claim in bankruptcy case](https://news.google.com/rss/articles/CBMizgFBVV95cUxObFhid2dUeUgyU0hST1QwYWhsdUdtQ1YxMmE3cHp2RDdELUphN3ExZjhETTFQZktra0hZdWowU3ltNl90SXlOLW5lWV80TmNJcEJBR1Q2MmY0MUJNZFBpNFFYN09aVGFZNHFDSHBOTVdBZG9CMUNfV05xdTZpVDJCZnZOdGd6cGNjZUt4eEZhMnNjUEZWYmhnWk5xWVAxTzFqQ1Zid19STi1qbGlFMmszY2RUcHV3QkxKbEZuY3RJQUkxVWJQcmcxX3pRYzBDQQ?oc=5) | StreetInsider |
+| 2026-12-26 | [News: Optimum Communications Inc Class A Share Price Today (OPTU)](https://news.google.com/rss/articles/CBMihAFBVV95cUxOX3BoVzktaWdXWXk2eHA1akNTUlE2d05lZHYxdFh3NDJqaFcydDAzZndBQmlHVlk1TlgyQlhLVVN6U2lsRmwyTXRveVNvU1UxTWI5TFJfN0dmVERndjl0MUFuU0dwNDl4TjZlZUFTNFFsMWE2TmFjMjhWdjBrMUdVeGc3cG8?oc=5) | INDmoney |
 | 2026-12-20 | [News: Optimum Communications Plunges 71% in 2026 as Chapter 11 Deal Cuts Debt to $7.4B](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVDhmQWxYbXhLTzNxZHFwYlVOYmJIQzlyQmFtTzJZa0NDWnppZEo5T2hQXzB5d3J4TTRrQ1F6SUg2ejEyZ1VGVThpbWU4elItMzROM3dwV0pneWJIU05qMXZqZ0h6TlJiaC10V2hadTJGanRFZUVya0p3SURCazJfbFNLaDFqWmJ1Zy1qREJqWWNkQjQ1MWV5RDNJZ2lPNWEwdW5WSHhkdmpicFViSm91d3Rxd2FDVzlo?oc=5) | JournalArta |
 | 2026-12-20 | [News: Who Is Patrick Drahi? Altice Founder as Optimum Files for Chapter 11](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBleXRSNG02NzZpZkNzdHZzMDVQdnlxRlBWVWxsNGt1V25URXZXNWpULUZSUzFVNnlUeDRKZ0lucjZOYlZ6VXhZV3NaZTZXVkFCNU05eGUzTnpfbElrOXNqNFVlVQ?oc=5) | The Profile / Polina Pompliano |
 | 2026-12-18 | [News: Optimum Communications Enters Restructuring With Prepackaged Chapter 11 Filing](https://news.google.com/rss/articles/CBMiygFBVV95cUxPcHFUbTM4djIxay1sNmx4STZmanY4Z21QaTBCTTQzNkFmTHRtaDhtUW9rWnlGeGQ2S2xUNjMxSDk1cFBZX1VaaTUyVGQ0eFp3Q3RySDdpcFVxbnlMbl9JNHA4S3ZNWW1Tc2FFdFlDa20zQWhjSEplQkdQTnp4Y1lXaGN3UG51QnNGSGlXVUt2dWFpbEF2ZGFzYnYtZ1VITnZIOWNJV0JGX0hpeVFaVUhzRmdjaUl5N0tBSEpDVDJ6MFk4Y2JXbzhMQXdB?oc=5) | TipRanks |
 | 2026-12-17 | [8-K: Chapter 11 filing, restructuring support agreement, plan confirmed / emerged, DIP financing](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-1.htm) | SEC 8-K |
-| 2026-12-17 | [News: Optimum Communications Files for Chapter 11 Bankruptcy](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcTdQb1ctWER4QzFrcUsxUkVYVVhGbk92bHdWSzJHOFNMeEJfcjNHSEU5RzdGcDVzemdZNWQ1aklPb09nUUszTDZfUzVLcDdFNmItdDlBXzY5REtWblVnUWNzZDdVeG05U1JacFdDMXl2QUp0V3k3MldIMndQd0FSV1lJOUxESEFzZ3lTS1VTWFlVSC1QQ3c?oc=5) | WSJ |
-| 2026-12-17 | [News: Optimum Communications files for bankruptcy to cut $17.9 billion in debt](https://news.google.com/rss/articles/CBMigAFBVV95cUxONTdmMmFqNVdCVFdrTnJEbldfYnlQbjcxRHlMN3l5d3VKQTJXaHRDUG1IR2hFTFRERzU3TERDcFpNYXZEWkxKYzhraDVuUWdjc3dmTXdoLUI4azRUQjVlZXk2R2Z0cy10NXh0RUpLV0VSTnpsaHdFaEY4RUd5NDFKYw?oc=5) | Quartz |
-| 2026-12-17 | [News: Optimum Communications files for Chapter 11 with $17.9 billion debt-cut deal](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObUkxODZkR1VEbnRFQ21ycFc3NWMtY0ptejk1bUtCc25fRzI0QzgyTDdYYll3TnJVTUtjOUFIUmxhNW9QMFpWM1B6ZTV1NFIzaWRiVm5ZOWRFWmNnbmVoMkJqdXIwZHZOWFJ6WDVvR3o4VVpVLUVpVEVBRGtlMjVwRjdFY1h6anA4aHBXUFplbWpNTi1OSkNjQ3I3QVRXSVF1V3JuV0I3OGVXdw?oc=5) | Traders Union |
 | 2026-12-17 | [Chapter 11 filing (8-K)](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea0315776-8k_optimum.htm) | SEC filing |
 | 2026-12-17 | [rsa](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea0315776-8k_optimum.htm) | SEC filing |
 | 2026-12-17 | [Transaction support agreement](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex10-1.htm) | SEC filing |
@@ -173,18 +173,18 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 
 ## Headlines
 
+- 2026-12-28 · StockTitan: [Optimum Communications, Inc. Reports Material Event](https://news.google.com/rss/articles/CBMitgFBVV95cUxOX2NFRHhxalhLN2xqdkhnc1dwcDAtQmhDUmY5Z0RxNndicDhvRTl4aFNOZFE3Y19MYlpfUTdTYUlBT2o0SXAxamJVaGxZUjFoeURPME1XclBDOFBMYUNWeGNIdUkyeXVqZlJvUXhuS0hoLXJfb3V2QXVxMDdxeWJLTjh4U0xpcGRxc0lVMHUwX0R2MGs2dTRqcFV1V0dLWGllTGliM25JNW1FekZWSWZwcXU2RTBDUQ?oc=5)
+- 2026-12-28 · StreetInsider: [Optimum Communications disputes Empyrean's $193M claim in bankruptcy case](https://news.google.com/rss/articles/CBMizgFBVV95cUxObFhid2dUeUgyU0hST1QwYWhsdUdtQ1YxMmE3cHp2RDdELUphN3ExZjhETTFQZktra0hZdWowU3ltNl90SXlOLW5lWV80TmNJcEJBR1Q2MmY0MUJNZFBpNFFYN09aVGFZNHFDSHBOTVdBZG9CMUNfV05xdTZpVDJCZnZOdGd6cGNjZUt4eEZhMnNjUEZWYmhnWk5xWVAxTzFqQ1Zid19STi1qbGlFMmszY2RUcHV3QkxKbEZuY3RJQUkxVWJQcmcxX3pRYzBDQQ?oc=5)
+- 2026-12-26 · INDmoney: [Optimum Communications Inc Class A Share Price Today (OPTU)](https://news.google.com/rss/articles/CBMihAFBVV95cUxOX3BoVzktaWdXWXk2eHA1akNTUlE2d05lZHYxdFh3NDJqaFcydDAzZndBQmlHVlk1TlgyQlhLVVN6U2lsRmwyTXRveVNvU1UxTWI5TFJfN0dmVERndjl0MUFuU0dwNDl4TjZlZUFTNFFsMWE2TmFjMjhWdjBrMUdVeGc3cG8?oc=5)
 - 2026-12-20 · JournalArta: [Optimum Communications Plunges 71% in 2026 as Chapter 11 Deal Cuts Debt to $7.4B](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVDhmQWxYbXhLTzNxZHFwYlVOYmJIQzlyQmFtTzJZa0NDWnppZEo5T2hQXzB5d3J4TTRrQ1F6SUg2ejEyZ1VGVThpbWU4elItMzROM3dwV0pneWJIU05qMXZqZ0h6TlJiaC10V2hadTJGanRFZUVya0p3SURCazJfbFNLaDFqWmJ1Zy1qREJqWWNkQjQ1MWV5RDNJZ2lPNWEwdW5WSHhkdmpicFViSm91d3Rxd2FDVzlo?oc=5)
 - 2026-12-20 · The Profile / Polina Pompliano: [Who Is Patrick Drahi? Altice Founder as Optimum Files for Chapter 11](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBleXRSNG02NzZpZkNzdHZzMDVQdnlxRlBWVWxsNGt1V25URXZXNWpULUZSUzFVNnlUeDRKZ0lucjZOYlZ6VXhZV3NaZTZXVkFCNU05eGUzTnpfbElrOXNqNFVlVQ?oc=5)
 - 2026-12-18 · TipRanks: [Optimum Communications Enters Restructuring With Prepackaged Chapter 11 Filing](https://news.google.com/rss/articles/CBMiygFBVV95cUxPcHFUbTM4djIxay1sNmx4STZmanY4Z21QaTBCTTQzNkFmTHRtaDhtUW9rWnlGeGQ2S2xUNjMxSDk1cFBZX1VaaTUyVGQ0eFp3Q3RySDdpcFVxbnlMbl9JNHA4S3ZNWW1Tc2FFdFlDa20zQWhjSEplQkdQTnp4Y1lXaGN3UG51QnNGSGlXVUt2dWFpbEF2ZGFzYnYtZ1VITnZIOWNJV0JGX0hpeVFaVUhzRmdjaUl5N0tBSEpDVDJ6MFk4Y2JXbzhMQXdB?oc=5)
-- 2026-12-17 · WSJ: [Optimum Communications Files for Chapter 11 Bankruptcy](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcTdQb1ctWER4QzFrcUsxUkVYVVhGbk92bHdWSzJHOFNMeEJfcjNHSEU5RzdGcDVzemdZNWQ1aklPb09nUUszTDZfUzVLcDdFNmItdDlBXzY5REtWblVnUWNzZDdVeG05U1JacFdDMXl2QUp0V3k3MldIMndQd0FSV1lJOUxESEFzZ3lTS1VTWFlVSC1QQ3c?oc=5)
+- 2026-12-17 · Nasdaq: [Optimum Communications, Inc. Enters into Restructuring Support Agreement to Reduce Funded Debt from Approximately $25.29 Billion…](https://news.google.com/rss/articles/CBMitwFBVV95cUxOSXgwVTBwQ2FTTDBtNEl5T3lsVkUtWjB0M0pSelFRYWFDUFlpbTY2a3RleTU4QUdFRUFidWJrWW5tTEt4amlUenJGVFlubkpBaU9rZkoxMFc4bVNONW15Z2thb0xfWFpaNTRSem5OLW1zVEZGb0tWYnlsOWRHdzNaSkRHMVpIb1c3TWluNWVzT2hOcTJBVkZ6VHNjc0h4Z0VPQXNUSXpCbWdFMVlXc3VxRjJEYWQzUkk?oc=5)
 - 2026-12-17 · Quartz: [Optimum Communications files for bankruptcy to cut $17.9 billion in debt](https://news.google.com/rss/articles/CBMigAFBVV95cUxONTdmMmFqNVdCVFdrTnJEbldfYnlQbjcxRHlMN3l5d3VKQTJXaHRDUG1IR2hFTFRERzU3TERDcFpNYXZEWkxKYzhraDVuUWdjc3dmTXdoLUI4azRUQjVlZXk2R2Z0cy10NXh0RUpLV0VSTnpsaHdFaEY4RUd5NDFKYw?oc=5)
 - 2026-12-17 · Traders Union: [Optimum Communications files for Chapter 11 with $17.9 billion debt-cut deal](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObUkxODZkR1VEbnRFQ21ycFc3NWMtY0ptejk1bUtCc25fRzI0QzgyTDdYYll3TnJVTUtjOUFIUmxhNW9QMFpWM1B6ZTV1NFIzaWRiVm5ZOWRFWmNnbmVoMkJqdXIwZHZOWFJ6WDVvR3o4VVpVLUVpVEVBRGtlMjVwRjdFY1h6anA4aHBXUFplbWpNTi1OSkNjQ3I3QVRXSVF1V3JuV0I3OGVXdw?oc=5)
 - 2026-12-17 · kalkine.com: [Optimum Communications Files Prepackaged Chapter 11 RSA](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMFZaWTctRWR1UDg0Ty0wbXpHeVNIRE1JMXBkM0VoUzdZMnFaMWlFbl9sRzl6T1kySmp0WVhOdkxJRkZPZUlaUjBIWnFhNkNiSnlpSG9SaXZ4MFU5MmwxbjNGeXd5MmdnY204SDVzczV6ZXVrNHdOUXBoRFU5OFI1dDBLeXpsWGx6M3ZOUlJubFhpNFRCc0VGcS13?oc=5)
-- 2026-12-17 · Nasdaq: [Optimum Communications, Inc. Enters into Restructuring Support Agreement to Reduce Funded Debt from Approximately $25.29 Billion…](https://news.google.com/rss/articles/CBMitwFBVV95cUxOSXgwVTBwQ2FTTDBtNEl5T3lsVkUtWjB0M0pSelFRYWFDUFlpbTY2a3RleTU4QUdFRUFidWJrWW5tTEt4amlUenJGVFlubkpBaU9rZkoxMFc4bVNONW15Z2thb0xfWFpaNTRSem5OLW1zVEZGb0tWYnlsOWRHdzNaSkRHMVpIb1c3TWluNWVzT2hOcTJBVkZ6VHNjc0h4Z0VPQXNUSXpCbWdFMVlXc3VxRjJEYWQzUkk?oc=5)
 - 2026-12-17 · Reuters: [Billionaire Patrick Drahi to lose control of Optimum Communications in bankruptcy](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWVBCdFRCZ0xLbTl3ajMzaGxkcG5lbjFrZFAwYldjblp6QXppb0E2WkFEODlGMzRnZ3I2S0lLTWpiSkNrSXhlZ216QTNmalA3blZvMmNUblB5LVVFMzIyMW1oVEE2LU1ORy1FZ1N1bGtiUWJtRHhlRVF6TGc0M0hBZ2tnMkpfZ29qZkRPMW5qTUFqT3k4OWdSd012YmpKU25z?oc=5)
-- 2026-12-17 · TradingView: [Optimum Communications Files for Chapter 11 Bankruptcy Protection in Texas](https://news.google.com/rss/articles/CBMi0wFBVV95cUxORnNYWi1pN2VpbmYtMkpUVVFLZUtqVmhvc1FvVXo1cWRFQjl0YVBkN1FXakNEbFJlbldVR0M4TTFxaUtFeGpRcHl0OVdIT0VNWHREWW54NW5EVUlROWNlZ0NxNlRBRFA2eGlRZ213MDdFSGNTZ1Q4TzB3NFN3SVBtYURKYU1RenI4dWNsRmNybkg3dGQ5eUdONnNIeXFPNWNIQWJ1UUUyYjVmMmZLQTdxNjNrblN6RHFIX0xtNjkwRm5peUtXd043NzdIOEFfcXFuMGhB?oc=5)
-- 2026-12-17 · WSJ: [Drahi’s Optimum Communications Files for Bankruptcy to Cut Debt by $18 Billion](https://news.google.com/rss/articles/CBMinwFBVV95cUxONWZ4MVc2QTEwbEExaUJSOEV3UGMwQ0c3dm1VWEdnOXMwZzZMMFdsTXIyRU1sOXdlWGNWWVJ5MmI3RG9wTVZvSjhwemVJRjhRVFJyaXB5d1hxckFYRXJBSmdHWjU4YWI0Z3dfVjZZWDBtWUNyYnJ5SEdnOFNrRnFCaUhZRFZnSS1LWWliVjIyTTJ2RDhKMzVNUk91WHNVdkU?oc=5)
-- 2026-12-17 · TipRanks: [Optimum Communications commences prepackaged chapter 11 cases, enters RSA](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVUM2T2diQXFyeklhT0RrZDM4X295X1FGNlp5b2paekFoMXEweExvYVNFSHdNOHd0S0VuN25EVmdYbmsyZEZwN1ktaF9XZ294NzEzMWR0WmMtV1lGRHpiNjFWYTJnUWZ1WDRMaUJ6Zk1FMHZpaXdBSnBGVGUzRXNYdm54OWlWcUU5WWVHbm1VY1MydWUtWVZUSHlMempUazdaaHJIV2RoMkhRTGlCZmVKdWV0Y3NOS2FKNnRScE5OMA?oc=5)
+- 2026-12-17 · WSJ: [Optimum Communications Files for Chapter 11 Bankruptcy](https://news.google.com/rss/articles/CBMilgFBVV95cUxQcTdQb1ctWER4QzFrcUsxUkVYVVhGbk92bHdWSzJHOFNMeEJfcjNHSEU5RzdGcDVzemdZNWQ1aklPb09nUUszTDZfUzVLcDdFNmItdDlBXzY5REtWblVnUWNzZDdVeG05U1JacFdDMXl2QUp0V3k3MldIMndQd0FSV1lJOUxESEFzZ3lTS1VTWFlVSC1QQ3c?oc=5)
 
 ## What to watch next (typical timing, not a schedule)
 

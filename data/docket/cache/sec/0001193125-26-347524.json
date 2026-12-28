@@ -1,0 +1,96 @@
+{
+ "date": "2026-08-13",
+ "items": [
+  "8.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1001233/000119312526347524/d125617d8k.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001233/000119312526347524/d125617dex991.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "Bankruptcy Court RICHMOND, California, August 13, 2026 \u2013 Sangamo Therapeutics, Inc.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "(OTCID Basic Market: SGMOQ), a genomic medicine company, today announced that it has successfully concluded a court-supervised auction process under Section 363 of the U.S.",
+     "tags": [
+      "sale"
+     ]
+    },
+    {
+     "s": "Bankruptcy Code to maximize the value of Sangamo\u2019s assets for the benefit of all stakeholders.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "\u201cReaching the conclusion of this first competitive auction represents an important milestone in Sangamo\u2019s reorganization,\u201d said Sandy Macrae, Chief Executive Officer of Sangamo Therapeutics.",
+     "tags": [
+      "sale"
+     ]
+    },
+    {
+     "s": "We remain focused on monetizing our remaining assets and seeking Court approvals to finalize all sales.\u201d The successful bids were selected based on the criteria established through the Court-approved bidding procedures and represent the highest or otherwise best offers received through the auction process.",
+     "tags": [
+      "sale"
+     ]
+    },
+    {
+     "s": "Bankruptcy Court for the District of Delaware (Case No. 26-10989).",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Sangamo will present the winning bids for Court confirmation at Sale Hearings expected to occur in the third quarter of 2026.",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Any proceeds ultimately received from the proposed transactions will be administered and distributed in accordance with the Chapter 11 process and applicable orders of the Court.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The Company is currently operating under court supervision in Chapter 11.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Sangamo\u2019s plans to continue to solicit and review offers for its other remaining assets, including ST-503, giroctocogene fitelparvovec, and its cell therapy and T-Reg assets; the anticipated administration and distribution of any proceeds from the proposed transactions in accordance with the Chapter 11 process and applicable orders of the Court; and other statements regarding Sangamo\u2019s strategy and future operations, performance and prospects in connection with its Chapter 11 proceedings.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Sangamo\u2019s ability to maintain contracts that are critical to its limited ongoing operations and to meet its financial obligations during the pendency of the bankruptcy proceedings; the outcome and timing of Sangamo\u2019s efforts to solicit and complete sales of its other remaining assets; the amount and timing of any distributions, if any, to stakeholders in connection with the Chapter 11 process; and other risks and uncertainties described in Sangamo\u2019s filings with the U.S.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Securities and Exchange Commission, including its most recent Annual Report on Form 10-K and subsequent Quarterly Reports on Form 10-Q, as well as the risks and uncertainties associated with the Chapter 11 proceedings generally.",
+     "tags": [
+      "distress"
+     ]
+    }
+   ]
+  }
+ ]
+}

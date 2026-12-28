@@ -1,0 +1,325 @@
+{
+ "slug": "sangamo-therapeutics",
+ "name": "Sangamo Therapeutics",
+ "date": "2026-12-28",
+ "docket": {
+  "id": 73517510,
+  "name": "Sangamo Therapeutics, Inc.",
+  "number": "26-10989",
+  "court": "deb",
+  "filed": "2026-06-23",
+  "url": "https://www.courtlistener.com/docket/73517510/sangamo-therapeutics-inc/",
+  "n_docs": 3
+ },
+ "one_look": [
+  "**Company side:** the debtors.",
+  "**Pushing back:** Unknown filer (against the other relief); Official Committee of Equity Holders (against the other relief); Official Committee of Unsecured Creditors of Sangamo Therapeutics, Inc (against the other relief); Sangamo Therapeutics, Inc (against the other relief, sale process).",
+  "**Flashpoints:** other relief (5 filings), sale process (1 filing).",
+  "**Docket:** [Sangamo Therapeutics, Inc. (26-10989, deb)](https://www.courtlistener.com/docket/73517510/sangamo-therapeutics-inc/), free on CourtListener."
+ ],
+ "questions": [
+  "Why would Unknown filer object to the other relief at Sangamo Therapeutics? What are they really trying to get?",
+  "What does the creditors' committee want here, and what claims could it threaten to bring (lien challenges, fraudulent transfer, releases)?",
+  "If you represented Sangamo Therapeutics, Inc, what would you ask the company for, and what is your fallback?"
+ ],
+ "health": {
+  "court": 60,
+  "rss": 0,
+  "sec": 21,
+  "letters": 0,
+  "news": 0
+ },
+ "why": {
+  "sale": "Sale fights are about price and process: a stalking-horse or credit bid can cap the price and hand the company to one lender group before a real auction happens."
+ },
+ "parties": [
+  {
+   "name": "Sangamo Therapeutics, Inc",
+   "side": "pushing back",
+   "mentions": 3,
+   "fight": 2,
+   "support": 0,
+   "sources": [
+    "docket"
+   ]
+  },
+  {
+   "name": "Official Committee of Equity Holders",
+   "side": "pushing back",
+   "mentions": 1,
+   "fight": 1,
+   "support": 0,
+   "sources": [
+    "docket"
+   ]
+  },
+  {
+   "name": "Official Committee of Unsecured Creditors of Sangamo Therapeutics, Inc",
+   "side": "pushing back",
+   "mentions": 1,
+   "fight": 1,
+   "support": 0,
+   "sources": [
+    "docket"
+   ]
+  },
+  {
+   "name": "U.S. Trustee",
+   "side": "watching",
+   "mentions": 21,
+   "fight": 0,
+   "support": 0,
+   "sources": [
+    "sec"
+   ]
+  },
+  {
+   "name": "Equity committee",
+   "side": "watching",
+   "mentions": 4,
+   "fight": 0,
+   "support": 0,
+   "sources": [
+    "docket"
+   ]
+  },
+  {
+   "name": "Unsecured creditors' committee (UCC)",
+   "side": "watching",
+   "mentions": 3,
+   "fight": 0,
+   "support": 0,
+   "sources": [
+    "docket"
+   ]
+  },
+  {
+   "name": "SEC",
+   "side": "watching",
+   "mentions": 1,
+   "fight": 0,
+   "support": 0,
+   "sources": [
+    "sec"
+   ]
+  }
+ ],
+ "fights": [
+  {
+   "date": "2026-12-22",
+   "who": "Unknown filer",
+   "kind": "Objection",
+   "against": "other relief",
+   "target": "other",
+   "text": "Certificate of No Objection",
+   "url": "https://www.courtlistener.com/docket/73517510/694/sangamo-therapeutics-inc/",
+   "soft": false
+  },
+  {
+   "date": "2026-12-17",
+   "who": "Official Committee of Equity Holders",
+   "kind": "Objection",
+   "against": "other relief",
+   "target": "other",
+   "text": "Certificate of No Objection - No Order Required Regarding Third Monthly Application of Orrick, Herrington & Sutcliffe LLP, Counsel to the Official Committee of Equity Holders, for Allowance of Compensation and Reimbursement of Expenses for the period October\u2026",
+   "url": "https://www.courtlistener.com/docket/73517510/684/sangamo-therapeutics-inc/",
+   "soft": false
+  },
+  {
+   "date": "2026-12-16",
+   "who": "Sangamo Therapeutics, Inc",
+   "kind": "Joinder / reservation of rights",
+   "against": "other relief",
+   "target": "other",
+   "text": "Reservation of Rights // Notice and Reservation of Rights with Respect to Armistice Capital, LLC's Violation of NOL Orders and Automatic Stay (related document(s)61, 135) Filed by Sangamo Therapeutics, Inc.. (Franchi, Nicholas) (Entered: 12/16/2026)",
+   "url": "https://www.courtlistener.com/docket/73517510/674/sangamo-therapeutics-inc/",
+   "soft": true
+  },
+  {
+   "date": "2026-12-14",
+   "who": "Official Committee of Unsecured Creditors of Sangamo Therapeutics, Inc",
+   "kind": "Objection",
+   "against": "other relief",
+   "target": "other",
+   "text": "Certificate of No Objection - No Order Required Regarding Fourth Monthly Fee Application of McDermott Will & Schulte LLP, Counsel to the Official Committee of Unsecured Creditors, for Allowance of Compensation and Reimbursement of Expenses for the Period from\u2026",
+   "url": "https://www.courtlistener.com/docket/73517510/670/sangamo-therapeutics-inc/",
+   "soft": false
+  },
+  {
+   "date": "2026-06-24",
+   "who": "Unknown filer",
+   "kind": "Objection",
+   "against": "other relief",
+   "target": "other",
+   "text": "Interim Order (I) Establishing Notice and Objection Procedures for Transfers of Equity Securities, and (II) Establishing a Record Date for Notice and Sell-Down Procedures for Trading in Claims Against the Debtor's Estate (Related Doc # 8). Signed on 6/24/2026\u2026",
+   "url": "https://www.courtlistener.com/docket/73517510/61/sangamo-therapeutics-inc/",
+   "soft": false
+  },
+  {
+   "date": "2026-06-23",
+   "who": "Sangamo Therapeutics, Inc",
+   "kind": "Objection",
+   "against": "sale process",
+   "target": "sale",
+   "text": "Motion to Shorten (Motion of the Debtor for Entry of an Order Shortening Notice and Objection Periods for the Debtor's Bidding Procedures Motion) (related document(s)13) Filed by Sangamo Therapeutics, Inc.. (Attachments: # 1 Exhibit A) (Schlauch, Brendan) (En\u2026",
+   "url": "https://www.courtlistener.com/docket/73517510/34/sangamo-therapeutics-inc/",
+   "soft": false
+  },
+  {
+   "date": "2026-06-23",
+   "who": "Sangamo Therapeutics, Inc",
+   "kind": "Objection",
+   "against": "other relief",
+   "target": "other",
+   "text": "Motion to Authorize // Motion of the Debtor for Entry of Interim and Final Orders (I) Establishing Notice and Objection Procedures for Transfers of Equity Securities, (II) Establishing a Record Date for Notice and Sell-Down Procedures for Trading in Claims Ag\u2026",
+   "url": "https://www.courtlistener.com/docket/73517510/8/sangamo-therapeutics-inc/",
+   "soft": false
+  }
+ ],
+ "milestones": [
+  {
+   "date": "2026-06-23",
+   "kind": "First-day declaration",
+   "text": "Affidavit/Declaration in Support of First Day Motion // Declaration of Scott B. Willoughby in Support of the Chapter 11 Petition and First Day Motions Filed By Sangamo Therapeutics, Inc. (Steele, Amanda) (Entered: 06/23\u2026",
+   "url": "https://www.courtlistener.com/docket/73517510/2/sangamo-therapeutics-inc/",
+   "free_pdf": false
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "DIP financing",
+   "text": "Notice of Hearing // Notice of (A) Entry of Interim Order (A) Authorizing the Debtor to Obtain Postpetition Financing, (B) Granting Liens and Providing Claims with Superpriority Administrative Expense Status, (C) Modify\u2026",
+   "url": "https://www.courtlistener.com/docket/73517510/66/sangamo-therapeutics-inc/",
+   "free_pdf": false
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "Committee formed",
+   "text": "Exhibit(s) -- Notice of Annual Rate Increase of Morris James LLP (related document(s)464) Filed by Official Committee of Equity Holders. (Attachments: # 1 Certificate of Service) (Monzo, Eric) (Entered: 12/16/2026)",
+   "url": "https://www.courtlistener.com/docket/73517510/675/sangamo-therapeutics-inc/",
+   "free_pdf": false
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "Committee formed",
+   "text": "Supplemental Declaration of Darren Azman in Support of the Application of the Official Committee of Unsecured Creditors of Sangamo Therapeutics, Inc., to Retain and Employ McDermott Will & Schulte LLP as Counsel, Effect\u2026",
+   "url": "https://www.courtlistener.com/docket/73517510/679/sangamo-therapeutics-inc/",
+   "free_pdf": false
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "Committee formed",
+   "text": "Supplemental Declaration of Robert Winning in Support of the Application of the Official Committee of Unsecured Creditors of Sangamo Therapeutics, Inc. for Entry of an Order Authorizing and Approving the Employment and\u2026",
+   "url": "https://www.courtlistener.com/docket/73517510/687/sangamo-therapeutics-inc/",
+   "free_pdf": false
+  }
+ ],
+ "dip": {
+  "Court approval": {
+   "value": "",
+   "quote": "On August 20, 2026, the Court entered an order [Docket No. 360] (the \u201c Replacement Final DIP Order ,\u201d and together with the Initial Interim DIP Order and the Replacement Interim DIP Order, the \u201c DIP Orders \u201d) granting the relief requested in the Replacement DIP Motion on a final basis.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001233/000119312526434171/d179328dex992.htm",
+   "source": "SEC EX-99.2"
+  }
+ },
+ "support": [],
+ "votes": [],
+ "vote_lines": [],
+ "quotes": [
+  {
+   "quote": "This information may be disclosed to a bankruptcy trustee or examiner when the information is needed to perform the trustee\u2019s or examiner\u2019s duties or to the appropriate federal, state, local, regulatory, tribal, or foreign law enforcement agency when the information indicates a violation or potential violation of law.",
+   "date": "2026-11-30",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001233/000119312526482010/d63887dex991.htm",
+   "tags": [
+    "fight",
+    "distress"
+   ]
+  },
+  {
+   "quote": "Accordingly, the Debtor hereby reserves all rights to dispute the nature, validity, status, enforceability, or executory nature of any claim amount, agreement, representation, or other statement set forth in the MOR.",
+   "date": "2026-11-30",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001233/000119312526482010/d63887dex991.htm",
+   "tags": [
+    "fight"
+   ]
+  },
+  {
+   "quote": "The United States Trustee will also use this information to evaluate a chapter 11 debtor\u2019s progress through the bankruptcy system, including the likelihood of a plan of reorganization being confirmed and whether the case is being prosecuted in good faith.",
+   "date": "2026-11-30",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001233/000119312526482010/d63887dex991.htm",
+   "tags": [
+    "distress",
+    "plan"
+   ]
+  },
+  {
+   "quote": "During the Reporting Period, the Debtor repaid approximate $7.2 million of DIP Obligations /s/ Nikunj Jain October 23, 2026 Signature of Authorized Individual Date Nikunj Jain Interim Chief Financial Officer Printed Name of Authorized Individual Title of Authorized Individual UNITED STATES BANKRUPTCY COURT DISTRICT OF DELAWARE Sangamo Therapeutics, Inc.",
+   "date": "2026-10-27",
+   "source": "SEC EX-99.3",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001233/000119312526434171/d179328dex993.htm",
+   "tags": [
+    "dip",
+    "distress"
+   ]
+  },
+  {
+   "quote": "Each signatory to the MOR has necessarily relied upon the efforts, statements, advice, and representations of personnel of the Debtor and the Debtor\u2019s advisors and professionals.",
+   "date": "2026-10-27",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001233/000119312526434171/d179328dex991.htm",
+   "tags": [
+    "support"
+   ]
+  },
+  {
+   "quote": "Each signatory has not (and could not have) personally verified the accuracy of each such statement, representation, and answer contained in the MOR.",
+   "date": "2026-10-27",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001233/000119312526434171/d179328dex991.htm",
+   "tags": [
+    "support"
+   ]
+  },
+  {
+   "quote": "Approved Current Month Approved Cumulative Paid Current Month Paid Cumulative Debtor\u2019s professional fees & expenses (bankruptcy) Aggregate Total Itemized Breakdown by Firm Firm Name Role i ii iii iv v vi vii viii ix x xi xii xiii xiv xv xvi xvii xviii xix xx xxi xxii xxiii xxiv xxv xxvi xxvii xxviii xxix xxx xxxi xxxii xxxiii xxxiv xxxv xxxvi UST Form 11-MOR (12/01/2021) 3 Debtor\u2019s Name SANGAMO THERAPEUTICS, INC.",
+   "date": "2026-10-27",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001233/000119312526434171/d179328dex991.htm",
+   "tags": [
+    "distress"
+   ]
+  },
+  {
+   "quote": "For a discussion of the types of routine disclosures that may be made, you may consult the Executive Office for United States Trustee\u2019s systems of records notice, UST-001, \u201cBankruptcy Case Files and Associated Records.\u201d See 71 Fed.",
+   "date": "2026-10-27",
+   "source": "SEC EX-99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001233/000119312526434171/d179328dex992.htm",
+   "tags": [
+    "distress"
+   ]
+  },
+  {
+   "quote": "Debtor's professional fees & expenses (bankruptcy) Aggregate Total Itemized Breakdown by Firm Firm Name Role i ii iii iv v vi vii viii ix x xi xii xiii xiv xv xvi xvii xviii xix xx xxi xxii xxiii xxiv xxv xxvi xxvii xxviii xxix xxx xxxi xxxii xxxiii xxxiv xxxv xxxvi UST Form 11-MOR (12/01/2021) 4 Debtor's Name SANGAMO THERAPEUTICS, INC.",
+   "date": "2026-09-08",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001233/000110465926105905/tm2624942d1_ex99-1.htm",
+   "tags": [
+    "distress"
+   ]
+  },
+  {
+   "quote": "Debtor's professional fees & expenses (nonbankruptcy) Aggregate Total Itemized Breakdown by Firm Firm Name Role i ii iii iv v vi vii viii ix x xi xii xiii xiv UST Form 11-MOR (12/01/2021) 6 Debtor's Name SANGAMO THERAPEUTICS, INC.",
+   "date": "2026-09-08",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001233/000110465926105905/tm2624942d1_ex99-1.htm",
+   "tags": [
+    "distress"
+   ]
+  }
+ ],
+ "cause": [],
+ "fight_lines": [],
+ "cleansing": []
+}

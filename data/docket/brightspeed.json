@@ -1,7 +1,7 @@
 {
  "slug": "brightspeed",
  "name": "Brightspeed",
- "date": "2026-12-25",
+ "date": "2026-12-28",
  "docket": null,
  "one_look": [
   "**Company side:** the debtors.",
@@ -16,7 +16,7 @@
   "rss": 0,
   "sec": 0,
   "letters": 0,
-  "news": 29
+  "news": 23
  },
  "why": {
   "rsa": "RSA fights are about who was left out: groups that did not sign often get worse terms and object to fees, backstop premiums or special treatment for the signers."
@@ -65,10 +65,10 @@
    ]
   },
   {
-   "quote": "Apollo $4bn Brightspeed bet at stake in bankruptcy",
-   "date": "2026-12-17",
-   "source": "Private Equity News",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb2I3dFJCck1GeUstU3lRWUVBRnpOWDFDeWZxOEJkaFpWTDlRN0hNeHBObGpEYnZCUXV2bnRTaGpXT1ZyVnhPRGhlVUx3VVo0V0E3UjgxcUs3MzJkUXZFVzF5WDludXNmLWRGZmVjdXppeUlWZXUzWTc4eTB0N1BqcFZUckYzMG1MMUMtZ0F5OFc5cFRu0gGaAUFVX3lxTE9JV2g4bTV1NjJVQnVVcnd3elQwTnNxc25vQ0FucDlxVHI3SWhPRXRyaFpuWmVkbUZrSlB3X1NHMlk5TDNBSWlZdGc5Y0FEeXBpODVOUV9ocnVUekJBZmhqejIwVERsY09qMlRnVEdja2VQbWR3ZVBvajNIM1NhdlpzUW83d3d4UkxiT0FiZDFHQnp4eXd1M0NyWlE?oc=5",
+   "quote": "Apollo $4 Billion Brightspeed Bet at Stake in Bankruptcy",
+   "date": "2026-12-16",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU053M09YbFdKZGdlVmZJcW5Jb1lFTG9Fd3hNWGEwQ2xMZVhlVzlpVENzTS02Rmh6TzlndnZCWEZvU2tTUkhvRDBVM3J6eFpXWkJ4b2RlaS1iWU51R3hfRGdhRTdOLXZVLWRidkNyMWp2VkZpa2ZCVE82Zkw4a19ZeUxPdkNKR2JsLURjWUtnVmF3d3hkYXk4ejVSM3gzcmFPc0pxLTNtT3FxaTdmVkhfb0xXb0pCQQ?oc=5",
    "tags": [
     "distress"
    ]
@@ -83,15 +83,6 @@
    ]
   },
   {
-   "quote": "Telecom company Brightspeed approved to draw $600 million in initial bankruptcy funding",
-   "date": "2026-12-15",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdzVEbTJPMjZacjQ3UGY5Z1RrRDI3bV9hNFhmTElnVVNVSW1sYUNuMlg1QkRTc2FrVnRVMzdKSGREVy1XdEl5WGo3Y2JBNVRybU1yLTM5WGZLQWJMbk5MTnR0cXE1MC1Xb0JuZExTMlRPMmgxWG9DOUpGaEhzM2pnU0ZST19IclBOdEVKeGNnaDRVekhQakdLcWtuSGtBM0tUOVRqS1JGZDlRcnZuYUJEVjE1UVBDdHFYMGxYNk90c2FoR190cGhRdWVnSXNNZw?oc=5",
-   "tags": [
-    "distress"
-   ]
-  },
-  {
    "quote": "Brightspeed files for Chapter 11, secures $2.5B financing commitment",
    "date": "2026-12-15",
    "source": "Telecompetitor",
@@ -101,19 +92,19 @@
    ]
   },
   {
-   "quote": "Brightspeed files for Chapter 11 bankruptcy, secures $2.5bn restructuring loan",
+   "quote": "Telecom company Brightspeed approved to draw $600 million in initial bankruptcy funding",
    "date": "2026-12-15",
-   "source": "Data Center Dynamics",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLVhhQ1JEbUtFNVNZLWxDTVJwcmR3eV9qNFBIaDlHb3lpU1NPNUhVLVRpOWlRZC1Va0lvZTRZNUxXbnc2LXFvb3luWUo0NWVGTVA4ZExFODYwUndYT1hFQW1hMmQ5T19NcHI5ZlZ1NGJ0a2J6VUpPYTZLUGFyN0NtNDZyMmF3WGNFY2hWZVhYN0xsWGJDZDh1QUdrcWwyUlJpYVFXajBOV28?oc=5",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdzVEbTJPMjZacjQ3UGY5Z1RrRDI3bV9hNFhmTElnVVNVSW1sYUNuMlg1QkRTc2FrVnRVMzdKSGREVy1XdEl5WGo3Y2JBNVRybU1yLTM5WGZLQWJMbk5MTnR0cXE1MC1Xb0JuZExTMlRPMmgxWG9DOUpGaEhzM2pnU0ZST19IclBOdEVKeGNnaDRVekhQakdLcWtuSGtBM0tUOVRqS1JGZDlRcnZuYUJEVjE1UVBDdHFYMGxYNk90c2FoR190cGhRdWVnSXNNZw?oc=5",
    "tags": [
     "distress"
    ]
   },
   {
-   "quote": "Apollo $4 Billion Brightspeed Bet at Stake in Bankruptcy",
+   "quote": "Brightspeed Files for Chapter 11, Secures $2.5 Billion in Financing Commitments",
    "date": "2026-12-15",
-   "source": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU053M09YbFdKZGdlVmZJcW5Jb1lFTG9Fd3hNWGEwQ2xMZVhlVzlpVENzTS02Rmh6TzlndnZCWEZvU2tTUkhvRDBVM3J6eFpXWkJ4b2RlaS1iWU51R3hfRGdhRTdOLXZVLWRidkNyMWp2VkZpa2ZCVE82Zkw4a19ZeUxPdkNKR2JsLURjWUtnVmF3d3hkYXk4ejVSM3gzcmFPc0pxLTNtT3FxaTdmVkhfb0xXb0pCQQ?oc=5",
+   "source": "citybiz",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU0hBdjFNWThfSE1uZm1RM3VOeW9zU0V0ZXVMdDFYQ1lSYXFqTWMxOENXRDhlNG5NOHRxUDNBUVI1OFRFdzdkc0Vra3F6dFlXMHQxSFhSNlJ4NWZWN3BzNnZ2dXcxTFVkX0NoOWt5WXZObnF3ME9sdGp6dE9wd1NWNzYxWHdaSVpiTGRnZXNPRGV5dXJfWEYyakppa2hZSi1BdGxiZ2VvdjI1dlpLN0FYZGpqRjFTTzA?oc=5",
    "tags": [
     "distress"
    ]
@@ -123,6 +114,15 @@
    "date": "2026-12-11",
    "source": "WSJ",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVDJZdUloY2ZZQUNPelNZR0daODlaVWNqdlhxbnZkOGRpbW1qZ0NPVlkzLV9fTDFUOWJoYTZaOVZNeVVYLTZUNENObUw5RWdrbzZSUE9mSnZFZG1td2ktR3UtS1lXVW9VSUQybXpHUEc4bnlSOXYxTXRkT0pYaHluTUVzUmhQNHE3RHlhRE1SazJtVUhHY3ZKMk9ZMDg5Z1I1MnBwZ0xPXzJoZUF3Vzh3YUZENA?oc=5",
+   "tags": [
+    "distress"
+   ]
+  },
+  {
+   "quote": "Exclusive | Brightspeed Nears $2.5 Billion Loan to Fund Imminent Chapter 11",
+   "date": "2026-12-10",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZGc2ekFhXzRMdlB0T0Q0VnhnamJZempCNXZwR0Q3cDVXU29GaHRZQjRhdW1IeU5EbHlNUnUzWFNwOE5zT3VWWkNvWTBzSXJYeGQ3V2Jlcm9IT3dNemNNd1FMRy1kdjBtX1hQOEd6QTRZQU1oZ2Z0RnMtMThabFQxc3NQNVloWDVLZHdjYjBFRGVwRkRYX2U3Yk9hMzBwWnRuRlFMN3NOZkdSUQ?oc=5",
    "tags": [
     "distress"
    ]

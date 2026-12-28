@@ -1,0 +1,214 @@
+{
+ "date": "2026-11-30",
+ "items": [
+  "7.01",
+  "9.01"
+ ],
+ "docs": [
+  {
+   "type": "8-K",
+   "desc": "8-K",
+   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1001233/000119312526482010/d63887d8k.htm",
+   "cleansing": false,
+   "sentences": []
+  },
+  {
+   "type": "EX-99.1",
+   "desc": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001233/000119312526482010/d63887dex991.htm",
+   "cleansing": false,
+   "sentences": [
+    {
+     "s": "Approved Current Month Approved Cumulative Paid Current Month Paid Cumulative Debtor\u2019s professional fees & expenses (nonbankruptcy) Aggregate Total $97,756 $172,983 $97,756 $172,983 Itemized Breakdown by Firm Firm Name Role i Rothwell, Figg, Ernst & Manbec Special Counsel $0 $11,988 $0 $11,988 ii Daijogo & Pedersen, LLP Special Counsel $0 $818 $0 $818 iii Kilpatrick Townsend & Stockto Special Counsel $0 $2,600 $0 $2,600 iv Snell & Wilmer L.L.P.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Has a plan of reorganization been filed with the court?",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Has a disclosure statement been filed with the court?",
+     "tags": [
+      "plan"
+     ]
+    },
+    {
+     "s": "Case No. 26-10989 Part 8: Individual Chapter 11 Debtors (Only) a.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "The United States Trustee will also use this information to evaluate a chapter 11 debtor\u2019s progress through the bankruptcy system, including the likelihood of a plan of reorganization being confirmed and whether the case is being prosecuted in good faith.",
+     "tags": [
+      "distress",
+      "plan"
+     ]
+    },
+    {
+     "s": "This information may be disclosed to a bankruptcy trustee or examiner when the information is needed to perform the trustee\u2019s or examiner\u2019s duties or to the appropriate federal, state, local, regulatory, tribal, or foreign law enforcement agency when the information indicates a violation or potential violation of law.",
+     "tags": [
+      "fight",
+      "distress"
+     ]
+    },
+    {
+     "s": "For a discussion of the types of routine disclosures that may be made, you may consult the Executive Office for United States Trustee\u2019s systems of records notice, UST-001, \u201cBankruptcy Case Files and Associated Records.\u201d See 71 Fed.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "(the \u201c Debtor \u201d) commenced the above-captioned chapter 11 case by filing a voluntary petition for relief under chapter 11 of title 11 of the United States Code (the \u201c Bankruptcy Code \u201d) with the United States Bankruptcy Court for the District of Delaware (the \u201c Court \u201d).",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Accordingly, the Debtor hereby reserves all rights to dispute the nature, validity, status, enforceability, or executory nature of any claim amount, agreement, representation, or other statement set forth in the MOR.",
+     "tags": [
+      "fight"
+     ]
+    },
+    {
+     "s": "Each signatory to the MOR has necessarily relied upon the efforts, statements, advice, and representations of personnel of the Debtor and the Debtor\u2019s advisors and professionals.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Each signatory has not (and could not have) personally verified the accuracy of each such statement, representation, and answer contained in the MOR.",
+     "tags": [
+      "support"
+     ]
+    },
+    {
+     "s": "Debtor in Possession Financing On June 25, 2026, the Court entered the Interim Order (A) Authorizing the Debtor to Obtain Postpetition Financing, (B) Granting Liens and Providing Claims with Superpriority Administrative Expense Status, (C) Modifying Automatic Stay, (D) Scheduling Final Hearing, and (E) Granting Related Relief [Docket No. 63] (the \u201c Initial Interim DIP Order \u201d) authorizing the Debtor to enter into a senior secured superpriority debtor-in-possession term loan facility (the \u201c Initial DIP Facility \u201d).",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "Following the entry of the Initial Interim DIP Order, the Debtor drew $10,500,000 under the Initial DIP Facility.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "Please refer to the motion [Docket No. 10] seeking entry of the Initial Interim DIP Order for additional information regarding the Initial DIP Facility.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "On July 23, 2026, the Court entered an interim order [Docket No. 176] (the \u201c Replacement Interim DIP Order \u201d) granting the relief requested in the Replacement DIP Motion on an interim basis, and on August 20, 2026, the Court entered a final order [Docket No. 360] (the \u201c Replacement Final DIP Order ,\u201d and together with the Initial Interim DIP Order and the Replacement Interim DIP Order, the \u201c DIP Orders \u201d) granting the relief requested in the Replacement DIP Motion on a final basis.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "Prior to the Reporting Period, the Debtor incurred $25 million in DIP Obligations (as defined in the Final Replacement DIP Order) under the Replacement DIP Facility, $11,432,958 of which was paid by the Debtor or on the Debtor\u2019s behalf to satisfy all outstanding obligations arising under the Initial DIP Facility, including all fees.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "Also, prior to the Reporting Period, FSI credit bid $250,000 of DIP Obligations in connection with the FSI Equipment Sale (as defined below).",
+     "tags": [
+      "dip",
+      "sale"
+     ]
+    },
+    {
+     "s": "Please refer to the Replacement DIP Motion for additional information regarding the Replacement DIP Facility.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "During the Reporting Period, the Debtor repaid approximately $17.55 million of DIP Obligations, thereby satisfying all remaining DIP Obligations.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "In connection therewith, the Debtor and/or the buyers paid certain cure costs to cure prepetition defaults under the relevant contracts.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Specific MOR Disclosures Part 1: Cash Receipts and Disbursements Pursuant to the DIP Orders, fees and expenses of estate professionals were placed into the Professional Fees Account (as defined in the DIP Orders) maintained by the Debtor.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "Note to Part 3: Assets Sold or Transferred Prior to the Reporting Period, the Court entered: (i) an order [Docket No. 356] approving the sale (the \u201c Surplus Equipment Sale \u201d) of certain equipment and office furniture to Surplus Solutions, LLC for $2,300,000 plus certain other consideration, and (ii) an order [Docket No. 358] approving the sale (the \u201c FSI Equipment Sale \u201d) of certain lab equipment to FSI for an offset of $250,000 against the DIP Obligations (as defined in the Replacement Final DIP Order) plus certain other consideration.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "Notes to Part 5: Professional Fees and Expenses All payments to professionals were authorized by (i) the Order Establishing Procedures for Interim Compensation and Reimbursement of Professionals [Docket No. 205] (the \u201c Interim Compensation Order \u201d) (ii) the Order (I) Authorizing the Employment and Compensation of Professionals Utilized in the Ordinary Course of Business and (II) Granting Related Relief [Docket No. 202] (the \u201c OCP Order \u201d), or (iii) the Court\u2019s orders approving the retention of various professionals in this chapter 11 case.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Prior to the Reporting Period, the Debtor incurred $25 million under the Final Order (A) Authorizing the Debtor to Obtain Replacement Postpetition Financing, (B) Granting Liens and Providing Claims with Superpriority Administrative Expense Status, (C) Modifying Automatic Stay, (D) Scheduling Final Hearing, and (E) Granting Related Relief [Docket No. 360] (the \u201c Replacement Final DIP Order \u201d).",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "The Debtor did not make any draws under the Replacement Final DIP Order and did not otherwise incur any postpetition debt during the reporting period.",
+     "tags": [
+      "dip"
+     ]
+    },
+    {
+     "s": "During the Reporting Period, the Debtor repaid approximately $17.55 million of DIP Obligations thereby satisfying all remaining DIP Obligations. /s/ Nikunj Jain November 25, 2026 Signature of Authorized Individual Date Nikunj Jain Interim Chief Financial Officer Printed Name of Authorized Individual Title of Authorized Individual UNITED STATES BANKRUPTCY COURT DISTRICT OF DELAWARE Sangamo Therapeutics, Inc.",
+     "tags": [
+      "dip",
+      "distress"
+     ]
+    },
+    {
+     "s": "All payments to insiders were on account of ordinary course salaries and authorized travel and expense reimbursements. /s/ Nikunj Jain November 25, 2026 Signature of Authorized Individual Date Nikunj Jain Interim Chief Financial Officer Printed Name of Authorized Individual Title of Authorized Individual UNITED STATES BANKRUPTCY COURT DISTRICT OF DELAWARE Sangamo Therapeutics, Inc.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "I attest that each of the Debtor\u2019s bank accounts has been reconciled in accordance with its standard practices. /s/ Nikunj Jain November 25, 2026 Signature of Authorized Individual Date Nikunj Jain Interim Chief Financial Officer Printed Name of Authorized Individual Title of Authorized Individual UNITED STATES BANKRUPTCY COURT DISTRICT OF DELAWARE Sangamo Therapeutics, Inc.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Bankruptcy Court District of Delaware Notice of Electronic Filing The following transaction was received from Nicholas Franchi entered on 11/25/2026 at 1:28 PM EST and filed on 11/25/2026 Case Name: Sangamo Therapeutics, Inc.",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Case Number: 26-10989-CTG Document Number: 638 Docket Text: Chapter 11 Monthly Operating Report for the Month Ending: 10/31/2026 Filed by Sangamo Therapeutics, Inc..",
+     "tags": [
+      "distress"
+     ]
+    },
+    {
+     "s": "Argentina, Jr. on behalf of Creditor VWR International, LLC joseph.argentina@faegredrinker.com, cathy.greer@faegredrinker.com Darren Azman on behalf of Creditor Committee Official Committee of Unsecured Creditors of Sangamo Therapeutics, Inc. dazman@mcdermottlaw. com Joshua Brooks on behalf of Interested Party PTC Therapeutics, Inc. brooks@lrclaw.com, ramirez@lrclaw. com;huynh@lrclaw.com;hitchens@lrclaw.com;ford@lrclaw.com;kittinger@lrclaw.com Kate R.",
+     "tags": [
+      "group"
+     ]
+    }
+   ]
+  }
+ ]
+}

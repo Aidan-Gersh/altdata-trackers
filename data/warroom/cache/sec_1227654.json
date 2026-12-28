@@ -1,0 +1,204 @@
+{
+ "events": [
+  {
+   "date": "2026-12-28",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1227654/000122765426000110/cmp-20261223.htm"
+  },
+  {
+   "date": "2026-10-28",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1227654/000122765426000084/cmp-20261022.htm"
+  },
+  {
+   "date": "2026-10-15",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1227654/000122765426000075/cmp-20261009.htm"
+  },
+  {
+   "date": "2026-08-05",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1227654/000122765426000051/cmp-20260803.htm"
+  },
+  {
+   "date": "2025-12-19",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1227654/000110465925122646/tm2533931d1_8k.htm"
+  },
+  {
+   "date": "2025-06-27",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1227654/000122765425000121/cmp-20250626.htm"
+  },
+  {
+   "date": "2025-03-25",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1227654/000110465925027807/tm2510340d1_8k.htm"
+  },
+  {
+   "date": "2025-01-28",
+   "what": "Executive or director change (8-K item 5.02)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1227654/000110465925006529/tm254526d1_8k.htm"
+  }
+ ],
+ "profile": {
+  "name": "COMPASS MINERALS INTERNATIONAL INC",
+  "sic": "Mining & Quarrying of  Nonmetallic Minerals (No Fuels)",
+  "tickers": [
+   "CMP"
+  ],
+  "exchanges": [
+   "NYSE"
+  ],
+  "state": "DE",
+  "fiscal_year_end": "0930"
+ },
+ "periodic": {
+  "form": "10-K",
+  "filed": "2026-11-25",
+  "accession": "0001227654-26-000098",
+  "doc": "cmp-20260930.htm",
+  "url": "https://www.sec.gov/Archives/edgar/data/1227654/000122765426000098/cmp-20260930.htm",
+  "period": "2026-09-30"
+ },
+ "totals": {
+  "revenue": 0,
+  "revenue_end": "2014-03-31",
+  "op_income": 115900000,
+  "op_income_end": "2026-09-30",
+  "da": 107200000,
+  "da_end": "2026-09-30",
+  "interest": 58600000,
+  "interest_end": "2024-03-31",
+  "cfo": 108100000,
+  "cfo_end": "2026-09-30",
+  "capex": 91500000,
+  "capex_end": "2026-09-30",
+  "net_income": 17500000,
+  "net_income_end": "2026-09-30",
+  "impair_all": 500000,
+  "impair_all_end": "2026-09-30",
+  "impair_gw": 0,
+  "impair_gw_end": "2026-09-30",
+  "impair_int": 0,
+  "impair_int_end": "2018-12-31",
+  "cash": 18600000,
+  "cash_end": "2026-09-30",
+  "debt": 807600000,
+  "debt_end": "2025-03-31",
+  "debt_nc": 767200000,
+  "debt_nc_end": "2026-09-30",
+  "debt_c": 0,
+  "debt_c_end": "2025-09-30",
+  "assets": 1399200000,
+  "assets_end": "2026-09-30",
+  "equity": 259600000,
+  "equity_end": "2026-09-30",
+  "shares": 42158426,
+  "impairments": 500000,
+  "ebitda": 223600000,
+  "fcf": 16600000
+ },
+ "tranches": [
+  {
+   "tranche": "Revolving Credit Facility due May 2028",
+   "member": "",
+   "amount": 78000000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2028",
+   "seniority": "Revolver / ABL",
+   "rank": 1
+  },
+  {
+   "tranche": "Accounts Receivable Securitization Facility",
+   "member": "",
+   "amount": 50000000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "",
+   "seniority": "Revolver / ABL",
+   "rank": 1
+  },
+  {
+   "tranche": "8.00 % Senior Notes due July 2030",
+   "member": "",
+   "amount": 650000000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2030",
+   "rate": 8.0,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "6.75 % Senior Notes due December 2027",
+   "member": "",
+   "amount": 150000000.0,
+   "amount_concept": "debt table (HTML)",
+   "maturity": "2027",
+   "rate": 6.75,
+   "seniority": "Senior unsecured",
+   "rank": 4
+  },
+  {
+   "tranche": "Revolving Credit Facility Due January 2025",
+   "member": "us-gaap:LineOfCreditMember / us-gaap:RevolvingCreditFacilityMember / cmp:RevolvingCreditFacilityDueJanuary2025Member",
+   "amount": null,
+   "amount_concept": "",
+   "maturity": "2025",
+   "capacity": 250000000.0,
+   "seniority": "Revolver / ABL",
+   "rank": 1
+  }
+ ],
+ "bs_date": "2026-09-30",
+ "diag": {
+  "DebtInstrumentFairValue | DebtInstrumentAxis + FairValueByFairValueHierarchyLevelAxis": 9,
+  "GainsLossesOnExtinguishmentOfDebt | (no axis)": 7,
+  "DebtInstrumentInterestRateStatedPercentage | DebtInstrumentAxis + LongtermDebtTypeAxis": 7,
+  "LineOfCreditFacilityMaximumBorrowingCapacity | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 5,
+  "DebtInstrumentCovenantMaximumConsolidatedTotalNetLeverageRatio | DebtInstrumentAxis + DebtInstrumentCovenantTermAxis + LongtermDebtTypeAxis": 5,
+  "ProceedsFromIssuanceOfOtherLongTermDebt | (no axis)": 3,
+  "RepaymentsOfOtherLongTermDebt | (no axis)": 3,
+  "ProceedsFromIssuanceOfSeniorLongTermDebt | (no axis)": 3,
+  "RepaymentsOfSeniorDebt | (no axis)": 3,
+  "PaymentsOfDebtExtinguishmentCosts | (no axis)": 3,
+  "LineOfCredit | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 3,
+  "DebtInstrumentRedemptionPricePercentageOfPrincipalAmountRedeemed | DebtInstrumentAxis + DebtInstrumentCovenantTermAxis + LongtermDebtTypeAxis": 3,
+  "DebtInstrumentFairValue | DebtInstrumentAxis": 3,
+  "LongTermDebtNoncurrent | (no axis)": 2,
+  "GainsLossesOnExtinguishmentOfDebt | DebtInstrumentAxis + LongtermDebtTypeAxis": 2,
+  "WriteOffOfDeferredDebtIssuanceCost | (no axis)": 2,
+  "DebtInstrumentFaceAmount | DebtInstrumentAxis + LongtermDebtTypeAxis": 2,
+  "RepaymentsOfLongTermDebt | DebtInstrumentAxis + LongtermDebtTypeAxis": 2,
+  "LongTermDebt | DebtInstrumentAxis + LongtermDebtTypeAxis": 2,
+  "DebtInstrumentCovenantMaximumConsolidatedTotalNetLeverageRatio | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentCovenantInterestCoverageRatioMinimum | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "LineOfCreditFacilityMaximumUnrestrictedCash | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "LineOfCreditFacilityRemainingBorrowingCapacity | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtWeightedAverageInterestRate | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtIssuanceCostsLineOfCreditArrangementsGross | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtIssuanceCostsLineOfCreditArrangementsNet | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "AccumulatedAmortizationOfDebtIssuanceCostsLineOfCreditArrangements | CreditFacilityAxis + DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentRedemptionPricePercentage | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "DebtInstrumentCovenantTermsRedemptionPercentOfEquityOffering | DebtInstrumentAxis + DebtInstrumentCovenantTermAxis + LongtermDebtTypeAxis": 1,
+  "PaymentsOfDebtExtinguishmentCosts | DebtInstrumentAxis + LongtermDebtTypeAxis": 1,
+  "FinancingReceivableUnamortizedLoanFeeCost | FinancingReceivableRecordedInvestmentByClassOfFinancingReceivableAxis": 1
+ },
+ "captable_source": "debt table in the filing (HTML)",
+ "parser": 5
+}

@@ -1,4 +1,4 @@
-# Docket reader: who is fighting whom (2026-12-25)
+# Docket reader: who is fighting whom (2026-12-28)
 
 The court fights in each live war room case: objections, creditor groups, DIP terms and plan votes, read from free court records (CourtListener), SEC 8-Ks, your newsletters and headlines. Full detail sits in each case file and in Pitch HQ.
 
@@ -21,17 +21,25 @@ The court fights in each live war room case: objections, creditor groups, DIP te
 - **Pushing back:** no formal objections found in the free records yet. In a pre-pack with a big RSA that is normal; the fight, if any, is with the classes left out of the deal.
 - 0 objection(s) / lawsuit(s) on file · [docket brief](major-broadband.md) · [case file](../warroom/cases/major-broadband.md)
 
+## Cornerstone Building Brands (Plan confirmed)
+
+- **Company side:** the debtors, backed by Ad Hoc Group, Sponsor / owners.
+- **Pushing back (from 9fin):** "Cornerstone Building Brands nears $500m of drop down financing"
+- 0 objection(s) / lawsuit(s) on file · [docket brief](cornerstone-building.md) · [case file](../warroom/cases/cornerstone-building.md)
+
 ## Pyxus International (RSA signed (deal agreed before court))
 
 - **Company side:** the company.
 - **Pushing back:** no court case yet. Out of court, watch for a creditor cooperation agreement, lenders left out of an exchange (uptier / drop-down) and lawsuits from them.
 - 0 objection(s) / lawsuit(s) on file · [docket brief](pyxus.md) · [case file](../warroom/cases/pyxus.md)
 
-## Cornerstone Building Brands (Plan confirmed)
+## Sangamo Therapeutics (In Chapter 11)
 
-- **Company side:** the debtors, backed by Ad Hoc Group, Sponsor / owners.
-- **Pushing back (from 9fin):** "Cornerstone Building Brands nears $500m of drop down financing"
-- 0 objection(s) / lawsuit(s) on file · [docket brief](cornerstone-building.md) · [case file](../warroom/cases/cornerstone-building.md)
+- **Company side:** the debtors.
+- **Pushing back:** Unknown filer (against the other relief); Official Committee of Equity Holders (against the other relief); Official Committee of Unsecured Creditors of Sangamo Therapeutics, Inc (against the other relief); Sangamo Therapeutics, Inc (against the other relief, sale process).
+- **Flashpoints:** other relief (5 filings), sale process (1 filing).
+- **Docket:** [Sangamo Therapeutics, Inc. (26-10989, deb)](https://www.courtlistener.com/docket/73517510/sangamo-therapeutics-inc/), free on CourtListener.
+- 6 objection(s) / lawsuit(s) on file · [docket brief](sangamo-therapeutics.md) · [case file](../warroom/cases/sangamo-therapeutics.md)
 
 ## CRH Public Ltd (Out-of-court LME / exchange)
 
@@ -46,6 +54,13 @@ The court fights in each live war room case: objections, creditor groups, DIP te
 - **Docket:** [Optimum Communications, Inc. (26-90927, txsb)](https://www.courtlistener.com/docket/75532457/optimum-communications-inc/), free on CourtListener.
 - 0 objection(s) / lawsuit(s) on file · [docket brief](optimum.md) · [case file](../warroom/cases/optimum.md)
 
+## Getty Images Holdings (In Chapter 11)
+
+- **Company side:** the debtors, backed by Ad Hoc Group, Consenting Creditors.
+- **Pushing back (from Reuters):** "US judge approves Getty Images bankruptcy loan over shareholder objections"
+- **Docket:** [Getty Images, Inc. (26-11646, deb)](https://www.courtlistener.com/docket/74995165/getty-images-inc/), free on CourtListener.
+- 0 objection(s) / lawsuit(s) on file · [docket brief](getty-images.md) · [case file](../warroom/cases/getty-images.md)
+
 ## LiveWire Group (In Chapter 11)
 
 - **Company side:** the debtors.
@@ -53,29 +68,6 @@ The court fights in each live war room case: objections, creditor groups, DIP te
 - **Money:** $9m DIP.
 - **Docket:** [LiveWire EV, LLC (26-90223, txnb)](https://www.courtlistener.com/docket/75489293/livewire-ev-llc/), free on CourtListener.
 - 0 objection(s) / lawsuit(s) on file · [docket brief](livewire.md) · [case file](../warroom/cases/livewire.md)
-
-## Getty Images Holdings (In Chapter 11)
-
-- **Company side:** the debtors, backed by Ad Hoc Group, Consenting Creditors.
-- **Pushing back (from Reuters):** "US judge approves Getty Images bankruptcy loan over shareholder objections"
-- **Money:** $143m DIP.
-- **Docket:** [Getty Images, Inc. (26-11646, deb)](https://www.courtlistener.com/docket/74995165/getty-images-inc/), free on CourtListener.
-- 0 objection(s) / lawsuit(s) on file · [docket brief](getty-images.md) · [case file](../warroom/cases/getty-images.md)
-
-## Caesarstone (In Chapter 11)
-
-- **Company side:** the debtors.
-- **Pushing back:** no formal objections found in the free records yet. In a pre-pack with a big RSA that is normal; the fight, if any, is with the classes left out of the deal.
-- **Money:** $35m DIP.
-- **Docket:** [Caesarstone USA, Inc. (26-11994, deb)](https://www.courtlistener.com/docket/75520514/caesarstone-usa-inc/), free on CourtListener.
-- 0 objection(s) / lawsuit(s) on file · [docket brief](caesarstone.md) · [case file](../warroom/cases/caesarstone.md)
-
-## Childrens Place (In Chapter 11)
-
-- **Company side:** the debtors.
-- **Pushing back:** no formal objections found in the free records yet. In a pre-pack with a big RSA that is normal; the fight, if any, is with the classes left out of the deal.
-- **Docket:** [The Childrens Place International, LLC (26-22684, njb)](https://www.courtlistener.com/docket/75088630/the-childrens-place-international-llc/), free on CourtListener.
-- 0 objection(s) / lawsuit(s) on file · [docket brief](childrens-place.md) · [case file](../warroom/cases/childrens-place.md)
 
 ## Mercer International (Plan confirmed)
 
@@ -85,5 +77,12 @@ The court fights in each live war room case: objections, creditor groups, DIP te
 - **Docket:** [Mercer International Inc. (26-90829, txsb)](https://www.courtlistener.com/docket/75093617/mercer-international-inc/), free on CourtListener.
 - 6 objection(s) / lawsuit(s) on file · [docket brief](mercer.md) · [case file](../warroom/cases/mercer.md)
 
+## Childrens Place (In Chapter 11)
+
+- **Company side:** the debtors.
+- **Pushing back:** no formal objections found in the free records yet. In a pre-pack with a big RSA that is normal; the fight, if any, is with the classes left out of the deal.
+- **Docket:** [The Childrens Place International, LLC (26-22684, njb)](https://www.courtlistener.com/docket/75088630/the-childrens-place-international-llc/), free on CourtListener.
+- 0 objection(s) / lawsuit(s) on file · [docket brief](childrens-place.md) · [case file](../warroom/cases/childrens-place.md)
+
 ---
-_Health: 12 cases · 7 CourtListener calls · CourtListener: working · 0 new court PDFs read · 0 new 8-Ks read._
+_Health: 12 cases · 27 CourtListener calls · CourtListener: working · 0 new court PDFs read · 14 new 8-Ks read._

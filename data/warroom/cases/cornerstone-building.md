@@ -1,4 +1,4 @@
-# Cornerstone Building Brands: restructuring case file (2026-12-25)
+# Cornerstone Building Brands: restructuring case file (2026-12-28)
 
 Stage: **Plan confirmed** · Size: **$7.1bn**
 
@@ -77,7 +77,7 @@ _Period ends: income items 2026-10-03, balance sheet 2026-10-03._
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from SEC 8-Ks, headlines on 2026-12-25. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from SEC 8-Ks, headlines on 2026-12-28. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
@@ -120,6 +120,7 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 
 | Date | What happened | Source |
 |---|---|---|
+| 2026-12-28 | [News: Cornerstone Building Brands Eyes Chapter 11 to Cut $4.5 Billion in Debt](https://news.google.com/rss/articles/CBMinwFBVV95cUxPODR2THpJUUFzckZGVjBlY2pDMmd2SkszYU85TXlhbEd6VmwyNE4xMGVsMnRkaGNPZ1JBWXNaa1dKZ3FaYmFnZk1zbzNGWXV3RDE5OGxVT1FyeXdSUFplQTNzVE43SFVrSV9MZjJreGN5Z3lIUHZMUjlzSXBfQkpNZHliWlRtSTJfUmduMndGMC1ZV0pGWWhCWHkyaXVIWlU?oc=5) | USGlass Magazine |
 | 2026-12-23 | [News: Cornerstone Building Brands Announces Restructuring Support Agreement](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQbjV0QjRaMFJRUS1jdjN1UnRlblNObXlCQ3lhem9mbHJqV214azRUSDh5cUdja0VhUnE1NEdZV0ZkVmNYM0N1cktvamNaZXdLWDdzNDNIVG5fM3AwTGsyaGZlNUZUSWotcmsyenVkY2RYYW5MR25vNDcyYmdUdTVWaVFLc09Yc3BFRWliU3RhWHBDVlZrSjVueWZmRVVES2t2eS1xeEdJNEZNa3JySDVEZXFreDM2XzBTbkdpMzlzZTllbVRDYmhHUXlrSmtmVHF5SFo3VDlrUjdjeUJ6Y2hBeFZMMjNiT1ZNZUtGQlQ1TVoxQ2c?oc=5) | LBM Journal |
 | 2026-12-23 | [News: Cornerstone Building Brands agrees to USD 4.5 billion debt restructuring through prepackaged Chapter 11](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQemxIYm1NTXA4OWl0ZnUwWmtoWlhkMmdKOTY4T0prbUFETUdnOTBkZ3NVR0NwZTd3Z2pBQ2UxMEpQSUVuWjlFRG5uWlJlaE5WNDg5S3R3UV9nRVpEZGRZa1FMYl9aOXhYV1RDeWx3TDRpYXFwTV8zM0hhUjdBSWdzbVVaM09TN3dtdk00cGo4SnNqLWtjbmlxVm1sQ1RUU0lEMEdVUFR6Um1RUlN5eW5wSWxBdlVNS2dBWF93MF92U1N6cnJsNF9YMGY3eXZWNko2Y1l2d0dCb1JxUnRIdHRZVUxaMDVXZHNsdW4w?oc=5) | PropNewsTime |
 | 2026-12-22 | [News: Cornerstone Building Brands Plans Chapter 11 Restructuring](https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUltcWJaY3Q0SWFBUU5ncFV0cXJ6X19EbC1UT1lhc01oRWRValdzSDJNdW5zTU44NEREeGN4SDlKQXhOWUJpajBDcTRVRnpGYU95VkRHZ0g1M2J6M2UzYkNzTGVTSmhXc1NGWG9ZOEkxZ0tIRVFFWXY1cXdxdVRTZy12R19yMmZ3bXRPZzlNNWt5WjNDbGJLbDZZTGl0Smoyek16NjhtSVU3WDNE?oc=5) | Roofing Contractor |
@@ -160,6 +161,7 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 
 ## Headlines
 
+- 2026-12-28 · USGlass Magazine: [Cornerstone Building Brands Eyes Chapter 11 to Cut $4.5 Billion in Debt](https://news.google.com/rss/articles/CBMinwFBVV95cUxPODR2THpJUUFzckZGVjBlY2pDMmd2SkszYU85TXlhbEd6VmwyNE4xMGVsMnRkaGNPZ1JBWXNaa1dKZ3FaYmFnZk1zbzNGWXV3RDE5OGxVT1FyeXdSUFplQTNzVE43SFVrSV9MZjJreGN5Z3lIUHZMUjlzSXBfQkpNZHliWlRtSTJfUmduMndGMC1ZV0pGWWhCWHkyaXVIWlU?oc=5)
 - 2026-12-23 · LBM Journal: [Cornerstone Building Brands Announces Restructuring Support Agreement](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQbjV0QjRaMFJRUS1jdjN1UnRlblNObXlCQ3lhem9mbHJqV214azRUSDh5cUdja0VhUnE1NEdZV0ZkVmNYM0N1cktvamNaZXdLWDdzNDNIVG5fM3AwTGsyaGZlNUZUSWotcmsyenVkY2RYYW5MR25vNDcyYmdUdTVWaVFLc09Yc3BFRWliU3RhWHBDVlZrSjVueWZmRVVES2t2eS1xeEdJNEZNa3JySDVEZXFreDM2XzBTbkdpMzlzZTllbVRDYmhHUXlrSmtmVHF5SFo3VDlrUjdjeUJ6Y2hBeFZMMjNiT1ZNZUtGQlQ1TVoxQ2c?oc=5)
 - 2026-12-23 · PropNewsTime: [Cornerstone Building Brands agrees to USD 4.5 billion debt restructuring through prepackaged Chapter 11](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQemxIYm1NTXA4OWl0ZnUwWmtoWlhkMmdKOTY4T0prbUFETUdnOTBkZ3NVR0NwZTd3Z2pBQ2UxMEpQSUVuWjlFRG5uWlJlaE5WNDg5S3R3UV9nRVpEZGRZa1FMYl9aOXhYV1RDeWx3TDRpYXFwTV8zM0hhUjdBSWdzbVVaM09TN3dtdk00cGo4SnNqLWtjbmlxVm1sQ1RUU0lEMEdVUFR6Um1RUlN5eW5wSWxBdlVNS2dBWF93MF92U1N6cnJsNF9YMGY3eXZWNko2Y1l2d0dCb1JxUnRIdHRZVUxaMDVXZHNsdW4w?oc=5)
 - 2026-12-22 · Roofing Contractor: [Cornerstone Building Brands Plans Chapter 11 Restructuring](https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUltcWJaY3Q0SWFBUU5ncFV0cXJ6X19EbC1UT1lhc01oRWRValdzSDJNdW5zTU44NEREeGN4SDlKQXhOWUJpajBDcTRVRnpGYU95VkRHZ0g1M2J6M2UzYkNzTGVTSmhXc1NGWG9ZOEkxZ0tIRVFFWXY1cXdxdVRTZy12R19yMmZ3bXRPZzlNNWt5WjNDbGJLbDZZTGl0Smoyek16NjhtSVU3WDNE?oc=5)

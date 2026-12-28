@@ -1,4 +1,4 @@
-# Mercer International: restructuring case file (2026-12-25)
+# Mercer International: restructuring case file (2026-12-28)
 
 Stage: **Plan confirmed** · Size: **$2.0bn** · Ticker: **MERCQ** · Court: Southern District of Texas · [Case website (free docket + first-day declaration)](https://cases.stretto.com/Mercer)
 
@@ -82,7 +82,7 @@ _Period ends: income items 2018-09-30, balance sheet 2026-09-30._
 
 ## Stock
 
-Last **$0.18** (2026-12-24), 52-week range $0.12 to $2.79, 1-month change -5%, market cap ~$12m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$0.18** (2026-12-28), 52-week range $0.12 to $2.79, 1-month change -7%, market cap ~$12m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 ## Bonds (FINRA TRACE, latest weekly prices)
 
@@ -91,12 +91,13 @@ Price = cents on the dollar. Rule of thumb: 90+ = expected to be paid; 70-90 = s
 | Issuer | Coupon | Maturity | Price | Yield | Wk chg | Moody's / S&P | Last trade |
 |---|---|---|---|---|---|---|---|
 | Mercer International Inc. | 12.875% | 2028-10-01 | **20.5** |  | +0.0 | NR / D | 2026-12-03 |
-| Mercer International Inc. | 5.125% | 2029-02-01 | **14.8** |  | +0.1 | NR / D | 2026-12-18 |
+| MERCER INTERNATIONAL INC | 12.875% | 2028-10-01 | **18.9** |  |  | - / D | 2026-12-10 |
+| Mercer International Inc. | 5.125% | 2029-02-01 | **15.0** |  | +0.2 | NR / D | 2026-12-28 |
 
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from CourtListener (free PACER archive), SEC 8-Ks, headlines on 2026-12-25. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from CourtListener (free PACER archive), SEC 8-Ks, headlines on 2026-12-28. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
@@ -179,6 +180,8 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 
 | Date | What happened | Source |
 |---|---|---|
+| 2026-12-28 | [News: MERC: Amendment: SEC Form T-3/A filed by Mercer International Inc.](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkM4N19IOFRGVUhsQmV4bXJ5WXQwdnpxS3B4UWxnSWF4MlE1Z3lGY21JQzVoek9IV2puTkk5RS1tRDJWTGxKRXNUTWVYa1pwZ3o1ZTYwenNaN3ZxWlVaX1NGMUdsUW5iRkl3TEVXSWprN1BIbHhrMjlDMWtEQ1pEajU0SjlvNmYxckJQQzJqU0dGc3dNVEVlLVZOa1BHVk9pV3c?oc=5) | Quantisnow |
+| 2026-12-23 | [News: Court Confirms Mercer International’s Recapitalization Transaction](https://news.google.com/rss/articles/CBMimgFBVV95cUxOb2lrRS1CMVppR0htckFUeFRGZ0R3NnUzUVNTaHNhUmJrbURxQnRmU3NxSmdGa1dOakt3b2Q1RXRwbl9sSldFbkdQOGtwYTBZRHBtTTdJOWdtTVM0aG5Od0x6Z1p1WkIzUFJPcDkyLUFrdmxWQmFxT0dwLWNQX21uVy0zVmdiX3hxYjR2OTd2bGNrU0ZZTkhwV3lB?oc=5) | Wood Business |
 | 2026-12-21 | [Exchange-offer indenture qualified (Form T-3): a debt swap](https://www.sec.gov/Archives/edgar/data/1333274/000119312526505115/d188118dt3.htm) | SEC |
 | 2026-12-17 | [8-K: Chapter 11 filing, plan confirmed / emerged](https://www.sec.gov/Archives/edgar/data/1333274/000119312526501356/d188173dex991.htm) | SEC 8-K |
 | 2026-12-17 | [News: Mercer International wins Chapter 11 court nod to cut $900M debt](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWmFkc2tVelhTVTBfcnFBZ1U2Yl9zZjZCQmdPRDhYWHl1MUhsMFN3eVJtdDRTT1R3NTZLQ09odFlpZ0NTSXVTSWVoU0N3Q1ROSDVXdjRwOVdWZzNOY3dCQ2lJdEZuQTVSWWdHVkZVWVJSVl9VYlFIMkJXU2lfNG5GR29nalJUMnBOOTBJeA?oc=5) | MLQ.ai |
@@ -186,7 +189,6 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 | 2026-12-17 | [Bankruptcy filed (8-K item 1.03)](https://www.sec.gov/Archives/edgar/data/1333274/000119312526501356/d188173d8k.htm) | SEC 8-K |
 | 2026-12-16 | [News: Mercer International Inc. Announces Court Confirmation of Prepackaged Chapter 11 Plan and Expected Emergence by Year-End 2026](https://news.google.com/rss/articles/CBMi7wFBVV95cUxObFVNSENYWTRqR0V1VWptd0JxU2JRWU9kdWs4bHN0Z2NFNkhaeXUzcUs0QTk4dHRfeDg3LUJKNjE1Z1VTZXRNR0M5SXZQNG5PWlF5dTNraW4yNWxQRzhhbnc1bTQzbGhkS0s2Zk5UcEs4eUtwbFdHaXdpdWFlZmdIMnBSU3ZWMjNCRFZ5QTlVQnRPLWRxcXFveXo4UFFtejQtQS1FTlByaXVhQlJmUzVROFRJRzlDR1ZCTWFtUDFZYVVFa01MVXo4bFBVWGxwQlRXYzB3SzRpcTQyWUMtX2l6d0lfdEZOeUdmX1lGUjJNbw?oc=5) | Quiver Quantitative |
 | 2026-12-16 | [News: Court Confirms Mercer International Inc.'s Recapitalization Transaction](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbXJvMnVpYjB3ZTJ4dmdELU1TaTg4Y01GNFU1bElBMzhhdl82YVIwU3VINHgxbW9yazFCMDI1Smd1QjRZMnVzTlRBMHZ3bTBJYVJVRnhfazVJRmt3UlZSTVZUNDZsTjJGOUVvOE1DblhHemJZdl9YNUlnS2VfaWpMcHhKeVJ4YmthbnlpcmxrVGF1cURWNk1IMjBOSFZsNnROVUhvWlpLZlg4NlNITUpLZDNWUTR6ejZhenYwRjdndXRicUpPX2k0SW9oSGVMQ19WSmtnYnJvT05iZ0XSAeABQVVfeXFMTVZpVzMzaTQ1bmNVd1ZwSHd1TnhYNG9tVlgyMHk0TnFNc3B1Y19ISjBZa2ZlLVNXM2hRWjlYbENmYXFBcHUtdzZGM0xfelZXelY3VDA0UWd5RGdUTzl3dHNTeUlyRkFmWEpBZ0xsZ1p6UXhFM0ozVFZubFdPWUE4VEdaMVFITTl3T1FZbFZfLTBncmg2TGhiSjVGYnB1c0pBeDNIbm5nVXhpSTl6aHlsc3RrdXV4VVBIa01lbHNsMWFMUElSeTAyeWRLYnMxVGwtWWcyZnlpMy1PVVVEMERTMFc?oc=5) | The Manila Times |
-| 2026-12-08 | [News: MERCQ SEC Filings, Jul-Nov 2026 - MERCER INTERNATIONAL INC. Filing Archive](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IZTc3ZExGazRhbTRIc3dId1EzSktiOTVVdUtyNnE4T1ZWeUFsM2w0NEswdXF5UWxVWmpyYXA5b0dseFRKelFOTlZ3OWtFb1Y0djlJR1hJNlFVNE9QcDRaZ1UzRno0VlU?oc=5) | StockTitan |
 | 2026-11-17 | [Exchange delisting notice (8-K item 3.01)](https://www.sec.gov/Archives/edgar/data/1333274/000119312526465606/d169364d8k.htm) | SEC 8-K |
 | 2026-11-10 | [Bankruptcy filed (8-K item 1.03)](https://www.sec.gov/Archives/edgar/data/1333274/000119312526454094/d112556d8k.htm) | SEC 8-K |
 | 2026-11-10 | [Material agreement signed (8-K item 1.01)](https://www.sec.gov/Archives/edgar/data/1333274/000119312526454094/d112556d8k.htm) | SEC 8-K |
@@ -207,6 +209,8 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 
 ## Headlines
 
+- 2026-12-28 · Quantisnow: [MERC: Amendment: SEC Form T-3/A filed by Mercer International Inc.](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkM4N19IOFRGVUhsQmV4bXJ5WXQwdnpxS3B4UWxnSWF4MlE1Z3lGY21JQzVoek9IV2puTkk5RS1tRDJWTGxKRXNUTWVYa1pwZ3o1ZTYwenNaN3ZxWlVaX1NGMUdsUW5iRkl3TEVXSWprN1BIbHhrMjlDMWtEQ1pEajU0SjlvNmYxckJQQzJqU0dGc3dNVEVlLVZOa1BHVk9pV3c?oc=5)
+- 2026-12-23 · Wood Business: [Court Confirms Mercer International’s Recapitalization Transaction](https://news.google.com/rss/articles/CBMimgFBVV95cUxOb2lrRS1CMVppR0htckFUeFRGZ0R3NnUzUVNTaHNhUmJrbURxQnRmU3NxSmdGa1dOakt3b2Q1RXRwbl9sSldFbkdQOGtwYTBZRHBtTTdJOWdtTVM0aG5Od0x6Z1p1WkIzUFJPcDkyLUFrdmxWQmFxT0dwLWNQX21uVy0zVmdiX3hxYjR2OTd2bGNrU0ZZTkhwV3lB?oc=5)
 - 2026-12-17 · MLQ.ai: [Mercer International wins Chapter 11 court nod to cut $900M debt](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWmFkc2tVelhTVTBfcnFBZ1U2Yl9zZjZCQmdPRDhYWHl1MUhsMFN3eVJtdDRTT1R3NTZLQ09odFlpZ0NTSXVTSWVoU0N3Q1ROSDVXdjRwOVdWZzNOY3dCQ2lJdEZuQTVSWWdHVkZVWVJSVl9VYlFIMkJXU2lfNG5GR29nalJUMnBOOTBJeA?oc=5)
 - 2026-12-17 · Kalkine Media: [Mercer International's Chapter 11 Reorganization Plan Confirmed by Court on December 16, 2026](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTGxMeUFNS1E5bF9oZ3RqU0p0YjNqZUJGbkh3LUE4aDJrTktrM0Q5LU1Kc3IydGF2TjYwLWVndHRhcUhocElNdmJ2alJZVkFmRmt4NDZQSGNhWXRCLTNCQmFWRl95WDJEUUVkNDd3c29feklvakNoenZQTmFReF8tcmpFNEtocERJRlB2bVdFWG5oelRuQllQN080UWFKd2NFaDRCN0FMbjAzZXRTZ3F3TkZnSDJZbkxuMlljNUFoU0R3b29sZHpFLXZTNEdBczhmSzFudg?oc=5)
 - 2026-12-16 · Quiver Quantitative: [Mercer International Inc. Announces Court Confirmation of Prepackaged Chapter 11 Plan and Expected Emergence by Year-End 2026](https://news.google.com/rss/articles/CBMi7wFBVV95cUxObFVNSENYWTRqR0V1VWptd0JxU2JRWU9kdWs4bHN0Z2NFNkhaeXUzcUs0QTk4dHRfeDg3LUJKNjE1Z1VTZXRNR0M5SXZQNG5PWlF5dTNraW4yNWxQRzhhbnc1bTQzbGhkS0s2Zk5UcEs4eUtwbFdHaXdpdWFlZmdIMnBSU3ZWMjNCRFZ5QTlVQnRPLWRxcXFveXo4UFFtejQtQS1FTlByaXVhQlJmUzVROFRJRzlDR1ZCTWFtUDFZYVVFa01MVXo4bFBVWGxwQlRXYzB3SzRpcTQyWUMtX2l6d0lfdEZOeUdmX1lGUjJNbw?oc=5)
