@@ -20,7 +20,7 @@ AMSC,American Superconductor Corp /De/,2581300000.0,6,2,"long, short",Capacity g
 KGS,"Kodiak Gas Services, Inc.",1900000000.0,6,2,"long, short",Prepaid revenue growing faster than sales; Bad-debt reserve shrinking vs receivables,False
 AORT,"Artivion, Inc.",1393778346.0,6,2,"restructuring, short",Capacity growing much faster than sales; Debt growing while operating income doesn't,False
 DCO,Ducommun Inc /De/,1200000000.0,6,2,"long, short",Prepaid revenue growing faster than sales; Bad-debt reserve shrinking vs receivables,False
-FCEL,Fuelcell Energy Inc,824226897.0,6,2,"long, short",Unbilled revenue piling up; Prepaid revenue growing faster than sales,True
+FCEL,Fuelcell Energy Inc,824226897.0,6,2,"long, short",Unbilled revenue piling up; Prepaid revenue growing faster than sales,False
 PDFS,Pdf Solutions Inc,641000000.0,6,2,"long, short",Unbilled revenue piling up; Prepaid revenue growing faster than sales,False
 HNRG,Hallador Energy Co,520726758.0,6,2,"restructuring, short",Capacity growing much faster than sales; Debt growing while operating income doesn't,False
 AMAT,Applied Materials Inc /De,330127436472.0,5,2,"either, short","Plants growing, contracted work not (Samsung Bio pattern); Capex far above depreciation",False
@@ -156,6 +156,7 @@ PBH,Prestige Consumer Healthcare Inc.,2970200000.0,3,1,restructuring,Debt growin
 KFY,Korn Ferry,2929744000.0,3,1,restructuring,Debt growing while operating income doesn't,False
 BDC,Belden Inc.,2797374091.0,3,1,restructuring,Debt growing while operating income doesn't,False
 LCID,"Lucid Group, Inc.",2700000000.0,3,1,restructuring,Rate paid on debt jumped,False
+GSHD,"Goosehead Insurance, Inc.",2662284768.0,3,1,short,Unbilled revenue piling up,True
 PRGS,Progress Software Corp /Ma,2605000000.0,3,1,short,Unbilled revenue piling up,False
 KRMN,Karman Holdings Inc.,2600000000.0,3,1,long,Prepaid revenue growing faster than sales,False
 VERX,"Vertex, Inc.",2551796149.0,3,1,short,Bad-debt reserve shrinking vs receivables,False
@@ -310,6 +311,7 @@ GDRX,"Goodrx Holdings, Inc.",423200000.0,2,1,short,R&D cut while sales grow,Fals
 SWBI,"Smith & Wesson Brands, Inc.",420089386.0,2,1,short,Paying suppliers much later,False
 GPRE,Green Plains Inc.,388800000.0,2,1,short,Spending less than its assets wear out,False
 XPER,Xperi Inc.,357900000.0,2,1,short,R&D cut while sales grow,False
+IA,Innovative Solutions & Support Inc,347200000.0,2,1,short,Paying suppliers much later,True
 CLNE,Clean Energy Fuels Corp.,336172900.0,2,1,short,Spending less than its assets wear out,False
 OM,"Outset Medical, Inc.",334700000.0,2,1,short,Paying suppliers much later,False
 NCMI,"National Cinemedia, Inc.",322262565.0,2,1,short,Paying suppliers much later,False
