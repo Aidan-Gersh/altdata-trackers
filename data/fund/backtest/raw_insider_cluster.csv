@@ -1927,14 +1927,19 @@ date,ticker,signal,strength,company,detail,link,source,month
 2026-12-15 00:00:00,CAPL,insider_cluster,0.6,Crossamerica Partners LP,3 insiders bought $0.38M (CEO/CFO: no).,http://openinsider.com/CAPL,history,2026-12
 2026-12-10 00:00:00,CLF,insider_cluster,0.75,Cleveland-Cliffs Inc.,2 insiders bought $2.22M (CEO/CFO: yes).,http://openinsider.com/CLF,history,2026-12
 2026-12-17 00:00:00,CMCL,insider_cluster,0.6,Caledonia Mining Corp Plc,3 insiders bought $0.39M (CEO/CFO: no).,http://openinsider.com/CMCL,history,2026-12
+2026-12-22 00:00:00,CMCT,insider_cluster,0.7,Creative Media & Community Trust Corp,3 insiders bought $7.66M (CEO/CFO: no).,http://openinsider.com/CMCT,history,2026-12
 2026-12-09 00:00:00,CTRN,insider_cluster,0.75,Citi Trends Inc,4 insiders bought $0.33M (CEO/CFO: no).,http://openinsider.com/CTRN,history,2026-12
 2026-12-09 00:00:00,DEI,insider_cluster,0.75,Douglas Emmett Inc,2 insiders bought $2.00M (CEO/CFO: yes).,http://openinsider.com/DEI,history,2026-12
 2026-12-18 00:00:00,ELUT,insider_cluster,0.65,Elutia Inc.,2 insiders bought $0.39M (CEO/CFO: yes).,http://openinsider.com/ELUT,history,2026-12
 2026-12-15 00:00:00,EQBK,insider_cluster,0.65,Equity Bancshares Inc,2 insiders bought $0.23M (CEO/CFO: yes).,http://openinsider.com/EQBK,history,2026-12
+2026-12-23 00:00:00,ESOA,insider_cluster,0.8,Energy Services of America Corp,3 insiders bought $0.99M (CEO/CFO: yes).,http://openinsider.com/ESOA,history,2026-12
 2026-12-03 00:00:00,FIVN,insider_cluster,0.75,"Five9, Inc.",2 insiders bought $1.78M (CEO/CFO: yes).,http://openinsider.com/FIVN,history,2026-12
 2026-12-15 00:00:00,FRME,insider_cluster,0.65,First Merchants Corp,2 insiders bought $0.43M (CEO/CFO: yes).,http://openinsider.com/FRME,history,2026-12
+2026-12-23 00:00:00,GLNG,insider_cluster,0.75,Golar Lng Ltd,2 insiders bought $5.20M (CEO/CFO: yes).,http://openinsider.com/GLNG,history,2026-12
 2026-12-03 00:00:00,GPRE,insider_cluster,0.8,Green Plains Inc.,3 insiders bought $0.22M (CEO/CFO: yes).,http://openinsider.com/GPRE,history,2026-12
+2026-12-22 00:00:00,IE,insider_cluster,0.65,Ivanhoe Electric Inc.,2 insiders bought $0.22M (CEO/CFO: yes).,http://openinsider.com/IE,history,2026-12
 2026-12-02 00:00:00,IESC,insider_cluster,0.9,"Ies Holdings, Inc.",3 insiders bought $1.18M (CEO/CFO: yes).,http://openinsider.com/IESC,history,2026-12
+2026-12-22 00:00:00,JUSH,insider_cluster,0.75,Jushi Holdings Inc.,2 insiders bought $10.03M (CEO/CFO: yes).,http://openinsider.com/JUSH,history,2026-12
 2026-12-16 00:00:00,LFMD,insider_cluster,0.95,"Lifemd, Inc.",4 insiders bought $0.29M (CEO/CFO: yes).,http://openinsider.com/LFMD,history,2026-12
 2026-12-18 00:00:00,LIS,insider_cluster,0.65,Lis Technologies Inc,2 insiders bought $0.49M (CEO/CFO: yes).,http://openinsider.com/LIS,history,2026-12
 2026-12-14 00:00:00,LOGC,insider_cluster,0.75,Contextlogic Holdings Inc.,2 insiders bought $2.29M (CEO/CFO: yes).,http://openinsider.com/LOGC,history,2026-12
@@ -1954,3 +1959,4 @@ date,ticker,signal,strength,company,detail,link,source,month
 2026-12-02 00:00:00,UVV,insider_cluster,0.65,Universal Corp /Va/,2 insiders bought $0.53M (CEO/CFO: yes).,http://openinsider.com/UVV,history,2026-12
 2026-12-17 00:00:00,XPRO,insider_cluster,0.65,Expro Ltd,2 insiders bought $0.36M (CEO/CFO: yes).,http://openinsider.com/XPRO,history,2026-12
 2026-12-04 00:00:00,XRN,insider_cluster,0.75,Chiron Real Estate Inc.,2 insiders bought $1.40M (CEO/CFO: yes).,http://openinsider.com/XRN,history,2026-12
+2026-12-22 00:00:00,XZO,insider_cluster,0.65,"Exzeo Group, Inc.",2 insiders bought $0.31M (CEO/CFO: yes).,http://openinsider.com/XZO,history,2026-12

@@ -397,7 +397,6 @@ accounting_redflag_v2,2026-08,2026-12-15,861
 accounting_redflag_v2,2026-09,2026-12-15,343
 accounting_redflag_v2,2026-10,2026-12-15,284
 accounting_redflag_v2,2026-11,2026-12-15,868
-accounting_redflag_v2,2026-12,2026-12-16,209
 lockup_expiry,2026-12,2026-12-16,0
 exit_signs_v2,2023-01,2026-12-16,187
 exit_signs_v2,2023-02,2026-12-16,202
@@ -446,8 +445,9 @@ exit_signs_v2,2026-08,2026-12-16,332
 exit_signs_v2,2026-09,2026-12-16,193
 exit_signs_v2,2026-10,2026-12-16,204
 exit_signs_v2,2026-11,2026-12-16,362
-exit_signs_v2,2026-12,2026-12-16,127
-insider_cluster,2026-12,2026-12-21,36
-thirteen_d,2026-12,2026-12-21,66
-distress_v2,2026-12,2026-12-21,159
-letters,2026-12,2026-12-21,20
+insider_cluster,2026-12,2026-12-28,42
+thirteen_d,2026-12,2026-12-28,79
+distress_v2,2026-12,2026-12-28,204
+accounting_redflag_v2,2026-12,2026-12-28,341
+letters,2026-12,2026-12-28,20
+exit_signs_v2,2026-12,2026-12-28,215

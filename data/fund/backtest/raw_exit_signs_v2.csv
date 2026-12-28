@@ -11654,130 +11654,218 @@ date,ticker,signal,strength,company,detail,link,source,month
 2026-11-30,RMTX,exit_cfo_immediate,1.0,"Remix Therapeutics, Inc.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1787297/000119312526482130/0001193125-26-482130-index.htm,history,2026-11
 2026-11-30,LOOP,exit_cfo_immediate,1.0,"Loop Industries, Inc.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1504678/000143774926038404/0001437749-26-038404-index.htm,history,2026-11
 2026-11-30,RMTX,exit_auditor_quit,1.0,"Remix Therapeutics, Inc.",exit_auditor_quit,https://www.sec.gov/Archives/edgar/data/1787297/000119312526482130/0001193125-26-482130-index.htm,history,2026-11
-2026-12-01,PTIV,exit_late_10k,1.0,Pineapple Financial Inc.,exit_late_10k,https://www.sec.gov/Archives/edgar/data/1938109/000149315226054841/0001493152-26-054841-index.htm,history,2026-12
-2026-12-01,ENHA,exit_cfo_interim,1.0,Enhanced Group Inc.,exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1956439/000162828026076523/0001628280-26-076523-index.htm,history,2026-12
-2026-12-01,EGP,exit_cfo_retire,1.0,EASTGROUP PROPERTIES INC,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/49600/000162828026076467/0001628280-26-076467-index.htm,history,2026-12
-2026-12-01,VSTS,exit_cfo_interim,1.0,Vestis Corp,exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1967649/000162828026076329/0001628280-26-076329-index.htm,history,2026-12
-2026-12-01,BTGO,exit_cfo_interim,1.0,"BITGO HOLDINGS, INC.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1740604/000174060426000073/0001740604-26-000073-index.htm,history,2026-12
-2026-12-01,DRI,exit_cfo_immediate,1.0,DARDEN RESTAURANTS INC,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/940944/000094094426000063/0000940944-26-000063-index.htm,history,2026-12
-2026-12-01,NB,exit_cfo_retire,1.0,NIOCORP DEVELOPMENTS LTD,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1512228/000153949726003139/0001539497-26-003139-index.htm,history,2026-12
-2026-12-02,FUL,exit_cfo_immediate,1.0,FULLER H B CO,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/39368/000143774926038626/0001437749-26-038626-index.htm,history,2026-12
-2026-12-02,SUPA,exit_cfo_retire,1.0,"Superplanet, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1621672/000143774926038615/0001437749-26-038615-index.htm,history,2026-12
-2026-12-02,FUL,exit_cfo_retire,1.0,FULLER H B CO,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/39368/000143774926038626/0001437749-26-038626-index.htm,history,2026-12
-2026-12-02,ACHR,exit_cfo_interim,1.0,Archer Aviation Inc.,exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1824502/000110465926133615/0001104659-26-133615-index.htm,history,2026-12
-2026-12-02,ENB,exit_cfo_retire,1.0,ENBRIDGE INC,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/895728/000110465926133822/0001104659-26-133822-index.htm,history,2026-12
-2026-12-02,CLF,exit_cfo_retire,1.0,CLEVELAND-CLIFFS INC.,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/764065/000076406526000119/0000764065-26-000119-index.htm,history,2026-12
-2026-12-02,NTSK,exit_cfo_retire,1.0,Netskope Inc,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/2063196/000119312526485197/0001193125-26-485197-index.htm,history,2026-12
-2026-12-02,CLF,exit_cfo_immediate,1.0,CLEVELAND-CLIFFS INC.,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/764065/000076406526000119/0000764065-26-000119-index.htm,history,2026-12
-2026-12-02,COPL,exit_cfo_immediate,1.0,Copley Acquisition Corp,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/2045473/000182912626013009/0001829126-26-013009-index.htm,history,2026-12
-2026-12-02,GLW,exit_cfo_immediate,1.0,CORNING INC /NY,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/24741/000120677426000621/0001206774-26-000621-index.htm,history,2026-12
-2026-12-03,GHI,exit_cfo_interim,1.0,Greystone Housing Impact Investors LP,exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1059142/000119312526487030/0001193125-26-487030-index.htm,history,2026-12
-2026-12-03,CNXC,exit_cfo_immediate,1.0,Concentrix Corp,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1803599/000180359926000164/0001803599-26-000164-index.htm,history,2026-12
-2026-12-03,CNMD,exit_cfo_retire,1.0,CONMED Corp,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/816956/000081695626000117/0000816956-26-000117-index.htm,history,2026-12
-2026-12-03,NKTR,exit_cfo_interim,1.0,NEKTAR THERAPEUTICS,exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/906709/000121390026126509/0001213900-26-126509-index.htm,history,2026-12
-2026-12-03,SFNC,exit_cfo_retire,1.0,SIMMONS FIRST NATIONAL CORP,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/90498/000119312526487154/0001193125-26-487154-index.htm,history,2026-12
-2026-12-03,HRMY,exit_cfo_retire,1.0,"Harmony Biosciences Holdings, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1802665/000110465926134108/0001104659-26-134108-index.htm,history,2026-12
-2026-12-03,CNXC,exit_cfo_retire,1.0,Concentrix Corp,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1803599/000180359926000164/0001803599-26-000164-index.htm,history,2026-12
-2026-12-03,AXP,exit_cfo_retire,1.0,AMERICAN EXPRESS CO,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/4962/000000496226000443/0000004962-26-000443-index.htm,history,2026-12
-2026-12-03,ALPX,exit_cfo_immediate,1.0,Alpex Acquisition Corp,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/2125551/000121390026126198/0001213900-26-126198-index.htm,history,2026-12
-2026-12-03,NCPL,exit_auditor_quit,1.0,Netcapital Inc.,exit_auditor_quit,https://www.sec.gov/Archives/edgar/data/1414767/000149315226055151/0001493152-26-055151-index.htm,history,2026-12
-2026-12-03,IDT,exit_segment_recast,1.0,IDT CORP,exit_segment_recast,https://www.sec.gov/Archives/edgar/data/1005731/000143774926038838/0001437749-26-038838-index.htm,history,2026-12
-2026-12-04,DMAC,exit_cfo_immediate,1.0,DiaMedica Therapeutics Inc.,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1401040/000143774926038859/0001437749-26-038859-index.htm,history,2026-12
-2026-12-04,NVDA,exit_late_review,1.0,NVIDIA CORP,exit_late_review,https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm,history,2026-12
-2026-12-04,AMT,exit_cfo_immediate,1.0,AMERICAN TOWER CORP /MA/,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1053507/000105350726000175/0001053507-26-000175-index.htm,history,2026-12
-2026-12-04,NVDA,exit_late_10q,1.0,NVIDIA CORP,exit_late_10q,https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm,history,2026-12
-2026-12-04,XE,exit_cfo_retire,1.0,"X-Energy, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/2088896/000208889626000010/0002088896-26-000010-index.htm,history,2026-12
-2026-12-07,AGXI,exit_fiscal_year,1.0,"ACE GREEN HOLDINGS, INC.",exit_fiscal_year,https://www.sec.gov/Archives/edgar/data/1882198/000175392626002347/0001753926-26-002347-index.htm,history,2026-12
-2026-12-07,ELMD,exit_cfo_retire,1.0,"Electromed, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1488917/000143774926038981/0001437749-26-038981-index.htm,history,2026-12
-2026-12-07,IMXI,exit_cfo_retire,1.0,"International Money Express, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1683695/000114036126047213/0001140361-26-047213-index.htm,history,2026-12
-2026-12-07,UAVS,exit_cfo_retire,1.0,AgEagle Aerial Systems Inc.,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/8504/000149315226055711/0001493152-26-055711-index.htm,history,2026-12
-2026-12-07,RARE,exit_cfo_retire,1.0,Ultragenyx Pharmaceutical Inc.,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1515673/000119312526488949/0001193125-26-488949-index.htm,history,2026-12
-2026-12-07,CYRX,exit_cfo_retire,1.0,"Cryoport, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1124524/000110465926135035/0001104659-26-135035-index.htm,history,2026-12
-2026-12-07,PTIV,exit_cfo_immediate,1.0,Pineapple Financial Inc.,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1938109/000149315226055518/0001493152-26-055518-index.htm,history,2026-12
-2026-12-07,XPL,exit_cfo_retire,1.0,SOLITARIO RESOURCES CORP.,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/917225/000165495426010377/0001654954-26-010377-index.htm,history,2026-12
-2026-12-07,FLS,exit_cfo_retire,1.0,FLOWSERVE CORP,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/30625/000162828026077705/0001628280-26-077705-index.htm,history,2026-12
-2026-12-07,KITT,exit_cfo_interim,1.0,"Nauticus Robotics, Inc.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1849820/000184982026000180/0001849820-26-000180-index.htm,history,2026-12
-2026-12-07,AGXI,exit_cfo_retire,1.0,"ACE GREEN HOLDINGS, INC.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1882198/000175392626002347/0001753926-26-002347-index.htm,history,2026-12
-2026-12-07,IMXI,exit_cfo_interim,1.0,"International Money Express, Inc.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1683695/000114036126047213/0001140361-26-047213-index.htm,history,2026-12
-2026-12-07,ASBP,exit_cfo_interim,1.0,"Aspire-Lakewood Holdings, Inc.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1847345/000149315226055685/0001493152-26-055685-index.htm,history,2026-12
-2026-12-07,AIAI,exit_cfo_immediate,1.0,AIAI Holdings Corp,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/2096362/000149315226055521/0001493152-26-055521-index.htm,history,2026-12
-2026-12-07,ATNI,exit_cfo_immediate,1.0,"ATN International, Inc.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/879585/000162828026077693/0001628280-26-077693-index.htm,history,2026-12
-2026-12-07,ARE,exit_cfo_retire,1.0,"ALEXANDRIA REAL ESTATE EQUITIES, INC.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1035443/000110465926135039/0001104659-26-135039-index.htm,history,2026-12
-2026-12-07,UAVS,exit_cfo_immediate,1.0,AgEagle Aerial Systems Inc.,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/8504/000149315226055711/0001493152-26-055711-index.htm,history,2026-12
-2026-12-08,LZB,exit_cfo_immediate,1.0,LA-Z-BOY INC,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/57131/000005713126000045/0000057131-26-000045-index.htm,history,2026-12
-2026-12-08,WSFS,exit_cfo_retire,1.0,WSFS FINANCIAL CORP,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/828944/000082894426000040/0000828944-26-000040-index.htm,history,2026-12
-2026-12-08,HII,exit_cfo_retire,1.0,"HUNTINGTON INGALLS INDUSTRIES, INC.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1501585/000150158526000063/0001501585-26-000063-index.htm,history,2026-12
-2026-12-08,PAR,exit_cfo_retire,1.0,PAR TECHNOLOGY CORP,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/708821/000070882126000119/0000708821-26-000119-index.htm,history,2026-12
-2026-12-08,GPC,exit_cfo_retire,1.0,GENUINE PARTS CO,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/40987/000119312526490278/0001193125-26-490278-index.htm,history,2026-12
-2026-12-08,CXDO,exit_cfo_immediate,1.0,"Crexendo, Inc.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1075736/000165495426010438/0001654954-26-010438-index.htm,history,2026-12
-2026-12-08,PLAY,exit_cfo_interim,1.0,"Dave & Buster's Entertainment, Inc.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1525769/000152576926000045/0001525769-26-000045-index.htm,history,2026-12
-2026-12-08,XTIA,exit_cfo_immediate,1.0,"XTI Aerospace, Inc.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1529113/000121390026127701/0001213900-26-127701-index.htm,history,2026-12
-2026-12-08,S,exit_cfo_immediate,1.0,"SentinelOne, Inc.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1583708/000158370826000067/0001583708-26-000067-index.htm,history,2026-12
-2026-12-08,XTIA,exit_cfo_retire,1.0,"XTI Aerospace, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1529113/000121390026127701/0001213900-26-127701-index.htm,history,2026-12
-2026-12-08,ESAB,exit_cfo_retire,1.0,ESAB Corp,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1877322/000121390026127449/0001213900-26-127449-index.htm,history,2026-12
-2026-12-08,BRC,exit_segment_recast,1.0,BRADY CORP,exit_segment_recast,https://www.sec.gov/Archives/edgar/data/746598/000074659826000060/0000746598-26-000060-index.htm,history,2026-12
-2026-12-08,TMUS,exit_cfo_immediate,1.0,"T-Mobile US, Inc.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1283699/000119312526491005/0001193125-26-491005-index.htm,history,2026-12
-2026-12-08,CXDO,exit_cfo_retire,1.0,"Crexendo, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1075736/000165495426010438/0001654954-26-010438-index.htm,history,2026-12
-2026-12-08,THRY,exit_cfo_immediate,1.0,"Thryv Holdings, Inc.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1556739/000114036126047404/0001140361-26-047404-index.htm,history,2026-12
-2026-12-08,WSFS,exit_cfo_interim,1.0,WSFS FINANCIAL CORP,exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/828944/000082894426000040/0000828944-26-000040-index.htm,history,2026-12
-2026-12-09,CPB,exit_segment_recast,1.0,CAMPBELL'S Co,exit_segment_recast,https://www.sec.gov/Archives/edgar/data/16732/000001673226000044/0000016732-26-000044-index.htm,history,2026-12
-2026-12-09,PR,exit_cfo_retire,1.0,Permian Resources Corp,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1658566/000165856626000128/0001658566-26-000128-index.htm,history,2026-12
-2026-12-09,SKIL,exit_segment_recast,1.0,Skillsoft Corp.,exit_segment_recast,https://www.sec.gov/Archives/edgar/data/1774675/000143774926039244/0001437749-26-039244-index.htm,history,2026-12
-2026-12-09,RAVE,exit_cfo_immediate,1.0,"RAVE RESTAURANT GROUP, INC.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/718332/000114036126047465/0001140361-26-047465-index.htm,history,2026-12
-2026-12-09,XE,exit_cfo_immediate,1.0,"X-Energy, Inc.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/2088896/000208889626000012/0002088896-26-000012-index.htm,history,2026-12
-2026-12-09,PR,exit_cfo_immediate,1.0,Permian Resources Corp,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1658566/000165856626000128/0001658566-26-000128-index.htm,history,2026-12
-2026-12-09,NTH,exit_cfo_immediate,1.0,"NTH CYCLE HOLDINGS, INC.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/2102713/000119312526492234/0001193125-26-492234-index.htm,history,2026-12
-2026-12-09,MOD,exit_cfo_immediate,1.0,"MODEXUS SOLUTIONS, INC.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/67347/000110465926135799/0001104659-26-135799-index.htm,history,2026-12
-2026-12-09,EXOD,exit_cfo_interim,1.0,"Exodus Movement, Inc.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1821534/000119312526492213/0001193125-26-492213-index.htm,history,2026-12
-2026-12-10,TRLN,exit_auditor_big4_out,1.0,"TREELINE BIOSCIENCES, INC.",exit_auditor_big4_out,https://www.sec.gov/Archives/edgar/data/1162194/000119312526493365/0001193125-26-493365-index.htm,history,2026-12
-2026-12-10,HUCK,exit_late_10q,1.0,"Huckleberry.ai, Inc.",exit_late_10q,https://www.sec.gov/Archives/edgar/data/1505952/000162828026078393/0001628280-26-078393-index.htm,history,2026-12
-2026-12-10,PPG,exit_cfo_retire,1.0,PPG INDUSTRIES INC,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/79879/000007987926000345/0000079879-26-000345-index.htm,history,2026-12
-2026-12-10,LMB,exit_cfo_retire,1.0,"Limbach Holdings, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1606163/000162828026078399/0001628280-26-078399-index.htm,history,2026-12
-2026-12-10,VYGR,exit_cfo_interim,1.0,"Voyager Therapeutics, Inc.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1640266/000119312526492671/0001193125-26-492671-index.htm,history,2026-12
-2026-12-10,BWXT,exit_cfo_retire,1.0,"BWX Technologies, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1486957/000110465926136103/0001104659-26-136103-index.htm,history,2026-12
-2026-12-10,SHBI,exit_cfo_retire,1.0,SHORE BANCSHARES INC,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1035092/000103509226000069/0001035092-26-000069-index.htm,history,2026-12
-2026-12-10,ALK,exit_cfo_retire,1.0,"ALASKA AIR GROUP, INC.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/766421/000076642126000052/0000766421-26-000052-index.htm,history,2026-12
-2026-12-10,TDW,exit_cfo_retire,1.0,TIDEWATER INC,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/98222/000110465926136260/0001104659-26-136260-index.htm,history,2026-12
-2026-12-10,CXW,exit_cfo_retire,1.0,"CoreCivic, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1070985/000119312526493174/0001193125-26-493174-index.htm,history,2026-12
-2026-12-10,CDP,exit_cfo_retire,1.0,COPT DEFENSE PROPERTIES,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/860546/000086054626000055/0000860546-26-000055-index.htm,history,2026-12
-2026-12-11,OPTT,exit_late_10q,1.0,"Ocean Power Technologies, Inc.",exit_late_10q,https://www.sec.gov/Archives/edgar/data/1378140/000149315226056492/0001493152-26-056492-index.htm,history,2026-12
-2026-12-11,TVE,exit_cfo_retire,1.0,Tennessee Valley Authority,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1376986/000137698626000043/0001376986-26-000043-index.htm,history,2026-12
-2026-12-11,ELWT,exit_cfo_retire,1.0,"Elauwit Connection, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/2063863/000110465926136599/0001104659-26-136599-index.htm,history,2026-12
-2026-12-11,PNW,exit_cfo_immediate,1.0,PINNACLE WEST CAPITAL CORP,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/764622/000076462226000056/0000764622-26-000056-index.htm,history,2026-12
-2026-12-11,GRDX,exit_auditor_quit,1.0,GridAI Power Corp.,exit_auditor_quit,https://www.sec.gov/Archives/edgar/data/1604191/000110465926136595/0001104659-26-136595-index.htm,history,2026-12
-2026-12-11,IMVT,exit_cfo_retire,1.0,"Immunovant, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1764013/000176401326000140/0001764013-26-000140-index.htm,history,2026-12
-2026-12-11,SBMT,exit_cfo_retire,1.0,SILVER BOW MINING CORP.,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/2067674/000153949726003305/0001539497-26-003305-index.htm,history,2026-12
-2026-12-11,FWRG,exit_cfo_retire,1.0,"First Watch Restaurant Group, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1789940/000178994026000106/0001789940-26-000106-index.htm,history,2026-12
-2026-12-14,SNUS-PH,exit_segment_recast,1.0,"Santander Holdings USA, Inc.",exit_segment_recast,https://www.sec.gov/Archives/edgar/data/811830/000081183026000061/0000811830-26-000061-index.htm,history,2026-12
-2026-12-14,IPWR,exit_cfo_immediate,1.0,Ideal Power Inc.,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1507957/000143774926039577/0001437749-26-039577-index.htm,history,2026-12
-2026-12-14,FLEX,exit_cfo_retire,1.0,FLEX LTD.,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/866374/000119312526495915/0001193125-26-495915-index.htm,history,2026-12
-2026-12-14,VBIO,exit_cfo_interim,1.0,"Valion Bio, Inc.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1787740/000168316826009502/0001683168-26-009502-index.htm,history,2026-12
-2026-12-14,CAPR,exit_cfo_immediate,1.0,"CAPRICOR THERAPEUTICS, INC.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1133869/000110465926136787/0001104659-26-136787-index.htm,history,2026-12
-2026-12-14,MSS,exit_nonreliance,1.0,Maison Solutions Inc.,exit_nonreliance,https://www.sec.gov/Archives/edgar/data/1892292/000121390026129070/0001213900-26-129070-index.htm,history,2026-12
-2026-12-14,FLEX,exit_cfo_immediate,1.0,FLEX LTD.,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/866374/000119312526495915/0001193125-26-495915-index.htm,history,2026-12
-2026-12-14,PLUG,exit_cfo_immediate,1.0,PLUG POWER INC,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1093691/000110465926136747/0001104659-26-136747-index.htm,history,2026-12
-2026-12-14,CHGG,exit_cfo_immediate,1.0,"CHEGG, INC",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1364954/000143774926039573/0001437749-26-039573-index.htm,history,2026-12
-2026-12-14,CPK,exit_cfo_retire,1.0,CHESAPEAKE UTILITIES CORP,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/19745/000162828026078740/0001628280-26-078740-index.htm,history,2026-12
-2026-12-14,LNC,exit_cfo_interim,1.0,LINCOLN NATIONAL CORP,exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/59558/000005955826000076/0000059558-26-000076-index.htm,history,2026-12
-2026-12-14,FTI,exit_cfo_retire,1.0,TechnipFMC plc,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1681459/000114036126048026/0001140361-26-048026-index.htm,history,2026-12
-2026-12-14,LNC,exit_cfo_retire,1.0,LINCOLN NATIONAL CORP,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/59558/000005955826000076/0000059558-26-000076-index.htm,history,2026-12
-2026-12-14,IPWR,exit_cfo_retire,1.0,Ideal Power Inc.,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1507957/000143774926039577/0001437749-26-039577-index.htm,history,2026-12
-2026-12-14,BTLN,exit_cfo_retire,1.0,"Brightline Interactive, Inc./NV",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1854445/000149315226056590/0001493152-26-056590-index.htm,history,2026-12
-2026-12-14,PLPC,exit_cfo_retire,1.0,PREFORMED LINE PRODUCTS CO,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/80035/000008003526000041/0000080035-26-000041-index.htm,history,2026-12
-2026-12-14,JNJ,exit_cfo_retire,1.0,JOHNSON & JOHNSON,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/200406/000020040626000221/0000200406-26-000221-index.htm,history,2026-12
-2026-12-14,BHF,exit_cfo_interim,1.0,"Brighthouse Financial, Inc.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1685040/000168504026000041/0001685040-26-000041-index.htm,history,2026-12
-2026-12-14,ESYN,exit_cfo_retire,1.0,EnerSyn Global Inc.,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1897245/000149315226056673/0001493152-26-056673-index.htm,history,2026-12
-2026-12-14,ELRY,exit_cfo_interim,1.0,"Elroy Air, Inc.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/2088805/000121390026129325/0001213900-26-129325-index.htm,history,2026-12
-2026-12-14,RCEL,exit_cfo_retire,1.0,"AVITA Medical, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1762303/000119312526496201/0001193125-26-496201-index.htm,history,2026-12
-2026-12-14,BTLN,exit_cfo_interim,1.0,"Brightline Interactive, Inc./NV",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1854445/000149315226056590/0001493152-26-056590-index.htm,history,2026-12
-2026-12-15,PRI,exit_cfo_retire,1.0,"Primerica, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1475922/000119312526496806/0001193125-26-496806-index.htm,history,2026-12
-2026-12-15,EHC,exit_cfo_retire,1.0,Encompass Health Corp,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/785161/000078516126000254/0000785161-26-000254-index.htm,history,2026-12
-2026-12-15,PHXE-P,exit_cfo_immediate,1.0,"Phoenix Energy One, LLC",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1818643/000119312526497523/0001193125-26-497523-index.htm,history,2026-12
-2026-12-15,BSRR,exit_cfo_retire,1.0,SIERRA BANCORP,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1130144/000143774926039758/0001437749-26-039758-index.htm,history,2026-12
-2026-12-15,CLDX,exit_cfo_retire,1.0,"Celldex Therapeutics, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/744218/000110465926137326/0001104659-26-137326-index.htm,history,2026-12
-2026-12-15,EHC,exit_cfo_immediate,1.0,Encompass Health Corp,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/785161/000078516126000254/0000785161-26-000254-index.htm,history,2026-12
-2026-12-15,CHYM,exit_cfo_interim,1.0,"Chime Financial, Inc.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1795586/000179558626000059/0001795586-26-000059-index.htm,history,2026-12
-2026-12-15,NUE,exit_cfo_retire,1.0,NUCOR CORP,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/73309/000119312526496745/0001193125-26-496745-index.htm,history,2026-12
-2026-12-15,YYAI,exit_late_10q,1.0,AIRWA INC.,exit_late_10q,https://www.sec.gov/Archives/edgar/data/1674440/000149315226056905/0001493152-26-056905-index.htm,history,2026-12
-2026-12-15,MSS,exit_late_10q,1.0,Maison Solutions Inc.,exit_late_10q,https://www.sec.gov/Archives/edgar/data/1892292/000121390026129690/0001213900-26-129690-index.htm,history,2026-12
-2026-12-15,LIMN,exit_cfo_immediate,1.0,"Liminatus Pharma, Inc.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1971387/000110465926137341/0001104659-26-137341-index.htm,history,2026-12
+2026-12-01 00:00:00,EGP,exit_cfo_retire,1.0,EASTGROUP PROPERTIES INC,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/49600/000162828026076467/0001628280-26-076467-index.htm,history,2026-12
+2026-12-01 00:00:00,ENHA,exit_cfo_interim,1.0,Enhanced Group Inc.,exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1956439/000162828026076523/0001628280-26-076523-index.htm,history,2026-12
+2026-12-01 00:00:00,BTGO,exit_cfo_interim,1.0,"BITGO HOLDINGS, INC.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1740604/000174060426000073/0001740604-26-000073-index.htm,history,2026-12
+2026-12-01 00:00:00,NB,exit_cfo_retire,1.0,NIOCORP DEVELOPMENTS LTD,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1512228/000153949726003139/0001539497-26-003139-index.htm,history,2026-12
+2026-12-01 00:00:00,DRI,exit_cfo_immediate,1.0,DARDEN RESTAURANTS INC,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/940944/000094094426000063/0000940944-26-000063-index.htm,history,2026-12
+2026-12-01 00:00:00,VSTS,exit_cfo_interim,1.0,Vestis Corp,exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1967649/000162828026076329/0001628280-26-076329-index.htm,history,2026-12
+2026-12-01 00:00:00,PTIV,exit_late_10k,1.0,Pineapple Financial Inc.,exit_late_10k,https://www.sec.gov/Archives/edgar/data/1938109/000149315226054841/0001493152-26-054841-index.htm,history,2026-12
+2026-12-02 00:00:00,NTSK,exit_cfo_retire,1.0,Netskope Inc,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/2063196/000119312526485197/0001193125-26-485197-index.htm,history,2026-12
+2026-12-02 00:00:00,CLF,exit_cfo_retire,1.0,CLEVELAND-CLIFFS INC.,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/764065/000076406526000119/0000764065-26-000119-index.htm,history,2026-12
+2026-12-02 00:00:00,FUL,exit_cfo_immediate,1.0,FULLER H B CO,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/39368/000143774926038626/0001437749-26-038626-index.htm,history,2026-12
+2026-12-02 00:00:00,ACHR,exit_cfo_interim,1.0,Archer Aviation Inc.,exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1824502/000110465926133615/0001104659-26-133615-index.htm,history,2026-12
+2026-12-02 00:00:00,GLW,exit_cfo_immediate,1.0,CORNING INC /NY,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/24741/000120677426000621/0001206774-26-000621-index.htm,history,2026-12
+2026-12-02 00:00:00,FUL,exit_cfo_retire,1.0,FULLER H B CO,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/39368/000143774926038626/0001437749-26-038626-index.htm,history,2026-12
+2026-12-02 00:00:00,CLF,exit_cfo_immediate,1.0,CLEVELAND-CLIFFS INC.,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/764065/000076406526000119/0000764065-26-000119-index.htm,history,2026-12
+2026-12-02 00:00:00,COPL,exit_cfo_immediate,1.0,Copley Acquisition Corp,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/2045473/000182912626013009/0001829126-26-013009-index.htm,history,2026-12
+2026-12-02 00:00:00,ENB,exit_cfo_retire,1.0,ENBRIDGE INC,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/895728/000110465926133822/0001104659-26-133822-index.htm,history,2026-12
+2026-12-02 00:00:00,SUPA,exit_cfo_retire,1.0,"Superplanet, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1621672/000143774926038615/0001437749-26-038615-index.htm,history,2026-12
+2026-12-03 00:00:00,IDT,exit_segment_recast,1.0,IDT CORP,exit_segment_recast,https://www.sec.gov/Archives/edgar/data/1005731/000143774926038838/0001437749-26-038838-index.htm,history,2026-12
+2026-12-03 00:00:00,CNXC,exit_cfo_immediate,1.0,Concentrix Corp,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1803599/000180359926000164/0001803599-26-000164-index.htm,history,2026-12
+2026-12-03 00:00:00,CNMD,exit_cfo_retire,1.0,CONMED Corp,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/816956/000081695626000117/0000816956-26-000117-index.htm,history,2026-12
+2026-12-03 00:00:00,NCPL,exit_auditor_quit,1.0,Netcapital Inc.,exit_auditor_quit,https://www.sec.gov/Archives/edgar/data/1414767/000149315226055151/0001493152-26-055151-index.htm,history,2026-12
+2026-12-03 00:00:00,GHI,exit_cfo_interim,1.0,Greystone Housing Impact Investors LP,exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1059142/000119312526487030/0001193125-26-487030-index.htm,history,2026-12
+2026-12-03 00:00:00,AXP,exit_cfo_retire,1.0,AMERICAN EXPRESS CO,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/4962/000000496226000443/0000004962-26-000443-index.htm,history,2026-12
+2026-12-03 00:00:00,CNXC,exit_cfo_retire,1.0,Concentrix Corp,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1803599/000180359926000164/0001803599-26-000164-index.htm,history,2026-12
+2026-12-03 00:00:00,NKTR,exit_cfo_interim,1.0,NEKTAR THERAPEUTICS,exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/906709/000121390026126509/0001213900-26-126509-index.htm,history,2026-12
+2026-12-03 00:00:00,HRMY,exit_cfo_retire,1.0,"Harmony Biosciences Holdings, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1802665/000110465926134108/0001104659-26-134108-index.htm,history,2026-12
+2026-12-03 00:00:00,ALPX,exit_cfo_immediate,1.0,Alpex Acquisition Corp,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/2125551/000121390026126198/0001213900-26-126198-index.htm,history,2026-12
+2026-12-03 00:00:00,SFNC,exit_cfo_retire,1.0,SIMMONS FIRST NATIONAL CORP,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/90498/000119312526487154/0001193125-26-487154-index.htm,history,2026-12
+2026-12-04 00:00:00,NVDA,exit_late_review,1.0,NVIDIA CORP,exit_late_review,https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm,history,2026-12
+2026-12-04 00:00:00,NVDA,exit_late_10q,1.0,NVIDIA CORP,exit_late_10q,https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm,history,2026-12
+2026-12-04 00:00:00,DMAC,exit_cfo_immediate,1.0,DiaMedica Therapeutics Inc.,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1401040/000143774926038859/0001437749-26-038859-index.htm,history,2026-12
+2026-12-04 00:00:00,AMT,exit_cfo_immediate,1.0,AMERICAN TOWER CORP /MA/,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1053507/000105350726000175/0001053507-26-000175-index.htm,history,2026-12
+2026-12-04 00:00:00,XE,exit_cfo_retire,1.0,"X-Energy, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/2088896/000208889626000010/0002088896-26-000010-index.htm,history,2026-12
+2026-12-07 00:00:00,AGXI,exit_cfo_retire,1.0,"ACE GREEN HOLDINGS, INC.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1882198/000175392626002347/0001753926-26-002347-index.htm,history,2026-12
+2026-12-07 00:00:00,ARE,exit_cfo_retire,1.0,"ALEXANDRIA REAL ESTATE EQUITIES, INC.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1035443/000110465926135039/0001104659-26-135039-index.htm,history,2026-12
+2026-12-07 00:00:00,UAVS,exit_cfo_retire,1.0,AgEagle Aerial Systems Inc.,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/8504/000149315226055711/0001493152-26-055711-index.htm,history,2026-12
+2026-12-07 00:00:00,IMXI,exit_cfo_interim,1.0,"International Money Express, Inc.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1683695/000114036126047213/0001140361-26-047213-index.htm,history,2026-12
+2026-12-07 00:00:00,XPL,exit_cfo_retire,1.0,SOLITARIO RESOURCES CORP.,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/917225/000165495426010377/0001654954-26-010377-index.htm,history,2026-12
+2026-12-07 00:00:00,ELMD,exit_cfo_retire,1.0,"Electromed, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1488917/000143774926038981/0001437749-26-038981-index.htm,history,2026-12
+2026-12-07 00:00:00,RARE,exit_cfo_retire,1.0,Ultragenyx Pharmaceutical Inc.,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1515673/000119312526488949/0001193125-26-488949-index.htm,history,2026-12
+2026-12-07 00:00:00,IMXI,exit_cfo_retire,1.0,"International Money Express, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1683695/000114036126047213/0001140361-26-047213-index.htm,history,2026-12
+2026-12-07 00:00:00,FLS,exit_cfo_retire,1.0,FLOWSERVE CORP,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/30625/000162828026077705/0001628280-26-077705-index.htm,history,2026-12
+2026-12-07 00:00:00,CYRX,exit_cfo_retire,1.0,"Cryoport, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1124524/000110465926135035/0001104659-26-135035-index.htm,history,2026-12
+2026-12-07 00:00:00,KITT,exit_cfo_interim,1.0,"Nauticus Robotics, Inc.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1849820/000184982026000180/0001849820-26-000180-index.htm,history,2026-12
+2026-12-07 00:00:00,ASBP,exit_cfo_interim,1.0,"Aspire-Lakewood Holdings, Inc.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1847345/000149315226055685/0001493152-26-055685-index.htm,history,2026-12
+2026-12-07 00:00:00,PTIV,exit_cfo_immediate,1.0,Pineapple Financial Inc.,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1938109/000149315226055518/0001493152-26-055518-index.htm,history,2026-12
+2026-12-07 00:00:00,AGXI,exit_fiscal_year,1.0,"ACE GREEN HOLDINGS, INC.",exit_fiscal_year,https://www.sec.gov/Archives/edgar/data/1882198/000175392626002347/0001753926-26-002347-index.htm,history,2026-12
+2026-12-07 00:00:00,AIAI,exit_cfo_immediate,1.0,AIAI Holdings Corp,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/2096362/000149315226055521/0001493152-26-055521-index.htm,history,2026-12
+2026-12-07 00:00:00,ATNI,exit_cfo_immediate,1.0,"ATN International, Inc.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/879585/000162828026077693/0001628280-26-077693-index.htm,history,2026-12
+2026-12-07 00:00:00,UAVS,exit_cfo_immediate,1.0,AgEagle Aerial Systems Inc.,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/8504/000149315226055711/0001493152-26-055711-index.htm,history,2026-12
+2026-12-08 00:00:00,CXDO,exit_cfo_immediate,1.0,"Crexendo, Inc.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1075736/000165495426010438/0001654954-26-010438-index.htm,history,2026-12
+2026-12-08 00:00:00,WSFS,exit_cfo_retire,1.0,WSFS FINANCIAL CORP,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/828944/000082894426000040/0000828944-26-000040-index.htm,history,2026-12
+2026-12-08 00:00:00,GPC,exit_cfo_retire,1.0,GENUINE PARTS CO,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/40987/000119312526490278/0001193125-26-490278-index.htm,history,2026-12
+2026-12-08 00:00:00,TMUS,exit_cfo_immediate,1.0,"T-Mobile US, Inc.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1283699/000119312526491005/0001193125-26-491005-index.htm,history,2026-12
+2026-12-08 00:00:00,CXDO,exit_cfo_retire,1.0,"Crexendo, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1075736/000165495426010438/0001654954-26-010438-index.htm,history,2026-12
+2026-12-08 00:00:00,PAR,exit_cfo_retire,1.0,PAR TECHNOLOGY CORP,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/708821/000070882126000119/0000708821-26-000119-index.htm,history,2026-12
+2026-12-08 00:00:00,BRC,exit_segment_recast,1.0,BRADY CORP,exit_segment_recast,https://www.sec.gov/Archives/edgar/data/746598/000074659826000060/0000746598-26-000060-index.htm,history,2026-12
+2026-12-08 00:00:00,S,exit_cfo_immediate,1.0,"SentinelOne, Inc.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1583708/000158370826000067/0001583708-26-000067-index.htm,history,2026-12
+2026-12-08 00:00:00,XTIA,exit_cfo_retire,1.0,"XTI Aerospace, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1529113/000121390026127701/0001213900-26-127701-index.htm,history,2026-12
+2026-12-08 00:00:00,XTIA,exit_cfo_immediate,1.0,"XTI Aerospace, Inc.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1529113/000121390026127701/0001213900-26-127701-index.htm,history,2026-12
+2026-12-08 00:00:00,PLAY,exit_cfo_interim,1.0,"Dave & Buster's Entertainment, Inc.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1525769/000152576926000045/0001525769-26-000045-index.htm,history,2026-12
+2026-12-08 00:00:00,WSFS,exit_cfo_interim,1.0,WSFS FINANCIAL CORP,exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/828944/000082894426000040/0000828944-26-000040-index.htm,history,2026-12
+2026-12-08 00:00:00,HII,exit_cfo_retire,1.0,"HUNTINGTON INGALLS INDUSTRIES, INC.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1501585/000150158526000063/0001501585-26-000063-index.htm,history,2026-12
+2026-12-08 00:00:00,ESAB,exit_cfo_retire,1.0,ESAB Corp,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1877322/000121390026127449/0001213900-26-127449-index.htm,history,2026-12
+2026-12-08 00:00:00,THRY,exit_cfo_immediate,1.0,"Thryv Holdings, Inc.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1556739/000114036126047404/0001140361-26-047404-index.htm,history,2026-12
+2026-12-08 00:00:00,LZB,exit_cfo_immediate,1.0,LA-Z-BOY INC,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/57131/000005713126000045/0000057131-26-000045-index.htm,history,2026-12
+2026-12-09 00:00:00,PR,exit_cfo_retire,1.0,Permian Resources Corp,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1658566/000165856626000128/0001658566-26-000128-index.htm,history,2026-12
+2026-12-09 00:00:00,SKIL,exit_segment_recast,1.0,Skillsoft Corp.,exit_segment_recast,https://www.sec.gov/Archives/edgar/data/1774675/000143774926039244/0001437749-26-039244-index.htm,history,2026-12
+2026-12-09 00:00:00,RAVE,exit_cfo_immediate,1.0,"RAVE RESTAURANT GROUP, INC.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/718332/000114036126047465/0001140361-26-047465-index.htm,history,2026-12
+2026-12-09 00:00:00,EXOD,exit_cfo_interim,1.0,"Exodus Movement, Inc.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1821534/000119312526492213/0001193125-26-492213-index.htm,history,2026-12
+2026-12-09 00:00:00,MOD,exit_cfo_immediate,1.0,"MODEXUS SOLUTIONS, INC.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/67347/000110465926135799/0001104659-26-135799-index.htm,history,2026-12
+2026-12-09 00:00:00,NTH,exit_cfo_immediate,1.0,"NTH CYCLE HOLDINGS, INC.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/2102713/000119312526492234/0001193125-26-492234-index.htm,history,2026-12
+2026-12-09 00:00:00,CPB,exit_segment_recast,1.0,CAMPBELL'S Co,exit_segment_recast,https://www.sec.gov/Archives/edgar/data/16732/000001673226000044/0000016732-26-000044-index.htm,history,2026-12
+2026-12-09 00:00:00,PR,exit_cfo_immediate,1.0,Permian Resources Corp,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1658566/000165856626000128/0001658566-26-000128-index.htm,history,2026-12
+2026-12-09 00:00:00,XE,exit_cfo_immediate,1.0,"X-Energy, Inc.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/2088896/000208889626000012/0002088896-26-000012-index.htm,history,2026-12
+2026-12-10 00:00:00,ALK,exit_cfo_retire,1.0,"ALASKA AIR GROUP, INC.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/766421/000076642126000052/0000766421-26-000052-index.htm,history,2026-12
+2026-12-10 00:00:00,VYGR,exit_cfo_interim,1.0,"Voyager Therapeutics, Inc.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1640266/000119312526492671/0001193125-26-492671-index.htm,history,2026-12
+2026-12-10 00:00:00,TDW,exit_cfo_retire,1.0,TIDEWATER INC,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/98222/000110465926136260/0001104659-26-136260-index.htm,history,2026-12
+2026-12-10 00:00:00,LMB,exit_cfo_retire,1.0,"Limbach Holdings, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1606163/000162828026078399/0001628280-26-078399-index.htm,history,2026-12
+2026-12-10 00:00:00,CXW,exit_cfo_retire,1.0,"CoreCivic, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1070985/000119312526493174/0001193125-26-493174-index.htm,history,2026-12
+2026-12-10 00:00:00,PPG,exit_cfo_retire,1.0,PPG INDUSTRIES INC,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/79879/000007987926000345/0000079879-26-000345-index.htm,history,2026-12
+2026-12-10 00:00:00,BWXT,exit_cfo_retire,1.0,"BWX Technologies, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1486957/000110465926136103/0001104659-26-136103-index.htm,history,2026-12
+2026-12-10 00:00:00,CDP,exit_cfo_retire,1.0,COPT DEFENSE PROPERTIES,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/860546/000086054626000055/0000860546-26-000055-index.htm,history,2026-12
+2026-12-10 00:00:00,TRLN,exit_auditor_big4_out,1.0,"TREELINE BIOSCIENCES, INC.",exit_auditor_big4_out,https://www.sec.gov/Archives/edgar/data/1162194/000119312526493365/0001193125-26-493365-index.htm,history,2026-12
+2026-12-10 00:00:00,HUCK,exit_late_10q,1.0,"Huckleberry.ai, Inc.",exit_late_10q,https://www.sec.gov/Archives/edgar/data/1505952/000162828026078393/0001628280-26-078393-index.htm,history,2026-12
+2026-12-10 00:00:00,SHBI,exit_cfo_retire,1.0,SHORE BANCSHARES INC,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1035092/000103509226000069/0001035092-26-000069-index.htm,history,2026-12
+2026-12-11 00:00:00,ELWT,exit_cfo_retire,1.0,"Elauwit Connection, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/2063863/000110465926136599/0001104659-26-136599-index.htm,history,2026-12
+2026-12-11 00:00:00,IMVT,exit_cfo_retire,1.0,"Immunovant, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1764013/000176401326000140/0001764013-26-000140-index.htm,history,2026-12
+2026-12-11 00:00:00,TVE,exit_cfo_retire,1.0,Tennessee Valley Authority,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1376986/000137698626000043/0001376986-26-000043-index.htm,history,2026-12
+2026-12-11 00:00:00,GRDX,exit_auditor_quit,1.0,GridAI Power Corp.,exit_auditor_quit,https://www.sec.gov/Archives/edgar/data/1604191/000110465926136595/0001104659-26-136595-index.htm,history,2026-12
+2026-12-11 00:00:00,PNW,exit_cfo_immediate,1.0,PINNACLE WEST CAPITAL CORP,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/764622/000076462226000056/0000764622-26-000056-index.htm,history,2026-12
+2026-12-11 00:00:00,SBMT,exit_cfo_retire,1.0,SILVER BOW MINING CORP.,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/2067674/000153949726003305/0001539497-26-003305-index.htm,history,2026-12
+2026-12-11 00:00:00,FWRG,exit_cfo_retire,1.0,"First Watch Restaurant Group, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1789940/000178994026000106/0001789940-26-000106-index.htm,history,2026-12
+2026-12-11 00:00:00,OPTT,exit_late_10q,1.0,"Ocean Power Technologies, Inc.",exit_late_10q,https://www.sec.gov/Archives/edgar/data/1378140/000149315226056492/0001493152-26-056492-index.htm,history,2026-12
+2026-12-14 00:00:00,IPWR,exit_cfo_retire,1.0,Ideal Power Inc.,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1507957/000143774926039577/0001437749-26-039577-index.htm,history,2026-12
+2026-12-14 00:00:00,CPK,exit_cfo_retire,1.0,CHESAPEAKE UTILITIES CORP,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/19745/000162828026078740/0001628280-26-078740-index.htm,history,2026-12
+2026-12-14 00:00:00,BTLN,exit_cfo_retire,1.0,"Brightline Interactive, Inc./NV",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1854445/000149315226056590/0001493152-26-056590-index.htm,history,2026-12
+2026-12-14 00:00:00,SNUS-PH,exit_segment_recast,1.0,"Santander Holdings USA, Inc.",exit_segment_recast,https://www.sec.gov/Archives/edgar/data/811830/000081183026000061/0000811830-26-000061-index.htm,history,2026-12
+2026-12-14 00:00:00,IPWR,exit_cfo_immediate,1.0,Ideal Power Inc.,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1507957/000143774926039577/0001437749-26-039577-index.htm,history,2026-12
+2026-12-14 00:00:00,LNC,exit_cfo_retire,1.0,LINCOLN NATIONAL CORP,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/59558/000005955826000076/0000059558-26-000076-index.htm,history,2026-12
+2026-12-14 00:00:00,FTI,exit_cfo_retire,1.0,TechnipFMC plc,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1681459/000114036126048026/0001140361-26-048026-index.htm,history,2026-12
+2026-12-14 00:00:00,CHGG,exit_cfo_immediate,1.0,"CHEGG, INC",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1364954/000143774926039573/0001437749-26-039573-index.htm,history,2026-12
+2026-12-14 00:00:00,PLPC,exit_cfo_retire,1.0,PREFORMED LINE PRODUCTS CO,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/80035/000008003526000041/0000080035-26-000041-index.htm,history,2026-12
+2026-12-14 00:00:00,FLEX,exit_cfo_retire,1.0,FLEX LTD.,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/866374/000119312526495915/0001193125-26-495915-index.htm,history,2026-12
+2026-12-14 00:00:00,PLUG,exit_cfo_immediate,1.0,PLUG POWER INC,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1093691/000110465926136747/0001104659-26-136747-index.htm,history,2026-12
+2026-12-14 00:00:00,LNC,exit_cfo_interim,1.0,LINCOLN NATIONAL CORP,exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/59558/000005955826000076/0000059558-26-000076-index.htm,history,2026-12
+2026-12-14 00:00:00,ELRY,exit_cfo_interim,1.0,"Elroy Air, Inc.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/2088805/000121390026129325/0001213900-26-129325-index.htm,history,2026-12
+2026-12-14 00:00:00,BTLN,exit_cfo_interim,1.0,"Brightline Interactive, Inc./NV",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1854445/000149315226056590/0001493152-26-056590-index.htm,history,2026-12
+2026-12-14 00:00:00,BHF,exit_cfo_interim,1.0,"Brighthouse Financial, Inc.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1685040/000168504026000041/0001685040-26-000041-index.htm,history,2026-12
+2026-12-14 00:00:00,FLEX,exit_cfo_immediate,1.0,FLEX LTD.,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/866374/000119312526495915/0001193125-26-495915-index.htm,history,2026-12
+2026-12-14 00:00:00,ESYN,exit_cfo_retire,1.0,EnerSyn Global Inc.,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1897245/000149315226056673/0001493152-26-056673-index.htm,history,2026-12
+2026-12-14 00:00:00,RCEL,exit_cfo_retire,1.0,"AVITA Medical, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1762303/000119312526496201/0001193125-26-496201-index.htm,history,2026-12
+2026-12-14 00:00:00,MSS,exit_nonreliance,1.0,Maison Solutions Inc.,exit_nonreliance,https://www.sec.gov/Archives/edgar/data/1892292/000121390026129070/0001213900-26-129070-index.htm,history,2026-12
+2026-12-14 00:00:00,VBIO,exit_cfo_interim,1.0,"Valion Bio, Inc.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1787740/000168316826009502/0001683168-26-009502-index.htm,history,2026-12
+2026-12-14 00:00:00,CAPR,exit_cfo_immediate,1.0,"CAPRICOR THERAPEUTICS, INC.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1133869/000110465926136787/0001104659-26-136787-index.htm,history,2026-12
+2026-12-14 00:00:00,JNJ,exit_cfo_retire,1.0,JOHNSON & JOHNSON,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/200406/000020040626000221/0000200406-26-000221-index.htm,history,2026-12
+2026-12-15 00:00:00,PHXE-P,exit_cfo_immediate,1.0,"Phoenix Energy One, LLC",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1818643/000119312526497523/0001193125-26-497523-index.htm,history,2026-12
+2026-12-15 00:00:00,EHC,exit_cfo_immediate,1.0,Encompass Health Corp,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/785161/000078516126000254/0000785161-26-000254-index.htm,history,2026-12
+2026-12-15 00:00:00,CHYM,exit_cfo_interim,1.0,"Chime Financial, Inc.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1795586/000179558626000059/0001795586-26-000059-index.htm,history,2026-12
+2026-12-15 00:00:00,EHC,exit_cfo_retire,1.0,Encompass Health Corp,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/785161/000078516126000254/0000785161-26-000254-index.htm,history,2026-12
+2026-12-15 00:00:00,LIMN,exit_cfo_immediate,1.0,"Liminatus Pharma, Inc.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1971387/000110465926137341/0001104659-26-137341-index.htm,history,2026-12
+2026-12-15 00:00:00,CLDX,exit_cfo_retire,1.0,"Celldex Therapeutics, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/744218/000110465926137326/0001104659-26-137326-index.htm,history,2026-12
+2026-12-15 00:00:00,PRI,exit_cfo_retire,1.0,"Primerica, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1475922/000119312526496806/0001193125-26-496806-index.htm,history,2026-12
+2026-12-15 00:00:00,BSRR,exit_cfo_retire,1.0,SIERRA BANCORP,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1130144/000143774926039758/0001437749-26-039758-index.htm,history,2026-12
+2026-12-15 00:00:00,YYAI,exit_late_10q,1.0,AIRWA INC.,exit_late_10q,https://www.sec.gov/Archives/edgar/data/1674440/000149315226056905/0001493152-26-056905-index.htm,history,2026-12
+2026-12-15 00:00:00,MSS,exit_late_10q,1.0,Maison Solutions Inc.,exit_late_10q,https://www.sec.gov/Archives/edgar/data/1892292/000121390026129690/0001213900-26-129690-index.htm,history,2026-12
+2026-12-15 00:00:00,NUE,exit_cfo_retire,1.0,NUCOR CORP,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/73309/000119312526496745/0001193125-26-496745-index.htm,history,2026-12
+2026-12-16 00:00:00,IHT,exit_late_10q,1.0,INNSUITES HOSPITALITY TRUST,exit_late_10q,https://www.sec.gov/Archives/edgar/data/82473/000149315226057078/0001493152-26-057078-index.htm,history,2026-12
+2026-12-16 00:00:00,BXC,exit_cfo_retire,1.0,BlueLinx Holdings Inc.,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1301787/000110465926137883/0001104659-26-137883-index.htm,history,2026-12
+2026-12-16 00:00:00,COHU,exit_cfo_immediate,1.0,COHU INC,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/21535/000143774926040032/0001437749-26-040032-index.htm,history,2026-12
+2026-12-16 00:00:00,GVAI,exit_auditor_quit,1.0,Goodvision AI Holding Ltd,exit_auditor_quit,https://www.sec.gov/Archives/edgar/data/2026767/000149315226057073/0001493152-26-057073-index.htm,history,2026-12
+2026-12-16 00:00:00,KBR,exit_fiscal_year,1.0,"KBR, INC.",exit_fiscal_year,https://www.sec.gov/Archives/edgar/data/1357615/000114036126048343/0001140361-26-048343-index.htm,history,2026-12
+2026-12-16 00:00:00,FOXA,exit_segment_recast,1.0,Fox Corp,exit_segment_recast,https://www.sec.gov/Archives/edgar/data/1754301/000162828026079728/0001628280-26-079728-index.htm,history,2026-12
+2026-12-16 00:00:00,GL,exit_cfo_retire,1.0,GLOBE LIFE INC.,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/320335/000032033526000240/0000320335-26-000240-index.htm,history,2026-12
+2026-12-16 00:00:00,AIRE,exit_cfo_interim,1.0,reAlpha Tech Corp.,exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1859199/000121390026130172/0001213900-26-130172-index.htm,history,2026-12
+2026-12-16 00:00:00,AIN,exit_cfo_interim,1.0,"ALBANY INNOVATIVE MATERIALS, INC. /DE/",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/819793/000162828026079551/0001628280-26-079551-index.htm,history,2026-12
+2026-12-16 00:00:00,CVBF,exit_cfo_retire,1.0,CVB FINANCIAL CORP,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/354647/000119312526499475/0001193125-26-499475-index.htm,history,2026-12
+2026-12-17 00:00:00,TUSK,exit_cfo_interim,1.0,"MAMMOTH ENERGY SERVICES, INC.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1679268/000162828026079978/0001628280-26-079978-index.htm,history,2026-12
+2026-12-17 00:00:00,DJT,exit_cfo_immediate,1.0,Trump Media & Technology Group Corp.,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1849635/000143774926040069/0001437749-26-040069-index.htm,history,2026-12
+2026-12-17 00:00:00,VRRM,exit_cfo_interim,1.0,VERRA MOBILITY Corp,exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1682745/000119312526501436/0001193125-26-501436-index.htm,history,2026-12
+2026-12-17 00:00:00,OPTU,exit_cfo_retire,1.0,"Optimum Communications, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/0001213900-26-130300-index.htm,history,2026-12
+2026-12-17 00:00:00,GTE,exit_cfo_immediate,1.0,GRAN TIERRA ENERGY INC.,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1273441/000119312526499979/0001193125-26-499979-index.htm,history,2026-12
+2026-12-17 00:00:00,PSN,exit_cfo_interim,1.0,PARSONS CORP,exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/275880/000119312526500274/0001193125-26-500274-index.htm,history,2026-12
+2026-12-17 00:00:00,VRRM,exit_cfo_immediate,1.0,VERRA MOBILITY Corp,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1682745/000119312526501436/0001193125-26-501436-index.htm,history,2026-12
+2026-12-17 00:00:00,GWW,exit_cfo_interim,1.0,"W.W. GRAINGER, INC.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/277135/000027713526000100/0000277135-26-000100-index.htm,history,2026-12
+2026-12-17 00:00:00,BRTX,exit_nonreliance,1.0,"BioRestorative Therapies, Inc.",exit_nonreliance,https://www.sec.gov/Archives/edgar/data/1505497/000121390026130203/0001213900-26-130203-index.htm,history,2026-12
+2026-12-17 00:00:00,MODD,exit_auditor_quit,1.0,"Modular Medical, Inc.",exit_auditor_quit,https://www.sec.gov/Archives/edgar/data/1074871/000121390026130533/0001213900-26-130533-index.htm,history,2026-12
+2026-12-17 00:00:00,TUSK,exit_cfo_immediate,1.0,"MAMMOTH ENERGY SERVICES, INC.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1679268/000162828026079978/0001628280-26-079978-index.htm,history,2026-12
+2026-12-17 00:00:00,BNC,exit_fiscal_year,1.0,BNB Standard Corp,exit_fiscal_year,https://www.sec.gov/Archives/edgar/data/1482541/000148254126000103/0001482541-26-000103-index.htm,history,2026-12
+2026-12-17 00:00:00,FDS,exit_segment_recast,1.0,FACTSET RESEARCH SYSTEMS INC,exit_segment_recast,https://www.sec.gov/Archives/edgar/data/1013237/000162828026079909/0001628280-26-079909-index.htm,history,2026-12
+2026-12-17 00:00:00,CNOB,exit_cfo_retire,1.0,"ConnectOne Bancorp, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/712771/000143774926040158/0001437749-26-040158-index.htm,history,2026-12
+2026-12-17 00:00:00,FLOC,exit_cfo_retire,1.0,Flowco Holdings Inc.,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/2035149/000119312526499667/0001193125-26-499667-index.htm,history,2026-12
+2026-12-17 00:00:00,TRAX,exit_cfo_immediate,1.0,"First Tracks Biotherapeutics, Inc.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/2091349/000119312526501348/0001193125-26-501348-index.htm,history,2026-12
+2026-12-17 00:00:00,TFSL,exit_cfo_retire,1.0,TFS Financial CORP,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1381668/000138166826000054/0001381668-26-000054-index.htm,history,2026-12
+2026-12-17 00:00:00,BCBP,exit_cfo_retire,1.0,BCB BANCORP INC,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1228454/000119312526501217/0001193125-26-501217-index.htm,history,2026-12
+2026-12-17 00:00:00,AD,exit_cfo_retire,1.0,"ARRAY DIGITAL INFRASTRUCTURE, INC.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/821130/000082113026000056/0000821130-26-000056-index.htm,history,2026-12
+2026-12-17 00:00:00,PIII,exit_cfo_retire,1.0,P3 Health Partners Inc.,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1832511/000183251126000048/0001832511-26-000048-index.htm,history,2026-12
+2026-12-17 00:00:00,TRAX,exit_cfo_retire,1.0,"First Tracks Biotherapeutics, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/2091349/000119312526501348/0001193125-26-501348-index.htm,history,2026-12
+2026-12-18 00:00:00,KLAC,exit_cfo_immediate,1.0,KLA CORP,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/319201/000119312526501779/0001193125-26-501779-index.htm,history,2026-12
+2026-12-18 00:00:00,KLAC,exit_cfo_retire,1.0,KLA CORP,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/319201/000119312526501779/0001193125-26-501779-index.htm,history,2026-12
+2026-12-18 00:00:00,CVI,exit_cfo_interim,1.0,CVR ENERGY INC,exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1376139/000137613926000060/0001376139-26-000060-index.htm,history,2026-12
+2026-12-18 00:00:00,TREE,exit_cfo_retire,1.0,"LendingTree, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1434621/000168316826009663/0001683168-26-009663-index.htm,history,2026-12
+2026-12-18 00:00:00,SLTE,exit_cfo_immediate,1.0,"Fulcrum Therapeutics, Inc.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1680581/000119312526503413/0001193125-26-503413-index.htm,history,2026-12
+2026-12-18 00:00:00,OLOX,exit_nonreliance,1.0,OLENOX INDUSTRIES INC.,exit_nonreliance,https://www.sec.gov/Archives/edgar/data/1023994/000121390026130985/0001213900-26-130985-index.htm,history,2026-12
+2026-12-18 00:00:00,PUSA,exit_cfo_interim,1.0,Powerus Corp,exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/2009312/000149315226057403/0001493152-26-057403-index.htm,history,2026-12
+2026-12-18 00:00:00,GNPX,exit_cfo_retire,1.0,"Genprex, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1595248/000143774926040307/0001437749-26-040307-index.htm,history,2026-12
+2026-12-18 00:00:00,SLTE,exit_auditor_quit,1.0,"Fulcrum Therapeutics, Inc.",exit_auditor_quit,https://www.sec.gov/Archives/edgar/data/1680581/000119312526503413/0001193125-26-503413-index.htm,history,2026-12
+2026-12-18 00:00:00,PUSA,exit_cfo_retire,1.0,Powerus Corp,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/2009312/000149315226057403/0001493152-26-057403-index.htm,history,2026-12
+2026-12-18 00:00:00,ATER,exit_cfo_immediate,1.0,"Aterian, Inc.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1757715/000143774926040313/0001437749-26-040313-index.htm,history,2026-12
+2026-12-18 00:00:00,UAN,exit_cfo_interim,1.0,"CVR PARTNERS, LP",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1425292/000142529226000035/0001425292-26-000035-index.htm,history,2026-12
+2026-12-18 00:00:00,SWIM,exit_cfo_retire,1.0,"Latham Group, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1833197/000183319726000045/0001833197-26-000045-index.htm,history,2026-12
+2026-12-18 00:00:00,DMC,exit_cfo_immediate,1.0,DEL MONTE CORP,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1047340/000104734026000058/0001047340-26-000058-index.htm,history,2026-12
+2026-12-18 00:00:00,MPB,exit_cfo_retire,1.0,MID PENN BANCORP INC,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/879635/000087963526000073/0000879635-26-000073-index.htm,history,2026-12
+2026-12-18 00:00:00,TRNS,exit_cfo_immediate,1.0,TRANSCAT INC,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/99302/000120677426000645/0001206774-26-000645-index.htm,history,2026-12
+2026-12-18 00:00:00,SLTE,exit_auditor_big4_out,1.0,"Fulcrum Therapeutics, Inc.",exit_auditor_big4_out,https://www.sec.gov/Archives/edgar/data/1680581/000119312526503413/0001193125-26-503413-index.htm,history,2026-12
+2026-12-18 00:00:00,ATER,exit_cfo_retire,1.0,"Aterian, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1757715/000143774926040313/0001437749-26-040313-index.htm,history,2026-12
+2026-12-18 00:00:00,ATER,exit_cfo_interim,1.0,"Aterian, Inc.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1757715/000143774926040313/0001437749-26-040313-index.htm,history,2026-12
+2026-12-21 00:00:00,SPNT,exit_segment_recast,1.0,SiriusPoint Ltd,exit_segment_recast,https://www.sec.gov/Archives/edgar/data/1576018/000157601826000108/0001576018-26-000108-index.htm,history,2026-12
+2026-12-21 00:00:00,PACB,exit_cfo_interim,1.0,"PACIFIC BIOSCIENCES OF CALIFORNIA, INC.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1299130/000129913026000149/0001299130-26-000149-index.htm,history,2026-12
+2026-12-21 00:00:00,BOXL,exit_cfo_interim,1.0,Boxlight Corp,exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1624512/000143774926040494/0001437749-26-040494-index.htm,history,2026-12
+2026-12-21 00:00:00,FIS,exit_cfo_interim,1.0,"Fidelity National Information Services, Inc.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1136893/000113689326000066/0001136893-26-000066-index.htm,history,2026-12
+2026-12-21 00:00:00,OPTT,exit_nonreliance,1.0,"Ocean Power Technologies, Inc.",exit_nonreliance,https://www.sec.gov/Archives/edgar/data/1378140/000149315226057671/0001493152-26-057671-index.htm,history,2026-12
+2026-12-21 00:00:00,WWW,exit_cfo_interim,1.0,WOLVERINE WORLD WIDE INC /DE/,exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/110471/000162828026080673/0001628280-26-080673-index.htm,history,2026-12
+2026-12-21 00:00:00,ATNM,exit_cfo_interim,1.0,"Actinium Pharmaceuticals, Inc.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1388320/000121390026131128/0001213900-26-131128-index.htm,history,2026-12
+2026-12-21 00:00:00,AIB,exit_cfo_interim,1.0,AIB Data Centers Inc.,exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/2070542/000121390026131411/0001213900-26-131411-index.htm,history,2026-12
+2026-12-21 00:00:00,XWEL,exit_cfo_interim,1.0,"XWELL, Inc.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1410428/000110465926139730/0001104659-26-139730-index.htm,history,2026-12
+2026-12-21 00:00:00,FIGR,exit_cfo_interim,1.0,"Figure Technology Solutions, Inc.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/2064124/000149315226057577/0001493152-26-057577-index.htm,history,2026-12
+2026-12-21 00:00:00,SRI,exit_cfo_immediate,1.0,STONERIDGE INC,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1043337/000104333726000095/0001043337-26-000095-index.htm,history,2026-12
+2026-12-21 00:00:00,XWEL,exit_cfo_immediate,1.0,"XWELL, Inc.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1410428/000110465926139730/0001104659-26-139730-index.htm,history,2026-12
+2026-12-22 00:00:00,BOLD,exit_cfo_immediate,1.0,"Boundless Bio, Inc.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1782303/000119312526507016/0001193125-26-507016-index.htm,history,2026-12
+2026-12-22 00:00:00,INBK,exit_cfo_immediate,1.0,First Internet Bancorp,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1562463/000156246326000116/0001562463-26-000116-index.htm,history,2026-12
+2026-12-22 00:00:00,RYZ,exit_cfo_immediate,1.0,Ryerson Holding Corp,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1481582/000119312526506832/0001193125-26-506832-index.htm,history,2026-12
+2026-12-22 00:00:00,BRUN,exit_cfo_immediate,1.0,Boost Run Inc.,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/2090646/000149315226057896/0001493152-26-057896-index.htm,history,2026-12
+2026-12-22 00:00:00,AFL,exit_segment_recast,1.0,AFLAC INC,exit_segment_recast,https://www.sec.gov/Archives/edgar/data/4977/000162828026080871/0001628280-26-080871-index.htm,history,2026-12
+2026-12-22 00:00:00,NXH,exit_cfo_interim,1.0,"NEIGHBORHOOD INTELLIGENCE, INC.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1130713/000114036126049145/0001140361-26-049145-index.htm,history,2026-12
+2026-12-22 00:00:00,RYZ,exit_cfo_retire,1.0,Ryerson Holding Corp,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1481582/000119312526506832/0001193125-26-506832-index.htm,history,2026-12
+2026-12-22 00:00:00,CCC,exit_cfo_interim,1.0,CCC Intelligent Solutions Holdings Inc.,exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1818201/000119312526506077/0001193125-26-506077-index.htm,history,2026-12
+2026-12-22 00:00:00,HUBG,exit_auditor_quit,1.0,"Hub Group, Inc.",exit_auditor_quit,https://www.sec.gov/Archives/edgar/data/940942/000119312526506924/0001193125-26-506924-index.htm,history,2026-12
+2026-12-22 00:00:00,SLSN,exit_cfo_retire,1.0,"SOLESENCE, INC.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/883107/000117184326008213/0001171843-26-008213-index.htm,history,2026-12
+2026-12-22 00:00:00,EGBN,exit_cfo_retire,1.0,EAGLE BANCORP INC,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1050441/000105044126000117/0001050441-26-000117-index.htm,history,2026-12
+2026-12-22 00:00:00,UVSP,exit_cfo_retire,1.0,UNIVEST FINANCIAL Corp,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/102212/000010221226000047/0000102212-26-000047-index.htm,history,2026-12
+2026-12-22 00:00:00,GCO,exit_cfo_retire,1.0,GENESCO INC,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/18498/000119312526506111/0001193125-26-506111-index.htm,history,2026-12
+2026-12-23 00:00:00,SATL,exit_cfo_interim,1.0,Satellogic Inc.,exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1874315/000187431526000062/0001874315-26-000062-index.htm,history,2026-12
+2026-12-23 00:00:00,ETD,exit_cfo_immediate,1.0,ETHAN ALLEN INTERIORS INC,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/896156/000143774926040677/0001437749-26-040677-index.htm,history,2026-12
+2026-12-23 00:00:00,RACC,exit_auditor_quit,1.0,Research Alliance Corp III,exit_auditor_quit,https://www.sec.gov/Archives/edgar/data/2118032/000119312526508575/0001193125-26-508575-index.htm,history,2026-12
+2026-12-23 00:00:00,MTNB,exit_cfo_interim,1.0,"Matinas BioPharma Holdings, Inc.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1582554/000149315226058007/0001493152-26-058007-index.htm,history,2026-12
+2026-12-23 00:00:00,TBN,exit_cfo_retire,1.0,Tamboran Resources Corp,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1997652/000119312526508522/0001193125-26-508522-index.htm,history,2026-12
+2026-12-23 00:00:00,MTNB,exit_cfo_immediate,1.0,"Matinas BioPharma Holdings, Inc.",exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/1582554/000149315226058007/0001493152-26-058007-index.htm,history,2026-12
+2026-12-23 00:00:00,RACC,exit_cfo_immediate,1.0,Research Alliance Corp III,exit_cfo_immediate,https://www.sec.gov/Archives/edgar/data/2118032/000119312526508575/0001193125-26-508575-index.htm,history,2026-12
+2026-12-23 00:00:00,VPG,exit_cfo_retire,1.0,"Vishay Precision Group, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1487952/000143774926040633/0001437749-26-040633-index.htm,history,2026-12
+2026-12-23 00:00:00,ANGX,exit_cfo_retire,1.0,"Angel Studios, Inc.",exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1865200/000186520026000129/0001865200-26-000129-index.htm,history,2026-12
+2026-12-23 00:00:00,WYNN,exit_cfo_retire,1.0,WYNN RESORTS LTD,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/1174922/000117492226000083/0001174922-26-000083-index.htm,history,2026-12
+2026-12-23 00:00:00,CDRE,exit_cfo_interim,1.0,"Cadre Holdings, Inc.",exit_cfo_interim,https://www.sec.gov/Archives/edgar/data/1860543/000110465926140614/0001104659-26-140614-index.htm,history,2026-12
+2026-12-23 00:00:00,RWT,exit_cfo_retire,1.0,REDWOOD TRUST INC,exit_cfo_retire,https://www.sec.gov/Archives/edgar/data/930236/000110465926140630/0001104659-26-140630-index.htm,history,2026-12
+2026-12-28 00:00:00,ABX,exit_nonreliance,1.0,"Abacus Global Management, Inc.",exit_nonreliance,https://www.sec.gov/Archives/edgar/data/1814287/000162828026081217/0001628280-26-081217-index.htm,history,2026-12

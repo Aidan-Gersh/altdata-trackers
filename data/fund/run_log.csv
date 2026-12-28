@@ -216,3 +216,31 @@ live decision,PASS,"9 longs, 15 shorts, 24 trades",2026-12-21
 credit: FINRA bond universe,PASS,"15,956 bonds priced 40-103",2026-12-21
 credit: candidate bonds,PASS,12 candidates,2026-12-21
 total run time,PASS,13.8 minutes,2026-12-21
+SEC ticker list,PASS,"10,317 companies",2026-12-28
+live: insider clusters,PASS,26 signal events,2026-12-28
+live: activists / 13D,PASS,85 signal events,2026-12-28
+live: idea screen,PASS,247 signal events,2026-12-28
+live: distress,PASS,34 signal events,2026-12-28
+live: red flags,PASS,318 signal events,2026-12-28
+live: comment letters,PASS,30 signal events,2026-12-28
+live: exit signs,PASS,14 signal events,2026-12-28
+live: short interest,PASS,69 signal events,2026-12-28
+live: lock-ups,PASS,21 signal events,2026-12-28
+live: analyst mood (earnings calls),PASS,124 signal events,2026-12-28
+live: bond prices + rating cuts,PASS,7 signal events,2026-12-28
+signal log,PASS,"975 events this run, 1,522 saved in total",2026-12-28
+history: insider_cluster,PASS,"1 months fetched, 0 failed, 1961 rows saved",2026-12-28
+history: thirteen_d,PASS,"1 months fetched, 0 failed, 3026 rows saved",2026-12-28
+history: distress_v2,PASS,"1 months fetched, 0 failed, 15879 rows saved",2026-12-28
+history: accounting_redflag_v2,PASS,"1 months fetched, 0 failed, 24603 rows saved",2026-12-28
+history: letters,PASS,"1 months fetched, 0 failed, 30535 rows saved",2026-12-28
+history: lockup_expiry,PASS,"0 months fetched, 1 failed, 273 rows saved",2026-12-28
+history: exit_signs_v2,PASS,"1 months fetched, 0 failed, 11870 rows saved",2026-12-28
+history events,PASS,"74,605 events: accounting_redflag 23130, distress 15217, comment_letter 12634, exit_cfo_retire 3471, analyst_warm 3452, exit_cfo_immediate 2590, stake_13d 2547, analyst_sour 2474, insider_cluster 1961, exit_cfo_interim 1773, exit_late_10q 1393, exit_chain 882, exit_late_10k 834, exit_segment_recast ",2026-12-28
+prices (Yahoo),PASS,"3,739 of 5,944 tickers, 1031 days",2026-12-28
+event study,PASS,"74,577 events, 45,161 with prices",2026-12-28
+backtest portfolio,PASS,"205 weeks, total +95.2% vs SPY +93.1%",2026-12-28
+live decision,PASS,"10 longs, 15 shorts, 23 trades",2026-12-28
+credit: FINRA bond universe,PASS,"14,502 bonds priced 40-103",2026-12-28
+credit: candidate bonds,PASS,12 candidates,2026-12-28
+total run time,PASS,15.0 minutes,2026-12-28
