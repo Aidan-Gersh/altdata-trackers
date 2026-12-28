@@ -1,6 +1,6 @@
 # PRIVATE JOBS. Public repos get unlimited free GitHub minutes; private repos don't. So once a
 # day this borrows a copy of the owner's PRIVATE repo, runs its run_private.sh there (newsletter
-# library, Pitch HQ rebuild, alert + best-lead emails, Monday digest) and pushes the results back
+# library, Pitch HQ rebuild, one daily email) and pushes the results back
 # to the private repo.
 #
 # PRIVACY: nothing private is ever printed on this public run page or saved as an artifact.
@@ -14,11 +14,13 @@ name: Private jobs
 
 on:
   schedule:
-    - cron: "0 14 * * *"      # every day 14:00 UTC = 9 AM Michigan time (after the morning trackers)
+    # BACKUP run. The daily run is normally started by hand-off at about 10 AM Michigan time; this one
+    # only refreshes the pages then, or sends the daily email if the hand-off didn't happen.
+    - cron: "17 16 * * *"     # every day 16:17 UTC = 11:17 AM Michigan time (GitHub often starts it later)
   workflow_dispatch:
     inputs:
       mode:
-        description: "daily = usual run (digest only on Mondays); digest = also send the digest now; refresh = rebuild the pages, send no emails"
+        description: "daily = usual run, sends the daily email once a day; digest = also send the digest now; refresh = rebuild the pages, send no emails"
         type: choice
         options: ["daily", "digest", "refresh"]
         default: "daily"
