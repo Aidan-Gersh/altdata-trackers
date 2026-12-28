@@ -1,4 +1,4 @@
-# Satellite + shipping: 2026-12-21
+# Satellite + shipping: 2026-12-28
 
 Free ship tracking (IMF PortWatch, from AIS beacons) and satellite pictures (Sentinel-2) for your names: chokepoints and ports that set freight costs and show export volumes, and pictures of plants and crop areas compared with a year ago.
 
@@ -41,9 +41,9 @@ Free ship tracking (IMF PortWatch, from AIS beacons) and satellite pictures (Sen
 ## Run status
 
 2 steps worked, 3 failed.
-- PortWatch chokepoints: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6286 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.
-- PortWatch ports: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (7185 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.
-- PortWatch countries: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (8213 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.
+- PortWatch chokepoints: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (8142 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.
+- PortWatch ports: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (10129 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec
+- PortWatch countries: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (12062 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec
 - Sentinel-2 sites: 2 sites
 - Sentinel-2 crops: 3 areas
 
