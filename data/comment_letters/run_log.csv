@@ -24,3 +24,9 @@ run_date,step,result,note
 2026-12-21,watchlist PODD,PASS,3 letters in 3 years
 2026-12-21,watchlist COCO,PASS,0 letters in 3 years
 2026-12-21,read letters,PASS,"read 43, failed 0"
+2026-12-28,list letters (SEC search),FAIL,500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?forms=UPLOAD%2CCORRESP&dateRange=custom&from=100&startdt=2026-02-28&enddt=2026-03-30
+2026-12-28,ticker list,PASS,7940 companies
+2026-12-28,public float (company size),PASS,5990 companies
+2026-12-28,watchlist PODD,PASS,3 letters in 3 years
+2026-12-28,watchlist COCO,PASS,0 letters in 3 years
+2026-12-28,read letters,PASS,"read 0, failed 0"
