@@ -1,4 +1,4 @@
-# Government healthcare spending: 2026-12-21
+# Government healthcare spending: 2026-12-28
 
 What Medicare and Medicaid paid for each company's drugs and devices, and what each company paid doctors (Open Payments). Official, free, and months ahead of the detail in a 10-K. All $ are gross (before rebates), so read them as volume x list price, not revenue.
 
