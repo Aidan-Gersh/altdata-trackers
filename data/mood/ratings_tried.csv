@@ -34,6 +34,10 @@ BOOT,indeed,20231210073451,"HTTPSConnectionPool(host='web.archive.org', port=443
 BOOT,indeed,20240204092738,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
 BOOT,indeed,20240601011250,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
 BOOT,indeed,20250824054329,no rating on page
+BROS,glassdoor,20221227094518,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+BROS,glassdoor,20260212165528,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+BROS,glassdoor,20260622034321,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+BROS,glassdoor,20260803223540,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
 CPRT,glassdoor,20250328110106,
 CPRT,glassdoor,20250531202328,
 CPRT,glassdoor,20250920053018,
@@ -41,6 +45,7 @@ CPRT,glassdoor,20260225193532,no rating on page
 CPRT,glassdoor,20260602193250,no rating on page
 CPRT,glassdoor,20260822220629,no rating on page
 CPRT,glassdoor,20261002214825,no rating on page
+CPRT,glassdoor,20261224022345,no rating on page
 DRVN,indeed,20220326030920,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
 DRVN,indeed,20220718181432,no rating on page
 DRVN,indeed,20230615235025,no rating on page
@@ -88,6 +93,11 @@ SBUX,glassdoor,20260227085654,no rating on page
 SBUX,glassdoor,20260524105822,no rating on page
 SBUX,glassdoor,20260829053434,no rating on page
 SBUX,glassdoor,20261219030204,no rating on page
+SBUX,indeed,20190329042142,404 Client Error: NOT FOUND for url: https://web.archive.org/web/20190329042142i
+SBUX,indeed,20190623220115,no rating on page
+SBUX,indeed,20190923034959,no rating on page
+SBUX,indeed,20191203025959,
+SBUX,indeed,20200317183407,no rating on page
 SBUX,indeed,20200602171330,no rating on page
 SBUX,indeed,20200924030034,
 SBUX,indeed,20201224093827,"HTTPSConnectionPool(host='web.archive.org', port=443): Read timed out. (read tim"
