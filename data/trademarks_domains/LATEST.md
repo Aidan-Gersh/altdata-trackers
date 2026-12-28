@@ -1,4 +1,4 @@
-# Trademark and domain filings: 2026-12-21
+# Trademark and domain filings: 2026-12-28
 
 New trademark filings, new HTTPS subdomains and newly registered brand domains: the paper trail a company leaves before it announces a product, a market or a campaign.
 
@@ -49,9 +49,8 @@ Internal IT machines and email-marketing hosts are left out. Dates from Cert Spo
 | PODD | ccms-clinical.omnipod.com | 2026-09-10 | healthcare / doctor program: a commercial or clinical push to prescribers |
 | PODD | ccms-test.omnipod.com | 2026-09-03 | test/dev environment: something being built that isn't public yet |
 | PODD | supportintl.omnipod.com | 2026-09-02 | international: a country or region site (expansion) |
-| PODD | ccms-dev.omnipod.com | 2026-08-26 | test/dev environment: something being built that isn't public yet |
 
-Names on file: insulet.com 543, omnipod.com 62, samsungbiologics.com 17, samsungbioepis.com 8, vitacoco.com 34, thevitacococompany.com 10.
+Names on file: insulet.com 252, omnipod.com 62, samsungbiologics.com 17, samsungbioepis.com 8, vitacoco.com 34, thevitacococompany.com 10.
 
 ## New domains with your brand words
 
@@ -61,12 +60,12 @@ None this week.
 
 7 steps worked, 0 failed.
 - USPTO trademarks: skipped: needs the free USPTO_API_KEY secret (steps in TRADEMARKS_DOMAINS.md)
-- Certificates insulet.com: worked (543 names, crt.sh)
+- Certificates insulet.com: worked (252 names, Cert Spotter (crt.sh was down))
 - Certificates omnipod.com: worked (62 names, crt.sh)
 - Certificates samsungbiologics.com: worked (17 names, crt.sh)
 - Certificates samsungbioepis.com: worked (8 names, crt.sh)
 - Certificates vitacoco.com: worked (34 names, crt.sh)
 - Certificates thevitacococompany.com: worked (10 names, crt.sh)
-- New domains: worked (699,309 new domains scanned, WhoisDS free list, last 10 days (cenk/nrd mirror); 0 brand matches)
+- New domains: worked (699,859 new domains scanned, WhoisDS free list, last 10 days (cenk/nrd mirror); 0 brand matches)
 
 Sources: USPTO trademark daily application files (Open Data Portal, TRTDXFAP); crt.sh and Cert Spotter certificate transparency logs; WhoisDS free newly registered domain list; RDAP via rdap.org.
