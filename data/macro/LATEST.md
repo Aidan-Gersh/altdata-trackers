@@ -1,4 +1,4 @@
-# Macro and market dashboard: 2026-12-25
+# Macro and market dashboard: 2026-12-28
 
 Rates, credit spreads, stocks, commodities and the economy, with the change since last week, where each sits vs the last 5 years, and what it means. Free sources (FRED, Yahoo Finance, SEC, Fed/BLS/BEA). Percentile: 90th = higher than 90% of the last 5 years.
 
@@ -14,10 +14,7 @@ Rates, credit spreads, stocks, commodities and the economy, with the change sinc
 - **VIX (fear gauge) fell 34.0%** to 15.68 (28th pctile). Calm market: protection is cheap (good time to buy puts if you're pitching a short).
 - **S&P 500 rose 3.3%** to 7,431 (91st pctile). Large caps up on the week.
 - **S&P 500 equal-weight (RSP) rose 2.5%** to 217.85 (97th pctile). The 'average stock' rose.
-- **Natural gas ($/MMBtu) fell 13.4%** to 3.12 (52nd pctile). Gas down: cheap input for chemicals/fertiliser; pain for gas-weighted producers.
-- **Retail sales (YoY) fell 0.6 pt** to 6.2% (73rd pctile). Consumer spending growth slowed: watch retailers' and restaurants' comps.
-- **UMich consumer sentiment rose 7.3%** to 51.50 (12th pctile). Consumers feel better (this is the University of Michigan's survey).
-- New release: **Core PCE (YoY, the Fed's target gauge)** 3.4% (prior 3.3%). The Fed's preferred inflation measure rose: hawkish.
+- **Natural gas ($/MMBtu) fell 18.4%** to 2.85 (37th pctile). Gas down: cheap input for chemicals/fertiliser; pain for gas-weighted producers.
 
 **Cross-checks (where markets agree or disagree):**
 
@@ -25,7 +22,7 @@ Rates, credit spreads, stocks, commodities and the economy, with the change sinc
 - Breadth is normal: the S&P and the equal-weight S&P are within 1.4 points over the month.
 - Yield curve is positively sloped (10y minus 3m = +58 bp): normal shape, no recession signal from rates.
 - Sahm rule reading: -0.03 pt, not close to the 0.50 recession line.
-- Bankruptcy 8-Ks: 2.2/week over the last 4 weeks vs 1.6/week in the 9 weeks before; junk spreads at the 92nd percentile of 5 years.
+- Bankruptcy 8-Ks: 2.5/week over the last 4 weeks vs 1.3/week in the 9 weeks before; junk spreads at the 92nd percentile of 5 years.
 - Rough equity risk premium: S&P earnings yield 4.45% (P/E 22.5x trailing) minus 10-year real yield 2.86% = **1.59%**. Below ~2% means stocks pay little extra for their risk vs TIPS.
 - Best sector this week: Communication services (+6.2%); worst: Semiconductors (-4.2%).
 
@@ -80,13 +77,13 @@ If someone asks "what's going on in the markets?", here are the facts to say out
 
 | Number | Latest | Change | 1 month | 5-yr percentile | As of |
 |---|---|---|---|---|---|
-| WTI crude oil ($/bbl) | 80.93 | -0.7% | -1.4% | 60th | 2026-12-24 |
-| Natural gas ($/MMBtu) | 3.12 | -13.4% | -6.0% | 52nd | 2026-12-24 |
-| Gold ($/oz) | 3,647 | -2.4% | +2.4% | 75th | 2026-12-24 |
-| Copper ($/lb) | 5.51 | +1.9% | +2.8% | 81st | 2026-12-24 |
-| US dollar index (DXY) | 106.06 | +0.0% | +2.2% | 84th | 2026-12-24 |
-| USD / Korean won | 1,333 | -0.4% | -0.7% | 37th | 2026-12-25 |
-| Bitcoin ($) | 49,282 | +7.8% | -18.4% | 44th | 2026-12-25 |
+| WTI crude oil ($/bbl) | 80.99 | -1.2% | -2.5% | 60th | 2026-12-28 |
+| Natural gas ($/MMBtu) | 2.85 | -18.4% | -18.2% | 37th | 2026-12-28 |
+| Gold ($/oz) | 3,608 | -0.8% | -0.9% | 74th | 2026-12-28 |
+| Copper ($/lb) | 5.46 | +0.9% | -1.0% | 80th | 2026-12-28 |
+| US dollar index (DXY) | 106.41 | +0.2% | +2.3% | 87th | 2026-12-28 |
+| USD / Korean won | 1,339 | -0.2% | -0.3% | 43rd | 2026-12-28 |
+| Bitcoin ($) | 48,559 | +7.9% | -18.1% | 43rd | 2026-12-28 |
 
 ## Economy
 
@@ -94,12 +91,12 @@ If someone asks "what's going on in the markets?", here are the facts to say out
 |---|---|---|---|---|---|
 | CPI inflation (YoY) | 3.7% | -0.3 pt vs prior (4.1%) |  | 61st | 2026-11-01 |
 | Core CPI (YoY, ex food & energy) | 2.9% | +0.06 pt vs prior (2.9%) |  | 22nd | 2026-11-01 |
-| Core PCE (YoY, the Fed's target gauge) | 3.4% | **NEW** +0.09 pt vs prior (3.3%) |  | 58th | 2026-11-01 |
+| Core PCE (YoY, the Fed's target gauge) | 3.4% | +0.09 pt vs prior (3.3%) |  | 58th | 2026-11-01 |
 | Unemployment rate | 4.00% | -0.10 pt vs prior (4.10%) |  | 49th | 2026-11-01 |
 | Nonfarm payrolls (monthly change, thousands) | -6k | -150k vs prior (+144k) |  | 12th | 2026-11-01 |
 | Initial jobless claims (weekly, thousands) | 181k | unch. | -21k | 0th | 2026-12-19 |
-| Retail sales (YoY) | 6.2% | **NEW** -0.6 pt vs prior (6.9%) |  | 73rd | 2026-11-01 |
-| UMich consumer sentiment | 51.50 | **NEW** +7.3% vs prior (48.00) |  | 12th | 2026-11-01 |
+| Retail sales (YoY) | 6.2% | -0.6 pt vs prior (6.9%) |  | 73rd | 2026-11-01 |
+| UMich consumer sentiment | 51.50 | +7.3% vs prior (48.00) |  | 12th | 2026-11-01 |
 | Banks tightening C&I loan standards (net %) | 1.70% | +1.7 pt vs prior (0.00%) |  | 20th | 2026-10-01 |
 | Credit card delinquency rate (banks) | 2.83% | -0.02 pt vs prior (2.85%) |  | 35th | 2026-07-01 |
 
@@ -111,14 +108,14 @@ Each month's futures contract pays out on that month's average fed funds rate, s
 
 | Month | Expected fed funds | vs today | Moves priced (25 bp each; + hikes, - cuts) | Change in 1w |
 |---|---|---|---|---|
-| Jan 2027 | 4.17% | +3 bp | +0.1 | +0 bp |
-| Feb 2027 | 4.36% | +22 bp | +0.9 | +1 bp |
-| Mar 2027 | 4.44% | +30 bp | +1.2 | +1 bp |
-| Apr 2027 | 4.54% | +40 bp | +1.6 | +1 bp |
-| May 2027 | 4.63% | +49 bp | +2.0 | +2 bp |
-| Jun 2027 | 4.70% | +56 bp | +2.2 | +4 bp |
-| Jul 2027 | 4.74% | +60 bp | +2.4 | +5 bp |
-| Aug 2027 | 4.76% | +62 bp | +2.5 | +7 bp |
+| Jan 2027 | 4.17% | +3 bp | +0.1 | -0 bp |
+| Feb 2027 | 4.35% | +21 bp | +0.8 | +0 bp |
+| Mar 2027 | 4.43% | +29 bp | +1.2 | +0 bp |
+| Apr 2027 | 4.54% | +40 bp | +1.6 | +0 bp |
+| May 2027 | 4.62% | +49 bp | +1.9 | +1 bp |
+| Jun 2027 | 4.69% | +55 bp | +2.2 | +1 bp |
+| Jul 2027 | 4.73% | +59 bp | +2.4 | +1 bp |
+| Aug 2027 | 4.76% | +62 bp | +2.5 | +1 bp |
 
 ## Sector scoreboard (ETFs, best week first)
 
@@ -137,6 +134,7 @@ Each month's futures contract pays out on that month's average fed funds rate, s
 | XLP | Consumer staples | +1.1% | -3.1% | +14.6% |
 | KRE | Regional banks | +0.3% | -11.8% | -5.0% |
 | HYG | High-yield bonds (ETF) | +0.1% | -0.1% | -5.3% |
+| XHB | Homebuilders | -0.2% | -5.4% | -6.9% |
 | TLT | Long Treasuries (ETF) | -1.1% | -2.2% | -8.6% |
 | XBI | Biotech | -2.1% | +0.2% | +28.9% |
 | SMH | Semiconductors | -4.2% | +5.1% | +24.6% |
@@ -147,19 +145,19 @@ Counts companies that told the SEC about a bankruptcy event (a new Chapter 11 or
 
 | Week ending | Companies | Examples |
 |---|---|---|
-| 2026-12-25 | 1 | AMAZE HOLDINGS, INC. |
-| 2026-12-18 | 4 | BX Liquidation, Inc., LIPELLA PHARMACEUTICALS INC., MERCER INTERNATIONAL INC., Optimum Communications, Inc. |
-| 2026-12-11 | 3 | Dermata Therapeutics, Inc., Kartoon Studios, Inc., LiveWire Group, Inc. |
-| 2026-12-04 | 1 | Innventure, Inc. |
-| 2026-11-27 | 1 | AMERICAS CARMART INC |
-| 2026-11-20 | 0 |  |
-| 2026-11-13 | 3 | Childrens Place, Inc., ESS Tech, Inc., MERCER INTERNATIONAL INC. |
-| 2026-11-06 | 1 | Karyopharm Therapeutics Inc. |
-| 2026-10-30 | 1 | Getty Images Holdings, Inc. |
-| 2026-10-23 | 2 | Getty Images Holdings, Inc., Leslie's, Inc. |
-| 2026-10-16 | 2 | CUMULUS MEDIA INC, Greenlane Holdings, Inc. |
-| 2026-10-09 | 2 | Greenlane Holdings, Inc., Leslie's, Inc. |
-| 2026-10-02 | 2 | Leslie's, Inc., Petros Pharmaceuticals, Inc. |
+| 2026-12-28 | 2 | AMAZE HOLDINGS, INC., CID Holdco, Inc. |
+| 2026-12-21 | 4 | BX Liquidation, Inc., LIPELLA PHARMACEUTICALS INC., MERCER INTERNATIONAL INC., Optimum Communications, Inc. |
+| 2026-12-14 | 3 | Dermata Therapeutics, Inc., Kartoon Studios, Inc., LiveWire Group, Inc. |
+| 2026-12-07 | 1 | Innventure, Inc. |
+| 2026-11-30 | 1 | AMERICAS CARMART INC |
+| 2026-11-23 | 0 |  |
+| 2026-11-16 | 2 | ESS Tech, Inc., MERCER INTERNATIONAL INC. |
+| 2026-11-09 | 2 | Childrens Place, Inc., Karyopharm Therapeutics Inc. |
+| 2026-11-02 | 0 |  |
+| 2026-10-26 | 2 | Getty Images Holdings, Inc., Leslie's, Inc. |
+| 2026-10-19 | 2 | CUMULUS MEDIA INC, Greenlane Holdings, Inc. |
+| 2026-10-12 | 1 | Greenlane Holdings, Inc. |
+| 2026-10-05 | 2 | Leslie's, Inc., Petros Pharmaceuticals, Inc. |
 
 ## How to use this
 
