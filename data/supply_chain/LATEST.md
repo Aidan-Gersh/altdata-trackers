@@ -1,4 +1,4 @@
-# Supply chain map: 2026-12-21
+# Supply chain map: 2026-12-28
 
 Who each company sells to, buys from and competes with (from SEC filings), and what changed. Open a company's file for the full map with evidence sentences.
 

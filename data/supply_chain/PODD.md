@@ -1,4 +1,4 @@
-# Supply chain map: PODD (INSULET CORP), 2026-12-21
+# Supply chain map: PODD (INSULET CORP), 2026-12-28
 
 Built from SEC filings. Concentration numbers come from the company's own XBRL tags (reliable). Named customers/suppliers/competitors are pulled from 10-K wording, so check the evidence sentence before using one. Tickers are matched from the SEC's list of listed companies.
 
@@ -63,12 +63,12 @@ Often a customer, supplier, distributor or rival describing the relationship fro
 | Company | Ticker | Filings | Forms | Last filed | In an exhibit? | Example |
 |---|---|---|---|---|---|---|
 | TANDEM DIABETES CARE INC | TNDM | 4 | 10-K, 10-Q | 2026-11-05 |  | [link](https://www.sec.gov/Archives/edgar/data/1438133/000143813326000144/tndm-20260930.htm) |
-| BOSTON SCIENTIFIC CORP | BSX | 2 | 8-K | 2026-11-17 | yes | [link](https://www.sec.gov/Archives/edgar/data/885725/000088572526000073/ex102-2027tsrplan.htm) |
 | Beta Bionics, Inc. | BBNX | 2 | 10-K, 8-K | 2026-09-15 | yes | [link](https://www.sec.gov/Archives/edgar/data/1674632/000119312526392088/d153052dex992.htm) |
-| MiniMed Group, Inc. | MMED | 1 | 10-K | 2026-06-29 |  | [link](https://www.sec.gov/Archives/edgar/data/2062583/000162828026045915/mdt-20260424.htm) |
 | Modular Medical, Inc. | MODD | 1 | 10-K | 2026-06-29 |  | [link](https://www.sec.gov/Archives/edgar/data/1074871/000121390026073223/ea0294762-10k_modular.htm) |
-| DEXCOM INC | DXCM | 1 | 8-K | 2026-01-12 | yes | [link](https://www.sec.gov/Archives/edgar/data/1093557/000109355726000003/dxcm20260107-exhibit992.htm) |
+| MiniMed Group, Inc. | MMED | 1 | 10-K | 2026-06-29 |  | [link](https://www.sec.gov/Archives/edgar/data/2062583/000162828026045915/mdt-20260424.htm) |
 | EXACT SCIENCES CORP |  | 1 | 10-K | 2026-02-13 |  | [link](https://www.sec.gov/Archives/edgar/data/1124140/000112414026000011/exas-20251231.htm) |
+| DEXCOM INC | DXCM | 1 | 8-K | 2026-01-12 | yes | [link](https://www.sec.gov/Archives/edgar/data/1093557/000109355726000003/dxcm20260107-exhibit992.htm) |
+| BOSTON SCIENTIFIC CORP | BSX | 1 | 8-K | 2026-11-17 | yes | [link](https://www.sec.gov/Archives/edgar/data/885725/000088572526000073/ex102-2027tsrplan.htm) |
 | Inogen Inc | INGN | 1 | 8-K | 2026-03-30 | yes | [link](https://www.sec.gov/Archives/edgar/data/1294133/000119312526131855/ingn-ex99_1.htm) |
 | PDS Biotechnology Corp | PDSB | 1 | 10-K | 2026-03-30 |  | [link](https://www.sec.gov/Archives/edgar/data/1472091/000114036126012030/ef20060644_10k.htm) |
 | Glucotrack, Inc. | GCTK | 1 | 10-K | 2026-03-30 |  | [link](https://www.sec.gov/Archives/edgar/data/1506983/000149315226013656/form10-k.htm) |
@@ -79,7 +79,6 @@ Often a customer, supplier, distributor or rival describing the relationship fro
 | Atrium Therapeutics, Inc. | RNA | 1 | 8-K | 2026-02-26 | yes | [link](https://www.sec.gov/Archives/edgar/data/2093101/000119312526077105/d14901dex991.htm) |
 | ALCON INC | ALC | 1 | 20-F | 2026-02-24 |  | [link](https://www.sec.gov/Archives/edgar/data/1167379/000116737926000014/alc-20251231.htm) |
 | Avidity Biosciences, Inc. |  | 1 | 10-K | 2026-02-23 |  | [link](https://www.sec.gov/Archives/edgar/data/1599901/000159990126000031/rna-20251231.htm) |
-| Gelteq Ltd | GELS | 1 | 20-F | 2025-11-17 |  | [link](https://www.sec.gov/Archives/edgar/data/1920092/000121390025111090/ea0265278-20f_gelteq.htm) |
 
 ## Listed counterparties (for second-order ideas)
 
