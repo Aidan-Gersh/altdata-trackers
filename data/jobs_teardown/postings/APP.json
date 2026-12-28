@@ -160,19 +160,6 @@
 "title": "Analyst, Business Development",
 "url": "https://boards.greenhouse.io/applovin/jobs/4721840006?gh_jid=4721840006"
 },
-"gh4723008006": {
-"dept": "Business Development - Consumer",
-"first_seen": "2026-12-17",
-"loc": "Beijing; Shanghai",
-"pay": null,
-"terms": [
-"AdTech",
-"AppLovin"
-],
-"themes": [],
-"title": "Manager, Business Development - Consumer",
-"url": "https://boards.greenhouse.io/applovin/jobs/4723008006?gh_jid=4723008006"
-},
 "gh4723009006": {
 "dept": "Business Development - Consumer",
 "first_seen": "2026-12-17",
@@ -324,19 +311,6 @@
 "title": "Analyst, Business Development \u2013 Russian Speaking",
 "url": "https://boards.greenhouse.io/applovin/jobs/4728532006?gh_jid=4728532006"
 },
-"gh4729810006": {
-"dept": "Events & Regional Marketing",
-"first_seen": "2026-12-17",
-"loc": "Berlin",
-"pay": null,
-"terms": [
-"AppLovin",
-"SplashThat"
-],
-"themes": [],
-"title": "Events Marketing Associate - Turkish Speaking",
-"url": "https://boards.greenhouse.io/applovin/jobs/4729810006?gh_jid=4729810006"
-},
 "gh4730428006": {
 "dept": "Platform Engineering",
 "first_seen": "2026-12-17",
@@ -442,5 +416,17 @@
 ],
 "title": "Machine Learning Engineer \u2013 Feed Recommendation",
 "url": "https://boards.greenhouse.io/applovin/jobs/4737370006?gh_jid=4737370006"
+},
+"gh4738367006": {
+"dept": "New Initiatives",
+"first_seen": "2026-12-28",
+"loc": "San Francisco, CA",
+"pay": null,
+"terms": [
+"AppLovin"
+],
+"themes": [],
+"title": "Creator Operations Intern",
+"url": "https://boards.greenhouse.io/applovin/jobs/4738367006?gh_jid=4738367006"
 }
 }

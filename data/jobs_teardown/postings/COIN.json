@@ -262,7 +262,7 @@
 "url": "https://www.coinbase.com/careers/positions/8030686?gh_jid=8030686"
 },
 "gh8031207": {
-"dept": "Enterprise Applications",
+"dept": "Product",
 "first_seen": "2026-12-17",
 "loc": "Remote - USA",
 "pay": 225792.5,
@@ -467,20 +467,6 @@
 "title": "Embedded Engineer [Office of the CTO]",
 "url": "https://www.coinbase.com/careers/positions/8099099?gh_jid=8099099"
 },
-"gh8103569": {
-"dept": "Engineering",
-"first_seen": "2026-12-17",
-"loc": "Remote - USA",
-"pay": 202482.5,
-"terms": [
-"MongoDB"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Software Engineer, Simple Trade Experience",
-"url": "https://www.coinbase.com/careers/positions/8103569?gh_jid=8103569"
-},
 "gh8106071": {
 "dept": "HR & Recruiting",
 "first_seen": "2026-12-17",
@@ -532,7 +518,7 @@
 "url": "https://www.coinbase.com/careers/positions/8131356?gh_jid=8131356"
 },
 "gh8144772": {
-"dept": "Institutional Sales, Trading, and Prime Services",
+"dept": "Engineering",
 "first_seen": "2026-12-17",
 "loc": "Remote - USA",
 "pay": 276297.5,
@@ -728,20 +714,6 @@
 "title": "Manager, GRC",
 "url": "https://www.coinbase.com/careers/positions/8167666?gh_jid=8167666"
 },
-"gh8168322": {
-"dept": "Internships & Emerging Talent Positions",
-"first_seen": "2026-12-17",
-"loc": "Hybrid - San Francisco, CA",
-"pay": null,
-"terms": [
-"DeFi",
-"FinHub",
-"Layer 2"
-],
-"themes": [],
-"title": "Associate Product Manager Intern",
-"url": "https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322"
-},
 "gh8172100": {
 "dept": "Engineering - Infrastructure",
 "first_seen": "2026-12-17",
@@ -802,30 +774,6 @@
 "title": "Payment Risk Intern",
 "url": "https://www.coinbase.com/careers/positions/8175447?gh_jid=8175447"
 },
-"gh8175453": {
-"dept": "Internships & Emerging Talent Positions",
-"first_seen": "2026-12-17",
-"loc": "Hybrid - New York, NY",
-"pay": null,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Tax Operations Intern",
-"url": "https://www.coinbase.com/careers/positions/8175453?gh_jid=8175453"
-},
-"gh8175471": {
-"dept": "Internships & Emerging Talent Positions",
-"first_seen": "2026-12-17",
-"loc": "Hybrid - New York, NY",
-"pay": null,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Analytics Engineer Intern",
-"url": "https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471"
-},
 "gh8175510": {
 "dept": "Internships & Emerging Talent Positions",
 "first_seen": "2026-12-17",
@@ -837,21 +785,6 @@
 ],
 "title": "Forward Deployed Engineer Intern (HR Technology)",
 "url": "https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510"
-},
-"gh8175517": {
-"dept": "Internships & Emerging Talent Positions",
-"first_seen": "2026-12-17",
-"loc": "Hybrid - New York, NY",
-"pay": null,
-"terms": [
-"OneModel",
-"PowerBI"
-],
-"themes": [
-"ai"
-],
-"title": "People Analytics Intern",
-"url": "https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517"
 },
 "gh8175556": {
 "dept": "Internships & Emerging Talent Positions",
@@ -1011,20 +944,6 @@
 "title": "Compliance, International Investigations Associate",
 "url": "https://www.coinbase.com/careers/positions/8224726?gh_jid=8224726"
 },
-"gh8224979": {
-"dept": "Finance & Accounting",
-"first_seen": "2026-12-17",
-"loc": "Remote - UAE",
-"pay": null,
-"terms": [
-"OmniLedger"
-],
-"themes": [
-"launch"
-],
-"title": "Senior Accountant ",
-"url": "https://www.coinbase.com/careers/positions/8224979?gh_jid=8224979"
-},
 "gh8232211": {
 "dept": "Customer Experience",
 "first_seen": "2026-12-17",
@@ -1059,16 +978,6 @@
 "themes": [],
 "title": "Staff Software Engineer, Developer Infrastructure",
 "url": "https://www.coinbase.com/careers/positions/8233500?gh_jid=8233500"
-},
-"gh8233945": {
-"dept": "Risk & Fraud",
-"first_seen": "2026-12-17",
-"loc": "Remote - Luxembourg",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Enterprise Risk Management Analyst",
-"url": "https://www.coinbase.com/careers/positions/8233945?gh_jid=8233945"
 },
 "gh8234060": {
 "dept": "Product",
@@ -1356,20 +1265,6 @@
 "title": "Manager, SEC Reporting",
 "url": "https://www.coinbase.com/careers/positions/8269049?gh_jid=8269049"
 },
-"gh8275226": {
-"dept": "Engineering - Managers",
-"first_seen": "2026-12-17",
-"loc": "Remote - USA",
-"pay": 276297.5,
-"terms": [
-"GenAI"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Engineering Manager, AI Foundations",
-"url": "https://www.coinbase.com/careers/positions/8275226?gh_jid=8275226"
-},
 "gh8275465": {
 "dept": "Legal & Compliance",
 "first_seen": "2026-12-17",
@@ -1415,18 +1310,6 @@
 "themes": [],
 "title": "Staff Software Engineer, Infrastructure (Datastores)",
 "url": "https://www.coinbase.com/careers/positions/8286487?gh_jid=8286487"
-},
-"gh8289787": {
-"dept": "Customer Experience",
-"first_seen": "2026-12-17",
-"loc": "London, UK",
-"pay": null,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Complaints Analyst III",
-"url": "https://www.coinbase.com/careers/positions/8289787?gh_jid=8289787"
 },
 "gh8289798": {
 "dept": "Customer Experience",
@@ -1509,16 +1392,6 @@
 "themes": [],
 "title": "Product Manager II, Wallets and DeFi ",
 "url": "https://www.coinbase.com/careers/positions/8311341?gh_jid=8311341"
-},
-"gh8314298": {
-"dept": "Compliance & AML Operations",
-"first_seen": "2026-12-17",
-"loc": "Remote - USA",
-"pay": 250582.5,
-"terms": [],
-"themes": [],
-"title": "Senior Staff, Compliance Technology",
-"url": "https://www.coinbase.com/careers/positions/8314298?gh_jid=8314298"
 },
 "gh8314303": {
 "dept": "Engineering - Backend",
@@ -2162,18 +2035,6 @@
 "title": "International Expansion Operations Associate",
 "url": "https://www.coinbase.com/careers/positions/8402367?gh_jid=8402367"
 },
-"gh8402798": {
-"dept": "Design",
-"first_seen": "2026-12-17",
-"loc": "Remote - USA",
-"pay": 196285.0,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Senior Product Creative Designer",
-"url": "https://www.coinbase.com/careers/positions/8402798?gh_jid=8402798"
-},
 "gh8406680": {
 "dept": "Finance & Accounting",
 "first_seen": "2026-12-17",
@@ -2421,31 +2282,6 @@
 "title": "Senior Software Engineer",
 "url": "https://www.coinbase.com/careers/positions/8443257?gh_jid=8443257"
 },
-"gh8443733": {
-"dept": "Engineering - Security",
-"first_seen": "2026-12-17",
-"loc": "Remote - USA",
-"pay": 140137.5,
-"terms": [
-"LangChain",
-"LangGraph"
-],
-"themes": [
-"ai"
-],
-"title": "Software Engineer",
-"url": "https://www.coinbase.com/careers/positions/8443733?gh_jid=8443733"
-},
-"gh8447396": {
-"dept": "Enterprise Applications",
-"first_seen": "2026-12-17",
-"loc": "Remote - USA",
-"pay": 127742.5,
-"terms": [],
-"themes": [],
-"title": "Data Analytics Engineer",
-"url": "https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396"
-},
 "gh8448323": {
 "dept": "Legal & Compliance",
 "first_seen": "2026-12-17",
@@ -2609,6 +2445,20 @@
 "title": "Senior Manager, US Policy",
 "url": "https://www.coinbase.com/careers/positions/8485330?gh_jid=8485330"
 },
+"gh8496999": {
+"dept": "IT",
+"first_seen": "2026-12-28",
+"loc": "Remote - USA",
+"pay": 211085.0,
+"terms": [
+"PrivateLink"
+],
+"themes": [
+"separation"
+],
+"title": "Staff Network Engineer - IT Ops Engineering",
+"url": "https://www.coinbase.com/careers/positions/8496999?gh_jid=8496999"
+},
 "gh8497265": {
 "dept": "Customer Experience",
 "first_seen": "2026-12-17",
@@ -2655,5 +2505,65 @@
 "themes": [],
 "title": "People Operations Associate Generalist",
 "url": "https://www.coinbase.com/careers/positions/8501912?gh_jid=8501912"
+},
+"gh8502459": {
+"dept": "Program Management",
+"first_seen": "2026-12-28",
+"loc": "Remote - USA",
+"pay": 142450.0,
+"terms": [
+"DeFi"
+],
+"themes": [
+"winddown"
+],
+"title": "Growth Operations Manager, Partner Programs",
+"url": "https://www.coinbase.com/careers/positions/8502459?gh_jid=8502459"
+},
+"gh8507335": {
+"dept": "Engineering",
+"first_seen": "2026-12-28",
+"loc": "Remote - USA",
+"pay": 237262.5,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Engineering Manager, TRUST & Travel Rule ",
+"url": "https://www.coinbase.com/careers/positions/8507335?gh_jid=8507335"
+},
+"gh8507347": {
+"dept": "Engineering",
+"first_seen": "2026-12-28",
+"loc": "Remote - USA",
+"pay": 276297.5,
+"terms": [],
+"themes": [],
+"title": "Senior Engineering Manager, Coinbase Business ",
+"url": "https://www.coinbase.com/careers/positions/8507347?gh_jid=8507347"
+},
+"gh8508296": {
+"dept": "Engineering - Security",
+"first_seen": "2026-12-28",
+"loc": "Remote - USA",
+"pay": 196285.0,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Senior Threat Intelligence Platform Engineer",
+"url": "https://www.coinbase.com/careers/positions/8508296?gh_jid=8508296"
+},
+"gh8509053": {
+"dept": "Engineering - Frontend",
+"first_seen": "2026-12-28",
+"loc": "Remote - Brazil",
+"pay": null,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer, Native Mobile",
+"url": "https://www.coinbase.com/careers/positions/8509053?gh_jid=8509053"
 }
 }

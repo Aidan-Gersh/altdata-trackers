@@ -27,7 +27,7 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Montgomery, AL",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail - Montgomery, AL",
@@ -37,7 +37,7 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Columbus, GA",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail - Columbus, GA",
@@ -67,7 +67,7 @@
 "dept": "Sales : Retail Sales Management",
 "first_seen": "2026-12-17",
 "loc": "Burlington, VT",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail - Burlington, VT",
@@ -87,7 +87,7 @@
 "dept": "Sales : Retail Sales Management",
 "first_seen": "2026-12-17",
 "loc": "Middlebury, VT ",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail - Middlebury, VT",
@@ -113,7 +113,7 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "McAllen, TX",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail - South Texas (Spanish/Bilingual)",
@@ -123,7 +123,7 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Edinburg, TX",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail - South Texas (Spanish/Bilingual)",
@@ -133,7 +133,7 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Brownsville, TX",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail - South Texas (Spanish/Bilingual)",
@@ -143,7 +143,7 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "St. Louis, MO",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail - West St. Louis, MO",
@@ -176,7 +176,7 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "St. Charles, MO",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail - West St. Louis, MO",
@@ -186,7 +186,7 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Harlingen, TX",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail - South Texas (Spanish/Bilingual)",
@@ -278,7 +278,7 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Dallas, TX",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive , Retail - North Dallas, TX",
@@ -288,7 +288,7 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Denton, TX",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive , Retail - Denton, TX",
@@ -310,21 +310,11 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Columbia, MO",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail - West St. Louis, MO",
 "url": "https://careers.toasttab.com/jobs?gh_jid=7926519"
-},
-"gh7930749": {
-"dept": "Sales : Retail Sales AEs",
-"first_seen": "2026-12-17",
-"loc": "Sioux Falls, SD",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Territory Account Executive, Retail - Sioux Falls",
-"url": "https://careers.toasttab.com/jobs?gh_jid=7930749"
 },
 "gh7931717": {
 "dept": "G & A : Strategic Finance",
@@ -364,7 +354,7 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Toledo, OH",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail - Toledo, OH",
@@ -374,7 +364,7 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Ann Arbor, MI",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail - Ann Arbor, MI",
@@ -394,7 +384,7 @@
 "dept": "Sales : Strategic Cuisines Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Albuquerque, NM",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Albuquerque, NM Strategic Cuisines Account Executive - Spanish",
@@ -404,7 +394,7 @@
 "dept": "Sales : Strategic Cuisines Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Santa Fe, NM",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Santa Fe, NM  Strategic Cuisines Account Executive - Spanish",
@@ -426,7 +416,7 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Phenix City, AL",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail - Phenix City, AL",
@@ -436,7 +426,7 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Prattville, AL",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail - Prattville, AL",
@@ -446,7 +436,7 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Alaska",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail - Alaska",
@@ -466,7 +456,7 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Detroit, Michigan",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail - Detroit, MI",
@@ -484,21 +474,11 @@
 "title": "Business Development Representative - Retail",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8051420"
 },
-"gh8055429": {
-"dept": "Sales : Retail Sales AEs",
-"first_seen": "2026-12-17",
-"loc": "Pensacola, FL",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Territory Account Executive, Retail - Pensacola",
-"url": "https://careers.toasttab.com/jobs?gh_jid=8055429"
-},
 "gh8067483": {
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Bentonville, AR",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail - Bentonville/Ft. Smith",
@@ -523,16 +503,6 @@
 "themes": [],
 "title": "Territory Account Executive - Sydney",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8094879"
-},
-"gh8122630": {
-"dept": "G & A : Strategic Finance",
-"first_seen": "2026-12-17",
-"loc": "Boston, MA Or New York, NY ",
-"pay": 132500.0,
-"terms": [],
-"themes": [],
-"title": "Senior Associate, Strategic Finance (International)",
-"url": "https://careers.toasttab.com/jobs?gh_jid=8122630"
 },
 "gh8131117": {
 "dept": "R & D : Engineering : Commerce",
@@ -584,7 +554,7 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Newburgh, IN",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail- Newburgh, IN",
@@ -594,7 +564,7 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Henderson, KY",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail- Henderson, KY",
@@ -618,7 +588,7 @@
 "dept": "Sales : SMB Field Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Toledo, Oh",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, SMB - Sandusky, OH",
@@ -628,7 +598,7 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Glendale, AZ",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail - Glendale, AZ (Bilingual/Spanish)",
@@ -660,23 +630,11 @@
 "title": "Senior Software Engineer-Timekeeping",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8190711"
 },
-"gh8191597": {
-"dept": "R & D : Cloud Service Infra : Platform Infrastructure",
-"first_seen": "2026-12-17",
-"loc": "Remote, US",
-"pay": 206500.0,
-"terms": [
-"PostgresQL"
-],
-"themes": [],
-"title": "Senior Software Engineer, Release Engineering",
-"url": "https://careers.toasttab.com/jobs?gh_jid=8191597"
-},
 "gh8191841": {
 "dept": "Sales : SMB Field Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Sandusky, OH",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, SMB - Sandusky, OH",
@@ -696,7 +654,7 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Fayettville, AR",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail - Fayettville, AR",
@@ -735,31 +693,17 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Wichita, KS",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive , Retail - Wichita, KS\t",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8227612"
 },
-"gh8230535": {
-"dept": "R & D : Cloud Service Infra : AI Foundations",
-"first_seen": "2026-12-21",
-"loc": "Bengaluru, Karnataka, India",
-"pay": null,
-"terms": [
-"DataDog"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Software Engineer, AI Agent & Experience Team",
-"url": "https://careers.toasttab.com/jobs?gh_jid=8230535"
-},
 "gh8230949": {
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Derby, KS",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive , Retail - Derby, KS",
@@ -779,7 +723,7 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Evansville, IN",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail- Evansville, IN",
@@ -919,7 +863,7 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "New Orleans, LA",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail - New Orleans, LA",
@@ -975,21 +919,11 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Youngstown, OH",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail - Youngstown, OH",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8286589"
-},
-"gh8288609": {
-"dept": "R & D : Engineering : Hardware",
-"first_seen": "2026-12-17",
-"loc": "Taipei City, Taiwan",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Staff Electrical Engineer",
-"url": "https://careers.toasttab.com/jobs?gh_jid=8288609"
 },
 "gh8289201": {
 "dept": "R & D : Product : International",
@@ -1010,19 +944,6 @@
 "themes": [],
 "title": "Tax Manager - International Taxes",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8302827"
-},
-"gh8311872": {
-"dept": "G & A : Total Rewards and Operations",
-"first_seen": "2026-12-21",
-"loc": "Chennai",
-"pay": null,
-"terms": [
-"CloudPay",
-"SmartCompliance"
-],
-"themes": [],
-"title": "Senior US Payroll Specialist",
-"url": "https://careers.toasttab.com/jobs?gh_jid=8311872"
 },
 "gh8313894": {
 "dept": "R & D : Engineering : Commerce",
@@ -1140,18 +1061,6 @@
 "title": "Senior Software Engineer, Onboarding",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8334826"
 },
-"gh8345739": {
-"dept": "R & D : Engineering : Shared",
-"first_seen": "2026-12-17",
-"loc": "Bengaluru, Karnataka, India",
-"pay": null,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Staff Software Engineer, Applied AI",
-"url": "https://careers.toasttab.com/jobs?gh_jid=8345739"
-},
 "gh8347922": {
 "dept": "Marketing : Demand Generation",
 "first_seen": "2026-12-17",
@@ -1165,16 +1074,6 @@
 ],
 "title": "Senior Associate, Marketing Operations - Data & Intelligence",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8347922"
-},
-"gh8348999": {
-"dept": "Services : Team Suite Operations : Team",
-"first_seen": "2026-12-17",
-"loc": "Chennai",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Tax Operations Specialist I",
-"url": "https://careers.toasttab.com/jobs?gh_jid=8348999"
 },
 "gh8349440": {
 "dept": "R & D : Engineering : Commerce",
@@ -1190,7 +1089,7 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Durham, NC",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail ",
@@ -1210,7 +1109,7 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Chapel Hill, NC",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail ",
@@ -1220,7 +1119,7 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Fayetteville, NC",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail ",
@@ -1250,7 +1149,7 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Cary, NC",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail ",
@@ -1324,18 +1223,6 @@
 "title": "Staff Machine Learning Engineer - Vision AI",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8368738"
 },
-"gh8368751": {
-"dept": "R & D : Engineering : Commerce",
-"first_seen": "2026-12-17",
-"loc": "Remote, US ",
-"pay": 206500.0,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Senior Software Engineer, Vision AI",
-"url": "https://careers.toasttab.com/jobs?gh_jid=8368751"
-},
 "gh8370801": {
 "dept": "Sales : Payments",
 "first_seen": "2026-12-17",
@@ -1404,7 +1291,7 @@
 "dept": "Sales : Strategic Cuisines Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Rio Rancho, NM",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Rio Rancho, NM Strategic Cuisines Account Executive - Spanish",
@@ -1414,7 +1301,7 @@
 "dept": "Sales : Strategic Cuisines Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Benalillo, NM",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Bernalillo, NM Strategic Cuisines Account Executive - Spanish",
@@ -1424,7 +1311,7 @@
 "dept": "Sales : Strategic Cuisines Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Los Lunas, NM",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Los Lunas, NM Strategic Cuisines Account Executive - Spanish",
@@ -1434,7 +1321,7 @@
 "dept": "Sales : Strategic Cuisines Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Belen, NM",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Belen, NM Strategic Cuisines Account Executive - Spanish",
@@ -1444,7 +1331,7 @@
 "dept": "Sales : Strategic Cuisines Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Corrales, NM",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Corrales, NM Strategic Cuisines Account Executive - Spanish",
@@ -1480,15 +1367,17 @@
 "title": "Senior Software Engineer \u2013 Distributed Systems & Networking",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8382757"
 },
-"gh8385981": {
-"dept": "Customer Success : Customer Care : Retail",
-"first_seen": "2026-12-17",
-"loc": "Omaha, NE",
-"pay": null,
+"gh8383535": {
+"dept": "R & D : Product : Commerce",
+"first_seen": "2026-12-28",
+"loc": "Remote, US",
+"pay": 247000.0,
 "terms": [],
-"themes": [],
-"title": "Customer Care Specialist - Retail",
-"url": "https://careers.toasttab.com/jobs?gh_jid=8385981"
+"themes": [
+"ai"
+],
+"title": "Principal Product Manager - Catering & Events",
+"url": "https://careers.toasttab.com/jobs?gh_jid=8383535"
 },
 "gh8392824": {
 "dept": "Customer Success : Customer Care",
@@ -1544,31 +1433,28 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Springfield, MO",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive , Retail - Springfield, MO\t\t",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8395670"
 },
-"gh8396757": {
-"dept": "Sales : Retail Sales AEs",
-"first_seen": "2026-12-17",
-"loc": "Brookings, SD",
-"pay": null,
-"terms": [],
+"gh8395672": {
+"dept": "R & D : Engineering : International",
+"first_seen": "2026-12-28",
+"loc": "Remote - Canada",
+"pay": 120000.0,
+"terms": [
+"DropWizard",
+"DynamoDb",
+"Engineer II",
+"FinTech",
+"FireHydrant",
+"RabbitMQ"
+],
 "themes": [],
-"title": "Territory Account Executive, Retail - Sioux Falls",
-"url": "https://careers.toasttab.com/jobs?gh_jid=8396757"
-},
-"gh8396758": {
-"dept": "Sales : Retail Sales AEs",
-"first_seen": "2026-12-17",
-"loc": "Brandon, SD",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Territory Account Executive, Retail - Sioux Falls",
-"url": "https://careers.toasttab.com/jobs?gh_jid=8396758"
+"title": "Software Engineer II, Backend",
+"url": "https://careers.toasttab.com/jobs?gh_jid=8395672"
 },
 "gh8397045": {
 "dept": "R & D : Product : International",
@@ -1586,21 +1472,11 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Joplin, MO",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive , Retail - Joplin, MO\t\t",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8397316"
-},
-"gh8397492": {
-"dept": "Sales : Retail Sales AEs",
-"first_seen": "2026-12-17",
-"loc": "Vermillion, SD",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Territory Account Executive, Retail - Sioux Falls",
-"url": "https://careers.toasttab.com/jobs?gh_jid=8397492"
 },
 "gh8397683": {
 "dept": "Sales : Retail Sales AEs",
@@ -1651,7 +1527,7 @@
 "dept": "Sales : SMB Field Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Cleveland, OH",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, SMB - Sandusky, OH",
@@ -1717,6 +1593,16 @@
 "title": "Senior Principal Product Manager - Vision AI Experiences",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8402925"
 },
+"gh8402957": {
+"dept": "Sales : International",
+"first_seen": "2026-12-28",
+"loc": "London, UK",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Inside Account Executive",
+"url": "https://careers.toasttab.com/jobs?gh_jid=8402957"
+},
 "gh8403418": {
 "dept": "R & D : Engineering : Retail",
 "first_seen": "2026-12-17",
@@ -1749,17 +1635,29 @@
 "title": "Territory Account Executive , SMB - Media, PA",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8406160"
 },
-"gh8406832": {
-"dept": "Customer Success : Customer Success Operations : Enablement",
-"first_seen": "2026-12-17",
-"loc": "Remote",
-"pay": 193500.0,
+"gh8406536": {
+"dept": "G & A : Strategic Finance",
+"first_seen": "2026-12-28",
+"loc": "Boston, MA",
+"pay": 132500.0,
+"terms": [],
+"themes": [
+"expansion"
+],
+"title": "Senior Associate, Strategic Finance - Retail",
+"url": "https://careers.toasttab.com/jobs?gh_jid=8406536"
+},
+"gh8406780": {
+"dept": "Sales : Payments",
+"first_seen": "2026-12-28",
+"loc": "Remote, US",
+"pay": 93500.0,
 "terms": [
-"Managers"
+"Analyst II"
 ],
 "themes": [],
-"title": "Senior Manager, Training Delivery",
-"url": "https://careers.toasttab.com/jobs?gh_jid=8406832"
+"title": "Payments Pricing Analyst II [Mid-Market/Enterprise]",
+"url": "https://careers.toasttab.com/jobs?gh_jid=8406780"
 },
 "gh8406848": {
 "dept": "Customer Success : Customer Care : Enterprise",
@@ -1770,18 +1668,6 @@
 "themes": [],
 "title": "Manager II - Enterprise Care",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8406848"
-},
-"gh8410699": {
-"dept": "Customer Success : Customer Care : POS",
-"first_seen": "2026-12-21",
-"loc": "Bengaluru, Karnataka, India",
-"pay": null,
-"terms": [
-"Initial 6"
-],
-"themes": [],
-"title": "Senior Customer Care Tech Specialist",
-"url": "https://careers.toasttab.com/jobs?gh_jid=8410699"
 },
 "gh8411824": {
 "dept": "R & D : Engineering : International",
@@ -1799,24 +1685,11 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Syracuse, NY",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Retail Account Executive- Syracuse, NY",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8412192"
-},
-"gh8414848": {
-"dept": "G & A : Talent Operations",
-"first_seen": "2026-12-17",
-"loc": "Boston, MA",
-"pay": 130000.0,
-"terms": [
-"Execution",
-"Manager"
-],
-"themes": [],
-"title": "Senior Program Manager, Talent Operations",
-"url": "https://careers.toasttab.com/jobs?gh_jid=8414848"
 },
 "gh8428702": {
 "dept": "R & D : Engineering : Shared",
@@ -1841,22 +1714,6 @@
 ],
 "title": "International Product Counsel",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8429661"
-},
-"gh8429804": {
-"dept": "R & D : Engineering : International",
-"first_seen": "2026-12-17",
-"loc": "Dublin, Ireland",
-"pay": null,
-"terms": [
-"DropWizard",
-"DynamoDb",
-"Engineer II",
-"FireHydrant",
-"RabbitMQ"
-],
-"themes": [],
-"title": "Software Engineer II - International, Payments",
-"url": "https://careers.toasttab.com/jobs?gh_jid=8429804"
 },
 "gh8429929": {
 "dept": "Sales : SMB Field Sales AEs",
@@ -1912,21 +1769,11 @@
 "title": "Bilingual Strategic Cuisines Account Executive (Spanish) - Sacramento, CA\t\t",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8431257"
 },
-"gh8433506": {
-"dept": "Sales : Strategic Cuisines Sales AEs",
-"first_seen": "2026-12-17",
-"loc": "Chicago, IL",
-"pay": 192500.0,
-"terms": [],
-"themes": [],
-"title": "Bilingual Strategic Cuisines Account Executive (Thai) - Central US",
-"url": "https://careers.toasttab.com/jobs?gh_jid=8433506"
-},
 "gh8433664": {
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Roanoke, VA",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail- Roanoke",
@@ -1936,7 +1783,7 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Charlottesville, VA",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail- Charlottesville",
@@ -2097,11 +1944,21 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Staunton, VA",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail- Staunton, VA",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8447367"
+},
+"gh8447674": {
+"dept": "G & A : Legal",
+"first_seen": "2026-12-28",
+"loc": "Remote, United States",
+"pay": 284500.0,
+"terms": [],
+"themes": [],
+"title": "Senior Director, Compliance (Product & Fintech)",
+"url": "https://careers.toasttab.com/jobs?gh_jid=8447674"
 },
 "gh8447679": {
 "dept": "Sales : Sales Management",
@@ -2124,16 +1981,6 @@
 "themes": [],
 "title": "District Manager",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8457000"
-},
-"gh8457006": {
-"dept": "Sales : International",
-"first_seen": "2026-12-17",
-"loc": "London, UK",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Business Development Representative - International (UKI)",
-"url": "https://careers.toasttab.com/jobs?gh_jid=8457006"
 },
 "gh8457548": {
 "dept": "R & D : Engineering : Embedded Finance",
@@ -2163,7 +2010,7 @@
 "dept": "Sales : SMB Field Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Wichita, KS",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, SMB - Wichita, KS",
@@ -2189,15 +2036,15 @@
 "title": "Territory Account Executive- North Edmonton   ",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8464148"
 },
-"gh8464506": {
-"dept": "Sales : Embedded Finance",
-"first_seen": "2026-12-21",
-"loc": "Boston, MA Remote -USA ",
-"pay": 75500.0,
+"gh8464490": {
+"dept": "Sales : Payments",
+"first_seen": "2026-12-28",
+"loc": "Dublin, Ireland",
+"pay": null,
 "terms": [],
 "themes": [],
-"title": "Capital Underwriter l",
-"url": "https://careers.toasttab.com/jobs?gh_jid=8464506"
+"title": "Senior Analyst, Payments Pricing, International",
+"url": "https://careers.toasttab.com/jobs?gh_jid=8464490"
 },
 "gh8464614": {
 "dept": "Sales : SMB Field Sales AEs",
@@ -2287,7 +2134,7 @@
 "dept": "Sales : Strategic Cuisines Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Dallas, TX ",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Bilingual Strategic Cuisines Inside Account Executive (Mandarin)\t\t",
@@ -2297,7 +2144,7 @@
 "dept": "Sales : Strategic Cuisines Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Houston, TX ",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Bilingual Strategic Cuisines Inside Account Executive (Mandarin)\t\t",
@@ -2307,7 +2154,7 @@
 "dept": "Sales : Strategic Cuisines Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Austin, TX",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Bilingual Strategic Cuisines Inside Account Executive (Mandarin)\t\t",
@@ -2317,7 +2164,7 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Virginia Beach, VA",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail- Virginia Beach",
@@ -2327,7 +2174,7 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Norfolk, VA",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail- Norfolk, VA",
@@ -2337,7 +2184,7 @@
 "dept": "Sales : Retail Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Chesapeake, VA",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, Retail- Chesapeake, VA",
@@ -2354,16 +2201,6 @@
 "themes": [],
 "title": "Backend Software Engineer II, Funds Management",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8472679"
-},
-"gh8472882": {
-"dept": "Sales : International",
-"first_seen": "2026-12-17",
-"loc": "London, UK",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Inside Account Executive",
-"url": "https://careers.toasttab.com/jobs?gh_jid=8472882"
 },
 "gh8473230": {
 "dept": "Customer Success : Customer Success & Services : RMM/MM",
@@ -2542,7 +2379,7 @@
 "dept": "Sales : Strategic Cuisines Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Houston, TX",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Bilingual Strategic Cuisines Account Executive (Spanish) - East Houston, TX",
@@ -2552,23 +2389,11 @@
 "dept": "Sales : Strategic Cuisines Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Pasadena, TX",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Bilingual Strategic Cuisines Account Executive (Spanish) - Pasadena, TX",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8486242"
-},
-"gh8486316": {
-"dept": "Onboarding : Core : Strategic Cuisines",
-"first_seen": "2026-12-21",
-"loc": "Remote, US",
-"pay": 75000.0,
-"terms": [
-"Industry 3"
-],
-"themes": [],
-"title": "Onboarding Consultant I, SMB MLO (Spanish)",
-"url": "https://careers.toasttab.com/jobs?gh_jid=8486316"
 },
 "gh8486426": {
 "dept": "Sales : International",
@@ -2577,7 +2402,7 @@
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "BDR - International Markets (UKI)",
+"title": "BDR ",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8486426"
 },
 "gh8486737": {
@@ -2624,7 +2449,7 @@
 "dept": "Sales : Upsell Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Raleigh, NC",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Customer Growth Sales Account Executive - Raleigh, NC",
@@ -2634,7 +2459,7 @@
 "dept": "Sales : Upsell Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Orlando, FL",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Customer Growth Sales Account Executive - Orlando, FL",
@@ -2644,7 +2469,7 @@
 "dept": "Sales : Upsell Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Jacksonville, FL",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Customer Growth Sales Account Executive - Jacksonville, FL",
@@ -2654,7 +2479,7 @@
 "dept": "Sales : Upsell Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "New Orleans, LA",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Customer Growth Sales Account Executive - New Orleans, LA",
@@ -2664,7 +2489,7 @@
 "dept": "Sales : Upsell Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Dallas, TX",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Customer Growth Sales Account Executive - Dallas, TX",
@@ -2674,7 +2499,7 @@
 "dept": "Sales : Upsell Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "San Antonio, TX",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Customer Growth Sales Account Executive - San Antonio, TX",
@@ -2704,7 +2529,7 @@
 "dept": "Sales : Upsell Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Remote - US",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Customer Growth Account Executive - Portland, ME",
@@ -2714,7 +2539,7 @@
 "dept": "Sales : Upsell Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Remote - US",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Customer Growth Account Executive - Burlington, VT",
@@ -2724,7 +2549,7 @@
 "dept": "Sales : Upsell Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Remote - US",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Customer Growth Account Executive - Nashville, TN",
@@ -2734,7 +2559,7 @@
 "dept": "Sales : Upsell Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Remote - US",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Customer Growth Account Executive - Chattanooga, TN",
@@ -2744,7 +2569,7 @@
 "dept": "Sales : Upsell Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Remote - US",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Customer Growth Account Executive -Omaha, NE",
@@ -2754,7 +2579,7 @@
 "dept": "Sales : Upsell Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Remote - US",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Customer Growth Account Executive - Rochester, MN",
@@ -2764,7 +2589,7 @@
 "dept": "Sales : Upsell Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Remote - US",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Customer Growth Account Executive - Columbus, OH",
@@ -2774,7 +2599,7 @@
 "dept": "Sales : Upsell Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Remote - US",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Customer Growth Account Executive - Charleston, WV",
@@ -2784,7 +2609,7 @@
 "dept": "Sales : Upsell Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Remote - US",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Customer Growth Account Executive- Detroit, MI",
@@ -2794,7 +2619,7 @@
 "dept": "Sales : Upsell Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Remote - US",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Customer Growth Account Executive - Elkhart, IN",
@@ -2836,7 +2661,7 @@
 "dept": "Sales : Upsell Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Remote - US",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Customer Growth Account Executive - Auburn, ME",
@@ -2846,27 +2671,17 @@
 "dept": "Sales : Upsell Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Columbia, SC",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Customer Growth Sales Account Executive - Columbia, SC",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8487479"
 },
-"gh8487481": {
-"dept": "Sales : Strategic Cuisines Sales AEs",
-"first_seen": "2026-12-17",
-"loc": "Laredo, TX",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Bilingual Strategic Cuisines Account Executive (Spanish) - Laredo, TX",
-"url": "https://careers.toasttab.com/jobs?gh_jid=8487481"
-},
 "gh8487497": {
 "dept": "Sales : Upsell Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "West Palm Beach, FL",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Customer Growth Sales Account Executive - West Palm Beach, FL",
@@ -2876,7 +2691,7 @@
 "dept": "Sales : Upsell Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Savannah, GA",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Customer Growth Sales Account Executive - Savannah, GA",
@@ -2886,7 +2701,7 @@
 "dept": "Sales : Upsell Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Remote - US",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Customer Growth Account Executive - Sioux Falls, SD",
@@ -2896,7 +2711,7 @@
 "dept": "Sales : Upsell Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Pensacola, FL",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Customer Growth Sales Account Executive - Pensacola, FL",
@@ -2906,7 +2721,7 @@
 "dept": "Sales : Upsell Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Houston, TX",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Customer Growth Sales Account Executive - Houston, TX",
@@ -2916,7 +2731,7 @@
 "dept": "Sales : Upsell Sales AEs",
 "first_seen": "2026-12-17",
 "loc": "Remote - US",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Customer Growth Account Executive - Lima, OH",
@@ -3022,6 +2837,30 @@
 "title": "Territory Account Executive, Retail - Denver South",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8488628"
 },
+"gh8494490": {
+"dept": "G & A : Strategic Finance",
+"first_seen": "2026-12-28",
+"loc": "New York, New York",
+"pay": 152000.0,
+"terms": [],
+"themes": [
+"expansion"
+],
+"title": "Senior Associate, Strategic Finance - Retail",
+"url": "https://careers.toasttab.com/jobs?gh_jid=8494490"
+},
+"gh8494493": {
+"dept": "G & A : Strategic Finance",
+"first_seen": "2026-12-28",
+"loc": "San Francisco, CA",
+"pay": 152000.0,
+"terms": [],
+"themes": [
+"expansion"
+],
+"title": "Senior Associate, Strategic Finance - Retail",
+"url": "https://careers.toasttab.com/jobs?gh_jid=8494493"
+},
 "gh8494814": {
 "dept": "G & A : Legal",
 "first_seen": "2026-12-17",
@@ -3052,6 +2891,18 @@
 "title": "Product Analyst",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8494905"
 },
+"gh8495179": {
+"dept": "R & D : Product : Shared",
+"first_seen": "2026-12-28",
+"loc": "Remote- US ",
+"pay": 131500.0,
+"terms": [],
+"themes": [
+"pricing"
+],
+"title": "Senior Pricing Analyst",
+"url": "https://careers.toasttab.com/jobs?gh_jid=8495179"
+},
 "gh8495470": {
 "dept": "Sales : SMB Field Sales AEs",
 "first_seen": "2026-12-17",
@@ -3078,7 +2929,7 @@
 "dept": "Sales : SMB Field Sales AEs",
 "first_seen": "2026-12-21",
 "loc": "Newport, RI",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, SMB - Newport, RI",
@@ -3140,7 +2991,7 @@
 "dept": "Sales : Strategic Cuisines Sales AEs",
 "first_seen": "2026-12-21",
 "loc": "East Houston, TX",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Bilingual Strategic Cuisines Account Executive (Spanish) - East Houston, TX",
@@ -3155,6 +3006,16 @@
 "themes": [],
 "title": "Senior Product Manager, Payments",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8498938"
+},
+"gh8499011": {
+"dept": "R & D : Security : Technical Compliance",
+"first_seen": "2026-12-28",
+"loc": "Remote, US",
+"pay": 190000.0,
+"terms": [],
+"themes": [],
+"title": "Staff Analyst, Vendor Trust",
+"url": "https://careers.toasttab.com/jobs?gh_jid=8499011"
 },
 "gh8499119": {
 "dept": "Sales : Upsell Sales AEs",
@@ -3190,7 +3051,7 @@
 "dept": "Sales : Upsell Sales AEs",
 "first_seen": "2026-12-21",
 "loc": "Fort Worth, TX",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Account Manager - Fort Worth, TX",
@@ -3200,7 +3061,7 @@
 "dept": "Sales : Upsell Sales AEs",
 "first_seen": "2026-12-21",
 "loc": "New Orleans, LA",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Account Manager - New Orleans, LA",
@@ -3226,6 +3087,36 @@
 "title": "Account Manager, SMB",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8501469"
 },
+"gh8501851": {
+"dept": "Customer Success : Customer Success & Services : RMM/MM",
+"first_seen": "2026-12-28",
+"loc": "Remote ",
+"pay": 123500.0,
+"terms": [],
+"themes": [],
+"title": "Senior Customer Success Manager I, Mid Market",
+"url": "https://careers.toasttab.com/jobs?gh_jid=8501851"
+},
+"gh8501853": {
+"dept": "Customer Success : Customer Success & Services : RMM/MM",
+"first_seen": "2026-12-28",
+"loc": "Remote ",
+"pay": 123500.0,
+"terms": [],
+"themes": [],
+"title": "Senior Customer Success Manager I, Regional Mid-Market",
+"url": "https://careers.toasttab.com/jobs?gh_jid=8501853"
+},
+"gh8501857": {
+"dept": "Customer Success : Customer Success & Services : RMM/MM",
+"first_seen": "2026-12-28",
+"loc": "Remote ",
+"pay": 123500.0,
+"terms": [],
+"themes": [],
+"title": "Senior Customer Success Manager I, Emerging Markets - Regional Mid-Market (Spanish)",
+"url": "https://careers.toasttab.com/jobs?gh_jid=8501857"
+},
 "gh8501886": {
 "dept": "Sales : SMB Field Sales DMs",
 "first_seen": "2026-12-21",
@@ -3240,7 +3131,7 @@
 "dept": "Sales : Upsell Sales AEs",
 "first_seen": "2026-12-21",
 "loc": "Charleston, SC",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Account Manager - Charleston, SC",
@@ -3250,7 +3141,7 @@
 "dept": "Sales : SMB Field Sales AEs",
 "first_seen": "2026-12-21",
 "loc": "Dayton, OH",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Territory Account Executive, SMB- Dayton, OH",
@@ -3260,7 +3151,7 @@
 "dept": "Sales : Upsell Sales AEs",
 "first_seen": "2026-12-21",
 "loc": "Myrtle Beach, SC",
-"pay": null,
+"pay": 150000.0,
 "terms": [],
 "themes": [],
 "title": "Account Manager - Myrtle Beach, SC",
@@ -3295,5 +3186,77 @@
 "themes": [],
 "title": "Territory Account Executive , SMB - Wilmington / Rehoboth, DE",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8505663"
+},
+"gh8506233": {
+"dept": "Sales : Strategic Cuisines Sales AEs",
+"first_seen": "2026-12-28",
+"loc": "Laredo, TX",
+"pay": 150000.0,
+"terms": [],
+"themes": [],
+"title": "Bilingual Strategic Cuisines Account Executive (Spanish) - Laredo, TX",
+"url": "https://careers.toasttab.com/jobs?gh_jid=8506233"
+},
+"gh8506644": {
+"dept": "Sales : Upsell Sales AEs",
+"first_seen": "2026-12-28",
+"loc": "Columbus, OH",
+"pay": 192500.0,
+"terms": [],
+"themes": [],
+"title": "Account Manager, SMB",
+"url": "https://careers.toasttab.com/jobs?gh_jid=8506644"
+},
+"gh8506657": {
+"dept": "Sales : Upsell Sales AEs",
+"first_seen": "2026-12-28",
+"loc": "Houston, TX",
+"pay": 192500.0,
+"terms": [],
+"themes": [],
+"title": "Account Manager, SMB",
+"url": "https://careers.toasttab.com/jobs?gh_jid=8506657"
+},
+"gh8506668": {
+"dept": "Sales : Upsell Sales AEs",
+"first_seen": "2026-12-28",
+"loc": "Evanston, IL",
+"pay": 192500.0,
+"terms": [],
+"themes": [],
+"title": "Account Manager, SMB",
+"url": "https://careers.toasttab.com/jobs?gh_jid=8506668"
+},
+"gh8508589": {
+"dept": "G & A : Fintech Risk",
+"first_seen": "2026-12-28",
+"loc": "Bangalore, Karnataka, India",
+"pay": null,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Principal Technical Risk Analyst",
+"url": "https://careers.toasttab.com/jobs?gh_jid=8508589"
+},
+"gh8509524": {
+"dept": "Sales : Retail Sales AEs",
+"first_seen": "2026-12-28",
+"loc": "Stockton, CA",
+"pay": 166500.0,
+"terms": [],
+"themes": [],
+"title": "Territory Account Executive, Retail- Stockton, CA",
+"url": "https://careers.toasttab.com/jobs?gh_jid=8509524"
+},
+"gh8509668": {
+"dept": "Sales : Retail Sales AEs",
+"first_seen": "2026-12-28",
+"loc": "Modesto, CA",
+"pay": 166500.0,
+"terms": [],
+"themes": [],
+"title": "Territory Account Executive, Retail- Modesto, CA",
+"url": "https://careers.toasttab.com/jobs?gh_jid=8509668"
 }
 }

@@ -5,7 +5,8 @@
 "loc": "San Francisco, CA",
 "pay": 207500.0,
 "terms": [
-"OneMedical"
+"OneMedical",
+"TeamNextdoor"
 ],
 "themes": [],
 "title": "Senior Software Engineer - Backend",
@@ -81,7 +82,8 @@
 "loc": "US Remote",
 "pay": 236500.0,
 "terms": [
-"OneMedical"
+"OneMedical",
+"TeamNextdoor"
 ],
 "themes": [],
 "title": "Staff Data Scientist - Ads Marketplace",
@@ -112,39 +114,21 @@
 "first_seen": "2026-12-17",
 "loc": "San Francisco, CA",
 "pay": 200000.0,
-"terms": [],
+"terms": [
+"TeamNextdoor"
+],
 "themes": [],
 "title": "Product Marketing Lead",
 "url": "https://about.nextdoor.com/careers-list/?gh_jid=8259945"
-},
-"gh8268165": {
-"dept": "Product Design",
-"first_seen": "2026-12-17",
-"loc": "US Remote",
-"pay": 194575.0,
-"terms": [],
-"themes": [],
-"title": "Senior Designer, Monetization ",
-"url": "https://about.nextdoor.com/careers-list/?gh_jid=8268165"
-},
-"gh8287351": {
-"dept": "Product Design",
-"first_seen": "2026-12-17",
-"loc": "US Remote",
-"pay": 182500.0,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Designer, Search",
-"url": "https://about.nextdoor.com/careers-list/?gh_jid=8287351"
 },
 "gh8302288": {
 "dept": "Marketing",
 "first_seen": "2026-12-17",
 "loc": "Los Angeles, CA",
 "pay": 200000.0,
-"terms": [],
+"terms": [
+"TeamNextdoor"
+],
 "themes": [],
 "title": "Product Marketing Lead",
 "url": "https://about.nextdoor.com/careers-list/?gh_jid=8302288"
@@ -187,7 +171,8 @@
 "loc": "Dallas, TX",
 "pay": 192500.0,
 "terms": [
-"OneMedical"
+"OneMedical",
+"TeamNextdoor"
 ],
 "themes": [],
 "title": "Senior Software Engineer - Backend",
@@ -199,7 +184,8 @@
 "loc": "US Remote",
 "pay": 235500.0,
 "terms": [
-"OneMedical"
+"OneMedical",
+"TeamNextdoor"
 ],
 "themes": [],
 "title": "Senior Machine Learning Engineer - Search",
@@ -210,7 +196,9 @@
 "first_seen": "2026-12-17",
 "loc": "Dallas, TX",
 "pay": 235500.0,
-"terms": [],
+"terms": [
+"TeamNextdoor"
+],
 "themes": [],
 "title": "Senior Machine Learning Engineer - Search",
 "url": "https://about.nextdoor.com/careers-list/?gh_jid=8399912"
@@ -223,7 +211,8 @@
 "terms": [
 "ArgoCD",
 "CloudFormation",
-"PagerDuty"
+"PagerDuty",
+"TeamNextdoor"
 ],
 "themes": [],
 "title": "Senior Software Engineer, Cloud Engineering",
@@ -237,7 +226,8 @@
 "terms": [
 "ArgoCD",
 "CloudFormation",
-"PagerDuty"
+"PagerDuty",
+"TeamNextdoor"
 ],
 "themes": [],
 "title": "Senior Software Engineer, Cloud Engineering",
@@ -251,7 +241,8 @@
 "terms": [
 "ArgoCD",
 "CloudFormation",
-"PagerDuty"
+"PagerDuty",
+"TeamNextdoor"
 ],
 "themes": [],
 "title": "Senior Software Engineer, Cloud Engineering",
@@ -279,6 +270,16 @@
 "title": "Contracts Manager",
 "url": "https://about.nextdoor.com/careers-list/?gh_jid=8407672"
 },
+"gh8477959": {
+"dept": "Marketing",
+"first_seen": "2026-12-28",
+"loc": "San Francisco, CA",
+"pay": 167500.0,
+"terms": [],
+"themes": [],
+"title": "Senior Product Marketing Manager",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8477959"
+},
 "gh8497144": {
 "dept": "Engineering",
 "first_seen": "2026-12-21",
@@ -302,5 +303,89 @@
 "themes": [],
 "title": "Vice President, Software Engineering - Monetization",
 "url": "https://about.nextdoor.com/careers-list/?gh_jid=8497161"
+},
+"gh8508280": {
+"dept": "Engineering",
+"first_seen": "2026-12-28",
+"loc": "San Francisco, CA",
+"pay": 190000.0,
+"terms": [],
+"themes": [],
+"title": "Senior Software Engineer - Search Ads",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8508280"
+},
+"gh8508286": {
+"dept": "Engineering",
+"first_seen": "2026-12-28",
+"loc": "Dallas, TX",
+"pay": 190000.0,
+"terms": [],
+"themes": [],
+"title": "Senior Software Engineer - Search Ads",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8508286"
+},
+"gh8508287": {
+"dept": "Engineering",
+"first_seen": "2026-12-28",
+"loc": "New York, NY",
+"pay": 190000.0,
+"terms": [],
+"themes": [],
+"title": "Senior Software Engineer - Search Ads",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8508287"
+},
+"gh8508288": {
+"dept": "Engineering",
+"first_seen": "2026-12-28",
+"loc": "US Remote",
+"pay": 190000.0,
+"terms": [],
+"themes": [],
+"title": "Senior Software Engineer - Search Ads",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8508288"
+},
+"gh8510082": {
+"dept": "Marketing",
+"first_seen": "2026-12-28",
+"loc": "New York, NY",
+"pay": 167500.0,
+"terms": [],
+"themes": [],
+"title": "Senior Product Marketing Manager",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8510082"
+},
+"gh8510083": {
+"dept": "Marketing",
+"first_seen": "2026-12-28",
+"loc": "Los Angeles, CA",
+"pay": 167500.0,
+"terms": [],
+"themes": [],
+"title": "Senior Product Marketing Manager",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8510083"
+},
+"gh8510168": {
+"dept": "People Team",
+"first_seen": "2026-12-28",
+"loc": "San Francisco, CA",
+"pay": 132500.0,
+"terms": [
+"OneMedical"
+],
+"themes": [],
+"title": "Fixed-Term Recruiter",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8510168"
+},
+"gh8510173": {
+"dept": "People Team",
+"first_seen": "2026-12-28",
+"loc": "Dallas, TX",
+"pay": 132500.0,
+"terms": [
+"OneMedical"
+],
+"themes": [],
+"title": "Fixed-Term Recruiter",
+"url": "https://about.nextdoor.com/careers-list/?gh_jid=8510173"
 }
 }

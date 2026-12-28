@@ -1,84 +1,4 @@
 {
-"gh6819435": {
-"dept": "Retail Business Development",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote ",
-"pay": 165500.0,
-"terms": [],
-"themes": [],
-"title": "Retail Partner Manager",
-"url": "https://instacart.careers/job/?gh_jid=6819435"
-},
-"gh6819437": {
-"dept": "Retail Business Development",
-"first_seen": "2026-12-17",
-"loc": "Canada - Remote (ON, AB, BC, or NS Only)",
-"pay": 162250.0,
-"terms": [],
-"themes": [],
-"title": "Retail Partner Manager",
-"url": "https://instacart.careers/job/?gh_jid=6819437"
-},
-"gh7144697": {
-"dept": "Ad Sales",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 58000.0,
-"terms": [],
-"themes": [],
-"title": "Activation Sales Development Representative II",
-"url": "https://instacart.careers/job/?gh_jid=7144697"
-},
-"gh7272599": {
-"dept": "Ad Sales",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 49500.0,
-"terms": [],
-"themes": [],
-"title": "Activation Sales Development Representative I",
-"url": "https://instacart.careers/job/?gh_jid=7272599"
-},
-"gh7558978": {
-"dept": "Ad Sales",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 71000.0,
-"terms": [],
-"themes": [],
-"title": "Sales Associate - New York",
-"url": "https://instacart.careers/job/?gh_jid=7558978"
-},
-"gh7560993": {
-"dept": "Ad Sales",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 71000.0,
-"terms": [],
-"themes": [],
-"title": "Sales Associate - San Francisco/Los Angeles",
-"url": "https://instacart.careers/job/?gh_jid=7560993"
-},
-"gh7572155": {
-"dept": "Ad Sales",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 71000.0,
-"terms": [],
-"themes": [],
-"title": "Sales Associate",
-"url": "https://instacart.careers/job/?gh_jid=7572155"
-},
-"gh7712406": {
-"dept": "Ad Sales",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 58000.0,
-"terms": [],
-"themes": [],
-"title": "Retention Sales Development Representative II",
-"url": "https://instacart.careers/job/?gh_jid=7712406"
-},
 "gh7778693": {
 "dept": "Software Engineering",
 "first_seen": "2026-12-17",
@@ -230,18 +150,6 @@
 "themes": [],
 "title": "Government Affairs Manager II, Midwest and Central Region",
 "url": "https://instacart.careers/job/?gh_jid=8244707"
-},
-"gh8250361": {
-"dept": "Legal",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 237500.0,
-"terms": [
-"AdTech"
-],
-"themes": [],
-"title": "Commercial Counsel",
-"url": "https://instacart.careers/job/?gh_jid=8250361"
 },
 "gh8265981": {
 "dept": "Retail Business Development",
@@ -543,16 +451,6 @@
 "title": "Senior Software Engineer II - Ads Data Solutions Engineering",
 "url": "https://instacart.careers/job/?gh_jid=8444141"
 },
-"gh8444160": {
-"dept": "Professional Services",
-"first_seen": "2026-12-17",
-"loc": "Canada - Remote (ON, AB, BC, or NS Only)",
-"pay": 122250.0,
-"terms": [],
-"themes": [],
-"title": "Senior Technical Account Manager",
-"url": "https://instacart.careers/job/?gh_jid=8444160"
-},
 "gh8448088": {
 "dept": "Retail Business Development",
 "first_seen": "2026-12-17",
@@ -602,36 +500,6 @@
 "themes": [],
 "title": "Sr. MarTech Platform Strategist, Integrated Programs",
 "url": "https://instacart.careers/job/?gh_jid=8448622"
-},
-"gh8458413": {
-"dept": "Data",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 236250.0,
-"terms": [
-"ClickHouse",
-"FinOps"
-],
-"themes": [
-"ai"
-],
-"title": "Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team ",
-"url": "https://instacart.careers/job/?gh_jid=8458413"
-},
-"gh8458414": {
-"dept": "Data",
-"first_seen": "2026-12-17",
-"loc": "Canada - Remote (ON, AB, BC, or NS Only)",
-"pay": 201500.0,
-"terms": [
-"ClickHouse",
-"FinOps"
-],
-"themes": [
-"ai"
-],
-"title": "Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team ",
-"url": "https://instacart.careers/job/?gh_jid=8458414"
 },
 "gh8460520": {
 "dept": "Accounting & Finance",
@@ -725,31 +593,6 @@
 "title": "Manager, Policy Communications (West, Canada & Social Impact)",
 "url": "https://instacart.careers/job/?gh_jid=8469590"
 },
-"gh8469950": {
-"dept": "Professional Services",
-"first_seen": "2026-12-17",
-"loc": "Canada - Remote (ON, AB, BC, or NS Only)",
-"pay": 158250.0,
-"terms": [
-"Managers",
-"Storefront Pro"
-],
-"themes": [],
-"title": "Senior Solutions Architect",
-"url": "https://instacart.careers/job/?gh_jid=8469950"
-},
-"gh8470855": {
-"dept": "Legal",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 237500.0,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "IP Counsel",
-"url": "https://instacart.careers/job/?gh_jid=8470855"
-},
 "gh8474576": {
 "dept": "Accounting & Finance",
 "first_seen": "2026-12-17",
@@ -789,45 +632,6 @@
 "themes": [],
 "title": "Senior Sales Executive, Off-Platform",
 "url": "https://instacart.careers/job/?gh_jid=8474614"
-},
-"gh8477619": {
-"dept": "Product Management",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 227000.0,
-"terms": [
-"Storefront Pro"
-],
-"themes": [],
-"title": "Senior Product Manager - Retailer Growth Platform",
-"url": "https://instacart.careers/job/?gh_jid=8477619"
-},
-"gh8477620": {
-"dept": "Product Management",
-"first_seen": "2026-12-17",
-"loc": "Canada - Remote (ON, AB, BC, or NS Only)",
-"pay": 199250.0,
-"terms": [
-"Storefront Pro"
-],
-"themes": [],
-"title": "Senior Product Manager - Retailer Growth Platform",
-"url": "https://instacart.careers/job/?gh_jid=8477620"
-},
-"gh8485166": {
-"dept": "Professional Services",
-"first_seen": "2026-12-17",
-"loc": "Canada - Remote (ON, AB, BC, or NS Only)",
-"pay": 174500.0,
-"terms": [
-"Senior I",
-"Senior II"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Forward Deploy Engineer",
-"url": "https://instacart.careers/job/?gh_jid=8485166"
 },
 "gh8487516": {
 "dept": "Product Management",
@@ -875,50 +679,6 @@
 "title": "Machine Learning PhD Intern, Economics",
 "url": "https://instacart.careers/job/?gh_jid=8487972"
 },
-"gh8488077": {
-"dept": "Engineering",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 272250.0,
-"terms": [
-"AutoML",
-"LightGBM",
-"TensorRT"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Engineering Manager, ML Infrastructure & Generative AI Platform",
-"url": "https://instacart.careers/job/?gh_jid=8488077"
-},
-"gh8488078": {
-"dept": "Engineering",
-"first_seen": "2026-12-17",
-"loc": "Canada - Remote (ON, AB, BC, or NS Only)",
-"pay": 235250.0,
-"terms": [
-"AutoML",
-"LightGBM",
-"TensorRT"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Engineering Manager, ML Infrastructure & Generative AI Platform",
-"url": "https://instacart.careers/job/?gh_jid=8488078"
-},
-"gh8488266": {
-"dept": "Leadership (Engineering)",
-"first_seen": "2026-12-17",
-"loc": "Israel - Remote",
-"pay": null,
-"terms": [
-"TensorRT"
-],
-"themes": [],
-"title": "Senior Engineering Manager, CV Platform",
-"url": "https://instacart.careers/job/?gh_jid=8488266"
-},
 "gh8488275": {
 "dept": "Data Science",
 "first_seen": "2026-12-17",
@@ -948,5 +708,61 @@
 "themes": [],
 "title": "Senior Product Manager - Order Quality",
 "url": "https://instacart.careers/job/?gh_jid=8499296"
+},
+"gh8506345": {
+"dept": "Product Management",
+"first_seen": "2026-12-28",
+"loc": "United States - Remote",
+"pay": 242500.0,
+"terms": [],
+"themes": [],
+"title": "Senior/Principal Product Manager - Consumer",
+"url": "https://instacart.careers/job/?gh_jid=8506345"
+},
+"gh8506347": {
+"dept": "Product Management",
+"first_seen": "2026-12-28",
+"loc": "Canada - Remote (ON, AB, BC, or NS Only)",
+"pay": 214750.0,
+"terms": [],
+"themes": [],
+"title": "Senior/Principal Product Manager - Consumer",
+"url": "https://instacart.careers/job/?gh_jid=8506347"
+},
+"gh8509099": {
+"dept": "Product Management",
+"first_seen": "2026-12-28",
+"loc": "United States - Remote",
+"pay": 227000.0,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Senior Product Manager - Agentic Commerce",
+"url": "https://instacart.careers/job/?gh_jid=8509099"
+},
+"gh8509125": {
+"dept": "Product Management",
+"first_seen": "2026-12-28",
+"loc": "Canada - Remote (ON, AB, BC, or NS Only)",
+"pay": 199250.0,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Senior Product Manager - Agentic Commerce",
+"url": "https://instacart.careers/job/?gh_jid=8509125"
+},
+"gh8512382": {
+"dept": "Administrative ",
+"first_seen": "2026-12-28",
+"loc": "United States - Remote",
+"pay": 156750.0,
+"terms": [
+"TripActions"
+],
+"themes": [],
+"title": "Senior Executive Assistant",
+"url": "https://instacart.careers/job/?gh_jid=8512382"
 }
 }

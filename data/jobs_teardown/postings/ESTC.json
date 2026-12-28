@@ -63,20 +63,6 @@
 "title": "Senior Software Engineer - Query Engine, Database Internals - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=7723819&gh_jid=7723819"
 },
-"gh7768040": {
-"dept": "Sales - EMEA - North",
-"first_seen": "2026-12-17",
-"loc": "Belgium",
-"pay": null,
-"terms": [
-"RevOps"
-],
-"themes": [
-"restructuring"
-],
-"title": "Account Executive Public Sector",
-"url": "https://jobs.elastic.co/jobs?gh_jid=7768040&gh_jid=7768040"
-},
 "gh7769649": {
 "dept": "Sales - Public Sector - US CIV",
 "first_seen": "2026-12-17",
@@ -448,32 +434,6 @@
 "title": "Partner Solution Architect - LATAM (Portuguese/Spanish/English-speaking)",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8080862&gh_jid=8080862"
 },
-"gh8082612": {
-"dept": "Platform - Data and Compute",
-"first_seen": "2026-12-17",
-"loc": "United States",
-"pay": 206300.0,
-"terms": [
-"FedRAMP",
-"InfoSec"
-],
-"themes": [],
-"title": "Principal Software Engineer (Java) - Security - Elasticsearch",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8082612&gh_jid=8082612"
-},
-"gh8082617": {
-"dept": "Platform - Data and Compute",
-"first_seen": "2026-12-17",
-"loc": "Canada",
-"pay": 198800.0,
-"terms": [
-"FedRAMP",
-"InfoSec"
-],
-"themes": [],
-"title": "Principal Software Developer (Java) - Security - Elasticsearch",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8082617&gh_jid=8082617"
-},
 "gh8092029": {
 "dept": "Sales Enablement",
 "first_seen": "2026-12-17",
@@ -595,20 +555,6 @@
 "title": "Consulting Architect - Security (EMEA / Public Sector eligible ) ",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8153274&gh_jid=8153274"
 },
-"gh8153277": {
-"dept": "Sales - APJ - ANZ",
-"first_seen": "2026-12-17",
-"loc": "Sydney, Australia",
-"pay": null,
-"terms": [
-"RevOps"
-],
-"themes": [
-"restructuring"
-],
-"title": "Mid Market Account Executive",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8153277&gh_jid=8153277"
-},
 "gh8155959": {
 "dept": "Consulting - Global - COE",
 "first_seen": "2026-12-21",
@@ -628,16 +574,6 @@
 "themes": [],
 "title": "Senior Solution Architect Security Specialist",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8156239&gh_jid=8156239"
-},
-"gh8156268": {
-"dept": "SA - EMEA - SIEM",
-"first_seen": "2026-12-17",
-"loc": "The Netherlands",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Senior Security Solutions Architect- SIEM",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8156268&gh_jid=8156268"
 },
 "gh8156295": {
 "dept": "SA - EMEA - North",
@@ -965,18 +901,6 @@
 "title": "Sr. Manager, Strategic Events - Third Party",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8224761&gh_jid=8224761"
 },
-"gh8226083": {
-"dept": "SA - APJ - India",
-"first_seen": "2026-12-17",
-"loc": "Bangalore, India",
-"pay": null,
-"terms": [
-"DevSecOps"
-],
-"themes": [],
-"title": "Senior Partner Solutions Architect",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8226083&gh_jid=8226083"
-},
 "gh8227060": {
 "dept": "Platform - Elasticsearch",
 "first_seen": "2026-12-17",
@@ -1109,20 +1033,6 @@
 "title": "Senior Developer Advocate",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8237783&gh_jid=8237783"
 },
-"gh8239296": {
-"dept": "Sales - AMER West",
-"first_seen": "2026-12-17",
-"loc": "Washington, United States",
-"pay": 146250.0,
-"terms": [
-"RevOps"
-],
-"themes": [
-"restructuring"
-],
-"title": "Enterprise Account Executive - PNW",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8239296&gh_jid=8239296"
-},
 "gh8239998": {
 "dept": "Regional Marketing - USPS",
 "first_seen": "2026-12-17",
@@ -1179,18 +1089,6 @@
 "themes": [],
 "title": "Senior Support Engineer - 3rd Shift",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8243234&gh_jid=8243234"
-},
-"gh8244449": {
-"dept": "HR Systems & Analytics",
-"first_seen": "2026-12-17",
-"loc": "United States",
-"pay": null,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Analytics Engineer, HR Analytics",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8244449&gh_jid=8244449"
 },
 "gh8244496": {
 "dept": "Accounting",
@@ -1287,19 +1185,6 @@
 "title": "Inside Account Executive (Hunter AE)",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8260393&gh_jid=8260393"
 },
-"gh8260870": {
-"dept": "Platform - Data and Compute",
-"first_seen": "2026-12-17",
-"loc": "United Kingdom",
-"pay": null,
-"terms": [
-"FedRAMP",
-"InfoSec"
-],
-"themes": [],
-"title": "Principal Software Engineer (Java) - Security - Elasticsearch",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8260870&gh_jid=8260870"
-},
 "gh8267984": {
 "dept": "SA - AMER - Strategic",
 "first_seen": "2026-12-17",
@@ -1336,21 +1221,6 @@
 ],
 "title": "Mid Market Account Executive",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8281119&gh_jid=8281119"
-},
-"gh8281841": {
-"dept": "Marketing Operations",
-"first_seen": "2026-12-17",
-"loc": "Costa Rica",
-"pay": null,
-"terms": [
-"GitOps",
-"Managers"
-],
-"themes": [
-"ai"
-],
-"title": "Full Stack Technical Developer",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8281841&gh_jid=8281841"
 },
 "gh8282227": {
 "dept": "Consulting - AMER",
@@ -1704,31 +1574,6 @@
 "title": "Principal Product Manager, Security Pricing and Packaging (Serverless) - Security Solutions",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8332655&gh_jid=8332655"
 },
-"gh8336443": {
-"dept": "Sales - EMEA - Central",
-"first_seen": "2026-12-17",
-"loc": "Austria",
-"pay": null,
-"terms": [
-"RevOps"
-],
-"themes": [
-"restructuring",
-"ai"
-],
-"title": "Public Sector Account Executive",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8336443&gh_jid=8336443"
-},
-"gh8337827": {
-"dept": "Sales - AMER MidMarket",
-"first_seen": "2026-12-17",
-"loc": "United States",
-"pay": 84650.0,
-"terms": [],
-"themes": [],
-"title": "Inside Account Executive (Hunter)",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8337827&gh_jid=8337827"
-},
 "gh8346174": {
 "dept": "Support",
 "first_seen": "2026-12-17",
@@ -1760,33 +1605,6 @@
 "themes": [],
 "title": "RVP - UK Defence and Inteligence",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8346244&gh_jid=8346244"
-},
-"gh8346463": {
-"dept": "SA - AMER - LATAM",
-"first_seen": "2026-12-17",
-"loc": "Mexico",
-"pay": null,
-"terms": [
-"Daily I",
-"Once I"
-],
-"themes": [],
-"title": "Senior Solutions Architect - Mexico City (Technical Presales)",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8346463&gh_jid=8346463"
-},
-"gh8346541": {
-"dept": "Sales - AMER West",
-"first_seen": "2026-12-17",
-"loc": "Oregon, United States",
-"pay": 146250.0,
-"terms": [
-"RevOps"
-],
-"themes": [
-"restructuring"
-],
-"title": "Enterprise Account Executive - Overlay - PNW",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8346541&gh_jid=8346541"
 },
 "gh8347901": {
 "dept": "Security - Protections",
@@ -2022,16 +1840,6 @@
 "title": "Consulting Architect (Public sector)",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8377579&gh_jid=8377579"
 },
-"gh8377597": {
-"dept": "SA - APJ - ANZ",
-"first_seen": "2026-12-17",
-"loc": "Sydney, Australia",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Senior Solutions Architect",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8377597&gh_jid=8377597"
-},
 "gh8377647": {
 "dept": "Sales - EMEA - South",
 "first_seen": "2026-12-17",
@@ -2240,16 +2048,6 @@
 "title": "Mid Market Account Executive - West",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8381827&gh_jid=8381827"
 },
-"gh8382571": {
-"dept": "SA - APJ - Management and Support",
-"first_seen": "2026-12-17",
-"loc": "Singapore",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Senior Solutions Architect",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8382571&gh_jid=8382571"
-},
 "gh8382573": {
 "dept": "Partners - APJ",
 "first_seen": "2026-12-17",
@@ -2293,7 +2091,7 @@
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "Security Specialist Account Executive",
+"title": "Security Sales Specialist",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8382872&gh_jid=8382872"
 },
 "gh8384555": {
@@ -2718,6 +2516,16 @@
 "title": "Senior Platform Engineer - Developer Productivity",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8412060&gh_jid=8412060"
 },
+"gh8412096": {
+"dept": "Platform - Cross Team",
+"first_seen": "2026-12-28",
+"loc": "United States",
+"pay": 178750.0,
+"terms": [],
+"themes": [],
+"title": "Senior Site Reliability Engineer - Platform Infrastructure (Networking)",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8412096&gh_jid=8412096"
+},
 "gh8412110": {
 "dept": "Search - Core Engineering",
 "first_seen": "2026-12-17",
@@ -2816,7 +2624,7 @@
 "Once I"
 ],
 "themes": [],
-"title": "Sr. Solutions Architect, Enterprise West (Presales)",
+"title": "Sr. Solutions Architect, Enterprise (Presales)",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8414777&gh_jid=8414777"
 },
 "gh8414808": {
@@ -2831,29 +2639,6 @@
 "themes": [],
 "title": "Manager, Salesforce Revenue Cloud",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8414808&gh_jid=8414808"
-},
-"gh8414873": {
-"dept": "SA - AMER - Enterprise East",
-"first_seen": "2026-12-17",
-"loc": "United States",
-"pay": 138800.0,
-"terms": [
-"Daily I",
-"Once I"
-],
-"themes": [],
-"title": "Sr. Solutions Architect, Enterprise East (Presales)",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8414873&gh_jid=8414873"
-},
-"gh8416373": {
-"dept": "SDR - APJ",
-"first_seen": "2026-12-17",
-"loc": "Tokyo, Japan",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Sales Development Representative ",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8416373&gh_jid=8416373"
 },
 "gh8416659": {
 "dept": "SSC",
@@ -3097,58 +2882,6 @@
 "title": "Workplace Experience Manager",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8435426&gh_jid=8435426"
 },
-"gh8438482": {
-"dept": "Platform - Data and Compute",
-"first_seen": "2026-12-17",
-"loc": "Poland",
-"pay": null,
-"terms": [
-"FedRAMP",
-"InfoSec"
-],
-"themes": [],
-"title": "Principal Software Engineer (Java) - Security - Elasticsearch",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8438482&gh_jid=8438482"
-},
-"gh8438485": {
-"dept": "Platform - Data and Compute",
-"first_seen": "2026-12-17",
-"loc": "Ireland",
-"pay": null,
-"terms": [
-"FedRAMP",
-"InfoSec"
-],
-"themes": [],
-"title": "Principal Software Engineer (Java) - Security - Elasticsearch",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8438485&gh_jid=8438485"
-},
-"gh8438486": {
-"dept": "Platform - Data and Compute",
-"first_seen": "2026-12-17",
-"loc": "Israel",
-"pay": null,
-"terms": [
-"FedRAMP",
-"InfoSec"
-],
-"themes": [],
-"title": "Principal Software Engineer (Java) - Security - Elasticsearch",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8438486&gh_jid=8438486"
-},
-"gh8438487": {
-"dept": "Platform - Data and Compute",
-"first_seen": "2026-12-17",
-"loc": "Spain",
-"pay": null,
-"terms": [
-"FedRAMP",
-"InfoSec"
-],
-"themes": [],
-"title": "Principal Software Engineer (Java) - Security - Elasticsearch",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8438487&gh_jid=8438487"
-},
 "gh8439174": {
 "dept": "Sales - AMER Canada",
 "first_seen": "2026-12-17",
@@ -3160,18 +2893,6 @@
 ],
 "title": "Enterprise Account Executive (Calgary Alberta Canada)",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8439174&gh_jid=8439174"
-},
-"gh8441086": {
-"dept": "Platform - SRE",
-"first_seen": "2026-12-17",
-"loc": "Greece; Ireland; Israel; Poland; Portugal; Spain; United Kingdom",
-"pay": null,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Senior Engineering Manager - Platform Infrastructure",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8441086&gh_jid=8441086"
 },
 "gh8442528": {
 "dept": "Consulting - APJ",
@@ -3519,12 +3240,28 @@
 "gh8485537": {
 "dept": "Accounting",
 "first_seen": "2026-12-17",
-"loc": "Costa Rica",
+"loc": "Brazil; Costa Rica",
 "pay": null,
 "terms": [],
 "themes": [],
 "title": "Sr Analyst, Sales Comp",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8485537&gh_jid=8485537"
+},
+"gh8486320": {
+"dept": "Sales Strategy & Operations",
+"first_seen": "2026-12-28",
+"loc": "United States",
+"pay": 171850.0,
+"terms": [
+"FedRAMP",
+"OpenTelemetry",
+"RevTech"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Platform Engineer, RevTech Engineering",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8486320&gh_jid=8486320"
 },
 "gh8487240": {
 "dept": "Sales Strategy & Operations",
@@ -3570,18 +3307,6 @@
 "title": "Principal Software Engineer - Search Infra - Elasticsearch",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8487295&gh_jid=8487295"
 },
-"gh8488753": {
-"dept": "Search - Core Engineering",
-"first_seen": "2026-12-17",
-"loc": "United States",
-"pay": 206300.0,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Senior Product Design Manager",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8488753&gh_jid=8488753"
-},
 "gh8493938": {
 "dept": "Platform - Application Experience",
 "first_seen": "2026-12-21",
@@ -3622,17 +3347,17 @@
 "title": "Senior Software Engineer, AI Observability",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8494028&gh_jid=8494028"
 },
-"gh8494540": {
-"dept": "Search - Core Engineering",
-"first_seen": "2026-12-17",
-"loc": "Canada",
-"pay": 198800.0,
+"gh8494462": {
+"dept": "Security - Cross Team",
+"first_seen": "2026-12-28",
+"loc": "United States",
+"pay": 180550.0,
 "terms": [],
 "themes": [
-"ai"
+"launch"
 ],
-"title": "Senior Product Design Manager",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8494540&gh_jid=8494540"
+"title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8494462&gh_jid=8494462"
 },
 "gh8495038": {
 "dept": "Obs - Application Observability",
@@ -3670,6 +3395,19 @@
 "title": "Senior Software Engineer - Agent Framework ",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8495047&gh_jid=8495047"
 },
+"gh8495283": {
+"dept": "SA - AMER - LATAM",
+"first_seen": "2026-12-28",
+"loc": "Mexico",
+"pay": null,
+"terms": [
+"Daily I",
+"Once I"
+],
+"themes": [],
+"title": "Senior Solutions Architect - Mexico City (Technical Presales)",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8495283&gh_jid=8495283"
+},
 "gh8495395": {
 "dept": "Sales - Public Sector - SLED",
 "first_seen": "2026-12-21",
@@ -3683,26 +3421,6 @@
 ],
 "title": "Public Sector Account Executive - Arkansas/Louisiana ",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8495395&gh_jid=8495395"
-},
-"gh8495652": {
-"dept": "Legal - Commercial",
-"first_seen": "2026-12-17",
-"loc": "United States",
-"pay": 198550.0,
-"terms": [],
-"themes": [],
-"title": "Senior Procurement Attorney",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8495652&gh_jid=8495652"
-},
-"gh8496639": {
-"dept": "Legal - Commercial",
-"first_seen": "2026-12-17",
-"loc": "Canada",
-"pay": 182550.0,
-"terms": [],
-"themes": [],
-"title": "Senior Procurement Attorney",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8496639&gh_jid=8496639"
 },
 "gh8496979": {
 "dept": "HR Operations",
@@ -3750,6 +3468,20 @@
 "title": "Enterprise Account Executive",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8498666&gh_jid=8498666"
 },
+"gh8500531": {
+"dept": "Sales - EMEA - UKI",
+"first_seen": "2026-12-28",
+"loc": "Italy",
+"pay": null,
+"terms": [
+"RevOps"
+],
+"themes": [
+"restructuring"
+],
+"title": "Public Sector Account Executive",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8500531&gh_jid=8500531"
+},
 "gh8500541": {
 "dept": "SDR - APJ",
 "first_seen": "2026-12-21",
@@ -3759,6 +3491,19 @@
 "themes": [],
 "title": "Sales Development Representative (Japanese speaking)",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8500541&gh_jid=8500541"
+},
+"gh8500543": {
+"dept": "SA - EMEA - Central",
+"first_seen": "2026-12-28",
+"loc": "Germany",
+"pay": null,
+"terms": [
+"Daily I",
+"Once I"
+],
+"themes": [],
+"title": "Senior Solutions Architect",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8500543&gh_jid=8500543"
 },
 "gh8501597": {
 "dept": "Sales - Public Sector - SLED",
@@ -3839,5 +3584,174 @@
 "themes": [],
 "title": "Software Engineer II - Kibana Platform Security",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8501891&gh_jid=8501891"
+},
+"gh8502498": {
+"dept": "Workplaces",
+"first_seen": "2026-12-28",
+"loc": "Barcelona, Spain",
+"pay": null,
+"terms": [
+"Administration"
+],
+"themes": [],
+"title": "Portfolio Analyst",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8502498&gh_jid=8502498"
+},
+"gh8507421": {
+"dept": "Security - Cross Team",
+"first_seen": "2026-12-28",
+"loc": "Canada",
+"pay": 173350.0,
+"terms": [],
+"themes": [
+"launch"
+],
+"title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8507421&gh_jid=8507421"
+},
+"gh8507430": {
+"dept": "Security - Cross Team",
+"first_seen": "2026-12-28",
+"loc": "Spain",
+"pay": null,
+"terms": [],
+"themes": [
+"launch"
+],
+"title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8507430&gh_jid=8507430"
+},
+"gh8507431": {
+"dept": "Security - Cross Team",
+"first_seen": "2026-12-28",
+"loc": "Greece",
+"pay": null,
+"terms": [],
+"themes": [
+"launch"
+],
+"title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8507431&gh_jid=8507431"
+},
+"gh8507433": {
+"dept": "Security - Cross Team",
+"first_seen": "2026-12-28",
+"loc": "Ireland",
+"pay": null,
+"terms": [],
+"themes": [
+"launch"
+],
+"title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8507433&gh_jid=8507433"
+},
+"gh8507438": {
+"dept": "Security - Cross Team",
+"first_seen": "2026-12-28",
+"loc": "Poland",
+"pay": null,
+"terms": [],
+"themes": [
+"launch"
+],
+"title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8507438&gh_jid=8507438"
+},
+"gh8507439": {
+"dept": "Security - Cross Team",
+"first_seen": "2026-12-28",
+"loc": "Switzerland",
+"pay": null,
+"terms": [],
+"themes": [
+"launch"
+],
+"title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8507439&gh_jid=8507439"
+},
+"gh8507441": {
+"dept": "Security - Cross Team",
+"first_seen": "2026-12-28",
+"loc": "Poland",
+"pay": null,
+"terms": [],
+"themes": [
+"launch"
+],
+"title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8507441&gh_jid=8507441"
+},
+"gh8507443": {
+"dept": "Security - Cross Team",
+"first_seen": "2026-12-28",
+"loc": "Portugal",
+"pay": null,
+"terms": [],
+"themes": [
+"launch"
+],
+"title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8507443&gh_jid=8507443"
+},
+"gh8507445": {
+"dept": "Security - Cross Team",
+"first_seen": "2026-12-28",
+"loc": "Israel",
+"pay": null,
+"terms": [],
+"themes": [
+"launch"
+],
+"title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8507445&gh_jid=8507445"
+},
+"gh8507448": {
+"dept": "Security - Cross Team",
+"first_seen": "2026-12-28",
+"loc": "United Kingdom",
+"pay": null,
+"terms": [],
+"themes": [
+"launch"
+],
+"title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8507448&gh_jid=8507448"
+},
+"gh8509488": {
+"dept": "Sales - APJ - ASEAN",
+"first_seen": "2026-12-28",
+"loc": "Singapore",
+"pay": null,
+"terms": [
+"RevOps"
+],
+"themes": [
+"restructuring"
+],
+"title": "Enterprise Account Manager - Singapore (Telco & Enterprise)",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8509488&gh_jid=8509488"
+},
+"gh8509511": {
+"dept": "SA - EMEA - UKI",
+"first_seen": "2026-12-28",
+"loc": "United Kingdom",
+"pay": null,
+"terms": [
+"Daily I",
+"Once I"
+],
+"themes": [],
+"title": "Senior Solution Architect",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8509511&gh_jid=8509511"
+},
+"gh8510272": {
+"dept": "Corporate Communications",
+"first_seen": "2026-12-28",
+"loc": "United Kingdom",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Manager, External Communications",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8510272&gh_jid=8510272"
 }
 }

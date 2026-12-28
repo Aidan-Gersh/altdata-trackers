@@ -420,19 +420,6 @@
 "title": "Senior Flight Software Engineer",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7763296003"
 },
-"gh7763305003": {
-"dept": "2242 Neutron - Mechanical",
-"first_seen": "2026-12-17",
-"loc": "Auckland, NZ",
-"pay": null,
-"terms": [
-"Access",
-"SolidWorks"
-],
-"themes": [],
-"title": "Principal R&D Engineer",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/7763305003"
-},
 "gh7764225003": {
 "dept": "4010 NZ-Space Systems",
 "first_seen": "2026-12-17",
@@ -442,6 +429,16 @@
 "themes": [],
 "title": "Spacecraft Operations Engineer Pipeline",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7764225003"
+},
+"gh7764622003": {
+"dept": "3660 USA Facilities",
+"first_seen": "2026-12-28",
+"loc": "Long Beach, CA",
+"pay": 109500.0,
+"terms": [],
+"themes": [],
+"title": "Supervisor, Facilities",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/7764622003"
 },
 "gh7775951003": {
 "dept": "2244 Neutron - Propulsion",
@@ -662,19 +659,6 @@
 "title": "Talent Acquisition Partner II - Temporary",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7817833003"
 },
-"gh7818218003": {
-"dept": "2851 USA Avionics Production",
-"first_seen": "2026-12-17",
-"loc": "Long Beach, CA",
-"pay": null,
-"terms": [
-"Technician II",
-"Thursday 5"
-],
-"themes": [],
-"title": "Assembly Integration & Test Technician II - A Shift ",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/7818218003"
-},
 "gh7819900003": {
 "dept": "3350 USA People & Culture",
 "first_seen": "2026-12-17",
@@ -760,6 +744,19 @@
 "title": "Manufacturing Engineer - Nightshift",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7825201003"
 },
+"gh7827845003": {
+"dept": "4751 Space Systems Software",
+"first_seen": "2026-12-28",
+"loc": "Auckland, NZ",
+"pay": null,
+"terms": [
+"Engineer II",
+"WebSockets"
+],
+"themes": [],
+"title": "Ground Software Engineer II",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/7827845003"
+},
 "gh7829597003": {
 "dept": "2245 Neutron - LC3",
 "first_seen": "2026-12-17",
@@ -807,6 +804,18 @@
 "themes": [],
 "title": "Senior Propulsion Design Engineer I",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7833415003"
+},
+"gh7836127003": {
+"dept": "4015 USA Space Systems",
+"first_seen": "2026-12-28",
+"loc": "Long Beach, CA",
+"pay": 103000.0,
+"terms": [
+"Engineer I"
+],
+"themes": [],
+"title": "Mechanical Engineer I",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/7836127003"
 },
 "gh7850667003": {
 "dept": "2244 Neutron - Propulsion",
@@ -917,7 +926,7 @@
 "KeyShot"
 ],
 "themes": [],
-"title": "Graphic Designer",
+"title": "Senior Graphic Designer",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7919465003"
 },
 "gh7932386003": {
@@ -1130,18 +1139,6 @@
 "themes": [],
 "title": "Principal Avionics Engineer - Neutron",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7983107003"
-},
-"gh7983109003": {
-"dept": "2265 Integrated Operations",
-"first_seen": "2026-12-17",
-"loc": "Auckland, NZ",
-"pay": null,
-"terms": [
-"LabVIEW"
-],
-"themes": [],
-"title": "Senior Engineer - Test & Launch Operations",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/7983109003"
 },
 "gh7983560003": {
 "dept": "4015 USA Space Systems",
@@ -1363,20 +1360,6 @@
 "title": "Senior Thermofluids Analyst",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984999003"
 },
-"gh7985574003": {
-"dept": "4751 Space Systems Software",
-"first_seen": "2026-12-17",
-"loc": "Long Beach, CA",
-"pay": 189000.0,
-"terms": [
-"Engineer II",
-"FastAPI",
-"InfluxDB"
-],
-"themes": [],
-"title": "Senior Ground Software Engineer II",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/7985574003"
-},
 "gh7986820003": {
 "dept": "2244 Neutron - Propulsion",
 "first_seen": "2026-12-17",
@@ -1386,26 +1369,6 @@
 "themes": [],
 "title": "Propulsion Analyst Intern Summer 2027",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7986820003"
-},
-"gh7986874003": {
-"dept": "3635 USA Security",
-"first_seen": "2026-12-17",
-"loc": "Albuquerque, NM",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Security Analyst Intern Summer 2027",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/7986874003"
-},
-"gh7986954003": {
-"dept": "3635 USA Security",
-"first_seen": "2026-12-17",
-"loc": "Long Beach, CA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Security Analyst Intern Spring 2027",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/7986954003"
 },
 "gh7987020003": {
 "dept": "2256 Neutron - SSC",
@@ -1533,18 +1496,6 @@
 ],
 "title": "Supplier Quality Engineer (I, II, Senior I, Senior II) - PCBA",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7989343003"
-},
-"gh7989473003": {
-"dept": "2242 Neutron - Mechanical",
-"first_seen": "2026-12-17",
-"loc": "Auckland, NZ",
-"pay": null,
-"terms": [
-"SolidWorks"
-],
-"themes": [],
-"title": "Development Engineer (Materials & Processes) - Neutron",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/7989473003"
 },
 "gh7989485003": {
 "dept": "2242 Neutron - Mechanical",
@@ -1692,6 +1643,19 @@
 "title": "Electrical Engineering Intern Summer 2027",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003"
 },
+"gh7990756003": {
+"dept": "2256 Neutron - SSC",
+"first_seen": "2026-12-28",
+"loc": "Middle River, MD",
+"pay": null,
+"terms": [
+"Inspector III",
+"PolyWorks"
+],
+"themes": [],
+"title": "Quality Inspector III",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990756003"
+},
 "gh7990778003": {
 "dept": "2646 Supplier Quality Engineering",
 "first_seen": "2026-12-17",
@@ -1729,18 +1693,6 @@
 "themes": [],
 "title": "Lead, Manufacturing Engineer",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7992602003"
-},
-"gh7992752003": {
-"dept": "1550 Government Operations",
-"first_seen": "2026-12-17",
-"loc": "Washington, DC",
-"pay": null,
-"terms": [
-"GovOps"
-],
-"themes": [],
-"title": "Federal Government Operations Associate",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/7992752003"
 },
 "gh7992754003": {
 "dept": "1550 Government Operations",
@@ -1809,6 +1761,18 @@
 "themes": [],
 "title": "Senior Spacecraft Structural Analysis Engineer II ",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7996044003"
+},
+"gh7996051003": {
+"dept": "4015 USA Space Systems",
+"first_seen": "2026-12-28",
+"loc": "Long Beach, CA",
+"pay": 126000.0,
+"terms": [
+"Engineer II"
+],
+"themes": [],
+"title": "Mechanical Engineer II",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/7996051003"
 },
 "gh7996576003": {
 "dept": "LD303 SolAero - R&D Cell Product Dev & Eng",
@@ -1926,18 +1890,6 @@
 "title": "Principal Algorithm Engineer (EO/IR Image Analysis)",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7997785003"
 },
-"gh7998365003": {
-"dept": "3510 Client Services",
-"first_seen": "2026-12-17",
-"loc": "Auckland, NZ",
-"pay": null,
-"terms": [
-"CompTIAA"
-],
-"themes": [],
-"title": "IT Support Specialist",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/7998365003"
-},
 "gh7998598003": {
 "dept": "2300 Avionics R&D",
 "first_seen": "2026-12-17",
@@ -2022,16 +1974,6 @@
 ],
 "title": "Senior Mechanical Engineer I",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8004481003"
-},
-"gh8004610003": {
-"dept": "3550 Mission Management",
-"first_seen": "2026-12-17",
-"loc": "Long Beach, CA",
-"pay": 166675.0,
-"terms": [],
-"themes": [],
-"title": "Mission Manager- TS/SCI Clearance",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8004610003"
 },
 "gh8004612003": {
 "dept": "3550 Mission Management",
@@ -2358,19 +2300,6 @@
 "title": "Senior Proposal Manager II",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8010042003"
 },
-"gh8010087003": {
-"dept": "2246 Neutron - Stennis",
-"first_seen": "2026-12-17",
-"loc": "Stennis Space Center, MS",
-"pay": null,
-"terms": [
-"Technician II",
-"Technician III"
-],
-"themes": [],
-"title": "Test Operations Electrical Technician II/III",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8010087003"
-},
 "gh8010670003": {
 "dept": "2655 SC Planning",
 "first_seen": "2026-12-17",
@@ -2404,6 +2333,18 @@
 "title": "Buyer ",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8011155003"
 },
+"gh8013389003": {
+"dept": "5571 RMC - Electrical Engineering",
+"first_seen": "2026-12-28",
+"loc": "Pasadena, CA",
+"pay": 135000.0,
+"terms": [
+"Engineer II"
+],
+"themes": [],
+"title": "Electrical Engineer II",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8013389003"
+},
 "gh8013534003": {
 "dept": "1200 USA Legal",
 "first_seen": "2026-12-17",
@@ -2415,29 +2356,6 @@
 ],
 "title": "Export Compliance Intern Spring 2027",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8013534003"
-},
-"gh8013612003": {
-"dept": "2610 RF & Comms",
-"first_seen": "2026-12-17",
-"loc": "Auckland, NZ",
-"pay": null,
-"terms": [
-"LabVIEW",
-"PyVISA"
-],
-"themes": [],
-"title": "Junior Radio Frequency Engineer - Test",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8013612003"
-},
-"gh8014790003": {
-"dept": "3550 Mission Management",
-"first_seen": "2026-12-17",
-"loc": "Littleton, CO",
-"pay": 120600.0,
-"terms": [],
-"themes": [],
-"title": "Mission Manager- TS/SCI Clearance",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8014790003"
 },
 "gh8015234003": {
 "dept": "2242 Neutron - Mechanical",
@@ -2495,21 +2413,6 @@
 "themes": [],
 "title": "GNC Engineer - Electron",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8016268003"
-},
-"gh8016269003": {
-"dept": "117 OS - Quality",
-"first_seen": "2026-12-17",
-"loc": "Chantilly, VA",
-"pay": 111900.0,
-"terms": [
-"Engineer I",
-"Tranche 3"
-],
-"themes": [
-"quality"
-],
-"title": "Senior Quality Engineer I",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8016269003"
 },
 "gh8016306003": {
 "dept": "2240 Launch Systems Dev.",
@@ -2659,20 +2562,6 @@
 "title": "Senior Systems Engineer II - Mission Architecture",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8020899003"
 },
-"gh8020929003": {
-"dept": "2851 USA Avionics Production",
-"first_seen": "2026-12-17",
-"loc": "Long Beach, CA",
-"pay": null,
-"terms": [
-"Technician II",
-"Technician III",
-"Thursday 5"
-],
-"themes": [],
-"title": "Assembly Integration & Test Technician III - A Shift ",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8020929003"
-},
 "gh8024984003": {
 "dept": "106 OS - Design Engineering",
 "first_seen": "2026-12-17",
@@ -2715,18 +2604,6 @@
 "title": "Principal Integration & Test Engineer",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8027481003"
 },
-"gh8027495003": {
-"dept": "4751 Space Systems Software",
-"first_seen": "2026-12-21",
-"loc": "Long Beach, CA",
-"pay": 112100.0,
-"terms": [
-"Engineer II"
-],
-"themes": [],
-"title": "Spacecraft Operations Engineer II ",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8027495003"
-},
 "gh8028718003": {
 "dept": "2600 Software",
 "first_seen": "2026-12-17",
@@ -2768,19 +2645,6 @@
 "themes": [],
 "title": "Senior Facilities Engineer I",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8034127003"
-},
-"gh8034400003": {
-"dept": "120 OS - Software Engineering",
-"first_seen": "2026-12-17",
-"loc": "Tucson, AZ",
-"pay": null,
-"terms": [
-"Engineer II",
-"Tranche 3"
-],
-"themes": [],
-"title": "Senior Machine Learning Engineer II",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8034400003"
 },
 "gh8034766003": {
 "dept": "4015 USA Space Systems",
@@ -2880,16 +2744,6 @@
 "title": "Test Technician III - C Shift ",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8035752003"
 },
-"gh8035757003": {
-"dept": "2258 EDC Fluids",
-"first_seen": "2026-12-17",
-"loc": "Long Beach, CA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Fluids Technician III - B Shift ",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8035757003"
-},
 "gh8036107003": {
 "dept": "106 OS - Design Engineering",
 "first_seen": "2026-12-21",
@@ -2960,18 +2814,6 @@
 "themes": [],
 "title": "Test and Launch Operations Engineer II - Avionics",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8040212003"
-},
-"gh8041574003": {
-"dept": "2258 EDC Fluids",
-"first_seen": "2026-12-17",
-"loc": "Long Beach, CA",
-"pay": null,
-"terms": [
-"Shift 6"
-],
-"themes": [],
-"title": "Fluids Technician III - A Shift ",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8041574003"
 },
 "gh8041747003": {
 "dept": "120 OS - Software Engineering",
@@ -3090,16 +2932,6 @@
 "themes": [],
 "title": "Principal Systems Engineer - Mission Architecture",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8046132003"
-},
-"gh8046989003": {
-"dept": "3520 Infrastructure",
-"first_seen": "2026-12-17",
-"loc": "Auckland, NZ",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Principal Network Engineer",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8046989003"
 },
 "gh8047817003": {
 "dept": "120 OS - Software Engineering",
@@ -3631,18 +3463,6 @@
 "title": "Manager, Mechanical Engineering",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8080173003"
 },
-"gh8081555003": {
-"dept": "4751 Space Systems Software",
-"first_seen": "2026-12-17",
-"loc": "Long Beach, CA",
-"pay": 136500.0,
-"terms": [
-"Engineer II"
-],
-"themes": [],
-"title": "Flight Dynamics Engineer II",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8081555003"
-},
 "gh8087772003": {
 "dept": "5151 Software Systems COS",
 "first_seen": "2026-12-21",
@@ -3672,16 +3492,6 @@
 "themes": [],
 "title": "Test and Launch Operations Engineer II - Launch Pad",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8107255003"
-},
-"gh8107633003": {
-"dept": "2246 Neutron - Stennis",
-"first_seen": "2026-12-17",
-"loc": "Stennis Space Center, MS",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "GSE Mechanical Technician II",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8107633003"
 },
 "gh8107679003": {
 "dept": "4751 Space Systems Software",
@@ -3735,18 +3545,6 @@
 "title": "Senior Flight Software Engineer I - Secret Clearance",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8107730003"
 },
-"gh8107794003": {
-"dept": "4751 Space Systems Software",
-"first_seen": "2026-12-17",
-"loc": "Long Beach, CA",
-"pay": 165000.0,
-"terms": [
-"Engineer I"
-],
-"themes": [],
-"title": "Senior Flight Dynamics Engineer I",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8107794003"
-},
 "gh8107846003": {
 "dept": "4751 Space Systems Software",
 "first_seen": "2026-12-17",
@@ -3756,30 +3554,6 @@
 "themes": [],
 "title": "Principal Spacecraft GNC Engineer - Secret Clearance ",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8107846003"
-},
-"gh8107912003": {
-"dept": "4751 Space Systems Software",
-"first_seen": "2026-12-17",
-"loc": "Long Beach, CA",
-"pay": 176000.0,
-"terms": [
-"Engineer I"
-],
-"themes": [],
-"title": "Senior Flight Dynamics Engineer I - Secret Clearance",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8107912003"
-},
-"gh8107921003": {
-"dept": "4751 Space Systems Software",
-"first_seen": "2026-12-17",
-"loc": "Long Beach, CA",
-"pay": 216000.0,
-"terms": [
-"Engineer II"
-],
-"themes": [],
-"title": "Senior Flight Dynamics Engineer II - Secret Clearance",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8107921003"
 },
 "gh8108143003": {
 "dept": "3520 Infrastructure",
@@ -3887,6 +3661,18 @@
 "title": "Lead, Test & Launch Operations Engineer\u202f\u2013\u00a0Avionics\u00a0",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8165852003"
 },
+"gh8165861003": {
+"dept": "2658 SC Purchasing",
+"first_seen": "2026-12-28",
+"loc": "Long Beach, CA",
+"pay": 86400.0,
+"terms": [],
+"themes": [
+"restructuring"
+],
+"title": "Sourcing Specialist II",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8165861003"
+},
 "gh8165879003": {
 "dept": "2245 Neutron - LC3",
 "first_seen": "2026-12-17",
@@ -3898,18 +3684,6 @@
 "themes": [],
 "title": "Lead, Test & Launch Operations Engineer - Vehicle",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8165879003"
-},
-"gh8179723003": {
-"dept": "3555 USA Launch Ops",
-"first_seen": "2026-12-17",
-"loc": "Long Beach, CA",
-"pay": 210287.5,
-"terms": [
-"Engineer II"
-],
-"themes": [],
-"title": "Senior Avionics Engineer II",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8179723003"
 },
 "gh8179728003": {
 "dept": "3636 Government Program Security",
@@ -3961,16 +3735,6 @@
 "themes": [],
 "title": "Technical Project Manager - Ground Systems",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8195972003"
-},
-"gh8195996003": {
-"dept": "2245 Neutron - LC3",
-"first_seen": "2026-12-17",
-"loc": "Wallops Island, VA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Senior Vehicle Integration and Test Technician",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8195996003"
 },
 "gh8196020003": {
 "dept": "2250 LC1",
@@ -4186,33 +3950,15 @@
 "title": "Lead Assembly Integration & Test Technician",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8200537003"
 },
-"gh8200818003": {
-"dept": "5151 Software Systems COS",
-"first_seen": "2026-12-17",
-"loc": "Littleton, CO",
-"pay": 143000.0,
-"terms": [
-"Engineer I",
-"FastAPI",
-"InfluxDB"
-],
+"gh8200964003": {
+"dept": "2249 Neutron - Integrated Analysis",
+"first_seen": "2026-12-28",
+"loc": "Auckland, NZ",
+"pay": null,
+"terms": [],
 "themes": [],
-"title": "Senior Ground Software Engineer I ",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8200818003"
-},
-"gh8200972003": {
-"dept": "4751 Space Systems Software",
-"first_seen": "2026-12-17",
-"loc": "Long Beach, CA",
-"pay": 165000.0,
-"terms": [
-"Engineer I",
-"FastAPI",
-"InfluxDB"
-],
-"themes": [],
-"title": "Senior Ground Software Engineer I",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8200972003"
+"title": "Principal Systems Certification Engineer",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8200964003"
 },
 "gh8201104003": {
 "dept": "2600 Software",
@@ -4288,16 +4034,6 @@
 "title": "Sourcing Specialist II",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8201168003"
 },
-"gh8201619003": {
-"dept": "5256 PSC Inspection",
-"first_seen": "2026-12-17",
-"loc": "Silver Spring, MD",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "IQC Inspector II",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8201619003"
-},
 "gh8201811003": {
 "dept": "2411 Electron Vehicle Engineering",
 "first_seen": "2026-12-17",
@@ -4372,16 +4108,6 @@
 "title": "Senior CNC Machinist - B Shift",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8202887003"
 },
-"gh8202908003": {
-"dept": "5256 PSC Inspection",
-"first_seen": "2026-12-17",
-"loc": "Silver Spring, MD",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "IQC Inspector I",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8202908003"
-},
 "gh8202954003": {
 "dept": "5552 RMC - Manufacturing",
 "first_seen": "2026-12-17",
@@ -4454,18 +4180,6 @@
 "title": "Business Development Director - Civil & Commercial",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8202975003"
 },
-"gh8202986003": {
-"dept": "2420 USA Manufacturing Engineering",
-"first_seen": "2026-12-17",
-"loc": "Long Beach, CA",
-"pay": 127250.0,
-"terms": [
-"Engineer II"
-],
-"themes": [],
-"title": "Manufacturing Engineer II",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8202986003"
-},
 "gh8203418003": {
 "dept": "2256 Neutron - SSC",
 "first_seen": "2026-12-17",
@@ -4504,20 +4218,6 @@
 ],
 "title": "Radar Phased Array Engineer I",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8203626003"
-},
-"gh8203630003": {
-"dept": "4015 USA Space Systems",
-"first_seen": "2026-12-17",
-"loc": "Long Beach, CA",
-"pay": 165000.0,
-"terms": [
-"Engineer I",
-"InSAR",
-"Support"
-],
-"themes": [],
-"title": "Senior RF Radar  Design Engineer I ",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8203630003"
 },
 "gh8203637003": {
 "dept": "1200 USA Legal",
@@ -4581,40 +4281,6 @@
 "themes": [],
 "title": "Senior Network Software Engineer I - Secret Clearance",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8204000003"
-},
-"gh8204047003": {
-"dept": "5151 Software Systems COS",
-"first_seen": "2026-12-17",
-"loc": "Littleton, CO",
-"pay": 187500.0,
-"terms": [
-"Engineer I"
-],
-"themes": [],
-"title": "Principal Flight Software Engineer  ",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8204047003"
-},
-"gh8204049003": {
-"dept": "5151 Software Systems COS",
-"first_seen": "2026-12-17",
-"loc": "Littleton, CO",
-"pay": 160500.0,
-"terms": [
-"Engineer II"
-],
-"themes": [],
-"title": "Senior Flight Software Engineer II",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8204049003"
-},
-"gh8204528003": {
-"dept": "3555 USA Launch Ops",
-"first_seen": "2026-12-17",
-"loc": "Long Beach, CA",
-"pay": 198887.5,
-"terms": [],
-"themes": [],
-"title": "Senior Mechanical Engineer II",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8204528003"
 },
 "gh8204599003": {
 "dept": "5557 RMC - Systems Engineering",
@@ -4788,26 +4454,6 @@
 "title": "Senior Test Engineer I \u2013 Stage Fluids and Propulsion Components",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8207869003"
 },
-"gh8208375003": {
-"dept": "2246 Neutron - Stennis",
-"first_seen": "2026-12-17",
-"loc": "Stennis Space Center, MS",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "GSE Mechanical Technician  III",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8208375003"
-},
-"gh8208380003": {
-"dept": "2246 Neutron - Stennis",
-"first_seen": "2026-12-17",
-"loc": "Stennis Space Center, MS",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Senior Mechanical Technician",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8208380003"
-},
 "gh8208803003": {
 "dept": "2653 NZ - Quality",
 "first_seen": "2026-12-17",
@@ -4950,30 +4596,6 @@
 "themes": [],
 "title": "Senior Test and Launch Operations Engineer I - Avionics",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8210577003"
-},
-"gh8210672003": {
-"dept": "5151 Software Systems COS",
-"first_seen": "2026-12-17",
-"loc": "Littleton, CO",
-"pay": 143000.0,
-"terms": [
-"Engineer I"
-],
-"themes": [],
-"title": "Senior Flight Dynamics Engineer I",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8210672003"
-},
-"gh8210681003": {
-"dept": "5151 Software Systems COS",
-"first_seen": "2026-12-17",
-"loc": "Littleton, CO",
-"pay": 118500.0,
-"terms": [
-"Engineer II"
-],
-"themes": [],
-"title": "Flight Dynamics Engineer II",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8210681003"
 },
 "gh8211078003": {
 "dept": "5552 RMC - Manufacturing",
@@ -5149,7 +4771,7 @@
 "Engineer II"
 ],
 "themes": [],
-"title": "Senior Integration & Test Engineer",
+"title": "Senior Integration & Test Engineer II ",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8216590003"
 },
 "gh8216726003": {
@@ -5173,38 +4795,6 @@
 "themes": [],
 "title": "Senior Global Supply Manager I",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8217092003"
-},
-"gh8217141003": {
-"dept": "3555 USA Launch Ops",
-"first_seen": "2026-12-17",
-"loc": "Littleton, CO",
-"pay": 143500.0,
-"terms": [
-"Engineer II"
-],
-"themes": [],
-"title": "Senior Avionics Engineer II",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8217141003"
-},
-"gh8217147003": {
-"dept": "5256 PSC Inspection",
-"first_seen": "2026-12-17",
-"loc": "Silver Spring, MD",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Receiving Inspector I",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8217147003"
-},
-"gh8217151003": {
-"dept": "5256 PSC Inspection",
-"first_seen": "2026-12-17",
-"loc": "Silver Spring, MD",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Receiving Inspector II",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8217151003"
 },
 "gh8217178003": {
 "dept": "2654 SC Inventory Management",
@@ -5320,16 +4910,6 @@
 "themes": [],
 "title": "Senior System Administrator I",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8219946003"
-},
-"gh8220125003": {
-"dept": "2655 SC Planning",
-"first_seen": "2026-12-17",
-"loc": "Long Beach, CA",
-"pay": 86400.0,
-"terms": [],
-"themes": [],
-"title": "Business Systems Engineer II",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8220125003"
 },
 "gh8220128003": {
 "dept": "4015 USA Space Systems",
@@ -5554,21 +5134,6 @@
 "themes": [],
 "title": "Senior FPGA Engineer II",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8223695003"
-},
-"gh8223754003": {
-"dept": "117 OS - Quality",
-"first_seen": "2026-12-17",
-"loc": "Tucson, AZ",
-"pay": null,
-"terms": [
-"Engineer I",
-"Tranche 3"
-],
-"themes": [
-"quality"
-],
-"title": "Senior Quality Engineer I",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8223754003"
 },
 "gh8223918003": {
 "dept": "2657 SC Sourcing",
@@ -5927,7 +5492,7 @@
 "dept": "5571 RMC - Electrical Engineering",
 "first_seen": "2026-12-17",
 "loc": "Pasadena, CA",
-"pay": 117000.0,
+"pay": 135000.0,
 "terms": [
 "Engineer II"
 ],
@@ -5961,6 +5526,28 @@
 "themes": [],
 "title": "Flight Software Engineer II",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8230345003"
+},
+"gh8231419003": {
+"dept": "4010 NZ-Space Systems",
+"first_seen": "2026-12-28",
+"loc": "Auckland, NZ",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Propulsion Mechatronics Engineer",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8231419003"
+},
+"gh8231423003": {
+"dept": "4010 NZ-Space Systems",
+"first_seen": "2026-12-28",
+"loc": "Auckland, NZ",
+"pay": null,
+"terms": [
+"LabVIEW"
+],
+"themes": [],
+"title": "Propulsion and Fluids Test Engineer",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8231423003"
 },
 "gh8231810003": {
 "dept": "5551 RMC - Operations",
@@ -6078,30 +5665,6 @@
 "title": "Senior Assembly Integration & Test Technician - Mechanisms",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8232220003"
 },
-"gh8232615003": {
-"dept": "2657 SC Sourcing",
-"first_seen": "2026-12-17",
-"loc": "Long Beach, CA",
-"pay": 86400.0,
-"terms": [],
-"themes": [
-"restructuring"
-],
-"title": "Sourcing Specialist ll",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8232615003"
-},
-"gh8232616003": {
-"dept": "2658 SC Purchasing",
-"first_seen": "2026-12-17",
-"loc": "Long Beach, CA",
-"pay": 86400.0,
-"terms": [],
-"themes": [
-"restructuring"
-],
-"title": "Sourcing Specialist II",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8232616003"
-},
 "gh8232634003": {
 "dept": "4751 Space Systems Software",
 "first_seen": "2026-12-17",
@@ -6112,28 +5675,6 @@
 "title": "Flight Software Intern Summer 2027",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8232634003"
 },
-"gh8233124003": {
-"dept": "2246 Neutron - Stennis",
-"first_seen": "2026-12-17",
-"loc": "Stennis Space Center, MS",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Electrical Technician III",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8233124003"
-},
-"gh8233126003": {
-"dept": "2246 Neutron - Stennis",
-"first_seen": "2026-12-17",
-"loc": "Stennis Space Center, MS",
-"pay": null,
-"terms": [
-"Thursday 3"
-],
-"themes": [],
-"title": "Senior Electrical Technician ",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8233126003"
-},
 "gh8233139003": {
 "dept": "LD101 SolAero - Cell Fab Production",
 "first_seen": "2026-12-17",
@@ -6143,7 +5684,7 @@
 "Saturday 6"
 ],
 "themes": [],
-"title": "Production Operator, all levels - Night Shift (C)",
+"title": "Production Operator I-Senior, Night Shift (C)",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8233139003"
 },
 "gh8233147003": {
@@ -6155,7 +5696,7 @@
 "Saturday 6"
 ],
 "themes": [],
-"title": "Production Operator, all levels - Night Shift (D)",
+"title": "Production Operator I-Senior, Night Shift (D)",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8233147003"
 },
 "gh8233167003": {
@@ -6231,6 +5772,42 @@
 "themes": [],
 "title": "Manager, State and Local Government Operations",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8233225003"
+},
+"gh8234449003": {
+"dept": "LD101 SolAero - Cell Fab Production",
+"first_seen": "2026-12-28",
+"loc": "Albuquerque, NM",
+"pay": null,
+"terms": [
+"Wednesday 6"
+],
+"themes": [],
+"title": "Production Operator I-Senior, Day Shift (B)",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8234449003"
+},
+"gh8234462003": {
+"dept": "LD101 SolAero - Cell Fab Production",
+"first_seen": "2026-12-28",
+"loc": "Albuquerque, NM",
+"pay": null,
+"terms": [
+"Wednesday 6"
+],
+"themes": [],
+"title": "Production Operator I-Senior, Day Shift (A)",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8234462003"
+},
+"gh8234538003": {
+"dept": "3660 USA Facilities",
+"first_seen": "2026-12-28",
+"loc": "Long Beach, CA",
+"pay": 254000.0,
+"terms": [],
+"themes": [
+"capacity"
+],
+"title": "Senior Manager, Facilities",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8234538003"
 },
 "gh8234620003": {
 "dept": "4015 USA Space Systems",
@@ -6337,21 +5914,6 @@
 "title": "Manager, Ground Systems Engineering",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8235767003"
 },
-"gh8236483003": {
-"dept": "LD703 SolAero - Equipment & Facilities #1 Building",
-"first_seen": "2026-12-17",
-"loc": "Albuquerque, NM",
-"pay": null,
-"terms": [
-"SolAero",
-"Wednesday 6"
-],
-"themes": [
-"quality"
-],
-"title": "Wastewater Technician, all levels - Day Shift (B)",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8236483003"
-},
 "gh8236540003": {
 "dept": "2851 USA Avionics Production",
 "first_seen": "2026-12-17",
@@ -6390,21 +5952,6 @@
 "title": "Senior Test Technician",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8236586003"
 },
-"gh8237151003": {
-"dept": "LD703 SolAero - Equipment & Facilities #1 Building",
-"first_seen": "2026-12-17",
-"loc": "Albuquerque, NM",
-"pay": null,
-"terms": [
-"SolAero",
-"Wednesday 6"
-],
-"themes": [
-"quality"
-],
-"title": "Wastewater Technician, all levels - Day Shift (A)",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8237151003"
-},
 "gh8237228003": {
 "dept": "3350 USA People & Culture",
 "first_seen": "2026-12-17",
@@ -6416,6 +5963,19 @@
 "themes": [],
 "title": "Senior Talent Acquisition Partner I",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8237228003"
+},
+"gh8237329003": {
+"dept": "2654 SC Inventory Management",
+"first_seen": "2026-12-28",
+"loc": "Auckland, NZ",
+"pay": null,
+"terms": [
+"Coordinator III",
+"Minimum 3"
+],
+"themes": [],
+"title": "Inventory Coordinator III",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8237329003"
 },
 "gh8237380003": {
 "dept": "2450 Composites Production",
@@ -6499,6 +6059,16 @@
 "title": "Senior HITL Engineer I: Development and Test",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8237505003"
 },
+"gh8237776003": {
+"dept": "2246 Neutron - Stennis",
+"first_seen": "2026-12-28",
+"loc": "Stennis Space Center, MS",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Test Site Operations Engineer II",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8237776003"
+},
 "gh8238024003": {
 "dept": "117 OS - Quality",
 "first_seen": "2026-12-21",
@@ -6552,20 +6122,8 @@
 "Thursday 6"
 ],
 "themes": [],
-"title": "Composite Technician, all levels",
+"title": "Composite Technician I-Senior",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8238233003"
-},
-"gh8238322003": {
-"dept": "4751 Space Systems Software",
-"first_seen": "2026-12-21",
-"loc": "Long Beach, CA",
-"pay": 177200.0,
-"terms": [
-"Engineer I"
-],
-"themes": [],
-"title": "Senior Spacecraft Operations Engineer I",
-"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8238322003"
 },
 "gh8238616003": {
 "dept": "2261 SSC Manufacturing Engineering",
@@ -6614,5 +6172,736 @@
 "themes": [],
 "title": "Senior Electrical Engineer II",
 "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8238743003"
+},
+"gh8238774003": {
+"dept": "5151 Software Systems COS",
+"first_seen": "2026-12-28",
+"loc": "Littleton, CO",
+"pay": 110500.0,
+"terms": [
+"Engineer II",
+"FastAPI",
+"InfluxDB"
+],
+"themes": [],
+"title": "Ground Software Engineer II",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8238774003"
+},
+"gh8238882003": {
+"dept": "2662 SPC - Supply Chain",
+"first_seen": "2026-12-28",
+"loc": "Phoenix, AZ",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Global Supply Manager II",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8238882003"
+},
+"gh8239145003": {
+"dept": "2655 SC Planning",
+"first_seen": "2026-12-28",
+"loc": "Long Beach, CA",
+"pay": 92500.0,
+"terms": [],
+"themes": [],
+"title": "Senior Material Planner I",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8239145003"
+},
+"gh8239147003": {
+"dept": "2655 SC Planning",
+"first_seen": "2026-12-28",
+"loc": "Long Beach, CA",
+"pay": 106500.0,
+"terms": [],
+"themes": [],
+"title": "Senior Production Planner I",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8239147003"
+},
+"gh8239149003": {
+"dept": "2655 SC Planning",
+"first_seen": "2026-12-28",
+"loc": "Long Beach, CA",
+"pay": 81000.0,
+"terms": [],
+"themes": [],
+"title": "Material Planner II",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8239149003"
+},
+"gh8239173003": {
+"dept": "5151 Software Systems COS",
+"first_seen": "2026-12-28",
+"loc": "Littleton, CO",
+"pay": 163500.0,
+"terms": [
+"Engineer II",
+"FastAPI",
+"InfluxDB"
+],
+"themes": [],
+"title": "Senior Ground Software Engineer II",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8239173003"
+},
+"gh8239240003": {
+"dept": "2662 SPC - Supply Chain",
+"first_seen": "2026-12-28",
+"loc": "Phoenix, AZ",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Global Supply Manager I",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8239240003"
+},
+"gh8239247003": {
+"dept": "5151 Software Systems COS",
+"first_seen": "2026-12-28",
+"loc": "Littleton, CO",
+"pay": 143000.0,
+"terms": [
+"Engineer I",
+"FastAPI",
+"InfluxDB"
+],
+"themes": [],
+"title": "Senior Ground Software Engineer I",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8239247003"
+},
+"gh8239287003": {
+"dept": "2662 SPC - Supply Chain",
+"first_seen": "2026-12-28",
+"loc": "Phoenix, AZ",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Global Supply Manager I",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8239287003"
+},
+"gh8239316003": {
+"dept": "2662 SPC - Supply Chain",
+"first_seen": "2026-12-28",
+"loc": "Long Beach, CA",
+"pay": 167150.0,
+"terms": [
+"Managers",
+"PowerBI",
+"Scheduler II"
+],
+"themes": [],
+"title": "Senior Master Scheduler II",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8239316003"
+},
+"gh8239318003": {
+"dept": "2662 SPC - Supply Chain",
+"first_seen": "2026-12-28",
+"loc": "Long Beach, CA",
+"pay": 92700.0,
+"terms": [],
+"themes": [],
+"title": "Senior Material Planner I",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8239318003"
+},
+"gh8240224003": {
+"dept": "4020 SPC - R&D",
+"first_seen": "2026-12-28",
+"loc": "Phoenix, AZ",
+"pay": null,
+"terms": [
+"Engineer II"
+],
+"themes": [],
+"title": "Electrical Engineer II - Responsible Engineer",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8240224003"
+},
+"gh8240226003": {
+"dept": "4020 SPC - R&D",
+"first_seen": "2026-12-28",
+"loc": "Phoenix, AZ",
+"pay": null,
+"terms": [
+"Engineer II"
+],
+"themes": [],
+"title": "Electrical Engineer II - Sustaining Engineer",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8240226003"
+},
+"gh8240244003": {
+"dept": "4015 USA Space Systems",
+"first_seen": "2026-12-28",
+"loc": "Long Beach, CA",
+"pay": 202000.0,
+"terms": [
+"Engineer II"
+],
+"themes": [],
+"title": "Senior Electrical Engineer II - Responsible Engineer",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8240244003"
+},
+"gh8240254003": {
+"dept": "4015 USA Space Systems",
+"first_seen": "2026-12-28",
+"loc": "Long Beach, CA",
+"pay": 135000.0,
+"terms": [
+"Engineer II"
+],
+"themes": [],
+"title": "Electrical Engineer II - Responsible Engineer",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8240254003"
+},
+"gh8240744003": {
+"dept": "3550 Mission Management",
+"first_seen": "2026-12-28",
+"loc": "Long Beach, CA",
+"pay": 166675.0,
+"terms": [],
+"themes": [],
+"title": "Mission Manager- TS/SCI Clearance",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8240744003"
+},
+"gh8240745003": {
+"dept": "3550 Mission Management",
+"first_seen": "2026-12-28",
+"loc": "Littleton, CO",
+"pay": 120600.0,
+"terms": [],
+"themes": [],
+"title": "Mission Manager- TS/SCI Clearance",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8240745003"
+},
+"gh8240789003": {
+"dept": "3555 USA Launch Ops",
+"first_seen": "2026-12-28",
+"loc": "Long Beach, CA",
+"pay": 198887.5,
+"terms": [],
+"themes": [],
+"title": "Senior Mechanical Engineer I",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8240789003"
+},
+"gh8240790003": {
+"dept": "3555 USA Launch Ops",
+"first_seen": "2026-12-28",
+"loc": "Long Beach, CA",
+"pay": 198887.5,
+"terms": [],
+"themes": [],
+"title": "Senior Mechanical Engineer II",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8240790003"
+},
+"gh8240791003": {
+"dept": "3555 USA Launch Ops",
+"first_seen": "2026-12-28",
+"loc": "Long Beach, CA",
+"pay": 210287.5,
+"terms": [
+"Engineer II"
+],
+"themes": [],
+"title": "Senior Avionics Engineer II",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8240791003"
+},
+"gh8240792003": {
+"dept": "3555 USA Launch Ops",
+"first_seen": "2026-12-28",
+"loc": "Littleton, CO",
+"pay": 143500.0,
+"terms": [
+"Engineer II"
+],
+"themes": [],
+"title": "Senior Avionics Engineer II",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8240792003"
+},
+"gh8240860003": {
+"dept": "3555 USA Launch Ops",
+"first_seen": "2026-12-28",
+"loc": "Long Beach, CA",
+"pay": 210287.5,
+"terms": [
+"Engineer II"
+],
+"themes": [],
+"title": "Senior Avionics Engineer I",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8240860003"
+},
+"gh8240890003": {
+"dept": "2655 SC Planning",
+"first_seen": "2026-12-28",
+"loc": "Auckland, NZ",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Business System Engineer",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8240890003"
+},
+"gh8240921003": {
+"dept": "4015 USA Space Systems",
+"first_seen": "2026-12-28",
+"loc": "Long Beach, CA",
+"pay": 135000.0,
+"terms": [
+"Engineer II"
+],
+"themes": [],
+"title": "Electrical Engineer II - Sustaining Engineer",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8240921003"
+},
+"gh8240923003": {
+"dept": "2655 SC Planning",
+"first_seen": "2026-12-28",
+"loc": "Auckland, NZ",
+"pay": null,
+"terms": [
+"Engineer II",
+"Minimum 5"
+],
+"themes": [
+"launch"
+],
+"title": "Supplier Quality Engineer II",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8240923003"
+},
+"gh8240925003": {
+"dept": "3300 NZ-People & Culture",
+"first_seen": "2026-12-28",
+"loc": "Auckland, NZ",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Early Careers Lead",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8240925003"
+},
+"gh8240949003": {
+"dept": "2655 SC Planning",
+"first_seen": "2026-12-28",
+"loc": "Auckland, NZ",
+"pay": null,
+"terms": [
+"Engineer II",
+"Minimum 5"
+],
+"themes": [
+"launch"
+],
+"title": "Supplier Development Engineer II",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8240949003"
+},
+"gh8241006003": {
+"dept": "4010 NZ-Space Systems",
+"first_seen": "2026-12-28",
+"loc": "Auckland, NZ",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Spacecraft Operations Engineer II",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241006003"
+},
+"gh8241008003": {
+"dept": "4751 Space Systems Software",
+"first_seen": "2026-12-28",
+"loc": "Long Beach, CA",
+"pay": 189000.0,
+"terms": [
+"Engineer II",
+"FastAPI",
+"InfluxDB"
+],
+"themes": [],
+"title": "Senior Ground Software Engineer II",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241008003"
+},
+"gh8241018003": {
+"dept": "3520 Infrastructure",
+"first_seen": "2026-12-28",
+"loc": "Long Beach, CA",
+"pay": 121500.0,
+"terms": [],
+"themes": [],
+"title": "Senior IT Network Engineer I",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241018003"
+},
+"gh8241021003": {
+"dept": "4751 Space Systems Software",
+"first_seen": "2026-12-28",
+"loc": "Long Beach, CA",
+"pay": 165000.0,
+"terms": [
+"Engineer I",
+"FastAPI",
+"InfluxDB"
+],
+"themes": [],
+"title": "Senior Ground Software Engineer I",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241021003"
+},
+"gh8241042003": {
+"dept": "4015 USA Space Systems",
+"first_seen": "2026-12-28",
+"loc": "Long Beach, CA",
+"pay": 165000.0,
+"terms": [
+"Engineer I"
+],
+"themes": [],
+"title": "Senior Electrical Engineer I - Sustaining Engineer",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241042003"
+},
+"gh8241045003": {
+"dept": "4015 USA Space Systems",
+"first_seen": "2026-12-28",
+"loc": "Long Beach, CA",
+"pay": 165000.0,
+"terms": [
+"Engineer I"
+],
+"themes": [],
+"title": "Senior Electrical Engineer I - Responsible Engineer",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241045003"
+},
+"gh8241068003": {
+"dept": "4751 Space Systems Software",
+"first_seen": "2026-12-28",
+"loc": "Long Beach, CA",
+"pay": 136500.0,
+"terms": [
+"Engineer II"
+],
+"themes": [],
+"title": "Flight Dynamics Engineer II",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241068003"
+},
+"gh8241074003": {
+"dept": "5151 Software Systems COS",
+"first_seen": "2026-12-28",
+"loc": "Littleton, CO",
+"pay": 118500.0,
+"terms": [
+"Engineer II"
+],
+"themes": [],
+"title": "Flight Dynamics Engineer II",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241074003"
+},
+"gh8241077003": {
+"dept": "5151 Software Systems COS",
+"first_seen": "2026-12-28",
+"loc": "Littleton, CO",
+"pay": 143000.0,
+"terms": [
+"Engineer I"
+],
+"themes": [],
+"title": "Senior Flight Dynamics Engineer I",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241077003"
+},
+"gh8241080003": {
+"dept": "4751 Space Systems Software",
+"first_seen": "2026-12-28",
+"loc": "Long Beach, CA",
+"pay": 202500.0,
+"terms": [
+"Engineer II"
+],
+"themes": [],
+"title": "Senior Flight Dynamics Engineer II ",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241080003"
+},
+"gh8241082003": {
+"dept": "4751 Space Systems Software",
+"first_seen": "2026-12-28",
+"loc": "Long Beach, CA",
+"pay": 165000.0,
+"terms": [
+"Engineer I"
+],
+"themes": [],
+"title": "Senior Flight Dynamics Engineer I ",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241082003"
+},
+"gh8241093003": {
+"dept": "4751 Space Systems Software",
+"first_seen": "2026-12-28",
+"loc": "Long Beach, CA",
+"pay": 128000.0,
+"terms": [
+"Engineer II",
+"FastAPI",
+"InfluxDB"
+],
+"themes": [],
+"title": "Ground Software Engineer II",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241093003"
+},
+"gh8241098003": {
+"dept": "4010 NZ-Space Systems",
+"first_seen": "2026-12-28",
+"loc": "Auckland, NZ",
+"pay": null,
+"terms": [
+"TeamCity"
+],
+"themes": [],
+"title": "Spacecraft Operations Automation Intern",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241098003"
+},
+"gh8241734003": {
+"dept": "2246 Neutron - Stennis",
+"first_seen": "2026-12-28",
+"loc": "Stennis Space Center, MS",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Electrical Technician III",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241734003"
+},
+"gh8241737003": {
+"dept": "2246 Neutron - Stennis",
+"first_seen": "2026-12-28",
+"loc": "Stennis Space Center, MS",
+"pay": null,
+"terms": [
+"Thursday 3"
+],
+"themes": [],
+"title": "Senior Electrical Technician ",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241737003"
+},
+"gh8241839003": {
+"dept": "106 OS - Design Engineering",
+"first_seen": "2026-12-28",
+"loc": "Tucson, AZ",
+"pay": null,
+"terms": [
+"Tranche 3"
+],
+"themes": [],
+"title": "Principal Systems Engineer",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241839003"
+},
+"gh8241863003": {
+"dept": "2242 Neutron - Mechanical",
+"first_seen": "2026-12-28",
+"loc": "Auckland, NZ",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Development Engineer- Neutron Thermal Protection Systems",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241863003"
+},
+"gh8241939003": {
+"dept": "LD703 SolAero - Equipment & Facilities #1 Building",
+"first_seen": "2026-12-28",
+"loc": "Albuquerque, NM",
+"pay": null,
+"terms": [
+"SolAero",
+"Wednesday 6"
+],
+"themes": [
+"quality"
+],
+"title": "Wastewater Technician II - Day Shift (A)",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241939003"
+},
+"gh8241944003": {
+"dept": "LD703 SolAero - Equipment & Facilities #1 Building",
+"first_seen": "2026-12-28",
+"loc": "Albuquerque, NM",
+"pay": null,
+"terms": [
+"SolAero",
+"Wednesday 6"
+],
+"themes": [
+"quality"
+],
+"title": "Wastewater Technician II - Day Shift (B)",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241944003"
+},
+"gh8241947003": {
+"dept": "LD703 SolAero - Equipment & Facilities #1 Building",
+"first_seen": "2026-12-28",
+"loc": "Albuquerque, NM",
+"pay": null,
+"terms": [
+"SolAero",
+"Wednesday 6"
+],
+"themes": [
+"quality"
+],
+"title": "Wastewater Technician III - Day Shift (A)",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241947003"
+},
+"gh8241950003": {
+"dept": "LD703 SolAero - Equipment & Facilities #1 Building",
+"first_seen": "2026-12-28",
+"loc": "Albuquerque, NM",
+"pay": null,
+"terms": [
+"SolAero",
+"Wednesday 6"
+],
+"themes": [
+"quality"
+],
+"title": "Wastewater Technician III - Day Shift (B)",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241950003"
+},
+"gh8241956003": {
+"dept": "LD703 SolAero - Equipment & Facilities #1 Building",
+"first_seen": "2026-12-28",
+"loc": "Albuquerque, NM",
+"pay": null,
+"terms": [
+"SolAero",
+"Wednesday 6"
+],
+"themes": [
+"quality"
+],
+"title": "Senior Wastewater Technician - Day Shift (A)",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241956003"
+},
+"gh8241958003": {
+"dept": "LD703 SolAero - Equipment & Facilities #1 Building",
+"first_seen": "2026-12-28",
+"loc": "Albuquerque, NM",
+"pay": null,
+"terms": [
+"SolAero",
+"Wednesday 6"
+],
+"themes": [
+"quality"
+],
+"title": "Senior Wastewater Technician - Day Shift (B)",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241958003"
+},
+"gh8241972003": {
+"dept": "4015 USA Space Systems",
+"first_seen": "2026-12-28",
+"loc": "Long Beach, CA",
+"pay": 189000.0,
+"terms": [
+"Engineer II"
+],
+"themes": [],
+"title": "Senior Mechanical Engineer II",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241972003"
+},
+"gh8242002003": {
+"dept": "2662 SPC - Supply Chain",
+"first_seen": "2026-12-28",
+"loc": "Phoenix, AZ",
+"pay": null,
+"terms": [
+"Managers",
+"PowerBI",
+"Scheduler II"
+],
+"themes": [],
+"title": "Senior Master Scheduler II",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8242002003"
+},
+"gh8242045003": {
+"dept": "2662 SPC - Supply Chain",
+"first_seen": "2026-12-28",
+"loc": "Phoenix, AZ",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Material Planner I",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8242045003"
+},
+"gh8242071003": {
+"dept": "106 OS - Design Engineering",
+"first_seen": "2026-12-28",
+"loc": "Tucson, AZ",
+"pay": null,
+"terms": [
+"Tranche 3"
+],
+"themes": [],
+"title": "Lead Systems Engineer",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8242071003"
+},
+"gh8242084003": {
+"dept": "120 OS - Software Engineering",
+"first_seen": "2026-12-28",
+"loc": "Chantilly, VA",
+"pay": 179075.0,
+"terms": [
+"Tranche 3"
+],
+"themes": [],
+"title": "Principal Embedded Software Engineer",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8242084003"
+},
+"gh8242103003": {
+"dept": "4751 Space Systems Software",
+"first_seen": "2026-12-28",
+"loc": "Long Beach, CA",
+"pay": 205000.0,
+"terms": [],
+"themes": [],
+"title": "Head of Spacecraft Operations",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8242103003"
+},
+"gh8242521003": {
+"dept": "2246 Neutron - Stennis",
+"first_seen": "2026-12-28",
+"loc": "Stennis Space Center, MS",
+"pay": null,
+"terms": [
+"Technician II",
+"Technician III"
+],
+"themes": [],
+"title": "Test Operations Electrical Technician II/III",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8242521003"
+},
+"gh8242545003": {
+"dept": "4015 USA Space Systems",
+"first_seen": "2026-12-28",
+"loc": "Phoenix, AZ",
+"pay": null,
+"terms": [
+"Engineer I"
+],
+"themes": [],
+"title": "Senior Mechanical Engineer I",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8242545003"
+},
+"gh8242547003": {
+"dept": "4015 USA Space Systems",
+"first_seen": "2026-12-28",
+"loc": "Phoenix, AZ",
+"pay": null,
+"terms": [
+"Engineer II"
+],
+"themes": [],
+"title": "Senior Mechanical Engineer II",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8242547003"
+},
+"gh8242603003": {
+"dept": "2245 Neutron - LC3",
+"first_seen": "2026-12-28",
+"loc": "Wallops Island, VA",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Vehicle Integration and Test Technician",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8242603003"
+},
+"gh8242629003": {
+"dept": "2655 SC Planning",
+"first_seen": "2026-12-28",
+"loc": "Long Beach, CA",
+"pay": 86400.0,
+"terms": [],
+"themes": [],
+"title": "Business Systems Engineer II",
+"url": "https://job-boards.greenhouse.io/rocketlab/jobs/8242629003"
 }
 }

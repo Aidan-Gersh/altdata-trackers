@@ -101,16 +101,6 @@
 "title": "Complaints Specialist, UK",
 "url": "https://jobs.ashbyhq.com/Lemonade/2c059af2-4198-4e15-b71a-e9b09eedc88f"
 },
-"ab3461aecb-da19-463e-b872-7df835b515a8": {
-"dept": "Business Operations",
-"first_seen": "2026-12-21",
-"loc": "TLV",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Strategy & Ops Senior Lead",
-"url": "https://jobs.ashbyhq.com/Lemonade/3461aecb-da19-463e-b872-7df835b515a8"
-},
 "ab3a79320e-1eed-413a-b26e-99fa2c00dfdf": {
 "dept": "Actuarial",
 "first_seen": "2026-12-17",
@@ -177,19 +167,15 @@
 "title": "Associate General Counsel, Securities & Corporate Legal",
 "url": "https://jobs.ashbyhq.com/Lemonade/486bead9-04c4-4bb3-81b6-17fabfc5f52a"
 },
-"ab497b9f9b-3ff9-46e9-92f0-413f7f3a0b35": {
-"dept": "Engineering",
-"first_seen": "2026-12-17",
+"ab49ce68d6-7838-45de-8ce7-4606b451e201": {
+"dept": "Business Operations",
+"first_seen": "2026-12-28",
 "loc": "TLV",
 "pay": null,
-"terms": [
-"GenAI"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Backend Engineer - Python",
-"url": "https://jobs.ashbyhq.com/Lemonade/497b9f9b-3ff9-46e9-92f0-413f7f3a0b35"
+"terms": [],
+"themes": [],
+"title": "Strategy & Ops Lead",
+"url": "https://jobs.ashbyhq.com/Lemonade/49ce68d6-7838-45de-8ce7-4606b451e201"
 },
 "ab4e544138-4e02-436a-925e-e2f7ce8897dc": {
 "dept": "Customer Experience",
@@ -307,6 +293,26 @@
 "title": "Senior Backend Engineer, GenAI",
 "url": "https://jobs.ashbyhq.com/Lemonade/884a4cfa-c36f-4a7b-befc-60a674229254"
 },
+"ab8a5f45f1-8103-4221-a2ad-c673a55fc428": {
+"dept": "Claims Experience ",
+"first_seen": "2026-12-28",
+"loc": "Remote",
+"pay": 83250.0,
+"terms": [],
+"themes": [],
+"title": "CLX Car Advocate, Bodily Injury High Value",
+"url": "https://jobs.ashbyhq.com/Lemonade/8a5f45f1-8103-4221-a2ad-c673a55fc428"
+},
+"ab8f753973-7472-47b5-bd90-92810f5d7a52": {
+"dept": "Claims Experience ",
+"first_seen": "2026-12-28",
+"loc": "Remote",
+"pay": 67250.0,
+"terms": [],
+"themes": [],
+"title": "CLX Car Advocate, Appraiser",
+"url": "https://jobs.ashbyhq.com/Lemonade/8f753973-7472-47b5-bd90-92810f5d7a52"
+},
 "ab8fbb803d-fd4d-4472-b8e4-a4af6e0cd037": {
 "dept": "Engineering",
 "first_seen": "2026-12-17",
@@ -316,20 +322,6 @@
 "themes": [],
 "title": "Data Warehouse Tech Lead",
 "url": "https://jobs.ashbyhq.com/Lemonade/8fbb803d-fd4d-4472-b8e4-a4af6e0cd037"
-},
-"ab90ae496e-94ac-48e9-bf6b-28dd768b1a91": {
-"dept": "Engineering",
-"first_seen": "2026-12-17",
-"loc": "TLV",
-"pay": null,
-"terms": [
-"GenAI"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Backend Engineer - ML Platform",
-"url": "https://jobs.ashbyhq.com/Lemonade/90ae496e-94ac-48e9-bf6b-28dd768b1a91"
 },
 "ab9a6153da-639d-413e-b9bf-68ebf5f8c269": {
 "dept": "Engineering",
@@ -403,6 +395,16 @@
 "title": "National Partner Manager",
 "url": "https://jobs.ashbyhq.com/Lemonade/a69c7951-634f-4626-b3ef-a0840675ad89"
 },
+"abaad81703-95b1-4ad8-9dcd-7c27aba3b022": {
+"dept": "Talent Acquisition",
+"first_seen": "2026-12-28",
+"loc": "TLV",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Recruiter, Temp ",
+"url": "https://jobs.ashbyhq.com/Lemonade/aad81703-95b1-4ad8-9dcd-7c27aba3b022"
+},
 "abac767918-3137-4abb-a277-892f157c6898": {
 "dept": "Product",
 "first_seen": "2026-12-17",
@@ -445,6 +447,18 @@
 "title": "CLX Car Advocate, File Owner",
 "url": "https://jobs.ashbyhq.com/Lemonade/b4d213ab-3ad2-45f6-abb6-466eeda6fdc5"
 },
+"abbbfea625-7977-4fcb-aa0e-b3d2a477b412": {
+"dept": "Claims Experience ",
+"first_seen": "2026-12-28",
+"loc": "EU",
+"pay": null,
+"terms": [
+"Minimaal 3"
+],
+"themes": [],
+"title": "Schadebehandelaar Particulier (Inboedel & Opstal) 36\u201340 uur",
+"url": "https://jobs.ashbyhq.com/Lemonade/bbfea625-7977-4fcb-aa0e-b3d2a477b412"
+},
 "abc6f9237e-b270-4692-b427-3a72ef98c6ea": {
 "dept": "People Ops",
 "first_seen": "2026-12-17",
@@ -464,6 +478,16 @@
 "themes": [],
 "title": "Actuary, Car ",
 "url": "https://jobs.ashbyhq.com/Lemonade/c86bf388-0d08-4b8f-b8ec-dd324e125345"
+},
+"abdafeda9a-49c2-4727-b4ec-c43dabbd250f": {
+"dept": "Customer Experience",
+"first_seen": "2026-12-28",
+"loc": "Remote",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Licensed Customer Experience Specialist (P&C)",
+"url": "https://jobs.ashbyhq.com/Lemonade/dafeda9a-49c2-4727-b4ec-c43dabbd250f"
 },
 "abdb42744e-af50-441a-8128-ac8f0b3009ba": {
 "dept": "Actuarial",
@@ -581,17 +605,19 @@
 "title": "Automation Engineer, Billing Platform",
 "url": "https://jobs.ashbyhq.com/Lemonade/e910d382-3159-4fc2-8506-c112c576a858"
 },
-"abf1648dfa-e1ef-4311-9737-e7aa23b54768": {
-"dept": "Actuarial",
-"first_seen": "2026-12-17",
-"loc": "Remote",
-"pay": 160000.0,
-"terms": [],
-"themes": [
-"pricing"
+"abfa108583-0063-481c-948a-acec4a035f96": {
+"dept": "Product",
+"first_seen": "2026-12-28",
+"loc": "TLV",
+"pay": null,
+"terms": [
+"GenAI"
 ],
-"title": "Actuarial Manager ",
-"url": "https://jobs.ashbyhq.com/Lemonade/f1648dfa-e1ef-4311-9737-e7aa23b54768"
+"themes": [
+"ai"
+],
+"title": "Product Director, Bionics",
+"url": "https://jobs.ashbyhq.com/Lemonade/fa108583-0063-481c-948a-acec4a035f96"
 },
 "abfa5d18a4-f425-4e88-8d9c-340f3bb32a8f": {
 "dept": "Product",

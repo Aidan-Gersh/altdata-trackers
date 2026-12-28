@@ -341,15 +341,23 @@
 "title": "Field Quality Engineer III",
 "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399975"
 },
-"gh8399977": {
-"dept": "Marketing",
-"first_seen": "2026-12-17",
+"gh8399979": {
+"dept": "Security & Risk",
+"first_seen": "2026-12-28",
 "loc": "New York, New York",
-"pay": 116025.0,
-"terms": [],
-"themes": [],
-"title": "Copywriter II",
-"url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399977"
+"pay": 131900.0,
+"terms": [
+"ArgoCD",
+"GitOps",
+"HackerOne",
+"IdPs",
+"SonarQube"
+],
+"themes": [
+"ai"
+],
+"title": "Security Software Engineer, Application Security",
+"url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399979"
 },
 "gh8399981": {
 "dept": "Hardware",
@@ -457,6 +465,16 @@
 "title": "Manager, Promotions Planning & Strategy",
 "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8438780"
 },
+"gh8438784": {
+"dept": "Studio & Content Production",
+"first_seen": "2026-12-28",
+"loc": "New York, New York",
+"pay": 245350.0,
+"terms": [],
+"themes": [],
+"title": "Director, Community",
+"url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8438784"
+},
 "gh8438788": {
 "dept": "Supply Chain & Logistics",
 "first_seen": "2026-12-17",
@@ -498,6 +516,16 @@
 "themes": [],
 "title": "Store Manager - Santa Clara Valley Fair Mall",
 "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8464641"
+},
+"gh8474309": {
+"dept": "Hardware",
+"first_seen": "2026-12-28",
+"loc": "Linden, New Jersey",
+"pay": 99608.0,
+"terms": [],
+"themes": [],
+"title": "Field Quality Engineering, Field Lead",
+"url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8474309"
 },
 "gh8485049": {
 "dept": "Hardware",
@@ -564,6 +592,18 @@
 "title": "Associate, Studio Experience - UK Studio",
 "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8499224"
 },
+"gh8499629": {
+"dept": "Product Development",
+"first_seen": "2026-12-28",
+"loc": "New York, New York",
+"pay": 203260.0,
+"terms": [],
+"themes": [
+"quality"
+],
+"title": "Machine Learning Engineer, CV",
+"url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8499629"
+},
 "gh8499705": {
 "dept": "Studio & Content Production",
 "first_seen": "2026-12-21",
@@ -571,7 +611,39 @@
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "Production Assistant - UK Studio",
+"title": "Production Assistant - UK Studio (German)",
 "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8499705"
+},
+"gh8509026": {
+"dept": "Sales",
+"first_seen": "2026-12-28",
+"loc": "Minneapolis, Minnesota",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Peloton Expert (Part-Time) - Minneapolis Ridgedale",
+"url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8509026"
+},
+"gh8509803": {
+"dept": "Sales",
+"first_seen": "2026-12-28",
+"loc": "Santa Clara, California",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Join Team Peloton: San Francisco Hiring Event!",
+"url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8509803"
+},
+"gh8511962": {
+"dept": "Hardware",
+"first_seen": "2026-12-28",
+"loc": "Linden, New Jersey",
+"pay": 164388.0,
+"terms": [
+"Kaizen 4"
+],
+"themes": [],
+"title": "Senior Manufacturing Quality Engineer",
+"url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8511962"
 }
 }

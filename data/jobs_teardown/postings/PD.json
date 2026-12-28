@@ -61,6 +61,18 @@
 "title": "Sales Strategy and Operations Manager",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/5835317004"
 },
+"gh6131057004": {
+"dept": "Finance",
+"first_seen": "2026-12-28",
+"loc": "San Francisco",
+"pay": null,
+"terms": [
+"PagerDuty"
+],
+"themes": [],
+"title": "Senior FP&A Manager, Go To Market (GTM) ",
+"url": "https://job-boards.greenhouse.io/pagerduty/jobs/6131057004"
+},
 "gh6131137004": {
 "dept": "IT",
 "first_seen": "2026-12-17",
@@ -433,19 +445,17 @@
 "title": "Senior Solution Consultant - PubSec",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6266689004"
 },
-"gh6267039004": {
-"dept": "IT",
-"first_seen": "2026-12-17",
-"loc": "Atlanta",
+"gh6267042004": {
+"dept": "Enterprise Sales",
+"first_seen": "2026-12-28",
+"loc": "San Francisco",
 "pay": null,
 "terms": [
 "PagerDuty"
 ],
-"themes": [
-"ai"
-],
-"title": "AI/Data Product Manager ",
-"url": "https://job-boards.greenhouse.io/pagerduty/jobs/6267039004"
+"themes": [],
+"title": "Regional Sales Director",
+"url": "https://job-boards.greenhouse.io/pagerduty/jobs/6267042004"
 },
 "gh6267055004": {
 "dept": "Software Engineers",
@@ -497,6 +507,18 @@
 "themes": [],
 "title": "Senior Software Engineer - Notifications Experience Team ",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6268690004"
+},
+"gh6269286004": {
+"dept": "Sales Operations",
+"first_seen": "2026-12-28",
+"loc": "San Francisco",
+"pay": null,
+"terms": [
+"PagerDuty"
+],
+"themes": [],
+"title": "Senior Sales and Strategy Operations Analyst",
+"url": "https://job-boards.greenhouse.io/pagerduty/jobs/6269286004"
 },
 "gh6270792004": {
 "dept": "Solutions Consulting",
@@ -561,5 +583,30 @@
 "themes": [],
 "title": "Principal Customer Success Manager ",
 "url": "https://job-boards.greenhouse.io/pagerduty/jobs/6292129004"
+},
+"gh6293828004": {
+"dept": "Marketing",
+"first_seen": "2026-12-28",
+"loc": "San Francisco",
+"pay": null,
+"terms": [
+"Manager",
+"PagerDuty"
+],
+"themes": [],
+"title": "Event Marketing Manager",
+"url": "https://job-boards.greenhouse.io/pagerduty/jobs/6293828004"
+},
+"gh6304938004": {
+"dept": "Administrative",
+"first_seen": "2026-12-28",
+"loc": "San Francisco",
+"pay": 182500.0,
+"terms": [
+"PagerDuty"
+],
+"themes": [],
+"title": " Senior Executive Assistant",
+"url": "https://job-boards.greenhouse.io/pagerduty/jobs/6304938004"
 }
 }

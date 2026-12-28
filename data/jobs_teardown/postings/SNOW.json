@@ -93,16 +93,6 @@
 "title": "Account Engineer",
 "url": "https://jobs.ashbyhq.com/snowflake/09e10984-192c-4981-b8d9-7b570fdfc7c9"
 },
-"ab0ac66a7e-ea43-490f-94bd-9fdcfd213c71": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "US-GA-Atlanta",
-"pay": 97125.0,
-"terms": [],
-"themes": [],
-"title": "Account Executive, Commercial Acquisition",
-"url": "https://jobs.ashbyhq.com/snowflake/0ac66a7e-ea43-490f-94bd-9fdcfd213c71"
-},
 "ab0b830c52-5bdc-4149-8937-9a78e011fcbe": {
 "dept": "Professional Services",
 "first_seen": "2026-12-17",
@@ -164,6 +154,30 @@
 "title": "Senior Software Engineer - Dynamic Tables",
 "url": "https://jobs.ashbyhq.com/snowflake/0ddbb960-df61-4d19-82f1-e6cd5ab8dd64"
 },
+"ab0ded6dad-82a0-4c4e-a618-e442fd02ec63": {
+"dept": "People",
+"first_seen": "2026-12-28",
+"loc": "SG-Singapore",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Recruiter",
+"url": "https://jobs.ashbyhq.com/snowflake/0ded6dad-82a0-4c4e-a618-e442fd02ec63"
+},
+"ab0f1dcb79-cf16-4638-a372-e9f59df02a5d": {
+"dept": "Solution Engineering",
+"first_seen": "2026-12-28",
+"loc": "PH-Philippines-Remote",
+"pay": null,
+"terms": [
+"FinOps"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Solution Engineer, Philippines",
+"url": "https://jobs.ashbyhq.com/snowflake/0f1dcb79-cf16-4638-a372-e9f59df02a5d"
+},
 "ab0f2d263b-37c1-4e5c-92b7-007818fbc0d5": {
 "dept": "Professional Services",
 "first_seen": "2026-12-17",
@@ -185,6 +199,19 @@
 "themes": [],
 "title": "Senio Software Engineer",
 "url": "https://jobs.ashbyhq.com/snowflake/0feab5e1-6c73-4fe6-818f-22abfc064c14"
+},
+"ab1073cd89-92b8-44cc-a7b1-678b480d9893": {
+"dept": "Sales",
+"first_seen": "2026-12-28",
+"loc": "US-CA-Remote",
+"pay": 157250.0,
+"terms": [
+"AdTech",
+"MarTech"
+],
+"themes": [],
+"title": "Account Executive",
+"url": "https://jobs.ashbyhq.com/snowflake/1073cd89-92b8-44cc-a7b1-678b480d9893"
 },
 "ab10a57318-ad40-4920-b4da-0b061646d07a": {
 "dept": "Sales",
@@ -329,7 +356,7 @@
 "ab180efd2f-72d3-43db-840e-fb80d82695bf": {
 "dept": "Sales",
 "first_seen": "2026-12-17",
-"loc": "US-CO-Denver",
+"loc": "US-GA-Atlanta",
 "pay": 97125.0,
 "terms": [],
 "themes": [],
@@ -508,16 +535,6 @@
 "themes": [],
 "title": "AI Deployment Strategist ",
 "url": "https://jobs.ashbyhq.com/snowflake/1ffb26ad-9459-4eef-bf85-944abe55ee77"
-},
-"ab2211324a-e459-4083-9f26-cb0881d28976": {
-"dept": "Sales Development",
-"first_seen": "2026-12-17",
-"loc": "AU-Melbourne",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Manager, Sales Development",
-"url": "https://jobs.ashbyhq.com/snowflake/2211324a-e459-4083-9f26-cb0881d28976"
 },
 "ab22344641-a2c9-4b19-8068-c6e0e80ac4e1": {
 "dept": "Engineering",
@@ -745,7 +762,7 @@
 "ab2c1ede0e-02c9-4f74-b084-fc1f5ccd83e2": {
 "dept": "Professional Services",
 "first_seen": "2026-12-17",
-"loc": "US-CA-Menlo Park",
+"loc": "US-WA-Bellevue",
 "pay": 370500.0,
 "terms": [
 "GenAI"
@@ -830,7 +847,7 @@
 "pay": 243750.0,
 "terms": [],
 "themes": [],
-"title": "Senior Software Engineer - Warehouse UX",
+"title": "Senior Software Engineer - Warehouse ",
 "url": "https://jobs.ashbyhq.com/snowflake/2f1fa81b-78ac-4b86-bd7c-48a3c2d3ab97"
 },
 "ab30c880da-d4ec-4d66-ad2b-1d7a52c6c6b7": {
@@ -899,6 +916,16 @@
 "title": "Product Management Intern (Summer 2027)",
 "url": "https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf"
 },
+"ab326397e8-63fe-4b32-aba3-62b1a732b3c4": {
+"dept": "Marketing",
+"first_seen": "2026-12-28",
+"loc": "DE-Munich-MSO",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Field Marketing Manager, Germany",
+"url": "https://jobs.ashbyhq.com/snowflake/326397e8-63fe-4b32-aba3-62b1a732b3c4"
+},
 "ab33082967-4ade-4094-a267-9bb670c70ec7": {
 "dept": "Engineering",
 "first_seen": "2026-12-17",
@@ -951,10 +978,11 @@
 "loc": "US-CA-Dublin",
 "pay": 259850.0,
 "terms": [
-"Manager"
+"Manager",
+"SnowFlake"
 ],
 "themes": [],
-"title": "Technical Program Manager",
+"title": "Staff Technical Program Manager - AI Migrations",
 "url": "https://jobs.ashbyhq.com/snowflake/34f83a57-280d-4ee6-9f99-bcc06d8ab4ea"
 },
 "ab351a3f36-1d15-415d-8ccf-b006ed99f223": {
@@ -1057,20 +1085,15 @@
 "title": "Senior Software Engineer - Snowflake Feature Store",
 "url": "https://jobs.ashbyhq.com/snowflake/3744bda5-c74a-4fa0-abb2-73da7fcfef09"
 },
-"ab38bd7f7f-d78b-4cd9-b307-8d183b902abb": {
-"dept": "Marketing",
-"first_seen": "2026-12-17",
+"ab37486eb0-a34a-4778-a8b4-5290c1c29675": {
+"dept": "Solution Engineering",
+"first_seen": "2026-12-28",
 "loc": "GB-London",
-"pay": 142250.0,
-"terms": [
-"CrewAI",
-"LangChain"
-],
-"themes": [
-"ai"
-],
-"title": "GTM Engineer - ABM, Advertising and Growth Marketing",
-"url": "https://jobs.ashbyhq.com/snowflake/38bd7f7f-d78b-4cd9-b307-8d183b902abb"
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Commercial Solution Engineer - Expansion",
+"url": "https://jobs.ashbyhq.com/snowflake/37486eb0-a34a-4778-a8b4-5290c1c29675"
 },
 "ab39edc34d-fe15-47f5-a785-f527074362ba": {
 "dept": "Engineering",
@@ -1081,6 +1104,16 @@
 "themes": [],
 "title": "Staff Software Engineer",
 "url": "https://jobs.ashbyhq.com/snowflake/39edc34d-fe15-47f5-a785-f527074362ba"
+},
+"ab3aa4159f-3132-416d-b46c-9e8a198c3810": {
+"dept": "Engineering",
+"first_seen": "2026-12-28",
+"loc": "US-CA-Menlo Park",
+"pay": 298450.0,
+"terms": [],
+"themes": [],
+"title": "Senior Technical Delivery Director",
+"url": "https://jobs.ashbyhq.com/snowflake/3aa4159f-3132-416d-b46c-9e8a198c3810"
 },
 "ab3b88b373-39b0-472c-99ec-410efdf37a15": {
 "dept": "Engineering",
@@ -1274,16 +1307,6 @@
 "title": "Staff Software Development - Full Stack",
 "url": "https://jobs.ashbyhq.com/snowflake/46834516-7f0d-4b7d-be43-39c2852a9c83"
 },
-"ab472ec137-a049-4f78-92eb-997d1a63bf7f": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "US-UT-Remote",
-"pay": 154937.5,
-"terms": [],
-"themes": [],
-"title": "Enterprise Account Executive, Observe",
-"url": "https://jobs.ashbyhq.com/snowflake/472ec137-a049-4f78-92eb-997d1a63bf7f"
-},
 "ab4799038a-dfcc-42e8-9595-abcbc91823be": {
 "dept": "Global Support",
 "first_seen": "2026-12-17",
@@ -1346,16 +1369,6 @@
 "themes": [],
 "title": "Solution Engineer",
 "url": "https://jobs.ashbyhq.com/snowflake/4869759f-e75d-408b-b747-a81fd48bd898"
-},
-"ab4948012b-4be9-4148-8483-4f3dc18c0b4a": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "US-MO-Remote",
-"pay": 154937.5,
-"terms": [],
-"themes": [],
-"title": "Account Executive, Enterprise Acquisition",
-"url": "https://jobs.ashbyhq.com/snowflake/4948012b-4be9-4148-8483-4f3dc18c0b4a"
 },
 "ab499b0652-047b-48a9-a056-2083b8d53bab": {
 "dept": "Engineering",
@@ -1425,16 +1438,6 @@
 "title": "Senior Security Architect, Applied Field Engineering Office",
 "url": "https://jobs.ashbyhq.com/snowflake/4e227052-187e-4273-93ee-437337fc6b06"
 },
-"ab4f3d0a5c-54b9-408a-8252-fc7fddcf7b8a": {
-"dept": "Solution Engineering",
-"first_seen": "2026-12-17",
-"loc": "GB-London",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "VP, Global Partner Solution Engineering",
-"url": "https://jobs.ashbyhq.com/snowflake/4f3d0a5c-54b9-408a-8252-fc7fddcf7b8a"
-},
 "ab4f5cafd6-c780-424b-8d69-acd683b3c1fd": {
 "dept": "Sales",
 "first_seen": "2026-12-17",
@@ -1460,6 +1463,22 @@
 "themes": [],
 "title": "Content Operations & AI Workflows Manager",
 "url": "https://jobs.ashbyhq.com/snowflake/4f97d4c5-3a6a-4e67-8ef1-be26e36e473c"
+},
+"ab4ffb5b40-44ea-4a69-80c9-bf015d61c8b9": {
+"dept": "Solution Engineering",
+"first_seen": "2026-12-28",
+"loc": "CN-China-Remote",
+"pay": null,
+"terms": [
+"FineBI",
+"GenAI",
+"PoCs"
+],
+"themes": [
+"ai"
+],
+"title": "Principal Solution Engineer",
+"url": "https://jobs.ashbyhq.com/snowflake/4ffb5b40-44ea-4a69-80c9-bf015d61c8b9"
 },
 "ab5007110a-cc07-475f-ad81-8c1e5f4fee94": {
 "dept": "Solution Engineering",
@@ -1533,7 +1552,7 @@
 "dept": "Solution Engineering",
 "first_seen": "2026-12-17",
 "loc": "US-CA-Dublin",
-"pay": 160000.0,
+"pay": 151600.0,
 "terms": [
 "SnowPro"
 ],
@@ -1964,8 +1983,8 @@
 "ab6af7411a-eed3-4e9c-a38c-209be1a600af": {
 "dept": "Sales",
 "first_seen": "2026-12-17",
-"loc": "US-MA-Boston",
-"pay": 219687.5,
+"loc": "US-CT-Remote",
+"pay": 196562.5,
 "terms": [],
 "themes": [],
 "title": "District Manager, Majors Financial Services",
@@ -2014,6 +2033,16 @@
 "title": "Software Engineer - Postgres",
 "url": "https://jobs.ashbyhq.com/snowflake/6e96b818-2350-4601-8bdd-7ddd6c4a5f6d"
 },
+"ab6e9ec91b-2502-432a-a9e5-8949b5fbc374": {
+"dept": "Sales",
+"first_seen": "2026-12-28",
+"loc": "US-FL-Remote",
+"pay": 180375.0,
+"terms": [],
+"themes": [],
+"title": "AI Product Support Specialist, SW Region",
+"url": "https://jobs.ashbyhq.com/snowflake/6e9ec91b-2502-432a-a9e5-8949b5fbc374"
+},
 "ab6f46e934-c796-4564-bc6c-83bb84557d4d": {
 "dept": "Sales",
 "first_seen": "2026-12-17",
@@ -2048,16 +2077,6 @@
 "themes": [],
 "title": "Partner Development Manager - GSI/SI",
 "url": "https://jobs.ashbyhq.com/snowflake/70ae927e-3714-4dd5-9c39-fcebb0cbd387"
-},
-"ab70b760c0-4daa-464b-8375-2d7512a583fe": {
-"dept": "Solution Engineering",
-"first_seen": "2026-12-17",
-"loc": "US-DE-Remote",
-"pay": 212750.0,
-"terms": [],
-"themes": [],
-"title": "Solution Engineer",
-"url": "https://jobs.ashbyhq.com/snowflake/70b760c0-4daa-464b-8375-2d7512a583fe"
 },
 "ab70fa0e09-f834-42e3-8e77-7133360b417a": {
 "dept": "Engineering",
@@ -2276,6 +2295,16 @@
 "title": "Team Lead, Activation Solution Engineer",
 "url": "https://jobs.ashbyhq.com/snowflake/7b43d330-5158-49be-bf09-aaa1d984238e"
 },
+"ab7c2df064-0f9b-4ff8-b170-90ca2a0fd9db": {
+"dept": "Sales",
+"first_seen": "2026-12-28",
+"loc": "JP-Tokyo",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Enterprise Account Executive",
+"url": "https://jobs.ashbyhq.com/snowflake/7c2df064-0f9b-4ff8-b170-90ca2a0fd9db"
+},
 "ab7cfc07dd-927e-4bb5-8a31-a4028cc00a17": {
 "dept": "Sales",
 "first_seen": "2026-12-17",
@@ -2346,18 +2375,6 @@
 "title": "Senior Technical Support Engineer, Observe by Snowflake",
 "url": "https://jobs.ashbyhq.com/snowflake/7f5eac56-c65b-4495-b8b4-bcacc7b2372d"
 },
-"ab80269fb2-9d00-493a-ab3a-e56722ba3cba": {
-"dept": "Solution Engineering",
-"first_seen": "2026-12-17",
-"loc": "AU-Sydney",
-"pay": null,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Principal Enterprise Architect, Data and AI (FSI), Applied Field Engineering",
-"url": "https://jobs.ashbyhq.com/snowflake/80269fb2-9d00-493a-ab3a-e56722ba3cba"
-},
 "ab8084aa87-1033-468b-8de6-296bf42581b8": {
 "dept": "Finance",
 "first_seen": "2026-12-17",
@@ -2370,19 +2387,6 @@
 ],
 "title": "Director, Technical Revenue Accounting",
 "url": "https://jobs.ashbyhq.com/snowflake/8084aa87-1033-468b-8de6-296bf42581b8"
-},
-"ab8106ecf2-a0c4-46da-8cf7-98fc5f3bb50d": {
-"dept": "Marketing",
-"first_seen": "2026-12-17",
-"loc": "US-NY-New York",
-"pay": 165450.0,
-"terms": [
-"Architect 1",
-"FinTech"
-],
-"themes": [],
-"title": "Manager, Field Marketing - US Majors Financial Services",
-"url": "https://jobs.ashbyhq.com/snowflake/8106ecf2-a0c4-46da-8cf7-98fc5f3bb50d"
 },
 "ab819f71d8-ee5f-429b-948d-46669a760edb": {
 "dept": "Engineering",
@@ -2538,15 +2542,15 @@
 "title": "Incident Response Engineer (West Coast)",
 "url": "https://jobs.ashbyhq.com/snowflake/88a70f56-834d-44d4-add8-e36b739e5495"
 },
-"ab88d996f4-08db-407c-8859-ca7912e59fbc": {
-"dept": "Solution Engineering",
-"first_seen": "2026-12-17",
-"loc": "IL-Tel Aviv-MSO",
+"ab896c7fd4-7eb4-4d61-95f5-4b9d07502f52": {
+"dept": "Engineering",
+"first_seen": "2026-12-28",
+"loc": "PL-Warsaw-Lixa C",
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "Senior Solution Engineer",
-"url": "https://jobs.ashbyhq.com/snowflake/88d996f4-08db-407c-8859-ca7912e59fbc"
+"title": "Software Engineer Intern - Warsaw Security",
+"url": "https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52"
 },
 "ab896da8fd-2829-44d4-a91c-0ce10daa4989": {
 "dept": "Sales",
@@ -2568,16 +2572,6 @@
 "title": "Vice President, Solution Engineering - Commercial ",
 "url": "https://jobs.ashbyhq.com/snowflake/89e5714f-4b1d-406e-9559-a06378f2aa32"
 },
-"ab8a6365f5-454f-4a9e-b72f-29b09c02d55b": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "US-GA-Atlanta",
-"pay": 92500.0,
-"terms": [],
-"themes": [],
-"title": "Account Executive, Commercial Acquisition",
-"url": "https://jobs.ashbyhq.com/snowflake/8a6365f5-454f-4a9e-b72f-29b09c02d55b"
-},
 "ab8b2a06a3-762c-4cdd-b744-f86c9e8938a8": {
 "dept": "Product Management",
 "first_seen": "2026-12-21",
@@ -2595,11 +2589,11 @@
 "ab8c7f0983-2a21-47b5-8c40-74dba33368cd": {
 "dept": "Sales",
 "first_seen": "2026-12-17",
-"loc": "US-MA-Remote",
+"loc": "US-TX-Remote",
 "pay": 295537.5,
 "terms": [],
 "themes": [],
-"title": "Industry Principal, Office of the CFO (Regulated Industries)",
+"title": "Industry Principal, Office of the CFO",
 "url": "https://jobs.ashbyhq.com/snowflake/8c7f0983-2a21-47b5-8c40-74dba33368cd"
 },
 "ab8d740569-d700-454a-9242-18c5488a7f19": {
@@ -2744,7 +2738,7 @@
 "ab97259eca-0fd4-4572-8d45-cd1683ae6beb": {
 "dept": "Solution Engineering",
 "first_seen": "2026-12-17",
-"loc": "AU-Melbourne",
+"loc": "AU-Perth-WW",
 "pay": null,
 "terms": [],
 "themes": [
@@ -2800,6 +2794,18 @@
 "title": "Enterprise Account Executive (Telco)",
 "url": "https://jobs.ashbyhq.com/snowflake/9842ba2d-597c-4098-a369-b2e97a57161e"
 },
+"ab985889d2-d7a7-4ca4-9e4c-946d08e14655": {
+"dept": "Sales",
+"first_seen": "2026-12-28",
+"loc": "US-NY-New York",
+"pay": 155562.5,
+"terms": [
+"DataScience"
+],
+"themes": [],
+"title": "Solution Engineer",
+"url": "https://jobs.ashbyhq.com/snowflake/985889d2-d7a7-4ca4-9e4c-946d08e14655"
+},
 "ab988986ad-e6f3-44b4-8d1d-bccc6868a1a7": {
 "dept": "People",
 "first_seen": "2026-12-17",
@@ -2842,19 +2848,6 @@
 "title": "Enterprise Account Executive, Observe",
 "url": "https://jobs.ashbyhq.com/snowflake/9b8581c8-764c-44cf-aa40-f866e650cf6e"
 },
-"ab9ba51355-d486-4d17-bc41-e1c1ed57e93d": {
-"dept": "Alliances and Channels",
-"first_seen": "2026-12-17",
-"loc": "US-VA-Remote",
-"pay": 191012.5,
-"terms": [
-"CoCo",
-"CoWork"
-],
-"themes": [],
-"title": "Partner Development Manager, Federal Partnerships",
-"url": "https://jobs.ashbyhq.com/snowflake/9ba51355-d486-4d17-bc41-e1c1ed57e93d"
-},
 "ab9befd7fb-dd0d-445c-b349-21cf2265821c": {
 "dept": "Marketing",
 "first_seen": "2026-12-17",
@@ -2871,6 +2864,18 @@
 "title": "Director, Global Marketing Operations",
 "url": "https://jobs.ashbyhq.com/snowflake/9befd7fb-dd0d-445c-b349-21cf2265821c"
 },
+"ab9c7ebc37-2613-428a-91ed-2111174414b5": {
+"dept": "Professional Services",
+"first_seen": "2026-12-28",
+"loc": "CA-Ontario-Toronto",
+"pay": null,
+"terms": [
+"Manager"
+],
+"themes": [],
+"title": "Principal Program Manager - Migrations",
+"url": "https://jobs.ashbyhq.com/snowflake/9c7ebc37-2613-428a-91ed-2111174414b5"
+},
 "ab9da775b9-2bdf-4ef2-a59a-ffc49381459d": {
 "dept": "Global Support",
 "first_seen": "2026-12-17",
@@ -2882,28 +2887,6 @@
 "themes": [],
 "title": "Senior Technical Support Engineer, Observe by Snowflake",
 "url": "https://jobs.ashbyhq.com/snowflake/9da775b9-2bdf-4ef2-a59a-ffc49381459d"
-},
-"ab9ddf62ba-c9ba-4964-a736-6599a19913df": {
-"dept": "Finance",
-"first_seen": "2026-12-17",
-"loc": "IN-Pune",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Senior Payroll Analyst",
-"url": "https://jobs.ashbyhq.com/snowflake/9ddf62ba-c9ba-4964-a736-6599a19913df"
-},
-"ab9dfe3597-a930-4aae-8b3c-acd2863df01f": {
-"dept": "Marketing",
-"first_seen": "2026-12-17",
-"loc": "FR-Paris",
-"pay": null,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Executive Assistant",
-"url": "https://jobs.ashbyhq.com/snowflake/9dfe3597-a930-4aae-8b3c-acd2863df01f"
 },
 "ab9e0ae021-f264-4efb-bc80-26c04bd06df6": {
 "dept": "Engineering",
@@ -2956,18 +2939,6 @@
 ],
 "title": "Staff Software Engineer, Cortex AI Search Infrastructure",
 "url": "https://jobs.ashbyhq.com/snowflake/a1f1779b-464c-48f6-a664-56314825c8ac"
-},
-"aba20eb88b-5307-406f-b2ed-e9d5c5001a82": {
-"dept": "Engineering",
-"first_seen": "2026-12-17",
-"loc": "US-CA-Menlo Park",
-"pay": 341250.0,
-"terms": [
-"Engineer II"
-],
-"themes": [],
-"title": "Principal Software Engineer II - Product Security",
-"url": "https://jobs.ashbyhq.com/snowflake/a20eb88b-5307-406f-b2ed-e9d5c5001a82"
 },
 "aba276eb40-644b-4384-9d9a-bae1c263baa6": {
 "dept": "Engineering",
@@ -3145,6 +3116,18 @@
 "title": "Technical Architect",
 "url": "https://jobs.ashbyhq.com/snowflake/a8bca38c-2c6a-4d83-90a3-34d06124d04a"
 },
+"aba8d42eba-34cf-4188-a5fb-0d73ea1df2cf": {
+"dept": "Solution Engineering",
+"first_seen": "2026-12-28",
+"loc": "US-CO-Remote",
+"pay": 190781.0,
+"terms": [
+"DataScience"
+],
+"themes": [],
+"title": "Senior Solution Engineer",
+"url": "https://jobs.ashbyhq.com/snowflake/a8d42eba-34cf-4188-a5fb-0d73ea1df2cf"
+},
 "aba9af9385-2620-4551-94f7-95d7a6f20356": {
 "dept": "Sales",
 "first_seen": "2026-12-17",
@@ -3164,6 +3147,16 @@
 "themes": [],
 "title": "Sales Development Representative",
 "url": "https://jobs.ashbyhq.com/snowflake/a9b5d21f-3ed9-4158-9b05-76e65736a5da"
+},
+"aba9b98428-32d2-4c3f-8e60-733ab7524a6a": {
+"dept": "Sales",
+"first_seen": "2026-12-28",
+"loc": "US-PA-Remote",
+"pay": 157250.0,
+"terms": [],
+"themes": [],
+"title": "Account Executive, Majors, HCLS",
+"url": "https://jobs.ashbyhq.com/snowflake/a9b98428-32d2-4c3f-8e60-733ab7524a6a"
 },
 "abaa63e40e-e153-4cda-b8c3-249c8af5665f": {
 "dept": "Sales",
@@ -3218,13 +3211,13 @@
 "dept": "Solution Engineering",
 "first_seen": "2026-12-21",
 "loc": "US-MA-Remote",
-"pay": 218531.0,
+"pay": 190781.0,
 "terms": [
 "DataScience",
 "PubSec"
 ],
 "themes": [],
-"title": "Principal Solution Engineer, Public Sector",
+"title": "Senior Solution Engineer, Public Sector",
 "url": "https://jobs.ashbyhq.com/snowflake/ab750f26-0ea6-4cd3-890a-2a653525dcb3"
 },
 "abac1ccf75-4e70-4b9f-97f3-c753be92b5d2": {
@@ -3372,16 +3365,6 @@
 ],
 "title": "Senior Software Engineer, Enterprise Team",
 "url": "https://jobs.ashbyhq.com/snowflake/b29ce51b-a6b7-43af-81ce-3fe882913cc4"
-},
-"abb2e2f596-9075-409d-b7fe-27c5f3013720": {
-"dept": "Global Support",
-"first_seen": "2026-12-17",
-"loc": "US-CA-Menlo Park",
-"pay": 101750.0,
-"terms": [],
-"themes": [],
-"title": "Associate, External Resource Management",
-"url": "https://jobs.ashbyhq.com/snowflake/b2e2f596-9075-409d-b7fe-27c5f3013720"
 },
 "abb31da4db-b3a4-4c95-96f3-f82523f9073a": {
 "dept": "Sales",
@@ -3640,6 +3623,16 @@
 "title": "Software Engineer - Database Search",
 "url": "https://jobs.ashbyhq.com/snowflake/bc74e54d-04d7-4946-9a2c-e2e48f67a251"
 },
+"abbc8d96ce-77fe-43df-8a40-312dd9de0300": {
+"dept": "Sales",
+"first_seen": "2026-12-28",
+"loc": "FR-Paris",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Commercial Account Executive",
+"url": "https://jobs.ashbyhq.com/snowflake/bc8d96ce-77fe-43df-8a40-312dd9de0300"
+},
 "abbd570db9-73d3-4aa9-a238-307407677cc5": {
 "dept": "Marketing",
 "first_seen": "2026-12-17",
@@ -3709,18 +3702,6 @@
 "themes": [],
 "title": "Technical Recruiter",
 "url": "https://jobs.ashbyhq.com/snowflake/c20bc648-8623-4f88-b644-5862a974dfd3"
-},
-"abc25ed96e-b4cb-4394-a8a0-f613e9ade710": {
-"dept": "Sales Development",
-"first_seen": "2026-12-17",
-"loc": "IN-Delhi-Remote",
-"pay": null,
-"terms": [
-"ZoomInfo"
-],
-"themes": [],
-"title": "Sales Development Representative (Outbound)",
-"url": "https://jobs.ashbyhq.com/snowflake/c25ed96e-b4cb-4394-a8a0-f613e9ade710"
 },
 "abc392f794-c8f9-42f9-baf1-75eb27c56574": {
 "dept": "Engineering",
@@ -4004,7 +3985,7 @@
 "abd44c328c-1371-4b01-b4fa-b9931defe1ca": {
 "dept": "Sales Development",
 "first_seen": "2026-12-17",
-"loc": "NL-Amsterdam",
+"loc": "FI-Helsinki-MSO",
 "pay": null,
 "terms": [],
 "themes": [],
@@ -4046,40 +4027,6 @@
 ],
 "title": "Software Engineer, Identity & Access Management",
 "url": "https://jobs.ashbyhq.com/snowflake/d699971b-0c25-48e4-8733-7e8bd2328536"
-},
-"abd73f3a68-19ee-4710-9d99-fbb2bfe4f931": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "US-CO-Denver",
-"pay": 92500.0,
-"terms": [],
-"themes": [],
-"title": "Account Executive, Commercial Acquisition",
-"url": "https://jobs.ashbyhq.com/snowflake/d73f3a68-19ee-4710-9d99-fbb2bfe4f931"
-},
-"abd80cc932-e8f7-4a67-8d19-680688ceb387": {
-"dept": "Solution Engineering",
-"first_seen": "2026-12-17",
-"loc": "FR-Paris",
-"pay": null,
-"terms": [
-"PoCs"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Solution Engineer",
-"url": "https://jobs.ashbyhq.com/snowflake/d80cc932-e8f7-4a67-8d19-680688ceb387"
-},
-"abd9152fce-bb59-4e68-97d1-4a45f4282ac0": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "JP-Tokyo",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Enterprise Account Executive, Telco",
-"url": "https://jobs.ashbyhq.com/snowflake/d9152fce-bb59-4e68-97d1-4a45f4282ac0"
 },
 "abd93c772a-47c9-441b-a6eb-1c7f51cf1bbc": {
 "dept": "Engineering",
@@ -4223,16 +4170,6 @@
 ],
 "title": "Principal Software Engineer - Data Lake ",
 "url": "https://jobs.ashbyhq.com/snowflake/e2739aab-b0a2-4583-92c1-13bbd4fd9672"
-},
-"abe285a14e-4c03-4899-b180-f69276b5a8c9": {
-"dept": "Professional Services",
-"first_seen": "2026-12-17",
-"loc": "JP-Tokyo",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "AI Deployment Strategist",
-"url": "https://jobs.ashbyhq.com/snowflake/e285a14e-4c03-4899-b180-f69276b5a8c9"
 },
 "abe2eb1e01-4aa9-4df8-8bec-1f0e0fe8f90e": {
 "dept": "Solution Engineering",
@@ -4470,6 +4407,20 @@
 "title": "Senior Content Marketing Manager",
 "url": "https://jobs.ashbyhq.com/snowflake/ea667605-bc5a-48a1-a602-9029e0606677"
 },
+"abeaa9b47a-5180-4ee5-bcdc-b3c804d8b20f": {
+"dept": "Sales",
+"first_seen": "2026-12-28",
+"loc": "AU-Sydney",
+"pay": null,
+"terms": [
+"GenAI"
+],
+"themes": [
+"ai"
+],
+"title": "Commercial Account Executive, Acquisition",
+"url": "https://jobs.ashbyhq.com/snowflake/eaa9b47a-5180-4ee5-bcdc-b3c804d8b20f"
+},
 "abeb7a8f73-6b3d-4020-a9dd-c565109f5342": {
 "dept": "Solution Engineering",
 "first_seen": "2026-12-17",
@@ -4527,6 +4478,18 @@
 "themes": [],
 "title": "Senior Software Engineer - Identity & Access Management",
 "url": "https://jobs.ashbyhq.com/snowflake/ed704306-6585-4a76-ba8c-d23565ae6b9c"
+},
+"abee20dfe7-8ef1-4a5b-81fc-61c1d0cc8cce": {
+"dept": "Solution Engineering",
+"first_seen": "2026-12-28",
+"loc": "CA-Quebec-Remote",
+"pay": null,
+"terms": [
+"DataScience"
+],
+"themes": [],
+"title": "Senior Solution Engineer",
+"url": "https://jobs.ashbyhq.com/snowflake/ee20dfe7-8ef1-4a5b-81fc-61c1d0cc8cce"
 },
 "abee88e395-1dc9-49a2-80c3-d1726ddfcd09": {
 "dept": "Sales",
@@ -4677,30 +4640,6 @@
 "themes": [],
 "title": "Commercial Solutions Engineer - Acquisition",
 "url": "https://jobs.ashbyhq.com/snowflake/f86b9707-4718-43ed-99b8-29913a9118fd"
-},
-"abf991db58-6bc1-40b2-a1b9-97d4d2b20a83": {
-"dept": "Engineering",
-"first_seen": "2026-12-17",
-"loc": "US-WA-Bellevue",
-"pay": 370500.0,
-"terms": [
-"Engineer II"
-],
-"themes": [
-"ai"
-],
-"title": "Principal Software Engineer II - Next-Gen Data Transformations",
-"url": "https://jobs.ashbyhq.com/snowflake/f991db58-6bc1-40b2-a1b9-97d4d2b20a83"
-},
-"abfa9a28cc-aae8-4604-b92d-c38d9faec89f": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "US-GA-Atlanta",
-"pay": 97125.0,
-"terms": [],
-"themes": [],
-"title": "Account Executive, Commercial",
-"url": "https://jobs.ashbyhq.com/snowflake/fa9a28cc-aae8-4604-b92d-c38d9faec89f"
 },
 "abfc24afeb-7431-4055-bc23-9d25a2cd7baf": {
 "dept": "Global Support",

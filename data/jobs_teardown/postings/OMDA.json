@@ -83,53 +83,6 @@
 "title": "Vice President Employer Sales",
 "url": "https://job-boards.greenhouse.io/omadahealth/jobs/8139433"
 },
-"gh8202172": {
-"dept": "Enterprise Engineering",
-"first_seen": "2026-12-17",
-"loc": "Remote, USA",
-"pay": 201825.0,
-"terms": [
-"Zone 1",
-"Zone 2",
-"Zone 3"
-],
-"themes": [],
-"title": "Senior Software Engineer, Solutions Engineering",
-"url": "https://job-boards.greenhouse.io/omadahealth/jobs/8202172"
-},
-"gh8211130": {
-"dept": "Member Engineering",
-"first_seen": "2026-12-17",
-"loc": "Remote, USA",
-"pay": 227700.0,
-"terms": [
-"FastAPI",
-"PagerDuty",
-"SwiftUI",
-"Zone 1",
-"Zone 2",
-"Zone 3"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Engineering Manager, Member Experience",
-"url": "https://job-boards.greenhouse.io/omadahealth/jobs/8211130"
-},
-"gh8211273": {
-"dept": "Product Design",
-"first_seen": "2026-12-17",
-"loc": "Remote, USA",
-"pay": 216315.0,
-"terms": [
-"Zone 1",
-"Zone 2",
-"Zone 3"
-],
-"themes": [],
-"title": "Senior Product and Design Strategist",
-"url": "https://job-boards.greenhouse.io/omadahealth/jobs/8211273"
-},
 "gh8259191": {
 "dept": "Product Management",
 "first_seen": "2026-12-17",
@@ -144,22 +97,6 @@
 "themes": [],
 "title": "Associate Product Manager, Data Governance",
 "url": "https://job-boards.greenhouse.io/omadahealth/jobs/8259191"
-},
-"gh8287687": {
-"dept": "Strategy",
-"first_seen": "2026-12-17",
-"loc": "Remote, USA",
-"pay": 218385.0,
-"terms": [
-"Zone 1",
-"Zone 2",
-"Zone 3"
-],
-"themes": [
-"launch"
-],
-"title": "Director, GLP-1 & Cardiometabolic Product Marketing",
-"url": "https://job-boards.greenhouse.io/omadahealth/jobs/8287687"
 },
 "gh8318929": {
 "dept": "Architecture & Infrastructure",
@@ -179,20 +116,6 @@
 ],
 "title": "Senior Engineering Manager, Co-Intelligent Coaching",
 "url": "https://job-boards.greenhouse.io/omadahealth/jobs/8318929"
-},
-"gh8346685": {
-"dept": "Clinical",
-"first_seen": "2026-12-17",
-"loc": "Remote, USA",
-"pay": 150075.0,
-"terms": [
-"Zone 1",
-"Zone 2",
-"Zone 3"
-],
-"themes": [],
-"title": "Clinical Research Scientist",
-"url": "https://job-boards.greenhouse.io/omadahealth/jobs/8346685"
 },
 "gh8346869": {
 "dept": "Central Operations Management",
@@ -380,23 +303,6 @@
 "themes": [],
 "title": "Customer Success Manager - Mid Market",
 "url": "https://job-boards.greenhouse.io/omadahealth/jobs/8435153"
-},
-"gh8439482": {
-"dept": "Operations",
-"first_seen": "2026-12-17",
-"loc": "Remote, USA",
-"pay": 145935.0,
-"terms": [
-"InfoSec",
-"Management",
-"ScrumMaster",
-"Zone 1",
-"Zone 2",
-"Zone 3"
-],
-"themes": [],
-"title": "Supply Chain Program Management, Program Manager II",
-"url": "https://job-boards.greenhouse.io/omadahealth/jobs/8439482"
 },
 "gh8464626": {
 "dept": "AI, Data Infrastructure & Engineering",

@@ -232,6 +232,18 @@
 "title": "Software Engineer (L2) Messaging Channels Team ",
 "url": "https://job-boards.greenhouse.io/twilio/jobs/8247182"
 },
+"gh8256114": {
+"dept": "Accounting",
+"first_seen": "2026-12-28",
+"loc": "Remote - US",
+"pay": 153850.0,
+"terms": [
+"RevOps"
+],
+"themes": [],
+"title": "Senior Financial Manager, Partnerships",
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8256114"
+},
 "gh8256427": {
 "dept": "Finance",
 "first_seen": "2026-12-17",
@@ -407,16 +419,6 @@
 "title": "Staff, Product Manager - Identity",
 "url": "https://job-boards.greenhouse.io/twilio/jobs/8319160"
 },
-"gh8327942": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "Remote - US",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Digital Sales Representative - Expansion",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8327942"
-},
 "gh8330326": {
 "dept": "Enterprise Sales",
 "first_seen": "2026-12-17",
@@ -427,17 +429,17 @@
 "title": "Strategic Account Executive",
 "url": "https://job-boards.greenhouse.io/twilio/jobs/8330326"
 },
-"gh8350197": {
-"dept": "Customer Support",
-"first_seen": "2026-12-17",
+"gh8348199": {
+"dept": "Legal",
+"first_seen": "2026-12-28",
 "loc": "Remote - US",
-"pay": null,
-"terms": [
-"WebRTC"
+"pay": 153850.0,
+"terms": [],
+"themes": [
+"ai"
 ],
-"themes": [],
-"title": "Staff, Technical Account Manager",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8350197"
+"title": "Principal Manager, Procurement Enablement & Contingent Workforce",
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8348199"
 },
 "gh8355804": {
 "dept": "Customer Support",
@@ -448,19 +450,6 @@
 "themes": [],
 "title": "Onboarding Operations Specialist 1",
 "url": "https://job-boards.greenhouse.io/twilio/jobs/8355804"
-},
-"gh8356811": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "Remote - US",
-"pay": 148716.0,
-"terms": [
-"December 20",
-"SalesforceStay"
-],
-"themes": [],
-"title": "Strategic Account Executive 4",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8356811"
 },
 "gh8366792": {
 "dept": "Customer Support",
@@ -518,6 +507,16 @@
 "title": "Senior Account Executive",
 "url": "https://job-boards.greenhouse.io/twilio/jobs/8382226"
 },
+"gh8383479": {
+"dept": "Marketing",
+"first_seen": "2026-12-28",
+"loc": "Remote - US",
+"pay": 91800.0,
+"terms": [],
+"themes": [],
+"title": "Communications Specialist",
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8383479"
+},
 "gh8384556": {
 "dept": "Customer Support",
 "first_seen": "2026-12-17",
@@ -535,7 +534,7 @@
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "New Business Account Executive",
+"title": "New Business Account Executive (Benelux)",
 "url": "https://job-boards.greenhouse.io/twilio/jobs/8385420"
 },
 "gh8385422": {
@@ -650,6 +649,36 @@
 "themes": [],
 "title": "Developer Evangelist",
 "url": "https://job-boards.greenhouse.io/twilio/jobs/8396809"
+},
+"gh8400397": {
+"dept": "Engineering",
+"first_seen": "2026-12-28",
+"loc": "Remote - US",
+"pay": 153850.0,
+"terms": [
+"AgentCore",
+"OpenTelemetry"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Platform Engineer - Agentic Engineering",
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8400397"
+},
+"gh8400404": {
+"dept": "Engineering",
+"first_seen": "2026-12-28",
+"loc": "Remote - US",
+"pay": 186065.0,
+"terms": [
+"AgentCore",
+"OpenTelemetry"
+],
+"themes": [
+"ai"
+],
+"title": "Staff Platform Engineer - Agentic Engineering",
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8400404"
 },
 "gh8405793": {
 "dept": "Data Science",
@@ -816,6 +845,21 @@
 "title": "Senior Executive Business Partner",
 "url": "https://job-boards.greenhouse.io/twilio/jobs/8420905"
 },
+"gh8430759": {
+"dept": "Sales Operations",
+"first_seen": "2026-12-28",
+"loc": "Remote - US",
+"pay": 225165.0,
+"terms": [
+"RevOps"
+],
+"themes": [
+"launch",
+"ai"
+],
+"title": "Senior Director, GTM Enablement",
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8430759"
+},
 "gh8433710": {
 "dept": "Marketing",
 "first_seen": "2026-12-17",
@@ -894,20 +938,6 @@
 "themes": [],
 "title": "Demand Creation Regional Campaign Marketing Manager",
 "url": "https://job-boards.greenhouse.io/twilio/jobs/8446611"
-},
-"gh8447758": {
-"dept": "UX/Design",
-"first_seen": "2026-12-17",
-"loc": "Remote - US",
-"pay": 231750.0,
-"terms": [
-"Tier 3"
-],
-"themes": [
-"ai"
-],
-"title": "Principal Product Manager",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8447758"
 },
 "gh8447760": {
 "dept": "Engineering",
@@ -1109,6 +1139,16 @@
 "title": "Machine Learning Engineer L3",
 "url": "https://job-boards.greenhouse.io/twilio/jobs/8476926"
 },
+"gh8476928": {
+"dept": "Engineering",
+"first_seen": "2026-12-28",
+"loc": "Remote - US",
+"pay": 153850.0,
+"terms": [],
+"themes": [],
+"title": "Software Engineer (L3)",
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8476928"
+},
 "gh8478015": {
 "dept": "IT",
 "first_seen": "2026-12-17",
@@ -1161,16 +1201,6 @@
 "themes": [],
 "title": "Technical Support Engineer 2",
 "url": "https://job-boards.greenhouse.io/twilio/jobs/8486142"
-},
-"gh8486557": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "Remote - US",
-"pay": 176715.0,
-"terms": [],
-"themes": [],
-"title": "Senior Strategic Account Executive, ISV",
-"url": "https://job-boards.greenhouse.io/twilio/jobs/8486557"
 },
 "gh8486559": {
 "dept": "Sales",
@@ -1230,6 +1260,16 @@
 "title": "Software Engineer (L2) Supernetwork",
 "url": "https://job-boards.greenhouse.io/twilio/jobs/8494651"
 },
+"gh8494658": {
+"dept": "Sales",
+"first_seen": "2026-12-28",
+"loc": "Remote - United Kingdom",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Presales Engineer (German speaker)",
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8494658"
+},
 "gh8494787": {
 "dept": "Security",
 "first_seen": "2026-12-21",
@@ -1241,5 +1281,74 @@
 "themes": [],
 "title": "Senior Program Manager - Disaster Recovery",
 "url": "https://job-boards.greenhouse.io/twilio/jobs/8494787"
+},
+"gh8495226": {
+"dept": "IT",
+"first_seen": "2026-12-28",
+"loc": "Remote - US",
+"pay": null,
+"terms": [
+"Management",
+"WebEx"
+],
+"themes": [],
+"title": "AV & Event Engineer",
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8495226"
+},
+"gh8501531": {
+"dept": "Sales",
+"first_seen": "2026-12-28",
+"loc": "Remote - US",
+"pay": 176715.0,
+"terms": [
+"WhatsApp"
+],
+"themes": [],
+"title": "Senior Strategic Account Executive",
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8501531"
+},
+"gh8506509": {
+"dept": "Sales",
+"first_seen": "2026-12-28",
+"loc": "Remote - UK, Spain, Ireland",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Digital Sales Representative",
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8506509"
+},
+"gh8507111": {
+"dept": "Engineering",
+"first_seen": "2026-12-28",
+"loc": "Remote - United Kingdom",
+"pay": null,
+"terms": [
+"ClickHouse",
+"FinOps",
+"OpenTelemetry"
+],
+"themes": [],
+"title": "DevOps Engineer (Observability)",
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8507111"
+},
+"gh8508409": {
+"dept": "Sales",
+"first_seen": "2026-12-28",
+"loc": "Remote - United Kingdom",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Director, New Business Sales North",
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8508409"
+},
+"gh8511690": {
+"dept": "Sales",
+"first_seen": "2026-12-28",
+"loc": "Remote - United Kingdom",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Strategic Account Executive",
+"url": "https://job-boards.greenhouse.io/twilio/jobs/8511690"
 }
 }

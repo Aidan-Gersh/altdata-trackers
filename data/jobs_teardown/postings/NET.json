@@ -62,16 +62,6 @@
 "title": "Customer Experience Manager - German Speaking",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/6629769?gh_jid=6629769"
 },
-"gh6696709": {
-"dept": "BDR",
-"first_seen": "2026-12-17",
-"loc": "Hybrid",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Business Development Representative - Arabic Speaking",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/6696709?gh_jid=6696709"
-},
 "gh6998777": {
 "dept": "Emerging Technology and Incubation",
 "first_seen": "2026-12-17",
@@ -105,16 +95,6 @@
 "themes": [],
 "title": "Senior Systems Engineer, Basin Pipelines",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/7093840?gh_jid=7093840"
-},
-"gh7272028": {
-"dept": "Mid Market",
-"first_seen": "2026-12-17",
-"loc": "Hybrid",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Digital Native  Account Executive, Spain",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/7272028?gh_jid=7272028"
 },
 "gh7276690": {
 "dept": "Emerging Technology and Incubation",
@@ -348,16 +328,6 @@
 ],
 "title": "Deal Desk Manager, EMEA",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/7544182?gh_jid=7544182"
-},
-"gh7552575": {
-"dept": "Field Sales",
-"first_seen": "2026-12-17",
-"loc": "Hybrid",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Senior Majors Account Executive, France",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/7552575?gh_jid=7552575"
 },
 "gh7558153": {
 "dept": "Security",
@@ -639,20 +609,6 @@
 "title": "Senior Customer Engineer, Named - Cincinnati, OH",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/7954702?gh_jid=7954702"
 },
-"gh7956845": {
-"dept": "Solution Engineering",
-"first_seen": "2026-12-17",
-"loc": "Distributed",
-"pay": null,
-"terms": [
-"PoCs"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Presales Customer Engineer (based in Canberra)",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/7956845?gh_jid=7956845"
-},
 "gh7967144": {
 "dept": "Solution Engineering",
 "first_seen": "2026-12-17",
@@ -680,20 +636,6 @@
 ],
 "title": "Senior Oracle EPM Specialist",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/7978887?gh_jid=7978887"
-},
-"gh7980647": {
-"dept": "Solution Engineering",
-"first_seen": "2026-12-17",
-"loc": "Hybrid",
-"pay": 263000.0,
-"terms": [
-"PoCs"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Customer Engineer, Majors - NYC",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/7980647?gh_jid=7980647"
 },
 "gh7988072": {
 "dept": "Customer Renewals",
@@ -891,16 +833,6 @@
 ],
 "title": "Member of Technical Staff - Workers AI Applied Research",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8043974?gh_jid=8043974"
-},
-"gh8045309": {
-"dept": "Mid Market",
-"first_seen": "2026-12-17",
-"loc": "Hybrid",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Territory Account Executive, Qatar",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8045309?gh_jid=8045309"
 },
 "gh8049820": {
 "dept": "Solution Engineering",
@@ -1189,7 +1121,7 @@
 "themes": [
 "ai"
 ],
-"title": "Senior Customer Engineer, Hong Kong (Pre-sales)",
+"title": "Senior Customer Engineer, HK/Taiwan (Pre-sales)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8097947?gh_jid=8097947"
 },
 "gh8099002": {
@@ -1395,20 +1327,6 @@
 "title": "Customer Engineer, Korea",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8140643?gh_jid=8140643"
 },
-"gh8140704": {
-"dept": "Solution Engineering",
-"first_seen": "2026-12-17",
-"loc": "Hybrid",
-"pay": null,
-"terms": [
-"FedRAMP"
-],
-"themes": [
-"ai"
-],
-"title": "Manager, Presales Customer Engineering",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8140704?gh_jid=8140704"
-},
 "gh8143252": {
 "dept": "BDR",
 "first_seen": "2026-12-17",
@@ -1428,8 +1346,8 @@
 "loc": "Hybrid",
 "pay": null,
 "terms": [
-"ArcOS",
-"NetHW"
+"NetHW",
+"SerDes"
 ],
 "themes": [
 "launch"
@@ -1490,20 +1408,6 @@
 ],
 "title": "Staff Software Engineer - Integrated Network Strategy",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8157281?gh_jid=8157281"
-},
-"gh8157770": {
-"dept": "Information Technology",
-"first_seen": "2026-12-17",
-"loc": "Hybrid",
-"pay": null,
-"terms": [
-"Tier-1"
-],
-"themes": [
-"ai"
-],
-"title": "Principal Oracle Supply Chain Lead",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8157770?gh_jid=8157770"
 },
 "gh8157997": {
 "dept": "Security",
@@ -1650,16 +1554,6 @@
 "title": "Senior System Engineer",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8164600?gh_jid=8164600"
 },
-"gh8164649": {
-"dept": "Customer Support",
-"first_seen": "2026-12-17",
-"loc": "Hybrid",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Technical Support Engineer, Application Performance",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8164649?gh_jid=8164649"
-},
 "gh8164694": {
 "dept": "Engineering",
 "first_seen": "2026-12-17",
@@ -1798,20 +1692,6 @@
 "title": "Senior Software Engineer, R2 Gateway",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8174207?gh_jid=8174207"
 },
-"gh8174249": {
-"dept": "Solution Engineering",
-"first_seen": "2026-12-17",
-"loc": "Hybrid",
-"pay": null,
-"terms": [
-"PoCs"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Customer Engineer, Bogot\u00e1, Colombia.",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8174249?gh_jid=8174249"
-},
 "gh8174368": {
 "dept": "Solution Engineering",
 "first_seen": "2026-12-17",
@@ -1879,16 +1759,6 @@
 "themes": [],
 "title": "Senior Named Account Executive, UAE (Public Sector)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8179405?gh_jid=8179405"
-},
-"gh8179461": {
-"dept": "Mid Market",
-"first_seen": "2026-12-17",
-"loc": "Hybrid",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Senior Territory Account Executive, Oman",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8179461?gh_jid=8179461"
 },
 "gh8180715": {
 "dept": "Field Sales",
@@ -1997,16 +1867,6 @@
 "themes": [],
 "title": "Senior Program Manager, Data Center Delivery & Site Readiness",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8187634?gh_jid=8187634"
-},
-"gh8188498": {
-"dept": "Solution Engineering",
-"first_seen": "2026-12-17",
-"loc": "Hybrid",
-"pay": 307000.0,
-"terms": [],
-"themes": [],
-"title": "Customer Solutions Strategy Lead",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8188498?gh_jid=8188498"
 },
 "gh8188899": {
 "dept": "Engineering",
@@ -2201,18 +2061,6 @@
 "themes": [],
 "title": "Performance Engineer, Kernel and Memory",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8214470?gh_jid=8214470"
-},
-"gh8219758": {
-"dept": "Accounting and Finance",
-"first_seen": "2026-12-17",
-"loc": "Singapore",
-"pay": null,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Deal Desk Manager, APAC",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8219758?gh_jid=8219758"
 },
 "gh8219962": {
 "dept": "Field Sales",
@@ -2570,20 +2418,6 @@
 "title": "System Engineer, Behavioral Analysis",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8241822?gh_jid=8241822"
 },
-"gh8242481": {
-"dept": "Emerging Technology and Incubation",
-"first_seen": "2026-12-17",
-"loc": "In-Office",
-"pay": null,
-"terms": [
-"WebAuthn"
-],
-"themes": [
-"ai"
-],
-"title": "Engineering Manager, Agentic Commerce",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8242481?gh_jid=8242481"
-},
 "gh8243201": {
 "dept": "Engineering",
 "first_seen": "2026-12-17",
@@ -2596,16 +2430,6 @@
 "themes": [],
 "title": "Senior Software Engineer - Security Platform",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8243201?gh_jid=8243201"
-},
-"gh8243255": {
-"dept": "Mid Market",
-"first_seen": "2026-12-17",
-"loc": "Distributed",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Director, Growth Sales (AI & Digital Natives) ",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8243255?gh_jid=8243255"
 },
 "gh8243552": {
 "dept": "Product",
@@ -2650,16 +2474,6 @@
 "themes": [],
 "title": "Software Engineer Intern (2027) - London, UK",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211"
-},
-"gh8245501": {
-"dept": "Customer Support",
-"first_seen": "2026-12-17",
-"loc": "Hybrid",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Technical Support Engineer - Developer Platform ",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8245501?gh_jid=8245501"
 },
 "gh8245503": {
 "dept": "Security",
@@ -2720,16 +2534,6 @@
 "themes": [],
 "title": "Senior Customer Engineer, Strategic Pursuits, APAC (Based in India)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8248554?gh_jid=8248554"
-},
-"gh8248635": {
-"dept": "Engineering",
-"first_seen": "2026-12-17",
-"loc": "Hybrid",
-"pay": 230000.0,
-"terms": [],
-"themes": [],
-"title": "Software Engineer, Mobile SDK",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8248635?gh_jid=8248635"
 },
 "gh8248873": {
 "dept": "Security",
@@ -2793,16 +2597,6 @@
 "themes": [],
 "title": "Workplace Coordinator",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8256449?gh_jid=8256449"
-},
-"gh8256872": {
-"dept": "Field Sales",
-"first_seen": "2026-12-17",
-"loc": "Distributed",
-"pay": 322000.0,
-"terms": [],
-"themes": [],
-"title": "Senior Digital Native Named Account Executive - Seattle",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8256872?gh_jid=8256872"
 },
 "gh8257140": {
 "dept": "Engineering",
@@ -2963,20 +2757,6 @@
 "title": "Senior Customer Engineer, Named - Portland, OR",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8268259?gh_jid=8268259"
 },
-"gh8268965": {
-"dept": "Solution Engineering",
-"first_seen": "2026-12-17",
-"loc": "Hybrid",
-"pay": null,
-"terms": [
-"PoCs"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Customer Engineer, Majors - TOLA",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8268965?gh_jid=8268965"
-},
 "gh8269100": {
 "dept": "Emerging Technology and Incubation",
 "first_seen": "2026-12-17",
@@ -3066,7 +2846,7 @@
 "Friday 09"
 ],
 "themes": [],
-"title": "Services Sales Manager - Professional Services",
+"title": "Services Sales Consultant - Professional Services",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8274879?gh_jid=8274879"
 },
 "gh8275392": {
@@ -3088,19 +2868,6 @@
 "themes": [],
 "title": "Senior Named Account Executive (AI & Digital Natives)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8275432?gh_jid=8275432"
-},
-"gh8275611": {
-"dept": "BDR",
-"first_seen": "2026-12-17",
-"loc": "Hybrid",
-"pay": null,
-"terms": [
-"Minimum 1",
-"ZoomInfo"
-],
-"themes": [],
-"title": "Business Development Representative - Korea",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8275611?gh_jid=8275611"
 },
 "gh8275927": {
 "dept": "Business Intelligence",
@@ -3144,15 +2911,17 @@
 "title": "Senior Systems Engineer, Browser Isolation",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8278262?gh_jid=8278262"
 },
-"gh8278383": {
-"dept": "Infrastructure",
-"first_seen": "2026-12-17",
+"gh8278702": {
+"dept": "People & Places",
+"first_seen": "2026-12-28",
 "loc": "Hybrid",
 "pay": null,
 "terms": [],
-"themes": [],
-"title": "Infrastructure Business Operations Associate ",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8278383?gh_jid=8278383"
+"themes": [
+"ai"
+],
+"title": "Senior Talent Acquisition Business Partner - GTM",
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8278702?gh_jid=8278702"
 },
 "gh8279302": {
 "dept": "Product Specialist",
@@ -3236,16 +3005,6 @@
 ],
 "title": "Director of Structured Finance",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8287207?gh_jid=8287207"
-},
-"gh8288902": {
-"dept": "BDR",
-"first_seen": "2026-12-17",
-"loc": "Hybrid",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Business Development Representative",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8288902?gh_jid=8288902"
 },
 "gh8293647": {
 "dept": "Engineering",
@@ -3598,18 +3357,6 @@
 "title": "Senior Territory Account Executive, India",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8326536?gh_jid=8326536"
 },
-"gh8326749": {
-"dept": "Field Sales",
-"first_seen": "2026-12-17",
-"loc": "Hybrid",
-"pay": null,
-"terms": [
-"IndoChina"
-],
-"themes": [],
-"title": "Sales Manager, Thailand & IndoChina",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8326749?gh_jid=8326749"
-},
 "gh8327958": {
 "dept": "Sales",
 "first_seen": "2026-12-17",
@@ -3645,21 +3392,6 @@
 ],
 "title": "Global Vendor Manager, Data Center Infrastructure",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8328089?gh_jid=8328089"
-},
-"gh8328562": {
-"dept": "Infrastructure",
-"first_seen": "2026-12-17",
-"loc": "Hybrid",
-"pay": null,
-"terms": [
-"LangGraph",
-"OpenAPI"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Software Engineer, AI & Infrastructure Planning",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8328562?gh_jid=8328562"
 },
 "gh8328914": {
 "dept": "University",
@@ -3747,19 +3479,6 @@
 "title": "Senior Customer Engineer, Enterprise - San Francisco",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8332012?gh_jid=8332012"
 },
-"gh8332504": {
-"dept": "Field Sales",
-"first_seen": "2026-12-17",
-"loc": "Distributed",
-"pay": 319500.0,
-"terms": [
-"Global",
-"Minimum 5"
-],
-"themes": [],
-"title": "Senior Account Executive, SLED (NJ/PA)",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8332504?gh_jid=8332504"
-},
 "gh8332823": {
 "dept": "People & Places",
 "first_seen": "2026-12-17",
@@ -3799,18 +3518,6 @@
 ],
 "title": "Senior Customer Engineer, Strategic - Seattle, WA",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8335069?gh_jid=8335069"
-},
-"gh8335468": {
-"dept": "Mid Market",
-"first_seen": "2026-12-17",
-"loc": "Distributed",
-"pay": null,
-"terms": [
-"Minimum 5"
-],
-"themes": [],
-"title": "Territory Account Executive, Saskatchewan / Manitoba",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8335468?gh_jid=8335468"
 },
 "gh8335624": {
 "dept": "Solution Engineering",
@@ -3907,16 +3614,6 @@
 "title": "Senior Product Manager - Zero-Day Protection",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8346327?gh_jid=8346327"
 },
-"gh8349301": {
-"dept": "People & Places",
-"first_seen": "2026-12-21",
-"loc": "Hybrid",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Recruiting Coordinator ",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8349301?gh_jid=8349301"
-},
 "gh8350645": {
 "dept": "Field Sales",
 "first_seen": "2026-12-17",
@@ -3944,18 +3641,6 @@
 ],
 "title": "Customer Engineer AI/ Start Up's",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8350836?gh_jid=8350836"
-},
-"gh8352969": {
-"dept": "Customer Support",
-"first_seen": "2026-12-17",
-"loc": "Hybrid",
-"pay": null,
-"terms": [
-"WebAuth"
-],
-"themes": [],
-"title": "Technical Support Engineer, Zero Trust",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8352969?gh_jid=8352969"
 },
 "gh8354678": {
 "dept": "People & Places",
@@ -4072,16 +3757,6 @@
 "themes": [],
 "title": "Director of Sales, Named (Toronto)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8360480?gh_jid=8360480"
-},
-"gh8360491": {
-"dept": "Admin",
-"first_seen": "2026-12-17",
-"loc": "Hybrid",
-"pay": 135500.0,
-"terms": [],
-"themes": [],
-"title": "Executive Assistant - Developer Platform",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8360491?gh_jid=8360491"
 },
 "gh8365223": {
 "dept": "Emerging Technology and Incubation",
@@ -4203,36 +3878,6 @@
 "title": "Senior Named Account Executive, San Francisco",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8372428?gh_jid=8372428"
 },
-"gh8373905": {
-"dept": "Mid Market",
-"first_seen": "2026-12-17",
-"loc": "Hybrid",
-"pay": 252000.0,
-"terms": [],
-"themes": [],
-"title": "Senior Territory Account Executive- Chicago",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8373905?gh_jid=8373905"
-},
-"gh8373948": {
-"dept": "Field Sales",
-"first_seen": "2026-12-17",
-"loc": "Distributed",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Senior Named Account Executive (Nebraska/Dakota's)",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8373948?gh_jid=8373948"
-},
-"gh8373969": {
-"dept": "Field Sales",
-"first_seen": "2026-12-17",
-"loc": "Distributed",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Senior Territory Account Executive (Kansas City)",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8373969?gh_jid=8373969"
-},
 "gh8374274": {
 "dept": "Developer Relations",
 "first_seen": "2026-12-17",
@@ -4321,20 +3966,6 @@
 "themes": [],
 "title": "Workplace Operations Manager \u2013 Singapore",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8382884?gh_jid=8382884"
-},
-"gh8383449": {
-"dept": "University",
-"first_seen": "2026-12-17",
-"loc": "In-Office",
-"pay": null,
-"terms": [
-"Management"
-],
-"themes": [
-"ai"
-],
-"title": "People Team Intern, EMEA Employment Compliance & Manager Enablement (Spring 2027)",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8383449?gh_jid=8383449"
 },
 "gh8383577": {
 "dept": "Engineering",
@@ -4525,20 +4156,6 @@
 "title": "Named Account Executive, Digital Natives",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8392916?gh_jid=8392916"
 },
-"gh8392921": {
-"dept": "Solution Engineering",
-"first_seen": "2026-12-17",
-"loc": "Hybrid",
-"pay": null,
-"terms": [
-"PoCs"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Customer Engineer, Digital Natives",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8392921?gh_jid=8392921"
-},
 "gh8393538": {
 "dept": "Field Sales",
 "first_seen": "2026-12-17",
@@ -4548,16 +4165,6 @@
 "themes": [],
 "title": "Senior Majors Account Executive, New Business",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8393538?gh_jid=8393538"
-},
-"gh8393704": {
-"dept": "Field Sales",
-"first_seen": "2026-12-17",
-"loc": "Hybrid",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Senior Majors Account Manager",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8393704?gh_jid=8393704"
 },
 "gh8393924": {
 "dept": "Professional Services",
@@ -4589,19 +4196,6 @@
 "title": "Manager, GL Accounting",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8394814?gh_jid=8394814"
 },
-"gh8395178": {
-"dept": "Customer Support",
-"first_seen": "2026-12-17",
-"loc": "Hybrid",
-"pay": null,
-"terms": [
-"Layer 7",
-"Minimum 5"
-],
-"themes": [],
-"title": "Technical Account Manager",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8395178?gh_jid=8395178"
-},
 "gh8395358": {
 "dept": "Security",
 "first_seen": "2026-12-17",
@@ -4629,20 +4223,6 @@
 ],
 "title": "Senior Customer Engineer, Digital Native Start ups",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8395705?gh_jid=8395705"
-},
-"gh8395882": {
-"dept": "Solution Engineering",
-"first_seen": "2026-12-17",
-"loc": "In-Office",
-"pay": null,
-"terms": [
-"PoCs"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Customer Engineer - Austin or Houston,TX",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8395882?gh_jid=8395882"
 },
 "gh8396130": {
 "dept": "Emerging Technology and Incubation",
@@ -5877,18 +5457,6 @@
 "title": "Director, Growth Sales (AI & Digital Natives)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8444213?gh_jid=8444213"
 },
-"gh8444236": {
-"dept": "Marketing",
-"first_seen": "2026-12-17",
-"loc": "Distributed; Hybrid",
-"pay": 186000.0,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Senior Digital Marketing Manager ",
-"url": "https://boards.greenhouse.io/cloudflare/jobs/8444236?gh_jid=8444236"
-},
 "gh8446083": {
 "dept": "Infrastructure",
 "first_seen": "2026-12-17",
@@ -6005,6 +5573,16 @@
 "title": "Business Development Representative - Polish Speaking",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8456718?gh_jid=8456718"
 },
+"gh8456893": {
+"dept": "Engineering",
+"first_seen": "2026-12-28",
+"loc": "Hybrid",
+"pay": 261500.0,
+"terms": [],
+"themes": [],
+"title": "Principal Software Engineer",
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8456893?gh_jid=8456893"
+},
 "gh8456958": {
 "dept": "Engineering",
 "first_seen": "2026-12-17",
@@ -6116,7 +5694,7 @@
 "loc": "Distributed",
 "pay": null,
 "terms": [
-"FedRAMP"
+"PoCs"
 ],
 "themes": [
 "ai"
@@ -6284,7 +5862,7 @@
 "gh8474105": {
 "dept": "Marketing",
 "first_seen": "2026-12-17",
-"loc": "Distributed",
+"loc": "Hybrid",
 "pay": 146000.0,
 "terms": [],
 "themes": [],
@@ -6328,6 +5906,18 @@
 ],
 "title": "Network Deployment Engineer",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8476762?gh_jid=8476762"
+},
+"gh8476821": {
+"dept": "Developer Relations",
+"first_seen": "2026-12-28",
+"loc": "Distributed; Hybrid",
+"pay": 267000.0,
+"terms": [
+"OpenCode"
+],
+"themes": [],
+"title": "Principal Forward Deployed Engineer",
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8476821?gh_jid=8476821"
 },
 "gh8476869": {
 "dept": "Developer Relations",
@@ -6402,6 +5992,16 @@
 "themes": [],
 "title": "Senior Account Executive, Strategic Accounts ",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8484655?gh_jid=8484655"
+},
+"gh8484836": {
+"dept": "Marketing",
+"first_seen": "2026-12-28",
+"loc": "Hybrid",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Marketing Manager - Japan",
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8484836?gh_jid=8484836"
 },
 "gh8485020": {
 "dept": "Mid Market",
@@ -6523,6 +6123,19 @@
 "title": "Senior Product Manager, Containers",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8493747?gh_jid=8493747"
 },
+"gh8494821": {
+"dept": "Engineering",
+"first_seen": "2026-12-28",
+"loc": "Hybrid",
+"pay": 207000.0,
+"terms": [
+"Global",
+"OpenTSDB"
+],
+"themes": [],
+"title": "Systems Reliability Engineer (SRE), Edge",
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8494821?gh_jid=8494821"
+},
 "gh8495039": {
 "dept": "Marketing",
 "first_seen": "2026-12-21",
@@ -6554,6 +6167,16 @@
 ],
 "title": "Senior Systems Engineer - Revenue Engineering",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8495232?gh_jid=8495232"
+},
+"gh8495252": {
+"dept": "Strategy",
+"first_seen": "2026-12-28",
+"loc": "Hybrid",
+"pay": 152000.0,
+"terms": [],
+"themes": [],
+"title": "Strategic Partnerships Manager",
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8495252?gh_jid=8495252"
 },
 "gh8495452": {
 "dept": "Engineering",
@@ -6668,6 +6291,16 @@
 "title": "Senior GL Accountant",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8497560?gh_jid=8497560"
 },
+"gh8497756": {
+"dept": "Field Sales",
+"first_seen": "2026-12-28",
+"loc": "Hybrid",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Associate Account Executive \u2013 New Business, Benelux Territory",
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8497756?gh_jid=8497756"
+},
 "gh8497989": {
 "dept": "Solution Engineering",
 "first_seen": "2026-12-21",
@@ -6681,6 +6314,16 @@
 ],
 "title": "Customer Engineer, Majors",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8497989?gh_jid=8497989"
+},
+"gh8498826": {
+"dept": "Accounting and Finance",
+"first_seen": "2026-12-28",
+"loc": "Hybrid",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Contracts Specialist, Infrastructure Procurement",
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8498826?gh_jid=8498826"
 },
 "gh8499831": {
 "dept": "Mid Market",
@@ -6703,6 +6346,18 @@
 "themes": [],
 "title": "University / Early Talent Recruiter",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8499944?gh_jid=8499944"
+},
+"gh8502280": {
+"dept": "Engineering",
+"first_seen": "2026-12-28",
+"loc": "Hybrid",
+"pay": null,
+"terms": [
+"SaltStack"
+],
+"themes": [],
+"title": "Network Engineer",
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8502280?gh_jid=8502280"
 },
 "gh8502397": {
 "dept": "People & Places",
@@ -6729,5 +6384,103 @@
 "themes": [],
 "title": "Intern Program Manager (12 month contract)",
 "url": "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417"
+},
+"gh8506859": {
+"dept": "Solution Engineering",
+"first_seen": "2026-12-28",
+"loc": "Hybrid",
+"pay": null,
+"terms": [
+"PoCs"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Customer Engineer, Enterprise - Atlanta",
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8506859?gh_jid=8506859"
+},
+"gh8506881": {
+"dept": "Solution Engineering",
+"first_seen": "2026-12-28",
+"loc": "Hybrid",
+"pay": null,
+"terms": [
+"PoCs"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Customer Engineer, Enterprise - South Florida",
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8506881?gh_jid=8506881"
+},
+"gh8508389": {
+"dept": "Solution Engineering",
+"first_seen": "2026-12-28",
+"loc": "Hybrid",
+"pay": null,
+"terms": [
+"PoCs"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Customer Engineer, Enterprise - South Carolina",
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8508389?gh_jid=8508389"
+},
+"gh8510090": {
+"dept": "Solution Engineering",
+"first_seen": "2026-12-28",
+"loc": "Distributed",
+"pay": null,
+"terms": [
+"PoCs"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Customer Engineer, Named - Northeast",
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8510090?gh_jid=8510090"
+},
+"gh8510106": {
+"dept": "Communications",
+"first_seen": "2026-12-28",
+"loc": "Hybrid",
+"pay": 221000.0,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Public Relations Director, Cybersecurity & Threat Intel",
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8510106?gh_jid=8510106"
+},
+"gh8510561": {
+"dept": "People & Places",
+"first_seen": "2026-12-28",
+"loc": "Hybrid",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Recruiting Coordinator",
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8510561?gh_jid=8510561"
+},
+"gh8510984": {
+"dept": "Legal, Policy, Trust & Safety",
+"first_seen": "2026-12-28",
+"loc": "Hybrid",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Public Policy Manager, North Asia",
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8510984?gh_jid=8510984"
+},
+"gh8511152": {
+"dept": "People & Places",
+"first_seen": "2026-12-28",
+"loc": "Hybrid",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior People Team Business Partner",
+"url": "https://boards.greenhouse.io/cloudflare/jobs/8511152?gh_jid=8511152"
 }
 }

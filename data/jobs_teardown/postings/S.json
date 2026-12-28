@@ -397,18 +397,6 @@
 "title": "Staff Backend Software Engineer - Agent Platform (Python/Go)",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=7818963003"
 },
-"gh7818988003": {
-"dept": "46400 Solution Engineering - EMEA",
-"first_seen": "2026-12-17",
-"loc": "Poland",
-"pay": null,
-"terms": [
-"SentinelOne"
-],
-"themes": [],
-"title": "Senior Commercial Solutions Engineer",
-"url": "https://www.sentinelone.com/jobs/?gh_jid=7818988003"
-},
 "gh7823203003": {
 "dept": "28000 Platform",
 "first_seen": "2026-12-17",
@@ -441,18 +429,6 @@
 ],
 "title": "Sr. Staff Technical Success Executive",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=7835134003"
-},
-"gh7895264003": {
-"dept": "44100 Unified Commercial - AMER",
-"first_seen": "2026-12-17",
-"loc": "Texas, United States",
-"pay": 161500.0,
-"terms": [
-"SentinelOne"
-],
-"themes": [],
-"title": "Sr. Commercial Sales Representative",
-"url": "https://www.sentinelone.com/jobs/?gh_jid=7895264003"
 },
 "gh7920963003": {
 "dept": "61000 Information Security",
@@ -694,20 +670,6 @@
 "title": "Director, Commercial Sales",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=7994513003"
 },
-"gh7996076003": {
-"dept": "52000 Finance & Accounting",
-"first_seen": "2026-12-17",
-"loc": "Costa Rica",
-"pay": null,
-"terms": [
-"SentinelOne"
-],
-"themes": [
-"collections"
-],
-"title": "Senior Order and Billing Operations Analyst",
-"url": "https://www.sentinelone.com/jobs/?gh_jid=7996076003"
-},
 "gh7996659003": {
 "dept": "35000 Growth Marketing",
 "first_seen": "2026-12-17",
@@ -737,30 +699,6 @@
 ],
 "title": "Sr. GTM Engineer, Outbound",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=7996686003"
-},
-"gh7997067003": {
-"dept": "46300 Solution Engineering - AMER",
-"first_seen": "2026-12-21",
-"loc": "United States - Remote",
-"pay": 171000.0,
-"terms": [
-"SentinelOne"
-],
-"themes": [],
-"title": "Solutions Engineer, SLED (South)",
-"url": "https://www.sentinelone.com/jobs/?gh_jid=7997067003"
-},
-"gh7997163003": {
-"dept": "46300 Solution Engineering - AMER",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 171000.0,
-"terms": [
-"SentinelOne"
-],
-"themes": [],
-"title": "Solutions Engineer, SLED (West)",
-"url": "https://www.sentinelone.com/jobs/?gh_jid=7997163003"
 },
 "gh7997253003": {
 "dept": "43700 Enterprise Sales - APJ",
@@ -823,20 +761,6 @@
 "themes": [],
 "title": "Staff Technical Support Engineer, Backline",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=8005541003"
-},
-"gh8006296003": {
-"dept": "12200 Technical Support",
-"first_seen": "2026-12-17",
-"loc": "Bengaluru, Karnataka, India",
-"pay": null,
-"terms": [
-"CompTIA",
-"Food",
-"SentinelOne"
-],
-"themes": [],
-"title": "Senior Technical Support Engineer, Bangalore based role - Hybrid.",
-"url": "https://www.sentinelone.com/jobs/?gh_jid=8006296003"
 },
 "gh8007919003": {
 "dept": "25000 Detection Engineering",
@@ -904,21 +828,8 @@
 "SentinelOne"
 ],
 "themes": [],
-"title": "MSSP Partner Development Manager",
+"title": "Partner Development Manager, Managed Service Sales",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=8011328003"
-},
-"gh8013303003": {
-"dept": "12100 TAM",
-"first_seen": "2026-12-17",
-"loc": "Costa Rica",
-"pay": null,
-"terms": [
-"MongoDB",
-"SentinelOne"
-],
-"themes": [],
-"title": "Sr. Technical Account Manager - CR",
-"url": "https://www.sentinelone.com/jobs/?gh_jid=8013303003"
 },
 "gh8014689003": {
 "dept": "47000 Revenue Operations",
@@ -1083,35 +994,6 @@
 "themes": [],
 "title": "Sr. Technical Success Manager - CR",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=8039741003"
-},
-"gh8039823003": {
-"dept": "11100 Customer Success",
-"first_seen": "2026-12-17",
-"loc": "India",
-"pay": null,
-"terms": [
-"Food",
-"OneSentinel",
-"SentinelOne"
-],
-"themes": [],
-"title": "Technical Success Manager",
-"url": "https://www.sentinelone.com/jobs/?gh_jid=8039823003"
-},
-"gh8040890003": {
-"dept": "23000 Product Management",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 257625.0,
-"terms": [
-"SentinelOne"
-],
-"themes": [
-"quality",
-"ai"
-],
-"title": "Director, Product Management",
-"url": "https://www.sentinelone.com/jobs/?gh_jid=8040890003"
 },
 "gh8041266003": {
 "dept": "46400 Solution Engineering - EMEA",
@@ -1345,20 +1227,6 @@
 "title": "Sales Development Representative (META)",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=8199010003"
 },
-"gh8199590003": {
-"dept": "38100 Strategic Partnership Marketing",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 190000.0,
-"terms": [
-"ConnectWise",
-"NinjaOne",
-"SentinelOne"
-],
-"themes": [],
-"title": "Senior Partner Lifecycle Marketing Manager  \u2013 MSP/MSSP",
-"url": "https://www.sentinelone.com/jobs/?gh_jid=8199590003"
-},
 "gh8201394003": {
 "dept": "41000 Threat Services Sales",
 "first_seen": "2026-12-17",
@@ -1398,20 +1266,6 @@
 ],
 "title": "Principal Architect, Strategic Partner Services",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=8204457003"
-},
-"gh8204487003": {
-"dept": "41000 Threat Services Sales",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 225000.0,
-"terms": [
-"SentinelOne"
-],
-"themes": [
-"quality"
-],
-"title": "Director, Customer Experience, Partner Program",
-"url": "https://www.sentinelone.com/jobs/?gh_jid=8204487003"
 },
 "gh8204496003": {
 "dept": "62000 IT and Apps",
@@ -1464,18 +1318,6 @@
 "themes": [],
 "title": "Professional Services Architect, AI SIEM & Hyperautomation",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=8204517003"
-},
-"gh8204519003": {
-"dept": "41000 Threat Services Sales",
-"first_seen": "2026-12-17",
-"loc": "Costa Rica",
-"pay": null,
-"terms": [
-"SentinelOne"
-],
-"themes": [],
-"title": "Staff Professional Services Migration Engineer",
-"url": "https://www.sentinelone.com/jobs/?gh_jid=8204519003"
 },
 "gh8204536003": {
 "dept": "25000 Detection Engineering",
@@ -1546,18 +1388,6 @@
 "title": "Service Manager, Threat Services",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=8204555003"
 },
-"gh8204557003": {
-"dept": "41000 Threat Services Sales",
-"first_seen": "2026-12-17",
-"loc": "Costa Rica",
-"pay": null,
-"terms": [
-"SentinelOne"
-],
-"themes": [],
-"title": "Onboarding Experience Specialist, Threat Services",
-"url": "https://www.sentinelone.com/jobs/?gh_jid=8204557003"
-},
 "gh8204559003": {
 "dept": "41000 Threat Services Sales",
 "first_seen": "2026-12-17",
@@ -1569,21 +1399,6 @@
 "themes": [],
 "title": "Deployment Customer Success Manager (Implementation Success Specialist)",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=8204559003"
-},
-"gh8204712003": {
-"dept": "62000 IT and Apps",
-"first_seen": "2026-12-17",
-"loc": "Israel",
-"pay": null,
-"terms": [
-"InfoSec",
-"PowerShell",
-"SentinelOne",
-"Workout"
-],
-"themes": [],
-"title": "IT Infrastructure Automation Engineer",
-"url": "https://www.sentinelone.com/jobs/?gh_jid=8204712003"
 },
 "gh8205122003": {
 "dept": "47000 Revenue Operations",
@@ -1689,19 +1504,6 @@
 "themes": [],
 "title": "Staff Data Scientist",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=8206876003"
-},
-"gh8207970003": {
-"dept": "46500 Solution Engineering - APJ",
-"first_seen": "2026-12-17",
-"loc": "India",
-"pay": null,
-"terms": [
-"Food",
-"SentinelOne"
-],
-"themes": [],
-"title": "Senior Solutions Engineer (Bangalore)",
-"url": "https://www.sentinelone.com/jobs/?gh_jid=8207970003"
 },
 "gh8207972003": {
 "dept": "47000 Revenue Operations",
@@ -1929,19 +1731,35 @@
 "title": "Enterprise Account Executive",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=8221090003"
 },
-"gh8221900003": {
-"dept": "53000 Legal",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 240875.0,
+"gh8222076003": {
+"dept": "28000 Platform",
+"first_seen": "2026-12-28",
+"loc": "Bengaluru, Karnataka, India",
+"pay": null,
 "terms": [
+"Food",
 "SentinelOne"
 ],
 "themes": [
 "ai"
 ],
-"title": "Legal Director, Strategic Transactions",
-"url": "https://www.sentinelone.com/jobs/?gh_jid=8221900003"
+"title": "Senior Software Engineer in Test",
+"url": "https://www.sentinelone.com/jobs/?gh_jid=8222076003"
+},
+"gh8222079003": {
+"dept": "28000 Platform",
+"first_seen": "2026-12-28",
+"loc": "Bengaluru, Karnataka, India",
+"pay": null,
+"terms": [
+"Food",
+"SentinelOne"
+],
+"themes": [
+"ai"
+],
+"title": "Software Engineer in Test",
+"url": "https://www.sentinelone.com/jobs/?gh_jid=8222079003"
 },
 "gh8222146003": {
 "dept": "61000 Information Security",
@@ -1972,19 +1790,6 @@
 ],
 "title": "Senior Staff Application Security Engineer, AI Security ",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=8222197003"
-},
-"gh8222261003": {
-"dept": "35100 Integrated Marketing",
-"first_seen": "2026-12-17",
-"loc": "United States - Remote",
-"pay": 116700.0,
-"terms": [
-"DemandBase",
-"SentinelOne"
-],
-"themes": [],
-"title": "Integrated Campaign Manager - 8-month Contract ",
-"url": "https://www.sentinelone.com/jobs/?gh_jid=8222261003"
 },
 "gh8222700003": {
 "dept": "41000 Threat Services Sales",
@@ -2038,7 +1843,7 @@
 "themes": [
 "ai"
 ],
-"title": "SEO Content Manager",
+"title": " Content Manager",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=8228210003"
 },
 "gh8228802003": {
@@ -2090,6 +1895,78 @@
 "title": "Commercial Sales Representative (Bavaria & Alps)",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=8229537003"
 },
+"gh8229663003": {
+"dept": "28000 Platform",
+"first_seen": "2026-12-28",
+"loc": "Prague, Czech Republic",
+"pay": null,
+"terms": [
+"ArgoCD",
+"GitOps",
+"MultiSport",
+"SentinelOne",
+"Wellness"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Infrastructure Engineer - Cloud Fabric",
+"url": "https://www.sentinelone.com/jobs/?gh_jid=8229663003"
+},
+"gh8229664003": {
+"dept": "28000 Platform",
+"first_seen": "2026-12-28",
+"loc": "Brno, South Moravian, Czech Republic",
+"pay": null,
+"terms": [
+"ArgoCD",
+"GitOps",
+"MultiSport",
+"SentinelOne",
+"Wellness"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Infrastructure Engineer - Cloud Fabric",
+"url": "https://www.sentinelone.com/jobs/?gh_jid=8229664003"
+},
+"gh8229665003": {
+"dept": "28000 Platform",
+"first_seen": "2026-12-28",
+"loc": "Czech Republic",
+"pay": null,
+"terms": [
+"ArgoCD",
+"GitOps",
+"MultiSport",
+"SentinelOne",
+"Wellness"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Infrastructure Engineer - Cloud Fabric",
+"url": "https://www.sentinelone.com/jobs/?gh_jid=8229665003"
+},
+"gh8229666003": {
+"dept": "28000 Platform",
+"first_seen": "2026-12-28",
+"loc": "Slovakia",
+"pay": null,
+"terms": [
+"ArgoCD",
+"GitOps",
+"MultiSport",
+"SentinelOne",
+"Wellness"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Infrastructure Engineer - Cloud Fabric",
+"url": "https://www.sentinelone.com/jobs/?gh_jid=8229666003"
+},
 "gh8229939003": {
 "dept": "35000 Growth Marketing",
 "first_seen": "2026-12-21",
@@ -2125,10 +2002,23 @@
 "Workout"
 ],
 "themes": [
+"quality",
 "ai"
 ],
 "title": " Staff Product Manager - Agentic SOC ",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=8231663003"
+},
+"gh8234072003": {
+"dept": "43500 Enterprise Sales - AMER",
+"first_seen": "2026-12-28",
+"loc": "Indiana; Kentucky; Michigan; Ohio, United States",
+"pay": 313500.0,
+"terms": [
+"SentinelOne"
+],
+"themes": [],
+"title": "Sr. Enterprise Account Executive - SLED",
+"url": "https://www.sentinelone.com/jobs/?gh_jid=8234072003"
 },
 "gh8234749003": {
 "dept": "11100 Customer Success",
@@ -2141,6 +2031,18 @@
 "themes": [],
 "title": "Director, Incident Management",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=8234749003"
+},
+"gh8236578003": {
+"dept": "53000 Legal",
+"first_seen": "2026-12-28",
+"loc": "United States - Remote",
+"pay": null,
+"terms": [
+"SentinelOne"
+],
+"themes": [],
+"title": "Legal Intern",
+"url": "https://www.sentinelone.com/jobs/?gh_jid=8236578003"
 },
 "gh8236750003": {
 "dept": "41000 Threat Services Sales",
@@ -2203,5 +2105,17 @@
 "themes": [],
 "title": "Senior Crisis Response Manager",
 "url": "https://www.sentinelone.com/jobs/?gh_jid=8237873003"
+},
+"gh8238606003": {
+"dept": "46300 Solution Engineering - AMER",
+"first_seen": "2026-12-28",
+"loc": "United States - Remote",
+"pay": 218500.0,
+"terms": [
+"SentinelOne"
+],
+"themes": [],
+"title": "Sr. Solutions Engineer, Enterprise (Southeast)",
+"url": "https://www.sentinelone.com/jobs/?gh_jid=8238606003"
 }
 }

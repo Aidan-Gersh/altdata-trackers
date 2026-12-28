@@ -1,14 +1,4 @@
 {
-"gh6504884": {
-"dept": "Finance ",
-"first_seen": "2026-12-17",
-"loc": "Chicago, IL",
-"pay": 60000.0,
-"terms": [],
-"themes": [],
-"title": "Capital Markets Analyst (Hybrid)",
-"url": "https://job-boards.greenhouse.io/enova/jobs/6504884"
-},
 "gh7032290": {
 "dept": "Sales",
 "first_seen": "2026-12-17",
@@ -31,16 +21,6 @@
 "themes": [],
 "title": "Senior Salesforce Engineer (Hybrid)",
 "url": "https://job-boards.greenhouse.io/enova/jobs/7202969"
-},
-"gh7234627": {
-"dept": "Operations",
-"first_seen": "2026-12-17",
-"loc": "Denver, CO",
-"pay": 54500.0,
-"terms": [],
-"themes": [],
-"title": "Bankruptcy Specialist (Hybrid)",
-"url": "https://job-boards.greenhouse.io/enova/jobs/7234627"
 },
 "gh7519855": {
 "dept": "Sales",
@@ -143,18 +123,6 @@
 "title": " Creative Strategy Lead - Copy (Hybrid)",
 "url": "https://job-boards.greenhouse.io/enova/jobs/8268286"
 },
-"gh8289567": {
-"dept": "Operations",
-"first_seen": "2026-12-17",
-"loc": "Denver, CO",
-"pay": null,
-"terms": [],
-"themes": [
-"collections"
-],
-"title": "Small Business Collections Representative (Hybrid)",
-"url": "https://job-boards.greenhouse.io/enova/jobs/8289567"
-},
 "gh8318404": {
 "dept": "Analytics",
 "first_seen": "2026-12-17",
@@ -164,18 +132,6 @@
 "themes": [],
 "title": "Data Scientist - Portfolio Consumer (Hybrid)",
 "url": "https://job-boards.greenhouse.io/enova/jobs/8318404"
-},
-"gh8335333": {
-"dept": "Marketing ",
-"first_seen": "2026-12-17",
-"loc": "Chicago, IL",
-"pay": 105000.0,
-"terms": [
-"OnDeck"
-],
-"themes": [],
-"title": "Paid Social Specialist (Hybrid)",
-"url": "https://job-boards.greenhouse.io/enova/jobs/8335333"
 },
 "gh8356020": {
 "dept": "Product Management ",
@@ -316,16 +272,6 @@
 "title": "NetCredit Outbound Collections Representative (Remote)",
 "url": "https://job-boards.greenhouse.io/enova/jobs/8485543"
 },
-"gh8487607": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "Denver, CO",
-"pay": 73660.0,
-"terms": [],
-"themes": [],
-"title": "Associate Renewals Account Manager (Hybrid)",
-"url": "https://job-boards.greenhouse.io/enova/jobs/8487607"
-},
 "gh8494892": {
 "dept": "Credit Operations",
 "first_seen": "2026-12-17",
@@ -369,5 +315,17 @@
 "themes": [],
 "title": "Small Business Customer Service Representative (Remote)",
 "url": "https://job-boards.greenhouse.io/enova/jobs/8499513"
+},
+"gh8507152": {
+"dept": "Marketing ",
+"first_seen": "2026-12-28",
+"loc": "Chicago, IL",
+"pay": 105000.0,
+"terms": [
+"OnDeck"
+],
+"themes": [],
+"title": "Social Media Manager (Hybrid)",
+"url": "https://job-boards.greenhouse.io/enova/jobs/8507152"
 }
 }

@@ -63,16 +63,6 @@
 "title": "Home Equity Underwriter",
 "url": "https://sofi.com/careers/job/7982603003?gh_jid=7982603003"
 },
-"gh7982625003": {
-"dept": "Loans Ops - Production/Other",
-"first_seen": "2026-12-17",
-"loc": "Charlotte, NC or Frisco, TX ",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Home Equity Loan Closer",
-"url": "https://sofi.com/careers/job/7982625003?gh_jid=7982625003"
-},
 "gh7986999003": {
 "dept": "Information Security",
 "first_seen": "2026-12-17",
@@ -224,20 +214,17 @@
 "title": "Member Remediation  Lead",
 "url": "https://sofi.com/careers/job/8047505003?gh_jid=8047505003"
 },
-"gh8050188003": {
-"dept": "Accounting",
-"first_seen": "2026-12-17",
-"loc": "Cottonwood Heights, UT",
+"gh8051251003": {
+"dept": "Financial Services Engineering",
+"first_seen": "2026-12-28",
+"loc": "Seattle, Washington",
 "pay": null,
 "terms": [
-"UiPath"
+"SoFi"
 ],
-"themes": [
-"restructuring",
-"ai"
-],
-"title": "Senior State and Local Tax Analyst",
-"url": "https://sofi.com/careers/job/8050188003?gh_jid=8050188003"
+"themes": [],
+"title": "Senior Staff Engineer, Protect",
+"url": "https://sofi.com/careers/job/8051251003?gh_jid=8051251003"
 },
 "gh8089590003": {
 "dept": "Infrastructure",
@@ -415,18 +402,6 @@
 ],
 "title": "Senior Staff IAM Engineer",
 "url": "https://sofi.com/careers/job/8207519003?gh_jid=8207519003"
-},
-"gh8207523003": {
-"dept": "Loans Ops - Underwriting",
-"first_seen": "2026-12-17",
-"loc": "Frisco, TX ",
-"pay": null,
-"terms": [
-"SoFi"
-],
-"themes": [],
-"title": "Mortgage Underwriter",
-"url": "https://sofi.com/careers/job/8207523003?gh_jid=8207523003"
 },
 "gh8207533003": {
 "dept": "Business Controls",
@@ -639,18 +614,6 @@
 "title": "Senior Director, Consumer Litigator",
 "url": "https://sofi.com/careers/job/8219646003?gh_jid=8219646003"
 },
-"gh8220063003": {
-"dept": "Internal Audit",
-"first_seen": "2026-12-17",
-"loc": "CA - San Francisco; NY - New York City",
-"pay": null,
-"terms": [
-"SoFi"
-],
-"themes": [],
-"title": "Staff Internal Auditor",
-"url": "https://sofi.com/careers/job/8220063003?gh_jid=8220063003"
-},
 "gh8221696003": {
 "dept": "Compliance",
 "first_seen": "2026-12-17",
@@ -728,6 +691,30 @@
 "themes": [],
 "title": "Senior Technical Recruiter",
 "url": "https://sofi.com/careers/job/8230133003?gh_jid=8230133003"
+},
+"gh8230137003": {
+"dept": "Fraud Omni Back Office",
+"first_seen": "2026-12-28",
+"loc": "UT - Cottonwood Heights",
+"pay": null,
+"terms": [
+"SoFi"
+],
+"themes": [],
+"title": "Fraud Prevention & Detection Specialist",
+"url": "https://sofi.com/careers/job/8230137003?gh_jid=8230137003"
+},
+"gh8232865003": {
+"dept": "Human Resources",
+"first_seen": "2026-12-28",
+"loc": "New York City - NY; Cottonwood Heights - UT; San Francisco - CA",
+"pay": null,
+"terms": [],
+"themes": [
+"integration"
+],
+"title": "People Operations Transformation & M&A Lead",
+"url": "https://sofi.com/careers/job/8232865003?gh_jid=8232865003"
 },
 "gh8232873003": {
 "dept": "Investor Relations",
@@ -822,6 +809,18 @@
 "title": "Staff Software Engineer, Data Platforms - Cost Optimization",
 "url": "https://sofi.com/careers/job/8236399003?gh_jid=8236399003"
 },
+"gh8236589003": {
+"dept": "Financial Services Engineering",
+"first_seen": "2026-12-28",
+"loc": "WA - Seattle; CA - San Francisco; NY - New York City   ",
+"pay": null,
+"terms": [
+"SoFi"
+],
+"themes": [],
+"title": "Principal Product Manager ",
+"url": "https://sofi.com/careers/job/8236589003?gh_jid=8236589003"
+},
 "gh8237371003": {
 "dept": "Loans Ops - Production/Other",
 "first_seen": "2026-12-21",
@@ -836,18 +835,6 @@
 "title": "Collateral Reviewer",
 "url": "https://sofi.com/careers/job/8237371003?gh_jid=8237371003"
 },
-"gh8237375003": {
-"dept": "Compliance",
-"first_seen": "2026-12-17",
-"loc": "TX - Frisco",
-"pay": null,
-"terms": [
-"SoFi"
-],
-"themes": [],
-"title": "Compliance Advisor, Independent Compliance Testing",
-"url": "https://sofi.com/careers/job/8237375003?gh_jid=8237375003"
-},
 "gh8237964003": {
 "dept": "Affiliates",
 "first_seen": "2026-12-21",
@@ -859,5 +846,61 @@
 "themes": [],
 "title": "Marketing Affiliates Specialist",
 "url": "https://sofi.com/careers/job/8237964003?gh_jid=8237964003"
+},
+"gh8240705003": {
+"dept": "Information Technology",
+"first_seen": "2026-12-28",
+"loc": "WA - Seattle; UT - Cottonwood Heights; CA - San Francisco; TX - Frisco   ",
+"pay": null,
+"terms": [
+"Manager",
+"SoFi"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Staff Technical Program Manager, AI Enablement",
+"url": "https://sofi.com/careers/job/8240705003?gh_jid=8240705003"
+},
+"gh8240709003": {
+"dept": "Data and AI Enablement",
+"first_seen": "2026-12-28",
+"loc": "WA - Seattle; CA - San Francisco   ",
+"pay": null,
+"terms": [
+"CockroachDB",
+"FinTech",
+"Manager"
+],
+"themes": [
+"ai"
+],
+"title": "Staff Technical Program Manager, Data Governance",
+"url": "https://sofi.com/careers/job/8240709003?gh_jid=8240709003"
+},
+"gh8240800003": {
+"dept": "Affiliates",
+"first_seen": "2026-12-28",
+"loc": "New York, NY",
+"pay": null,
+"terms": [
+"SoFi"
+],
+"themes": [],
+"title": "Affiliates Manager",
+"url": "https://sofi.com/careers/job/8240800003?gh_jid=8240800003"
+},
+"gh8241700003": {
+"dept": "Accounting",
+"first_seen": "2026-12-28",
+"loc": "United States",
+"pay": null,
+"terms": [
+"AuditBoard",
+"SoFi"
+],
+"themes": [],
+"title": "Senior Manager, SOX BP Testing PMO",
+"url": "https://sofi.com/careers/job/8241700003?gh_jid=8241700003"
 }
 }

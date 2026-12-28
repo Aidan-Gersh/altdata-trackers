@@ -1,64 +1,4 @@
 {
-"gh5761148003": {
-"dept": "DV-Development",
-"first_seen": "2026-12-17",
-"loc": "Latin America",
-"pay": null,
-"terms": [
-"NewRelic",
-"RabbitMQ"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Software Engineer (LATAM)",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/5761148003"
-},
-"gh6110211003": {
-"dept": "DV-Development",
-"first_seen": "2026-12-17",
-"loc": "Chile, Remote",
-"pay": null,
-"terms": [
-"NewRelic",
-"RabbitMQ"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Software Engineer (Chile)",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/6110211003"
-},
-"gh6110212003": {
-"dept": "DV-Development",
-"first_seen": "2026-12-17",
-"loc": "Brazil, Remote",
-"pay": null,
-"terms": [
-"NewRelic",
-"RabbitMQ"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Software Engineer (Brazil)",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/6110212003"
-},
-"gh6110245003": {
-"dept": "DV-Development",
-"first_seen": "2026-12-17",
-"loc": "Colombia, Remote",
-"pay": null,
-"terms": [
-"NewRelic",
-"RabbitMQ"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Software Engineer (Colombia)",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/6110245003"
-},
 "gh6229823003": {
 "dept": "  PO-People Ops",
 "first_seen": "2026-12-17",
@@ -78,34 +18,6 @@
 "themes": [],
 "title": "Software Engineer Intern ",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/6233081003"
-},
-"gh6570434003": {
-"dept": "DV-Development",
-"first_seen": "2026-12-17",
-"loc": "Mexico, Remote",
-"pay": null,
-"terms": [
-"NewRelic",
-"RabbitMQ"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Software Engineer (Mexico)",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/6570434003"
-},
-"gh6605413003": {
-"dept": "DV-Development",
-"first_seen": "2026-12-17",
-"loc": "Latin America",
-"pay": null,
-"terms": [
-"NewRelic",
-"RabbitMQ"
-],
-"themes": [],
-"title": "Senior Software Engineer Full stack (LATAM) ",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/6605413003"
 },
 "gh6608597003": {
 "dept": "  CS-Customer Support ",
@@ -178,6 +90,16 @@
 "themes": [],
 "title": "Product Data Intern ",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/6685976003"
+},
+"gh7116700003": {
+"dept": "DS-Risk & Fraud",
+"first_seen": "2026-12-28",
+"loc": "Colombia",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Fraud Operations Intern (Practicante de Prevenci\u00f3n de Fraude)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/7116700003"
 },
 "gh7504352003": {
 "dept": "DV-Development",
@@ -291,21 +213,6 @@
 "themes": [],
 "title": "Junior Software Engineer with Accounting Experience (Brazil)",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/7541130003"
-},
-"gh7541148003": {
-"dept": "DV-Development",
-"first_seen": "2026-12-17",
-"loc": "Argentina, Remote",
-"pay": null,
-"terms": [
-"NewRelic",
-"RabbitMQ"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Software Engineer (Argentina)",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/7541148003"
 },
 "gh7542373003": {
 "dept": "DV-Development",
@@ -700,22 +607,6 @@
 "title": "Customer Service Agent ",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/7790299003"
 },
-"gh7796066003": {
-"dept": "Revenue",
-"first_seen": "2026-12-17",
-"loc": "United States, Remote",
-"pay": 250000.0,
-"terms": [
-"FinTech",
-"First 12",
-"InMarket",
-"LifeTime",
-"NielsenIQ"
-],
-"themes": [],
-"title": "Vice President of Retail Media",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/7796066003"
-},
 "gh7797680003": {
 "dept": "Revenue",
 "first_seen": "2026-12-17",
@@ -941,21 +832,25 @@
 "title": "Graphic Design Intern",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/8003784003"
 },
-"gh8003978003": {
-"dept": "Revenue",
-"first_seen": "2026-12-17",
-"loc": "United States, Remote",
-"pay": 200000.0,
-"terms": [
-"FinTech",
-"First 12",
-"InMarket",
-"LifeTime",
-"NielsenIQ"
-],
+"gh8009616003": {
+"dept": "DS-Risk & Fraud",
+"first_seen": "2026-12-28",
+"loc": "Peru",
+"pay": null,
+"terms": [],
 "themes": [],
-"title": "Director of Retail Media",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8003978003"
+"title": "Fraud Operations Intern (Practicante de Prevenci\u00f3n de Fraude)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8009616003"
+},
+"gh8009621003": {
+"dept": "DS-Risk & Fraud",
+"first_seen": "2026-12-28",
+"loc": "Mexico",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Fraud Operations Intern (Practicante de Prevenci\u00f3n de Fraude)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8009621003"
 },
 "gh8010488003": {
 "dept": "LG-Legal",
@@ -1359,56 +1254,6 @@
 "title": "Graphic Design Intern",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/8040652003"
 },
-"gh8044470003": {
-"dept": "  PR-Product ",
-"first_seen": "2026-12-17",
-"loc": "Colombia, Remote",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Product Manager Intern, ShopX(Rewards)",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8044470003"
-},
-"gh8044473003": {
-"dept": "  PR-Product ",
-"first_seen": "2026-12-17",
-"loc": "Peru",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Product Manager Intern, ShopX(Rewards)",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8044473003"
-},
-"gh8044474003": {
-"dept": "  PR-Product ",
-"first_seen": "2026-12-17",
-"loc": "Brazil, Remote",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Product Manager Intern, ShopX(Rewards)",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8044474003"
-},
-"gh8044475003": {
-"dept": "  PR-Product ",
-"first_seen": "2026-12-17",
-"loc": "Mexico, Remote",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Product Manager Intern, ShopX(Rewards)",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8044475003"
-},
-"gh8044476003": {
-"dept": "  PR-Product ",
-"first_seen": "2026-12-17",
-"loc": "Argentina, Remote",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Product Manager Intern, ShopX(Rewards)",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8044476003"
-},
 "gh8053519003": {
 "dept": "DS-Data Science",
 "first_seen": "2026-12-17",
@@ -1437,16 +1282,6 @@
 ],
 "title": "Data Engineer II, Credit Reporting",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/8054164003"
-},
-"gh8054514003": {
-"dept": "  CS-Customer Support ",
-"first_seen": "2026-12-17",
-"loc": "Bogota, Colombia",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": " Manager, Tier 2 Support ",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8054514003"
 },
 "gh8055224003": {
 "dept": "DS-Data Science",
@@ -1651,66 +1486,6 @@
 "title": "Data Engineer II, Credit Reporting",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/8061535003"
 },
-"gh8164447003": {
-"dept": "  CS-Customer Support ",
-"first_seen": "2026-12-17",
-"loc": "Argentina",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Manager, Tier 2 Support ",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8164447003"
-},
-"gh8164458003": {
-"dept": "  CS-Customer Support ",
-"first_seen": "2026-12-17",
-"loc": "Mexico",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": " Manager, Tier 2 Support ",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8164458003"
-},
-"gh8164464003": {
-"dept": "  CS-Customer Support ",
-"first_seen": "2026-12-17",
-"loc": "Brazil",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Manager, Tier 2 Support ",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8164464003"
-},
-"gh8164477003": {
-"dept": "  CS-Customer Support ",
-"first_seen": "2026-12-17",
-"loc": "Peru",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": " Manager, Tier 2 Support ",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8164477003"
-},
-"gh8164478003": {
-"dept": "  CS-Customer Support ",
-"first_seen": "2026-12-17",
-"loc": "Chile",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "  Manager, Tier 2 Support ",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8164478003"
-},
-"gh8164488003": {
-"dept": "  CS-Customer Support ",
-"first_seen": "2026-12-17",
-"loc": "Latin America",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Manager, Tier 2 Support ",
-"url": "https://job-boards.greenhouse.io/sezzle/jobs/8164488003"
-},
 "gh8195951003": {
 "dept": "MK-Marketing",
 "first_seen": "2026-12-17",
@@ -1749,6 +1524,46 @@
 "themes": [],
 "title": "Graphic Design Intern",
 "url": "https://job-boards.greenhouse.io/sezzle/jobs/8195954003"
+},
+"gh8195970003": {
+"dept": "DS-Risk & Fraud",
+"first_seen": "2026-12-28",
+"loc": "Argentina",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Fraud Operations Intern (Practicante de Prevenci\u00f3n de Fraude)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8195970003"
+},
+"gh8195974003": {
+"dept": "DS-Risk & Fraud",
+"first_seen": "2026-12-28",
+"loc": "Brazil",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Fraud Operations Intern (Est\u00e1gio em Preven\u00e7\u00e3o a Fraudes)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8195974003"
+},
+"gh8195987003": {
+"dept": "DS-Risk & Fraud",
+"first_seen": "2026-12-28",
+"loc": "Chile",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Fraud Operations Intern (Practicante de Prevenci\u00f3n de Fraude)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8195987003"
+},
+"gh8196559003": {
+"dept": "DS-Risk & Fraud",
+"first_seen": "2026-12-28",
+"loc": "Colombia",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Fraud Operations Intern (Practicante de Prevenci\u00f3n de Fraude)",
+"url": "https://job-boards.greenhouse.io/sezzle/jobs/8196559003"
 },
 "gh8236547003": {
 "dept": "  CS-Customer Support ",

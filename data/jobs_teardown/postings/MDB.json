@@ -738,21 +738,6 @@
 "title": "Staff Product Manager - Internal AI",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=7781724"
 },
-"gh7782383": {
-"dept": "Recruiting ",
-"first_seen": "2026-12-17",
-"loc": "Austin; Chicago; New York City; Palo Alto; San Francisco",
-"pay": 194400.0,
-"terms": [
-"CoreOps",
-"MongoDB",
-"RecOps",
-"RecTech"
-],
-"themes": [],
-"title": "Senior Manager, Recruiting Operations",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=7782383"
-},
 "gh7806547": {
 "dept": "Solutions Architecture, Growth EMEA",
 "first_seen": "2026-12-17",
@@ -1188,21 +1173,6 @@
 "title": "Senior Enterprise Account Executive, Growth",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8081026"
 },
-"gh8082623": {
-"dept": "FIN Tech",
-"first_seen": "2026-12-17",
-"loc": "Palo Alto",
-"pay": 208050.0,
-"terms": [
-"Management",
-"MongoDB"
-],
-"themes": [
-"launch"
-],
-"title": "Senior Product Manager, Order to Cash",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8082623"
-},
 "gh8083437": {
 "dept": "Controllership",
 "first_seen": "2026-12-17",
@@ -1244,21 +1214,6 @@
 "themes": [],
 "title": "Software Engineer 3, Atlas Clusters Platform",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8089859"
-},
-"gh8089932": {
-"dept": "Employee Experience APAC & India",
-"first_seen": "2026-12-17",
-"loc": "Tokyo",
-"pay": null,
-"terms": [
-"CoEs",
-"MongoDB"
-],
-"themes": [
-"separation"
-],
-"title": "HR Generalist (Employee Experience Manager)",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8089932"
 },
 "gh8094118": {
 "dept": "Real Estate",
@@ -1449,36 +1404,6 @@
 "title": "Senior Product Manager",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8128356"
 },
-"gh8140617": {
-"dept": "Identity and Access Management",
-"first_seen": "2026-12-17",
-"loc": "New York City",
-"pay": 187000.0,
-"terms": [
-"About",
-"FedRAMP",
-"MongoDB",
-"ReBAC"
-],
-"themes": [],
-"title": "Senior Software Engineer, Identity & Access Management (FedRAMP)",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8140617"
-},
-"gh8140620": {
-"dept": "Identity and Access Management",
-"first_seen": "2026-12-17",
-"loc": "Austin; Boston; Chicago; New York City; Palo Alto; Philadelphia; San Francisco",
-"pay": 208050.0,
-"terms": [
-"About",
-"FedRAMP",
-"MongoDB",
-"ReBAC"
-],
-"themes": [],
-"title": "Senior Software Engineer, Identity & Access Management (FedRamp)",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8140620"
-},
 "gh8143761": {
 "dept": "Commercial Growth",
 "first_seen": "2026-12-17",
@@ -1589,31 +1514,6 @@
 "title": "Forward Deployed Engineer, Industry Solutions",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8153125"
 },
-"gh8153131": {
-"dept": "Industry Solutions",
-"first_seen": "2026-12-17",
-"loc": "Gurugram",
-"pay": null,
-"terms": [
-"LifeAtMongoDB",
-"MongoDB"
-],
-"themes": [],
-"title": "Forward Deployed Architect, Industry Solutions",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8153131"
-},
-"gh8153134": {
-"dept": "Industry Solutions",
-"first_seen": "2026-12-17",
-"loc": "Gurugram",
-"pay": null,
-"terms": [
-"MongoDB"
-],
-"themes": [],
-"title": "Manager, Industry Solutions",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8153134"
-},
 "gh8153137": {
 "dept": "Industry Solutions",
 "first_seen": "2026-12-17",
@@ -1651,42 +1551,6 @@
 "title": "Enterprise Account Executive",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8153715"
 },
-"gh8163000": {
-"dept": "Online Transaction Processing ",
-"first_seen": "2026-12-17",
-"loc": "United States",
-"pay": 226550.0,
-"terms": [
-"MongoDB"
-],
-"themes": [],
-"title": "Senior Engineering Manager, Storage Execution",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8163000"
-},
-"gh8163002": {
-"dept": "Online Transaction Processing ",
-"first_seen": "2026-12-17",
-"loc": "Ontario",
-"pay": 228000.0,
-"terms": [
-"MongoDB"
-],
-"themes": [],
-"title": "Senior Engineering Manager, Storage Execution",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8163002"
-},
-"gh8168865": {
-"dept": "Magenta",
-"first_seen": "2026-12-17",
-"loc": "Gurugram",
-"pay": null,
-"terms": [
-"MongoDB"
-],
-"themes": [],
-"title": "Senior Engineering Manager, Atlas Agent Engine",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8168865"
-},
 "gh8170615": {
 "dept": "Solutions Architecture, Growth EMEA",
 "first_seen": "2026-12-17",
@@ -1713,30 +1577,6 @@
 "themes": [],
 "title": "Critical Situation Manager",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8170620"
-},
-"gh8170634": {
-"dept": "International Marketing - APAC",
-"first_seen": "2026-12-17",
-"loc": "Gurugram",
-"pay": null,
-"terms": [
-"MongoDB"
-],
-"themes": [],
-"title": "Marketing Manager",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8170634"
-},
-"gh8172986": {
-"dept": "Engagement Manager AMER",
-"first_seen": "2026-12-17",
-"loc": "Atlanta; New York City",
-"pay": 176900.0,
-"terms": [
-"MongoDB"
-],
-"themes": [],
-"title": "Senior Engagement Manager",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8172986"
 },
 "gh8173399": {
 "dept": "Global Enterprise Technology (GET)",
@@ -1790,18 +1630,6 @@
 "title": "Senior Recruiter",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8173745"
 },
-"gh8174052": {
-"dept": "Controllership",
-"first_seen": "2026-12-17",
-"loc": "Gurugram",
-"pay": null,
-"terms": [
-"MongoDB"
-],
-"themes": [],
-"title": "Manager Compliance",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8174052"
-},
 "gh8175160": {
 "dept": "Sales Growth NAMER",
 "first_seen": "2026-12-17",
@@ -1854,21 +1682,6 @@
 "title": "Staff Product Manager",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8177034"
 },
-"gh8177496": {
-"dept": "Core Product Management",
-"first_seen": "2026-12-17",
-"loc": "Dublin, Ireland",
-"pay": null,
-"terms": [
-"Leadership",
-"MongoDB"
-],
-"themes": [
-"launch"
-],
-"title": "Staff Product Manager, Atlas Clusters",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8177496"
-},
 "gh8180129": {
 "dept": "Sales LatAm",
 "first_seen": "2026-12-17",
@@ -1893,18 +1706,6 @@
 "themes": [],
 "title": "Senior Consulting Engineer",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8181144"
-},
-"gh8184637": {
-"dept": "Cloud Operations",
-"first_seen": "2026-12-17",
-"loc": "Bengaluru",
-"pay": null,
-"terms": [
-"MongoDB"
-],
-"themes": [],
-"title": "Cloud Operations Engineer",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8184637"
 },
 "gh8187896": {
 "dept": "Sales Development",
@@ -1941,18 +1742,6 @@
 "themes": [],
 "title": "Senior Leadership Development Manager",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8200824"
-},
-"gh8201518": {
-"dept": "Controllership",
-"first_seen": "2026-12-17",
-"loc": "Gurugram",
-"pay": null,
-"terms": [
-"MongoDB"
-],
-"themes": [],
-"title": "Specialist, Sales Performance",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8201518"
 },
 "gh8201521": {
 "dept": "Revenue, OTC & QTC",
@@ -2049,18 +1838,6 @@
 "title": "Solutions Architect - French or Spanish Speaking",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8207806"
 },
-"gh8208074": {
-"dept": "Core Platforms",
-"first_seen": "2026-12-17",
-"loc": "Gurugram",
-"pay": null,
-"terms": [
-"MongoDB"
-],
-"themes": [],
-"title": "Software Engineer 3",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8208074"
-},
 "gh8213746": {
 "dept": "PS Project Management",
 "first_seen": "2026-12-17",
@@ -2142,18 +1919,6 @@
 "title": "Staff Engineer - Netsuite Business Systems",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8221355"
 },
-"gh8229636": {
-"dept": "Legal & Risk Mgmt",
-"first_seen": "2026-12-17",
-"loc": "Austin; New York City; United States",
-"pay": 194650.0,
-"terms": [
-"MongoDB"
-],
-"themes": [],
-"title": "Legal Counsel, Procurement ",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8229636"
-},
 "gh8229703": {
 "dept": "Sales APAC (ANZ)",
 "first_seen": "2026-12-17",
@@ -2217,6 +1982,16 @@
 "themes": [],
 "title": "Lead, Technical Services Engineer - Partners",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8234586"
+},
+"gh8237571": {
+"dept": "Analytics-Product",
+"first_seen": "2026-12-28",
+"loc": "Gurugram",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Data Analyst",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8237571"
 },
 "gh8238617": {
 "dept": "Technical Support APAC",
@@ -2322,18 +2097,6 @@
 ],
 "title": "VP, Corporate Controller",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8256571"
-},
-"gh8257245": {
-"dept": "Legal & Risk Mgmt",
-"first_seen": "2026-12-17",
-"loc": "Toronto",
-"pay": 129000.0,
-"terms": [
-"MongoDB"
-],
-"themes": [],
-"title": "Legal Counsel, Procurement",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8257245"
 },
 "gh8258710": {
 "dept": "Technical Support EMEA",
@@ -2576,22 +2339,6 @@
 "title": "Regional Director, Enterprise, Growth",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8279464"
 },
-"gh8281527": {
-"dept": "Technical Services Operations",
-"first_seen": "2026-12-17",
-"loc": "Mexico City",
-"pay": null,
-"terms": [
-"MongoDB",
-"PagerDuty",
-"Within 30",
-"Within 60",
-"Within 90"
-],
-"themes": [],
-"title": "Operations Specialist, Technical Services",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8281527"
-},
 "gh8286403": {
 "dept": "Online Transaction Processing ",
 "first_seen": "2026-12-17",
@@ -2603,19 +2350,6 @@
 "themes": [],
 "title": "Software Engineer 3, Query Optimization",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8286403"
-},
-"gh8300245": {
-"dept": "Online Transaction Processing ",
-"first_seen": "2026-12-17",
-"loc": "Cork, Ireland; Dublin, Ireland",
-"pay": null,
-"terms": [
-"Engineer 3",
-"MongoDB"
-],
-"themes": [],
-"title": "Senior Software Engineer, Query",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8300245"
 },
 "gh8300391": {
 "dept": "Controllership",
@@ -2725,6 +2459,34 @@
 "title": "Senior Partner Enablement Manager",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8306274"
 },
+"gh8306655": {
+"dept": "Atlas Search",
+"first_seen": "2026-12-28",
+"loc": "Dublin, Ireland",
+"pay": null,
+"terms": [
+"MongoDB"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Software Engineer",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8306655"
+},
+"gh8306658": {
+"dept": "Atlas Search",
+"first_seen": "2026-12-28",
+"loc": "Dublin, Ireland",
+"pay": null,
+"terms": [
+"MongoDB"
+],
+"themes": [
+"ai"
+],
+"title": "Software Engineer 3, Search Developer and Agentic Experience",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8306658"
+},
 "gh8311246": {
 "dept": "Solutions Architecture",
 "first_seen": "2026-12-17",
@@ -2819,40 +2581,17 @@
 "title": "Senior Software Engineer",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8323897"
 },
-"gh8325493": {
-"dept": "AI Builder Experience",
-"first_seen": "2026-12-17",
-"loc": "Dublin, Ireland",
+"gh8326871": {
+"dept": "Online Transaction Processing ",
+"first_seen": "2026-12-28",
+"loc": "Cork, Ireland; Dublin, Ireland",
 "pay": null,
 "terms": [
-"DevEx",
-"MongoDB",
-"Within 30",
-"Within 60",
-"Within 90"
+"MongoDB"
 ],
-"themes": [
-"ai"
-],
-"title": "Manager, Product - AI Builder Experience",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8325493"
-},
-"gh8327081": {
-"dept": "FIN Tech",
-"first_seen": "2026-12-17",
-"loc": "Palo Alto",
-"pay": 175850.0,
-"terms": [
-"AppZen",
-"MongoDB",
-"Within 12",
-"Within 6"
-],
-"themes": [
-"launch"
-],
-"title": "Product Manager, S2P",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8327081"
+"themes": [],
+"title": "Senior Software Engineer",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8326871"
 },
 "gh8327106": {
 "dept": "FIN Tech",
@@ -3209,30 +2948,6 @@
 "title": "Software Engineer 3, Atlas Clusters Platform",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8351199"
 },
-"gh8352433": {
-"dept": "Database Interfaces and Architecture",
-"first_seen": "2026-12-17",
-"loc": "Austin; Boston; Chicago; Dallas; New York City; Palo Alto; San Francisco; Seattle; United States",
-"pay": 208050.0,
-"terms": [
-"MongoDB"
-],
-"themes": [],
-"title": "Senior Software Engineer, Database Integration & Observability",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8352433"
-},
-"gh8352883": {
-"dept": "Marketing Management",
-"first_seen": "2026-12-17",
-"loc": "Colorado; United States",
-"pay": 95100.0,
-"terms": [
-"MongoDB"
-],
-"themes": [],
-"title": "Executive Assistant",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8352883"
-},
 "gh8353315": {
 "dept": "Durability and Availability",
 "first_seen": "2026-12-17",
@@ -3438,22 +3153,6 @@
 "title": "Software Engineer 3, Atlas Agent Engine",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8366703"
 },
-"gh8367100": {
-"dept": "Ventures - Marketing",
-"first_seen": "2026-12-17",
-"loc": "United States",
-"pay": 127350.0,
-"terms": [
-"GenAI",
-"MongoDB",
-"Operations"
-],
-"themes": [
-"ai"
-],
-"title": "Startup Acquisition Marketing Lead",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8367100"
-},
 "gh8367103": {
 "dept": "Ventures - Marketing",
 "first_seen": "2026-12-17",
@@ -3518,19 +3217,6 @@
 "themes": [],
 "title": "Software Engineer 3, Atlas Clusters Workload Management",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8367902"
-},
-"gh8368141": {
-"dept": "Americas Marketing",
-"first_seen": "2026-12-17",
-"loc": "Mexico City",
-"pay": null,
-"terms": [
-"Execution",
-"MongoDB"
-],
-"themes": [],
-"title": "Field Marketing Lead",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8368141"
 },
 "gh8371679": {
 "dept": "Database Interfaces and Architecture",
@@ -3704,32 +3390,6 @@
 "themes": [],
 "title": "Talent Discovery Sourcer",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8381898"
-},
-"gh8381910": {
-"dept": "Early Talent Recruiting",
-"first_seen": "2026-12-17",
-"loc": "Cork, Ireland; Dublin, Ireland",
-"pay": null,
-"terms": [
-"MongoDB",
-"SeekOut"
-],
-"themes": [],
-"title": "Talent Discovery Sourcer",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8381910"
-},
-"gh8381920": {
-"dept": "Early Talent Recruiting",
-"first_seen": "2026-12-17",
-"loc": "United States",
-"pay": 73300.0,
-"terms": [
-"MongoDB",
-"SeekOut"
-],
-"themes": [],
-"title": "Talent Discovery Sourcer",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8381920"
 },
 "gh8381944": {
 "dept": "Observability & Adoption Engineering",
@@ -3913,18 +3573,6 @@
 "title": "Director, Identity & Access Management Engineering",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8394208"
 },
-"gh8395592": {
-"dept": "International Marketing - EMEA",
-"first_seen": "2026-12-17",
-"loc": "Dublin, Ireland",
-"pay": null,
-"terms": [
-"MongoDB"
-],
-"themes": [],
-"title": "Lead, EMEA Demand Generation",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8395592"
-},
 "gh8395596": {
 "dept": "International Marketing - APAC",
 "first_seen": "2026-12-17",
@@ -3937,20 +3585,6 @@
 "themes": [],
 "title": "Revenue Marketing Manager",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8395596"
-},
-"gh8395643": {
-"dept": "FIN Tech",
-"first_seen": "2026-12-17",
-"loc": "United States",
-"pay": 126000.0,
-"terms": [
-"Management",
-"MongoDB",
-"Skills 5"
-],
-"themes": [],
-"title": "Product Manager, Tax and Treasury Systems",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8395643"
 },
 "gh8396867": {
 "dept": "Global Enterprise Technology (GET)",
@@ -3967,18 +3601,6 @@
 "themes": [],
 "title": " Senior Network Engineer",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8396867"
-},
-"gh8397111": {
-"dept": "Data & Platform",
-"first_seen": "2026-12-17",
-"loc": "New York City; Palo Alto",
-"pay": 249900.0,
-"terms": [
-"MongoDB"
-],
-"themes": [],
-"title": "Staff Data Product Manager, Finance",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8397111"
 },
 "gh8397699": {
 "dept": "Billing",
@@ -4561,8 +4183,21 @@
 "MongoDB"
 ],
 "themes": [],
-"title": "Software Engineer 3",
+"title": "Software Engineer 3- Atlas Clusters",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8415284"
+},
+"gh8415811": {
+"dept": "Ventures - Marketing",
+"first_seen": "2026-12-28",
+"loc": "Israel; Tel Aviv",
+"pay": null,
+"terms": [
+"MongoDB",
+"Operations"
+],
+"themes": [],
+"title": "Marketing Lead, Startup & Venture Marketing - Israel",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8415811"
 },
 "gh8416855": {
 "dept": "Online Transaction Processing ",
@@ -4643,20 +4278,6 @@
 "themes": [],
 "title": "Manager, Solutions Architecture",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8418985"
-},
-"gh8419310": {
-"dept": "Solutions Architecture, Growth EMEA",
-"first_seen": "2026-12-17",
-"loc": "London",
-"pay": null,
-"terms": [
-"MongoDB"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Solutions Architect",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8419310"
 },
 "gh8419313": {
 "dept": "Solutions Architecture, Growth EMEA",
@@ -4739,6 +4360,18 @@
 "title": "Senior Software Engineer",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8429878"
 },
+"gh8431398": {
+"dept": "Site Reliability Engineering",
+"first_seen": "2026-12-28",
+"loc": "United States",
+"pay": 306850.0,
+"terms": [
+"MongoDB"
+],
+"themes": [],
+"title": "Director, Platform Infrastructure (Foundations)",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8431398"
+},
 "gh8431899": {
 "dept": "Technical Support Premium Services",
 "first_seen": "2026-12-21",
@@ -4774,6 +4407,18 @@
 "themes": [],
 "title": "Senior Manager, India local Accounting and Compliance",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8431995"
+},
+"gh8432479": {
+"dept": "Technical Support Premium Services",
+"first_seen": "2026-12-28",
+"loc": "Melbourne; Sydney",
+"pay": null,
+"terms": [
+"MongoDB"
+],
+"themes": [],
+"title": "Technical Account Manager",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8432479"
 },
 "gh8432647": {
 "dept": "Scaled Solutions Architecture",
@@ -5035,6 +4680,34 @@
 "title": "Technical Services Engineer",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8445058"
 },
+"gh8446166": {
+"dept": "Sales Development",
+"first_seen": "2026-12-28",
+"loc": "Austin; New York City",
+"pay": 56160.0,
+"terms": [
+"Advisor",
+"MongoDB",
+"ZoomInfo"
+],
+"themes": [],
+"title": "2027 - Sales Intern, US",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8446166"
+},
+"gh8446170": {
+"dept": "Sales Development",
+"first_seen": "2026-12-28",
+"loc": "Toronto",
+"pay": null,
+"terms": [
+"Advisor",
+"MongoDB",
+"ZoomInfo"
+],
+"themes": [],
+"title": "2027 - Sales Intern, Toronto",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8446170"
+},
 "gh8446335": {
 "dept": "Solutions Architecture, Specialists",
 "first_seen": "2026-12-17",
@@ -5130,18 +4803,6 @@
 "themes": [],
 "title": "Manager, Treasury",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8447621"
-},
-"gh8455619": {
-"dept": "Magenta",
-"first_seen": "2026-12-17",
-"loc": "Bengaluru",
-"pay": null,
-"terms": [
-"MongoDB"
-],
-"themes": [],
-"title": "Staff Engineer",
-"url": "https://www.mongodb.com/careers/job/?gh_jid=8455619"
 },
 "gh8456124": {
 "dept": "Internal Audit",
@@ -5715,6 +5376,20 @@
 "title": "Executive Assistant",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8474102"
 },
+"gh8474124": {
+"dept": "Technical Support AMER",
+"first_seen": "2026-12-28",
+"loc": "Vancouver",
+"pay": 112000.0,
+"terms": [
+"MongoDB",
+"OpenID",
+"OpenSSL"
+],
+"themes": [],
+"title": "Associate Technical Services Engineer",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8474124"
+},
 "gh8474780": {
 "dept": "Solutions Architecture, Growth NA",
 "first_seen": "2026-12-17",
@@ -5766,6 +5441,20 @@
 ],
 "title": "Manager, Financial Reporting & Technical Accounting",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8477753"
+},
+"gh8484154": {
+"dept": "Solutions Architecture, Growth EMEA",
+"first_seen": "2026-12-28",
+"loc": "Dubai",
+"pay": null,
+"terms": [
+"MongoDB"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Solutions Architect",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8484154"
 },
 "gh8484336": {
 "dept": "Solutions Architecture, APAC",
@@ -5874,6 +5563,19 @@
 "title": "Renewals Specialist (Italian Speaker)",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8487283"
 },
+"gh8487669": {
+"dept": "Observability & Adoption Engineering",
+"first_seen": "2026-12-28",
+"loc": "Dublin, Ireland",
+"pay": null,
+"terms": [
+"Engineer 3",
+"MongoDB"
+],
+"themes": [],
+"title": "Software Engineer 3, Atlas Growth",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8487669"
+},
 "gh8487846": {
 "dept": "Scaled Solutions Architecture",
 "first_seen": "2026-12-17",
@@ -5927,6 +5629,20 @@
 "title": "Senior Engagement Manager",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8491171"
 },
+"gh8492703": {
+"dept": "Sales Korea",
+"first_seen": "2026-12-28",
+"loc": "Seoul",
+"pay": null,
+"terms": [
+"MongoDB"
+],
+"themes": [
+"expansion"
+],
+"title": "Regional Vice President / Country Manager",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8492703"
+},
 "gh8495000": {
 "dept": "Core Product Management",
 "first_seen": "2026-12-21",
@@ -5963,6 +5679,18 @@
 "title": "Regional Director, Enterprise",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8500222"
 },
+"gh8500341": {
+"dept": "Workplace",
+"first_seen": "2026-12-28",
+"loc": "Gurugram",
+"pay": null,
+"terms": [
+"MongoDB"
+],
+"themes": [],
+"title": "Manager, Workplace",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8500341"
+},
 "gh8500534": {
 "dept": "Solutions Architecture, APAC",
 "first_seen": "2026-12-21",
@@ -5974,5 +5702,79 @@
 "themes": [],
 "title": "Senior Manager, Solutions Architecture",
 "url": "https://www.mongodb.com/careers/job/?gh_jid=8500534"
+},
+"gh8500971": {
+"dept": "Solutions Architecture AMP",
+"first_seen": "2026-12-28",
+"loc": "Singapore",
+"pay": null,
+"terms": [
+"MongoDB"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Solutions Architect (Modernization Specialist)",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8500971"
+},
+"gh8501248": {
+"dept": "Recruiting ",
+"first_seen": "2026-12-28",
+"loc": "London",
+"pay": null,
+"terms": [
+"MongoDB"
+],
+"themes": [],
+"title": "Executive Recruiter",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8501248"
+},
+"gh8507403": {
+"dept": "International Marketing - APAC",
+"first_seen": "2026-12-28",
+"loc": "Gurugram",
+"pay": null,
+"terms": [
+"MongoDB"
+],
+"themes": [],
+"title": "Field Marketing Manager",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8507403"
+},
+"gh8507425": {
+"dept": "Deal Strategy",
+"first_seen": "2026-12-28",
+"loc": "Dublin",
+"pay": null,
+"terms": [
+"MongoDB"
+],
+"themes": [],
+"title": "Senior Deal Strategy Manager",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8507425"
+},
+"gh8511228": {
+"dept": "Technical Support APAC",
+"first_seen": "2026-12-28",
+"loc": "Gurugram",
+"pay": null,
+"terms": [
+"MongoDB"
+],
+"themes": [],
+"title": "Associate Technical Services Engineer, Cloud",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8511228"
+},
+"gh8511249": {
+"dept": "Technical Support APAC",
+"first_seen": "2026-12-28",
+"loc": "Bengaluru",
+"pay": null,
+"terms": [
+"MongoDB"
+],
+"themes": [],
+"title": "Associate Technical Services Engineer, Cloud",
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8511249"
 }
 }

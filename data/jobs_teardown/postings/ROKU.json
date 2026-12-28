@@ -389,7 +389,7 @@
 "dept": "383 - Ad Product",
 "first_seen": "2026-12-17",
 "loc": "New York, New York",
-"pay": 192250.0,
+"pay": 292500.0,
 "terms": [],
 "themes": [],
 "title": "Senior Product Manager, Advertising \u2013 Exchange Optimization",
@@ -399,7 +399,7 @@
 "dept": "383 - Ad Product",
 "first_seen": "2026-12-17",
 "loc": "Boston, Massachusetts",
-"pay": 197900.0,
+"pay": 267500.0,
 "terms": [],
 "themes": [],
 "title": "Senior Product Manager, Advertising \u2013 Exchange Optimization",
@@ -644,7 +644,7 @@
 "dept": "383 - Ad Product",
 "first_seen": "2026-12-17",
 "loc": "San Jose, California",
-"pay": 237450.0,
+"pay": 292500.0,
 "terms": [],
 "themes": [],
 "title": "Senior Product Manager, Advertising \u2013 Exchange Optimization",
@@ -1046,6 +1046,30 @@
 "title": "Account Executive",
 "url": "https://www.weareroku.com/jobs/8464336?gh_jid=8464336"
 },
+"gh8473886": {
+"dept": "378 - Ad Client Services",
+"first_seen": "2026-12-28",
+"loc": "New York, New York",
+"pay": 127000.0,
+"terms": [
+"DoubleVerify"
+],
+"themes": [],
+"title": "Account Manager",
+"url": "https://www.weareroku.com/jobs/8473886?gh_jid=8473886"
+},
+"gh8473987": {
+"dept": "378 - Ad Client Services",
+"first_seen": "2026-12-28",
+"loc": "Santa Monica, California",
+"pay": 127900.0,
+"terms": [
+"DoubleVerify"
+],
+"themes": [],
+"title": "Account Manager",
+"url": "https://www.weareroku.com/jobs/8473987?gh_jid=8473987"
+},
 "gh8474050": {
 "dept": "377 - Ad Sales",
 "first_seen": "2026-12-17",
@@ -1141,5 +1165,17 @@
 ],
 "title": "Client Associate",
 "url": "https://www.weareroku.com/jobs/8488847?gh_jid=8488847"
+},
+"gh8506800": {
+"dept": "225 - Advertising Engineering",
+"first_seen": "2026-12-28",
+"loc": "Boston, Massachusetts; San Jose, California",
+"pay": 575000.0,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Director, Software Engineering, Advertiser Experiences and Business Applications",
+"url": "https://www.weareroku.com/jobs/8506800?gh_jid=8506800"
 }
 }

@@ -13,19 +13,6 @@
 "title": "Senior Staff Software Engineer - Remittances",
 "url": "https://jobs.ashbyhq.com/nubank/01dfff26-50a3-471f-890e-1be083ec113d"
 },
-"ab02295bf9-e9fa-4a65-97c8-0d7b6b36a100": {
-"dept": "Enterprise Functions",
-"first_seen": "2026-12-17",
-"loc": "Bogota",
-"pay": null,
-"terms": [
-"NuCare",
-"NuLanguage"
-],
-"themes": [],
-"title": "Controllership Analyst (Reporting) ",
-"url": "https://jobs.ashbyhq.com/nubank/02295bf9-e9fa-4a65-97c8-0d7b6b36a100"
-},
 "ab03eb3439-68a5-44fb-b42d-a12e44f6357c": {
 "dept": "Machine Learning",
 "first_seen": "2026-12-17",
@@ -67,6 +54,19 @@
 "title": "Social Media Specialist",
 "url": "https://jobs.ashbyhq.com/nubank/0c21f59c-8ec9-49d9-9dcd-7576d0fe1e04"
 },
+"ab0c24985c-819c-43b7-b78d-5b7538bbaddd": {
+"dept": "Enterprise Functions",
+"first_seen": "2026-12-28",
+"loc": "S\u00e3o Paulo",
+"pay": null,
+"terms": [
+"NuCare",
+"NuLanguage"
+],
+"themes": [],
+"title": "Audit Analyst - Internal Audit",
+"url": "https://jobs.ashbyhq.com/nubank/0c24985c-819c-43b7-b78d-5b7538bbaddd"
+},
 "ab0c9eb4e0-aa11-427a-97e4-160a98bb24d3": {
 "dept": "Enterprise Functions",
 "first_seen": "2026-12-17",
@@ -92,6 +92,22 @@
 "themes": [],
 "title": "Tech Lead Software Engineer ",
 "url": "https://jobs.ashbyhq.com/nubank/0e0a0850-ac28-4dec-9ff3-8b9cb9273802"
+},
+"ab17052935-b6f3-4653-b990-5627e48ea4ac": {
+"dept": "Engineer",
+"first_seen": "2026-12-28",
+"loc": "Toronto",
+"pay": null,
+"terms": [
+"LangGraph",
+"NuCare",
+"NuLanguage"
+],
+"themes": [
+"ai"
+],
+"title": "Staff Engineer, AI Agents",
+"url": "https://jobs.ashbyhq.com/nubank/17052935-b6f3-4653-b990-5627e48ea4ac"
 },
 "ab172964e6-703b-4cf9-a25b-f38b69cd9570": {
 "dept": "Engineer",
@@ -214,6 +230,32 @@
 "themes": [],
 "title": "Investment Products Specialist (Variable Income)",
 "url": "https://jobs.ashbyhq.com/nubank/28507a7c-d3f3-41ca-93c7-8517dd2602ca"
+},
+"ab28b5edd6-3a93-4b52-befe-e29d99c596cb": {
+"dept": "Enterprise Functions",
+"first_seen": "2026-12-28",
+"loc": "Miami",
+"pay": null,
+"terms": [
+"NuCare",
+"NuLanguage"
+],
+"themes": [],
+"title": "Partnerships Activation Manager",
+"url": "https://jobs.ashbyhq.com/nubank/28b5edd6-3a93-4b52-befe-e29d99c596cb"
+},
+"ab2c5eb27b-4bf6-41de-b182-b8a2b7a4e2c4": {
+"dept": "Enterprise Functions",
+"first_seen": "2026-12-28",
+"loc": "Miami",
+"pay": null,
+"terms": [
+"NuCare",
+"NuLanguage"
+],
+"themes": [],
+"title": "Legal Senior Manager, M&A and Strategic Contracts",
+"url": "https://jobs.ashbyhq.com/nubank/2c5eb27b-4bf6-41de-b182-b8a2b7a4e2c4"
 },
 "ab2c76d5fa-683a-4ac7-ae9d-598dd8589e66": {
 "dept": "Engineer",
@@ -382,18 +424,20 @@
 "title": "Treasury Expert",
 "url": "https://jobs.ashbyhq.com/nubank/45289ad4-22de-4b1b-b081-5fbeaa3c5bb6"
 },
-"ab459ad232-b82d-4799-a711-c7d7c91a747c": {
+"ab45e42760-97c9-4f4b-966e-85a2e0836f3c": {
 "dept": "Enterprise Functions",
-"first_seen": "2026-12-17",
-"loc": "Palo Alto",
+"first_seen": "2026-12-28",
+"loc": "Ciudad de M\u00e9xico",
 "pay": null,
 "terms": [
 "NuCare",
 "NuLanguage"
 ],
-"themes": [],
-"title": "Procurement Associate ",
-"url": "https://jobs.ashbyhq.com/nubank/459ad232-b82d-4799-a711-c7d7c91a747c"
+"themes": [
+"restructuring"
+],
+"title": "FP&A Strategic Planning",
+"url": "https://jobs.ashbyhq.com/nubank/45e42760-97c9-4f4b-966e-85a2e0836f3c"
 },
 "ab47a26b39-4781-448b-84d4-c4a9ca9d7ee8": {
 "dept": "Enterprise Functions",
@@ -461,6 +505,19 @@
 "title": "Total Rewards Senior Specialist (Benefits) - Latam ",
 "url": "https://jobs.ashbyhq.com/nubank/5bc646a3-b902-43bf-a7f5-cc3d8dbb9b49"
 },
+"ab5d2e6f0d-39be-451f-8776-894989b6a4cc": {
+"dept": "Enterprise Functions",
+"first_seen": "2026-12-28",
+"loc": "S\u00e3o Paulo",
+"pay": null,
+"terms": [
+"NuCare",
+"NuLanguage"
+],
+"themes": [],
+"title": "Public Policy Expert",
+"url": "https://jobs.ashbyhq.com/nubank/5d2e6f0d-39be-451f-8776-894989b6a4cc"
+},
 "ab5d71a4fb-c584-47cf-a74a-71a282c3d90e": {
 "dept": "Enterprise Functions",
 "first_seen": "2026-12-17",
@@ -474,20 +531,19 @@
 "title": "Internal Controls Expert ",
 "url": "https://jobs.ashbyhq.com/nubank/5d71a4fb-c584-47cf-a74a-71a282c3d90e"
 },
-"ab5dc47529-1c4f-4bda-a4c0-4fd4fa6b15cd": {
-"dept": "Enterprise Functions",
-"first_seen": "2026-12-17",
-"loc": "S\u00e3o Paulo",
+"ab60a049d9-0a6d-4bc8-9398-5fd5670ae2a9": {
+"dept": "Engineer",
+"first_seen": "2026-12-28",
+"loc": "Buenos Aires",
 "pay": null,
 "terms": [
-"Big 4",
-"NuCare",
-"NuLanguage",
-"RoMM"
+"LangGraph"
 ],
-"themes": [],
-"title": "Sox Specialist ",
-"url": "https://jobs.ashbyhq.com/nubank/5dc47529-1c4f-4bda-a4c0-4fd4fa6b15cd"
+"themes": [
+"ai"
+],
+"title": "Staff Software Engineer, AI Agents",
+"url": "https://jobs.ashbyhq.com/nubank/60a049d9-0a6d-4bc8-9398-5fd5670ae2a9"
 },
 "ab61c3b05a-bea6-4707-a780-e3d790c7fc22": {
 "dept": "People",
@@ -503,19 +559,6 @@
 ],
 "title": "Principal HR Business Partner",
 "url": "https://jobs.ashbyhq.com/nubank/61c3b05a-bea6-4707-a780-e3d790c7fc22"
-},
-"ab62c98c6a-e253-4802-9a8e-6076ef4e0d08": {
-"dept": "Enterprise Functions",
-"first_seen": "2026-12-17",
-"loc": "Palo Alto",
-"pay": 113700.0,
-"terms": [
-"NuCare",
-"NuLanguage"
-],
-"themes": [],
-"title": "Senior Procurement Associate",
-"url": "https://jobs.ashbyhq.com/nubank/62c98c6a-e253-4802-9a8e-6076ef4e0d08"
 },
 "ab631c49b2-fa38-45ad-93a4-7afa5266d321": {
 "dept": "Enterprise Functions",
@@ -635,16 +678,6 @@
 "title": "AML Ops Analyst",
 "url": "https://jobs.ashbyhq.com/nubank/6e6c71a8-122e-4b9f-ae9f-1d59ad8878ef"
 },
-"ab70ea401f-c84b-4983-9c1d-92a4266db16b": {
-"dept": "Executive",
-"first_seen": "2026-12-17",
-"loc": "Toronto",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Engineering Director - Toronto",
-"url": "https://jobs.ashbyhq.com/nubank/70ea401f-c84b-4983-9c1d-92a4266db16b"
-},
 "ab79d60568-237e-4c44-8bc9-f05c4bab5027": {
 "dept": "Engineer",
 "first_seen": "2026-12-17",
@@ -660,20 +693,20 @@
 "title": "Senior Staff Software Engineer, Agentic Banking",
 "url": "https://jobs.ashbyhq.com/nubank/79d60568-237e-4c44-8bc9-f05c4bab5027"
 },
-"ab7a9c691f-de03-4f79-bf2a-91dfc43f2848": {
+"ab81b79786-57fd-4407-b20d-daa2fe70299d": {
 "dept": "Enterprise Functions",
-"first_seen": "2026-12-17",
-"loc": "S\u00e3o Paulo",
+"first_seen": "2026-12-28",
+"loc": "Miami",
 "pay": null,
 "terms": [
+"AppsFlyer",
 "NuCare",
-"NuLanguage"
+"NuLanguage",
+"TikTok"
 ],
-"themes": [
-"collections"
-],
-"title": "Retail Credit Risk Senior Specialist",
-"url": "https://jobs.ashbyhq.com/nubank/7a9c691f-de03-4f79-bf2a-91dfc43f2848"
+"themes": [],
+"title": "Senior Paid Media Specialist",
+"url": "https://jobs.ashbyhq.com/nubank/81b79786-57fd-4407-b20d-daa2fe70299d"
 },
 "ab89adcaf5-939e-45dd-a521-b02899d167d7": {
 "dept": "Executive",
@@ -696,18 +729,6 @@
 ],
 "title": "CFO of NuColombia",
 "url": "https://jobs.ashbyhq.com/nubank/8aa0d342-de4d-4d09-b4fa-1e4897738670"
-},
-"ab8bf394b9-1a47-43b5-b217-3279094e8bfc": {
-"dept": "Engineer",
-"first_seen": "2026-12-17",
-"loc": "Buenos Aires",
-"pay": null,
-"terms": [
-"Hybrid 3"
-],
-"themes": [],
-"title": "Staff Software Engineer",
-"url": "https://jobs.ashbyhq.com/nubank/8bf394b9-1a47-43b5-b217-3279094e8bfc"
 },
 "ab8eded9f1-abca-47a3-89a9-772bf3e3d5e9": {
 "dept": "Engineer",
@@ -747,19 +768,6 @@
 "themes": [],
 "title": "Principal Product Designer",
 "url": "https://jobs.ashbyhq.com/nubank/905d91da-d7d7-4ddf-b5a8-76d7e57ed003"
-},
-"ab933a3868-a205-40cf-becb-009e376769d8": {
-"dept": "Business Analyst",
-"first_seen": "2026-12-17",
-"loc": "S\u00e3o Paulo",
-"pay": null,
-"terms": [
-"NuCare",
-"NuLanguage"
-],
-"themes": [],
-"title": "Senior Staff Business Analyst",
-"url": "https://jobs.ashbyhq.com/nubank/933a3868-a205-40cf-becb-009e376769d8"
 },
 "ab93a86aeb-14d7-459c-876d-c9060514ea86": {
 "dept": "Engineer",
@@ -975,20 +983,6 @@
 "themes": [],
 "title": "Lead Security Engineer - Runtime Security",
 "url": "https://jobs.ashbyhq.com/nubank/ba3afe5b-f45a-4765-8ba6-5f6b5ba1b574"
-},
-"abbd5757a2-4ce4-4655-811b-ed44243d0993": {
-"dept": "Enterprise Functions",
-"first_seen": "2026-12-17",
-"loc": "S\u00e3o Paulo",
-"pay": null,
-"terms": [
-"NuCare",
-"NuLanguage",
-"TikTok"
-],
-"themes": [],
-"title": "Media Expert",
-"url": "https://jobs.ashbyhq.com/nubank/bd5757a2-4ce4-4655-811b-ed44243d0993"
 },
 "abbe62f215-903b-4769-882e-a920eb4bca77": {
 "dept": "Engineer",

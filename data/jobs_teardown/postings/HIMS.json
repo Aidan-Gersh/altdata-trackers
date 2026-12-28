@@ -1,17 +1,4 @@
 {
-"ab01fadcd5-0d66-463e-9bb8-eb19ff7c971b": {
-"dept": "PHARMACY",
-"first_seen": "2026-12-17",
-"loc": "New Albany, Ohio",
-"pay": null,
-"terms": [
-"CSPT",
-"Preparation Technician"
-],
-"themes": [],
-"title": "Manager, Sterile Operations (Night Shift)",
-"url": "https://jobs.ashbyhq.com/hims-and-hers/01fadcd5-0d66-463e-9bb8-eb19ff7c971b"
-},
 "ab03da9143-ad2e-40d9-9bab-6367b622c397": {
 "dept": "LEGAL",
 "first_seen": "2026-12-17",
@@ -70,19 +57,6 @@
 "themes": [],
 "title": "Maintenance Technician, Pharmaceutical Compounding ",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/0a54d1d9-4403-41e7-8a12-9bbc2e7cf173"
-},
-"ab0a6ed771-24a0-436d-aaba-e22b1eb10c53": {
-"dept": "CREATIVE",
-"first_seen": "2026-12-17",
-"loc": "US - Remote",
-"pay": 160000.0,
-"terms": [
-"InDesign",
-"Management"
-],
-"themes": [],
-"title": "Staff Graphic Designer, Print & Packaging",
-"url": "https://jobs.ashbyhq.com/hims-and-hers/0a6ed771-24a0-436d-aaba-e22b1eb10c53"
 },
 "ab0c33d136-177d-4741-bf53-dddb14e1c3f3": {
 "dept": "PHARMACY",
@@ -237,16 +211,6 @@
 "title": "Manager, Technical Services",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/202f80c1-b5e2-49af-9f18-e37f4ac9a608"
 },
-"ab226964e1-8f68-4eb8-b5be-6c6ba11d6e4a": {
-"dept": "QUALITY",
-"first_seen": "2026-12-17",
-"loc": "Gilbert, Arizona",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Quality Systems Specialist",
-"url": "https://jobs.ashbyhq.com/hims-and-hers/226964e1-8f68-4eb8-b5be-6c6ba11d6e4a"
-},
 "ab24bcc45b-5503-424c-a8e8-6404ee585f2c": {
 "dept": "PHARMACY",
 "first_seen": "2026-12-17",
@@ -293,16 +257,6 @@
 "themes": [],
 "title": "Lead Pharmacist, Sterile Compounding | $15K Signing Bonus + Equity",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/2c7d04db-cf18-476c-8e19-2d51c61c6862"
-},
-"ab2d9532e8-4af6-4897-a1eb-b84cc5a5af66": {
-"dept": "QUALITY",
-"first_seen": "2026-12-17",
-"loc": "New Albany, Ohio",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Quality Systems Document Control Specialist",
-"url": "https://jobs.ashbyhq.com/hims-and-hers/2d9532e8-4af6-4897-a1eb-b84cc5a5af66"
 },
 "ab31d5ef1c-ac2b-4627-9288-351de1ff9110": {
 "dept": "PHARMACY",
@@ -364,6 +318,16 @@
 "title": "Maintenance Technician II, Facilities",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/34cb8e0f-99d9-42d5-b826-f8f0b83640ed"
 },
+"ab3559dca1-ac11-48a8-9a79-06f82f42c225": {
+"dept": "MARKETING",
+"first_seen": "2026-12-28",
+"loc": "US - Remote",
+"pay": 152500.0,
+"terms": [],
+"themes": [],
+"title": "Sr. Manager, Influencer Marketing",
+"url": "https://jobs.ashbyhq.com/hims-and-hers/3559dca1-ac11-48a8-9a79-06f82f42c225"
+},
 "ab37f220ce-6076-4515-ad48-930950d6ea4a": {
 "dept": "PHARMACY",
 "first_seen": "2026-12-17",
@@ -396,19 +360,6 @@
 "themes": [],
 "title": "Pharmacist, Compounding | $15K Signing Bonus + Equity",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/3a5bf7bf-f7a1-478b-876b-04cadcc4ed5f"
-},
-"ab3b96f2f6-e9f2-49c1-a71c-a0fe86dcbeef": {
-"dept": "PHARMACY",
-"first_seen": "2026-12-17",
-"loc": "New Albany, Ohio",
-"pay": null,
-"terms": [
-"CSPT",
-"Preparation Technician"
-],
-"themes": [],
-"title": "Manager, Sterile Operations",
-"url": "https://jobs.ashbyhq.com/hims-and-hers/3b96f2f6-e9f2-49c1-a71c-a0fe86dcbeef"
 },
 "ab3ca7e578-82d2-4c24-8d24-eeb8ac8709b8": {
 "dept": "FULFILLMENT",
@@ -524,16 +475,6 @@
 "title": "Compounding Lab Manager",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/4ec3e23d-7fa3-4f13-a50f-97c3a8c81171"
 },
-"ab52c167b8-83ef-432a-b590-bd19b9054b39": {
-"dept": "FULFILLMENT",
-"first_seen": "2026-12-21",
-"loc": "Gilbert, Arizona",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Operations Manager, Fulfillment",
-"url": "https://jobs.ashbyhq.com/hims-and-hers/52c167b8-83ef-432a-b590-bd19b9054b39"
-},
 "ab5b699ebe-ebf5-45bc-82bc-36e19393eae4": {
 "dept": "PHARMACY",
 "first_seen": "2026-12-17",
@@ -543,16 +484,6 @@
 "themes": [],
 "title": "Compliance Systems Specialist ",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/5b699ebe-ebf5-45bc-82bc-36e19393eae4"
-},
-"ab5b69e2bc-3f2d-4665-ae09-94b56f68832e": {
-"dept": "LEGAL",
-"first_seen": "2026-12-17",
-"loc": "US - Remote",
-"pay": 192500.0,
-"terms": [],
-"themes": [],
-"title": "Counsel, Regulatory (Pharmacy)",
-"url": "https://jobs.ashbyhq.com/hims-and-hers/5b69e2bc-3f2d-4665-ae09-94b56f68832e"
 },
 "ab5c357ba3-9563-4557-9d7e-172a55bbe247": {
 "dept": "LEGAL",
@@ -763,6 +694,16 @@
 "title": "Senior Financial Analyst, Ops Finance ",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/75b8b69e-f92f-4067-8641-4bfa461b797f"
 },
+"ab76017361-4a82-450e-bdda-5bd9351e0ce4": {
+"dept": "CREATIVE",
+"first_seen": "2026-12-28",
+"loc": "US - Remote",
+"pay": 172500.0,
+"terms": [],
+"themes": [],
+"title": "Lead Copywriter, Performance TV",
+"url": "https://jobs.ashbyhq.com/hims-and-hers/76017361-4a82-450e-bdda-5bd9351e0ce4"
+},
 "ab767d3957-fa9b-4a5f-ab24-b50bf7946f3f": {
 "dept": "OPERATIONS",
 "first_seen": "2026-12-17",
@@ -834,16 +775,6 @@
 "themes": [],
 "title": "Area Manager, Maintenance Facilities(Nights FHN)",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/7dec637e-237b-4b83-ac49-f1b3ffa97908"
-},
-"ab7dff8288-2f32-4f5b-b0d2-70eb48c1c15a": {
-"dept": "OPERATIONS",
-"first_seen": "2026-12-17",
-"loc": "Gilbert, Arizona",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Operations Manager, Inventory Control",
-"url": "https://jobs.ashbyhq.com/hims-and-hers/7dff8288-2f32-4f5b-b0d2-70eb48c1c15a"
 },
 "ab7e004bb6-723e-4cd9-95d7-f2a7fdf2125b": {
 "dept": "PHARMACY",
@@ -919,18 +850,6 @@
 "title": "Pharmacist, Compounding | $15K Signing Bonus + Equity",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/8f891527-c1c8-401f-a7c5-9ffd312ab8dd"
 },
-"ab900d4a34-1d22-43d1-9487-b247d492d572": {
-"dept": "QUALITY",
-"first_seen": "2026-12-17",
-"loc": "New Albany, Ohio",
-"pay": null,
-"terms": [],
-"themes": [
-"quality"
-],
-"title": "Quality Control Specialist (Night Shift) ",
-"url": "https://jobs.ashbyhq.com/hims-and-hers/900d4a34-1d22-43d1-9487-b247d492d572"
-},
 "ab9178db83-264f-418b-805b-9f83198cc6c7": {
 "dept": "PHARMACY",
 "first_seen": "2026-12-17",
@@ -967,6 +886,16 @@
 "themes": [],
 "title": "Sr. Manager, Data Science",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/95e3c929-f8db-42c0-9fda-bf16bb2c0be1"
+},
+"ab9b5bf593-59fb-4c3e-a250-78fee419d1cb": {
+"dept": "FULFILLMENT",
+"first_seen": "2026-12-28",
+"loc": "New Albany, Ohio",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Operations Manger (Nights)",
+"url": "https://jobs.ashbyhq.com/hims-and-hers/9b5bf593-59fb-4c3e-a250-78fee419d1cb"
 },
 "ab9bc256fa-6ca6-4dbf-b954-60d5b77467d5": {
 "dept": "OPERATIONS",
@@ -1324,6 +1253,16 @@
 "title": "Senior Scientist, Regulatory & Clinical Operations",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/cc555f05-d531-4101-a086-649ef72fed4a"
 },
+"abcc6be524-7a0b-48d1-beec-d7a50cb0c8f5": {
+"dept": "FULFILLMENT",
+"first_seen": "2026-12-28",
+"loc": "Mesa, Arizona",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Safety Specialist",
+"url": "https://jobs.ashbyhq.com/hims-and-hers/cc6be524-7a0b-48d1-beec-d7a50cb0c8f5"
+},
 "abcd1e3f73-fb36-4ed7-996d-606251e615f7": {
 "dept": "MARKETING",
 "first_seen": "2026-12-17",
@@ -1467,6 +1406,18 @@
 "title": "Area Manager, Maintenance Facilities(Nights, BHN)",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/dd5587ad-e873-4d6f-a4f9-37711f50e1ff"
 },
+"abddcb5050-2caf-41e1-805f-9adc86e58ab7": {
+"dept": "QUALITY",
+"first_seen": "2026-12-28",
+"loc": "New Albany, Ohio",
+"pay": null,
+"terms": [],
+"themes": [
+"quality"
+],
+"title": "Quality Systems Manager",
+"url": "https://jobs.ashbyhq.com/hims-and-hers/ddcb5050-2caf-41e1-805f-9adc86e58ab7"
+},
 "abddcb5d9a-ee93-459e-96cc-c9ea14d682bc": {
 "dept": "LEGAL",
 "first_seen": "2026-12-21",
@@ -1571,30 +1522,6 @@
 "title": "Certified Compounding Pharmacy Technician",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/ea29a82e-2033-4f96-bd50-80e8359881bd"
 },
-"abef595704-1e8c-40e0-a64f-c304f1343c61": {
-"dept": "EXECUTIVE",
-"first_seen": "2026-12-21",
-"loc": "US - Remote",
-"pay": 125000.0,
-"terms": [
-"Assistant II"
-],
-"themes": [],
-"title": "Executive Assistant II, Medical Leadership (EST)",
-"url": "https://jobs.ashbyhq.com/hims-and-hers/ef595704-1e8c-40e0-a64f-c304f1343c61"
-},
-"abefd2c70a-c416-4330-b201-8743e9eefca7": {
-"dept": "CREATIVE",
-"first_seen": "2026-12-17",
-"loc": "US - Remote",
-"pay": 205000.0,
-"terms": [
-"Manager"
-],
-"themes": [],
-"title": "Principal Design Program Manager, International Packaging",
-"url": "https://jobs.ashbyhq.com/hims-and-hers/efd2c70a-c416-4330-b201-8743e9eefca7"
-},
 "abf0cc70ba-20a9-4fb1-ba19-fd3a5d9462e4": {
 "dept": "MARKETING",
 "first_seen": "2026-12-17",
@@ -1663,6 +1590,20 @@
 "themes": [],
 "title": "Director, Engineering - Care",
 "url": "https://jobs.ashbyhq.com/hims-and-hers/f4da5c8f-8bbb-4a37-a4c0-91544449333b"
+},
+"abf502710b-5506-47fc-bbdf-be257a6b7d60": {
+"dept": "QUALITY",
+"first_seen": "2026-12-28",
+"loc": "Gilbert, Arizona",
+"pay": null,
+"terms": [
+"Saturday 6"
+],
+"themes": [
+"quality"
+],
+"title": "Quality Control Specialist",
+"url": "https://jobs.ashbyhq.com/hims-and-hers/f502710b-5506-47fc-bbdf-be257a6b7d60"
 },
 "abf7d2c5af-2d66-4da8-b6ac-ef98c708ba1c": {
 "dept": "QUALITY",

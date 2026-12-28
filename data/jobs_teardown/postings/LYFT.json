@@ -266,20 +266,6 @@
 "title": "Software Engineer Intern, Fullstack (Summer 2027 - Toronto)",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002"
 },
-"gh8802222002": {
-"dept": "Early Talent",
-"first_seen": "2026-12-17",
-"loc": "Toronto, Canada",
-"pay": null,
-"terms": [
-"FinTech",
-"LangChain",
-"UiPath"
-],
-"themes": [],
-"title": "Business Systems Engineer Intern, Finance Technology (Summer 2027)",
-"url": "https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002"
-},
 "gh8802332002": {
 "dept": "Early Talent",
 "first_seen": "2026-12-17",
@@ -317,16 +303,6 @@
 ],
 "title": "Senior AI Software Engineer, Risk - Insurance Claims Management",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8806969002?gh_jid=8806969002"
-},
-"gh8811738002": {
-"dept": "Central Market Management & AI",
-"first_seen": "2026-12-17",
-"loc": "Toronto, Canada",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Data Science, Metrics",
-"url": "https://app.careerpuck.com/job-board/lyft/job/8811738002?gh_jid=8811738002"
 },
 "gh8817900002": {
 "dept": "Early Talent",
@@ -387,41 +363,6 @@
 "themes": [],
 "title": "Senior Software Engineer, Rider",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8831430002?gh_jid=8831430002"
-},
-"gh8843341002": {
-"dept": "Early Talent",
-"first_seen": "2026-12-17",
-"loc": "San Francisco, CA",
-"pay": null,
-"terms": [
-"Lyft",
-"NeurIPS"
-],
-"themes": [
-"ai"
-],
-"title": "Applied Scientist Intern, PhD (Summer 2027)",
-"url": "https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002"
-},
-"gh8852959002": {
-"dept": "Corporate Engineering & IT",
-"first_seen": "2026-12-17",
-"loc": "Toronto, Canada",
-"pay": null,
-"terms": [
-"AutoRABIT",
-"GenAI",
-"MuleSoft",
-"RevOps"
-],
-"themes": [
-"integration",
-"separation",
-"winddown",
-"ai"
-],
-"title": "Salesforce Architect",
-"url": "https://app.careerpuck.com/job-board/lyft/job/8852959002?gh_jid=8852959002"
 },
 "gh8853037002": {
 "dept": "IP",
@@ -484,28 +425,6 @@
 "themes": [],
 "title": "Hardware Field Quality Engineer Intern (Summer 2027)",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8862215002?gh_jid=8862215002"
-},
-"gh8872142002": {
-"dept": "People",
-"first_seen": "2026-12-17",
-"loc": "Montreal, Canada",
-"pay": null,
-"terms": [],
-"themes": [
-"restructuring"
-],
-"title": "People Business Partner, Lyft Urban Solutions",
-"url": "https://app.careerpuck.com/job-board/lyft/job/8872142002?gh_jid=8872142002"
-},
-"gh8872198002": {
-"dept": "People",
-"first_seen": "2026-12-17",
-"loc": "Montreal, Canada",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Partenaire d\u2019affaires RH, Lyft Solutions Urbaines",
-"url": "https://app.careerpuck.com/job-board/lyft/job/8872198002?gh_jid=8872198002"
 },
 "gh8872290002": {
 "dept": "People",
@@ -768,16 +687,6 @@
 "title": "Staff Product Manager I, Base Pricing",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8927146002?gh_jid=8927146002"
 },
-"gh8927242002": {
-"dept": "Lyft Ads",
-"first_seen": "2026-12-17",
-"loc": "New York, NY",
-"pay": 68400.0,
-"terms": [],
-"themes": [],
-"title": "Associate Account Manager",
-"url": "https://app.careerpuck.com/job-board/lyft/job/8927242002?gh_jid=8927242002"
-},
 "gh8927263002": {
 "dept": "Forecasting & Real-Time Optimization Platform",
 "first_seen": "2026-12-17",
@@ -836,16 +745,6 @@
 "title": "SVP, Chief Communications Officer",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8927801002?gh_jid=8927801002"
 },
-"gh8931413002": {
-"dept": "Lyft Ads",
-"first_seen": "2026-12-17",
-"loc": "Toronto, Canada",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Data Engineer",
-"url": "https://app.careerpuck.com/job-board/lyft/job/8931413002?gh_jid=8931413002"
-},
 "gh8936180002": {
 "dept": "Finance",
 "first_seen": "2026-12-17",
@@ -889,16 +788,6 @@
 "themes": [],
 "title": "Senior Business Development Manager, Transit & Healthcare",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8938558002?gh_jid=8938558002"
-},
-"gh8938561002": {
-"dept": "Specialized Support Ops",
-"first_seen": "2026-12-17",
-"loc": "Mexico City, Mexico",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Social Support Associate, Customer Care Operations",
-"url": "https://app.careerpuck.com/job-board/lyft/job/8938561002?gh_jid=8938561002"
 },
 "gh8938627002": {
 "dept": "Lyft Business",
@@ -1205,15 +1094,17 @@
 "title": "Partenaire ex\u00e9cutif(ve) d\u2019affaires",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8966127002?gh_jid=8966127002"
 },
-"gh8968566002": {
-"dept": "Driver Experience",
-"first_seen": "2026-12-17",
-"loc": "Toronto, Canada",
-"pay": 153000.0,
-"terms": [],
+"gh8967056002": {
+"dept": "Global Growth Tech",
+"first_seen": "2026-12-28",
+"loc": "Nashville, TN",
+"pay": 66420.0,
+"terms": [
+"Ownership"
+],
 "themes": [],
-"title": "Senior Product Manager, New Driver Experience",
-"url": "https://app.careerpuck.com/job-board/lyft/job/8968566002?gh_jid=8968566002"
+"title": "Field Trainer, AV Repair Operations",
+"url": "https://app.careerpuck.com/job-board/lyft/job/8967056002?gh_jid=8967056002"
 },
 "gh8971149002": {
 "dept": "Global Growth Tech",
@@ -1285,6 +1176,18 @@
 "themes": [],
 "title": "Autonomous Vehicle Service Associate",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8971632002?gh_jid=8971632002"
+},
+"gh8971712002": {
+"dept": "Executive",
+"first_seen": "2026-12-28",
+"loc": "New York, NY; San Francisco, CA",
+"pay": 301500.0,
+"terms": [
+"Lyft"
+],
+"themes": [],
+"title": "Senior Director, GM Trust & Safety",
+"url": "https://app.careerpuck.com/job-board/lyft/job/8971712002?gh_jid=8971712002"
 },
 "gh8971779002": {
 "dept": "Central Safety & Customer Care",
@@ -1404,6 +1307,18 @@
 "title": "Data Engineer, Safety & Customer Care",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8979257002?gh_jid=8979257002"
 },
+"gh8980082002": {
+"dept": "Central People",
+"first_seen": "2026-12-28",
+"loc": "San Francisco, CA",
+"pay": 112500.0,
+"terms": [
+"Lyft"
+],
+"themes": [],
+"title": "Executive Business Partner",
+"url": "https://app.careerpuck.com/job-board/lyft/job/8980082002?gh_jid=8980082002"
+},
 "gh8982324002": {
 "dept": "Applied AI",
 "first_seen": "2026-12-17",
@@ -1437,7 +1352,7 @@
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "Analytics Lead, Rider",
+"title": "Analytics Lead, Rider Memberships",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8982329002?gh_jid=8982329002"
 },
 "gh8982342002": {
@@ -1451,6 +1366,18 @@
 ],
 "title": "Senior Software Engineer, iOS",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8982342002?gh_jid=8982342002"
+},
+"gh8982345002": {
+"dept": "Central Finance",
+"first_seen": "2026-12-28",
+"loc": "New York, NY; San Francisco, CA",
+"pay": 175500.0,
+"terms": [],
+"themes": [
+"integration"
+],
+"title": "Senior Manager, Finance M&A Integration",
+"url": "https://app.careerpuck.com/job-board/lyft/job/8982345002?gh_jid=8982345002"
 },
 "gh8982346002": {
 "dept": "Risk Solutions",
@@ -1599,6 +1526,36 @@
 "title": "Customs Compliance Manager",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8989764002?gh_jid=8989764002"
 },
+"gh8993190002": {
+"dept": "Lyft Business",
+"first_seen": "2026-12-28",
+"loc": "San Francisco, CA",
+"pay": 175500.0,
+"terms": [
+"Lyft",
+"Management"
+],
+"themes": [],
+"title": "Senior Manager, Business Operations",
+"url": "https://app.careerpuck.com/job-board/lyft/job/8993190002?gh_jid=8993190002"
+},
+"gh8993363002": {
+"dept": "Corporate Engineering & IT",
+"first_seen": "2026-12-28",
+"loc": "Toronto, Canada",
+"pay": null,
+"terms": [
+"Manager",
+"Managers",
+"TechOps"
+],
+"themes": [
+"integration",
+"separation"
+],
+"title": "Senior Program Manager, TechOps (M&A)",
+"url": "https://app.careerpuck.com/job-board/lyft/job/8993363002?gh_jid=8993363002"
+},
 "gh8993375002": {
 "dept": "Finance",
 "first_seen": "2026-12-21",
@@ -1610,5 +1567,210 @@
 "themes": [],
 "title": "Senior Director, Global Accounting Operations",
 "url": "https://app.careerpuck.com/job-board/lyft/job/8993375002?gh_jid=8993375002"
+},
+"gh8995065002": {
+"dept": "All Talent Team Access",
+"first_seen": "2026-12-28",
+"loc": "Warsaw, Poland",
+"pay": null,
+"terms": [
+"Learning",
+"WeRoad"
+],
+"themes": [],
+"title": "Account Manager, Hospitality Sales",
+"url": "https://app.careerpuck.com/job-board/lyft/job/8995065002?gh_jid=8995065002"
+},
+"gh8995187002": {
+"dept": "Global Growth Operations",
+"first_seen": "2026-12-28",
+"loc": "Dublin, Ireland",
+"pay": null,
+"terms": [
+"Learning",
+"WeRoad"
+],
+"themes": [],
+"title": "Head of Operations - Ireland Maternity Cover",
+"url": "https://app.careerpuck.com/job-board/lyft/job/8995187002?gh_jid=8995187002"
+},
+"gh8995229002": {
+"dept": "AV & Fleet Operations",
+"first_seen": "2026-12-28",
+"loc": "London, United Kingdom",
+"pay": null,
+"terms": [
+"Learning",
+"WeRoad"
+],
+"themes": [],
+"title": "Command Center Lead - Autonomous Vehicle",
+"url": "https://app.careerpuck.com/job-board/lyft/job/8995229002?gh_jid=8995229002"
+},
+"gh8995297002": {
+"dept": "All Talent Team Access",
+"first_seen": "2026-12-28",
+"loc": "Barcelona, Spain; Berlin, Germany; Hamburg, Germany; London, United Kingdom",
+"pay": null,
+"terms": [
+"Learning",
+"WeRoad"
+],
+"themes": [],
+"title": "Senior Autonomous Vehicle Partnership Manager",
+"url": "https://app.careerpuck.com/job-board/lyft/job/8995297002?gh_jid=8995297002"
+},
+"gh8995335002": {
+"dept": "AV & Fleet Operations",
+"first_seen": "2026-12-28",
+"loc": "Barcelona, Spain; Berlin, Germany; Hamburg, Germany; London, United Kingdom",
+"pay": null,
+"terms": [
+"Learning",
+"WeRoad"
+],
+"themes": [
+"launch"
+],
+"title": "Senior Program & Partnerships Manager - Autonomous Vehicle",
+"url": "https://app.careerpuck.com/job-board/lyft/job/8995335002?gh_jid=8995335002"
+},
+"gh8995376002": {
+"dept": "All Talent Team Access",
+"first_seen": "2026-12-28",
+"loc": "Athens, Greece",
+"pay": null,
+"terms": [
+"Learning",
+"WeRoad"
+],
+"themes": [],
+"title": "Associate, Customer Support  (Italian and English)",
+"url": "https://app.careerpuck.com/job-board/lyft/job/8995376002?gh_jid=8995376002"
+},
+"gh8995392002": {
+"dept": "All Talent Team Access",
+"first_seen": "2026-12-28",
+"loc": "Athens, Greece",
+"pay": null,
+"terms": [
+"Learning",
+"WeRoad"
+],
+"themes": [],
+"title": "Associate, Customer Support (Polish and English)",
+"url": "https://app.careerpuck.com/job-board/lyft/job/8995392002?gh_jid=8995392002"
+},
+"gh8995781002": {
+"dept": "Rider Science & Analytics",
+"first_seen": "2026-12-28",
+"loc": "San Francisco, CA",
+"pay": 144000.0,
+"terms": [
+"PhDs"
+],
+"themes": [],
+"title": "Data Scientist, Causal Inference - Lyft Go",
+"url": "https://app.careerpuck.com/job-board/lyft/job/8995781002?gh_jid=8995781002"
+},
+"gh8995808002": {
+"dept": "Rider Science & Analytics",
+"first_seen": "2026-12-28",
+"loc": "New York, NY",
+"pay": 144000.0,
+"terms": [
+"PhDs"
+],
+"themes": [],
+"title": "Data Scientist, Causal Inference - Lyft Go",
+"url": "https://app.careerpuck.com/job-board/lyft/job/8995808002?gh_jid=8995808002"
+},
+"gh8996593002": {
+"dept": "All Talent Team Access",
+"first_seen": "2026-12-28",
+"loc": "Hamburg, Germany",
+"pay": null,
+"terms": [
+"FinTech",
+"Learning",
+"WeRoad"
+],
+"themes": [],
+"title": "Senior Product Manager - Invoicing and Partner Payouts (m/f/d)",
+"url": "https://app.careerpuck.com/job-board/lyft/job/8996593002?gh_jid=8996593002"
+},
+"gh8996620002": {
+"dept": "All Talent Team Access",
+"first_seen": "2026-12-28",
+"loc": "Barcelona, Spain",
+"pay": null,
+"terms": [
+"FinTech",
+"Learning",
+"WeRoad"
+],
+"themes": [],
+"title": "Senior Product Manager - Invoicing and Partner Payouts (m/f/d)",
+"url": "https://app.careerpuck.com/job-board/lyft/job/8996620002?gh_jid=8996620002"
+},
+"gh8996621002": {
+"dept": "All Talent Team Access",
+"first_seen": "2026-12-28",
+"loc": "Berlin, Germany",
+"pay": null,
+"terms": [
+"FinTech",
+"Learning",
+"WeRoad"
+],
+"themes": [],
+"title": "Senior Product Manager - Invoicing and Partner Payouts (m/f/d) ",
+"url": "https://app.careerpuck.com/job-board/lyft/job/8996621002?gh_jid=8996621002"
+},
+"gh8996624002": {
+"dept": "All Talent Team Access",
+"first_seen": "2026-12-28",
+"loc": "Barcelona, Spain",
+"pay": null,
+"terms": [
+"GoodTime",
+"Learning",
+"WeRoad"
+],
+"themes": [],
+"title": "Recruiting Coordinator (m/f/d)",
+"url": "https://app.careerpuck.com/job-board/lyft/job/8996624002?gh_jid=8996624002"
+},
+"gh8996924002": {
+"dept": "All Talent Team Access",
+"first_seen": "2026-12-28",
+"loc": "Hamburg, Germany",
+"pay": null,
+"terms": [
+"ElasticSearch",
+"Learning",
+"WeRoad"
+],
+"themes": [
+"ai"
+],
+"title": "Backend Engineer (m/f/d)",
+"url": "https://app.careerpuck.com/job-board/lyft/job/8996924002?gh_jid=8996924002"
+},
+"gh8996937002": {
+"dept": "All Talent Team Access",
+"first_seen": "2026-12-28",
+"loc": "Barcelona, Spain",
+"pay": null,
+"terms": [
+"ElasticSearch",
+"Learning",
+"WeRoad"
+],
+"themes": [
+"ai"
+],
+"title": "Backend Engineer (m/f/d)",
+"url": "https://app.careerpuck.com/job-board/lyft/job/8996937002?gh_jid=8996937002"
 }
 }

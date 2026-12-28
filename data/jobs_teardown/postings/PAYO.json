@@ -121,6 +121,16 @@
 "title": "Global Payments Process Manager ",
 "url": "https://www.payoneer.com/careers/position/7868574/?gh_jid=7868574"
 },
+"gh7929712": {
+"dept": "OPS CJ KYC",
+"first_seen": "2026-12-28",
+"loc": "Bangalore, India",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "KYC Representative (APAC)",
+"url": "https://www.payoneer.com/careers/position/7929712/?gh_jid=7929712"
+},
 "gh8012974": {
 "dept": "People",
 "first_seen": "2026-12-17",
@@ -398,6 +408,16 @@
 "title": "Senior Director, Customer Success \u2013 LATAM",
 "url": "https://www.payoneer.com/careers/position/8242778/?gh_jid=8242778"
 },
+"gh8246739": {
+"dept": "GTM LATAM",
+"first_seen": "2026-12-28",
+"loc": "Sao Paulo, Brazil",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Senior Account Executive",
+"url": "https://www.payoneer.com/careers/position/8246739/?gh_jid=8246739"
+},
 "gh8258564": {
 "dept": "Core Platforms & Data",
 "first_seen": "2026-12-17",
@@ -424,16 +444,6 @@
 "title": "Application Security Engineer",
 "url": "https://www.payoneer.com/careers/position/8261034/?gh_jid=8261034"
 },
-"gh8261053": {
-"dept": "Enterprise Marketplaces",
-"first_seen": "2026-12-17",
-"loc": "Remote, US",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Senior Solutions Consultant",
-"url": "https://www.payoneer.com/careers/position/8261053/?gh_jid=8261053"
-},
 "gh8262850": {
 "dept": "Commercial Excellence",
 "first_seen": "2026-12-17",
@@ -443,6 +453,16 @@
 "themes": [],
 "title": "Director, Portfolio Risk Management, Working Capital",
 "url": "https://www.payoneer.com/careers/position/8262850/?gh_jid=8262850"
+},
+"gh8263831": {
+"dept": "GTM APAC",
+"first_seen": "2026-12-28",
+"loc": "Seoul, South Korea",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Customer Onboarding Associate/ Manager, APAC (1 year contract) - JP Speaking",
+"url": "https://www.payoneer.com/careers/position/8263831/?gh_jid=8263831"
 },
 "gh8264699": {
 "dept": "Regulatory Compliance",
@@ -456,17 +476,15 @@
 "title": "Compliance Officer",
 "url": "https://www.payoneer.com/careers/position/8264699/?gh_jid=8264699"
 },
-"gh8273579": {
-"dept": "WFM",
-"first_seen": "2026-12-17",
-"loc": "Buenos Aires, Argentina",
+"gh8266114": {
+"dept": "GTM APAC",
+"first_seen": "2026-12-28",
+"loc": "Tokyo, Japan",
 "pay": null,
-"terms": [
-"BambooHR"
-],
+"terms": [],
 "themes": [],
-"title": "Global HR Operations Specialist",
-"url": "https://www.payoneer.com/careers/position/8273579/?gh_jid=8273579"
+"title": "Customer Onboarding Associate/ Manager, APAC (1 year contract)",
+"url": "https://www.payoneer.com/careers/position/8266114/?gh_jid=8266114"
 },
 "gh8273615": {
 "dept": "Legal & Regulatory",
@@ -480,6 +498,16 @@
 "title": "Lead, Data & AI Solutions \u2013 Enterprise Risk",
 "url": "https://www.payoneer.com/careers/position/8273615/?gh_jid=8273615"
 },
+"gh8276315": {
+"dept": "GTM APAC",
+"first_seen": "2026-12-28",
+"loc": "Seoul, South Korea",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Mid Market Sales Associate/ Manager, APAC (1 year contract) - JP Speaking",
+"url": "https://www.payoneer.com/careers/position/8276315/?gh_jid=8276315"
+},
 "gh8280993": {
 "dept": "OPS CJ COE & Management",
 "first_seen": "2026-12-17",
@@ -489,18 +517,6 @@
 "themes": [],
 "title": "Operations Business Partner",
 "url": "https://www.payoneer.com/careers/position/8280993/?gh_jid=8280993"
-},
-"gh8284796": {
-"dept": "Reconciliation",
-"first_seen": "2026-12-17",
-"loc": "Herzliya, Tel Aviv District, Israel",
-"pay": null,
-"terms": [],
-"themes": [
-"expansion"
-],
-"title": "Finance Transformation Specialist",
-"url": "https://www.payoneer.com/careers/position/8284796/?gh_jid=8284796"
 },
 "gh8288796": {
 "dept": "People",
@@ -585,21 +601,6 @@
 "themes": [],
 "title": "Senior Customer Success Manager - Zhejiang",
 "url": "https://www.payoneer.com/careers/position/8344200/?gh_jid=8344200"
-},
-"gh8344470": {
-"dept": "Product Compliance",
-"first_seen": "2026-12-17",
-"loc": "Herzliya, Tel Aviv District, Israel",
-"pay": null,
-"terms": [
-"MongoDB",
-"RabbitMQ"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Fullstack Engineer (AI Fluent)",
-"url": "https://www.payoneer.com/careers/position/8344470/?gh_jid=8344470"
 },
 "gh8344671": {
 "dept": "WFM Legal",
@@ -696,16 +697,6 @@
 "title": "Senior Product Manager - Security - Temp position",
 "url": "https://www.payoneer.com/careers/position/8382958/?gh_jid=8382958"
 },
-"gh8395540": {
-"dept": "Platform Management",
-"first_seen": "2026-12-17",
-"loc": "Herzliya, Tel Aviv District, Israel",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Principal Product Strategy & Operations Manager",
-"url": "https://www.payoneer.com/careers/position/8395540/?gh_jid=8395540"
-},
 "gh8395708": {
 "dept": "Treasury",
 "first_seen": "2026-12-17",
@@ -735,19 +726,6 @@
 "themes": [],
 "title": "Customer Success Associate",
 "url": "https://www.payoneer.com/careers/position/8401763/?gh_jid=8401763"
-},
-"gh8411665": {
-"dept": "Revenue Operations & Enablement",
-"first_seen": "2026-12-17",
-"loc": "Gurugram, India",
-"pay": null,
-"terms": [
-"WhatsApp",
-"ZoomInfo"
-],
-"themes": [],
-"title": "GTM Tech Stack Operations Specialist",
-"url": "https://www.payoneer.com/careers/position/8411665/?gh_jid=8411665"
 },
 "gh8414114": {
 "dept": "Product Compliance",
@@ -885,6 +863,20 @@
 "title": " Global Program Manager, Commercial Cross-Sell",
 "url": "https://www.payoneer.com/careers/position/8429753/?gh_jid=8429753"
 },
+"gh8433340": {
+"dept": "Core Platforms & Data",
+"first_seen": "2026-12-28",
+"loc": "Herzliya, Tel Aviv District, Israel",
+"pay": null,
+"terms": [
+"LangSmith"
+],
+"themes": [
+"ai"
+],
+"title": "Senior Product Analyst",
+"url": "https://www.payoneer.com/careers/position/8433340/?gh_jid=8433340"
+},
 "gh8438298": {
 "dept": "Core Platforms & Data",
 "first_seen": "2026-12-17",
@@ -992,15 +984,15 @@
 "title": "B2B BDM",
 "url": "https://www.payoneer.com/careers/position/8487083/?gh_jid=8487083"
 },
-"gh8487325": {
-"dept": "GTM LATAM",
-"first_seen": "2026-12-17",
-"loc": "Sao Paulo, Brazil",
+"gh8487368": {
+"dept": "Product Compliance",
+"first_seen": "2026-12-28",
+"loc": "Herzliya, Tel Aviv District, Israel",
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "Senior Account Executive",
-"url": "https://www.payoneer.com/careers/position/8487325/?gh_jid=8487325"
+"title": "Senior Product Manager \u2013 Salesforce / Growth",
+"url": "https://www.payoneer.com/careers/position/8487368/?gh_jid=8487368"
 },
 "gh8487371": {
 "dept": "GTM APAC",
@@ -1109,16 +1101,6 @@
 "title": "Salesforce Team Lead",
 "url": "https://www.payoneer.com/careers/position/8494090/?gh_jid=8494090"
 },
-"gh8497651": {
-"dept": "CLM",
-"first_seen": "2026-12-21",
-"loc": "Herzliya, Tel Aviv District, Israel",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "R&D Group Manager, CLM",
-"url": "https://www.payoneer.com/careers/position/8497651/?gh_jid=8497651"
-},
 "gh8497705": {
 "dept": "Core AI",
 "first_seen": "2026-12-21",
@@ -1135,6 +1117,18 @@
 ],
 "title": "AI Engineer",
 "url": "https://www.payoneer.com/careers/position/8497705/?gh_jid=8497705"
+},
+"gh8501185": {
+"dept": "People",
+"first_seen": "2026-12-28",
+"loc": "Shenzhen, China",
+"pay": null,
+"terms": [
+"SuccessFactors"
+],
+"themes": [],
+"title": "People Partner",
+"url": "https://www.payoneer.com/careers/position/8501185/?gh_jid=8501185"
 },
 "gh8505591": {
 "dept": "Business Applications",
@@ -1157,5 +1151,72 @@
 "themes": [],
 "title": "Customer Success Manager, APAC",
 "url": "https://www.payoneer.com/careers/position/8505651/?gh_jid=8505651"
+},
+"gh8508664": {
+"dept": "OPS CJ Customer Care",
+"first_seen": "2026-12-28",
+"loc": "Seoul, South Korea",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Customer Care Specialist (JP-Speaking)",
+"url": "https://www.payoneer.com/careers/position/8508664/?gh_jid=8508664"
+},
+"gh8508791": {
+"dept": "IT & Security",
+"first_seen": "2026-12-28",
+"loc": "Herzliya, Tel Aviv District, Israel",
+"pay": null,
+"terms": [
+"ArgoCD",
+"DevSecOps",
+"GitOps",
+"HashiCorp",
+"MongoDB",
+"PowerShell",
+"RabbitMQ",
+"SonarQube"
+],
+"themes": [],
+"title": "DevSecOps Engineer",
+"url": "https://www.payoneer.com/careers/position/8508791/?gh_jid=8508791"
+},
+"gh8508793": {
+"dept": "IT & Security",
+"first_seen": "2026-12-28",
+"loc": "Herzliya, Tel Aviv District, Israel",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Cyber Security GRC Specialist",
+"url": "https://www.payoneer.com/careers/position/8508793/?gh_jid=8508793"
+},
+"gh8508795": {
+"dept": "IT & Security",
+"first_seen": "2026-12-28",
+"loc": "Herzliya, Tel Aviv District, Israel",
+"pay": null,
+"terms": [
+"Manager"
+],
+"themes": [],
+"title": "Cyber Security GRC Program Manager",
+"url": "https://www.payoneer.com/careers/position/8508795/?gh_jid=8508795"
+},
+"gh8509063": {
+"dept": "IT & Security",
+"first_seen": "2026-12-28",
+"loc": "Gurugram, India",
+"pay": null,
+"terms": [
+"AppSec",
+"DevSecOps",
+"SonarQube"
+],
+"themes": [
+"ai"
+],
+"title": "Application Security Engineer",
+"url": "https://www.payoneer.com/careers/position/8509063/?gh_jid=8509063"
 }
 }

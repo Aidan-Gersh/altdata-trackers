@@ -54,20 +54,6 @@
 "title": "Principal Product Manager, Identity & Trust",
 "url": "https://job-boards.greenhouse.io/life360/jobs/8895619002"
 },
-"gh8919899002": {
-"dept": "Analytics",
-"first_seen": "2026-12-17",
-"loc": "Remote, USA",
-"pay": 186500.0,
-"terms": [
-"PyMC"
-],
-"themes": [
-"ai"
-],
-"title": "Staff Decision Scientist, Advanced Analytics",
-"url": "https://job-boards.greenhouse.io/life360/jobs/8919899002"
-},
 "gh8926130002": {
 "dept": "Marketing",
 "first_seen": "2026-12-17",
@@ -282,16 +268,6 @@
 ],
 "title": "Mid Market Platform Partner",
 "url": "https://job-boards.greenhouse.io/life360/jobs/8969284002"
-},
-"gh8969803002": {
-"dept": "Human Resources",
-"first_seen": "2026-12-17",
-"loc": "Remote, USA",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Sr. People Workflows Engineer (Contractor)",
-"url": "https://job-boards.greenhouse.io/life360/jobs/8969803002"
 },
 "gh8972918002": {
 "dept": "Marketing",
@@ -511,5 +487,31 @@
 "themes": [],
 "title": "Senior Client Partner, Programmatic - Chicago/LA",
 "url": "https://job-boards.greenhouse.io/life360/jobs/8989860002"
+},
+"gh8996021002": {
+"dept": "Ads",
+"first_seen": "2026-12-28",
+"loc": "Remote, USA",
+"pay": 214500.0,
+"terms": [
+"OpenRTB",
+"Tier 3"
+],
+"themes": [],
+"title": "Senior Manager, Ad Monetization",
+"url": "https://job-boards.greenhouse.io/life360/jobs/8996021002"
+},
+"gh8996092002": {
+"dept": "Sales",
+"first_seen": "2026-12-28",
+"loc": "Remote, USA",
+"pay": 135750.0,
+"terms": [
+"Tier 3",
+"TikTok"
+],
+"themes": [],
+"title": "Channel Marketing Manager, BLE/Tile, Device Sales",
+"url": "https://job-boards.greenhouse.io/life360/jobs/8996092002"
 }
 }

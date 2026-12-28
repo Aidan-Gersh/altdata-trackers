@@ -195,16 +195,6 @@
 "title": "Associate, Strategic Finance",
 "url": "https://oscarhealth.com/careers/jobs?gh_jid=8013108"
 },
-"gh8023759": {
-"dept": "Actuarial",
-"first_seen": "2026-12-17",
-"loc": "Remote",
-"pay": 142648.5,
-"terms": [],
-"themes": [],
-"title": "Associate, Medical Economics",
-"url": "https://oscarhealth.com/careers/jobs?gh_jid=8023759"
-},
 "gh8077729": {
 "dept": "People",
 "first_seen": "2026-12-17",
@@ -276,16 +266,6 @@
 "themes": [],
 "title": "Pharmacy Technician Supervisor - Prior Authorization",
 "url": "https://oscarhealth.com/careers/jobs?gh_jid=8163102"
-},
-"gh8168152": {
-"dept": "Member Programs",
-"first_seen": "2026-12-17",
-"loc": "New York, New York, United States",
-"pay": 135947.0,
-"terms": [],
-"themes": [],
-"title": "Manager, Process Improvement",
-"url": "https://oscarhealth.com/careers/jobs?gh_jid=8168152"
 },
 "gh8178715": {
 "dept": "Member Programs",
@@ -375,21 +355,11 @@
 "dept": "Business Operations",
 "first_seen": "2026-12-17",
 "loc": "Remote",
-"pay": 107829.5,
+"pay": 131792.0,
 "terms": [],
 "themes": [],
-"title": "Manager, Network Contracting (Southeast Region)",
+"title": "Manager, Network Contracting",
 "url": "https://oscarhealth.com/careers/jobs?gh_jid=8241463"
-},
-"gh8241543": {
-"dept": "Finance",
-"first_seen": "2026-12-17",
-"loc": "Remote",
-"pay": 189560.5,
-"terms": [],
-"themes": [],
-"title": "Associate Director, FP&A",
-"url": "https://oscarhealth.com/careers/jobs?gh_jid=8241543"
 },
 "gh8245236": {
 "dept": "Oscar Medical Group",
@@ -480,7 +450,7 @@
 "dept": "Actuarial",
 "first_seen": "2026-12-17",
 "loc": "New York, New York, United States",
-"pay": 117757.0,
+"pay": null,
 "terms": [],
 "themes": [],
 "title": "Sr. Analyst, Actuarial - Reserving",
@@ -530,28 +500,6 @@
 "title": "Senior Manager, Actuarial",
 "url": "https://oscarhealth.com/careers/jobs?gh_jid=8286949"
 },
-"gh8301036": {
-"dept": "Member Programs",
-"first_seen": "2026-12-17",
-"loc": "Tempe, Arizona, United States",
-"pay": 122352.0,
-"terms": [],
-"themes": [],
-"title": "Manager, Process Improvement",
-"url": "https://oscarhealth.com/careers/jobs?gh_jid=8301036"
-},
-"gh8301400": {
-"dept": "Data",
-"first_seen": "2026-12-17",
-"loc": "New York, New York, United States",
-"pay": 229770.0,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Director, Analytics Engineering",
-"url": "https://oscarhealth.com/careers/jobs?gh_jid=8301400"
-},
 "gh8301410": {
 "dept": "Insurance Operations",
 "first_seen": "2026-12-17",
@@ -599,20 +547,8 @@
 "Operations"
 ],
 "themes": [],
-"title": "Analyst, Risk Adjustment",
+"title": "Operations Specialist, Risk Adjustment",
 "url": "https://oscarhealth.com/careers/jobs?gh_jid=8303591"
-},
-"gh8303620": {
-"dept": "Member Programs",
-"first_seen": "2026-12-17",
-"loc": "New York, New York, United States",
-"pay": 117757.0,
-"terms": [
-"Management"
-],
-"themes": [],
-"title": "Associate, Member and Provider Programs",
-"url": "https://oscarhealth.com/careers/jobs?gh_jid=8303620"
 },
 "gh8303649": {
 "dept": "Insurance Operations",
@@ -709,28 +645,6 @@
 "title": "Senior Analyst, Configuration",
 "url": "https://oscarhealth.com/careers/jobs?gh_jid=8324403"
 },
-"gh8326122": {
-"dept": "Member Programs",
-"first_seen": "2026-12-17",
-"loc": "Dallas, Texas, United States",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Director, Pharmacy Operations Strategy & Integration",
-"url": "https://oscarhealth.com/careers/jobs?gh_jid=8326122"
-},
-"gh8330840": {
-"dept": "Member Programs",
-"first_seen": "2026-12-17",
-"loc": "Tempe, Arizona, United States",
-"pay": 105981.0,
-"terms": [
-"Management"
-],
-"themes": [],
-"title": "Associate, Member and Provider Programs",
-"url": "https://oscarhealth.com/careers/jobs?gh_jid=8330840"
-},
 "gh8334493": {
 "dept": "Product & Design",
 "first_seen": "2026-12-17",
@@ -807,6 +721,16 @@
 "title": "1099 Supervising Physician - APP Supervision",
 "url": "https://oscarhealth.com/careers/jobs?gh_jid=8351173"
 },
+"gh8353038": {
+"dept": "Value Capture",
+"first_seen": "2026-12-28",
+"loc": "Remote",
+"pay": 87121.0,
+"terms": [],
+"themes": [],
+"title": "Risk Adjustment Coder Specialist",
+"url": "https://oscarhealth.com/careers/jobs?gh_jid=8353038"
+},
 "gh8353636": {
 "dept": "Product & Design",
 "first_seen": "2026-12-17",
@@ -850,16 +774,6 @@
 "themes": [],
 "title": "Manager, Service Transformation",
 "url": "https://oscarhealth.com/careers/jobs?gh_jid=8359727"
-},
-"gh8375249": {
-"dept": "Finance",
-"first_seen": "2026-12-17",
-"loc": "New York, New York, United States",
-"pay": 189560.5,
-"terms": [],
-"themes": [],
-"title": "Associate Director, FP&A",
-"url": "https://oscarhealth.com/careers/jobs?gh_jid=8375249"
 },
 "gh8379628": {
 "dept": "Product & Design",
@@ -1008,20 +922,6 @@
 ],
 "title": "Director, Data Science - Personalization",
 "url": "https://oscarhealth.com/careers/jobs?gh_jid=8386374"
-},
-"gh8386377": {
-"dept": "Data",
-"first_seen": "2026-12-17",
-"loc": "New York, New York, United States",
-"pay": 208708.0,
-"terms": [
-"Engineer II"
-],
-"themes": [
-"ai"
-],
-"title": "Senior Data Engineer II",
-"url": "https://oscarhealth.com/careers/jobs?gh_jid=8386377"
 },
 "gh8386380": {
 "dept": "Data",
@@ -1253,7 +1153,7 @@
 "url": "https://oscarhealth.com/careers/jobs?gh_jid=8407160"
 },
 "gh8407472": {
-"dept": "Executive",
+"dept": "Early Career Programs",
 "first_seen": "2026-12-17",
 "loc": "New York, New York, United States",
 "pay": null,
@@ -1283,7 +1183,7 @@
 "url": "https://oscarhealth.com/careers/jobs?gh_jid=8412428"
 },
 "gh8414269": {
-"dept": "Corporate Strategy",
+"dept": "Early Career Programs",
 "first_seen": "2026-12-17",
 "loc": "New York, New York, United States",
 "pay": null,
@@ -1576,6 +1476,16 @@
 "title": "Associate, Configuration Process Improvement",
 "url": "https://oscarhealth.com/careers/jobs?gh_jid=8471130"
 },
+"gh8471265": {
+"dept": "Virtual",
+"first_seen": "2026-12-28",
+"loc": "Remote",
+"pay": 87797.0,
+"terms": [],
+"themes": [],
+"title": "Bilingual Registered Nurse - Oscar Virtual Care",
+"url": "https://oscarhealth.com/careers/jobs?gh_jid=8471265"
+},
 "gh8474778": {
 "dept": "Data",
 "first_seen": "2026-12-21",
@@ -1587,7 +1497,7 @@
 "url": "https://oscarhealth.com/careers/jobs?gh_jid=8474778"
 },
 "gh8477458": {
-"dept": "Templates Only",
+"dept": "Partnerships",
 "first_seen": "2026-12-21",
 "loc": "Ohio, United States",
 "pay": 85000.0,
@@ -1598,8 +1508,18 @@
 "title": "Workplace Benefits Growth Manager",
 "url": "https://oscarhealth.com/careers/jobs?gh_jid=8477458"
 },
+"gh8484120": {
+"dept": "Early Career Programs",
+"first_seen": "2026-12-28",
+"loc": "New York, New York, United States",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Product Design Intern",
+"url": "https://oscarhealth.com/careers/jobs?gh_jid=8484120"
+},
 "gh8484122": {
-"dept": "Product & Design",
+"dept": "Early Career Programs",
 "first_seen": "2026-12-17",
 "loc": "New York, New York, United States",
 "pay": null,
@@ -1632,21 +1552,11 @@
 "title": "Senior Operations Specialist - People Team",
 "url": "https://oscarhealth.com/careers/jobs?gh_jid=8484130"
 },
-"gh8484136": {
-"dept": "Insurance Operations",
-"first_seen": "2026-12-17",
-"loc": "New York, New York, United States",
-"pay": 73217.5,
-"terms": [],
-"themes": [],
-"title": "Claims Team Lead",
-"url": "https://oscarhealth.com/careers/jobs?gh_jid=8484136"
-},
 "gh8484142": {
 "dept": "Member Programs",
 "first_seen": "2026-12-21",
 "loc": "New York, New York, United States",
-"pay": null,
+"pay": 123912.5,
 "terms": [],
 "themes": [],
 "title": "Associate, Affordability",
@@ -1775,7 +1685,7 @@
 "url": "https://oscarhealth.com/careers/jobs?gh_jid=8495810"
 },
 "gh8498537": {
-"dept": "Templates Only",
+"dept": "Partnerships",
 "first_seen": "2026-12-21",
 "loc": "North Carolina, United States",
 "pay": 85000.0,
@@ -1787,7 +1697,7 @@
 "url": "https://oscarhealth.com/careers/jobs?gh_jid=8498537"
 },
 "gh8498549": {
-"dept": "Templates Only",
+"dept": "Partnerships",
 "first_seen": "2026-12-21",
 "loc": "Georgia, United States",
 "pay": 85000.0,
@@ -1798,6 +1708,16 @@
 "title": "Workplace Benefits Growth Manager",
 "url": "https://oscarhealth.com/careers/jobs?gh_jid=8498549"
 },
+"gh8499009": {
+"dept": "Member Programs",
+"first_seen": "2026-12-28",
+"loc": "Remote",
+"pay": 208635.5,
+"terms": [],
+"themes": [],
+"title": "Associate Director, Member Experience Strategy",
+"url": "https://oscarhealth.com/careers/jobs?gh_jid=8499009"
+},
 "gh8499132": {
 "dept": "People",
 "first_seen": "2026-12-21",
@@ -1807,5 +1727,15 @@
 "themes": [],
 "title": "Senior Operations Specialist - People Team",
 "url": "https://oscarhealth.com/careers/jobs?gh_jid=8499132"
+},
+"gh8510208": {
+"dept": "Corporate Strategy",
+"first_seen": "2026-12-28",
+"loc": "New York, New York, United States",
+"pay": 277638.5,
+"terms": [],
+"themes": [],
+"title": "Senior Director, Lucie Strategy & Marketplace Growth",
+"url": "https://oscarhealth.com/careers/jobs?gh_jid=8510208"
 }
 }

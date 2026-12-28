@@ -1,4 +1,14 @@
 {
+"gh5694272": {
+"dept": "Sales",
+"first_seen": "2026-12-28",
+"loc": "US - Remote",
+"pay": 310000.0,
+"terms": [],
+"themes": [],
+"title": "Enterprise Account Executive",
+"url": "https://www.asana.com/jobs/apply/5694272?gh_jid=5694272"
+},
 "gh6981655": {
 "dept": "Sales",
 "first_seen": "2026-12-17",
@@ -82,18 +92,6 @@
 "title": "Product Designer, Coordinate",
 "url": "https://www.asana.com/jobs/apply/7587002?gh_jid=7587002"
 },
-"gh7776446": {
-"dept": "Product Engineering",
-"first_seen": "2026-12-17",
-"loc": "Vancouver, BC",
-"pay": 225500.0,
-"terms": [],
-"themes": [
-"ai"
-],
-"title": "Technical Lead, API",
-"url": "https://www.asana.com/jobs/apply/7776446?gh_jid=7776446"
-},
 "gh7821585": {
 "dept": "Security Operations",
 "first_seen": "2026-12-17",
@@ -103,6 +101,18 @@
 "themes": [],
 "title": "Third Party Risk Management Lead",
 "url": "https://www.asana.com/jobs/apply/7821585?gh_jid=7821585"
+},
+"gh7895699": {
+"dept": "Product Engineering",
+"first_seen": "2026-12-28",
+"loc": "Vancouver, BC",
+"pay": 225500.0,
+"terms": [],
+"themes": [
+"ai"
+],
+"title": "Staff Software Engineer, APIs",
+"url": "https://www.asana.com/jobs/apply/7895699?gh_jid=7895699"
 },
 "gh7962306": {
 "dept": "Product Engineering",
@@ -211,7 +221,7 @@
 "url": "https://www.asana.com/jobs/apply/7979918?gh_jid=7979918"
 },
 "gh8027399": {
-"dept": "Field Readiness & CoE",
+"dept": "Revenue Solutions",
 "first_seen": "2026-12-17",
 "loc": "Dublin",
 "pay": null,
@@ -371,30 +381,6 @@
 "title": "Renewals Manager",
 "url": "https://www.asana.com/jobs/apply/8189734?gh_jid=8189734"
 },
-"gh8194380": {
-"dept": "AI GTM",
-"first_seen": "2026-12-17",
-"loc": "San Francisco",
-"pay": 310000.0,
-"terms": [],
-"themes": [
-"launch",
-"pricing",
-"ai"
-],
-"title": "AI GTM Account Executive",
-"url": "https://www.asana.com/jobs/apply/8194380?gh_jid=8194380"
-},
-"gh8194410": {
-"dept": "Professional Services & Paid Support",
-"first_seen": "2026-12-17",
-"loc": "Chicago",
-"pay": 128000.0,
-"terms": [],
-"themes": [],
-"title": "Technical Consultant",
-"url": "https://www.asana.com/jobs/apply/8194410?gh_jid=8194410"
-},
 "gh8212172": {
 "dept": "Foundations Engineering",
 "first_seen": "2026-12-17",
@@ -530,16 +516,6 @@
 "title": "Senior Software Engineer",
 "url": "https://www.asana.com/jobs/apply/8264096?gh_jid=8264096"
 },
-"gh8282422": {
-"dept": "Revenue Solutions",
-"first_seen": "2026-12-17",
-"loc": "Chicago",
-"pay": 122500.0,
-"terms": [],
-"themes": [],
-"title": "Sales Engineer",
-"url": "https://www.asana.com/jobs/apply/8282422?gh_jid=8282422"
-},
 "gh8282518": {
 "dept": "Legal",
 "first_seen": "2026-12-17",
@@ -628,6 +604,16 @@
 "title": "Head of Global Campaigns",
 "url": "https://www.asana.com/jobs/apply/8303385?gh_jid=8303385"
 },
+"gh8304422": {
+"dept": "Revenue Solutions",
+"first_seen": "2026-12-28",
+"loc": "Chicago",
+"pay": 122500.0,
+"terms": [],
+"themes": [],
+"title": "Sales Engineer, L3",
+"url": "https://www.asana.com/jobs/apply/8304422?gh_jid=8304422"
+},
 "gh8304535": {
 "dept": "Professional Services & Paid Support",
 "first_seen": "2026-12-17",
@@ -699,19 +685,6 @@
 ],
 "title": "Senior Data Scientist",
 "url": "https://www.asana.com/jobs/apply/8316267?gh_jid=8316267"
-},
-"gh8317270": {
-"dept": "Vertical Sales",
-"first_seen": "2026-12-17",
-"loc": "New York City",
-"pay": 310500.0,
-"terms": [
-"FinServ",
-"FinTech"
-],
-"themes": [],
-"title": "Enterprise Account Executive, Healthcare",
-"url": "https://www.asana.com/jobs/apply/8317270?gh_jid=8317270"
 },
 "gh8318702": {
 "dept": "Product Management",
@@ -1086,17 +1059,18 @@
 "title": "SEC Reporting and Equity Accounting Manager",
 "url": "https://www.asana.com/jobs/apply/8386666?gh_jid=8386666"
 },
-"gh8411739": {
-"dept": "Workplace",
-"first_seen": "2026-12-17",
-"loc": "Warsaw",
-"pay": null,
+"gh8414889": {
+"dept": "Vertical Sales",
+"first_seen": "2026-12-28",
+"loc": "US NY - Remote",
+"pay": 310500.0,
 "terms": [
-"MacBooks"
+"FinServ",
+"FinTech"
 ],
 "themes": [],
-"title": "Workplace Lead",
-"url": "https://www.asana.com/jobs/apply/8411739?gh_jid=8411739"
+"title": "Enterprise Account Executive, Vertical Markets",
+"url": "https://www.asana.com/jobs/apply/8414889?gh_jid=8414889"
 },
 "gh8414935": {
 "dept": "Vertical Sales",
@@ -1152,16 +1126,6 @@
 "themes": [],
 "title": "Part Time Workplace Coordinator - Vancouver",
 "url": "https://www.asana.com/jobs/apply/8418172?gh_jid=8418172"
-},
-"gh8418174": {
-"dept": "Enterprise Sales",
-"first_seen": "2026-12-17",
-"loc": "US CA - Remote",
-"pay": 310000.0,
-"terms": [],
-"themes": [],
-"title": "Enterprise Account Executive",
-"url": "https://www.asana.com/jobs/apply/8418174?gh_jid=8418174"
 },
 "gh8431829": {
 "dept": "Enterprise Sales",
@@ -1299,6 +1263,16 @@
 "title": "Corporate Account Executive",
 "url": "https://www.asana.com/jobs/apply/8458875?gh_jid=8458875"
 },
+"gh8464829": {
+"dept": "Vertical Sales",
+"first_seen": "2026-12-28",
+"loc": "Chicago",
+"pay": 263500.0,
+"terms": [],
+"themes": [],
+"title": "Emerging Enterprise Account Executive",
+"url": "https://www.asana.com/jobs/apply/8464829?gh_jid=8464829"
+},
 "gh8465352": {
 "dept": "Finance & Accounting",
 "first_seen": "2026-12-17",
@@ -1396,5 +1370,61 @@
 "themes": [],
 "title": "Senior Software Engineer, Product",
 "url": "https://www.asana.com/jobs/apply/8496458?gh_jid=8496458"
+},
+"gh8512417": {
+"dept": "Marketing",
+"first_seen": "2026-12-28",
+"loc": "Germany - Remote",
+"pay": null,
+"terms": [
+"TikTok"
+],
+"themes": [
+"ai"
+],
+"title": "Evangelist",
+"url": "https://www.asana.com/jobs/apply/8512417?gh_jid=8512417"
+},
+"gh8512551": {
+"dept": "Marketing",
+"first_seen": "2026-12-28",
+"loc": "Dublin",
+"pay": null,
+"terms": [
+"TikTok"
+],
+"themes": [
+"ai"
+],
+"title": "Evangelist",
+"url": "https://www.asana.com/jobs/apply/8512551?gh_jid=8512551"
+},
+"gh8512552": {
+"dept": "Marketing",
+"first_seen": "2026-12-28",
+"loc": "Paris",
+"pay": null,
+"terms": [
+"TikTok"
+],
+"themes": [
+"ai"
+],
+"title": "Evangelist",
+"url": "https://www.asana.com/jobs/apply/8512552?gh_jid=8512552"
+},
+"gh8512553": {
+"dept": "Marketing",
+"first_seen": "2026-12-28",
+"loc": "Warsaw",
+"pay": null,
+"terms": [
+"TikTok"
+],
+"themes": [
+"ai"
+],
+"title": "Evangelist",
+"url": "https://www.asana.com/jobs/apply/8512553?gh_jid=8512553"
 }
 }

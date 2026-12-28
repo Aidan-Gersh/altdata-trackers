@@ -43,16 +43,6 @@
 "title": "Configuration and Data Management Specialist",
 "url": "https://job-boards.greenhouse.io/archer56/jobs/7593784003"
 },
-"gh7615926003": {
-"dept": "Design Advanced & Production",
-"first_seen": "2026-12-17",
-"loc": "South East Hampshire, UK",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "UX Product Designer ",
-"url": "https://job-boards.greenhouse.io/archer56/jobs/7615926003"
-},
 "gh7631484003": {
 "dept": "Digital Transformation Office (DTO)",
 "first_seen": "2026-12-17",
@@ -258,18 +248,6 @@
 "title": "Senior Manager, Loads & Dynamics",
 "url": "https://job-boards.greenhouse.io/archer56/jobs/7789387003"
 },
-"gh7793193003": {
-"dept": "San Jose Tech Ops EPS",
-"first_seen": "2026-12-17",
-"loc": "San Jose, California, United States",
-"pay": null,
-"terms": [],
-"themes": [
-"launch"
-],
-"title": "Lead Powertrain (EPS) Manufacturing Technician",
-"url": "https://job-boards.greenhouse.io/archer56/jobs/7793193003"
-},
 "gh7798881003": {
 "dept": "AI Products",
 "first_seen": "2026-12-17",
@@ -326,18 +304,6 @@
 "title": "Staff Design Engineer, UAS Programs",
 "url": "https://job-boards.greenhouse.io/archer56/jobs/7817931003"
 },
-"gh7817933003": {
-"dept": "Special Projects Group",
-"first_seen": "2026-12-17",
-"loc": "San Jose, California, United States",
-"pay": 200200.0,
-"terms": [
-"Execution"
-],
-"themes": [],
-"title": "Staff Engineering Program Manager, UAS Programs",
-"url": "https://job-boards.greenhouse.io/archer56/jobs/7817933003"
-},
 "gh7817935003": {
 "dept": "Special Projects Group",
 "first_seen": "2026-12-17",
@@ -380,7 +346,7 @@
 "pay": null,
 "terms": [],
 "themes": [],
-"title": "Sr. Wiring Technician",
+"title": "Wiring Technician",
 "url": "https://job-boards.greenhouse.io/archer56/jobs/7836104003"
 },
 "gh7836107003": {
@@ -443,19 +409,6 @@
 "title": "Electrical Engineer, Wiring Design",
 "url": "https://job-boards.greenhouse.io/archer56/jobs/7886849003"
 },
-"gh7921071003": {
-"dept": "Executive",
-"first_seen": "2026-12-17",
-"loc": "San Jose, California, United States",
-"pay": 260000.0,
-"terms": [
-"AlphaSense",
-"PitchBook"
-],
-"themes": [],
-"title": "Corporate Development Director",
-"url": "https://job-boards.greenhouse.io/archer56/jobs/7921071003"
-},
 "gh7976316003": {
 "dept": "Hybrid ",
 "first_seen": "2026-12-17",
@@ -484,20 +437,6 @@
 "themes": [],
 "title": "Vehicle Architect \u2014 Conceptual Sizing",
 "url": "https://job-boards.greenhouse.io/archer56/jobs/7976319003"
-},
-"gh7984475003": {
-"dept": "Plane Finder",
-"first_seen": "2026-12-17",
-"loc": "South East Hampshire, UK",
-"pay": null,
-"terms": [
-"Real 0"
-],
-"themes": [
-"ai"
-],
-"title": "Staff Software Engineer, Android",
-"url": "https://job-boards.greenhouse.io/archer56/jobs/7984475003"
 },
 "gh7985643003": {
 "dept": "Flight Test and Operational Safety",
@@ -634,19 +573,6 @@
 "themes": [],
 "title": "Equity Manager ",
 "url": "https://job-boards.greenhouse.io/archer56/jobs/8077822003"
-},
-"gh8166600003": {
-"dept": "High Voltage Power & Ground Service (Battery)",
-"first_seen": "2026-12-17",
-"loc": "San Jose, California, United States",
-"pay": 146750.0,
-"terms": [
-"Management",
-"Responsibilities 1"
-],
-"themes": [],
-"title": "Lead Supply Chain Manager",
-"url": "https://job-boards.greenhouse.io/archer56/jobs/8166600003"
 },
 "gh8199293003": {
 "dept": "Program Management",

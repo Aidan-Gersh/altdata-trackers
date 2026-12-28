@@ -9,6 +9,16 @@
 "title": "General Manager, LATAM (Sales & Partners)",
 "url": "https://jobs.ashbyhq.com/amplitude/0104b973-7037-48c8-a263-2131e186a561"
 },
+"ab07945e8c-e957-43d0-a563-b5912be838ae": {
+"dept": "Sales",
+"first_seen": "2026-12-28",
+"loc": "San Francisco ",
+"pay": 201500.0,
+"terms": [],
+"themes": [],
+"title": "Solutions Consultant, Emerging Enterprise - West",
+"url": "https://jobs.ashbyhq.com/amplitude/07945e8c-e957-43d0-a563-b5912be838ae"
+},
 "ab0a3d707a-5926-4e44-b90f-78cf595e3882": {
 "dept": "CFO",
 "first_seen": "2026-12-17",
@@ -30,18 +40,6 @@
 ],
 "title": "Senior Technical Success Manager, Strategic - West",
 "url": "https://jobs.ashbyhq.com/amplitude/0a6bb796-6b68-4925-afc8-b5b36d0de54e"
-},
-"ab0db29d7f-ec01-437c-b06c-6ac20239f65e": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "New York City",
-"pay": 242500.0,
-"terms": [
-"First 90"
-],
-"themes": [],
-"title": "Senior Sales Engineer - Enterprise",
-"url": "https://jobs.ashbyhq.com/amplitude/0db29d7f-ec01-437c-b06c-6ac20239f65e"
 },
 "ab10e009bb-1c27-4e01-8221-a706fc065e58": {
 "dept": "Engineering",
@@ -239,16 +237,6 @@
 "title": "Software Engineer I, Session Replay - Infrastructure",
 "url": "https://jobs.ashbyhq.com/amplitude/6188144e-15cc-4044-aba8-6f5e9e33291f"
 },
-"ab6f6a079c-db57-41ea-9c64-23bc190b6077": {
-"dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "London",
-"pay": null,
-"terms": [],
-"themes": [],
-"title": "Major Enterprise Account Executive",
-"url": "https://jobs.ashbyhq.com/amplitude/6f6a079c-db57-41ea-9c64-23bc190b6077"
-},
 "ab70e2f3f0-71fd-473e-9c69-c6ed937ca57d": {
 "dept": "Marketing",
 "first_seen": "2026-12-17",
@@ -325,15 +313,15 @@
 "title": "Emerging Enterprise Account Executive",
 "url": "https://jobs.ashbyhq.com/amplitude/9317659a-09d9-4b7c-859e-6f5e3225da92"
 },
-"aba25d1c02-2830-4983-a1c5-86409622a702": {
+"ab9a1c7a02-43ec-4c50-b769-861e36333d80": {
 "dept": "Sales",
-"first_seen": "2026-12-17",
-"loc": "Singapore",
-"pay": null,
+"first_seen": "2026-12-28",
+"loc": "San Francisco ",
+"pay": 232500.0,
 "terms": [],
 "themes": [],
-"title": "Senior Sales Engineer (ROA)",
-"url": "https://jobs.ashbyhq.com/amplitude/a25d1c02-2830-4983-a1c5-86409622a702"
+"title": "Senior Solutions Consultant, Emerging Enterprise - West",
+"url": "https://jobs.ashbyhq.com/amplitude/9a1c7a02-43ec-4c50-b769-861e36333d80"
 },
 "aba3332f8c-ad59-4693-b517-697b5030d521": {
 "dept": "Engineering",
@@ -490,6 +478,16 @@
 "title": "Lead Sales Engineer, Strategic Accounts - West",
 "url": "https://jobs.ashbyhq.com/amplitude/efa1d22a-de50-438c-8b6f-a65702241fa9"
 },
+"abf1863e68-ad89-4fe1-8d37-94020e994b36": {
+"dept": "Sales",
+"first_seen": "2026-12-28",
+"loc": "Remote-South Korea",
+"pay": null,
+"terms": [],
+"themes": [],
+"title": "Partner Sales Manager (Korea)",
+"url": "https://jobs.ashbyhq.com/amplitude/f1863e68-ad89-4fe1-8d37-94020e994b36"
+},
 "abf8fa9a4c-82a6-4ce3-9b39-8786e74aca32": {
 "dept": "Engineering",
 "first_seen": "2026-12-17",
@@ -499,7 +497,7 @@
 "Top 10"
 ],
 "themes": [],
-"title": "Staff Secruity Software Engineer ",
+"title": "Staff Security Engineer ",
 "url": "https://jobs.ashbyhq.com/amplitude/f8fa9a4c-82a6-4ce3-9b39-8786e74aca32"
 },
 "abfa3b877a-1bc7-4cbd-b816-45e54c1e19ef": {
