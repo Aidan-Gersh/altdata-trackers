@@ -4,36 +4,8 @@ PRODID:-//altdata-watchers//catalyst calendar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Market events
 BEGIN:VEVENT
-UID:52d3a48f8702be7ca313f4e6ee8aa86a@altdata-watchers
-DTSTAMP:20261221T143024Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:FLEX: Spinoff: FLEX LTD.: record date
-DESCRIPTION:exact. Record date set for Dec. 21\, 2026\, with distribution 
- expected Jan. 4\, 2027\nSource: 8-K filed 2026-12-11 https://www.sec.gov/
- Archives/edgar/data/866374/000086637426000048/axflexx121126_sporexhcappr.
- htm
-URL:https://www.sec.gov/Archives/edgar/data/866374/000086637426000048/axfl
- exx121126_sporexhcappr.htm
-END:VEVENT
-BEGIN:VEVENT
-UID:0c1111660b9f38baca32796ae095db6a@altdata-watchers
-DTSTAMP:20261221T143024Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:PRAX: FDA decision (PDUFA): Praxis Precision Medicines\, Inc.\, SC
- N2A
-DESCRIPTION:exact. 56 D E V E L O P M E N T A L & E P I L E P T I C E N C 
- E P H A L O P A T H I E S Relutrigine First medicine designed for SCN2A a
- nd SCN8A DEEs Dec 27\, 2026 PDUFA date\nSource: 8-K filed 2026-11-12 http
- s://www.sec.gov/Archives/edgar/data/1689548/000168954826000091/praxis_inv
- estorxdayx2026.htm
-URL:https://www.sec.gov/Archives/edgar/data/1689548/000168954826000091/pra
- xis_investorxdayx2026.htm
-END:VEVENT
-BEGIN:VEVENT
 UID:cb4d82cc8a622ea6ca5473f40d45d3c9@altdata-watchers
-DTSTAMP:20261221T143024Z
+DTSTAMP:20261228T143758Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:TZIC: Spinoff: Trinzic\, Inc.: record date
@@ -47,7 +19,7 @@ URL:https://www.sec.gov/Archives/edgar/data/2101664/000114036126048341/ny2
 END:VEVENT
 BEGIN:VEVENT
 UID:ad0a6b5b9827616d4ec9fa92354faab6@altdata-watchers
-DTSTAMP:20261221T143024Z
+DTSTAMP:20261228T143758Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:~CRMD: FDA decision (PDUFA): CorMedix Inc. (window to Mar 31)
@@ -59,7 +31,7 @@ URL:https://www.sec.gov/Archives/edgar/data/1410098/000121390026120016/ea0
 END:VEVENT
 BEGIN:VEVENT
 UID:ccd0ccb112d0de6bbf293d5fc0f4e10e@altdata-watchers
-DTSTAMP:20261221T143024Z
+DTSTAMP:20261228T143758Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:~ANAB: FDA decision (PDUFA): ANAPTYSBIO\, INC\, Quimilza (window t
@@ -75,7 +47,7 @@ URL:https://www.sec.gov/Archives/edgar/data/1370053/000119312526458461/ana
 END:VEVENT
 BEGIN:VEVENT
 UID:77476738ba8174c5e367119551808152@altdata-watchers
-DTSTAMP:20261221T143024Z
+DTSTAMP:20261228T143758Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:~BSEM: Investor day: BioStem Technologies\, Inc. (window to Mar 31
@@ -88,35 +60,48 @@ URL:https://www.sec.gov/Archives/edgar/data/1658678/000119312526489704/bse
  m-ex99_1.htm
 END:VEVENT
 BEGIN:VEVENT
+UID:b0831b520c506924f5859d4a37b9dab5@altdata-watchers
+DTSTAMP:20261228T143758Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:TZIC: Spinoff: Trinzic\, Inc.: distribution
+DESCRIPTION:exact. Following the Spin-Off\, Trinzic common stock is expect
+ ed to begin “regular way” trading on the NYSE on Monday\, January 4\,
+  2027\, under the symbol “TZIC.”\nSource: 8-K filed 2026-12-16 https:
+ //www.sec.gov/Archives/edgar/data/2101664/000114036126048341/ny20061458x1
+ 4_ex99-3.htm
+URL:https://www.sec.gov/Archives/edgar/data/2101664/000114036126048341/ny2
+ 0061458x14_ex99-3.htm
+END:VEVENT
+BEGIN:VEVENT
 UID:78278d5b1e4dd68ac866c4c8aae1465c@altdata-watchers
-DTSTAMP:20261221T143024Z
+DTSTAMP:20261228T143758Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:KBR: Spinoff: KBR\, INC.: distribution
 DESCRIPTION:exact. Following the Spin-Off\, Trinzic common stock is expect
- ed to begin “regular way” trading on the NYSE on Monday\, January 4\,
-  2027\, under the symbol “TZIC.”\nSource: 8-K filed 2026-12-16 https:
- //www.sec.gov/Archives/edgar/data/1357615/000114036126048343/ef20087755_e
- x99-1.htm
+ ed to begin “regular way” trading on the NYSE on January 4\, 2027\, u
+ nder the symbol “TZIC”.\nSource: 8-K filed 2026-12-16 https://www.sec
+ .gov/Archives/edgar/data/1357615/000114036126048343/ef20087755_8k.htm
 URL:https://www.sec.gov/Archives/edgar/data/1357615/000114036126048343/ef2
- 0087755_ex99-1.htm
+ 0087755_8k.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:a8bb978267721ffada2be2333e0ecba5@altdata-watchers
-DTSTAMP:20261221T143024Z
+UID:52d3a48f8702be7ca313f4e6ee8aa86a@altdata-watchers
+DTSTAMP:20261228T143758Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-SUMMARY:TZIC: Spinoff: Trinzic\, Inc.: distribution
-DESCRIPTION:exact. Following the Spin-Off\, Company common stock is expect
- ed to begin “regular way” trading on the NYSE on January 4\, 2027 und
- er the symbol “TZIC”.\nSource: 8-K filed 2026-12-16 https://www.sec.g
- ov/Archives/edgar/data/2101664/000114036126048341/ny20061458x14_8k.htm
-URL:https://www.sec.gov/Archives/edgar/data/2101664/000114036126048341/ny2
- 0061458x14_8k.htm
+SUMMARY:FLEX: Spinoff: FLEX LTD.: record date
+DESCRIPTION:exact. Record date set for Dec. 21\, 2026\, with distribution 
+ expected Jan. 4\, 2027\nSource: 8-K filed 2026-12-11 https://www.sec.gov/
+ Archives/edgar/data/866374/000086637426000048/axflexx121126_sporexhcappr.
+ htm
+URL:https://www.sec.gov/Archives/edgar/data/866374/000086637426000048/axfl
+ exx121126_sporexhcappr.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:fc4d3b5ec79e2b5a359ab84dda2d3ec3@altdata-watchers
-DTSTAMP:20261221T143024Z
+DTSTAMP:20261228T143758Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:FDA: Tobacco Products Scientific Advisory Committee
@@ -134,8 +119,28 @@ URL:https://www.federalregister.gov/documents/2026/11/23/2026-23750/tobacc
  of-a-public-docket
 END:VEVENT
 BEGIN:VEVENT
+UID:d306b3fd320efd899154e59360a5930c@altdata-watchers
+DTSTAMP:20261228T143758Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:FDA: Radiological Devices Panel of the Medical Devices Advisory Co
+ mmittee
+DESCRIPTION:exact. The Food and Drug Administration (FDA) announces a fort
+ hcoming public advisory committee meeting of the Radiological Devices Pan
+ el of the Medical Devices Advisory Committee (the Committee). The general
+  function of the Committee is to provide advice and recommendations to FD
+ A on the safety and effect... (Outside experts vote\; the FDA usually\, n
+ ot always\, follows the vote.)\nSource: Federal Register notice https://w
+ ww.federalregister.gov/documents/2026/12/22/2026-26039/radiological-devic
+ es-panel-of-the-medical-devices-advisory-committee-notice-of-meeting-esta
+ blishment
+URL:https://www.federalregister.gov/documents/2026/12/22/2026-26039/radiol
+ ogical-devices-panel-of-the-medical-devices-advisory-committee-notice-of-
+ meeting-establishment
+END:VEVENT
+BEGIN:VEVENT
 UID:27b9329233357ab6c66a51f373ffeb80@altdata-watchers
-DTSTAMP:20261221T143024Z
+DTSTAMP:20261228T143758Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:PRAX: FDA decision (PDUFA): Praxis Precision Medicines\, Inc.
@@ -147,7 +152,7 @@ URL:https://www.sec.gov/Archives/edgar/data/1689548/000168954826000101/pra
 END:VEVENT
 BEGIN:VEVENT
 UID:5eb2d3a7564c11546c05f94483c22aab@altdata-watchers
-DTSTAMP:20261221T143024Z
+DTSTAMP:20261228T143758Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:~RFL: FDA decision (PDUFA): Rafael Holdings\, Inc. (window to Feb 
@@ -164,22 +169,8 @@ URL:https://www.sec.gov/Archives/edgar/data/1713863/000121390026117552/ea0
  31154001ex99-1.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:74c79141cceca84958fd728bf72c21ad@altdata-watchers
-DTSTAMP:20261221T143024Z
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270202
-SUMMARY:AGIO: FDA decision (PDUFA): AGIOS PHARMACEUTICALS\, INC.
-DESCRIPTION:exact. The PDUFA goal date was subsequently extended to Februa
- ry 1\, 2027 following our response to an FDA information request to infor
- m its evaluation as to whether a REMS is necessary for mitapivat in SCD.\
- nSource: 10-Q filed 2026-11-05 https://www.sec.gov/Archives/edgar/data/14
- 39222/000143922226000131/agio-20260930.htm
-URL:https://www.sec.gov/Archives/edgar/data/1439222/000143922226000131/agi
- o-20260930.htm
-END:VEVENT
-BEGIN:VEVENT
 UID:051d4d467366ea04535efefd9f980d75@altdata-watchers
-DTSTAMP:20261221T143024Z
+DTSTAMP:20261228T143758Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:FDA: Peripheral and Central Nervous System Drugs Advisory Committe
@@ -199,7 +190,7 @@ URL:https://www.federalregister.gov/documents/2026/12/15/2026-25515/periph
 END:VEVENT
 BEGIN:VEVENT
 UID:d4b8614d99338bc533ad2718b1922738@altdata-watchers
-DTSTAMP:20261221T143024Z
+DTSTAMP:20261228T143758Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:BLTE: FDA decision (PDUFA): BELITE BIO\, INC
@@ -210,8 +201,27 @@ URL:https://www.sec.gov/Archives/edgar/data/1889109/000110465926125573/tm2
  629321d1_ex99-1.htm
 END:VEVENT
 BEGIN:VEVENT
+UID:1c5eaa12e706e482f889a4ccc8e1f132@altdata-watchers
+DTSTAMP:20261228T143758Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:FDA: Pharmacy Compounding Advisory Committee
+DESCRIPTION:exact. The Food and Drug Administration (FDA) announces a fort
+ hcoming public advisory committee meeting of the Pharmacy Compounding Adv
+ isory Committee (the Committee). The general function of the Committee is
+  to provide advice and recommendations to FDA on scientific\, technical\,
+  and medical issues concerni... (Outside experts vote\; the FDA usually\,
+  not always\, follows the vote.)\nSource: Federal Register notice https:/
+ /www.federalregister.gov/documents/2026/12/28/2026-26316/pharmacy-compoun
+ ding-advisory-committee-notice-of-meeting-establishment-of-a-public-docke
+ t-request
+URL:https://www.federalregister.gov/documents/2026/12/28/2026-26316/pharma
+ cy-compounding-advisory-committee-notice-of-meeting-establishment-of-a-pu
+ blic-docket-request
+END:VEVENT
+BEGIN:VEVENT
 UID:4bb8d7c9995d6dbfd88bc7adc377da3b@altdata-watchers
-DTSTAMP:20261221T143024Z
+DTSTAMP:20261228T143758Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:CGEM: FDA decision (PDUFA): Cullinan Therapeutics\, Inc.
@@ -225,7 +235,7 @@ URL:https://www.sec.gov/Archives/edgar/data/1789972/000119312526454408/cge
 END:VEVENT
 BEGIN:VEVENT
 UID:bd7643a47c21ca9c62631cb507cc2aaa@altdata-watchers
-DTSTAMP:20261221T143024Z
+DTSTAMP:20261228T143758Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:AVBP: FDA decision (PDUFA): ArriVent BioPharma\, Inc.
@@ -242,7 +252,7 @@ URL:https://www.sec.gov/Archives/edgar/data/1868279/000110465926124513/avb
 END:VEVENT
 BEGIN:VEVENT
 UID:5d9c48e664c4c739ca9800d226058980@altdata-watchers
-DTSTAMP:20261221T143024Z
+DTSTAMP:20261228T143758Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:PVLA: FDA decision (PDUFA): PALVELLA THERAPEUTICS\, INC.
@@ -257,7 +267,7 @@ URL:https://www.sec.gov/Archives/edgar/data/1583648/000119312526496727/pvl
 END:VEVENT
 BEGIN:VEVENT
 UID:c10f45989556ff3d3ca1f1d3d429e131@altdata-watchers
-DTSTAMP:20261221T143024Z
+DTSTAMP:20261228T143758Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:APMD: FDA decision (PDUFA): Apnimed\, Inc.
@@ -269,34 +279,8 @@ URL:https://www.sec.gov/Archives/edgar/data/1745648/000119312526462171/apm
  d-ex99_1.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:7a95ea0cd1d166a90f9c0f7f7e38fc72@altdata-watchers
-DTSTAMP:20261221T143024Z
-DTSTART;VALUE=DATE:20270228
-DTEND;VALUE=DATE:20270301
-SUMMARY:TRDA: FDA decision (PDUFA): Entrada Therapeutics\, Inc.\, AMONDYS
-DESCRIPTION:exact. Sarepta submitted sNDAs in April 2026 seeking conversio
- n of AMONDYS 45 and VYONDYS 53 to full approval (PDUFA of February 28\, 2
- 027).\nSource: 10-Q filed 2026-11-05 https://www.sec.gov/Archives/edgar/d
- ata/1689375/000168937526000064/trda-20260930.htm
-URL:https://www.sec.gov/Archives/edgar/data/1689375/000168937526000064/trd
- a-20260930.htm
-END:VEVENT
-BEGIN:VEVENT
-UID:00080fa62178e7c3836e4e22294a1f44@altdata-watchers
-DTSTAMP:20261221T143024Z
-DTSTART;VALUE=DATE:20270228
-DTEND;VALUE=DATE:20270301
-SUMMARY:SRPT: FDA decision (PDUFA): Sarepta Therapeutics\, Inc.
-DESCRIPTION:exact. As of the date of this Quarterly Report\, we anticipate
-  a PDUFA target action date of February 28\, 2027.\nSource: 10-Q filed 20
- 26-11-05 https://www.sec.gov/Archives/edgar/data/873303/00011931252644972
- 1/srpt-20260930.htm
-URL:https://www.sec.gov/Archives/edgar/data/873303/000119312526449721/srpt
- -20260930.htm
-END:VEVENT
-BEGIN:VEVENT
 UID:7c0db4cb89d012f0b6361ab9484e79ff@altdata-watchers
-DTSTAMP:20261221T143024Z
+DTSTAMP:20261228T143758Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:NTLA: FDA decision (PDUFA): Intellia Therapeutics\, Inc.
@@ -311,7 +295,7 @@ URL:https://www.sec.gov/Archives/edgar/data/1652130/000119312526458422/ntl
 END:VEVENT
 BEGIN:VEVENT
 UID:1b0662b689db64f41e4bc4b11115a736@altdata-watchers
-DTSTAMP:20261221T143024Z
+DTSTAMP:20261228T143758Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:WLY: Investor day: JOHN WILEY & SONS\, INC.
@@ -324,25 +308,25 @@ URL:https://www.sec.gov/Archives/edgar/data/107140/000162828026077832/q227
  earningspresentation.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:5b608622d2087fa97bfe985384509ea5@altdata-watchers
-DTSTAMP:20261221T143024Z
+UID:ebd0429b20432c3b2f7d09302a9fd46b@altdata-watchers
+DTSTAMP:20261228T143758Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:AQST: FDA decision (PDUFA): Aquestive Therapeutics\, Inc.
-DESCRIPTION:exact. Anaphylm (dibutepinephrine) sublingual film (SEVERE ALL
- ERGIES\, ANAPHYLAXIS) PDUFA goal date of March 16\, 2027 >$1B1 Annual US 
- Revenue Libervant® (diazepam) buccal film (ACUTE REPETITIVE SEIZURES) >$
- 100M1 Potential Annual Product Sales AQST-108 (epinephrine) topical gel >
- $500M1 Annual Revenue Proprietary Growth Drivers Preclinical Clinical Fil
- ed Marketed Illustrative Opportunity (ATOPIC DERMATITIS \nSource: 8-K fil
- ed 2026-11-16 https://www.sec.gov/Archives/edgar/data/1398733/00013987332
- 6000079/jefferiesglobalhealthcar.htm
-URL:https://www.sec.gov/Archives/edgar/data/1398733/000139873326000079/jef
- feriesglobalhealthcar.htm
+DESCRIPTION:exact. Food and Drug Administration (“FDA”)\; our belief t
+ hat the New Drug Application (“NDA”) resubmission addresses the matte
+ rs identified by the FDA in the Complete Response Letter (“CRL”) date
+ d January 30\, 2026\; the FDA’s review of the accepted Class 2 resubmis
+ sion of the NDA and the Prescription Drug User Fee Act (“PDUFA”) goal
+  date of March 16\, 2027\; whether the FDA will determine that the resubm
+ iss\nSource: 8-K filed 2026-12-23 https://www.sec.gov/Archives/edgar/data
+ /1398733/000139873326000082/corporatepowerpointprese.htm
+URL:https://www.sec.gov/Archives/edgar/data/1398733/000139873326000082/cor
+ poratepowerpointprese.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:0dbe56b57752f13485bcbe074506fe06@altdata-watchers
-DTSTAMP:20261221T143024Z
+DTSTAMP:20261228T143758Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:UNCY: FDA decision (PDUFA): Unicycive Therapeutics\, Inc.
@@ -354,7 +338,7 @@ URL:https://www.sec.gov/Archives/edgar/data/1766140/000121390026120261/ea0
 END:VEVENT
 BEGIN:VEVENT
 UID:30a5239c069cf8b2038da776b2aee818@altdata-watchers
-DTSTAMP:20261221T143024Z
+DTSTAMP:20261228T143758Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:ATRA: FDA decision (PDUFA): Atara Biotherapeutics\, Inc.
@@ -366,7 +350,7 @@ URL:https://www.sec.gov/Archives/edgar/data/1604464/000110465926125171/tmb
 END:VEVENT
 BEGIN:VEVENT
 UID:1d72f1db4e5f704ce250ac06d9a7c7f7@altdata-watchers
-DTSTAMP:20261221T143024Z
+DTSTAMP:20261228T143758Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:PHVS: FDA decision (PDUFA): Pharvaris N.V.
@@ -379,7 +363,7 @@ URL:https://www.sec.gov/Archives/edgar/data/1830487/000119312526456847/phv
 END:VEVENT
 BEGIN:VEVENT
 UID:f22a7fd8b2c309fa2d378e64efdbbe1b@altdata-watchers
-DTSTAMP:20261221T143024Z
+DTSTAMP:20261228T143758Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:IMNM: FDA decision (PDUFA): Immunome Inc.
@@ -391,7 +375,7 @@ URL:https://www.sec.gov/Archives/edgar/data/1472012/000119312526453556/imn
 END:VEVENT
 BEGIN:VEVENT
 UID:fada6a493f448d0ede13e3a31912d8c1@altdata-watchers
-DTSTAMP:20261221T143024Z
+DTSTAMP:20261228T143758Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
 SUMMARY:BLTE: FDA decision (PDUFA): BELITE BIO\, INC
@@ -403,21 +387,33 @@ URL:https://www.sec.gov/Archives/edgar/data/1889109/000110465926130425/tm2
  630348d1_ex99-1.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:ac9bf2012246830c4b426482b32d9aba@altdata-watchers
-DTSTAMP:20261221T143024Z
+UID:ef394c3bee9cb2bd4666436fea6ee08d@altdata-watchers
+DTSTAMP:20261228T143758Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:ZBIO: FDA decision (PDUFA): Zenas BioPharma\, Inc.
-DESCRIPTION:exact. (BLA) for obexelimab in IgG4-RD is under FDA review\, w
- ith a Prescription Drug User Fee Act (PDUFA) target action date of May 27
- \,\nSource: 8-K filed 2026-11-30 https://www.sec.gov/Archives/edgar/data/
- 1953926/000110465926132606/tm2630810d1_ex99-1.htm
+DESCRIPTION:exact. BLA accepted for r evi ew by FDA in August 2026 and gra
+ nted May 27\, 2027\, PDUFA date.\nSource: 8-K filed 2026-11-30 https://ww
+ w.sec.gov/Archives/edgar/data/1953926/000110465926132606/tm2630810d1_ex99
+ -2.htm
 URL:https://www.sec.gov/Archives/edgar/data/1953926/000110465926132606/tm2
- 630810d1_ex99-1.htm
+ 630810d1_ex99-2.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:4f312f4297339d96a63e2e37f4383d78@altdata-watchers
+DTSTAMP:20261228T143758Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:CLNN: FDA decision (PDUFA): Clene Inc.
+DESCRIPTION:exact. FDA assigns June 9\, 2027 PDUFA target action date and 
+ issues its Day 74 Letter\nSource: 8-K filed 2026-12-22 https://www.sec.go
+ v/Archives/edgar/data/1822791/000143774926040534/ex_1061035.htm
+URL:https://www.sec.gov/Archives/edgar/data/1822791/000143774926040534/ex_
+ 1061035.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:b030fd714e923cc08f1686e681844d6b@altdata-watchers
-DTSTAMP:20261221T143024Z
+DTSTAMP:20261228T143758Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:KYTX: FDA decision (PDUFA): Kyverna Therapeutics\, Inc.
@@ -429,7 +425,7 @@ URL:https://www.sec.gov/Archives/edgar/data/1994702/000119312526496751/kyt
 END:VEVENT
 BEGIN:VEVENT
 UID:09b13d72c997b564bdeeb1d7ce784045@altdata-watchers
-DTSTAMP:20261221T143024Z
+DTSTAMP:20261228T143758Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270625
 SUMMARY:LQDA: FDA decision (PDUFA): Liquidia Corp
@@ -442,7 +438,7 @@ URL:https://www.sec.gov/Archives/edgar/data/1819576/000110465926124752/lqd
 END:VEVENT
 BEGIN:VEVENT
 UID:40d56065adf4a62d8d9a86beb5aacbb7@altdata-watchers
-DTSTAMP:20261221T143024Z
+DTSTAMP:20261228T143758Z
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270918
 SUMMARY:GOSS: FDA decision (PDUFA): Gossamer Bio\, Inc.
@@ -456,7 +452,7 @@ URL:https://www.sec.gov/Archives/edgar/data/1728117/000172811726000129/gos
 END:VEVENT
 BEGIN:VEVENT
 UID:0786da300f0d57b5805988d19a5c1240@altdata-watchers
-DTSTAMP:20261221T143024Z
+DTSTAMP:20261228T143758Z
 DTSTART;VALUE=DATE:20270929
 DTEND;VALUE=DATE:20270930
 SUMMARY:DBVT: FDA decision (PDUFA): DBV Technologies S.A.
@@ -468,21 +464,21 @@ URL:https://www.sec.gov/Archives/edgar/data/1613780/000119312526480744/d14
  9498dex991.htm
 END:VEVENT
 BEGIN:VEVENT
-UID:326732a779e0eecb6dd0404c3b2e47db@altdata-watchers
-DTSTAMP:20261221T143024Z
+UID:7a536785483cb2fa59093db3def47219@altdata-watchers
+DTSTAMP:20261228T143758Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:MLTX: FDA decision (PDUFA): MoonLake Immunotherapeutics
-DESCRIPTION:exact. § FDA has assigned a Prescription Drug User Fee Act (P
- DUFA) goal date of September 30\, 2027\, in a review of the previously al
- igned\nSource: 8-K filed 2026-12-15 https://www.sec.gov/Archives/edgar/da
- ta/1821586/000121390026129482/ea031547201ex99-1.htm
+DESCRIPTION:exact. with a Prescription Drug User Fee Act (“PDUFA”) goa
+ l date of September 30\, 2027.\nSource: 8-K filed 2026-12-15 https://www.
+ sec.gov/Archives/edgar/data/1821586/000121390026129482/ea0315472-8k_moonl
+ ake.htm
 URL:https://www.sec.gov/Archives/edgar/data/1821586/000121390026129482/ea0
- 31547201ex99-1.htm
+ 315472-8k_moonlake.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:0b0010cd683f11fb2562e261dae995d1@altdata-watchers
-DTSTAMP:20261221T143024Z
+DTSTAMP:20261228T143758Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271007
 SUMMARY:AGLT: Investor day: Agility Robotics\, Inc.
