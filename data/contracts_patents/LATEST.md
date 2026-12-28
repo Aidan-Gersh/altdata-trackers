@@ -1,4 +1,4 @@
-# Government contracts and patents: 2026-12-21
+# Government contracts and patents: 2026-12-28
 
 New federal contracts, subcontracts and patents for the companies you follow. Open a company's file for the detail.
 
