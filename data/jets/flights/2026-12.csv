@@ -1613,3 +1613,21 @@ day,ticker,company,hex,reg,type,dep_time,dep_airport,dep_name,dep_city,dep_count
 2026-12-27,DGX,Quest Diagnostics,a0c581,N149QD,PC12,2026-12-27 21:27,KRDG,Reading Regional Airport (Carl A Spaatz Field),Reading,United States,2026-12-27 23:25,KSYR,Syracuse Hancock International Airport,Syracuse,United States,118,43.1112,-76.1063
 2026-12-27,WSM,"Williams-Sonoma, Inc.",ad4cf6,N956WS,,2026-12-27 23:10,?,signal lost,,,2026-12-27 23:51,KPVU,Provo Municipal Airport,Provo,United States,41,40.2189,-111.7224
 2026-12-27,DGX,Quest Diagnostics,a0c581,N149QD,PC12,2026-12-27 23:38,KSYR,Syracuse Hancock International Airport,Syracuse,United States,2026-12-27 23:59,?,signal lost,,,21,,
+2026-12-28,DGX,Quest Diagnostics,a0c581,N149QD,PC12,2026-12-28 00:00,?,signal lost,,,2026-12-28 00:12,KIAG,Niagara Falls International Airport,Niagara Falls,United States,12,43.1073,-78.9462
+2026-12-28,DGX,Quest Diagnostics,a0c581,N149QD,PC12,2026-12-28 01:53,KIAG,Niagara Falls International Airport,Niagara Falls,United States,2026-12-28 02:48,KAGC,Allegheny County Airport,Pittsburgh,United States,55,40.3544,-79.9302
+2026-12-28,DGX,Quest Diagnostics,a0c581,N149QD,PC12,2026-12-28 02:48,KAGC,Allegheny County Airport,Pittsburgh,United States,2026-12-28 03:40,KHEF,Washington Manassas Harry P. Davis Field,Manassas,United States,52,38.723,-77.5154
+2026-12-28,AMZN,Amazon,a8b808,N661AZ,,2026-12-28 02:49,KABE,Lehigh Valley International Airport,Allentown/Bethlehem,United States,2026-12-28 05:19,KLAL,Lakeland Linder International Airport,Lakeland,United States,150,27.9893,-82.0207
+2026-12-28,DGX,Quest Diagnostics,a0c581,N149QD,PC12,2026-12-28 03:41,KHEF,Washington Manassas Harry P. Davis Field,Manassas,United States,2026-12-28 04:18,KRDG,Reading Regional Airport (Carl A Spaatz Field),Reading,United States,38,40.3785,-75.9652
+2026-12-28,CVX,Chevron Corporation,a48b10,N392JS,S92,2026-12-28 11:12,KMJD,Picayune Municipal Airport,Picayune,United States,2026-12-28 11:37,?,signal lost,,,25,,
+2026-12-28,CVX,Chevron Corporation,acc282,N921GL,S92,2026-12-28 11:42,KMJD,Picayune Municipal Airport,Picayune,United States,2026-12-28 12:07,?,signal lost,,,25,,
+2026-12-28,JKHY,Jack Henry & Associates,ac6025,N897JH,E55P,2026-12-28 13:15,KCLE,Cleveland Hopkins International Airport,Cleveland,United States,2026-12-28 15:40,KSRQ,Sarasota Bradenton International Airport,Sarasota/Bradenton,United States,146,27.3946,-82.5544
+2026-12-28,CVX,Chevron Corporation,acc282,N921GL,S92,2026-12-28 14:31,KGAO,South Lafourche Leonard Miller Jr Airport,Galliano,United States,2026-12-28 15:00,KMJD,Picayune Municipal Airport,Picayune,United States,29,30.4875,-89.6512
+2026-12-28,EIX,Edison International,a1a4cd,N205CE,UH1,2026-12-28 15:16,KCNO,Chino Airport,Chino,United States,2026-12-28 16:26,US-6982,Poso Fire Station Helipad,Posey,United States,70,35.8066,-118.6336
+2026-12-28,CVX,Chevron Corporation,a48b10,N392JS,S92,2026-12-28 16:29,KGAO,South Lafourche Leonard Miller Jr Airport,Galliano,United States,2026-12-28 16:56,?,signal lost,,,27,,
+2026-12-28,BAC,Bank of America,a57d5b,N453BA,,2026-12-28 16:42,?,signal lost,,,2026-12-28 18:08,?,signal lost,,,86,,
+2026-12-28,CVX,Chevron Corporation,a85f63,N639CF,A139,2026-12-28 17:41,?,signal lost,,,2026-12-28 18:10,KMJD,Picayune Municipal Airport,Picayune,United States,29,30.4875,-89.6512
+2026-12-28,AMZN,Amazon,a8b808,N661AZ,,2026-12-28 18:37,KLAL,Lakeland Linder International Airport,Lakeland,United States,2026-12-28 21:09,KAUS,Austin Bergstrom International Airport,Austin,United States,153,30.1975,-97.662
+2026-12-28,GL,Globe Life,a7c442,N6TM,C56X,2026-12-28 18:59,KPVU,Provo Municipal Airport,Provo,United States,2026-12-28 21:05,KPSC,Tri Cities Airport,Pasco,United States,127,46.2647,-119.119
+2026-12-28,GL,Globe Life,a7c442,N6TM,C56X,2026-12-28 21:07,KPSC,Tri Cities Airport,Pasco,United States,2026-12-28 23:22,KPVU,Provo Municipal Airport,Provo,United States,135,40.2189,-111.7224
+2026-12-28,BAC,Bank of America,a57d5b,N453BA,,2026-12-28 21:46,?,signal lost,,,2026-12-28 22:22,?,signal lost,,,37,,
+2026-12-28,BAC,Bank of America,a57d5b,N453BA,,2026-12-28 22:55,US-6966,Big Cypress National Preserve Heliport,Ochopee,United States,2026-12-28 23:40,KHWO,North Perry Airport,Hollywood,United States,45,26.0012,-80.2407
