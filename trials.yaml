@@ -23,7 +23,7 @@ focus:
   - {ticker: PODD, match: [Insulet], role: yours}
   - {ticker: TNDM, match: [Tandem Diabetes], role: peer, of: PODD}
   - {ticker: DXCM, match: [DexCom], role: peer, of: PODD}
-  - {ticker: MDT, match: [Medtronic Diabetes, MiniMed], role: peer, of: PODD}
+  - {ticker: MMED, match: [Medtronic Diabetes, MiniMed], role: peer, of: PODD}
   - {ticker: BBNX, match: [Beta Bionics], role: peer, of: PODD}
   - {ticker: ABT, match: [Abbott Diabetes], role: peer, of: PODD}
   - {ticker: LLY, match: [Eli Lilly], role: peer, of: PODD, note: "GLP-1 / insulin trials change how many people end up on pumps"}

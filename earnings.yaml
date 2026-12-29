@@ -6,7 +6,7 @@
 # checks for them. Same YAML rules as watchlist.yaml: 2 spaces, never Tab.
 
 # Extra tickers to track on top of watchlist.yaml, e.g. [TNDM, DXCM, CELH]
-extra_tickers: []
+extra_tickers: [TNDM, BBNX, MMED]     # insulin pump makers: PODD's listed rivals (MMED = MiniMed, ex-Medtronic)
 
 # Tickers in watchlist.yaml to leave out of the earnings tracker
 skip_tickers: []

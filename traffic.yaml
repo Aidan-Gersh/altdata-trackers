@@ -37,6 +37,16 @@ companies:
     apps:
       - {apple: "t:slim mobile app", play: "t:slim mobile", developer: Tandem}
     domains: [tandemdiabetes.com]
+  - ticker: BBNX
+    peer_of: PODD
+    apps:
+      - {apple: "iLet", play: "iLet", developer: Beta Bionics}
+    domains: [betabionics.com]
+  - ticker: MMED
+    peer_of: PODD
+    apps:
+      - {apple: "MiniMed Mobile", play: "MiniMed Mobile", developer: MiniMed}
+    domains: [minimed.com, medtronicdiabetes.com]
   - ticker: COCO
     domains: [vitacoco.com]
   - ticker: HARMLESS (private)

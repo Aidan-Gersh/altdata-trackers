@@ -418,6 +418,8 @@ Every Monday at 7:50 AM Michigan time, free, no keys. Guide: [FREIGHT.md](FREIGH
 ## 0h. Three more trackers: device complaints, Korea exports, hiring + pricing
 
 All free, every Monday morning, all in the Monday email. Each has its own plain-English guide:
+- **FDA device clearances** ([DEVICE_CLEARANCES.md](DEVICE_CLEARANCES.md)): who just got FDA
+  permission (510(k)) to sell a new insulin pump or algorithm, plus a waiting-for list. Mondays and Thursdays.
 - **FDA device complaints** ([DEVICE_COMPLAINTS.md](DEVICE_COMPLAINTS.md)): MAUDE adverse-event
   reports for Insulet vs a year ago, vs sales and vs rivals, with the fastest-rising problem types.
 - **Korea biologic exports** ([KOREA_EXPORTS.md](KOREA_EXPORTS.md)): Korean customs exports of

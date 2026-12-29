@@ -1,0 +1,66 @@
+# FDA device clearances (510(k)): who just got permission to sell a new device.
+# Free on GitHub's computers, no Claude credits.
+# You never need to edit this file; to change WHAT it tracks, edit device_clearances.yaml.
+name: FDA device clearances (510k)
+
+on:
+  schedule:
+    - cron: "25 12 * * 1,4"  # Mondays and Thursdays 12:25 UTC = 7:25 AM Michigan winter time
+  workflow_dispatch:          # "Run workflow" button on the Actions tab
+  push:                       # test run when Claude changes this tool on a claude/ branch
+    branches: ["claude/**"]
+    paths:
+      - "device_clearances.py"
+      - "device_clearances.yaml"
+      - ".github/workflows/device_clearances.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: device_clearances-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  track:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Run the tracker
+        env:
+          ALTDATA_CONTACT: ${{ secrets.ALTDATA_CONTACT }}
+          OPENFDA_API_KEY: ${{ secrets.OPENFDA_API_KEY }}
+        run: |
+          python examples/test_device_clearances.py
+          python device_clearances.py
+          python why.py device_clearances || true
+
+      - name: Keep a copy of the report on the run page
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: device_clearances-report
+          path: data/device_clearances/
+
+      - name: Save the new data into the repo
+        if: always()
+        run: |
+          git config user.name "altdata-watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/device_clearances || true
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "Device clearances $(date -u +%Y-%m-%d)"
+            git pull --rebase
+            git push
+          fi

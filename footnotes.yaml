@@ -7,7 +7,7 @@
 # =============================================================================
 
 # Any other US tickers to check every week (e.g. a pitch you're researching or its peers).
-extra_tickers: []
+extra_tickers: [TNDM, BBNX, MMED]
 
 # Also check every stock the paper fund holds right now (longs and shorts). Free, just slower.
 include_fund_holdings: true

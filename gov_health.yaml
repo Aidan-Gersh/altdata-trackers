@@ -54,6 +54,14 @@ companies:
     name: Tandem Diabetes
     cms_names: [Tandem]
     payments: [TANDEM DIABETES]
+  BBNX:
+    name: Beta Bionics
+    cms_names: [Beta Bionics]
+    payments: [BETA BIONICS]
+  MMED:
+    name: MiniMed
+    cms_names: [Minimed]
+    payments: [MINIMED]
   # ---------------------------------------------------------- large-cap pharma / biotech
   LLY:  {name: Eli Lilly, cms_names: [Eli Lilly, Lilly], labelers: ["00002"], payments: [ELI LILLY], brands: [Verzenio, Taltz, Kisunla, Cyramza, Erbitux, Alimta]}
   NVO:  {name: Novo Nordisk, cms_names: [Novo Nordisk], labelers: ["00169"], payments: [NOVO NORDISK]}

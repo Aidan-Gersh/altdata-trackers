@@ -8,7 +8,7 @@
 watch:
   - ticker: PODD
     names: [Insulet]
-    peers: {TNDM: Tandem Diabetes, DXCM: Dexcom, MDT: Medtronic, BBNC: Beta Bionics, ABT: Abbott}
+    peers: {TNDM: Tandem Diabetes, DXCM: Dexcom, MMED: MiniMed, MDT: Medtronic, BBNX: Beta Bionics, ABT: Abbott}
   - ticker: 207940.KS
     names: [Samsung Biologics, Samsung Bioepis]
     peers: {LONN.SW: Lonza, "2269.HK": WuXi Biologics, "068270.KS": Celltrion, TMO: Thermo Fisher}

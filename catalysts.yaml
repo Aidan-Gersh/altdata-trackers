@@ -13,7 +13,7 @@ near_days: 60
 horizon_days: 730          # ignore anything further out than ~2 years (except debt maturities)
 
 # Extra tickers on top of watchlist.yaml (e.g. peers, or ideas you're still screening).
-extra_tickers: []
+extra_tickers: [TNDM, BBNX, MMED]
 #  - CPRT
 #  - SIG
 
@@ -26,6 +26,12 @@ extra_tickers: []
 tickers:
   PODD:
     all_trial_phases: true      # Insulet's studies are device studies, not Phase 2/3 drug trials
+    manual:
+      # Dates to re-check on cms.gov (search "NCA insulin infusion pump CAG-00041R")
+      - {date: 2027-06-03, precision: estimated, title: "Medicare insulin pump coverage review: proposed decision due", note: "CMS national coverage analysis CAG-00041R. Re-check the date on cms.gov."}
+      - {date: 2027-09-01, precision: estimated, title: "Medicare insulin pump coverage review: final decision due", note: "CMS national coverage analysis CAG-00041R. Re-check the date on cms.gov."}
+      - {date: 2027-03-01, date_end: 2027-05-31, precision: window, title: "MiniMed Fit tubeless pump: US launch starts (rival)", note: "MiniMed said spring 2027, phased rollout", url: "https://www.medtechdive.com/news/minimed-gets-fda-nod-for-tubeless-insulin-pump/874766/"}
+      - {date: 2027-01-01, date_end: 2027-06-30, precision: window, title: "Tandem Mobi tubeless: full US launch (rival)", note: "Limited launch first, full availability in the first half of 2027 (William Blair)", url: "https://www.medtechdive.com/news/tandem-wins-fda-clearance-for-tubeless-automated-insulin-delivery-system/874718/"}
 #  COCO:
 #    manual:
 #      - date: 2027-02-01

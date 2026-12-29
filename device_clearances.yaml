@@ -1,0 +1,34 @@
+# =============================================================================
+# device_clearances.yaml: settings for the FDA device clearance tracker
+# (device_clearances.py). Read DEVICE_CLEARANCES.md for what it does.
+# =============================================================================
+# A "510(k)" is the FDA's permission slip for most medical devices. A maker can't sell the
+# device in the US until it is cleared, so a clearance starts the launch clock.
+# Same format rules as watchlist.yaml: 2 spaces of indentation, never Tab.
+
+years: 3          # how far back the tables go
+
+# applicant = a distinctive word or phrase from the maker's name in the FDA database.
+groups:
+  PODD:
+    name: Insulin pumps
+    makers:
+      - {name: Insulet, ticker: PODD, applicant: INSULET}
+      - {name: Tandem Diabetes Care, ticker: TNDM, applicant: TANDEM DIABETES}
+      - {name: MiniMed, ticker: MMED, applicant: MINIMED}
+      - {name: Beta Bionics, ticker: BBNX, applicant: BETA BIONICS}
+      - {name: Sequel Med Tech, ticker: "", applicant: SEQUEL}
+      - {name: Dexcom, ticker: DXCM, applicant: DEXCOM}
+    # FDA product codes: catches ANY maker in the category, including ones nobody listed above.
+    product_codes:
+      QFG: pump that works with other brands' sensors and software (ACE pump)
+      QJI: automatic insulin dosing software (the "algorithm")
+      LZG: insulin pump
+    # Clearances people are waiting for. "words" must ALL appear in the device name.
+    # A row flips to CLEARED by itself once the FDA posts a match.
+    waiting_for:
+      - {label: Omnipod 6 algorithm, applicant: INSULET, words: [omnipod 6, algorithm]}
+      - {label: "Omnipod 6 pump (second filing)", applicant: INSULET, words: [omnipod 6], not_words: [algorithm]}
+      - {label: MiniMed Fit tubeless pump, applicant: MINIMED, words: [fit]}
+      - {label: Beta Bionics Mint patch pump, applicant: BETA BIONICS, words: [mint]}
+      - {label: Tandem Mobi (tubed and tubeless), applicant: TANDEM DIABETES, words: [mobi]}
