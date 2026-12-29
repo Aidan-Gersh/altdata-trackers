@@ -1,13 +1,13 @@
 {
- "last_run": "2026-12-28",
+ "last_run": "2026-12-29",
  "status": {
   "errors": [],
   "skipped": 0,
-  "since": "2026-12-21",
-  "updated": 475,
-  "matched": 273,
-  "companies": 89,
-  "checked": 273,
+  "since": "2026-12-28",
+  "updated": 606,
+  "matched": 342,
+  "companies": 116,
+  "checked": 342,
   "history_failures": 0
  }
 }
