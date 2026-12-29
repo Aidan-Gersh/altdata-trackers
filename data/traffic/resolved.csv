@@ -3,6 +3,9 @@ PODD,apple,Omnipod 5,1528575090,Omnipod 5 App,Insulet Corporation,6020,Medical
 PODD,play,Omnipod 5,com.insulet.myblue.pdm,Omnipod 5,Insulet Corporation,,Medical
 TNDM,apple,t:slim mobile app,1455916023,Tandem t:slim Mobile App,"Tandem Diabetes Care, Inc.",6020,Medical
 TNDM,play,t:slim mobile,com.tandemdiabetes.tconnect,Tandem t:slim® mobile app,"Tandem Diabetes Care, Inc.",,Health & Fitness
+BBNX,apple,iLet,1553486890,Beta Bionics Mobile App,Beta Bionics Inc.,6020,Medical
+MMED,apple,MiniMed Mobile,6755320852,MiniMed Go,MEDTRONIC MINIMED INC,6020,Medical
+MMED,play,MiniMed Mobile,com.minimed.diabetes.instinct.us,MiniMed,"Medtronic Minimed, Inc.",,Medical
 ABNB,apple,Airbnb,401626263,Airbnb,"Airbnb, Inc.",6003,Travel
 ABNB,play,Airbnb,com.airbnb.android,Airbnb,Airbnb,,Travel & Local
 EXPE,apple,Vrbo Vacation Rentals,427916203,"Expedia: Hotels, Flights, Cars","Expedia, Inc.",6003,Travel
