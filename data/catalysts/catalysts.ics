@@ -4,8 +4,107 @@ PRODID:-//altdata-watchers//catalyst calendar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Pitch catalysts
 BEGIN:VEVENT
+UID:8ab971368e6dada93a8550ac89b0478b@altdata-watchers
+DTSTAMP:20261229T065931Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:~BBNX: Product launch: the end of 2026 (window to Dec 31)
+DESCRIPTION:guided window. Commercialization of iLet 3D in the United Stat
+ es is expected by the end of 2026\, and commercialization of Mint 3D in t
+ he United States is expected to be simultaneous with the full Mint launch
+  in the first quarter of 2027\, in each case\, subject to regulatory clea
+ rance by the FDA.\nSource: 8-K filed 2026-09-15 https://www.sec.gov/Archi
+ ves/edgar/data/1674632/000119312526392088/d153052d8k.htm
+URL:https://www.sec.gov/Archives/edgar/data/1674632/000119312526392088/d15
+ 3052d8k.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:1b73d504f639bd214dfaf7172b10a472@altdata-watchers
+DTSTAMP:20261229T065931Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:~BBNX: Product launch: fourth quarter of 2026 (window to Dec 31)
+DESCRIPTION:guided window. We expect to commercially launch the integrated
+  iLet and Eversense 365 system in the fourth quarter of 2026\, subject to
+  completion of integration\, testing and validation activities and applic
+ able regulatory requirements.\nSource: 10-Q filed 2026-10-27 https://www.
+ sec.gov/Archives/edgar/data/1674632/000167463226000003/bbnx-20260930.htm
+URL:https://www.sec.gov/Archives/edgar/data/1674632/000167463226000003/bbn
+ x-20260930.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:49f26de94dfd7edc58e2171f000a16cf@altdata-watchers
+DTSTAMP:20261229T065931Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:~MMED: Product launch: fourth quarter of fiscal year 2026 (window 
+ to Dec 31)
+DESCRIPTION:guided window. During the fourth quarter of fiscal year 2026\,
+  we recognized a $157 million expense related to MiniMed Flex following r
+ egulatory approval and commercial launch of that product.\nSource: 10-Q f
+ iled 2026-12-07 https://www.sec.gov/Archives/edgar/data/2062583/000162828
+ 026077730/mdt-20261030.htm
+URL:https://www.sec.gov/Archives/edgar/data/2062583/000162828026077730/mdt
+ -20261030.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:536c7136736ca6acdadd963c4fdc1d9b@altdata-watchers
+DTSTAMP:20261229T065931Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:~BBNX: Product launch: first quarter of 2027 (window to Mar 31)
+DESCRIPTION:guided window. Commercialization of Mint 3D in the United Stat
+ es is expected simultaneous with the full Mint launch in the first quarte
+ r of 2027.\nSource: 8-K filed 2026-12-03 https://www.sec.gov/Archives/edg
+ ar/data/1674632/000117184326007873/exh_991.htm
+URL:https://www.sec.gov/Archives/edgar/data/1674632/000117184326007873/exh
+ _991.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:2da323dde0ba1a6757b8f59d13eafc6a@altdata-watchers
+DTSTAMP:20261229T065931Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:~MMED: Product launch: first half of fiscal 2027 (window to Jun 30
+ )
+DESCRIPTION:guided window. Following the launch of MiniMed Flex insulin pu
+ mp system with Simplera sensor in June\, domestic pump sales returned to 
+ growth in the first half of fiscal 2027.\nSource: 10-Q filed 2026-12-07 h
+ ttps://www.sec.gov/Archives/edgar/data/2062583/000162828026077730/mdt-202
+ 61030.htm
+URL:https://www.sec.gov/Archives/edgar/data/2062583/000162828026077730/mdt
+ -20261030.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:87a7878a8ea94162e868e9d2b39a392d@altdata-watchers
+DTSTAMP:20261229T065931Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:~TNDM: Product launch: first half of 2027 (window to Jun 30)
+DESCRIPTION:guided window. Full commercial launch of the new tubeless cart
+ ridge and infusion set for Tandem Mobi is planned for the first half of 2
+ 027 in the United States.\nSource: 8-K filed 2026-11-13 https://www.sec.g
+ ov/Archives/edgar/data/1438133/000143813326000148/tndm-20261112.htm
+URL:https://www.sec.gov/Archives/edgar/data/1438133/000143813326000148/tnd
+ m-20261112.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:7bb20163581593fe0d633633e88e23ea@altdata-watchers
+DTSTAMP:20261229T065931Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:~PODD: Tandem Mobi tubeless: full US launch (rival) (window to Jun
+  30)
+DESCRIPTION:guided window. Limited launch first\, full availability in the
+  first half of 2027 (William Blair)\nSource: you (catalysts.yaml) https:/
+ /www.medtechdive.com/news/tandem-wins-fda-clearance-for-tubeless-automate
+ d-insulin-delivery-system/874718/
+URL:https://www.medtechdive.com/news/tandem-wins-fda-clearance-for-tubeles
+ s-automated-insulin-delivery-system/874718/
+END:VEVENT
+BEGIN:VEVENT
 UID:5af7e6753a190b459524a3586675e97c@altdata-watchers
-DTSTAMP:20261228T135927Z
+DTSTAMP:20261229T065931Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:207940.KS: Next earnings report
@@ -16,8 +115,33 @@ DESCRIPTION:estimated. Yahoo's date: may be Yahoo's own estimate until the
 URL:https://finance.yahoo.com/quote/207940.KS
 END:VEVENT
 BEGIN:VEVENT
+UID:aeecf464392de102e2387942ead9458a@altdata-watchers
+DTSTAMP:20261229T065931Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:BBNX: Next earnings report
+DESCRIPTION:estimated. Yahoo's date: may be Yahoo's own estimate until the
+  company announces it\, so confirm on the investor relations page. Street
+  EPS est. -0.42\; revenue est. $30M LATER than usual: last year's timing 
+ points to Jan 07 (40 days earlier). Late reports can signal trouble.\nSou
+ rce: Yahoo Finance https://finance.yahoo.com/quote/BBNX
+URL:https://finance.yahoo.com/quote/BBNX
+END:VEVENT
+BEGIN:VEVENT
+UID:cb33e89515cbfbabda62c405fedfd4ba@altdata-watchers
+DTSTAMP:20261229T065931Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:MMED: Next earnings report
+DESCRIPTION:estimated. Yahoo's date: may be Yahoo's own estimate until the
+  company announces it\, so confirm on the investor relations page. Street
+  EPS est. -0.27\; revenue est. $852M Earlier than last year's pattern (Ju
+ n 02).\nSource: Yahoo Finance https://finance.yahoo.com/quote/MMED
+URL:https://finance.yahoo.com/quote/MMED
+END:VEVENT
+BEGIN:VEVENT
 UID:3330fbd47d48b36c1c2d8238a1ff61b2@altdata-watchers
-DTSTAMP:20261228T135927Z
+DTSTAMP:20261229T065931Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:COCO: Next earnings report
@@ -29,7 +153,7 @@ URL:https://finance.yahoo.com/quote/COCO
 END:VEVENT
 BEGIN:VEVENT
 UID:efd9b197b75cf2b1bf093ed8b9b31047@altdata-watchers
-DTSTAMP:20261228T135927Z
+DTSTAMP:20261229T065931Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:PODD: Next earnings report
@@ -40,8 +164,33 @@ DESCRIPTION:estimated. Yahoo's date: may be Yahoo's own estimate until the
 URL:https://finance.yahoo.com/quote/PODD
 END:VEVENT
 BEGIN:VEVENT
+UID:aa9acacc6eb10e4d722d7b1b4d7288de@altdata-watchers
+DTSTAMP:20261229T065931Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:TNDM: Next earnings report
+DESCRIPTION:estimated. Yahoo's date: may be Yahoo's own estimate until the
+  company announces it\, so confirm on the investor relations page. Street
+  EPS est. 0.10\; revenue est. $291M\nSource: Yahoo Finance https://financ
+ e.yahoo.com/quote/TNDM
+URL:https://finance.yahoo.com/quote/TNDM
+END:VEVENT
+BEGIN:VEVENT
+UID:2f43cd6ab0fe42d85a7628de232a5ae9@altdata-watchers
+DTSTAMP:20261229T065931Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:~PODD: MiniMed Fit tubeless pump: US launch starts (rival) (window
+  to May 31)
+DESCRIPTION:guided window. MiniMed said spring 2027\, phased rollout\nSour
+ ce: you (catalysts.yaml) https://www.medtechdive.com/news/minimed-gets-fd
+ a-nod-for-tubeless-insulin-pump/874766/
+URL:https://www.medtechdive.com/news/minimed-gets-fda-nod-for-tubeless-ins
+ ulin-pump/874766/
+END:VEVENT
+BEGIN:VEVENT
 UID:5f46ef568c78f17c59722a9b5315e862@altdata-watchers
-DTSTAMP:20261228T135927Z
+DTSTAMP:20261229T065931Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:PODD: Device/other primary completion: Evaluation of the Fully Clo
@@ -53,7 +202,7 @@ URL:https://clinicaltrials.gov/study/NCT07521475
 END:VEVENT
 BEGIN:VEVENT
 UID:854d4a99125266361b46735b53d2d037@altdata-watchers
-DTSTAMP:20261228T135927Z
+DTSTAMP:20261229T065931Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:MARKET: S&P quarterly rebalance + quad witching (after close)
@@ -63,7 +212,7 @@ DESCRIPTION:exact. Index adds/drops announced ~1-2 weeks before take effec
 END:VEVENT
 BEGIN:VEVENT
 UID:955f58f8eee56fd07843bc91ad89cd4d@altdata-watchers
-DTSTAMP:20261228T135927Z
+DTSTAMP:20261229T065931Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
 SUMMARY:PODD: Annual shareholder meeting (estimated from last year)
@@ -75,8 +224,34 @@ URL:https://www.sec.gov/Archives/edgar/data/1145197/000114036126013333/ny2
  0060552x1_def14a.htm
 END:VEVENT
 BEGIN:VEVENT
+UID:0bbd096f0fae567e5fab883c430f0038@altdata-watchers
+DTSTAMP:20261229T065931Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:TNDM: Annual shareholder meeting (estimated from last year)
+DESCRIPTION:estimated. Last one was May 20\, 2026. Nomination deadlines fo
+ r activists are usually 90-120 days before.\nSource: SEC DEF 14A https://
+ www.sec.gov/Archives/edgar/data/1438133/000143813326000034/tndm-20260407.
+ htm
+URL:https://www.sec.gov/Archives/edgar/data/1438133/000143813326000034/tnd
+ m-20260407.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:d91973e9efc299dee6476c2ef8710c2b@altdata-watchers
+DTSTAMP:20261229T065931Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:BBNX: Annual shareholder meeting (estimated from last year)
+DESCRIPTION:estimated. Last one was May 21\, 2026. Nomination deadlines fo
+ r activists are usually 90-120 days before.\nSource: SEC DEF 14A https://
+ www.sec.gov/Archives/edgar/data/1674632/000119312526151235/bbnx-20260408.
+ htm
+URL:https://www.sec.gov/Archives/edgar/data/1674632/000119312526151235/bbn
+ x-20260408.htm
+END:VEVENT
+BEGIN:VEVENT
 UID:aa82810885b5bb58349fea0d4ab54b46@altdata-watchers
-DTSTAMP:20261228T135927Z
+DTSTAMP:20261229T065931Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270603
 SUMMARY:COCO: Annual shareholder meeting (estimated from last year)
@@ -88,8 +263,17 @@ URL:https://www.sec.gov/Archives/edgar/data/1482981/000148298126000107/coc
  o-20260422.htm
 END:VEVENT
 BEGIN:VEVENT
+UID:680c13d5a7c2dd48e01eb3e0b21f514d@altdata-watchers
+DTSTAMP:20261229T065931Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:PODD: Medicare insulin pump coverage review: proposed decision due
+DESCRIPTION:estimated. CMS national coverage analysis CAG-00041R. Re-check
+  the date on cms.gov.\nSource: you (catalysts.yaml) 
+END:VEVENT
+BEGIN:VEVENT
 UID:bab0400cedead89e64fdcbfee211fed6@altdata-watchers
-DTSTAMP:20261228T135927Z
+DTSTAMP:20261229T065931Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270619
 SUMMARY:PODD: Device/other primary completion: Efficacy of the Omnipod® 6
@@ -101,7 +285,7 @@ URL:https://clinicaltrials.gov/study/NCT07579702
 END:VEVENT
 BEGIN:VEVENT
 UID:854d4a99125266361b46735b53d2d037@altdata-watchers
-DTSTAMP:20261228T135927Z
+DTSTAMP:20261229T065931Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270619
 SUMMARY:MARKET: S&P quarterly rebalance + quad witching (after close)
@@ -110,8 +294,25 @@ DESCRIPTION:exact. Index adds/drops announced ~1-2 weeks before take effec
   
 END:VEVENT
 BEGIN:VEVENT
+UID:e9ee6236eebd47988ad32a76609c56b6@altdata-watchers
+DTSTAMP:20261229T065931Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:~MMED: Product launch: third quarter of fiscal year 2027 (window t
+ o Sep 30)
+DESCRIPTION:guided window. As a result of the clearance and the Company’
+ s assessment that commercial launch was probable\, the Company recognized
+  a one-time charge of $ 162 million during the third quarter of fiscal ye
+ ar 2027 related to future minimum royalty payment obligations for the fir
+ st two years under its research and development funding arrangement with 
+ Blackstone.\nSource: 10-Q filed 2026-12-07 https://www.sec.gov/Archives/e
+ dgar/data/2062583/000162828026077730/mdt-20261030.htm
+URL:https://www.sec.gov/Archives/edgar/data/2062583/000162828026077730/mdt
+ -20261030.htm
+END:VEVENT
+BEGIN:VEVENT
 UID:b9bca932c97f9214e5ee113e7ed9e0bd@altdata-watchers
-DTSTAMP:20261228T135927Z
+DTSTAMP:20261229T065931Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270731
 SUMMARY:PODD: Study primary completion: French Prospective Multicentric St
@@ -122,8 +323,17 @@ DESCRIPTION:exact. NCT07039942\, active not recruiting\, enrollment 304. R
 URL:https://clinicaltrials.gov/study/NCT07039942
 END:VEVENT
 BEGIN:VEVENT
+UID:e291ddc0048de5f35434b9d89c9c1096@altdata-watchers
+DTSTAMP:20261229T065931Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:PODD: Medicare insulin pump coverage review: final decision due
+DESCRIPTION:estimated. CMS national coverage analysis CAG-00041R. Re-check
+  the date on cms.gov.\nSource: you (catalysts.yaml) 
+END:VEVENT
+BEGIN:VEVENT
 UID:7f0ad30def3accaa42b5328194a1aea4@altdata-watchers
-DTSTAMP:20261228T135927Z
+DTSTAMP:20261229T065931Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271002
 SUMMARY:~PODD: Study primary completion: Omnipod-5 A French Prospective Mu
@@ -134,8 +344,35 @@ DESCRIPTION:guided window. NCT07317102\, active not recruiting\, enrollmen
 URL:https://clinicaltrials.gov/study/NCT07317102
 END:VEVENT
 BEGIN:VEVENT
+UID:b6f84f0e840c018781581a458b9e25bb@altdata-watchers
+DTSTAMP:20261229T065931Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:~MMED: Product launch: fourth quarter of fiscal year 2027 (window 
+ to Dec 31)
+DESCRIPTION:guided window. In addition\, MiniMed Flex™ with Instinct\, m
+ ade by Abbott\, received CE Mark with launch planned in the fourth quarte
+ r of fiscal year 2027.\nSource: 10-Q filed 2026-12-07 https://www.sec.gov
+ /Archives/edgar/data/2062583/000162828026077730/mdt-20261030.htm
+URL:https://www.sec.gov/Archives/edgar/data/2062583/000162828026077730/mdt
+ -20261030.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:5636e9409f300dcb91742797860b7a42@altdata-watchers
+DTSTAMP:20261229T065931Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:MMED: Annual shareholder meeting (estimated from last year)
+DESCRIPTION:estimated. Last one was Oct 09\, 2026. Nomination deadlines fo
+ r activists are usually 90-120 days before.\nSource: SEC DEF 14A https://
+ www.sec.gov/Archives/edgar/data/2062583/000114036126034021/ny20073045x1_d
+ ef14a.htm
+URL:https://www.sec.gov/Archives/edgar/data/2062583/000114036126034021/ny2
+ 0073045x1_def14a.htm
+END:VEVENT
+BEGIN:VEVENT
 UID:2cac51465f3008664707513cbe215c87@altdata-watchers
-DTSTAMP:20261228T135927Z
+DTSTAMP:20261229T065931Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
 SUMMARY:~PODD: Study primary completion: Post Market Registry for the Omni
@@ -148,7 +385,7 @@ URL:https://clinicaltrials.gov/study/NCT06144554
 END:VEVENT
 BEGIN:VEVENT
 UID:8a0bfddc8cb9a290f318da4662e17269@altdata-watchers
-DTSTAMP:20261228T135927Z
+DTSTAMP:20261229T065931Z
 DTSTART;VALUE=DATE:20271230
 DTEND;VALUE=DATE:20271231
 SUMMARY:PODD: Device/other primary completion: The Impact of Early Automat
