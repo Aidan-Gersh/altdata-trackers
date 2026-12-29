@@ -1,4 +1,4 @@
-# CTVA: footnote changes, 2026-12-24
+# CTVA: footnote changes, 2026-12-29
 
 Comparing **10-Q for period 2026-09-30 (filed 2026-11-12)** with **10-Q for period 2026-06-30 (filed 2026-07-31)** (same form, so like for like). [Open the filing](https://www.sec.gov/Archives/edgar/data/1755672/000175567226000035/ctva-20260930.htm). 24 tagged footnotes/policies read; 17 changed at all; 12 scored 12+.
 
