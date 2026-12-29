@@ -11,7 +11,7 @@ Downloads proxies (new App Store ratings per week, exact Google Play installs), 
 > - **Your app fell on the charts** (ABNB). Fell 25 places on a 7-day average basis. _Likely why:_ (1) fewer downloads or less spending; (2) a promotion ended; (3) a new rival launched in the category; (4) an app problem (check one-star reviews below). _What it means for you:_ A fall that lasts and lines up with slower new ratings is an early warning for the quarter. _Check next:_ Read this week's one-star reviews for the same app, and compare the peer's rank.
 > - **Downloads growing faster than revenue** (PODD). New ratings grew +56 points faster than revenue over 12 months. _Likely why:_ (1) users are growing but paying less (cheaper tiers, discounting, free users), so revenue per user is falling; (2) revenue lags users (a subscription or usage ramp); (3) the company added a rating prompt, so ratings overstate downloads. _What it means for you:_ Bullish if revenue catches up (users first, money later); bearish if it means monetization is falling. The forensic angle: compare with the company's reported users or bookings per user. _Check next:_ Is the company's reported revenue per user (or per booking) falling? Then it's monetization, not timing.
 > - **Revenue growing faster than downloads** (MTCH). Revenue grew -25 points faster than new ratings over 12 months (negative gap). _Likely why:_ (1) price increases on a shrinking or flat new-user base (works until it doesn't); (2) growth coming from existing users, or from outside the app (web, retail); (3) the app is a small part of the business; (4) a ratings reset or a prompt turned off. _What it means for you:_ The classic short setup when the app IS the business: revenue growing on price while new users stall (fewer new users today = fewer payers next year). Neutral if the app is a sideshow. _Check next:_ Does the 10-K or the call talk about price increases or "payers" vs "users"? Price-led growth with flat users is the tell.
-> - **Public-company app surging on Top Grossing** (ANGX). Climbed 61 places on the grossing chart (7-day average). _Likely why:_ (1) a new paid feature, subscription tier or price rise working; (2) a hit launch or live event (games, sports streaming); (3) seasonal spending; (4) heavy discounts that lift gross bookings but not margin. _What it means for you:_ An idea lead, not a thesis: grossing momentum before earnings is what Sensor Tower clients pay for. Worth a look if the app is a big part of the company's revenue. _Check next:_ How much of the company's revenue comes from this app (10-K segment note)? If small, ignore.
+> - **Public-company app surging on Top Grossing** (ANGX, GOOGL). Climbed 61 places on the grossing chart (7-day average). _Likely why:_ (1) a new paid feature, subscription tier or price rise working; (2) a hit launch or live event (games, sports streaming); (3) seasonal spending; (4) heavy discounts that lift gross bookings but not margin. _What it means for you:_ An idea lead, not a thesis: grossing momentum before earnings is what Sensor Tower clients pay for. Worth a look if the app is a big part of the company's revenue. _Check next:_ How much of the company's revenue comes from this app (10-K segment note)? If small, ignore.
 > - **Website traffic rising** (207940.KS, DECK, MTCH, ONON). Web rank improved 15% vs a month ago. _Likely why:_ (1) more visitors: demand, a sale, a viral moment, news; (2) seasonality (travel in January, jewelry before Valentine's/holidays); (3) Tranco list noise: small sites (rank above ~50,000) move a lot on little traffic. _What it means for you:_ Supports demand if it lines up with the app data. On its own, weak; Tranco is a rank, not a visit count. _Check next:_ Compare the peer's site and the same month last year (the year-ago rank shows after a year).
 > - **Website traffic falling** (LONN.SW, SBUX). Web rank worsened 18% vs a month ago. _Likely why:_ (1) fewer visitors: demand fading, users moving to the app, or less ad spend; (2) seasonality; (3) Tranco list noise for small sites. _What it means for you:_ Weak on its own. Strong only when the app data and the peer point the same way. _Check next:_ Does the company's app show rising downloads at the same time? Then traffic moved to the app.
 > - _...and 2 more signal types; see why.yaml._
@@ -19,33 +19,33 @@ Downloads proxies (new App Store ratings per week, exact Google Play installs), 
 
 ## Your names: app downloads and ratings
 
-- **ABNB** Airbnb (App Store): 4.75 stars, 703.7K ratings in total; 45 new ratings last 7 days (4-week comparison from week 5)
-- **ABNB** Airbnb (Google Play): 4.54 stars, 304.2M installs in total; 958.8K installs last 7 days (4-week comparison from week 5)
+- **ABNB** Airbnb (App Store): 4.75 stars, 703.7K ratings in total; 46 new ratings last 7 days (4-week comparison from week 5)
+- **ABNB** Airbnb (Google Play): 4.54 stars, 304.2M installs in total; 959.4K installs last 7 days (4-week comparison from week 5)
 - **BBNX** (peer of PODD) Beta Bionics Mobile App (App Store): 4.28 stars, 121 ratings in total; first snapshot (daily flows start tomorrow)
-- **BKNG** (peer of ABNB) Booking.com: Hotels & Travel (App Store): 4.85 stars, 2.3M ratings in total; 7.0K new ratings last 7 days (4-week comparison from week 5)
-- **BKNG** (peer of ABNB) Booking.com: Hotels & Travel (Google Play): 4.80 stars, 901.4M installs in total; 1.8M installs last 7 days (4-week comparison from week 5)
-- **BMBL** (peer of MTCH) Bumble Dating App: Meet & Date (App Store): 4.32 stars, 1.8M ratings in total; 1.0K new ratings last 7 days (4-week comparison from week 5)
-- **BMBL** (peer of MTCH) Bumble Dating App: Meet & Date (Google Play): 3.78 stars, 129.7M installs in total; 317.2K installs last 7 days (4-week comparison from week 5)
-- **BOOT** Boot Barn (App Store): 4.84 stars, 33.5K ratings in total; 241 new ratings last 7 days (4-week comparison from week 5)
-- **BOOT** Boot Barn (Google Play): 4.88 stars, 564.8K installs in total; 2.4K installs last 7 days (4-week comparison from week 5)
-- **BROS** Dutch Bros (App Store): 4.93 stars, 869.2K ratings in total; 220 new ratings last 7 days (4-week comparison from week 5)
-- **BROS** Dutch Bros (Google Play): 4.50 stars, 5.2M installs in total; 25.3K installs last 7 days (4-week comparison from week 5)
-- **CPRT** Copart - Online Auto Auctions (App Store): 4.82 stars, 194.0K ratings in total; 472 new ratings last 7 days (4-week comparison from week 5)
-- **CPRT** Copart - Online Auto Auctions (Google Play): 4.80 stars, 7.4M installs in total; 10.7K installs last 7 days (4-week comparison from week 5)
-- **EXPE** (peer of ABNB) Expedia: Hotels, Flights, Cars (App Store): 4.79 stars, 6.1M ratings in total; 8.7K new ratings last 7 days (4-week comparison from week 5)
-- **EXPE** (peer of ABNB) Expedia: Hotels, Flights, Cars (Google Play): 4.82 stars, 79.7M installs in total; 87.3K installs last 7 days (4-week comparison from week 5)
-- **MMED** (peer of PODD) MiniMed Go (App Store): 3.21 stars, 413 ratings in total; first snapshot (daily flows start tomorrow)
-- **MMED** (peer of PODD) MiniMed (Google Play): 3.00 stars, 9.3K installs in total; first snapshot (daily flows start tomorrow)
-- **MTCH** Hinge Dating App: Match & Date (App Store): 4.40 stars, 1.2M ratings in total; 2.0K new ratings last 7 days (4-week comparison from week 5)
-- **MTCH** Tinder Dating App: Date & Chat (App Store): 4.20 stars, 1.8M ratings in total; 969 new ratings last 7 days (4-week comparison from week 5)
-- **MTCH** Hinge Dating App: Date & Chat (Google Play): 3.58 stars, 43.0M installs in total; 175.8K installs last 7 days (4-week comparison from week 5)
-- **MTCH** Tinder: Match & Meet Singles (Google Play): 4.02 stars, 534.3M installs in total; 602.0K installs last 7 days (4-week comparison from week 5)
-- **PODD** Omnipod 5 App (App Store): 3.52 stars, 2.1K ratings in total; 7 new ratings last 7 days (4-week comparison from week 5)
-- **PODD** Omnipod 5 (Google Play): 3.19 stars, 141.4K installs in total; 593 installs last 7 days (4-week comparison from week 5)
-- **SBUX** (peer of BROS) Starbucks (App Store): 4.89 stars, 8.7M ratings in total; 28.8K new ratings last 7 days (4-week comparison from week 5)
-- **SBUX** (peer of BROS) Starbucks (Google Play): 4.82 stars, 49.2M installs in total; 83.6K installs last 7 days (4-week comparison from week 5)
+- **BKNG** (peer of ABNB) Booking.com: Hotels & Travel (App Store): 4.85 stars, 2.3M ratings in total; 7.6K new ratings last 7 days (4-week comparison from week 5)
+- **BKNG** (peer of ABNB) Booking.com: Hotels & Travel (Google Play): 4.80 stars, 901.7M installs in total; 2.1M installs last 7 days (4-week comparison from week 5)
+- **BMBL** (peer of MTCH) Bumble Dating App: Meet & Date (App Store): 4.32 stars, 1.8M ratings in total; 1.1K new ratings last 7 days (4-week comparison from week 5)
+- **BMBL** (peer of MTCH) Bumble Dating App: Meet & Date (Google Play): 3.78 stars, 129.7M installs in total; 317.3K installs last 7 days (4-week comparison from week 5)
+- **BOOT** Boot Barn (App Store): 4.84 stars, 33.5K ratings in total; 256 new ratings last 7 days (4-week comparison from week 5)
+- **BOOT** Boot Barn (Google Play): 4.89 stars, 564.8K installs in total; 2.4K installs last 7 days (4-week comparison from week 5)
+- **BROS** Dutch Bros (App Store): 4.93 stars, 869.2K ratings in total; 242 new ratings last 7 days (4-week comparison from week 5)
+- **BROS** Dutch Bros (Google Play): 4.50 stars, 5.2M installs in total; 29.0K installs last 7 days (4-week comparison from week 5)
+- **CPRT** Copart - Online Auto Auctions (App Store): 4.82 stars, 194.0K ratings in total; 522 new ratings last 7 days (4-week comparison from week 5)
+- **CPRT** Copart - Online Auto Auctions (Google Play): 4.80 stars, 7.4M installs in total; 12.3K installs last 7 days (4-week comparison from week 5)
+- **EXPE** (peer of ABNB) Expedia: Hotels, Flights, Cars (App Store): 4.79 stars, 6.1M ratings in total; 9.4K new ratings last 7 days (4-week comparison from week 5)
+- **EXPE** (peer of ABNB) Expedia: Hotels, Flights, Cars (Google Play): 4.82 stars, 79.7M installs in total; 103.4K installs last 7 days (4-week comparison from week 5)
+- **MMED** (peer of PODD) MiniMed Go (App Store): 3.20 stars, 418 ratings in total; first snapshot (daily flows start tomorrow)
+- **MMED** (peer of PODD) MiniMed (Google Play): 3.04 stars, 9.3K installs in total; first snapshot (daily flows start tomorrow)
+- **MTCH** Hinge Dating App: Match & Date (App Store): 4.40 stars, 1.2M ratings in total; 2.2K new ratings last 7 days (4-week comparison from week 5)
+- **MTCH** Tinder Dating App: Date & Chat (App Store): 4.20 stars, 1.8M ratings in total; 1.0K new ratings last 7 days (4-week comparison from week 5)
+- **MTCH** Hinge Dating App: Date & Chat (Google Play): 3.58 stars, 43.0M installs in total; 212.1K installs last 7 days (4-week comparison from week 5)
+- **MTCH** Tinder: Match & Meet Singles (Google Play): 4.02 stars, 534.4M installs in total; 722.3K installs last 7 days (4-week comparison from week 5)
+- **PODD** Omnipod 5 App (App Store): 3.52 stars, 2.1K ratings in total; 6 new ratings last 7 days (4-week comparison from week 5)
+- **PODD** Omnipod 5 (Google Play): 3.20 stars, 141.5K installs in total; 664 installs last 7 days (4-week comparison from week 5)
+- **SBUX** (peer of BROS) Starbucks (App Store): 4.89 stars, 8.7M ratings in total; 29.3K new ratings last 7 days (4-week comparison from week 5)
+- **SBUX** (peer of BROS) Starbucks (Google Play): 4.82 stars, 49.2M installs in total; 84.3K installs last 7 days (4-week comparison from week 5)
 - **TNDM** (peer of PODD) Tandem t:slim Mobile App (App Store): 3.07 stars, 2.2K ratings in total; 1 new ratings last 7 days (4-week comparison from week 5)
-- **TNDM** (peer of PODD) Tandem t:slim® mobile app (Google Play): 2.21 stars, 225.5K installs in total; 553 installs last 7 days (4-week comparison from week 5)
+- **TNDM** (peer of PODD) Tandem t:slim® mobile app (Google Play): 2.21 stars, 225.6K installs in total; 613 installs last 7 days (4-week comparison from week 5)
 
 ## Your names: Apple top-chart ranks (average of the last 7 days; 201 = not in the top 200)
 
@@ -55,16 +55,16 @@ Downloads proxies (new App Store ratings per week, exact Google Play installs), 
 - **BMBL** Bumble Dating App: Meet & Date Top Grossing (Lifestyle): avg #4 vs #3 the week before (fell 1 places)
 - **BMBL** Bumble Dating App: Meet & Date Top Free (Lifestyle): avg #30 vs #23 the week before (fell 7 places)
 - **BMBL** Bumble Dating App: Meet & Date Top Grossing (Overall): avg #81 vs #80 the week before (fell 1 places)
-- **BROS** Dutch Bros Top Free (Food & Drink): avg #20 vs #20 the week before (fell 0 places)
+- **BROS** Dutch Bros Top Free (Food & Drink): avg #20 vs #20 the week before (held 0 places)
 - **CPRT** Copart - Online Auto Auctions Top Free (Business): avg #70 vs #90 the week before (climbed 20 places)
 - **EXPE** Expedia: Hotels, Flights, Cars Top Free (Travel): avg #10 vs #10 the week before (climbed 0 places)
 - **MTCH** Tinder Dating App: Date & Chat Top Grossing (Lifestyle): avg #1 vs #1 the week before (held 0 places)
 - **MTCH** Hinge Dating App: Match & Date Top Grossing (Lifestyle): avg #2 vs #2 the week before (held 0 places)
-- **MTCH** Tinder Dating App: Date & Chat Top Free (Lifestyle): avg #10 vs #10 the week before (held 0 places)
+- **MTCH** Tinder Dating App: Date & Chat Top Free (Lifestyle): avg #10 vs #10 the week before (climbed 0 places)
 - **MTCH** Hinge Dating App: Match & Date Top Free (Lifestyle): avg #12 vs #10 the week before (fell 2 places)
-- **MTCH** Tinder Dating App: Date & Chat Top Grossing (Overall): avg #26 vs #23 the week before (fell 3 places)
+- **MTCH** Tinder Dating App: Date & Chat Top Grossing (Overall): avg #26 vs #23 the week before (fell 2 places)
 - **MTCH** Hinge Dating App: Match & Date Top Grossing (Overall): avg #50 vs #49 the week before (fell 1 places)
-- **SBUX** Starbucks Top Free (Food & Drink): avg #4 vs #8 the week before (climbed 3 places)
+- **SBUX** Starbucks Top Free (Food & Drink): avg #5 vs #8 the week before (climbed 3 places)
 - **SBUX** Starbucks Top Free (Overall): avg #153 vs #201 the week before (climbed 48 places)
 
 ## Market screen: public-company apps moving fast on Apple's charts
@@ -73,18 +73,18 @@ Any app on a saved top-200 chart whose developer is a public company. Climbers/f
 
 **Climbers**
 
-- **AMZN** Amazon Alexa climbed 123 places on Top Free (Overall): avg #78 vs #201
-- **AMZN** Amazon Kids Parent Dashboard climbed 122 places on Top Free (Entertainment): avg #49 vs #170
-- **MSFT** Microsoft Family Safety climbed 102 places on Top Free (Lifestyle): avg #99 vs #201
-- **NAVN** Navan Edge climbed 98 places on Top Free (Business): avg #103 vs #201
+- **AMZN** Amazon Alexa climbed 121 places on Top Free (Overall): avg #80 vs #201
+- **AMZN** Amazon Kids Parent Dashboard climbed 120 places on Top Free (Entertainment): avg #50 vs #170
+- **MSFT** Microsoft Family Safety climbed 100 places on Top Free (Lifestyle): avg #101 vs #201
+- **NAVN** Navan Edge climbed 99 places on Top Free (Business): avg #102 vs #201
 - **GRMN** Garmin Connect™ climbed 71 places on Top Free (Overall): avg #130 vs #201
 - **GRMN** Garmin Jr.™ climbed 67 places on Top Free (Health & Fitness): avg #134 vs #201
 - **SHOP** Shopify Point of Sale (POS) climbed 64 places on Top Free (Business): avg #137 vs #201
 - **ANGX** Angel: Stream TV & Movies climbed 61 places on Top Grossing (Overall): avg #109 vs #170
+- **GOOGL** Google Gemini climbed 59 places on Top Grossing (Overall): avg #142 vs #201
 - **MSFT** XBOX Family Settings climbed 58 places on Top Free (Lifestyle): avg #143 vs #201
 - **SONY** Sony | Sound Connect climbed 57 places on Top Free (Overall): avg #144 vs #201
 - **MSFT** Link to Windows climbed 57 places on Top Free (Overall): avg #144 vs #201
-- **TBCH** Swarm II climbed 55 places on Top Free (Entertainment): avg #146 vs #201
 
 **Fallers**
 
@@ -96,12 +96,12 @@ Any app on a saved top-200 chart whose developer is a public company. Climbers/f
 - **GOOGL** Google Drive fell 77 places on Top Free (Overall): avg #201 vs #124
 - **SEAT** Vivid Seats | Buy Tickets fell 76 places on Top Free (Entertainment): avg #201 vs #125
 - **XYZ** Square Team fell 75 places on Top Free (Business): avg #185 vs #110
+- **TMUS** T-Life fell 75 places on Top Free (Overall): avg #149 vs #74
 - **GAP** Gap: Apparel, denim and more fell 74 places on Top Free (Shopping): avg #122 vs #48
-- **TMUS** T-Life fell 73 places on Top Free (Overall): avg #147 vs #74
-- **DUOL** Duolingo: Learn Languages fell 69 places on Top Free (Overall): avg #155 vs #86
+- **WMT** MyWalmart fell 68 places on Top Free (Business): avg #152 vs #84
 - **MOH** My Molina fell 67 places on Top Free (Medical): avg #201 vs #134
 
-**Top 50 grossing (overall), public companies:** GOOGL YouTube #2, RBLX Roblox #5, SNAP Snapchat #6, CMCSA Peacock TV: Stream TV & Movi #8, META Instagram #9, DUOL Duolingo: Learn Languages #13, DIS Disney+ #14, GOOGL YouTube Music #18, GOOGL Gmail - Email by Google #20, LIF Life360: Family Safety & GPS #23, META Facebook #24, MTCH Tinder Dating App: Date & Ch #26, GOOGL Google Photos: Backup & Edit #30, AMZN Amazon Prime Video #30, GRND Grindr - Gay Dating & Chat #32, DIS Hulu: Stream TV shows & movi #39, DBX Dropbox: Cloud Storage Backu #39, MTCH Hinge Dating App: Match & Da #50
+**Top 50 grossing (overall), public companies:** GOOGL YouTube #3, RBLX Roblox #5, SNAP Snapchat #6, CMCSA Peacock TV: Stream TV & Movi #8, META Instagram #9, DUOL Duolingo: Learn Languages #13, DIS Disney+ #14, GOOGL YouTube Music #17, GOOGL Gmail - Email by Google #19, LIF Life360: Family Safety & GPS #23, META Facebook #24, MTCH Tinder Dating App: Date & Ch #26, GOOGL Google Photos: Backup & Edit #29, AMZN Amazon Prime Video #31, GRND Grindr - Gay Dating & Chat #32, DBX Dropbox: Cloud Storage Backu #39, DIS Hulu: Stream TV shows & movi #39, MTCH Hinge Dating App: Match & Da #50
 
 ## Website traffic rank (Tranco; lower = more visitors)
 
@@ -146,17 +146,18 @@ New App Store ratings in the last 12 months vs the 12 months before (rebuilt fro
 
 ## App reviews this week
 
-- **ABNB** Airbnb: App reviews last 7 days: 22, avg 1.32 stars, 91% one-star (prior 4 weeks 89%); top complaint words: support 7, fee 6, cancel 4
-- **BKNG** Booking.com: Hotels & Travel: App reviews last 7 days: 68, avg 3.50 stars, 29% one-star (prior 4 weeks 27%); top complaint words: cancel 7, fee 5, refund 4
-- **BMBL** Bumble Dating App: Meet & Date: App reviews last 7 days: 56, avg 2.02 stars, 59% one-star (prior 4 weeks 65%); top complaint words: scam 7, subscription 5, fee 4
+- **ABNB** Airbnb: App reviews last 7 days: 27, avg 1.26 stars, 93% one-star (prior 4 weeks 89%); top complaint words: fee 8, support 7, cancel 5
+- **BKNG** Booking.com: Hotels & Travel: App reviews last 7 days: 69, avg 3.52 stars, 29% one-star (prior 4 weeks 27%); top complaint words: cancel 7, fee 5, refund 4
+- **BMBL** Bumble Dating App: Meet & Date: App reviews last 7 days: 70, avg 1.97 stars, 61% one-star (prior 4 weeks 65%); top complaint words: subscription 8, scam 7, fee 5
 - **BOOT** Boot Barn: App reviews last 7 days: 5, avg 3.60 stars, 0% one-star (prior 4 weeks 30%); top complaint words: support 1, cancel 1
-- **BROS** Dutch Bros: App reviews last 7 days: 27, avg 4.48 stars, 7% one-star (prior 4 weeks 8%); top complaint words: fee 11
-- **CPRT** Copart - Online Auto Auctions: App reviews last 7 days: 1, avg 5.00 stars, 0% one-star
-- **EXPE** Expedia: Hotels, Flights, Cars: App reviews last 7 days: 85, avg 2.85 stars, 46% one-star (prior 4 weeks 40%); top complaint words: price 9, refund 9, support 7
-- **MTCH** Hinge Dating App: Match & Date: App reviews last 7 days: 156, avg 3.10 stars, 42% one-star (prior 4 weeks 38%); top complaint words: scam 12, subscription 11, fee 8
-- **MTCH** Tinder Dating App: Date & Chat: App reviews last 7 days: 63, avg 1.60 stars, 78% one-star (prior 4 weeks 78%); top complaint words: subscription 4, fee 3, ads 3
+- **BROS** Dutch Bros: App reviews last 7 days: 29, avg 4.52 stars, 7% one-star (prior 4 weeks 8%); top complaint words: fee 11
+- **CPRT** Copart - Online Auto Auctions: App reviews last 7 days: 3, avg 5.00 stars, 0% one-star; top complaint words: price 1
+- **EXPE** Expedia: Hotels, Flights, Cars: App reviews last 7 days: 102, avg 2.73 stars, 50% one-star (prior 4 weeks 40%); top complaint words: price 10, refund 10, support 9
+- **MMED** MiniMed Go: App reviews last 7 days: 1, avg 1.00 stars, 100% one-star (prior 4 weeks 78%); top complaint words: support 1
+- **MTCH** Hinge Dating App: Match & Date: App reviews last 7 days: 184, avg 3.12 stars, 41% one-star (prior 4 weeks 38%); top complaint words: subscription 13, scam 12, fee 10
+- **MTCH** Tinder Dating App: Date & Chat: App reviews last 7 days: 74, avg 1.64 stars, 77% one-star (prior 4 weeks 78%); top complaint words: fee 4, subscription 4, ads 3
 - **PODD** Omnipod 5 App: App reviews last 7 days: 7, avg 2.14 stars, 43% one-star (prior 4 weeks 46%); top complaint words: support 1
-- **SBUX** Starbucks: App reviews last 7 days: 167, avg 4.41 stars, 6% one-star (prior 4 weeks 10%); top complaint words: fee 27, price 1, expensive 1
+- **SBUX** Starbucks: App reviews last 7 days: 199, avg 4.47 stars, 6% one-star (prior 4 weeks 10%); top complaint words: fee 33, price 1, expensive 1
 - **TNDM** Tandem t:slim Mobile App: App reviews last 7 days: 1, avg 1.00 stars, 100% one-star
 
 ## Run status
@@ -167,6 +168,6 @@ New App Store ratings in the last 12 months vs the 12 months before (rebuilt fro
 - Apple top charts: 22 charts saved
 - Tranco website ranks: 30 domains
 - App Store reviews: 15 apps
-- Wayback App Store back-history: 2 old pages read this run (2 fetched), 53 saved in all; CDX Airbnb: HTTPSConnectionPool(host='web.archive.org', port=443): Max r; CDX Airbnb: HTTPSConnectionPool(host='web.archive.org', port=443): Max r
+- Wayback App Store back-history: 0 old pages read this run (0 fetched), 53 saved in all; CDX Expedia: Hotels, Flights, Cars: HTTPSConnectionPool(host='web.archive.org', port=443): Max r; CDX Expedia: Hotels, Flights, Cars: HTTPSConnectionPool(host='web.archive.org', port=443): Max r
 
 Sources: Apple iTunes lookup + RSS top charts, Google Play (google-play-scraper), Tranco list API (tranco-list.eu), Internet Archive Wayback Machine, SEC XBRL company facts. CSV history in data/traffic/.
