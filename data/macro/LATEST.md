@@ -1,89 +1,83 @@
-# Macro and market dashboard: 2026-12-28
+# Macro and market dashboard: 2026-12-29
 
 Rates, credit spreads, stocks, commodities and the economy, with the change since last week, where each sits vs the last 5 years, and what it means. Free sources (FRED, Yahoo Finance, SEC, Fed/BLS/BEA). Percentile: 90th = higher than 90% of the last 5 years.
 
 ## What moved this week (and why it matters)
 
-- **2-year Treasury rose 18 bp** to 4.85% (90th pctile). The 2-year tracks expected Fed policy; up means the market expects tighter policy.
-- **10-year Treasury rose 18 bp** to 5.02% (97th pctile). Higher 10-year = higher discount rate in every DCF; long-duration growth stocks and housing usually suffer.
-- **30-year Treasury rose 17 bp** to 5.41% (98th pctile). Long-end selling: watch for 'term premium' / deficit worries in commentary.
-- **Investment-grade spread (OAS) fell 7 bp** to 96 bp (81st pctile). IG spreads tightened: credit markets are relaxed and open.
-- **High-yield spread (OAS) fell 34 bp** to 355 bp (92nd pctile). Junk spreads tightened: the window is open for refis, so distressed names can 'amend and extend' instead of filing.
-- **BBB spread (lowest IG rung) fell 8 bp** to 121 bp (85th pctile). BBB spreads tightened: fallen-angel risk easing.
-- **High-yield effective yield fell 21 bp** to 8.39% (97th pctile). All-in junk borrowing cost fell; refinancing a maturity wall got easier.
-- **VIX (fear gauge) fell 34.0%** to 15.68 (28th pctile). Calm market: protection is cheap (good time to buy puts if you're pitching a short).
-- **S&P 500 rose 3.3%** to 7,431 (91st pctile). Large caps up on the week.
+- **VIX (fear gauge) fell 27.3%** to 14.82 (20th pctile). Calm market: protection is cheap (good time to buy puts if you're pitching a short).
 - **S&P 500 equal-weight (RSP) rose 2.5%** to 217.85 (97th pctile). The 'average stock' rose.
-- **Natural gas ($/MMBtu) fell 18.4%** to 2.85 (37th pctile). Gas down: cheap input for chemicals/fertiliser; pain for gas-weighted producers.
+- **Natural gas ($/MMBtu) fell 21.4%** to 2.75 (31st pctile). Gas down: cheap input for chemicals/fertiliser; pain for gas-weighted producers.
 
 **Cross-checks (where markets agree or disagree):**
 
-- Stocks (+3.3%) and junk spreads (-34 bp) moved in a consistent direction this week: no divergence.
-- Breadth is normal: the S&P and the equal-weight S&P are within 1.4 points over the month.
-- Yield curve is positively sloped (10y minus 3m = +58 bp): normal shape, no recession signal from rates.
+- Stocks (+0.9%) and junk spreads (-18 bp) moved in a consistent direction this week: no divergence.
+- Breadth is normal: the S&P and the equal-weight S&P are within 0.2 points over the month.
+- Yield curve is positively sloped (10y minus 3m = +54 bp): normal shape, no recession signal from rates.
 - Sahm rule reading: -0.03 pt, not close to the 0.50 recession line.
-- Bankruptcy 8-Ks: 2.5/week over the last 4 weeks vs 1.3/week in the 9 weeks before; junk spreads at the 92nd percentile of 5 years.
-- Rough equity risk premium: S&P earnings yield 4.45% (P/E 22.5x trailing) minus 10-year real yield 2.86% = **1.59%**. Below ~2% means stocks pay little extra for their risk vs TIPS.
+- Bankruptcy 8-Ks: 2.8/week over the last 4 weeks vs 1.4/week in the 9 weeks before; junk spreads at the 91st percentile of 5 years.
+- Rough equity risk premium: S&P earnings yield 4.46% (P/E 22.4x trailing) minus 10-year real yield 2.87% = **1.59%**. Below ~2% means stocks pay little extra for their risk vs TIPS.
 - Best sector this week: Communication services (+6.2%); worst: Semiconductors (-4.2%).
 
 ## 30-second market rundown (for interviews)
 
 If someone asks "what's going on in the markets?", here are the facts to say out loud. Add one opinion of your own.
 
-> The S&P 500 is at 7,431, +3.3% on the week, the 10-year Treasury is at 5.02% (+18 bp), fed funds is 4.14%, and futures price about 2.5 hikes by August 2027, core PCE inflation is 3.4% vs the Fed's 2% target, unemployment is 4.0%, junk spreads are 355 bp (92nd percentile of 5 years, so credit is wide / stressed), oil is $81, and the VIX is 15.7.
+> The S&P 500 is at 7,419, +0.9% on the week, the 10-year Treasury is at 5.04% (+5 bp), fed funds is 4.14%, and futures price about 2.5 hikes by August 2027, core PCE inflation is 3.4% vs the Fed's 2% target, unemployment is 4.0%, junk spreads are 353 bp (91st percentile of 5 years, so credit is wide / stressed), oil is $80, and the VIX is 14.8.
 
 ## Coming up (next 14 days): Fed meetings and big data releases
 
 | Date | Release | Source |
 |---|---|---|
+| Tue Jan 05 | Job Openings and Labor Turnover Survey (10:00 AM ET) | BLS |
+| Fri Jan 08 | Employment Situation (8:30 AM ET) | BLS |
 | Wed Jan 27 | FOMC rate decision | Federal Reserve |
 
 ## Rates
 
 | Number | Latest | Change | 1 month | 5-yr percentile | As of |
 |---|---|---|---|---|---|
-| Fed funds (effective) | 4.14% | unch. | +26 bp | 44th | 2026-12-22 |
-| 3-month T-bill | 4.45% | +6 bp | +13 bp | 61st | 2026-12-22 |
-| 2-year Treasury | 4.85% | +18 bp | +22 bp | 90th | 2026-12-22 |
-| 10-year Treasury | 5.02% | +18 bp | +10 bp | 97th | 2026-12-22 |
-| 30-year Treasury | 5.41% | +17 bp | +10 bp | 98th | 2026-12-22 |
-| 10-year real yield (TIPS) | 2.86% | +9 bp | +9 bp | 98th | 2026-12-22 |
-| 10-year breakeven inflation | 2.17% | +4 bp | +5 bp | 6th | 2026-12-24 |
-| Curve: 10y minus 2y | 0.19% | +1 bp | -9 bp | 52nd | 2026-12-24 |
-| Curve: 10y minus 3m | 0.58% | -1 bp | +3 bp | 75th | 2026-12-24 |
+| Fed funds (effective) | 4.14% | unch. | +26 bp | 44th | 2026-12-25 |
+| 3-month T-bill | 4.46% | +6 bp | +10 bp | 61st | 2026-12-24 |
+| 2-year Treasury | 4.85% | +4 bp | +22 bp | 89th | 2026-12-24 |
+| 10-year Treasury | 5.04% | +5 bp | +13 bp | 98th | 2026-12-24 |
+| 30-year Treasury | 5.43% | +5 bp | +13 bp | 98th | 2026-12-24 |
+| 10-year real yield (TIPS) | 2.87% | +1 bp | +8 bp | 98th | 2026-12-24 |
+| 10-year breakeven inflation | 2.17% | +2 bp | +2 bp | 6th | 2026-12-28 |
+| Curve: 10y minus 2y | 0.19% | +3 bp | -6 bp | 52nd | 2026-12-28 |
+| Curve: 10y minus 3m | 0.54% | -3 bp | -5 bp | 72nd | 2026-12-28 |
 | 30-year mortgage rate | 7.21% | +6 bp | -7 bp | 92nd | 2026-12-24 |
 
 ## Credit
 
 | Number | Latest | Change | 1 month | 5-yr percentile | As of |
 |---|---|---|---|---|---|
-| Investment-grade spread (OAS) | 96 bp | -7 bp | -1 bp | 81st | 2026-12-23 |
-| High-yield spread (OAS) | 355 bp | -34 bp | -8 bp | 92nd | 2026-12-23 |
-| CCC-rated spread (OAS) | 1332 bp | -38 bp | -55 bp | 96th | 2026-12-23 |
-| BBB spread (lowest IG rung) | 121 bp | -8 bp | +1 bp | 85th | 2026-12-23 |
-| High-yield effective yield | 8.39% | -21 bp | +3 bp | 97th | 2026-12-23 |
+| Investment-grade spread (OAS) | 96 bp | -3 bp | -2 bp | 81st | 2026-12-24 |
+| High-yield spread (OAS) | 353 bp | -18 bp | -19 bp | 91st | 2026-12-24 |
+| CCC-rated spread (OAS) | 1336 bp | -18 bp | -69 bp | 96th | 2026-12-24 |
+| BBB spread (lowest IG rung) | 121 bp | -4 bp | -1 bp | 85th | 2026-12-24 |
+| High-yield effective yield | 8.38% | -14 bp | -6 bp | 96th | 2026-12-24 |
 
 ## Stocks
 
 | Number | Latest | Change | 1 month | 5-yr percentile | As of |
 |---|---|---|---|---|---|
-| VIX (fear gauge) | 15.68 | -34.0% | -41.1% | 28th | 2026-12-23 |
-| S&P 500 | 7,431 | +3.3% | +3.2% | 91st | 2026-12-24 |
-| Nasdaq 100 | 28,004 | +2.2% | +6.8% | 90th | 2026-12-24 |
-| Russell 2000 (small caps) | 2,701 | +1.3% | +0.6% | 87th | 2026-12-24 |
+| VIX (fear gauge) | 14.82 | -27.3% | -43.8% | 20th | 2026-12-24 |
+| S&P 500 | 7,419 | +0.9% | +1.7% | 91st | 2026-12-28 |
+| Nasdaq 100 | 27,925 | +0.1% | +4.5% | 90th | 2026-12-28 |
+| Russell 2000 (small caps) | 2,692 | -0.1% | -2.1% | 87th | 2026-12-28 |
 | S&P 500 equal-weight (RSP) | 217.85 | +2.5% | +1.8% | 97th | 2026-12-24 |
 
 ## Commodities & FX
 
 | Number | Latest | Change | 1 month | 5-yr percentile | As of |
 |---|---|---|---|---|---|
-| WTI crude oil ($/bbl) | 80.99 | -1.2% | -2.5% | 60th | 2026-12-28 |
-| Natural gas ($/MMBtu) | 2.85 | -18.4% | -18.2% | 37th | 2026-12-28 |
-| Gold ($/oz) | 3,608 | -0.8% | -0.9% | 74th | 2026-12-28 |
-| Copper ($/lb) | 5.46 | +0.9% | -1.0% | 80th | 2026-12-28 |
-| US dollar index (DXY) | 106.41 | +0.2% | +2.3% | 87th | 2026-12-28 |
-| USD / Korean won | 1,339 | -0.2% | -0.3% | 43rd | 2026-12-28 |
-| Bitcoin ($) | 48,559 | +7.9% | -18.1% | 43rd | 2026-12-28 |
+| WTI crude oil ($/bbl) | 80.14 | -2.2% | -3.5% | 58th | 2026-12-28 |
+| Natural gas ($/MMBtu) | 2.75 | -21.4% | -21.3% | 31st | 2026-12-28 |
+| Gold ($/oz) | 3,616 | -0.5% | -0.6% | 74th | 2026-12-28 |
+| Copper ($/lb) | 5.49 | +1.3% | -0.5% | 81st | 2026-12-28 |
+| US dollar index (DXY) | 106.37 | +0.2% | +2.3% | 86th | 2026-12-28 |
+| USD / Korean won | 1,335 | +0.3% | -0.6% | 39th | 2026-12-29 |
+| Bitcoin ($) | 48,879 | +1.9% | -18.5% | 43rd | 2026-12-29 |
 
 ## Economy
 
@@ -110,10 +104,10 @@ Each month's futures contract pays out on that month's average fed funds rate, s
 |---|---|---|---|---|
 | Jan 2027 | 4.17% | +3 bp | +0.1 | -0 bp |
 | Feb 2027 | 4.35% | +21 bp | +0.8 | +0 bp |
-| Mar 2027 | 4.43% | +29 bp | +1.2 | +0 bp |
+| Mar 2027 | 4.43% | +29 bp | +1.2 | -0 bp |
 | Apr 2027 | 4.54% | +40 bp | +1.6 | +0 bp |
 | May 2027 | 4.62% | +49 bp | +1.9 | +1 bp |
-| Jun 2027 | 4.69% | +55 bp | +2.2 | +1 bp |
+| Jun 2027 | 4.70% | +56 bp | +2.2 | +1 bp |
 | Jul 2027 | 4.73% | +59 bp | +2.4 | +1 bp |
 | Aug 2027 | 4.76% | +62 bp | +2.5 | +1 bp |
 
@@ -145,19 +139,19 @@ Counts companies that told the SEC about a bankruptcy event (a new Chapter 11 or
 
 | Week ending | Companies | Examples |
 |---|---|---|
-| 2026-12-28 | 2 | AMAZE HOLDINGS, INC., CID Holdco, Inc. |
-| 2026-12-21 | 4 | BX Liquidation, Inc., LIPELLA PHARMACEUTICALS INC., MERCER INTERNATIONAL INC., Optimum Communications, Inc. |
-| 2026-12-14 | 3 | Dermata Therapeutics, Inc., Kartoon Studios, Inc., LiveWire Group, Inc. |
-| 2026-12-07 | 1 | Innventure, Inc. |
-| 2026-11-30 | 1 | AMERICAS CARMART INC |
-| 2026-11-23 | 0 |  |
-| 2026-11-16 | 2 | ESS Tech, Inc., MERCER INTERNATIONAL INC. |
-| 2026-11-09 | 2 | Childrens Place, Inc., Karyopharm Therapeutics Inc. |
-| 2026-11-02 | 0 |  |
-| 2026-10-26 | 2 | Getty Images Holdings, Inc., Leslie's, Inc. |
-| 2026-10-19 | 2 | CUMULUS MEDIA INC, Greenlane Holdings, Inc. |
-| 2026-10-12 | 1 | Greenlane Holdings, Inc. |
-| 2026-10-05 | 2 | Leslie's, Inc., Petros Pharmaceuticals, Inc. |
+| 2026-12-29 | 3 | AMAZE HOLDINGS, INC., CID Holdco, Inc., Leslie's, Inc. |
+| 2026-12-22 | 3 | BX Liquidation, Inc., MERCER INTERNATIONAL INC., Optimum Communications, Inc. |
+| 2026-12-15 | 3 | Kartoon Studios, Inc., LIPELLA PHARMACEUTICALS INC., LiveWire Group, Inc. |
+| 2026-12-08 | 2 | Dermata Therapeutics, Inc., Innventure, Inc. |
+| 2026-12-01 | 1 | AMERICAS CARMART INC |
+| 2026-11-24 | 1 | AMERICAS CARMART INC |
+| 2026-11-17 | 1 | ESS Tech, Inc. |
+| 2026-11-10 | 2 | Childrens Place, Inc., MERCER INTERNATIONAL INC. |
+| 2026-11-03 | 1 | Karyopharm Therapeutics Inc. |
+| 2026-10-27 | 2 | Getty Images Holdings, Inc., Leslie's, Inc. |
+| 2026-10-20 | 2 | CUMULUS MEDIA INC, Greenlane Holdings, Inc. |
+| 2026-10-13 | 1 | Greenlane Holdings, Inc. |
+| 2026-10-06 | 2 | Leslie's, Inc., Petros Pharmaceuticals, Inc. |
 
 ## How to use this
 
