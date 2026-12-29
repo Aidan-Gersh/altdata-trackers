@@ -1,24 +1,25 @@
 group,k_number,decision_date,date_received,days,applicant,maker,ticker,device_name,product_code,decision,first_seen
 PODD,K263917,2026-12-02,2026-11-04,28,Beta Bionics,Beta Bionics,BBNX,iLet Dosing Decision Software,QJI,Substantially Equivalent,2026-12-29
 PODD,K262992,2026-11-13,2026-08-27,78,Medtronic MiniMed,MiniMed,MMED,MiniMed Fit pump,QFG,Substantially Equivalent,2026-12-29
-PODD,K263756,2026-11-12,2026-10-16,27,Deka Research and Development Corp.,,,twiist system,QFG,Substantially Equivalent,2026-12-29
+PODD,K263756,2026-11-12,2026-10-16,27,Deka Research and Development Corp.,"Sequel (twiist, made by DEKA)",,twiist system,QFG,Substantially Equivalent,2026-12-29
 PODD,K261816,2026-11-12,2026-06-01,164,"Tandem Diabetes Care, Inc.",Tandem Diabetes Care,TNDM,Tandem Mobi insulin pump with interoperable technology,QFG,Substantially Equivalent,2026-12-29
 PODD,K263422,2026-10-21,2026-09-25,26,"Beta Bionics, Inc.",Beta Bionics,BBNX,Mint ACE Pump,QFG,Substantially Equivalent,2026-12-29
-PODD,K262576,2026-10-15,2026-07-27,80,Deka Research and Development Corp.,,,twiist Loop Algorithm,QJI,Substantially Equivalent,2026-12-29
+PODD,K262576,2026-10-15,2026-07-27,80,Deka Research and Development Corp.,"Sequel (twiist, made by DEKA)",,twiist Loop Algorithm,QJI,Substantially Equivalent,2026-12-29
 PODD,K261896,2026-09-16,2026-06-08,100,CamDiab,,,iOS CamAPS FX,QJI,Substantially Equivalent,2026-12-29
 PODD,K262763,2026-09-11,2026-08-04,38,"Beta Bionics, Inc.",Beta Bionics,BBNX,iLet Dosing Decision Software,QJI,Substantially Equivalent,2026-12-29
 PODD,K260001,2026-09-11,2026-01-02,252,"Beta Bionics, Inc.",Beta Bionics,BBNX,Mint ACE Pump,QFG,Substantially Equivalent,2026-12-29
-PODD,K262153,2026-09-02,2026-06-26,68,"Modular Medical, Inc.",,,Pivot Insulin Delivery System,LZG,Substantially Equivalent,2026-12-29
+PODD,K262153,2026-09-02,2026-06-26,68,"Modular Medical, Inc.",Modular Medical,MODD,Pivot Insulin Delivery System,LZG,Substantially Equivalent,2026-12-29
 PODD,K262472,2026-08-11,2026-07-17,25,"Dexcom, Inc.",Dexcom,DXCM,Stelo Glucose Biosensor System,SBH,Substantially Equivalent,2026-12-29
 PODD,K261962,2026-07-09,2026-06-11,28,Medtronic MiniMed,MiniMed,MMED,SmartGuard Technology; Predictive Low Glucose Technology,QJI,Substantially Equivalent,2026-12-29
 PODD,K261461,2026-06-29,2026-05-04,56,Insulet Corporation,Insulet,PODD,Omnipod 6 algorithm,QJI,Substantially Equivalent,2026-12-29
-PODD,K261672,2026-06-17,2026-05-21,27,Deka Research and Development,,,twiist Automated Insulin Delivery (AID) System,QFG,Substantially Equivalent,2026-12-29
+PODD,K261672,2026-06-17,2026-05-21,27,Deka Research and Development,"Sequel (twiist, made by DEKA)",,twiist Automated Insulin Delivery (AID) System,QFG,Substantially Equivalent,2026-12-29
 PODD,K260935,2026-06-12,2026-03-20,84,"Dexcom, Inc.",Dexcom,DXCM,Stelo Glucose Biosensor System,SBH,Substantially Equivalent,2026-12-29
 PODD,K261402,2026-06-08,2026-04-29,40,"Dexcom, Inc.",Dexcom,DXCM,Dexcom G7 Continuous Glucose Monitoring System;Dexcom G7 15 Day Continuous Glucose Monitoring System,QBJ,Substantially Equivalent,2026-12-29
+PODD,K261530,2026-06-03,2026-05-08,26,Deka Research and Development,"Sequel (twiist, made by DEKA)",,iiSure Infusion Set,FPA,Substantially Equivalent,2026-12-29
 PODD,K261359,2026-05-21,2026-04-24,27,"Dexcom, Inc.",Dexcom,DXCM,Stelo Glucose Biosensor System,SAF,Substantially Equivalent,2026-12-29
 PODD,K253976,2026-04-30,2025-12-12,139,"Beta Bionics, Inc.",Beta Bionics,BBNX,iLet ACE Pump,QFG,Substantially Equivalent,2026-12-29
 PODD,K260429,2026-04-24,2026-02-10,73,"Tandem Diabetes Care, Inc.",Tandem Diabetes Care,TNDM,Control-IQ+ technology,QJI,Substantially Equivalent,2026-12-29
-PODD,K253534,2026-04-08,2025-11-13,146,Modular Medical,,,Pivot Insulin Delivery System,LZG,Substantially Equivalent,2026-12-29
+PODD,K253534,2026-04-08,2025-11-13,146,Modular Medical,Modular Medical,MODD,Pivot Insulin Delivery System,LZG,Substantially Equivalent,2026-12-29
 PODD,K253743,2026-03-12,2025-11-24,108,"Medtronic Minimed, Inc.",MiniMed,MMED,MiniMed Flex pump,QFG,Substantially Equivalent,2026-12-29
 PODD,K253737,2026-02-03,2025-11-24,71,"Dexcom, Inc.",Dexcom,DXCM,Dexcom G7 Continuous Glucose Monitoring (CGM) System; Dexcom G7 15 Day Continuous Glucose Monitoring (CGM) System,QBJ,Substantially Equivalent,2026-12-29
 PODD,K253701,2026-02-03,2025-11-24,71,Medtronic Minimed,MiniMed,MMED,SmartGuard Technology; Predictive Low Glucose Technology,QJI,Substantially Equivalent,2026-12-29
@@ -34,23 +35,32 @@ PODD,K252770,2025-09-29,2025-09-02,27,"Beta Bionics, Inc.",Beta Bionics,BBNX,iLe
 PODD,K250792,2025-09-24,2025-03-14,194,"Tandem Diabetes Care, Inc.",Tandem Diabetes Care,TNDM,t:slim X2 insulin pump with interoperable technology,QFG,Substantially Equivalent,2026-12-29
 PODD,K251217,2025-08-29,2025-04-21,130,"Medtronic Minimed, Inc.",MiniMed,MMED,SmartGuard technology; Predictive Low Glucose technology,QJI,Substantially Equivalent,2026-12-29
 PODD,K251854,2025-08-06,2025-06-17,50,Tandem Diabetes Care,Tandem Diabetes Care,TNDM,SteadiSet infusion set,FPA,Substantially Equivalent,2026-12-29
+PODD,K243841,2025-08-01,2024-12-13,231,Deka Research and Development,"Sequel (twiist, made by DEKA)",,Sparta Infusion Set for Insulin,FPA,Substantially Equivalent,2026-12-29
 PODD,K251032,2025-07-01,2025-04-03,89,"Medtronic Minimed, Inc.",MiniMed,MMED,MiniMed 780G insulin pump,QFG,Substantially Equivalent,2026-12-29
 PODD,K250798,2025-05-21,2025-03-14,68,"Tandem Diabetes Care, Inc.",Tandem Diabetes Care,TNDM,Control-IQ+ technology,QJI,Substantially Equivalent,2026-12-29
 PODD,K243214,2025-04-09,2024-10-03,188,"Dexcom, Inc.",Dexcom,DXCM,Dexcom G7 15 Day Continuous Glucose Monitoring System,QBJ,Substantially Equivalent,2026-12-29
-PODD,K250930,2025-04-02,2025-03-28,5,Deka Research & Development Corp.,,,twiist system,QFG,Substantially Equivalent,2026-12-29
+PODD,K250930,2025-04-02,2025-03-28,5,Deka Research & Development Corp.,"Sequel (twiist, made by DEKA)",,twiist system,QFG,Substantially Equivalent,2026-12-29
+PODD,K250357,2025-03-11,2025-02-07,32,Deka Research & Development Corp.,"Sequel (twiist, made by DEKA)",,RemunityPRO Pump for Remodulin® (treprostinil) Injection,FRN,Substantially Equivalent,2026-12-29
 PODD,K243823,2025-02-24,2024-12-12,74,"Tandem Diabetes Care, Inc.",Tandem Diabetes Care,TNDM,Control-IQ+ technology,QJI,Substantially Equivalent,2026-12-29
+PODD,K241736,2025-01-16,2024-06-17,213,Deka Research and Development Corp.,"Sequel (twiist, made by DEKA)",,Remunity 2.0 Pump for Remodulin (treprostinil) Injection,FRN,Substantially Equivalent,2026-12-29
+PODD,K243354,2024-11-27,2024-10-29,29,Deka Research & Development Corp.,"Sequel (twiist, made by DEKA)",,Remunity System,QJY,Substantially Equivalent,2026-12-29
 PODD,K242775,2024-11-12,2024-09-13,60,Medtronic Minimed,MiniMed,MMED,"InPen System App (MMT-8060 (iOS), MMT-8061 (Android))",NDC,Substantially Equivalent,2026-12-29
-PODD,K240158,2024-09-04,2024-01-19,229,"Modular Medical, Inc.",,,Modular Medical MODD1 Insulin Delivery System,LZG,Substantially Equivalent,2026-12-29
+PODD,K242693,2024-10-07,2024-09-09,28,Deka Research and Development Corporation,"Sequel (twiist, made by DEKA)",,"DEKA Infusion System, DEKA Administration Set",LDR,Substantially Equivalent,2026-12-29
+PODD,K240158,2024-09-04,2024-01-19,229,"Modular Medical, Inc.",Modular Medical,MODD,Modular Medical MODD1 Insulin Delivery System,LZG,Substantially Equivalent,2026-12-29
 PODD,K234027,2024-08-30,2023-12-20,254,"Embecta Medical I, LLC",,,embecta Insulin Delivery System,QFG,Substantially Equivalent,2026-12-29
 PODD,K241777,2024-08-26,2024-06-20,67,Insulet Corporation,Insulet,PODD,SmartAdjust Technology,QJI,Substantially Equivalent,2026-12-29
 PODD,K241078,2024-07-26,2024-04-19,98,"Tandem Diabetes Care, Inc.",Tandem Diabetes Care,TNDM,Tandem Mobi Insulin Pump with interoperable technology,QFG,Substantially Equivalent,2026-12-29
+PODD,K240920,2024-07-12,2024-04-04,99,Deka Research and Development,"Sequel (twiist, made by DEKA)",,HemoCare Bicarbonate Concentrate Set (BCS),KPO,Substantially Equivalent,2026-12-29
+PODD,K233557,2024-07-12,2023-11-06,249,Deka Research and Development,"Sequel (twiist, made by DEKA)",,HemoCare Hemodialysis System,KDI,Substantially Equivalent,2026-12-29
 PODD,K241622,2024-07-02,2024-06-05,27,Medtronic Minimed,MiniMed,MMED,Extended Reservoir; MiniMed Reservoir,LZG,Substantially Equivalent,2026-12-29
+PODD,K240256,2024-06-12,2024-01-31,133,Deka Research and Development,"Sequel (twiist, made by DEKA)",,Remunity System,QJY,Substantially Equivalent,2026-12-29
 PODD,K232741,2024-05-29,2023-09-07,265,Insulet Corporation,Insulet,PODD,SmartAdjust(TM) technology,QJI,Substantially Equivalent,2026-12-29
-PODD,K241178,2024-05-24,2024-04-29,25,Deka Research and Development,,,DEKA ACE Pump System,QFG,Substantially Equivalent,2026-12-29
+PODD,K241178,2024-05-24,2024-04-29,25,Deka Research and Development,"Sequel (twiist, made by DEKA)",,DEKA ACE Pump System,QFG,Substantially Equivalent,2026-12-29
 PODD,K232603,2024-05-23,2023-08-28,269,"Camdiab , Ltd.",,,CamAPS FX,QJI,Substantially Equivalent,2026-12-29
 PODD,K240902,2024-04-23,2024-04-02,21,"Dexcom, Inc.",Dexcom,DXCM,Dexcom G7 Continuous Glucose Monitoring System,QBJ,Substantially Equivalent,2026-12-29
 PODD,K240309,2024-03-21,2024-02-02,48,"Tandem Diabetes Care, Inc.",Tandem Diabetes Care,TNDM,Tandem Mobi insulin pump with interoperable technology,QFG,Substantially Equivalent,2026-12-29
-PODD,K234055,2024-03-13,2023-12-22,82,Deka Research and Development,,,DEKA Loop,QJI,Substantially Equivalent,2026-12-29
-PODD,K233952,2024-03-13,2023-12-15,89,Deka Research and Development,,,DEKA ACE Pump System,QFG,Substantially Equivalent,2026-12-29
+PODD,K234055,2024-03-13,2023-12-22,82,Deka Research and Development,"Sequel (twiist, made by DEKA)",,DEKA Loop,QJI,Substantially Equivalent,2026-12-29
+PODD,K233952,2024-03-13,2023-12-15,89,Deka Research and Development,"Sequel (twiist, made by DEKA)",,DEKA ACE Pump System,QFG,Substantially Equivalent,2026-12-29
 PODD,K234070,2024-03-05,2023-12-22,74,"Dexcom, Inc.",Dexcom,DXCM,Stelo Glucose Biosensor System,SAF,Substantially Equivalent,2026-12-29
+PODD,K232316,2024-03-01,2023-08-03,211,Deka Research and Development,"Sequel (twiist, made by DEKA)",,"DEKA Infusion System, DEKA Administration Set",LDR,Substantially Equivalent,2026-12-29
 PODD,K234133,2024-02-26,2023-12-29,59,"Dexcom, Inc.",Dexcom,DXCM,Dexcom G7 Continuous Glucose Monitoring System,QBJ,Substantially Equivalent,2026-12-29
