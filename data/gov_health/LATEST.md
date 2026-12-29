@@ -1,4 +1,4 @@
-# Government healthcare spending: 2026-12-28
+# Government healthcare spending: 2026-12-29
 
 What Medicare and Medicaid paid for each company's drugs and devices, and what each company paid doctors (Open Payments). Official, free, and months ahead of the detail in a 10-K. All $ are gross (before rebates), so read them as volume x list price, not revenue.
 
@@ -146,7 +146,7 @@ Latest quarter 2026Q2 vs the same quarter a year earlier. $ per unit change is a
 | MRK | Januvia | $58.5m | 126,248 | -26% | -0% |
 | NVO | Rybelsus | $56.9m | 44,271 | -8% | +3% |
 
-Labeler check (biggest drugs found under each code; a wrong code shows up here): ABBV 00074: Humira, Skyrizi, Rinvoq, Mavyret; AMGN 55513: Otezla, Tezspire, Aimovig, Blincyto; AZN 00186: Symbicort, Nexium, Brilinta, Pulmicort; AZN 00310: Farxiga, Fasenra, Tagrisso, Imfinzi; BIIB 64406: Zurzuvae, Skyclarys, Tysabri, Vumerity; BMY 00003: Eliquis, Orencia, Opdivo, Cobenfy; GILD 61958: Biktarvy, Descovy, Genvoya, Odefsey; GSK 00173: Trelegy, Advair, Ventolin, Nucala; JNJ 50458: Invega, Spravato, Xarelto, Concerta; LLY 00002: Mounjaro, Trulicity, Zepbound, Taltz; MRK 00006: Keytruda, Winrevair, Januvia, Janumet; NVO 00169: Ozempic, Wegovy, Norditropi, Rybelsus; NVS 00078: Cosentyx, Kesimpta, Kisqali, Ilaris; PFE 00025: Celebrex, Cytotec, Aldactone, Abrilada; PFE 00069: Xeljanz, Ibrance, Ngenla, Bosulif; PFE 00071: Lyrica, Neurontin, Dilantin, Celontin; REGN 61755: Eylea, Libtayo, Praluent, Evkeeza; SNY 00024: Dupixent, Toujeo, Kevzara, Admelog; SNY 58468: Lumizyme, Fabrazyme, Nexviazyme, Cablivi; VRTX 51167: Trikafta, Alyftrek, Kalydeco, Journavx
+Labeler check (biggest drugs found under each code; a wrong code shows up here): ABBV 00074: Humira, Skyrizi, Rinvoq, Mavyret; AMGN 55513: Otezla, Tezspire, Aimovig, Blincyto; AZN 00186: Symbicort, Nexium, Brilinta, Pulmicort; AZN 00310: Farxiga, Fasenra, Tagrisso, Imfinzi; BIIB 64406: Zurzuvae, Skyclarys, Tysabri, Vumerity; BMY 00003: Eliquis, Orencia, Opdivo, Cobenfy; GILD 61958: Biktarvy, Descovy, Genvoya, Odefsey; GSK 00173: Trelegy, Advair, Ventolin, Nucala; JNJ 50458: Invega, Spravato, Xarelto, Concerta; LLY 00002: Mounjaro, Trulicity, Zepbound, Taltz; MRK 00006: Keytruda, Winrevair, Januvia, Janumet; NVO 00169: Ozempic, Wegovy, Norditropi, Rybelsus; NVS 00078: Cosentyx, Kesimpta, Kisqali, Ilaris; PFE 00025: Celebrex, Cytotec, Arthrotec, Aldactone; PFE 00069: Xeljanz, Ibrance, Ngenla, Bosulif; PFE 00071: Lyrica, Neurontin, Dilantin, Celontin; REGN 61755: Eylea, Libtayo, Praluent, Evkeeza; SNY 00024: Dupixent, Toujeo, Kevzara, Admelog; SNY 58468: Lumizyme, Fabrazyme, Nexviazyme, Cablivi; VRTX 51167: Trikafta, Alyftrek, Kalydeco, Journavx
 
 ## Payments to doctors (Open Payments)
 
@@ -173,6 +173,7 @@ Program year 2025 vs the year before. General payments only (speaker fees, consu
 | DXCM | $3.5m | $2.9m | +22% | 57,170 |
 | TNDM | $1.5m | $1.4m | +10% | 13,278 |
 | BMY | $1.1m | $1.0m | +8% | 239 |
+| BBNX | $0.3m | $0.2m | +18% | 9,690 |
 | 207940.KS | $0.1m | $0.1m | -24% | 46 |
 
 ## Biosimilars you follow: share of their molecule (Medicare, annual)
