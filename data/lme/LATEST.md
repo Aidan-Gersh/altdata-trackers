@@ -1,4 +1,4 @@
-# LME tracker: 2026-12-28
+# LME tracker: 2026-12-29
 
 Liability management exercises (uptiers, drop-downs, double-dips, distressed exchanges) found in SEC filings and the news in the last 7 days. These out-of-court deals are now a bigger share of corporate defaults than bankruptcies, and they are what restructuring interviewers ask about most. The primer with every type, the landmark cases and model interview answers is in `LME.md`.
 
@@ -6,17 +6,10 @@ Liability management exercises (uptiers, drop-downs, double-dips, distressed exc
 
 ### COMPASS MINERALS INTERNATIONAL INC (CMP): Drop-down (asset transfer)
 
-- confidence **medium** · also: Amend & extend, Lender co-op / fight
+- confidence **medium** · also: Amend & extend, Lender co-op / fight · war room case file: [here](../warroom/cases/compass-minerals.md)
 - 2026-12-28 [SEC 8-K](https://www.sec.gov/Archives/edgar/data/1227654/000122765426000110/cmp-20261223.htm): "Permitted Junior Refinancing Debt shall include any Registered Equivalent Notes issued in exchange therefor … Permitted Pari Passu Refinancing Debt shall include any Registered Equivalent Notes issued in exchange therefor"
 - **What it is:** Valuable assets (brands, IP, a profitable division) move to a subsidiary that the existing lenders have no claim on, and new debt is raised against them. Old lenders keep their claim but lose the collateral.
 - **Interview angle:** Which basket in the credit agreement allowed the transfer (investment capacity, unrestricted sub designation)? How much value left the box? Compare to J.Crew (IP), PetSmart/Chewy (shares), and the 'blocker' clauses lenders now demand.
-
-### Wesco Aircraft (Incora): Uptier (priming exchange)
-
-- confidence **medium** · war room case file: [here](../warroom/cases/wesco-aircraft.md)
-- 2026-12-21 news (ElevenFlo): [Wesco Aircraft (Incora) noteholder recoveries stay open to reallocation after district court upholds 2022 uptier](https://news.google.com/rss/articles/CBMiggFBVV95cUxNMGFSR20weVJudUdmUTFpY0VDTXBiQW9NdVJZbi1hRnF6RUI4OWlXanJia2VRM3FNcXh3d3p1b2lRbV9oa0FjcVZkQm00VkxfdW9wcWw4NVIzRHhJQ2ctWFJnVk1NVFJ2TGlySWo5djRkT0xBSWN3X1dDMEFqYm5wOF9B?oc=5)
-- **What it is:** A majority lender group swaps its loans for NEW debt that ranks ahead of everyone else, usually with new money on top. Lenders left out of the deal drop down the line: same claim on paper, worse place in the recovery waterfall.
-- **Interview angle:** Who was in the majority group, and who got primed? What vote did the credit agreement need to subordinate liens (simple majority vs. every affected lender)? Compare to Serta (company lost) and Mitel (company won).
 
 ### Kem One: Rating agency calls it a default
 
@@ -68,4 +61,4 @@ When S&P (SD), Fitch (RD) or Moody's (/LD) say this, a distressed exchange just 
 
 SEC full-text search (8-Ks and SC TO-I exchange offers) + Google News, every weekday. Each filing is labelled by the words it uses (see `TYPES` in lme_watch.py); confidence is high when the LME words AND stress words (liquidity, discount, super-priority, ad hoc group...) both appear. Private companies only show up through headlines, so check the source before you quote it. Edit searches, watch list and ignore list in `lme.yaml`.
 
-Run health:  (all other searches PASS)
+Run health: SEC: non_pro_rata: FAIL (all other searches PASS)
