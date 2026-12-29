@@ -128,6 +128,35 @@ trackers:
         means: No complaint read this week.
         check: Add the free OPENFDA_API_KEY secret (steps in DEVICE_COMPLAINTS.md).
 
+  device_clearances:
+    about: >-
+      A maker can't sell most medical devices in the US until the FDA clears them (a 510(k)). The
+      clearance date starts the launch clock, so it tells you when a product, or a rival's product,
+      stops being a promise. The database lags press releases, so its edge is completeness: it also
+      shows small filings and unknown entrants nobody put out a press release for.
+    signals:
+      - title: New FDA clearance in the group
+        match: {line: 'NEW clearance: (?P<who>.+?): (?P<dev>.+?), cleared (?P<when>[\d-]+)'}
+        priority: 1
+        what: '{who}: {dev}, cleared {when}.'
+        why: >-
+          (1) a new product finished review; (2) a small change to an existing product (new sensor,
+          new age group, new software), which is most clearances; (3) a renamed or re-filed device.
+        means: >-
+          A clearance for the company you own removes a launch risk. One for a rival starts its launch
+          clock. Small-change clearances matter only when they close a feature gap.
+        check: Open the FDA file and read "Indications for Use" and "Comparison with predicate" to see if it is new or a tweak.
+      - title: Omnipod 6 pump filing not posted as cleared
+        ticker: PODD
+        match: {column: Status, contains: not posted, also: {column: Product, contains: Omnipod 6 pump}}
+        priority: 3
+        why: >-
+          Insulet said on its Q3 2026 call that the second and last Omnipod 6 filing was submitted.
+          The FDA keeps pending filings secret, so "not posted" usually just means still in review
+          or posted late.
+        means: The algorithm was cleared in June 2026, but the full system can't launch in the US until this one clears.
+        check: Compare the wait with the "How long the FDA took" table and Insulet's newest press releases.
+
   korea_exports:
     ticker: 207940.KS
     about: >-

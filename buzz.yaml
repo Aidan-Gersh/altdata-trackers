@@ -34,8 +34,8 @@ groups:
     brands:
       - {brand: Omnipod, ticker: PODD, aliases: [omnipod, "omni pod", insulet]}
       - {brand: Tandem, ticker: TNDM, aliases: [tandem, "t:slim", tslim, "t slim", mobi]}
-      - {brand: Medtronic MiniMed, ticker: MDT, aliases: [medtronic, minimed, 780g, simplera]}
-      - {brand: Beta Bionics iLet, ticker: BBNX, aliases: [ilet, "beta bionics"]}
+      - {brand: MiniMed (ex-Medtronic), ticker: MMED, aliases: [medtronic, minimed, 780g, simplera]}
+      - {brand: Beta Bionics, ticker: BBNX, aliases: [ilet, "beta bionics"]}
       - {brand: Sequel twiist, ticker: "SEQUEL (private)", aliases: [twiist]}
 
   - name: Coconut water and hydration

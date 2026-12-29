@@ -15,7 +15,7 @@ company_days: 90        # the company table looks at this many days of recalls
 
 # Your names: always shown at the top. Watchlist tickers are added automatically; put peers,
 # suppliers, customers and pitch candidates here.
-focus: [TNDM, DXCM, MDT, ABT, BBNX, CELH, KDP, PEP, KO, MNST, BRBR]
+focus: [TNDM, DXCM, MMED, MDT, ABT, BBNX, CELH, KDP, PEP, KO, MNST, BRBR]
 
 # Words to look for in ANY recall (firm, product, reason), even from private or foreign firms.
 # Use it for categories and rivals: a coconut water recall at a private-label packer is still news
@@ -220,7 +220,8 @@ aliases:
   '^ALDI\b|^TRADER JOE|^PUBLIX|^H-?E-?B\b|^WEGMANS|^MEIJER|^BOAR.?S HEAD|^PERDUE|^CARGILL|^MARS\b|^NESTLE|^DANONE|^FERRERO': PRIVATE
   # health care
   '^ABBOTT': ABT
-  '^MEDTRONIC|^MINIMED': MDT
+  '^MEDTRONIC MINIMED|^MINIMED': MMED
+  '^MEDTRONIC': MDT
   '^INSULET': PODD
   '^TANDEM DIABETES': TNDM
   '^DEXCOM': DXCM

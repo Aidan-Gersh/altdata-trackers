@@ -68,7 +68,7 @@ thirteen_f:
 short_interest:
   # Who gets the detailed table: every US ticker in watchlist.yaml, plus the names on this
   # week's pitch idea screen and red-flag scanner, plus any tickers you list here.
-  extra_tickers: []
+  extra_tickers: [TNDM, BBNX, MMED]
   include_screener: true
   include_redflags: true
   # Market-wide lists (every listed US stock):
