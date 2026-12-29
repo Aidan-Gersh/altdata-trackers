@@ -1,6 +1,6 @@
-# Optimum: docket brief (2026-12-28)
+# Optimum: docket brief (2026-12-29)
 
-_Read automatically from CourtListener (free PACER archive), headlines on 2026-12-28. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from CourtListener (free PACER archive), headlines on 2026-12-29. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
@@ -10,7 +10,7 @@ _Read automatically from CourtListener (free PACER archive), headlines on 2026-1
 
 ### In their own words
 
-- "Drahi’s Optimum Files Chapter 11 After Long Creditor Fight (1)" ([Bloomberg Law News 2026-12-17](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMW5XcERkVEZPVFNvUjc4a3F4YTg4SDVmV3ZqUWZJWTVDSktDV3FieU1VWHhXUXBuQjRLZEZLSDc3M296aDJhWlhUSUlHamZnVnNUWkhEcTgycWl0dU9jZDlOd3ZsUnRhQ3ctZUhwRTlHc285T0dpV3Y0MEx0eXVnV0lBb1g5cEpYbDR2c1pHQ1dMM0FrS2t1eWpWVEZUbUt3N00xTDJYRklmUQ?oc=5))
+- "Drahi’s Optimum Files Chapter 11 After Long Creditor Fight (1)" ([Bloomberg Law News 2026-12-17](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaEdpWUlJUlVEVVJFY0Q5M0UzSEE4S2pRcHY3MDFOYnMySDcwNEpweFRNYm1FTGxYTTA2Vm9wbFRFeHhHTHNlaGRxWU04ckRQMXFDOHBhUmlaTHE0T0hvUWNXZTZ0ZHFEalJuN2lyRnNKaUFtMHF1UVNwWGtPczU1bDRCQTRxZUVYSnZQbU5HNXhWd1Y0QmxyZk90SzFYbTZfZGNyVThsQ1ZlQQ?oc=5))
 - "Debt-Plagued ISP Optimum Close to Handing the Keys to Lenders, Resolving Litigation" ([Broadband Breakfast 2026-10-21](https://news.google.com/rss/articles/CBMitAFBVV95cUxOMWxaak1CR3hGbUQtZEJ4VmdYZThUbDZPZFMtUmpUVzFEeFVacHVSTTFLNDR0UzJPX2oyM1YxcG92TU1aV0JoVENlRURJXzZkd05ZN2hDSjZPbEVhanE1UHBxMktENGVtcUdlTWw1bl9LRkptQ3pxa0pWbkg3MGlGcTJyalNxTGZEYmdJVWNfT0ZCMUFwcnBFYkJOdllMQTI2RVJSXzZNd21OM0hvWm52RHJ5RzI?oc=5))
 - "Drahi, Optimum Lenders Clash Over Equity Split in Restructuring" ([Bloomberg.com 2026-10-14](https://news.google.com/rss/articles/CBMiswFBVV95cUxPbFFqeEVrTFVpZkJ5bm5hTnFsR0FpZHpUZlFTd2VZYXRuYk5aVFFXNXJpLVA3RWx4aUNzeVI5V0J0TXlsZ3B2MGxCeWZxcng5RmVSOVJCaG1yYmRZUnlQNFREZ3VROS1STGpmOWtmUkpsYy01SFRTTVJTdnQtX3dWRGZFR0xKRDAwVkMwNUZVZXlld1JGb1dyWk5qb1NUUjlIZi03QU1MNjRZa1Y4b3h0bDNTZw?oc=5))
 - "Creditors sue Optimum, Patrick Drahi over its US restructuring" ([Data Center Dynamics 2026-10-01](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcmxCZktHekZvM1h2NERLNG1vejg1cUZ0M3M0SWRfamdUQTlMMDFGT0lFdTNVZllSOVZYZXZma05VMzR2NldiVEEtdmVzTnFkYThRdzdRUEtEMVhPLUtXOXBPRlVZZ1VremJJTjNXWlpGT0pwNVl6OFVBNjJpY1ItMlduMjA1c2kyRlVvUy13bWdQZVV6c3BrTkFhaENFSzhhOHFSRVdDUUw?oc=5))

@@ -1,4 +1,4 @@
-# Childrens Place: restructuring case file (2026-12-28)
+# Childrens Place: restructuring case file (2026-12-29)
 
 Stage: **In Chapter 11** · Size: **$881m** · Ticker: **PLCEQ** · Court: District of New Jersey
 
@@ -73,12 +73,12 @@ _Period ends: income items 2026-10-31, balance sheet 2026-10-31._
 
 ## Stock
 
-Last **$0.15** (2026-12-28), 52-week range $0.13 to $5.09, 1-month change -31%, market cap ~$3m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$0.12** (2026-12-29), 52-week range $0.12 to $5.09, 1-month change -40%, market cap ~$3m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from CourtListener (free PACER archive), SEC 8-Ks on 2026-12-28. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from CourtListener (free PACER archive), SEC 8-Ks on 2026-12-29. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 

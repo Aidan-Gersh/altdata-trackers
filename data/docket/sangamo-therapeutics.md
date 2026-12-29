@@ -1,12 +1,12 @@
-# Sangamo Therapeutics: docket brief (2026-12-28)
+# Sangamo Therapeutics: docket brief (2026-12-29)
 
-_Read automatically from CourtListener (free PACER archive), SEC 8-Ks on 2026-12-28. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from CourtListener (free PACER archive), SEC 8-Ks on 2026-12-29. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
 - **Company side:** the debtors.
-- **Pushing back:** Unknown filer (against the other relief); Official Committee of Equity Holders (against the other relief); Official Committee of Unsecured Creditors of Sangamo Therapeutics, Inc (against the other relief); Sangamo Therapeutics, Inc (against the other relief, sale process).
-- **Flashpoints:** other relief (5 filings), sale process (1 filing).
+- **Pushing back:** Unknown filer (against the other relief); Official Committee of Equity Holders (against the other relief); Sangamo Therapeutics, Inc (against the other relief, sale process).
+- **Flashpoints:** other relief (4 filings), sale process (1 filing).
 - **Docket:** [Sangamo Therapeutics, Inc. (26-10989, deb)](https://www.courtlistener.com/docket/73517510/sangamo-therapeutics-inc/), free on CourtListener.
 
 ### Who's who
@@ -15,7 +15,6 @@ _Read automatically from CourtListener (free PACER archive), SEC 8-Ks on 2026-12
 |---|---|---|
 | Sangamo Therapeutics, Inc | pushing back | docket |
 | Official Committee of Equity Holders | pushing back | docket |
-| Official Committee of Unsecured Creditors of Sangamo Therapeutics, Inc | pushing back | docket |
 | U.S. Trustee | watching | sec |
 | Equity committee | watching | docket |
 | Unsecured creditors' committee (UCC) | watching | docket |
@@ -28,7 +27,6 @@ _Read automatically from CourtListener (free PACER archive), SEC 8-Ks on 2026-12
 | 2026-12-22 | Unknown filer | other relief | [Certificate of No Objection](https://www.courtlistener.com/docket/73517510/694/sangamo-therapeutics-inc/) |
 | 2026-12-17 | Official Committee of Equity Holders | other relief | [Certificate of No Objection - No Order Required Regarding Third Monthly Application of Orrick, Herrington & Sutcliffe LLP, Counsel to the Official Committee of…](https://www.courtlistener.com/docket/73517510/684/sangamo-therapeutics-inc/) |
 | 2026-12-16 | Sangamo Therapeutics, Inc (joinder / reservation of rights) | other relief | [Reservation of Rights // Notice and Reservation of Rights with Respect to Armistice Capital, LLC's Violation of NOL Orders and Automatic Stay (related document…](https://www.courtlistener.com/docket/73517510/674/sangamo-therapeutics-inc/) |
-| 2026-12-14 | Official Committee of Unsecured Creditors of Sangamo Therapeutics, Inc | other relief | [Certificate of No Objection - No Order Required Regarding Fourth Monthly Fee Application of McDermott Will & Schulte LLP, Counsel to the Official Committee of…](https://www.courtlistener.com/docket/73517510/670/sangamo-therapeutics-inc/) |
 | 2026-06-24 | Unknown filer | other relief | [Interim Order (I) Establishing Notice and Objection Procedures for Transfers of Equity Securities, and (II) Establishing a Record Date for Notice and Sell-Down…](https://www.courtlistener.com/docket/73517510/61/sangamo-therapeutics-inc/) |
 | 2026-06-23 | Sangamo Therapeutics, Inc | sale process | [Motion to Shorten (Motion of the Debtor for Entry of an Order Shortening Notice and Objection Periods for the Debtor's Bidding Procedures Motion) (related docu…](https://www.courtlistener.com/docket/73517510/34/sangamo-therapeutics-inc/) |
 | 2026-06-23 | Sangamo Therapeutics, Inc | other relief | [Motion to Authorize // Motion of the Debtor for Entry of Interim and Final Orders (I) Establishing Notice and Objection Procedures for Transfers of Equity Secu…](https://www.courtlistener.com/docket/73517510/8/sangamo-therapeutics-inc/) |

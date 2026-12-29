@@ -1,4 +1,4 @@
-# Docket reader: who is fighting whom (2026-12-28)
+# Docket reader: who is fighting whom (2026-12-29)
 
 The court fights in each live war room case: objections, creditor groups, DIP terms and plan votes, read from free court records (CourtListener), SEC 8-Ks, your newsletters and headlines. Full detail sits in each case file and in Pitch HQ.
 
@@ -33,19 +33,12 @@ The court fights in each live war room case: objections, creditor groups, DIP te
 - **Pushing back:** no court case yet. Out of court, watch for a creditor cooperation agreement, lenders left out of an exchange (uptier / drop-down) and lawsuits from them.
 - 0 objection(s) / lawsuit(s) on file · [docket brief](pyxus.md) · [case file](../warroom/cases/pyxus.md)
 
-## Sangamo Therapeutics (In Chapter 11)
+## San Francisco-Based Fertility Finance Firm (In Chapter 11)
 
 - **Company side:** the debtors.
-- **Pushing back:** Unknown filer (against the other relief); Official Committee of Equity Holders (against the other relief); Official Committee of Unsecured Creditors of Sangamo Therapeutics, Inc (against the other relief); Sangamo Therapeutics, Inc (against the other relief, sale process).
-- **Flashpoints:** other relief (5 filings), sale process (1 filing).
-- **Docket:** [Sangamo Therapeutics, Inc. (26-10989, deb)](https://www.courtlistener.com/docket/73517510/sangamo-therapeutics-inc/), free on CourtListener.
-- 6 objection(s) / lawsuit(s) on file · [docket brief](sangamo-therapeutics.md) · [case file](../warroom/cases/sangamo-therapeutics.md)
-
-## CRH Public Ltd (Out-of-court LME / exchange)
-
-- **Company side:** the company.
-- **Pushing back:** no court case yet. Out of court, watch for a creditor cooperation agreement, lenders left out of an exchange (uptier / drop-down) and lawsuits from them.
-- 0 objection(s) / lawsuit(s) on file · [docket brief](crh-public.md) · [case file](../warroom/cases/crh-public.md)
+- **Pushing back:** no formal objections found in the free records yet. In a pre-pack with a big RSA that is normal; the fight, if any, is with the classes left out of the deal.
+- **Docket:** [Azzur San Francisco LLC (25-10352, deb)](https://www.courtlistener.com/docket/69696681/azzur-san-francisco-llc/), free on CourtListener.
+- 0 objection(s) / lawsuit(s) on file · [docket brief](san-francisco.md) · [case file](../warroom/cases/san-francisco.md)
 
 ## Optimum (In Chapter 11)
 
@@ -84,5 +77,13 @@ The court fights in each live war room case: objections, creditor groups, DIP te
 - **Docket:** [The Childrens Place International, LLC (26-22684, njb)](https://www.courtlistener.com/docket/75088630/the-childrens-place-international-llc/), free on CourtListener.
 - 0 objection(s) / lawsuit(s) on file · [docket brief](childrens-place.md) · [case file](../warroom/cases/childrens-place.md)
 
+## Sangamo Therapeutics (In Chapter 11)
+
+- **Company side:** the debtors.
+- **Pushing back:** Unknown filer (against the other relief); Official Committee of Equity Holders (against the other relief); Sangamo Therapeutics, Inc (against the other relief, sale process).
+- **Flashpoints:** other relief (4 filings), sale process (1 filing).
+- **Docket:** [Sangamo Therapeutics, Inc. (26-10989, deb)](https://www.courtlistener.com/docket/73517510/sangamo-therapeutics-inc/), free on CourtListener.
+- 5 objection(s) / lawsuit(s) on file · [docket brief](sangamo-therapeutics.md) · [case file](../warroom/cases/sangamo-therapeutics.md)
+
 ---
-_Health: 12 cases · 27 CourtListener calls · CourtListener: working · 0 new court PDFs read · 14 new 8-Ks read._
+_Health: 12 cases · 30 CourtListener calls · CourtListener: working · 0 new court PDFs read · 0 new 8-Ks read._

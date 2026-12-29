@@ -1,7 +1,7 @@
 {
  "slug": "sangamo-therapeutics",
  "name": "Sangamo Therapeutics",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "docket": {
   "id": 73517510,
   "name": "Sangamo Therapeutics, Inc.",
@@ -13,8 +13,8 @@
  },
  "one_look": [
   "**Company side:** the debtors.",
-  "**Pushing back:** Unknown filer (against the other relief); Official Committee of Equity Holders (against the other relief); Official Committee of Unsecured Creditors of Sangamo Therapeutics, Inc (against the other relief); Sangamo Therapeutics, Inc (against the other relief, sale process).",
-  "**Flashpoints:** other relief (5 filings), sale process (1 filing).",
+  "**Pushing back:** Unknown filer (against the other relief); Official Committee of Equity Holders (against the other relief); Sangamo Therapeutics, Inc (against the other relief, sale process).",
+  "**Flashpoints:** other relief (4 filings), sale process (1 filing).",
   "**Docket:** [Sangamo Therapeutics, Inc. (26-10989, deb)](https://www.courtlistener.com/docket/73517510/sangamo-therapeutics-inc/), free on CourtListener."
  ],
  "questions": [
@@ -54,16 +54,6 @@
    ]
   },
   {
-   "name": "Official Committee of Unsecured Creditors of Sangamo Therapeutics, Inc",
-   "side": "pushing back",
-   "mentions": 1,
-   "fight": 1,
-   "support": 0,
-   "sources": [
-    "docket"
-   ]
-  },
-  {
    "name": "U.S. Trustee",
    "side": "watching",
    "mentions": 21,
@@ -86,7 +76,7 @@
   {
    "name": "Unsecured creditors' committee (UCC)",
    "side": "watching",
-   "mentions": 3,
+   "mentions": 2,
    "fight": 0,
    "support": 0,
    "sources": [
@@ -134,16 +124,6 @@
    "text": "Reservation of Rights // Notice and Reservation of Rights with Respect to Armistice Capital, LLC's Violation of NOL Orders and Automatic Stay (related document(s)61, 135) Filed by Sangamo Therapeutics, Inc.. (Franchi, Nicholas) (Entered: 12/16/2026)",
    "url": "https://www.courtlistener.com/docket/73517510/674/sangamo-therapeutics-inc/",
    "soft": true
-  },
-  {
-   "date": "2026-12-14",
-   "who": "Official Committee of Unsecured Creditors of Sangamo Therapeutics, Inc",
-   "kind": "Objection",
-   "against": "other relief",
-   "target": "other",
-   "text": "Certificate of No Objection - No Order Required Regarding Fourth Monthly Fee Application of McDermott Will & Schulte LLP, Counsel to the Official Committee of Unsecured Creditors, for Allowance of Compensation and Reimbursement of Expenses for the Period from\u2026",
-   "url": "https://www.courtlistener.com/docket/73517510/670/sangamo-therapeutics-inc/",
-   "soft": false
   },
   {
    "date": "2026-06-24",
