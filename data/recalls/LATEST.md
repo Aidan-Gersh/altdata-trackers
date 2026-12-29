@@ -1,6 +1,6 @@
-# Product recalls and safety: 2026-12-29
+# Product recalls and safety: 2026-12-28
 
-Every US product recall from CPSC (consumer products), NHTSA (vehicles, plus its defect probes), USDA (meat and poultry) and FDA (food, drugs, devices, plus company announcements), matched to listed companies. 0 new recalls this week, 848 in the last 90 days. The strongest signals: a serious or repeat recall whose cost is material and the stock hasn't moved, and an escalated NHTSA probe (it comes before the recall).
+Every US product recall from CPSC (consumer products), NHTSA (vehicles, plus its defect probes), USDA (meat and poultry) and FDA (food, drugs, devices, plus company announcements), matched to listed companies. 49 new recalls this week, 854 in the last 90 days. The strongest signals: a serious or repeat recall whose cost is material and the stock hasn't moved, and an escalated NHTSA probe (it comes before the recall).
 
 
 ## Your names and their peers
@@ -9,11 +9,11 @@ Watchlist tickers + the focus list in recalls.yaml.
 
 | Ticker | Company | Recalls (90d) | New this week | Year ago | Agencies | Units | Cost guess | % of EBITDA | Stock since vs S&P | Signs |
 |---|---|---:|---:|---:|---|---:|---:|---:|---:|---|
-| [ABT](https://finance.yahoo.com/quote/ABT) | ABBOTT LABORATORIES | 4 |  | 4 | FDA device | 8.9M |  |  | -2.4% | Your name; Serious: 1 (Class I / high risk / do-not-drive / death) |
+| [ABT](https://finance.yahoo.com/quote/ABT) | ABBOTT LABORATORIES | 4 |  | 4 | FDA device | 8.9M |  |  | -2.2% | Your name; Serious: 1 (Class I / high risk / do-not-drive / death) |
 | [TNDM](https://finance.yahoo.com/quote/TNDM) | TANDEM DIABETES CARE INC | 3 |  | 3 | FDA device | 85K |  |  | -1.0% | Your name; Serious: 1 (Class I / high risk / do-not-drive / death) |
-| [MDT](https://finance.yahoo.com/quote/MDT) | Medtronic plc | 11 |  | 8 | FDA device | 979K |  |  | +1.0% | Your name |
-| [BBNX](https://finance.yahoo.com/quote/BBNX) | Beta Bionics, Inc. | 1 |  | 0 | FDA device | 3 |  |  | +57.7% | Your name |
-| [PEP](https://finance.yahoo.com/quote/PEP) | PEPSICO INC | 1 |  | 1 | FDA food | 122K |  |  | +17.0% | Your name |
+| [MDT](https://finance.yahoo.com/quote/MDT) | Medtronic plc | 11 |  | 8 | FDA device | 979K |  |  | +1.5% | Your name |
+| [BBNX](https://finance.yahoo.com/quote/BBNX) | Beta Bionics, Inc. | 1 |  | 0 | FDA device | 3 |  |  | +60.5% | Your name |
+| [PEP](https://finance.yahoo.com/quote/PEP) | PEPSICO INC | 1 |  | 1 | FDA food | 122K |  |  | +17.2% | Your name |
 
 Keyword hits in the last 12 months (recalls.yaml keywords, any company, public or private): 20
 
@@ -44,13 +44,47 @@ Keyword hits in the last 12 months (recalls.yaml keywords, any company, public o
 
 Sorted by how much it matters. Cost guess = units x a rough cost per unit (recalls.yaml `cost`); treat it as an order of magnitude, not a number. 'Stock since vs S&P' = move since the day before the first new recall, minus SPY.
 
-None.
+| Ticker | Company | Recalls (90d) | New this week | Year ago | Agencies | Units | Cost guess | % of EBITDA | Stock since vs S&P | Signs |
+|---|---|---:|---:|---:|---|---:|---:|---:|---:|---|
+| [GM](https://finance.yahoo.com/quote/GM) | General Motors Co | 4 | 1 | 8 | NHTSA | 80K | $7.2M | 0.0% | +4.4% | Repeat recall (fix failed); Escalated NHTSA probe open |
+| [TM](https://finance.yahoo.com/quote/TM) | TOYOTA MOTOR CORP/ | 8 | 2 | 7 | NHTSA | 957K | $810.8M | 0.0% | -1.0% | Repeat recall (fix failed); No fix available yet; NHTSA probe open |
+| [BSX](https://finance.yahoo.com/quote/BSX) | BOSTON SCIENTIFIC CORP | 9 | 2 | 3 | FDA device | 8.1M |  |  | -4.8% | Serious: 1 (Class I / high risk / do-not-drive / death); Recall surge (9 vs 3 a year ago) |
+| [THO](https://finance.yahoo.com/quote/THO) | THOR INDUSTRIES INC | 12 | 3 | 12 | NHTSA | 3,447 | $1.5M | 0.4% | +4.7% | No fix available yet |
+| [PHG](https://finance.yahoo.com/quote/PHG) | KONINKLIJKE PHILIPS NV | 17 | 1 | 13 | FDA device | 327K |  |  | -3.3% | Serious: 1 (Class I / high risk / do-not-drive / death) |
+| [WGO](https://finance.yahoo.com/quote/WGO) | WINNEBAGO INDUSTRIES INC | 7 | 1 | 4 | NHTSA | 1,853 | $565K | 0.5% | -2.0% | No fix available yet; NHTSA probe open |
+| [IART](https://finance.yahoo.com/quote/IART) | INTEGRA LIFESCIENCES HOLDINGS CORP | 1 | 1 | 2 | FDA device | 13K |  |  | +1.5% |  |
 
 ## Biggest new recalls this week (all companies)
 
 Serious ones first, then by size. Private firms included: they can matter as a rival's problem, a supplier's problem or a category scare.
 
-None this week.
+| Date | Agency | Firm | Ticker | What | Why | Size | Severity | Flags |
+|---|---|---|---|---|---|---:|---|---|
+| 2026-12-16 | FDA food | FRESHPOINT CENTRAL FLORIDA, INC. |  | [Item # 010851, 1/40 CT Created Fresh, Bulk 40 CT Breakfast Sandwich S…](https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100424) | Breakfast Sandwiches were produced using recalled biscuits from biscuits recall… | 1,276 | Class I **serious** |  |
+| 2026-12-16 | FDA food | USA LESS Inc. |  | [Original Rhino Choco VIP 10X Sexual Enhancement Chocolate for Men, NE…](https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=98511) | Presence of undeclared drug ingredient Tadalafil. | Unknown | Class I **serious** |  |
+| 2026-12-16 | FDA drug | Kobayashi America Manufacturing, L… |  | [Psoriasin Deep Moisturizing Ointment, (Extra Strength with Coal Tar 2…](https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100396) | cGMP regulations | 137K | Class II | Nationwide |
+| 2026-12-15 | NHTSA | Toyota Motor Engineering & Manufac… | TM | [Hybrid System Shutdown May Disable Vehicle](https://www.nhtsa.gov/recalls?nhtsaId=26V816000) | A reduction in drive power and drive time may lead to a disabled vehicle on the… | 122K | Vehicle | No fix yet |
+| 2026-12-16 | NHTSA | BMW of North America, LLC |  | [Instrument Panel Display Failure](https://www.nhtsa.gov/recalls?nhtsaId=26V821000) | An instrument panel that fails to display critical safety information such as v… | 106K | Vehicle |  |
+| 2026-12-16 | FDA drug | BioMed Laboratories, LLC. |  | [Anecream5 Lidocaine 5% Anorectal Cream, Net Wt. 30 grams, Dist by: Fo…](https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100520) | Stability Data Does Not Support Expiry | 56K | Class II | Nationwide |
+| 2026-12-16 | FDA drug | Granules Pharmaceuticals Inc. |  | [Prazosin Hydrochloride Capsules, USP, 2 mg, a) 100 capsules (NDC 7628…](https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100417) | CGMP Deviations; presence of Nitrosamine Drug Substance Related Impurity (NDSRI… | 42K | Class II | Nationwide |
+| 2026-12-16 | FDA food | HUEL INC |  | [Huel Unflavored and Unsweetened nutritionally complete powdered food,…](https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100482) | wheat cross-contact contamination | 37K | Class II |  |
+| 2026-12-15 | NHTSA | Toyota Motor Engineering & Manufac… | TM | [Hybrid System Shutdown May Disable Vehicle](https://www.nhtsa.gov/recalls?nhtsaId=26V817000) | A reduction in drive power and drive time may lead to a disabled vehicle on the… | 24K | Vehicle | No fix yet |
+| 2026-12-16 | FDA food | Neurogum, Inc. |  | [Energy & Focus Peppermint Mints, 90-count pouch (Item code NM_EF_MTB9…](https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100368) | Calcium stearate and sucralose are not listed in the ingredients statement. | 17K | Class III | Nationwide |
+| 2026-12-17 | NHTSA | Jaguar Land Rover North America, L… |  | [Improperly Heat-Treated Rear Toe Links](https://www.nhtsa.gov/recalls?nhtsaId=26V830000) | Improperly heat-treated rear toe links that bend or break while driving can cau… | 15K | Vehicle |  |
+| 2026-12-16 | NHTSA | Hyundai Motor America |  | [Loss of Vehicle Control from Control Arm Fracture](https://www.nhtsa.gov/recalls?nhtsaId=26V825000) | A loss of vehicle handling and control increases the risk of a crash. | 15K | Vehicle |  |
+| 2026-12-16 | FDA device | Instrumentation Laboratory |  | [HemosIL Liquid Anti-Xa, an automated chromogenic assay for in vitro d…](https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100298) | The affected lots may produce falsely elevated unfractionated heparin (UFH) res… | 14K | Class II | Nationwide |
+| 2026-12-16 | FDA device | Integra LifeSciences Corp. (NeuroS… | IART | [Generic Name: Braided Polyglycolic Acid Polymers - PGA Sutures 3/8 Ci…](https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100119) | The devices do not meet the endotoxin limits required by ANSI/AAMI ST72 and ISO… | 13K | Class II | Nationwide |
+| 2026-12-16 | FDA drug | NxStage Medical |  | [DELFLEX Peritoneal Dialysis Solution with 2.5% Dextrose, Low Magnesiu…](https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100471) | Lack of Assurance of Sterility: complaints have been received related to potent… | 4,140 | Class II | Nationwide |
+| 2026-12-16 | FDA device | Boston Scientific Neuromodulation… | BSX | [Vercise DBS Systems Model DB-7164 Vercise" Neural Navigator 5 Softwar…](https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99777) | Updating Instruction for Use to provide additional guidance in the use of clini… | 2,650 | Class II | Nationwide |
+| 2026-12-17 | NHTSA | International Motors, LLC |  | [TPIM Software Error May Cause a Loss of Drive Power](https://www.nhtsa.gov/recalls?nhtsaId=26V831000) | A loss of drive power may increase the risk of a crash. Additionally, a disable… | 2,510 | Vehicle |  |
+| 2026-12-16 | FDA food | Naia, Inc. |  | [Naia CHOCOLATE BANANA BAR SORBETTO Net Wt. 3 oz. UPC: 853900003288](https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100377) | Undeclared allergens (tree nuts, milk, and egg). Pistachio Bar Gelato bars were… | 2,352 | Class II |  |
+| 2026-12-16 | FDA food | Craft Kitchen, LLC |  | [Spicy Chicken with American cheese (sandwich on a bun), label reads i…](https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100291) | Ready to Eat spicy chicken sandwiches may contain raw/ uncooked chicken. | 1,925 | Class II | Nationwide |
+| 2026-12-18 | NHTSA | Winnebago Industries, Inc. | WGO | [Rearview Camera Image May Not Display/FMVSS 111](https://www.nhtsa.gov/recalls?nhtsaId=26V837000) | A distorted or missing rearview camera image can reduce the driver's view of wh… | 1,568 | Vehicle | No fix yet |
+| 2026-12-16 | FDA drug | Golden State Medical Supply Inc. |  | [Ibuprofen Tablets, USP 800 mg, 500-count bottle, Rx Only, Marketed by…](https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100440) | Presence of Foreign Substance: aluminum particulate contamination localized on… | 1,521 | Class II | Nationwide |
+| 2026-12-17 | NHTSA | Keystone RV Company | THO | [Cooktop Flame May Invert](https://www.nhtsa.gov/recalls?nhtsaId=26V829000) | An inverted cooktop flame increases the risk of a fire. | 1,180 | Vehicle |  |
+| 2026-12-16 | FDA device | IsoTis OrthoBiologics, Inc. |  | [Accell Connexus Putty 2.5cc REF: 02-3000-025 (+10 more products)](https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=100292) | Plastic particulates may be present in bone putty. | 1,058 | Class II |  |
+| 2026-12-16 | FDA device | Medical Action Industries, Inc. 306 |  | [Model Number / Product Description / UDI-DI codes: 77451 Kit: Blood C…](https://www.accessdata.fda.gov/scripts/ires/index.cfm?Event=99565) | Due to a potential breach of sterility in the packaging caused by wrinkles in t… | 790 | Class II | Nationwide |
+| 2026-12-17 | NHTSA | Autocar, LLC |  | [Side Radar May Provide False Warning](https://www.nhtsa.gov/recalls?nhtsaId=26V832000) | The false warning may prevent the detection of an actual obstruction, increasin… | 738 | Vehicle |  |
 
 ## Car safety probes (NHTSA defect investigations)
 
@@ -111,6 +145,7 @@ The recall text points to an earlier recall of the same problem. These are the e
 | 2026-07-02 | NHTSA | Kia America, Inc. |  | [Park Outside: Fire from Overheated Power Seat Motors](https://www.nhtsa.gov/recalls?nhtsaId=26V430000) | A fire increases the risk of injury. | 463K | Vehicle **serious** | Park outside (fire risk); Repeat recall (after 24… |
 | 2026-07-14 | NHTSA | Ford Motor Company | F | [Second-Row Seat May Move Unexpectedly](https://www.nhtsa.gov/recalls?nhtsaId=26V451000) | A seat that moves unexpectedly may not properly restrain an occupant during a c… | 388K | Vehicle | No fix yet; Repeat recall (after 25V393) |
 | 2026-09-01 | NHTSA | Chrysler (FCA US, LLC) | STLA | [Rear Coil Springs May Detach](https://www.nhtsa.gov/recalls?nhtsaId=26V562000) | Rear coil springs that detach from the vehicle while driving increase the risk… | 328K | Vehicle | Repeat recall (after 23V413, 26V051) |
+| 2026-07-01 | NHTSA | Honda (American Honda Motor Co.) | HMC | [Rearview Camera Image May Not Display/FMVSS 111](https://www.nhtsa.gov/recalls?nhtsaId=26V423000) | A rearview image that does not display reduces the driver's view behind the veh… | 326K | Vehicle | Repeat recall (after 20V438) |
 | 2026-07-08 | NHTSA | BMW of North America, LLC |  | [Starter Motor May Overheat and Cause a Fire](https://www.nhtsa.gov/recalls?nhtsaId=26V438000) | Fire increases the risk of injury. | 318K | Vehicle | Repeat recall (after 26V056) |
 | 2026-11-12 | NHTSA | Toyota Motor Engineering & Manufac… | TM | [Front Passenger Air Bag Inflator May Rupture](https://www.nhtsa.gov/recalls?nhtsaId=26V748000) | An inflator rupture may result in sharp metal fragments striking the driver or… | 314K | Vehicle | Repeat recall |
 | 2026-07-14 | NHTSA | Ford Motor Company | F | [Roof Rail Covers May Detach](https://www.nhtsa.gov/recalls?nhtsaId=26V448000) | A detached roof rail cover can create a road hazard, increasing the risk of a c… | 288K | Vehicle | Repeat recall (after 21V316) |
@@ -126,7 +161,6 @@ The recall text points to an earlier recall of the same problem. These are the e
 | 2026-11-05 | NHTSA | Honda (American Honda Motor Co.) | HMC | [Unexpected Loss of Brake Pressure](https://www.nhtsa.gov/recalls?nhtsaId=26V735000) | A loss of brake pressure may reduce braking ability, extending the distance nee… | 15K | Vehicle | Over-the-air fix; Repeat recall (after 24V614) |
 | 2026-10-29 | NHTSA | General Motors, LLC | GM | [Improperly Tightened Steering Gear Assembly Nut](https://www.nhtsa.gov/recalls?nhtsaId=26V718000) | A loose nut that separates from the steering gear assembly while driving can ca… | 13K | Vehicle | Repeat recall (after 26V399) |
 | 2026-10-06 | NHTSA | Chrysler (FCA US, LLC) | STLA | [Loss of Electronic Stability Control/FMVSS 126](https://www.nhtsa.gov/recalls?nhtsaId=26V651000) | A loss of electronic stability control increases the risk of a crash. | 8,329 | Vehicle | Repeat recall (after 26V244) |
-| 2026-10-08 | NHTSA | Honda (American Honda Motor Co.) | HMC | [Tire Repair Kit Bottle Cap May Detach](https://www.nhtsa.gov/recalls?nhtsaId=26V663000) | A detached bottle cap can become a projectile and strike the user or others nea… | 4,804 | Vehicle | Repeat recall (after 26V366) |
 
 ## Retailers selling recalled products (CPSC)
 
@@ -170,11 +204,11 @@ Last 4 weeks vs the same 4 weeks a year ago.
 | FDA device | 70 | 75 | 7 |
 | FDA drug | 12 | 23 | 1 |
 | FDA food | 29 | 47 | 10 |
-| NHTSA | 48 | 100 | 2 |
+| NHTSA | 51 | 100 | 2 |
 
 | Hazard | Last 4 weeks | Year ago | Change |
 |---|---:|---:|---:|
-| Other | 72 | 99 | -27% |
+| Other | 73 | 99 | -26% |
 | Mislabeled / wrong dose | 30 | 30 | +0% |
 | Sterility / contamination (drugs, devices) | 27 | 31 | -13% |
 | Fire / burn | 25 | 24 | +4% |
@@ -182,19 +216,19 @@ Last 4 weeks vs the same 4 weeks a year ago.
 | Undeclared allergen | 18 | 17 | +6% |
 | Foreign material (metal, plastic, glass) | 16 | 21 | -24% |
 | Lithium battery fire | 13 | 10 | +30% |
-| Brakes / steering | 8 | 14 | -43% |
+| Brakes / steering | 10 | 14 | -29% |
 | Air bags / seat belts | 8 | 25 | -68% |
 | Listeria | 6 | 4 | +50% |
 | Drowning / suffocation / strangulation | 3 | 9 | -67% |
 | Salmonella | 2 | 8 | -75% |
 
-All recalls, last 4 weeks: 198 vs 278 a year ago (-29%)
+All recalls, last 4 weeks: 201 vs 278 a year ago (-28%)
 
 ## Run status
 
 6 steps worked, 2 failed.
-- CPSC consumer recalls: 1,017 recalls since 2024-11-29
-- NHTSA vehicle recalls: 2,002 recalls since 2024-11-29
+- CPSC consumer recalls: 1,017 recalls since 2024-11-28
+- NHTSA vehicle recalls: 2,003 recalls since 2024-11-28
 - FDA enforcement report (food/drug/device): food 3,038, drug 1,723, device 6,070
 - FDA press: HTTP 404: Not found
 
@@ -204,9 +238,9 @@ All recalls, last 4 weeks: 198 vs 278 a year ago (-29%)
 <H1>Access Denied</H1>
  
 You don't have permission to access "ht
-- NHTSA defect probes: 167 probes opened/closed/open since 2024-11-29
-- SEC ticker list: 5,997 listed companies
-- matched to listed companies: 182 companies, 2,443 of 6,888 recalls
+- NHTSA defect probes: 167 probes opened/closed/open since 2024-11-28
+- SEC ticker list: 6,004 listed companies
+- matched to listed companies: 182 companies, 2,443 of 6,889 recalls
 
 Matching: SEC ticker list + recalls.yaml/warn.yaml brand aliases. 'Firm' is the recalling company; for imports the CPSC importer/distributor is tried too. Fix wrong matches with aliases / not_public in recalls.yaml.
 

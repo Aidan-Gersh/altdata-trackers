@@ -1,4 +1,4 @@
-# FDA device complaints (MAUDE): 2026-12-29
+# FDA device complaints (MAUDE): 2026-12-28
 
 Adverse-event reports filed with the FDA for your device names, compared with a year ago, with sales and with rivals. A lead, not proof: counts move with batch filing and rule changes too.
 

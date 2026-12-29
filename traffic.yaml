@@ -40,7 +40,7 @@ companies:
   - ticker: BBNX
     peer_of: PODD
     apps:
-      - {apple: "iLet", play: "iLet", developer: Beta Bionics}
+      - {apple: "iLet", developer: Beta Bionics}
     domains: [betabionics.com]
   - ticker: MMED
     peer_of: PODD

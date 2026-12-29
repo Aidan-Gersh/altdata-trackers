@@ -92,10 +92,12 @@ def collect(group, g, start, log):
     return list(found.values())
 
 
-def merge(old, rows, today):
-    """Add this run's rows to the saved table, keeping the day each was first seen."""
+def merge(old, rows, today, first=False):
+    """Add this run's rows to the saved table, keeping the day each was first seen. Rows from the
+    very first run, or cleared 90+ days ago (a maker we just added), are "history", not news."""
+    cutoff = f"{pd.Timestamp(today) - pd.Timedelta(days=90):%Y-%m-%d}"
     seen = {} if old.empty else {(r.group, r.k_number): r.first_seen for r in old.itertuples()}
-    new = pd.DataFrame([{**r, "first_seen": seen.get((r["group"], r["k_number"]), today)} for r in rows], columns=COLS)
+    new = pd.DataFrame([{**r, "first_seen": seen.get((r["group"], r["k_number"]), "history" if first or r["decision_date"] < cutoff else today)} for r in rows], columns=COLS)
     df = pd.concat([new, old], ignore_index=True).drop_duplicates(["group", "k_number"], keep="first")
     return df.sort_values(["decision_date", "k_number"], ascending=False)
 
@@ -177,7 +179,7 @@ def main():
     log, rows = [], []
     for key, g in cfg["groups"].items():
         rows += collect(key, g, start, log)
-    df = merge(old, rows, today)
+    df = merge(old, rows, today, first)
     if len(df):
         df.to_csv(path, index=False)
     text = report(cfg, df, log, today, first)

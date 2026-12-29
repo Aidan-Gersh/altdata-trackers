@@ -136,7 +136,7 @@ trackers:
       shows small filings and unknown entrants nobody put out a press release for.
     signals:
       - title: New FDA clearance in the group
-        match: {line: 'NEW clearance:\*\* (?P<who>.+?): (?P<dev>.+?), cleared (?P<when>[\d-]+)'}
+        match: {line: 'NEW clearance: (?P<who>.+?): (?P<dev>.+?), cleared (?P<when>[\d-]+)'}
         priority: 1
         what: '{who}: {dev}, cleared {when}.'
         why: >-
@@ -148,7 +148,7 @@ trackers:
         check: Open the FDA file and read "Indications for Use" and "Comparison with predicate" to see if it is new or a tweak.
       - title: Omnipod 6 pump filing not posted as cleared
         ticker: PODD
-        match: {line: 'Omnipod 6 pump \(second filing\) \| not posted'}
+        match: {column: Status, contains: not posted, also: {column: Product, contains: Omnipod 6 pump}}
         priority: 3
         why: >-
           Insulet said on its Q3 2026 call that the second and last Omnipod 6 filing was submitted.

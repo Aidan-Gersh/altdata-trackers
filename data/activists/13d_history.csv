@@ -318,25 +318,3 @@ run_date,filed,form,amendment,ticker,company,investor,known_activist,link
 2026-12-28,2026-12-21,SCHEDULE 13D/A,True,BRSP,"BrightSpire Capital, Inc.","CWRE SSF Securities Holding, LP",,https://www.sec.gov/Archives/edgar/data/1717547/000092189526003355/0000921895-26-003355-index.htm
 2026-12-28,2026-12-21,SCHEDULE 13D/A,True,BNC,BNB Standard Corp,YZILabs Management Ltd.,,https://www.sec.gov/Archives/edgar/data/1482541/000092189526003354/0000921895-26-003354-index.htm
 2026-12-28,2026-12-21,SCHEDULE 13D/A,True,XBP,"XBP Global Holdings, Inc.","Gates Capital Management, Inc.",,https://www.sec.gov/Archives/edgar/data/1839530/000090266426004923/0000902664-26-004923-index.htm
-2026-12-29,2026-12-28,SCHEDULE 13D/A,True,RACC,Oak Hill Bio Inc.,Research Alliance Holdings III LLC /Cayman,,https://www.sec.gov/Archives/edgar/data/2118032/000213564826000015/0002135648-26-000015-index.htm
-2026-12-29,2026-12-28,SCHEDULE 13D,False,CMCT,Creative Media & Community Trust Corp,"CIM GROUP, INC.",,https://www.sec.gov/Archives/edgar/data/908311/000149854726000110/0001498547-26-000110-index.htm
-2026-12-29,2026-12-28,SCHEDULE 13D/A,True,FBLG,"FibroBiologics, Inc.",Khoja Hamid,,https://www.sec.gov/Archives/edgar/data/1958777/000149315226058512/0001493152-26-058512-index.htm
-2026-12-29,2026-12-28,SCHEDULE 13D,False,RACC,Oak Hill Bio Inc.,"RA CAPITAL MANAGEMENT, L.P.",,https://www.sec.gov/Archives/edgar/data/2118032/000134682426000320/0001346824-26-000320-index.htm
-2026-12-29,2026-12-28,SCHEDULE 13D/A,True,ELRY,"Elroy Air, Inc.",COLUMBUS CIRCLE 2 SPONSOR Corp LLC,,https://www.sec.gov/Archives/edgar/data/2088805/000121390026133288/0001213900-26-133288-index.htm
-2026-12-29,2026-12-28,SCHEDULE 13D/A,True,SRL,Scully Royalty Ltd.,SUBIN NEIL S,,https://www.sec.gov/Archives/edgar/data/16859/000121390026133244/0001213900-26-133244-index.htm
-2026-12-29,2026-12-28,SCHEDULE 13D/A,True,GSHR,Gesher Acquisition Corp. II,Gesher Acquisition Sponsor II LLC,,https://www.sec.gov/Archives/edgar/data/2044635/000121390026133240/0001213900-26-133240-index.htm
-2026-12-29,2026-12-28,SCHEDULE 13D/A,True,SRL,Scully Royalty Ltd.,KELLOGG PETER R,,https://www.sec.gov/Archives/edgar/data/16859/000121390026133239/0001213900-26-133239-index.htm
-2026-12-29,2026-12-28,SCHEDULE 13D/A,True,SIEB,SIEBERT FINANCIAL CORP,Gebbia Gloria E,,https://www.sec.gov/Archives/edgar/data/65596/000121390026133088/0001213900-26-133088-index.htm
-2026-12-29,2026-12-28,SCHEDULE 13D,False,JUNS,"JUPITER NEUROSCIENCES, INC.","Ikarian Capital, LLC",,https://www.sec.gov/Archives/edgar/data/1679628/000119312526511070/0001193125-26-511070-index.htm
-2026-12-29,2026-12-28,SCHEDULE 13D/A,True,CODI,Compass Diversified Holdings,"ADW Capital Partners, L.P.",,https://www.sec.gov/Archives/edgar/data/1345126/000119312526510983/0001193125-26-510983-index.htm
-2026-12-29,2026-12-28,SCHEDULE 13D/A,True,PLBY,"Playboy, Inc.",Docler Holding S.a r.l.,,https://www.sec.gov/Archives/edgar/data/1803914/000119312526510966/0001193125-26-510966-index.htm
-2026-12-29,2026-12-28,SCHEDULE 13D/A,True,IMPP,Imperial Petroleum Inc./Marshall Islands,Flawless Management Inc.,,https://www.sec.gov/Archives/edgar/data/1876581/000119312526510737/0001193125-26-510737-index.htm
-2026-12-29,2026-12-28,SCHEDULE 13D/A,True,RENT,"Rent the Runway, Inc.",CHS US Investments LLC,,https://www.sec.gov/Archives/edgar/data/1468327/000119312526510699/0001193125-26-510699-index.htm
-2026-12-29,2026-12-28,SCHEDULE 13D/A,True,GEMI,"Gemini Space Station, Inc.","Winklevoss Capital Fund, LLC",,https://www.sec.gov/Archives/edgar/data/2055592/000110465926141054/0001104659-26-141054-index.htm
-2026-12-29,2026-12-28,SCHEDULE 13D,False,KREF,KKR Real Estate Finance Trust Inc.,"Terra Capital Partners, LLC",,https://www.sec.gov/Archives/edgar/data/1631596/000110465926141043/0001104659-26-141043-index.htm
-2026-12-29,2026-12-28,SCHEDULE 13D/A,True,PRFX,PRF Technologies Ltd.,S.H.N. Financial Investments Ltd.,,https://www.sec.gov/Archives/edgar/data/1801834/000107997326001656/0001079973-26-001656-index.htm
-2026-12-29,2026-12-28,SCHEDULE 13D/A,True,UAA,"Under Armour, Inc.",FAIRFAX FINANCIAL HOLDINGS LTD/ CAN,,https://www.sec.gov/Archives/edgar/data/1336917/000094787126001135/0000947871-26-001135-index.htm
-2026-12-29,2026-12-28,SCHEDULE 13D/A,True,SNWV,"SANUWAVE Health, Inc.",MANCHESTER MANAGEMENT CO LLC,,https://www.sec.gov/Archives/edgar/data/1417663/000091957426008610/0000919574-26-008610-index.htm
-2026-12-29,2026-12-28,SCHEDULE 13D/A,True,CBL,CBL & ASSOCIATES PROPERTIES INC,Amster Howard,,https://www.sec.gov/Archives/edgar/data/910612/000090485326000008/0000904853-26-000008-index.htm
-2026-12-29,2026-12-28,SCHEDULE 13D/A,True,LOCL,Local Bounti Corporation/DE,"Live Oak Ventures, LLC",,https://www.sec.gov/Archives/edgar/data/1840780/000089706926002076/0000897069-26-002076-index.htm
-2026-12-29,2026-12-28,SCHEDULE 13D/A,True,BEN,FRANKLIN TEMPLETON INC,Clarion Partners Real Estate Income Fund Inc.,,https://www.sec.gov/Archives/edgar/data/1762562/000003877726000321/0000038777-26-000321-index.htm

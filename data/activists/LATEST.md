@@ -1,4 +1,4 @@
-# Activists and top funds: week of 2026-12-29
+# Activists and top funds: week of 2026-12-28
 
 New activist stakes (13D) are ready-made catalysts: read Item 4 of the filing for their demands. Fund moves (13F) are up to 45 days old, so use them for ideas and 'who owns this', not timing.
 
@@ -20,19 +20,15 @@ New activist stakes (13D) are ready-made catalysts: read Item 4 of the filing fo
 | [DSM](https://www.sec.gov/Archives/edgar/data/855887/000106299326006643/0001062993-26-006643-index.htm) | BNY MELLON STRATEGIC MUNICIPAL | Saba Capital Management, L.P. | SCHEDULE 13D/A | Dec 21 |
 | [MXF](https://www.sec.gov/Archives/edgar/data/65433/000106299326006626/0001062993-26-006626-index.htm) | MEXICO FUND INC | Saba Capital Management, L.P. | SCHEDULE 13D/A | Dec 21 |
 
-## Other new 13D stakes (14)
+## Other new 13D stakes (10)
 
 | Ticker | Company | Investor | Form | Filed |
 |---|---|---|---|---|
-| [CMCT](https://www.sec.gov/Archives/edgar/data/908311/000149854726000110/0001498547-26-000110-index.htm) | Creative Media & Community Tru | CIM GROUP, INC. | SCHEDULE 13D | Dec 28 |
-| [RACC](https://www.sec.gov/Archives/edgar/data/2118032/000134682426000320/0001346824-26-000320-index.htm) | Oak Hill Bio Inc. | RA CAPITAL MANAGEMENT, L.P. | SCHEDULE 13D | Dec 28 |
-| [JUNS](https://www.sec.gov/Archives/edgar/data/1679628/000119312526511070/0001193125-26-511070-index.htm) | JUPITER NEUROSCIENCES, INC. | Ikarian Capital, LLC | SCHEDULE 13D | Dec 28 |
-| [KREF](https://www.sec.gov/Archives/edgar/data/1631596/000110465926141043/0001104659-26-141043-index.htm) | KKR Real Estate Finance Trust  | Terra Capital Partners, LLC | SCHEDULE 13D | Dec 28 |
 | [SCAT](https://www.sec.gov/Archives/edgar/data/2133239/000192998026000669/0001929980-26-000669-index.htm) | Southern Cross Acquisition II  | XIAO Yanbing | SCHEDULE 13D | Dec 23 |
 | [RNGR](https://www.sec.gov/Archives/edgar/data/1699039/000149315226058138/0001493152-26-058138-index.htm) | Ranger Energy Services, Inc. | IES Holdings, Inc. | SCHEDULE 13D | Dec 23 |
 | [ITOC](https://www.sec.gov/Archives/edgar/data/1970544/000121390026132089/0001213900-26-132089-index.htm) | iTonic Holdings Ltd | ZJW | SCHEDULE 13D | Dec 23 |
 | [MINE](https://www.sec.gov/Archives/edgar/data/1823255/000110465926140686/0001104659-26-140686-index.htm) | MAYFAIR GOLD CORP. | Muddy Waters Capital LLC | SCHEDULE 13D | Dec 23 |
-| [BEP](https://www.sec.gov/Archives/edgar/data/2154631/000110465926140593/0001104659-26-140593-index.htm) | Brookfield Renewable Partners  | Brookfield Corp Ltd. | SCHEDULE 13D | Dec 23 |
+| [BN](https://www.sec.gov/Archives/edgar/data/2154631/000110465926140593/0001104659-26-140593-index.htm) | Brookfield Corp Ltd. | Brookfield Renewable Partners Inc. | SCHEDULE 13D | Dec 23 |
 | [FLO](https://www.sec.gov/Archives/edgar/data/1128928/000119380526001666/0001193805-26-001666-index.htm) | FLOWERS FOODS INC | Hestia Capital Management, LLC | SCHEDULE 13D | Dec 22 |
 | [CVI](https://www.sec.gov/Archives/edgar/data/1376139/000119312526507184/0001193125-26-507184-index.htm) | CVR ENERGY INC | Trafigura US Holdings, Inc. | SCHEDULE 13D | Dec 22 |
 | [EVGO](https://www.sec.gov/Archives/edgar/data/1821159/000090266426004953/0000902664-26-004953-index.htm) | EVgo Inc. | SOROS FUND MANAGEMENT LLC | SCHEDULE 13D | Dec 22 |

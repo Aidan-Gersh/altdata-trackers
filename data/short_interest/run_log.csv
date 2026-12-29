@@ -23,7 +23,3 @@ run_date,step,status,note
 2026-12-28,FINRA market,PASS,2026-12-15: 3825 listed stocks
 2026-12-28,your names,PASS,66 of 66 have FINRA data
 2026-12-28,short volume,PASS,19 days
-2026-12-29,shares outstanding,PASS,3830 companies
-2026-12-29,FINRA market,PASS,2026-12-15: 3819 listed stocks
-2026-12-29,your names,PASS,68 of 68 have FINRA data
-2026-12-29,short volume,PASS,20 days
