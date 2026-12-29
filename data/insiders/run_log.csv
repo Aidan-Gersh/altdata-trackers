@@ -24,3 +24,7 @@ run_date,step,status,note
 2026-12-28,prices,PASS,37 tickers
 2026-12-28,clusters,PASS,"5 clusters, 6 big single bets"
 2026-12-28,watchlist,PASS,"1 trades at PODD, COCO"
+2026-12-29,download buys,PASS,261 purchases filed in the last 14 days
+2026-12-29,prices,FAIL,TypeError: '<' not supported between instances of 'float' and 'str'
+2026-12-29,clusters,PASS,"9 clusters, 19 big single bets"
+2026-12-29,watchlist,PASS,"1 trades at PODD, COCO"
