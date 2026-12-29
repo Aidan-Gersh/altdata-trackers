@@ -144,14 +144,14 @@ def report(cfg, df, log, today, first_run):
         else:
             md += ["No new clearances since the last run.", ""]
         if g.get("waiting_for"):
-            md += ["### Waiting for", "", "| Product | Status | Cleared | FDA file |", "|---|---|---|---|"]
+            md += ["### Waiting for", "", "| Product | Status | First cleared | Latest filing cleared | Latest FDA file |", "|---|---|---|---|---|"]
             for w in g["waiting_for"]:
                 hit = match(d, w)
                 if len(hit):
                     r = hit.iloc[0]
-                    md.append(f"| {w['label']} | **CLEARED** | {r.decision_date} | {link(r.k_number)}: {cell(r.device_name)} |")
+                    md.append(f"| {w['label']} | **CLEARED** | {hit.iloc[-1].decision_date} | {r.decision_date} | {link(r.k_number)}: {cell(r.device_name)} |")
                 else:
-                    md.append(f"| {w['label']} | not posted under this name | | |")
+                    md.append(f"| {w['label']} | not posted under this name | | | |")
             md += ["", "\"Not posted\" can mean pending, not filed, posted late, or filed under another name. The FDA keeps pending filings secret.", ""]
         t = d.assign(days=pd.to_numeric(d["days"], errors="coerce"))
         speed = t[t["maker"] != ""].groupby("maker")["days"].agg(["count", "median"])

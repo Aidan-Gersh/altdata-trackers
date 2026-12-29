@@ -17,7 +17,8 @@ groups:
       - {name: Tandem Diabetes Care, ticker: TNDM, applicant: TANDEM DIABETES}
       - {name: MiniMed, ticker: MMED, applicant: MINIMED}
       - {name: Beta Bionics, ticker: BBNX, applicant: BETA BIONICS}
-      - {name: Sequel Med Tech, ticker: "", applicant: SEQUEL}
+      - {name: "Sequel (twiist, made by DEKA)", ticker: "", applicant: DEKA RESEARCH}
+      - {name: Modular Medical, ticker: MODD, applicant: MODULAR MEDICAL}
       - {name: Dexcom, ticker: DXCM, applicant: DEXCOM}
     # FDA product codes: catches ANY maker in the category, including ones nobody listed above.
     product_codes:
