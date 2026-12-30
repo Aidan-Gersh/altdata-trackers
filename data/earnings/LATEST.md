@@ -1,4 +1,4 @@
-# Earnings season tracker: 2026-12-29
+# Earnings season tracker: 2026-12-30
 
 _0 of 6 tracked companies reported in the last 7 days. Beat/miss is vs the Wall Street consensus going into the print; guidance is management's own forecast vs last quarter's. Free data (Yahoo Finance, SEC), no Claude credits._
 
@@ -15,7 +15,11 @@ _0 of 6 tracked companies reported in the last 7 days. Beat/miss is vs the Wall 
 
 ## Coming up (next 21 days)
 
-No tracked company reports in this window. Dates come from Yahoo and are sometimes estimates until the company confirms them.
+| Ticker | Date | When | EPS est | EPS est, 30-day change | Revenue est (y/y) | Analysts up / down (30d) | Options imply | Usual move |
+|---|---|---|---|---|---|---|---|---|
+| 207940.KS | 2027-01-20 (21d) | before open | 10,195.26 KRW | -9.4% | 1.53T KRW (+5.3%) | 0 / 2 | n/a | ±1.0% |
+
+_Options imply = at-the-money straddle / stock price for the first expiry after the report: the move the options market is pricing. Bigger than the usual move = the market expects a bigger surprise than normal._
 
 ## Company detail
 
@@ -24,7 +28,7 @@ No tracked company reports in this window. Dates come from Yahoo and are sometim
 - Quarter ended 2026-10-31.
 - **EPS:** $0.17 vs $0.11 (beat +56.9%)
 - **Revenue:** $822M. No consensus saved from before this report (tracking started after it); next quarter will have one.
-- **Stock:** +14.1% on 2026-11-24 (market -0.5%, so +14.5% relative to SPY); its usual earnings move is ±10.3% (last 3 reports); the next 4 trading days added -2.8%; +18.5% since the report.
+- **Stock:** +14.1% on 2026-11-24 (market -0.5%, so +14.5% relative to SPY); its usual earnings move is ±10.3% (last 3 reports); the next 4 trading days added -2.8%; +19.0% since the report.
 - **Guidance** (read automatically from the press release; check the quote):
 
 | Metric | New guide | Prior guide | Change | Street | Guide vs Street |
@@ -43,14 +47,14 @@ No tracked company reports in this window. Dates come from Yahoo and are sometim
 - Quarter ended 2026-09-30.
 - **EPS:** 8,458.00 KRW vs 9,799.29 KRW (miss -13.7%)
 - **Revenue:** 1.49T KRW. No consensus saved from before this report (tracking started after it); next quarter will have one.
-- **Stock:** +0.9% on 2026-11-16 (market -3.6%, so +4.4% relative to ^KS11); its usual earnings move is ±1.0% (last 8 reports); the next 4 trading days added -4.8%; +3.8% since the report.
+- **Stock:** +0.9% on 2026-11-16 (market -3.6%, so +4.4% relative to ^KS11); its usual earnings move is ±1.0% (last 8 reports); the next 4 trading days added -4.8%; +4.0% since the report.
 
 ### TNDM: reported 2026-11-05 (after close)
 
 - Quarter ended 2026-09-30.
 - **EPS:** $-0.10 vs $-0.24 (beat +58.4%)
 - **Revenue:** $284M. No consensus saved from before this report (tracking started after it); next quarter will have one.
-- **Stock:** -6.0% on 2026-11-06 (market +0.3%, so -6.3% relative to SPY); its usual earnings move is ±20.8% (last 8 reports); the next 4 trading days added +3.5%; -7.6% since the report.
+- **Stock:** -6.0% on 2026-11-06 (market +0.3%, so -6.3% relative to SPY); its usual earnings move is ±20.8% (last 8 reports); the next 4 trading days added +3.5%; -9.2% since the report.
 - **Guidance** (read automatically from the press release; check the quote):
 
 | Metric | New guide | Prior guide | Change | Street | Guide vs Street |
@@ -71,7 +75,7 @@ No tracked company reports in this window. Dates come from Yahoo and are sometim
 - Quarter ended 2026-09-30.
 - **EPS:** $1.99 vs $1.59 (beat +25.4%)
 - **Revenue:** $842M. No consensus saved from before this report (tracking started after it); next quarter will have one.
-- **Stock:** +6.6% on 2026-11-04 (market +1.7%, so +4.9% relative to SPY); its usual earnings move is ±9.9% (last 8 reports); the next 4 trading days added -10.3%; -10.0% since the report.
+- **Stock:** +6.6% on 2026-11-04 (market +1.7%, so +4.9% relative to SPY); its usual earnings move is ±9.9% (last 8 reports); the next 4 trading days added -10.3%; -10.6% since the report.
 - **Guidance:** none found in the press release (some companies only guide on the call).
 - [Press release](https://www.sec.gov/Archives/edgar/data/1145197/000114519726000190/podd2026-09x30ex991.htm) · [prior quarter's](https://www.sec.gov/Archives/edgar/data/1145197/000114519726000167/podd2026-06x30ex991.htm)
 
@@ -80,7 +84,7 @@ No tracked company reports in this window. Dates come from Yahoo and are sometim
 - Quarter ended 2026-09-30.
 - **EPS:** $-0.38 vs $-0.51 (beat +26.6%)
 - **Revenue:** $36M. No consensus saved from before this report (tracking started after it); next quarter will have one.
-- **Stock:** -16.5% on 2026-10-28 (market +0.3%, so -16.9% relative to SPY); its usual earnings move is ±10.6% (last 7 reports); the next 4 trading days added -15.4%; +21.2% since the report.
+- **Stock:** -16.5% on 2026-10-28 (market +0.3%, so -16.9% relative to SPY); its usual earnings move is ±10.6% (last 7 reports); the next 4 trading days added -15.4%; +19.5% since the report.
 - **Guidance** (read automatically from the press release; check the quote):
 
 | Metric | New guide | Prior guide | Change | Street | Guide vs Street |
@@ -97,7 +101,7 @@ No tracked company reports in this window. Dates come from Yahoo and are sometim
 - Quarter ended 2026-09-30.
 - **EPS:** $0.66 vs $0.53 (beat +23.9%)
 - **Revenue:** $244M. No consensus saved from before this report (tracking started after it); next quarter will have one.
-- **Stock:** -7.1% on 2026-10-22 (market -1.2%, so -5.9% relative to SPY); its usual earnings move is ±9.4% (last 8 reports); the next 4 trading days added -4.5%; -11.3% since the report.
+- **Stock:** -7.1% on 2026-10-22 (market -1.2%, so -5.9% relative to SPY); its usual earnings move is ±9.4% (last 8 reports); the next 4 trading days added -4.5%; -12.9% since the report.
 - **Guidance** (read automatically from the press release; check the quote):
 
 | Metric | New guide | Prior guide | Change | Street | Guide vs Street |
