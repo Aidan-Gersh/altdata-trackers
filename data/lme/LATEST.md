@@ -1,4 +1,4 @@
-# LME tracker: 2026-12-29
+# LME tracker: 2026-12-30
 
 Liability management exercises (uptiers, drop-downs, double-dips, distressed exchanges) found in SEC filings and the news in the last 7 days. These out-of-court deals are now a bigger share of corporate defaults than bankruptcies, and they are what restructuring interviewers ask about most. The primer with every type, the landmark cases and model interview answers is in `LME.md`.
 
@@ -11,27 +11,12 @@ Liability management exercises (uptiers, drop-downs, double-dips, distressed exc
 - **What it is:** Valuable assets (brands, IP, a profitable division) move to a subsidiary that the existing lenders have no claim on, and new debt is raised against them. Old lenders keep their claim but lose the collateral.
 - **Interview angle:** Which basket in the credit agreement allowed the transfer (investment capacity, unrestricted sub designation)? How much value left the box? Compare to J.Crew (IP), PetSmart/Chewy (shares), and the 'blocker' clauses lenders now demand.
 
-### Kem One: Rating agency calls it a default
-
-- confidence **medium** · war room case file: [here](../warroom/cases/kem-one.md)
-- 2026-12-22 rating agency (Traders Union): [Fitch cuts Kem One to restricted default and withdraws ratings](https://news.google.com/rss/articles/CBMimgFBVV95cUxPc3pRTFRvcUR1bEtzZE5QNW90YlFiY3U2a2NxUk1ROS1WUlNYbHpMc1YwY2lFSlpkam5KSmlGZzhycDBTRlBmNnBOcHlBdmsxTVlBc3ZEbjVUSDg2UzN0XzFKdkc0TEVkVUkwNnNlaVRNaHRhczB5ZmZSQUNEMHRDdEcyMWpXMzJRUzVGZWNmcDhSZ3dFbjlwQjFn?oc=5)
-- **What it is:** S&P ('SD', selective default), Fitch ('RD', restricted default) and Moody's ('/LD', limited default) treat a distressed exchange or LME as a default, then re-rate the company (often to CCC) days later.
-- **Interview angle:** Rating agencies count most recent defaults as LMEs, not bankruptcies. Ask: did the re-rating after the 'SD' come back higher than before? If not, the market expects a second LME or a Chapter 11.
-
 **Weaker signals (low confidence, check before using):** [MEDICAL PROPERTIES TRUST INC](https://www.sec.gov/Archives/edgar/data/1287865/000119312526510861/d175914d8k.htm) (Amend & extend, 2026-12-28)
-
-## Rating agencies calling an LME a default
-
-When S&P (SD), Fitch (RD) or Moody's (/LD) say this, a distressed exchange just closed. The new rating a few days later tells you whether the agency thinks the LME fixed the problem.
-
-- 2026-12-22: [Fitch cuts Kem One to restricted default and withdraws ratings](https://news.google.com/rss/articles/CBMimgFBVV95cUxPc3pRTFRvcUR1bEtzZE5QNW90YlFiY3U2a2NxUk1ROS1WUlNYbHpMc1YwY2lFSlpkam5KSmlGZzhycDBTRlBmNnBOcHlBdmsxTVlBc3ZEbjVUSDg2UzN0XzFKdkc0TEVkVUkwNnNlaVRNaHRhczB5ZmZSQUNEMHRDdEcyMWpXMzJRUzVGZWNmcDhSZ3dFbjlwQjFn?oc=5)
 
 ## Other LME headlines (no clear company name)
 
 - 2026-12-27 · LME (type not stated): [Evolving Trends in Liability Management, Capital Solutions, and the Private Credit Market](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32f03e70a64114b0a19c75ca27d79e&url=https%3a%2f%2fwww.jdsupra.com%2flegalnews%2fevolving-trends-in-liability-management-2265122%2f&c=16916317164364926285&mkt=en-us)
 - 2026-12-23 · Distressed exchange: [F J Benjamin Proposes S$10.98m Debt-for-Equity Swap with 51.85% Dilution and New Share Issue Mandate](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bd8af50ad41eab5b2b2279099b378&url=https%3a%2f%2fwww.minichart.com.sg%2f2026%2f12%2f23%2fmc-hkex-77873bd18f149b57303a19e316841011-f-j-benjamin-proposes-s-10-98m-debt-for-equity-swap-with-51-85-dilution-and-new-share-issue-mandate%2f&c=12424046633770900660&mkt=en-us)
-- 2026-12-22 · LME (type not stated): [Mudrick Capital Targets $500 Million Dedicated Co-Investment Fund for Corporate Liability Management Exercises](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOHMzTjZaOFdRRzVqc1c5YzZTdE16V0swUmZla1A1YUZIb3loc2pZbHVFOGxLbkpiTnBzZDFCNThPbUM0bXEtS1d2dWZxQms0RTQ4QjUxTEUwZVFPLUxuUktfcnlZbGtQWTVOQTc2czRwakV0OEhaZHl5QXMyRmFnZDZBSXMzR1dDdXhYOFM5Sktpb2VBVURmSE1kTmZac1VqX0gtNXV3dWNPMFlRTXplSWhIRUE2NlFHTkdWM0piRVpaYjBCRlhMOXowazM5RDhNUmtIcS1tbUNRQUZtNXBzeg?oc=5)
-- 2026-12-22 · LME (type not stated): [Liability Management Exercises (LMEs)](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d29095a394c7982bdce404a80fd31&url=https%3a%2f%2fwww.dechert.com%2fknowledge%2fhot-topic%2fliability-management-exercises.html&c=14788927434068012574&mkt=en-us)
 
 ## Scoreboard: last 120 days
 
@@ -61,4 +46,4 @@ When S&P (SD), Fitch (RD) or Moody's (/LD) say this, a distressed exchange just 
 
 SEC full-text search (8-Ks and SC TO-I exchange offers) + Google News, every weekday. Each filing is labelled by the words it uses (see `TYPES` in lme_watch.py); confidence is high when the LME words AND stress words (liquidity, discount, super-priority, ad hoc group...) both appear. Private companies only show up through headlines, so check the source before you quote it. Edit searches, watch list and ignore list in `lme.yaml`.
 
-Run health: SEC: non_pro_rata: FAIL (all other searches PASS)
+Run health:  (all other searches PASS)
