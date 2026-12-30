@@ -1,4 +1,4 @@
-# Optimum: restructuring case file (2026-12-29)
+# Optimum: restructuring case file (2026-12-30)
 
 **FEATURED** · Stage: **In Chapter 11** · Size: **$25.3bn**
 
@@ -37,7 +37,7 @@ Private company (no SEC filings): the capital structure is in the first-day decl
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from CourtListener (free PACER archive), headlines on 2026-12-29. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from CourtListener (free PACER archive), headlines on 2026-12-30. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 

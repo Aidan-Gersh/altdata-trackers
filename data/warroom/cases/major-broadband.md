@@ -1,4 +1,4 @@
-# Major Broadband Provider: restructuring case file (2026-12-29)
+# Major Broadband Provider: restructuring case file (2026-12-30)
 
 Stage: **In Chapter 11** · Size: **$50.0bn**
 
@@ -33,7 +33,7 @@ Private company (no SEC filings): the capital structure is in the first-day decl
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from headlines on 2026-12-29. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from headlines on 2026-12-30. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
@@ -49,16 +49,6 @@ _Read automatically from headlines on 2026-12-29. Quotes are verbatim; the sorti
 1. Read the first-day declaration for Major Broadband Provider: what went wrong, and who is lending the DIP?
 
 <!-- docket:end -->
-
-<!-- claims:start -->
-## Claims trading: who is buying
-
-No claim transfer notices (Rule 3001(e)) found for this case yet.
-
-> Likely why: (1) a prepack that pays trade creditors in full (nothing worth selling); (2) the case is too new (claims trade after schedules or the bar date); (3) CourtListener has not copied the notices yet.
-> So what: no read-through. Check the plan's treatment of general unsecured claims: 'unimpaired' explains the silence.
-
-<!-- claims:end -->
 
 ## Timeline: the road to here (newest first)
 

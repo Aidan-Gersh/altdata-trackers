@@ -1,5 +1,13 @@
 {
- "events": [],
+ "events": [
+  {
+   "date": "2026-12-30",
+   "what": "Material agreement signed (8-K item 1.01)",
+   "weight": 1,
+   "source": "SEC 8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/2168148/000153949726003434/n6260_x15-8k.htm"
+  }
+ ],
  "profile": {
   "name": "BBCMS Mortgage Trust 2026-5C44",
   "sic": "Asset-Backed Securities",

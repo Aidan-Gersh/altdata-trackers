@@ -1,4 +1,4 @@
-# Childrens Place: restructuring case file (2026-12-29)
+# Childrens Place: restructuring case file (2026-12-30)
 
 Stage: **In Chapter 11** · Size: **$881m** · Ticker: **PLCEQ** · Court: District of New Jersey
 
@@ -73,12 +73,12 @@ _Period ends: income items 2026-10-31, balance sheet 2026-10-31._
 
 ## Stock
 
-Last **$0.12** (2026-12-29), 52-week range $0.12 to $5.09, 1-month change -40%, market cap ~$3m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$0.05** (2026-12-30), 52-week range $0.05 to $5.09, 1-month change -77%, market cap ~$1m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from CourtListener (free PACER archive), SEC 8-Ks on 2026-12-29. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from CourtListener (free PACER archive), SEC 8-Ks on 2026-12-30. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
@@ -104,12 +104,23 @@ _Read automatically from CourtListener (free PACER archive), SEC 8-Ks on 2026-12
 
 <!-- docket:end -->
 
+<!-- claims:start -->
+## Claims trading: who is buying
+
+No claim transfer notices (Rule 3001(e)) found for this case yet.
+
+> Likely why: (1) a prepack that pays trade creditors in full (nothing worth selling); (2) the case is too new (claims trade after schedules or the bar date); (3) CourtListener has not copied the notices yet.
+> So what: no read-through. Check the plan's treatment of general unsecured claims: 'unimpaired' explains the silence.
+
+<!-- claims:end -->
+
 ## Timeline: the road to here (newest first)
 
 Read it bottom-up: the early warnings (going concern, late filings, executive exits, auditor changes, forbearance, grace periods) usually come 3-12 months before the filing. That lead time is the forensic edge.
 
 | Date | What happened | Source |
 |---|---|---|
+| 2026-12-29 | [News: Children's Place shares jump 257% as sale process begins](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMDVaeXJZRnByNlN2UWFIMTl2M2cyM01OM1ZTdkFsdUpnLXFWVXJBQjViNF9lYk9ETGZ3Nkk4bkp4V1FDZjFJamY2Nm13Vmc5blVad3o3ZVpUOS12WUJVdjV3M3ZrbHRhamtweG15cy1MQXZIMHhxODUwVC0yZTNuYnlYVVRicHA2MmtDWTUxUVZkUEM5MmNZMXg2ZGs0bFpSR0F4Rmh0c1ZFemtVQ095aXpPS3k3VG1EOWJJ?oc=5) | scanx.trade |
 | 2026-12-22 | [News: When is The Children’s Place closing all 456 U.S. stores? Liquidation timeline explained](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS3FobFhoYVZLTktyNkt0ZTlCaE0wdTlnQ3djQVpkb0xFcWg1R2lSY1k0X2ZFRll3ajFaQ010SS02N2FkNkxkZU13RTBkX0xod2xDc1dSZlhiaTRheWVaTHpCN0pyN3llSVd2SWJvVDByOTZTTEtrT1EtaXNrNHlpUW5xTkV5V0JRMmxGa0liNzNENUhhWlBSLVVBeE5SODYxMVBhb3JNOXVVQWNLbWhCWWVkR09Bd0VNbzRzV2Y3dUd0YlXSAdcBQVVfeXFMTzNnZ0QydEdfUk4yTkFkS2c2X2NDSjE1Z2NXU21UN0dyZ0M1QzVKbkZURUdDVWJOZXFfUVdvTnFXdXJiRGMtZWZ1d1hjckhCOGdIWUJXdVRRdmpBbmJCRWEwZE0zU0M1dlM1SUFuSFV3a1BGLXJBMWd5bnBGQ2taXzVYY0FWVTJiaHpJV2o2V2dyVjE0bWQ0RDZGQ0M0dzFRN200S21pY0VsdkNzVDNuOHVzSU9fM3FldXR1S24ydlhfamRtNFYyVnhPX2tNTEtjOUtFNlR2NjA?oc=5) | Diario AS |
 | 2026-12-16 | [Stock delisted from the exchange (Form 25)](https://www.sec.gov/Archives/edgar/data/1041859/000135445726001201/xslF25X02/primary_doc.xml) | SEC |
 | 2026-12-14 | [Late quarterly report (NT 10-Q)](https://www.sec.gov/Archives/edgar/data/1041859/000110465926136968/tm2631822d1_nt10q.htm) | SEC |
@@ -146,6 +157,7 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 
 ## Headlines
 
+- 2026-12-29 · scanx.trade: [Children's Place shares jump 257% as sale process begins](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMDVaeXJZRnByNlN2UWFIMTl2M2cyM01OM1ZTdkFsdUpnLXFWVXJBQjViNF9lYk9ETGZ3Nkk4bkp4V1FDZjFJamY2Nm13Vmc5blVad3o3ZVpUOS12WUJVdjV3M3ZrbHRhamtweG15cy1MQXZIMHhxODUwVC0yZTNuYnlYVVRicHA2MmtDWTUxUVZkUEM5MmNZMXg2ZGs0bFpSR0F4Rmh0c1ZFemtVQ095aXpPS3k3VG1EOWJJ?oc=5)
 - 2026-12-22 · Diario AS: [When is The Children’s Place closing all 456 U.S. stores? Liquidation timeline explained](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS3FobFhoYVZLTktyNkt0ZTlCaE0wdTlnQ3djQVpkb0xFcWg1R2lSY1k0X2ZFRll3ajFaQ010SS02N2FkNkxkZU13RTBkX0xod2xDc1dSZlhiaTRheWVaTHpCN0pyN3llSVd2SWJvVDByOTZTTEtrT1EtaXNrNHlpUW5xTkV5V0JRMmxGa0liNzNENUhhWlBSLVVBeE5SODYxMVBhb3JNOXVVQWNLbWhCWWVkR09Bd0VNbzRzV2Y3dUd0YlXSAdcBQVVfeXFMTzNnZ0QydEdfUk4yTkFkS2c2X2NDSjE1Z2NXU21UN0dyZ0M1QzVKbkZURUdDVWJOZXFfUVdvTnFXdXJiRGMtZWZ1d1hjckhCOGdIWUJXdVRRdmpBbmJCRWEwZE0zU0M1dlM1SUFuSFV3a1BGLXJBMWd5bnBGQ2taXzVYY0FWVTJiaHpJV2o2V2dyVjE0bWQ0RDZGQ0M0dzFRN200S21pY0VsdkNzVDNuOHVzSU9fM3FldXR1S24ydlhfamRtNFYyVnhPX2tNTEtjOUtFNlR2NjA?oc=5)
 - 2026-12-09 · Yahoo Finance: [The Children’s Place seeks buyer in Chapter 11 sale](https://news.google.com/rss/articles/CBMihwFBVV95cUxNT2txTndNeGhuMjZTMXROamxIVWNmWWpXRzN0S21aYXZxOVY1LUpSQVpUc1ViaFhuV0RMS0VPTFpPREJyeFZ1djB1SU1IbTJKWkdVaVdndmtSMGFXQlVwYkIwdnJSXzVwMjZya0Fka1RPRl9DZXNPbG5NQ2RTb1NUTGdOSTF1ek0?oc=5)
 - 2026-12-09 · WWD: [Children’s Place to Close All Stores and Alabama DC in Bankruptcy](https://news.google.com/rss/articles/CBMiywFBVV95cUxNclpzTmt6TTlzZVgwSGVOdWw0eTU5d19hdnJKZlA1c3lfWE9BNm9SZUxSOW9lZ1BiVWpoUk8xYldRa21rV0VHSURkZnlNaGVtY3MxT2pYSkcyalZ2TlVTREcwdU5KSF9Ga0VKTWpzYUxHQVZKZ3pRUnZKY1JSZ3BoYVV4SkE1UVNjdGI0N1d1VWJJNUJSb2dnVEdwdFR1d3NqTG02a2F0RVR5djg4Y0RhclRaYy1VWlJDQmdlREp0QXJlU1htcDhNMUFRYw?oc=5)

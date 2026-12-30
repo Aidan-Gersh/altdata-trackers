@@ -1,4 +1,4 @@
-# Docket reader: who is fighting whom (2026-12-29)
+# Docket reader: who is fighting whom (2026-12-30)
 
 The court fights in each live war room case: objections, creditor groups, DIP terms and plan votes, read from free court records (CourtListener), SEC 8-Ks, your newsletters and headlines. Full detail sits in each case file and in Pitch HQ.
 
@@ -33,12 +33,11 @@ The court fights in each live war room case: objections, creditor groups, DIP te
 - **Pushing back:** no court case yet. Out of court, watch for a creditor cooperation agreement, lenders left out of an exchange (uptier / drop-down) and lawsuits from them.
 - 0 objection(s) / lawsuit(s) on file · [docket brief](pyxus.md) · [case file](../warroom/cases/pyxus.md)
 
-## San Francisco-Based Fertility Finance Firm (In Chapter 11)
+## CRH Public Ltd (Out-of-court LME / exchange)
 
-- **Company side:** the debtors.
-- **Pushing back:** no formal objections found in the free records yet. In a pre-pack with a big RSA that is normal; the fight, if any, is with the classes left out of the deal.
-- **Docket:** [Azzur San Francisco LLC (25-10352, deb)](https://www.courtlistener.com/docket/69696681/azzur-san-francisco-llc/), free on CourtListener.
-- 0 objection(s) / lawsuit(s) on file · [docket brief](san-francisco.md) · [case file](../warroom/cases/san-francisco.md)
+- **Company side:** the company.
+- **Pushing back:** no court case yet. Out of court, watch for a creditor cooperation agreement, lenders left out of an exchange (uptier / drop-down) and lawsuits from them.
+- 0 objection(s) / lawsuit(s) on file · [docket brief](crh-public.md) · [case file](../warroom/cases/crh-public.md)
 
 ## Optimum (In Chapter 11)
 
@@ -51,6 +50,7 @@ The court fights in each live war room case: objections, creditor groups, DIP te
 
 - **Company side:** the debtors, backed by Ad Hoc Group, Consenting Creditors.
 - **Pushing back (from Reuters):** "US judge approves Getty Images bankruptcy loan over shareholder objections"
+- **Money:** $143m DIP.
 - **Docket:** [Getty Images, Inc. (26-11646, deb)](https://www.courtlistener.com/docket/74995165/getty-images-inc/), free on CourtListener.
 - 0 objection(s) / lawsuit(s) on file · [docket brief](getty-images.md) · [case file](../warroom/cases/getty-images.md)
 
@@ -61,14 +61,6 @@ The court fights in each live war room case: objections, creditor groups, DIP te
 - **Money:** $9m DIP.
 - **Docket:** [LiveWire EV, LLC (26-90223, txnb)](https://www.courtlistener.com/docket/75489293/livewire-ev-llc/), free on CourtListener.
 - 0 objection(s) / lawsuit(s) on file · [docket brief](livewire.md) · [case file](../warroom/cases/livewire.md)
-
-## Mercer International (Plan confirmed)
-
-- **Company side:** the debtors, backed by Ad Hoc Group (RSA support: 88% of its 12).
-- **Pushing back:** US Trustee (against the plan / disclosure statement); First Founders Assurance Company, Trisura Guarantee Insurance Company, Trisura Insurance (against the plan / disclosure statement); Mercer International Inc (against the RSA / backstop, other relief); Stretto (against the plan / disclosure statement).
-- **Flashpoints:** plan / disclosure statement (4 filings), RSA / backstop (1 filing), other relief (1 filing).
-- **Docket:** [Mercer International Inc. (26-90829, txsb)](https://www.courtlistener.com/docket/75093617/mercer-international-inc/), free on CourtListener.
-- 6 objection(s) / lawsuit(s) on file · [docket brief](mercer.md) · [case file](../warroom/cases/mercer.md)
 
 ## Childrens Place (In Chapter 11)
 
@@ -85,5 +77,12 @@ The court fights in each live war room case: objections, creditor groups, DIP te
 - **Docket:** [Sangamo Therapeutics, Inc. (26-10989, deb)](https://www.courtlistener.com/docket/73517510/sangamo-therapeutics-inc/), free on CourtListener.
 - 5 objection(s) / lawsuit(s) on file · [docket brief](sangamo-therapeutics.md) · [case file](../warroom/cases/sangamo-therapeutics.md)
 
+## San Francisco-Based Fertility Finance Firm (In Chapter 11)
+
+- **Company side:** the debtors.
+- **Pushing back:** no formal objections found in the free records yet. In a pre-pack with a big RSA that is normal; the fight, if any, is with the classes left out of the deal.
+- **Docket:** [Azzur San Francisco LLC (25-10352, deb)](https://www.courtlistener.com/docket/69696681/azzur-san-francisco-llc/), free on CourtListener.
+- 0 objection(s) / lawsuit(s) on file · [docket brief](san-francisco.md) · [case file](../warroom/cases/san-francisco.md)
+
 ---
-_Health: 12 cases · 30 CourtListener calls · CourtListener: working · 0 new court PDFs read · 0 new 8-Ks read._
+_Health: 12 cases · 26 CourtListener calls · CourtListener: working · 0 new court PDFs read · 0 new 8-Ks read._

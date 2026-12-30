@@ -1,6 +1,6 @@
-# Cornerstone To: docket brief (2026-12-29)
+# Cornerstone To: docket brief (2026-12-30)
 
-_Read automatically from headlines on 2026-12-29. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from headlines on 2026-12-30. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 

@@ -1,4 +1,4 @@
-# Caesarstone: restructuring case file (2026-12-29)
+# Caesarstone: restructuring case file (2026-12-30)
 
 Stage: **In Chapter 11** · Size: **$35m** · Ticker: **CSTE**
 
@@ -69,7 +69,7 @@ _Period ends: income items 2025-12-31, balance sheet 2025-12-31._
 
 ## Stock
 
-Last **$0.02** (2026-12-28), 52-week range $0.02 to $0.07, 1-month change -68%, market cap ~$774k. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$0.02** (2026-12-29), 52-week range $0.02 to $0.07, 1-month change -70%, market cap ~$726k. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 ## Timeline: the road to here (newest first)
 

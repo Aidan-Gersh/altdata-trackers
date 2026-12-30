@@ -1,4 +1,4 @@
-# LiveWire Group: restructuring case file (2026-12-29)
+# LiveWire Group: restructuring case file (2026-12-30)
 
 Stage: **In Chapter 11** · Size: **$109m** · Ticker: **LVWR** · Court: Northern District of Texas · [Case website (free docket + first-day declaration)](https://www.veritaglobal.net/livewire)
 
@@ -72,12 +72,12 @@ _Period ends: income items 2026-09-30, balance sheet 2026-09-30._
 
 ## Stock
 
-Last **$0.02** (2026-12-28), 52-week range $0.02 to $0.02, 1-month change -11%, market cap ~$4m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$0.02** (2026-12-29), 52-week range $0.02 to $0.02, 1-month change -28%, market cap ~$3m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from CourtListener (free PACER archive), court RSS, SEC 8-Ks, headlines on 2026-12-29. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from CourtListener (free PACER archive), court RSS, SEC 8-Ks, headlines on 2026-12-30. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 

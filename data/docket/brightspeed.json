@@ -1,7 +1,7 @@
 {
  "slug": "brightspeed",
  "name": "Brightspeed",
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "docket": null,
  "one_look": [
   "**Company side:** the debtors.",
@@ -16,7 +16,7 @@
   "rss": 0,
   "sec": 0,
   "letters": 0,
-  "news": 20
+  "news": 22
  },
  "why": {
   "rsa": "RSA fights are about who was left out: groups that did not sign often get worse terms and object to fees, backstop premiums or special treatment for the signers."
@@ -56,6 +56,15 @@
    ]
   },
   {
+   "quote": "Brightspeed files for bankruptcy with $2.5B in lender backing",
+   "date": "2026-12-16",
+   "source": "The Business Journals",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcDQwV2xzallUQ3BTNHFsX2Ztc2tXenVDcHlfSzljamdwcDAwYU95SEliV2QwRElEckF0cEczNjA2NWdtY2tKWUpsSlh5MDdyRFVoRExaWVZWdHEzaTg5QXB5X2otUU9BV3daUXZJYVdYTlhDRDZjUjlSTFlleC01UFFOLW9IbHllY0VkUWsxQVRxSnE2cWlLS3ByN2RBOW1xZ21icQ?oc=5",
+   "tags": [
+    "distress"
+   ]
+  },
+  {
    "quote": "Brightspeed files for bankruptcy with $2.5 billion in lender financing",
    "date": "2026-12-16",
    "source": "Quartz",
@@ -69,15 +78,6 @@
    "date": "2026-12-15",
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdzVEbTJPMjZacjQ3UGY5Z1RrRDI3bV9hNFhmTElnVVNVSW1sYUNuMlg1QkRTc2FrVnRVMzdKSGREVy1XdEl5WGo3Y2JBNVRybU1yLTM5WGZLQWJMbk5MTnR0cXE1MC1Xb0JuZExTMlRPMmgxWG9DOUpGaEhzM2pnU0ZST19IclBOdEVKeGNnaDRVekhQakdLcWtuSGtBM0tUOVRqS1JGZDlRcnZuYUJEVjE1UVBDdHFYMGxYNk90c2FoR190cGhRdWVnSXNNZw?oc=5",
-   "tags": [
-    "distress"
-   ]
-  },
-  {
-   "quote": "Brightspeed files Chapter 11 with $2.5B lifeline",
-   "date": "2026-12-15",
-   "source": "Light Reading",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd0tqLUJ0cGRCQk02UkFwa1JIN2Vtdlpvay1GU042UEpuY3FId0JpMVZtYmNSODdDcHVPbDFEMG4ydzBBVkRuTE95OHhrOFpzQk9ZMTdBMmxfOFdocG81WUs5dFd5OF9ldkV6QmY0bUVoQUY4UEdGRTg4U0JYR19YODRqdFhVT1dvSThPRTZoZw?oc=5",
    "tags": [
     "distress"
    ]
