@@ -1,8 +1,8 @@
-# Corporate jet tracker: 2026-12-30
+# Corporate jet tracker: 2026-12-31
 
 Where company-owned jets flew, from free open flight data (adsb.lol). A company jet landing again and again near ANOTHER company's headquarters is a classic early sign of deal talks (M&A, partnerships, activist or financing meetings). Only company-registered planes; planes on the FAA privacy lists are skipped.
 
-Data through 2026-12-29 (23 days in this report, 23 days of history). 58 company planes from 22 companies made 1733 flights.
+Data through 2026-12-30 (24 days in this report, 24 days of history). 58 company planes from 22 companies made 1830 flights.
 
 ## Deal trips (a company's jet landed near another company's HQ)
 
@@ -32,6 +32,7 @@ Data through 2026-12-29 (23 days in this report, 23 days of history). 58 company
 | O'Reilly Automotive (ORLY) | Charles Schwab Corporation (SCHW) | 2 | 2026-12-16 | Perot Field/Fort Worth Alliance Airport (KAFW) | too early to tell | 1 | N957AP |
 | Jack Henry & Associates (JKHY) | American Water Works (AWK) | 2 | 2026-12-15 | Northeast Philadelphia Airport (KPNE) | too early to tell | 1 | N780JH, N895JH |
 | Jack Henry & Associates (JKHY) | Comcast (CMCSA) | 2 | 2026-12-15 | Northeast Philadelphia Airport (KPNE) | too early to tell | 1 | N780JH, N895JH |
+| Jack Henry & Associates (JKHY) | Entergy (ETR) | 1 | 2026-12-30 | Lakefront Airport (KNEW) | too early to tell | 0 | N897JH |
 | Globe Life (GL) | Ares Management (ARES) | 1 | 2026-12-29 | Los Angeles International Airport (KLAX) | too early to tell | 1 | N6TM |
 | Globe Life (GL) | Live Nation Entertainment (LYV) | 1 | 2026-12-29 | Los Angeles International Airport (KLAX) | too early to tell | 1 | N6TM |
 | Old Dominion (ODFL) | Jabil (JBL) | 1 | 2026-12-27 | St. Petersburg Clearwater International Airport (KPIE) | too early to tell | 1 | N921BS |
@@ -45,8 +46,7 @@ Data through 2026-12-29 (23 days in this report, 23 days of history). 58 company
 | Jack Henry & Associates (JKHY) | Las Vegas Sands (LVS) | 1 | 2026-12-25 | Henderson Executive Airport (KHND) | too early to tell | 2 | N897JH |
 | Jack Henry & Associates (JKHY) | MGM Resorts (MGM) | 1 | 2026-12-25 | Henderson Executive Airport (KHND) | too early to tell | 2 | N897JH |
 | Jack Henry & Associates (JKHY) | Wynn Resorts (WYNN) | 1 | 2026-12-25 | Henderson Executive Airport (KHND) | too early to tell | 2 | N897JH |
-| Amazon (AMZN) | Fifth Third Bancorp (FITB) | 1 | 2026-12-23 | Cincinnati Northern Kentucky International Airport (KCVG) | too early to tell | 2 | N661AZ |
-| Amazon (AMZN) | Kroger (KR) | 1 | 2026-12-23 | Cincinnati Northern Kentucky International Airport (KCVG) | too early to tell | 2 | N661AZ |
+| Cummins (CMI) | Palantir Technologies (PLTR) | 1 | 2026-12-21 | Fort Lauderdale Hollywood International Airport (KFLL) | too early to tell | 0 | N304CE |
 
 ## Your names
 
@@ -54,7 +54,7 @@ No company jets owned by or visiting your watchlist names this period (many smal
 
 ## Flying much more than usual
 
-Needs 5+ weeks of history to compare (have 23 days).
+Needs 5+ weeks of history to compare (have 24 days).
 
 ## Trips abroad (last 7 days)
 
@@ -76,15 +76,14 @@ Landings near 4+ headquarters (New York, Chicago, Bay Area...): bankers, lawyers
 
 ## Fleet followed
 
-22 companies with a jet seen flying this period. Busiest: Quest Diagnostics (17 planes, 1197 flights), Jack Henry & Associates (6 planes, 141 flights), Chevron Corporation (8 planes, 81 flights), Micron Technology (3 planes, 50 flights), Cummins (5 planes, 38 flights), ConocoPhillips (1 planes, 33 flights), Amazon (1 planes, 31 flights), Weyerhaeuser (1 planes, 23 flights), Brown & Brown (3 planes, 19 flights), Huntington Bancshares (1 planes, 18 flights), Quanta Services (1 planes, 16 flights), Globe Life (1 planes, 14 flights)
+22 companies with a jet seen flying this period. Busiest: Quest Diagnostics (17 planes, 1279 flights), Jack Henry & Associates (6 planes, 144 flights), Chevron Corporation (8 planes, 89 flights), Micron Technology (3 planes, 50 flights), Cummins (5 planes, 38 flights), ConocoPhillips (1 planes, 33 flights), Amazon (1 planes, 31 flights), Weyerhaeuser (1 planes, 23 flights), Brown & Brown (3 planes, 20 flights), Huntington Bancshares (1 planes, 18 flights), Globe Life (1 planes, 16 flights), Quanta Services (1 planes, 16 flights)
 
 Full flight log: `data/jets/flights/`. Owner names matched to each ticker: `data/jets/owners_seen.csv` (spot a wrong match? add the word to skip_owner_words in jets.yaml).
 
 ## Run status
 
-3 steps worked, 0 failed.
+2 steps worked, 0 failed.
 - companies: 506 companies; HQ found for 481 (no US map spot, mostly based abroad: ACN, ALLE, AMCR, AON, APTV, ACGL, XYZ, CB, CRH, ETN, EG, GRMN)
-- FAA registry: 69 turbine aircraft registered to a company at an HQ address (46,573 company turbine aircraft checked)
-- archive 2026-12-29: 55,651 planes read (3.4 GB), 28,964 with an owner name, 24 company planes kept, 12 skipped for FAA privacy (LADD/PIA)
+- archive 2026-12-30: 56,734 planes read (3.5 GB), 30,060 with an owner name, 24 company planes kept, 16 skipped for FAA privacy (LADD/PIA)
 
 Sources: adsb.lol open flight archive (github.com/adsblol, ODbL 1.0); owner names from the FAA registry as carried in that archive; S&P 500 list + HQ cities (github.com/datasets); airports (OurAirports); SEC company names. Caveats: executives also fly charter and fractional jets (invisible here), many companies own jets through trusts, and a trip can be a customer, a board seat, a banker, or a vacation.
