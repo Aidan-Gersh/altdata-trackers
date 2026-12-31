@@ -365,3 +365,30 @@ date,ticker,store,app_id,name,rating,rating_count,version,url,installs,installs_
 2026-12-30,BMBL,play,com.bumble.app,Bumble Dating App: Meet & Date,3.7828782,1663194,5.497.0,https://play.google.com/store/apps/details?id=com.bumble.app,129743314.0,"100,000,000+"
 2026-12-30,CPRT,play,com.copart.membermobile,Copart - Online Auto Auctions,4.799923,67525,6.9.4,https://play.google.com/store/apps/details?id=com.copart.membermobile,7444365.0,"5,000,000+"
 2026-12-30,BOOT,play,com.bootbarn.app,Boot Barn,4.886513,6043,4.0.21,https://play.google.com/store/apps/details?id=com.bootbarn.app,565586.0,"500,000+"
+2026-12-31,PODD,apple,1528575090,Omnipod 5 App,3.51631,2084,2.4.0,https://apps.apple.com/us/app/omnipod-5-app/id1528575090,,
+2026-12-31,TNDM,apple,1455916023,Tandem t:slim Mobile App,3.067,2179,2.13.1,https://apps.apple.com/us/app/tandem-t-slim-mobile-app/id1455916023,,
+2026-12-31,BBNX,apple,1553486890,Beta Bionics Mobile App,4.28099,121,3.3.0,https://apps.apple.com/us/app/beta-bionics-mobile-app/id1553486890,,
+2026-12-31,MMED,apple,6755320852,MiniMed Go,3.20471,425,1.3.0,https://apps.apple.com/us/app/minimed-go/id6755320852,,
+2026-12-31,ABNB,apple,401626263,Airbnb,4.75255,703754,26.51.1,https://apps.apple.com/us/app/airbnb/id401626263,,
+2026-12-31,EXPE,apple,427916203,"Expedia: Hotels, Flights, Cars",4.78752,6083455,2026.50,https://apps.apple.com/us/app/expedia-hotels-flights-cars/id427916203,,
+2026-12-31,BKNG,apple,367003839,Booking.com: Hotels & Travel,4.84672,2283609,72.3,https://apps.apple.com/us/app/booking-com-hotels-travel/id367003839,,
+2026-12-31,BROS,apple,1529179884,Dutch Bros,4.93034,869297,3.27.0,https://apps.apple.com/us/app/dutch-bros/id1529179884,,
+2026-12-31,SBUX,apple,331177714,Starbucks,4.88877,8718408,6.138.1,https://apps.apple.com/us/app/starbucks/id331177714,,
+2026-12-31,MTCH,apple,547702041,Tinder Dating App: Date & Chat,4.20151,1765324,17.48.1,https://apps.apple.com/us/app/tinder-dating-app-date-chat/id547702041,,
+2026-12-31,MTCH,apple,595287172,Hinge Dating App: Match & Date,4.40376,1157062,10.16.0,https://apps.apple.com/us/app/hinge-dating-app-match-date/id595287172,,
+2026-12-31,BMBL,apple,930441707,Bumble Dating App: Meet & Date,4.31727,1779020,5.492.1,https://apps.apple.com/us/app/bumble-dating-app-meet-date/id930441707,,
+2026-12-31,CPRT,apple,414275302,Copart - Online Auto Auctions,4.8179,194187,6.9.5,https://apps.apple.com/us/app/copart-online-auto-auctions/id414275302,,
+2026-12-31,BOOT,apple,6443680217,Boot Barn,4.84225,33629,4.0.21,https://apps.apple.com/us/app/boot-barn/id6443680217,,
+2026-12-31,PODD,play,com.insulet.myblue.pdm,Omnipod 5,3.1764705,1491,4.1.0,https://play.google.com/store/apps/details?id=com.insulet.myblue.pdm,141695.0,"100,000+"
+2026-12-31,TNDM,play,com.tandemdiabetes.tconnect,Tandem t:slim® mobile app,2.2144847,4179,2.13.0 (521arb),https://play.google.com/store/apps/details?id=com.tandemdiabetes.tconnect,225775.0,"100,000+"
+2026-12-31,MMED,play,com.minimed.diabetes.instinct.us,MiniMed,3.0,57,1.4.2,https://play.google.com/store/apps/details?id=com.minimed.diabetes.instinct.us,9366.0,"5,000+"
+2026-12-31,ABNB,play,com.airbnb.android,Airbnb,4.537998,1994543,26.50,https://play.google.com/store/apps/details?id=com.airbnb.android,304546671.0,"100,000,000+"
+2026-12-31,EXPE,play,com.expedia.bookings,"Expedia: Hotels, Flights, Cars",4.818167,1781060,2026.50.0,https://play.google.com/store/apps/details?id=com.expedia.bookings,79728837.0,"50,000,000+"
+2026-12-31,BKNG,play,com.booking,Booking.com: Hotels & Travel,4.7982893,6674202,71.8.2,https://play.google.com/store/apps/details?id=com.booking,902270169.0,"500,000,000+"
+2026-12-31,BROS,play,com.dutchbros.loyalty,Dutch Bros,4.500579,120383,3.27.0,https://play.google.com/store/apps/details?id=com.dutchbros.loyalty,5255422.0,"5,000,000+"
+2026-12-31,SBUX,play,com.starbucks.mobilecard,Starbucks,4.8233047,1610462,6.138.1,https://play.google.com/store/apps/details?id=com.starbucks.mobilecard,49199134.0,"10,000,000+"
+2026-12-31,MTCH,play,com.tinder,Tinder: Match & Meet Singles,4.0195684,9395340,17.48.2,https://play.google.com/store/apps/details?id=com.tinder,534654867.0,"500,000,000+"
+2026-12-31,MTCH,play,co.hinge.app,Hinge Dating App: Date & Chat,3.5819664,513577,Varies with device,https://play.google.com/store/apps/details?id=co.hinge.app,43103189.0,"10,000,000+"
+2026-12-31,BMBL,play,com.bumble.app,Bumble Dating App: Meet & Date,3.7830293,1663669,5.497.0,https://play.google.com/store/apps/details?id=com.bumble.app,129789736.0,"100,000,000+"
+2026-12-31,CPRT,play,com.copart.membermobile,Copart - Online Auto Auctions,4.8010006,67559,6.9.4,https://play.google.com/store/apps/details?id=com.copart.membermobile,7445969.0,"5,000,000+"
+2026-12-31,BOOT,play,com.bootbarn.app,Boot Barn,4.8876033,6056,4.0.21,https://play.google.com/store/apps/details?id=com.bootbarn.app,566065.0,"500,000+"
