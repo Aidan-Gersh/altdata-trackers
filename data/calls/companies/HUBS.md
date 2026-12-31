@@ -1,6 +1,6 @@
 # HUBS: earnings call lie detector, FY2026 Q3 call (2026-11-04)
 
-_HUBSPOT INC. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-28._
+_HUBSPOT INC. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-31._
 
 
 Shift score **98/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: non-answers up (21.4 vs usual 4.6); analyst skepticism up (7.36 vs usual 2.1); analyst tone down (-6.31 vs usual 3.7).

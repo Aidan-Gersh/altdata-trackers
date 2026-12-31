@@ -1,11 +1,11 @@
 # ONTO: earnings call lie detector, FY2026 Q3 call (2026-11-09)
 
-_ONTO INNOVATION INC.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-28._
+_ONTO INNOVATION INC.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-31._
 
 
 Shift score **81/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: extreme-positive words in the script up (3.49 vs usual 1.4); script much rosier than Q&A up (15.57 vs usual 5.4); management tone in Q&A down (3.38 vs usual 6.2).
 
-Executives: Michael Plisinski (CEO), Brian Roberts (CFO). 27 questions from 11 analysts.
+Executives: Brian Roberts (CFO), Michael Plisinski (CEO). 27 questions from 11 analysts.
 
 ## Score history (oldest to newest)
 

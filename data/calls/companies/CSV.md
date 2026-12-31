@@ -1,6 +1,6 @@
 # CSV: earnings call lie detector, FY2026 Q3 call (2026-11-05)
 
-_CARRIAGE SERVICES INC. Why it's here: idea screen: Activist 13D. Updated 2026-12-28._
+_CARRIAGE SERVICES INC. Why it's here: idea screen: Activist 13D. Updated 2026-12-31._
 
 
 Shift score **98/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: non-answers up (14.3 vs usual 2.0); analysts re-asking up (9.5 vs usual 0.5).

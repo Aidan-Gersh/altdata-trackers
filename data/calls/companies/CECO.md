@@ -1,6 +1,6 @@
 # CECO: earnings call lie detector, FY2026 Q3 call (2026-11-09)
 
-_CECO ENVIRONMENTAL CORP. Why it's here: idea screen: Insider buying. Updated 2026-12-28._
+_CECO ENVIRONMENTAL CORP. Why it's here: idea screen: Insider buying. Updated 2026-12-31._
 
 
 Shift score **98/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: non-answers up (18.8 vs usual 8.7); analyst skepticism up (4.49 vs usual 1.0); extreme-positive words in the script up (2.59 vs usual 1.4).

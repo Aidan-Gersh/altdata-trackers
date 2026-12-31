@@ -1,11 +1,11 @@
 # BELFA: earnings call lie detector, FY2026 Q3 call (2026-10-29)
 
-_BEL FUSE INC /NJ. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-28._
+_BEL FUSE INC /NJ. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-31._
 
 
 Shift score **92/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: non-answers up (18.2 vs usual 6.0); negations in answers up (10.42 vs usual 8.3); hedging in the script up (4.9 vs usual 3.5).
 
-Executives: Farouq Tuweiq (CEO), Lynn Hutkin (CFO). 22 questions from 10 analysts.
+Executives: Lynn Hutkin (CFO), Farouq Tuweiq (CEO). 22 questions from 10 analysts.
 
 ## Score history (oldest to newest)
 

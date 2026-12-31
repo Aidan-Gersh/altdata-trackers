@@ -81,3 +81,12 @@ run_date,step,status,note
 2026-12-28,save scores,OK,"2,406 calls in scores.csv"
 2026-12-28,deep dives,OK,50 company reports
 2026-12-28,write report,OK,data/calls/LATEST.md
+2026-12-31,universe,OK,"178 of your names: (NEW) DUO WORLD INC, (NEW) QUALSTAR CORP, (NEW) SAGARD PRIVATE INCOM, (NEW) SANDMAN CORP, AA, AAOI, AB, ABSI, ABX, ACMR, AD, ADBE, AIR, ALB, ALKT, AMAC, ANGX, APA, APEI, API, ARDX, ARKO, ARWR, ASIX, ATEC, AXSM, BBNX, BELFA, BH, BLBD, BN, BORR, BROS, BRSL, BSM, BUR, CAPL, CARS, CEC"
+2026-12-31,download,OK,2.31 GB in 28s
+2026-12-31,index,OK,"228,475 usable calls, 6,612 companies, latest 2026-12-29"
+2026-12-31,not in source,NOTE,"(NEW) DUO WORLD INC, (NEW) QUALSTAR CORP, (NEW) SAGARD PRIVATE INCOM, (NEW) SANDMAN CORP, AMAC, CHMG, DMRA, FBYD, GAIIX, IACQ, IESC, LIS, LKFN, LOGC, LTGO, LYCA, NEWP, RBCAA, SANA, SLTE, SPTX, TLWR, TRLN, VLGEA"
+2026-12-31,to score,OK,282 calls (4 from the last 8 days)
+2026-12-31,scoring,OK,"28 scored, 254 stubs/no Q&A skipped, 3s"
+2026-12-31,save scores,OK,"2,434 calls in scores.csv"
+2026-12-31,deep dives,OK,35 company reports
+2026-12-31,write report,OK,data/calls/LATEST.md

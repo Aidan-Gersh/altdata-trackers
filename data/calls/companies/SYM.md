@@ -1,6 +1,6 @@
 # SYM: earnings call lie detector, FY2026 Q4 call (2026-11-23)
 
-_Symbotic Inc.. Why it's here: idea screen: Beaten-down grower. Updated 2026-12-28._
+_Symbotic Inc.. Why it's here: idea screen: Insider buying. Updated 2026-12-31._
 
 
 Shift score **80/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analysts re-asking up (9.4 vs usual 1.3); hedging in answers up (17.04 vs usual 12.5); answers that miss the question up (68.8 vs usual 55.8).

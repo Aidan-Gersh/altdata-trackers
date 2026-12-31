@@ -1,6 +1,6 @@
 # AB: earnings call lie detector, FY2026 Q3 call (2026-10-27)
 
-_ALLIANCEBERNSTEIN HOLDING L.P.. Why it's here: idea screen: Spinoff mention (8-K). Updated 2026-12-28._
+_ALLIANCEBERNSTEIN HOLDING L.P.. Why it's here: idea screen: Spinoff mention (8-K). Updated 2026-12-31._
 
 
 Shift score **90/100**: how far this call moved toward evasive vs. the company's own previous calls, ranked against every call scored (90 = a bigger shift than 90% of calls; 50 = typical). Biggest changes: analyst skepticism up (2.8 vs usual 0.7); management tone in Q&A down (1.17 vs usual 5.2); hedging in the script up (6.97 vs usual 3.9).
@@ -17,7 +17,7 @@ Executives: Seth Bernstein (CEO), Tom Simeone (CFO). 14 questions from 5 analyst
 | FY2025 Q2 | 2025-07-24 | 82 | 14.46 | 20.0 | 0.0 | 1.44 | -2.17 | non-answers up (20 vs usual 9.1); extreme-positive words in the script up (0.79 vs usual 0.0); negations in answers up (11.57 vs usual 8.5) |
 | FY2025 Q3 | 2025-10-23 | 47 | 9.75 | 7.7 | 0.0 | 1.18 | 9.43 | script much rosier than Q&A up (9.43 vs usual -2.5); management tone in Q&A down (1.95 vs usual 5.9); hedging in the script up (5.19 vs usual 3.0) |
 | FY2026 Q1 | 2026-04-28 | 16 | 9.27 | 7.7 | 0.0 | 0.0 | 0.01 |  |
-| FY2026 Q2 | 2026-07-28 | 33 | 8.66 | 0.0 | 0.0 | 0.0 | 5.94 | analyst tone down (-2.04 vs usual 2.0); script much rosier than Q&A up (5.94 vs usual -0.4); hedging in the script up (5.93 vs usual 3.6) |
+| FY2026 Q2 | 2026-07-28 | 32 | 8.66 | 0.0 | 0.0 | 0.0 | 5.94 | analyst tone down (-2.04 vs usual 2.0); script much rosier than Q&A up (5.94 vs usual -0.4); hedging in the script up (5.93 vs usual 3.6) |
 | FY2026 Q3 | 2026-10-27 | 90 | 14.28 | 7.1 | 0.0 | 2.8 | 2.44 | analyst skepticism up (2.8 vs usual 0.7); management tone in Q&A down (1.17 vs usual 5.2); hedging in the script up (6.97 vs usual 3.9) |
 
 ## Most evasive answers on this call
