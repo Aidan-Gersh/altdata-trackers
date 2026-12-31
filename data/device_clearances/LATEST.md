@@ -1,10 +1,10 @@
-# FDA device clearances: 2026-12-29
+# FDA device clearances: 2026-12-31
 
 Which makers just got FDA permission (a 510(k) clearance) to sell a device in the US. A clearance starts the launch clock; it is not the launch itself.
 
 ## Insulin pumps (PODD and rivals)
 
-First run: everything below is history. New clearances get flagged from the next run on.
+No new clearances since the last run.
 
 ### Waiting for
 
