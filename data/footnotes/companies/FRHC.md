@@ -1,4 +1,4 @@
-# FRHC: footnote changes, 2026-12-24
+# FRHC: footnote changes, 2026-12-31
 
 Comparing **10-Q for period 2026-09-30 (filed 2026-11-16)** with **10-Q for period 2026-06-30 (filed 2026-08-10)** (same form, so like for like). [Open the filing](https://www.sec.gov/Archives/edgar/data/924805/000092480526000063/frhc-20260930.htm). 33 tagged footnotes/policies read; 25 changed at all; 6 scored 12+.
 
