@@ -1,4 +1,4 @@
-# LME tracker: 2026-12-30
+# LME tracker: 2026-12-31
 
 Liability management exercises (uptiers, drop-downs, double-dips, distressed exchanges) found in SEC filings and the news in the last 7 days. These out-of-court deals are now a bigger share of corporate defaults than bankruptcies, and they are what restructuring interviewers ask about most. The primer with every type, the landmark cases and model interview answers is in `LME.md`.
 
@@ -16,7 +16,6 @@ Liability management exercises (uptiers, drop-downs, double-dips, distressed exc
 ## Other LME headlines (no clear company name)
 
 - 2026-12-27 · LME (type not stated): [Evolving Trends in Liability Management, Capital Solutions, and the Private Credit Market](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32f03e70a64114b0a19c75ca27d79e&url=https%3a%2f%2fwww.jdsupra.com%2flegalnews%2fevolving-trends-in-liability-management-2265122%2f&c=16916317164364926285&mkt=en-us)
-- 2026-12-23 · Distressed exchange: [F J Benjamin Proposes S$10.98m Debt-for-Equity Swap with 51.85% Dilution and New Share Issue Mandate](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bd8af50ad41eab5b2b2279099b378&url=https%3a%2f%2fwww.minichart.com.sg%2f2026%2f12%2f23%2fmc-hkex-77873bd18f149b57303a19e316841011-f-j-benjamin-proposes-s-10-98m-debt-for-equity-swap-with-51-85-dilution-and-new-share-issue-mandate%2f&c=12424046633770900660&mkt=en-us)
 
 ## Scoreboard: last 120 days
 
