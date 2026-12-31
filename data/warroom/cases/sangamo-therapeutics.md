@@ -1,4 +1,4 @@
-# Sangamo Therapeutics: restructuring case file (2026-12-30)
+# Sangamo Therapeutics: restructuring case file (2026-12-31)
 
 Stage: **In Chapter 11** · Size: **$79m** · Ticker: **SGMOQ** · Court: District of Delaware
 
@@ -68,12 +68,12 @@ _Period ends: income items 2018-03-31, balance sheet 2026-03-31._
 
 ## Stock
 
-Last **$0.12** (2026-12-29), 52-week range $0.04 to $0.57, 1-month change +20%, market cap ~$50m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$0.12** (2026-12-30), 52-week range $0.04 to $0.57, 1-month change +20%, market cap ~$50m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from CourtListener (free PACER archive), SEC 8-Ks, headlines on 2026-12-30. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from CourtListener (free PACER archive), SEC 8-Ks, headlines on 2026-12-31. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
@@ -169,7 +169,6 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 | 2025-09-11 | [Executive or director change (8-K item 5.02)](https://www.sec.gov/Archives/edgar/data/1001233/000100123325000011/sgmo-20250909.htm) | SEC 8-K |
 | 2025-06-16 | [Executive or director change (8-K item 5.02)](https://www.sec.gov/Archives/edgar/data/1001233/000162828025031559/sgmo-20250612.htm) | SEC 8-K |
 | 2025-05-06 | [Exchange delisting notice (8-K item 3.01)](https://www.sec.gov/Archives/edgar/data/1001233/000162828025022664/sgmo-20250430.htm) | SEC 8-K |
-| 2024-12-30 | [Material contract terminated (8-K item 1.02)](https://www.sec.gov/Archives/edgar/data/1001233/000162828024052579/sgmo-20241222.htm) | SEC 8-K |
 
 ## Advisors (from the press releases)
 

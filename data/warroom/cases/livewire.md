@@ -1,4 +1,4 @@
-# LiveWire Group: restructuring case file (2026-12-30)
+# LiveWire Group: restructuring case file (2026-12-31)
 
 Stage: **In Chapter 11** · Size: **$109m** · Ticker: **LVWR** · Court: Northern District of Texas · [Case website (free docket + first-day declaration)](https://www.veritaglobal.net/livewire)
 
@@ -72,12 +72,12 @@ _Period ends: income items 2026-09-30, balance sheet 2026-09-30._
 
 ## Stock
 
-Last **$0.02** (2026-12-29), 52-week range $0.02 to $0.02, 1-month change -28%, market cap ~$3m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$0.01** (2026-12-30), 52-week range $0.01 to $0.02, 1-month change -56%, market cap ~$2m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from CourtListener (free PACER archive), court RSS, SEC 8-Ks, headlines on 2026-12-30. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from CourtListener (free PACER archive), court RSS, SEC 8-Ks, headlines on 2026-12-31. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
@@ -98,10 +98,10 @@ _Read automatically from CourtListener (free PACER archive), court RSS, SEC 8-Ks
 - "LiveWire Group Commences Voluntary Chapter 11 Cases, Secures $9MM DIP Financing" ([ABF Journal 2026-12-11](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcjJkckNDTllkRi1PelB4VmJpSzJkTUdSay1HRG9DVEFZTE92UUJqc0RSNHl0ODd2bXJ5VVVWcDdKMko0R3RlbUZTQ1lYOXhobWR0VGpPMGRkak1lR2w2SXVqWjJNeDUzMmZSckoyUjFRQkR6VXljbHJOOTJOb1RRcE5lbW9OMjdza3FiX2dibGx5OW1GVGw3Qk9RdXdCU18wbnY5cGpDUjk?oc=5))
 - "EX-99.1 3 lvwrexhibit99112-09x2026.htm EX-99.1 Document LiveWire Group Commences Voluntary Chapter 11 Cases to Conduct Court-Supervised Sale Process Harley-Davidson Agrees to Provide DIP Financing and Serve as Stalking Horse Bidder to Support Orderly Sale Process STACYC Continues to Operate as Usua…" ([SEC EX-99.1 2026-12-10](https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/lvwrexhibit99112-09x2026.htm))
 - "Subject to court approval, the DIP Financing, together with cash from operations, is expected to provide sufficient liquidity to support the Company through the Chapter 11 process." ([SEC EX-99.1 2026-12-10](https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/lvwrexhibit99112-09x2026.htm))
+- "LiveWire Secures Up to $9 Million in DIP Financing From Harley-Davidson" ([TradingView 2026-12-16](https://news.google.com/rss/articles/CBMizAFBVV95cUxQMlFEZXNTb1A3OGtJMUFYc2lFUjFoRDU3cUowTjlHNHBpMHNZQ0xEMzlrLVFYQ3R0QW9WV2t6dElLMjFfUG9yUm5sY0NSV2xLc09TZ3lvUUFyTGFwMEEwVjFyVjJuZjZZdFlzMkFtWTduTE56YkhveWE4bEVlcUFRdHFrSDR1M0sycFZndDF4d2lnNUZoM2V4cUVha0IxckdyMC13ak5KZnJnSEE5eDJvenE3b0haa2RZcGRGaUZSdzBQcUE3Z0NHWjJpbko?oc=5))
 - "LiveWire files for bankruptcy; NYSE to delist its stock on Jan. 4" ([MLQ.ai 2026-12-23](https://news.google.com/rss/articles/CBMimwFBVV95cUxQMmJNZmgwV1hiWThFdS1TdlhmOTNjVTRIbVV3Z0lRY05iaWZIRENBenQ1dktRRkVtNjEtOUdNdnJzdzc0bDVySGtQZW5TaVNRZnpGSHRudlhOMW1FSzhOcHhFMFhLdmNGNjhpZFVsblVoc2VuU3RoV0t0Tzg2LWw3Q0JWVTE0QkhOaTZUZVZ5SzdmYVN0NlE0RW9hMA?oc=5))
 - "Case Summary: LiveWire Chapter 11" ([Bondoro 2026-12-11](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8tRk5YbXU0YV9fNGVUY0VGRFNkeUtvSXdNd3JFeGdTaE9WTEwxaVJEUHp2V192bkdBLTBJaksxUGVFOWc?oc=5))
 - "LiveWire Group Commences Voluntary Chapter 11 Cases to Conduct Court-Supervised Sale Process" ([Yahoo Finance 2026-12-10](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZjdoVGExVTZ5TWIya2diblJWeVBRWFBlVmZQa19EMUVnMkZkR2FteU5Gem9DNG5EWUsxQmJpSjd2U0pnRjVnMjFCVjdwYXVLbl9lR0YzckpKcDBmbXc0MXpLU3FtQmFtR2JwWUdCeXJDalVoVDV4REZTSXBSQ3VVWW9ibzdLNzhGVng4SGkwWmtMdVlOUUxfa0lxMnZ5MU5UeklvMDFMUHFKLTg?oc=5))
-- "LiveWire files for Chapter 11 as Harley-Davidson steps in as lead bidder" ([THE PACK – Electric motorcycle news 2026-12-10](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcEpMMnhTQ09YVDJyWUpmZGlOSm8zcUlkaGp2UE1CbWNJMzg5T0VHcUZRdUktamNSeHotcUdKajRTbWQzekxrMTVtXzJrNzh6NnllNXZLZWxFQVktdjhMRFhLalNZY3lQWWVaMGphOFdzTU1SZV9zUFFJdlFwUFBXNHlwSVZwS0lkNk9iTFBzQm56QWxCbm1VUHZn?oc=5))
 
 ### Interview questions from this fight
 

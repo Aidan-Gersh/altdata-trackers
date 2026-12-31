@@ -1,4 +1,4 @@
-# Claims trading watch (2026-12-30)
+# Claims trading watch (2026-12-31)
 
 Who is buying bankruptcy claims, read from the free court notices every buyer must file (Bankruptcy Rule 3001(e)). Trade-claim shops buying is routine; distressed funds buying, or one buyer piling into one case, is the signal. Amounts are face value; the prices paid are private.
 
@@ -21,20 +21,20 @@ Who is buying bankruptcy claims, read from the free court notices every buyer mu
 
 | Case | Court | Transfers | $ disclosed | Fund buys | In war room |
 |---|---|---|---|---|---|
-| Ftx Trading | deb | 41 | n/a | 0 | no |
-| Poolin Technology | njb | 14 | n/a | 0 | no |
+| Ftx Trading | deb | 42 | n/a | 0 | no |
+| Terraform Labs | deb | 18 | n/a | 0 | no |
+| Poolin Technology | njb | 17 | n/a | 0 | no |
 | Marelli Automotive | deb | 10 | $56k | 0 | no |
 | Sangamo Therapeutics | deb | 9 | $31 | 0 | no |
 | Inspired Healthcare | txnb | 4 | n/a | 0 | no |
-| Angelia R | ilnb | 3 | n/a | 0 | no |
 | Lion Ribbon | txsb | 3 | $142k | 0 | no |
+| Angelia R | ilnb | 3 | n/a | 0 | no |
 | Omnis Pleasants | deb | 2 | n/a | 0 | no |
-| Yaakov David | nysb | 2 | n/a | 0 | no |
 | Nikola Lead | deb | 2 | n/a | 0 | no |
+| Yaakov David | nysb | 2 | n/a | 0 | no |
 | Donald Kelly | njb | 1 | n/a | 0 | no |
-| Terraform Labs | deb | 1 | n/a | 0 | no |
 
 _A busy case that is not in the war room yet is a candidate: pin it in warroom.yaml._
 
 ---
-_Health: docket-reader notices 6 · court RSS notices 4 · CourtListener sweep 7 · CourtListener per-case 0 · CourtListener calls 11 · CourtListener working · notice PDFs read 0 · new notices 8 · notices kept 92 · buyer named 12/92._
+_Health: docket-reader notices 6 · court RSS notices 19 · CourtListener sweep 3 · CourtListener per-case 0 · CourtListener calls 11 · CourtListener working · notice PDFs read 0 · new notices 21 · notices kept 113 · buyer named 12/113._

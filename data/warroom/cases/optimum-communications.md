@@ -1,4 +1,4 @@
-# Optimum Communications: restructuring case file (2026-12-30)
+# Optimum Communications: restructuring case file (2026-12-31)
 
 **FEATURED** · Stage: **Plan confirmed** · Size: **$31.5bn** · Ticker: **OPTU** · Court: Southern District of Texas · [Case website (free docket + first-day declaration)](https://dm.epiq11.com/CSCHoldings)
 
@@ -82,7 +82,7 @@ _Period ends: income items 2026-09-30, balance sheet 2026-09-30._
 
 ## Stock
 
-Last **$0.38** (2026-12-30), 52-week range $0.38 to $1.94, 1-month change -43%, market cap ~$105m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$0.37** (2026-12-31), 52-week range $0.37 to $1.94, 1-month change -47%, market cap ~$100m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 ## Bonds (FINRA TRACE, latest weekly prices)
 

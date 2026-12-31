@@ -1,4 +1,4 @@
-# Docket reader: who is fighting whom (2026-12-30)
+# Docket reader: who is fighting whom (2026-12-31)
 
 The court fights in each live war room case: objections, creditor groups, DIP terms and plan votes, read from free court records (CourtListener), SEC 8-Ks, your newsletters and headlines. Full detail sits in each case file and in Pitch HQ.
 
@@ -39,20 +39,20 @@ The court fights in each live war room case: objections, creditor groups, DIP te
 - **Pushing back:** no court case yet. Out of court, watch for a creditor cooperation agreement, lenders left out of an exchange (uptier / drop-down) and lawsuits from them.
 - 0 objection(s) / lawsuit(s) on file · [docket brief](crh-public.md) · [case file](../warroom/cases/crh-public.md)
 
+## Caesarstone (In Chapter 11)
+
+- **Company side:** the debtors.
+- **Pushing back:** no formal objections found in the free records yet. In a pre-pack with a big RSA that is normal; the fight, if any, is with the classes left out of the deal.
+- **Money:** $35m DIP.
+- **Docket:** [Caesarstone USA, Inc. (26-11994, deb)](https://www.courtlistener.com/docket/75520514/caesarstone-usa-inc/), free on CourtListener.
+- 0 objection(s) / lawsuit(s) on file · [docket brief](caesarstone.md) · [case file](../warroom/cases/caesarstone.md)
+
 ## Optimum (In Chapter 11)
 
 - **Company side:** the debtors.
 - **Pushing back (from Bloomberg Law News):** "Drahi’s Optimum Files Chapter 11 After Long Creditor Fight (1)"
 - **Docket:** [Optimum Communications, Inc. (26-90927, txsb)](https://www.courtlistener.com/docket/75532457/optimum-communications-inc/), free on CourtListener.
 - 0 objection(s) / lawsuit(s) on file · [docket brief](optimum.md) · [case file](../warroom/cases/optimum.md)
-
-## Getty Images Holdings (In Chapter 11)
-
-- **Company side:** the debtors, backed by Ad Hoc Group, Consenting Creditors.
-- **Pushing back (from Reuters):** "US judge approves Getty Images bankruptcy loan over shareholder objections"
-- **Money:** $143m DIP.
-- **Docket:** [Getty Images, Inc. (26-11646, deb)](https://www.courtlistener.com/docket/74995165/getty-images-inc/), free on CourtListener.
-- 0 objection(s) / lawsuit(s) on file · [docket brief](getty-images.md) · [case file](../warroom/cases/getty-images.md)
 
 ## LiveWire Group (In Chapter 11)
 

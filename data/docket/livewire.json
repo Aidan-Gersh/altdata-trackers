@@ -1,7 +1,7 @@
 {
  "slug": "livewire",
  "name": "LiveWire Group",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "docket": {
   "id": 75489293,
   "name": "LiveWire EV, LLC",
@@ -25,7 +25,7 @@
   "rss": 1,
   "sec": 10,
   "letters": 0,
-  "news": 7
+  "news": 6
  },
  "why": {},
  "parties": [],
@@ -85,6 +85,15 @@
    ]
   },
   {
+   "quote": "LiveWire Secures Up to $9 Million in DIP Financing From Harley-Davidson",
+   "date": "2026-12-16",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMlFEZXNTb1A3OGtJMUFYc2lFUjFoRDU3cUowTjlHNHBpMHNZQ0xEMzlrLVFYQ3R0QW9WV2t6dElLMjFfUG9yUm5sY0NSV2xLc09TZ3lvUUFyTGFwMEEwVjFyVjJuZjZZdFlzMkFtWTduTE56YkhveWE4bEVlcUFRdHFrSDR1M0sycFZndDF4d2lnNUZoM2V4cUVha0IxckdyMC13ak5KZnJnSEE5eDJvenE3b0haa2RZcGRGaUZSdzBQcUE3Z0NHWjJpbko?oc=5",
+   "tags": [
+    "dip"
+   ]
+  },
+  {
    "quote": "LiveWire files for bankruptcy; NYSE to delist its stock on Jan. 4",
    "date": "2026-12-23",
    "source": "MLQ.ai",
@@ -117,25 +126,6 @@
    "source": "THE PACK \u2013 Electric motorcycle news",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcEpMMnhTQ09YVDJyWUpmZGlOSm8zcUlkaGp2UE1CbWNJMzg5T0VHcUZRdUktamNSeHotcUdKajRTbWQzekxrMTVtXzJrNzh6NnllNXZLZWxFQVktdjhMRFhLalNZY3lQWWVaMGphOFdzTU1SZV9zUFFJdlFwUFBXNHlwSVZwS0lkNk9iTFBzQm56QWxCbm1VUHZn?oc=5",
    "tags": [
-    "distress"
-   ]
-  },
-  {
-   "quote": "LiveWire Group files for Chapter 11, plans court-supervised sale with Harley-Davidson support",
-   "date": "2026-12-10",
-   "source": "Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRUNfVjQxeFV0VDFYaTNtLWVTTFN6eV9hTnlfNWxmNkUtSHA4TEFjczJUbkl1NTBnSENQNDBmWUtKOXd6ZHd0ckN4Y3Y3NEhDTGI1WTNHSXlKUFFzVUtXTXc1UVVfSFBaeTFQdGl5R0dvNWhIOWtwSVBTUG4zNkpsWW9zOTBNQzN3ZTlQN2lRSTV5bXhFbDdHQkRUOEtuWVJBZVRQYmVWMjRoRUVvc0ZxUW5PdlN6b2p0eDd4Y2VTcHRfVXZMY2UxYVRn?oc=5",
-   "tags": [
-    "distress"
-   ]
-  },
-  {
-   "quote": "LiveWire Files Chapter 11; Harley-Davidson Is Stalking Horse Bidder",
-   "date": "2026-12-09",
-   "source": "The EV Report",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BUUtQSzlCRVc1aG1teVplVXRCN2I1Wm9qREN4LWtwZU5tbjVRb3kxck1BdFlhVllXeWgyazFRMFotd3Jzc2lHSy1wVmRNN21GN1B1Q2RfVkktWWc3eEpxblZTWDFsNDNfSGxETERZUWp1VzJnRzJMbXREQS14X0U?oc=5",
-   "tags": [
-    "sale",
     "distress"
    ]
   }
