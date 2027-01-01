@@ -1,4 +1,4 @@
-# Corporate jet tracker: 2026-12-31
+# Corporate jet tracker: 2027-01-01
 
 Where company-owned jets flew, from free open flight data (adsb.lol). A company jet landing again and again near ANOTHER company's headquarters is a classic early sign of deal talks (M&A, partnerships, activist or financing meetings). Only company-registered planes; planes on the FAA privacy lists are skipped.
 
@@ -84,6 +84,6 @@ Full flight log: `data/jets/flights/`. Owner names matched to each ticker: `data
 
 2 steps worked, 0 failed.
 - companies: 506 companies; HQ found for 481 (no US map spot, mostly based abroad: ACN, ALLE, AMCR, AON, APTV, ACGL, XYZ, CB, CRH, ETN, EG, GRMN)
-- archive 2026-12-30: 56,734 planes read (3.5 GB), 30,060 with an owner name, 24 company planes kept, 16 skipped for FAA privacy (LADD/PIA)
+- archive 2026-12-31: not published yet; will try next run
 
 Sources: adsb.lol open flight archive (github.com/adsblol, ODbL 1.0); owner names from the FAA registry as carried in that archive; S&P 500 list + HQ cities (github.com/datasets); airports (OurAirports); SEC company names. Caveats: executives also fly charter and fractional jets (invisible here), many companies own jets through trusts, and a trip can be a customer, a board seat, a banker, or a vacation.
