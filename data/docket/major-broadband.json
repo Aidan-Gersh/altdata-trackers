@@ -1,7 +1,7 @@
 {
  "slug": "major-broadband",
  "name": "Major Broadband Provider",
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "docket": null,
  "one_look": [
   "**Company side:** the debtors.",
@@ -15,7 +15,7 @@
   "rss": 0,
   "sec": 0,
   "letters": 0,
-  "news": 1
+  "news": 0
  },
  "why": {},
  "parties": [],
@@ -25,17 +25,7 @@
  "support": [],
  "votes": [],
  "vote_lines": [],
- "quotes": [
-  {
-   "quote": "Major Broadband Provider Files for Chapter 11 With Up to $50 Billion in Estimated Liabilities",
-   "date": "2026-12-15",
-   "source": "Whatnow",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNTZjb1otQkpMRlVVWUY4dEJUYy1nOWFQSVpjcGExRHhLWmhrZ3ZpemI2OUQyQjBFTUZPRmxZazhUclZIYncxOXFaMTNyZFFpY0t0OWU5MklZM0hJWFhOTmZqRm9yRkVNQWl4WkpkdTVQcDJMMmZhMjN3dnFlUkVmc1FKMFRiQ00?oc=5",
-   "tags": [
-    "distress"
-   ]
-  }
- ],
+ "quotes": [],
  "cause": [],
  "fight_lines": [],
  "cleansing": []

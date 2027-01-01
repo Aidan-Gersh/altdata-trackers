@@ -1,25 +1,23 @@
 {
  "slug": "cornerstone-building",
  "name": "Cornerstone Building Brands",
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "docket": null,
  "one_look": [
   "**Company side:** the debtors, backed by Ad Hoc Group, Sponsor / owners.",
-  "**Pushing back (from 9fin):** \"Cornerstone Building Brands nears $500m of drop down financing\""
+  "**Pushing back:** no formal objections found in the free records yet. In a pre-pack with a big RSA that is normal; the fight, if any, is with the classes left out of the deal."
  ],
  "questions": [
-  "The press says: \"Cornerstone Building Brands nears $500m of drop down financing\" Who wins that fight, and why? (Hint: it is a DIP financing fight.)"
+  "Read the first-day declaration for Cornerstone Building Brands: what went wrong, and who is lending the DIP?"
  ],
  "health": {
   "court": 0,
   "rss": 0,
   "sec": 9,
   "letters": 0,
-  "news": 4
+  "news": 0
  },
- "why": {
-  "dip": "DIP fights are about control: roll-ups lift old debt to the top of the line, liens on unencumbered assets squeeze unsecureds, and tight milestones force a quick sale or plan on the lenders' terms."
- },
+ "why": {},
  "parties": [
   {
    "name": "Ad Hoc Group",
@@ -70,15 +68,6 @@
    ]
   },
   {
-   "quote": "Cornerstone Building Brands nears $500m of drop down financing",
-   "date": "2026-10-13",
-   "source": "9fin",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYXZtTllsWjJTZGdrT0w1UExRT1RMdUJnQ192c2tHQ3FpUkVYREhwdEEyRFc2OFhNNlNwbzF6MHdDSWFjVFNDbnFoRElyczdOSWZjY0N2dVpYMHJwS0ozLXgxTGdoZ2EzUGtkQk1RNjQ4TlA4Vm5ETlQ5c0lNOGc1akxXYw?oc=5",
-   "tags": [
-    "fight"
-   ]
-  },
-  {
    "quote": "Paul, Weiss, Rifkind, Wharton & Garrison LLP is serving as legal counsel and Moelis & Company LLC is serving as investment banker to the Ad Hoc Group.",
    "date": "2026-12-21",
    "source": "SEC EX-99.1",
@@ -125,15 +114,6 @@
    ]
   },
   {
-   "quote": "Cornerstone Building Brands Eyes Chapter 11 to Cut $4.5 Billion in Debt",
-   "date": "2026-12-28",
-   "source": "USGlass Magazine",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPODR2THpJUUFzckZGVjBlY2pDMmd2SkszYU85TXlhbEd6VmwyNE4xMGVsMnRkaGNPZ1JBWXNaa1dKZ3FaYmFnZk1zbzNGWXV3RDE5OGxVT1FyeXdSUFplQTNzVE43SFVrSV9MZjJreGN5Z3lIUHZMUjlzSXBfQkpNZHliWlRtSTJfUmduMndGMC1ZV0pGWWhCWHkyaXVIWlU?oc=5",
-   "tags": [
-    "distress"
-   ]
-  },
-  {
    "quote": "Separately, the Company has also secured a new $500 million term loan financing led by global investment firm Monarch Alternative Capital LP that will strengthen the Company's near-term liquidity and financial flexibility.",
    "date": "2026-11-12",
    "source": "SEC EX-99.1",
@@ -144,15 +124,7 @@
   }
  ],
  "cause": [],
- "fight_lines": [
-  {
-   "quote": "Cornerstone Building Brands nears $500m of drop down financing",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYXZtTllsWjJTZGdrT0w1UExRT1RMdUJnQ192c2tHQ3FpUkVYREhwdEEyRFc2OFhNNlNwbzF6MHdDSWFjVFNDbnFoRElyczdOSWZjY0N2dVpYMHJwS0ozLXgxTGdoZ2EzUGtkQk1RNjQ4TlA4Vm5ETlQ5c0lNOGc1akxXYw?oc=5",
-   "source": "9fin",
-   "date": "2026-10-13",
-   "about": "dip"
-  }
- ],
+ "fight_lines": [],
  "cleansing": [
   {
    "date": "2026-12-21",

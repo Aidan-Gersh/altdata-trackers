@@ -1,7 +1,7 @@
 {
  "slug": "san-francisco",
  "name": "San Francisco-Based Fertility Finance Firm",
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "docket": {
   "id": 69696681,
   "name": "Azzur San Francisco LLC",
@@ -24,7 +24,7 @@
   "rss": 0,
   "sec": 0,
   "letters": 0,
-  "news": 1
+  "news": 0
  },
  "why": {},
  "parties": [],
@@ -34,17 +34,7 @@
  "support": [],
  "votes": [],
  "vote_lines": [],
- "quotes": [
-  {
-   "quote": "San Francisco-Based Fertility Finance Firm Files for Chapter 11 Bankruptcy After Announcing $400 Million Financing Program",
-   "date": "2026-12-29",
-   "source": "Whatnow",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSVZ4MHN4VVRpdXl6NFBoVGxXSkM3SGluNUJiV2xmYXQ3STlZZEJvSkJQY0hRR3BRV0JOaGVCakNWak1VNGJHTzVnVG1yQThESk4tbkVBNC1Mem02X2s0ajV6NG9nMnJ5cEQ2cW9WOHFJV2xma2FmLUZTWm5tYzJSTmFSR05lNXowaThraUVoaTgxYi1iV2dxb2paREZtV21wbHRTMlBzUmtheEktU1k4ZXQya0gyTDhwUWZKdm0xV1NUaVFWRFJ1WG9zdjlMcldBaFB2dDFpRXhVSTdsdnNQXzBuVk9ZdDJlR0dXZUVaVQ?oc=5",
-   "tags": [
-    "distress"
-   ]
-  }
- ],
+ "quotes": [],
  "cause": [],
  "fight_lines": [],
  "cleansing": []

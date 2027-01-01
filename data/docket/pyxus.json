@@ -1,7 +1,7 @@
 {
  "slug": "pyxus",
  "name": "Pyxus International",
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "docket": null,
  "one_look": [
   "**Company side:** the company.",
@@ -15,7 +15,7 @@
   "rss": 0,
   "sec": 13,
   "letters": 0,
-  "news": 4
+  "news": 0
  },
  "why": {},
  "parties": [],
@@ -37,28 +37,10 @@
    ]
   },
   {
-   "quote": "Pyxus International, Inc. Enters Transaction Support Agreement for Debt Exchanges and $85,000,000 Equity Offering",
-   "date": "2026-11-06",
-   "source": "Nasdaq",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYlFRMGR5SFg4UmZyc0dFTWVtS2dkUktDVnpmdE0xMGt4TmNiWjFwUnBYM3dpeDRmU0lfaUthSmNPa0pVVHo3NGM0aTlEempOZ01PNThIQzM2bjJlY0ptcFZHQUhQY3NnM2RPZmExOWxrWkJILXlQQURfTndJa2VLLS02akVMLXc3MDJBU2EyVm5LRnZyYmpqQTJfS0hFREpvUkU1b1hyQWV4TmttZVZkNmtyQkgyQnlfUWlzOQ?oc=5",
-   "tags": [
-    "support"
-   ]
-  },
-  {
    "quote": "The remaining $42,500,000 will be allocated pro rata among all Eligible Holder participants, and of which $37,500,000 will be backstopped by the Backstop Parties (as defined below).",
    "date": "2026-11-05",
    "source": "SEC EX-99.2",
    "url": "https://www.sec.gov/Archives/edgar/data/939930/000093993026000047/tsapressreleaseexhibit992.htm",
-   "tags": [
-    "support"
-   ]
-  },
-  {
-   "quote": "Pyxus Announces Transaction Support Agreement",
-   "date": "2026-11-06",
-   "source": "Tobacco Reporter",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd3pnaE9Ud2I2M0xGRUp6eV9PeWZXUVhSZnctUWQzYlBaT0JUc0Qxa3ZHYWR6ZEUtQmZ5YUVkZi01OGYzSlQzY25teVNHQUFsZnR4VjdtNmdSWFhDVlRRbzJ3RUhZVFRNc3NqYkRxQ0J6bTdWdGFxa21WSTFCSmlwbzI3aWhWM3ZkbHdKMVhB?oc=5",
    "tags": [
     "support"
    ]
@@ -100,19 +82,28 @@
    ]
   },
   {
-   "quote": "Pyxus Announces Expiration and Final Results of its Previously Announced Exchange Offer and Consent Solicitation",
-   "date": "2026-12-11",
-   "source": "PR Newswire",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZWl2WVp4MkQzdVZPaFFKa0I4Yllzb3BoQ19TTFh0LVRNdTBiZzVhX281SE13aWJ4M0xTOUpXcFc3bjlRWnFvSjY5aHlPaEJOLW9DZWpsZ1I3Y3huenhJWHU5RTlDUEotSHRrb1NLTWFRTTV4SzNJNWx4aFdKTEV1YkdPcXNFd1V1OXUwS3NQSXlXSWNKVWtZOTB6OWJjeExvNVRtRmV0TmRFMzVOd3EzMFhndUpsaEtONjMtbjB6aUVXb1pIZy1NSTFvZi1TSTlrd2hqSkJiNDdvTzExMkd4QWRXWUV5UkQxbnE5TmJRQzNTRXROSVU2OEZ6QXc?oc=5",
+   "quote": "Additionally, in order to participate in the Exchange Offer and the Consent Solicitation, Eligible Holders that are resident in Canada are required to be \"accredited investors\" and \"permitted clients\" (each as defined under applicable Canadian securities laws) and to complete, sign and submit to the Information Agent a Canadian Eligibility Form, which is attached to the Eligibility Letter available from the Information Agent.",
+   "date": "2026-12-03",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/939930/000093993026000058/exhibit991pressreleaseford.htm",
    "tags": [
     "vote"
    ]
   },
   {
-   "quote": "Pyxus International, Inc. Announces Expiration and Final Results of its Previously Announced Exchange Offer and Consent Solicitation",
-   "date": "2026-12-11",
-   "source": "Nasdaq",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbFFtOEw1akpfR1pINFdYUGRmSjNjeHNCTDdOT1dkQ3dIRVkzV3ROZnZFaGsyaHlkUXdlQmFSZlhFd29HR2NNSThTMVVaemdwT1hiU3Y0cDRqbGxUZmZUNno3STJkRnpHM01MUDdCYXcycnFxYU5kbFJyY0pYVFVDdzFrWE84VTVERDBqbnJ4dGpUWlVOU3R1X3FoNWVTM0JTeFdUYnR0WkR2M2VSVnA2WEtuWW16NWU1akln?oc=5",
+   "quote": "In addition, holders of Existing Notes participating in the Exchange Offer and Consent Solicitation must agree to participate fully with respect to all of their holdings of Existing Notes, Intabex Term Loans and Pyxus Term Loans in the Exchange Transactions (each as defined below), as applicable.",
+   "date": "2026-11-10",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/939930/000093993026000054/exhibit991pressreleasefort.htm",
+   "tags": [
+    "vote"
+   ]
+  },
+  {
+   "quote": "You must make your own decision whether to tender your Existing Notes in the Exchange Offer and provide Consents in the Consent Solicitation.",
+   "date": "2026-11-10",
+   "source": "SEC EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/939930/000093993026000054/exhibit991pressreleasefort.htm",
    "tags": [
     "vote"
    ]

@@ -1,4 +1,4 @@
-# Sangamo Therapeutics: restructuring case file (2026-12-31)
+# Sangamo Therapeutics: restructuring case file (2027-01-01)
 
 Stage: **In Chapter 11** · Size: **$79m** · Ticker: **SGMOQ** · Court: District of Delaware
 
@@ -68,12 +68,12 @@ _Period ends: income items 2018-03-31, balance sheet 2026-03-31._
 
 ## Stock
 
-Last **$0.12** (2026-12-30), 52-week range $0.04 to $0.57, 1-month change +20%, market cap ~$50m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$0.11** (2026-12-31), 52-week range $0.04 to $0.57, 1-month change +10%, market cap ~$46m. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from CourtListener (free PACER archive), SEC 8-Ks, headlines on 2026-12-31. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from CourtListener (free PACER archive), SEC 8-Ks on 2027-01-01. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
@@ -92,7 +92,6 @@ _Read automatically from CourtListener (free PACER archive), SEC 8-Ks, headlines
 | Equity committee | watching | docket |
 | Unsecured creditors' committee (UCC) | watching | docket |
 | SEC | watching | sec |
-| Sponsor / owners | watching | news |
 
 ### Objections and lawsuits (newest first)
 
@@ -118,19 +117,18 @@ _Read automatically from CourtListener (free PACER archive), SEC 8-Ks, headlines
 
 - "This information may be disclosed to a bankruptcy trustee or examiner when the information is needed to perform the trustee’s or examiner’s duties or to the appropriate federal, state, local, regulatory, tribal, or foreign law enforcement agency when the information indicates a violation or potenti…" ([SEC EX-99.1 2026-11-30](https://www.sec.gov/Archives/edgar/data/1001233/000119312526482010/d63887dex991.htm))
 - "Accordingly, the Debtor hereby reserves all rights to dispute the nature, validity, status, enforceability, or executory nature of any claim amount, agreement, representation, or other statement set forth in the MOR." ([SEC EX-99.1 2026-11-30](https://www.sec.gov/Archives/edgar/data/1001233/000119312526482010/d63887dex991.htm))
-- "Sangamo Therapeutics sets January 6 deadline for final bids to sponsor its chapter 11 plan" ([ElevenFlo 2026-12-30](https://news.google.com/rss/articles/CBMidkFVX3lxTE1IMm9KbzVSLS1hcEg4bnFCU0toQnc1bk84YUx2ZzRzMmkxYWhzRkxqWmhmVkhUb2c3YS1oSE5RLUEzMlNEQTNVa2owMTdyTjB2SUZIMEo2eUMzNVgtUWRVWkJuTUhWYk10ZnFQYVhWNmcxMFdGQ3c?oc=5))
 - "The United States Trustee will also use this information to evaluate a chapter 11 debtor’s progress through the bankruptcy system, including the likelihood of a plan of reorganization being confirmed and whether the case is being prosecuted in good faith." ([SEC EX-99.1 2026-11-30](https://www.sec.gov/Archives/edgar/data/1001233/000119312526482010/d63887dex991.htm))
 - "During the Reporting Period, the Debtor repaid approximate $7.2 million of DIP Obligations /s/ Nikunj Jain October 23, 2026 Signature of Authorized Individual Date Nikunj Jain Interim Chief Financial Officer Printed Name of Authorized Individual Title of Authorized Individual UNITED STATES BANKRUPT…" ([SEC EX-99.3 2026-10-27](https://www.sec.gov/Archives/edgar/data/1001233/000119312526434171/d179328dex993.htm))
 - "Each signatory to the MOR has necessarily relied upon the efforts, statements, advice, and representations of personnel of the Debtor and the Debtor’s advisors and professionals." ([SEC EX-99.1 2026-10-27](https://www.sec.gov/Archives/edgar/data/1001233/000119312526434171/d179328dex991.htm))
 - "Each signatory has not (and could not have) personally verified the accuracy of each such statement, representation, and answer contained in the MOR." ([SEC EX-99.1 2026-10-27](https://www.sec.gov/Archives/edgar/data/1001233/000119312526434171/d179328dex991.htm))
 - "Approved Current Month Approved Cumulative Paid Current Month Paid Cumulative Debtor’s professional fees & expenses (bankruptcy) Aggregate Total Itemized Breakdown by Firm Firm Name Role i ii iii iv v vi vii viii ix x xi xii xiii xiv xv xvi xvii xviii xix xx xxi xxii xxiii xxiv xxv xxvi xxvii xxvii…" ([SEC EX-99.1 2026-10-27](https://www.sec.gov/Archives/edgar/data/1001233/000119312526434171/d179328dex991.htm))
+- "For a discussion of the types of routine disclosures that may be made, you may consult the Executive Office for United States Trustee’s systems of records notice, UST-001, “Bankruptcy Case Files and Associated Records.” See 71 Fed." ([SEC EX-99.2 2026-10-27](https://www.sec.gov/Archives/edgar/data/1001233/000119312526434171/d179328dex992.htm))
 
 ### Docket milestones
 
 | Date | What | Filing |
 |---|---|---|
 | 2026-12-18 | Committee formed | [Supplemental Declaration of Robert Winning in Support of the Application of the Official Committee of Unsecured Creditors of Sangamo Therapeutics, Inc. for Ent…](https://www.courtlistener.com/docket/73517510/687/sangamo-therapeutics-inc/) |
-| 2026-12-17 | Committee formed | [Supplemental Declaration of Darren Azman in Support of the Application of the Official Committee of Unsecured Creditors of Sangamo Therapeutics, Inc., to Retai…](https://www.courtlistener.com/docket/73517510/679/sangamo-therapeutics-inc/) |
 | 2026-06-25 | DIP financing | [Notice of Hearing // Notice of (A) Entry of Interim Order (A) Authorizing the Debtor to Obtain Postpetition Financing, (B) Granting Liens and Providing Claims…](https://www.courtlistener.com/docket/73517510/66/sangamo-therapeutics-inc/) |
 | 2026-06-23 | First-day declaration | [Affidavit/Declaration in Support of First Day Motion // Declaration of Scott B. Willoughby in Support of the Chapter 11 Petition and First Day Motions Filed By…](https://www.courtlistener.com/docket/73517510/2/sangamo-therapeutics-inc/) |
 

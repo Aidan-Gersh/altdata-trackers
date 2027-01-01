@@ -1,143 +1,32 @@
 {
  "slug": "brightspeed",
  "name": "Brightspeed",
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "docket": null,
  "one_look": [
   "**Company side:** the debtors.",
-  "**Pushing back (from 9fin):** \"Brightspeed lenders face structural priming as ABS looms\"",
-  "**Money:** $2.5bn DIP."
+  "**Pushing back:** no formal objections found in the free records yet. In a pre-pack with a big RSA that is normal; the fight, if any, is with the classes left out of the deal."
  ],
  "questions": [
-  "The press says: \"Brightspeed lenders face structural priming as ABS looms\" Who wins that fight, and why? (Hint: it is a RSA / backstop fight.)"
+  "Read the first-day declaration for Brightspeed: what went wrong, and who is lending the DIP?"
  ],
  "health": {
   "court": 0,
   "rss": 0,
   "sec": 0,
   "letters": 0,
-  "news": 24
+  "news": 0
  },
- "why": {
-  "rsa": "RSA fights are about who was left out: groups that did not sign often get worse terms and object to fees, backstop premiums or special treatment for the signers."
- },
+ "why": {},
  "parties": [],
  "fights": [],
  "milestones": [],
- "dip": {
-  "Size": {
-   "value": "$2.5bn",
-   "quote": "Brightspeed files for Chapter 11 with $2.5B DIP financing",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVVVad0kzT3o4dDF1SzIwLTNLTTVnWXZ4UWhxNUdLR05QbUtaWEdZWGF2b2Y0dmxCQnlBbDJtU1BOZDRCSWVqR3JOcTBXYVlxbC0yOTRCeVE1TThtNVA2cXdpZFRCZkcwYldoa21fTGlwTXBqQUdVekNOdmc5MW9NOXBUZXowY2lKMGo1NnloejlaYTVzWmtTcko2SnlPTzNxalVoOHZmQ3B2R2NHT0dzcDFHTGhmNjhE?oc=5",
-   "source": "Investing.com"
-  }
- },
+ "dip": {},
  "support": [],
  "votes": [],
  "vote_lines": [],
- "quotes": [
-  {
-   "quote": "Brightspeed lenders face structural priming as ABS looms",
-   "date": "2026-09-09",
-   "source": "9fin",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3LTc0aUlBT2hYeTdKY0xSMlBJU3hveXdMNXVha2toeFpmMUU1WWxBV2VueFhKS3NfTmNvSzFncW42LWpIRFNEb1dmdTRIVGtEbkVYOGtCaXlfenp4aGNJSUIzZVAzdmkzNFpOTTdKakc1YmZ1VGZYcV9xMzc?oc=5",
-   "tags": [
-    "fight"
-   ]
-  },
-  {
-   "quote": "Brightspeed files for Chapter 11 with $2.5B DIP financing",
-   "date": "2026-12-15",
-   "source": "Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVVVad0kzT3o4dDF1SzIwLTNLTTVnWXZ4UWhxNUdLR05QbUtaWEdZWGF2b2Y0dmxCQnlBbDJtU1BOZDRCSWVqR3JOcTBXYVlxbC0yOTRCeVE1TThtNVA2cXdpZFRCZkcwYldoa21fTGlwTXBqQUdVekNOdmc5MW9NOXBUZXowY2lKMGo1NnloejlaYTVzWmtTcko2SnlPTzNxalVoOHZmQ3B2R2NHT0dzcDFHTGhmNjhE?oc=5",
-   "tags": [
-    "dip",
-    "distress"
-   ]
-  },
-  {
-   "quote": "Brightspeed files for Chapter 11 with $2.5B DIP financing By Investing.com",
-   "date": "2026-12-15",
-   "source": "Investing.com UK",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSWdRT09vb2JjOFZQU1JsN2o5ZE5tZFowMWQtdUhIVWNGSnhBUUQ5UHdyb2J2NUlGa091ZFZuNnRPT0R1VWlOODhJZHlmNlNydG51UE92bEZqdmFaTXhkaEhFdDBxekNEWGIwdG9NNTdiWnMyRDQ3OXh2ZzBDN3lIVXZGNTB0QW56alJDTGVaUXJRdVY0T0tSV1J3NlFXWGF4QkZma3hsOU5VcjBFME4wOE03TVlTeHc?oc=5",
-   "tags": [
-    "dip",
-    "distress"
-   ]
-  },
-  {
-   "quote": "Brightspeed files for bankruptcy with $2.5 billion in lender financing",
-   "date": "2026-12-16",
-   "source": "Quartz",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWkNrV05oelVQZC1vaXoxMjBYM24yQWVEREozR3VHRXUyQXplT0hYTWdmZ1FvZU1nS3NBaFRKd0dvZVhOSzZsSEhDTjR1dHlXaWwybEJIQlVNMXIxaUUzYk9Cd19nWDM0c3NVSzdMaGZKYW1BTnYweDhJMzQyYS0tell3NWU?oc=5",
-   "tags": [
-    "distress"
-   ]
-  },
-  {
-   "quote": "Telecom company Brightspeed approved to draw $600 million in initial bankruptcy funding",
-   "date": "2026-12-15",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdzVEbTJPMjZacjQ3UGY5Z1RrRDI3bV9hNFhmTElnVVNVSW1sYUNuMlg1QkRTc2FrVnRVMzdKSGREVy1XdEl5WGo3Y2JBNVRybU1yLTM5WGZLQWJMbk5MTnR0cXE1MC1Xb0JuZExTMlRPMmgxWG9DOUpGaEhzM2pnU0ZST19IclBOdEVKeGNnaDRVekhQakdLcWtuSGtBM0tUOVRqS1JGZDlRcnZuYUJEVjE1UVBDdHFYMGxYNk90c2FoR190cGhRdWVnSXNNZw?oc=5",
-   "tags": [
-    "distress"
-   ]
-  },
-  {
-   "quote": "Brightspeed files Chapter 11 with $2.5B lifeline",
-   "date": "2026-12-15",
-   "source": "Light Reading",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd0tqLUJ0cGRCQk02UkFwa1JIN2Vtdlpvay1GU042UEpuY3FId0JpMVZtYmNSODdDcHVPbDFEMG4ydzBBVkRuTE95OHhrOFpzQk9ZMTdBMmxfOFdocG81WUs5dFd5OF9ldkV6QmY0bUVoQUY4UEdGRTg4U0JYR19YODRqdFhVT1dvSThPRTZoZw?oc=5",
-   "tags": [
-    "distress"
-   ]
-  },
-  {
-   "quote": "Brightspeed Files for Chapter 11, Secures $2.5 Billion in Financing Commitments",
-   "date": "2026-12-15",
-   "source": "citybiz",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU0hBdjFNWThfSE1uZm1RM3VOeW9zU0V0ZXVMdDFYQ1lSYXFqTWMxOENXRDhlNG5NOHRxUDNBUVI1OFRFdzdkc0Vra3F6dFlXMHQxSFhSNlJ4NWZWN3BzNnZ2dXcxTFVkX0NoOWt5WXZObnF3ME9sdGp6dE9wd1NWNzYxWHdaSVpiTGRnZXNPRGV5dXJfWEYyakppa2hZSi1BdGxiZ2VvdjI1dlpLN0FYZGpqRjFTTzA?oc=5",
-   "tags": [
-    "distress"
-   ]
-  },
-  {
-   "quote": "Daily Briefing: Brightspeed Nears $2.5 Billion Loan Ahead of Chapter 11",
-   "date": "2026-12-11",
-   "source": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVDJZdUloY2ZZQUNPelNZR0daODlaVWNqdlhxbnZkOGRpbW1qZ0NPVlkzLV9fTDFUOWJoYTZaOVZNeVVYLTZUNENObUw5RWdrbzZSUE9mSnZFZG1td2ktR3UtS1lXVW9VSUQybXpHUEc4bnlSOXYxTXRkT0pYaHluTUVzUmhQNHE3RHlhRE1SazJtVUhHY3ZKMk9ZMDg5Z1I1MnBwZ0xPXzJoZUF3Vzh3YUZENA?oc=5",
-   "tags": [
-    "distress"
-   ]
-  },
-  {
-   "quote": "Exclusive | Brightspeed Nears $2.5 Billion Loan to Fund Imminent Chapter 11",
-   "date": "2026-12-10",
-   "source": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZGc2ekFhXzRMdlB0T0Q0VnhnamJZempCNXZwR0Q3cDVXU29GaHRZQjRhdW1IeU5EbHlNUnUzWFNwOE5zT3VWWkNvWTBzSXJYeGQ3V2Jlcm9IT3dNemNNd1FMRy1kdjBtX1hQOEd6QTRZQU1oZ2Z0RnMtMThabFQxc3NQNVloWDVLZHdjYjBFRGVwRkRYX2U3Yk9hMzBwWnRuRlFMN3NOZkdSUQ?oc=5",
-   "tags": [
-    "distress"
-   ]
-  },
-  {
-   "quote": "Apollo\u2019s Brightspeed in Creditor Talks for Billions in New Money",
-   "date": "2026-11-06",
-   "source": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdFROTUdjdFJkSVRNaUhKNXNGYWxZbUhocWZVRTluTFh0blNjQmotejBSMm1SU0JwN0hWXzNIWWI0NVRSTFdMbGl0aFo4U3p0Y1V4aDRPZl9WY21pemNlb3dwUW5Bb2N3Z2dUbzFnS1BEVTU4bUFqUlBxa2pwdHpXRFhUOEE5dFQ3RVpHSDZmT05PaW5aWmtXOHZZNWFxUUV5MGM2THRTSmpmNFUzY3REMXZhN0JEUQ?oc=5",
-   "tags": [
-    "dip"
-   ]
-  }
- ],
+ "quotes": [],
  "cause": [],
- "fight_lines": [
-  {
-   "quote": "Brightspeed lenders face structural priming as ABS looms",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3LTc0aUlBT2hYeTdKY0xSMlBJU3hveXdMNXVha2toeFpmMUU1WWxBV2VueFhKS3NfTmNvSzFncW42LWpIRFNEb1dmdTRIVGtEbkVYOGtCaXlfenp4aGNJSUIzZVAzdmkzNFpOTTdKakc1YmZ1VGZYcV9xMzc?oc=5",
-   "source": "9fin",
-   "date": "2026-09-09",
-   "about": "rsa"
-  }
- ],
+ "fight_lines": [],
  "cleansing": []
 }

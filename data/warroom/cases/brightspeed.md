@@ -1,4 +1,4 @@
-# Brightspeed: restructuring case file (2026-12-31)
+# Brightspeed: restructuring case file (2027-01-01)
 
 **FEATURED** · Stage: **In Chapter 11** · Size: **$12.0bn**
 
@@ -47,34 +47,16 @@ Every debt line the company tagged in SEC filings ([document]()). Seniority is r
 <!-- docket:start -->
 ## Court docket: who is fighting whom
 
-_Read automatically from headlines on 2026-12-31. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
+_Read automatically from no free source yet on 2027-01-01. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
 
 ### The fight in one look
 
 - **Company side:** the debtors.
-- **Pushing back (from 9fin):** "Brightspeed lenders face structural priming as ABS looms"
-- **Money:** $2.5bn DIP.
-
-### DIP terms (from the filings)
-
-| Term | Value | What the filing says |
-|---|---|---|
-| Size | $2.5bn | [Brightspeed files for Chapter 11 with $2.5B DIP financing](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVVVad0kzT3o4dDF1SzIwLTNLTTVnWXZ4UWhxNUdLR05QbUtaWEdZWGF2b2Y0dmxCQnlBbDJtU1BOZDRCSWVqR3JOcTBXYVlxbC0yOTRCeVE1TThtNVA2cXdpZFRCZkcwYldoa21fTGlwTXBqQUdVekNOdmc5MW9NOXBUZXowY2lKMGo1NnloejlaYTVzWmtTcko2SnlPTzNxalVoOHZmQ3B2R2NHT0dzcDFHTGhmNjhE?oc=5) |
-
-### In their own words
-
-- "Brightspeed lenders face structural priming as ABS looms" ([9fin 2026-09-09](https://news.google.com/rss/articles/CBMifEFVX3lxTFA3LTc0aUlBT2hYeTdKY0xSMlBJU3hveXdMNXVha2toeFpmMUU1WWxBV2VueFhKS3NfTmNvSzFncW42LWpIRFNEb1dmdTRIVGtEbkVYOGtCaXlfenp4aGNJSUIzZVAzdmkzNFpOTTdKakc1YmZ1VGZYcV9xMzc?oc=5))
-- "Brightspeed files for Chapter 11 with $2.5B DIP financing" ([Investing.com 2026-12-15](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVVVad0kzT3o4dDF1SzIwLTNLTTVnWXZ4UWhxNUdLR05QbUtaWEdZWGF2b2Y0dmxCQnlBbDJtU1BOZDRCSWVqR3JOcTBXYVlxbC0yOTRCeVE1TThtNVA2cXdpZFRCZkcwYldoa21fTGlwTXBqQUdVekNOdmc5MW9NOXBUZXowY2lKMGo1NnloejlaYTVzWmtTcko2SnlPTzNxalVoOHZmQ3B2R2NHT0dzcDFHTGhmNjhE?oc=5))
-- "Brightspeed files for Chapter 11 with $2.5B DIP financing By Investing.com" ([Investing.com UK 2026-12-15](https://news.google.com/rss/articles/CBMitwFBVV95cUxOSWdRT09vb2JjOFZQU1JsN2o5ZE5tZFowMWQtdUhIVWNGSnhBUUQ5UHdyb2J2NUlGa091ZFZuNnRPT0R1VWlOODhJZHlmNlNydG51UE92bEZqdmFaTXhkaEhFdDBxekNEWGIwdG9NNTdiWnMyRDQ3OXh2ZzBDN3lIVXZGNTB0QW56alJDTGVaUXJRdVY0T0tSV1J3NlFXWGF4QkZma3hsOU5VcjBFME4wOE03TVlTeHc?oc=5))
-- "Brightspeed files for bankruptcy with $2.5 billion in lender financing" ([Quartz 2026-12-16](https://news.google.com/rss/articles/CBMihAFBVV95cUxPWkNrV05oelVQZC1vaXoxMjBYM24yQWVEREozR3VHRXUyQXplT0hYTWdmZ1FvZU1nS3NBaFRKd0dvZVhOSzZsSEhDTjR1dHlXaWwybEJIQlVNMXIxaUUzYk9Cd19nWDM0c3NVSzdMaGZKYW1BTnYweDhJMzQyYS0tell3NWU?oc=5))
-- "Telecom company Brightspeed approved to draw $600 million in initial bankruptcy funding" ([Reuters 2026-12-15](https://news.google.com/rss/articles/CBMizgFBVV95cUxOdzVEbTJPMjZacjQ3UGY5Z1RrRDI3bV9hNFhmTElnVVNVSW1sYUNuMlg1QkRTc2FrVnRVMzdKSGREVy1XdEl5WGo3Y2JBNVRybU1yLTM5WGZLQWJMbk5MTnR0cXE1MC1Xb0JuZExTMlRPMmgxWG9DOUpGaEhzM2pnU0ZST19IclBOdEVKeGNnaDRVekhQakdLcWtuSGtBM0tUOVRqS1JGZDlRcnZuYUJEVjE1UVBDdHFYMGxYNk90c2FoR190cGhRdWVnSXNNZw?oc=5))
-- "Brightspeed files Chapter 11 with $2.5B lifeline" ([Light Reading 2026-12-15](https://news.google.com/rss/articles/CBMijwFBVV95cUxOd0tqLUJ0cGRCQk02UkFwa1JIN2Vtdlpvay1GU042UEpuY3FId0JpMVZtYmNSODdDcHVPbDFEMG4ydzBBVkRuTE95OHhrOFpzQk9ZMTdBMmxfOFdocG81WUs5dFd5OF9ldkV6QmY0bUVoQUY4UEdGRTg4U0JYR19YODRqdFhVT1dvSThPRTZoZw?oc=5))
-- "Brightspeed Files for Chapter 11, Secures $2.5 Billion in Financing Commitments" ([citybiz 2026-12-15](https://news.google.com/rss/articles/CBMitwFBVV95cUxQU0hBdjFNWThfSE1uZm1RM3VOeW9zU0V0ZXVMdDFYQ1lSYXFqTWMxOENXRDhlNG5NOHRxUDNBUVI1OFRFdzdkc0Vra3F6dFlXMHQxSFhSNlJ4NWZWN3BzNnZ2dXcxTFVkX0NoOWt5WXZObnF3ME9sdGp6dE9wd1NWNzYxWHdaSVpiTGRnZXNPRGV5dXJfWEYyakppa2hZSi1BdGxiZ2VvdjI1dlpLN0FYZGpqRjFTTzA?oc=5))
-- "Daily Briefing: Brightspeed Nears $2.5 Billion Loan Ahead of Chapter 11" ([WSJ 2026-12-11](https://news.google.com/rss/articles/CBMiswFBVV95cUxQVDJZdUloY2ZZQUNPelNZR0daODlaVWNqdlhxbnZkOGRpbW1qZ0NPVlkzLV9fTDFUOWJoYTZaOVZNeVVYLTZUNENObUw5RWdrbzZSUE9mSnZFZG1td2ktR3UtS1lXVW9VSUQybXpHUEc4bnlSOXYxTXRkT0pYaHluTUVzUmhQNHE3RHlhRE1SazJtVUhHY3ZKMk9ZMDg5Z1I1MnBwZ0xPXzJoZUF3Vzh3YUZENA?oc=5))
+- **Pushing back:** no formal objections found in the free records yet. In a pre-pack with a big RSA that is normal; the fight, if any, is with the classes left out of the deal.
 
 ### Interview questions from this fight
 
-1. The press says: "Brightspeed lenders face structural priming as ABS looms" Who wins that fight, and why? (Hint: it is a RSA / backstop fight.)
+1. Read the first-day declaration for Brightspeed: what went wrong, and who is lending the DIP?
 
 <!-- docket:end -->
 

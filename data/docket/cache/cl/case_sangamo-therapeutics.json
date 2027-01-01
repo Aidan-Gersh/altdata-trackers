@@ -10,6 +10,42 @@
  },
  "entries": [
   {
+   "id": 506977584,
+   "date": "2026-12-31",
+   "entry": 718,
+   "doc": 718,
+   "desc": "Exhibit",
+   "short": "Exhibit",
+   "url": "https://www.courtlistener.com/docket/73517510/718/sangamo-therapeutics-inc/",
+   "pdf": "",
+   "pages": null,
+   "available": false
+  },
+  {
+   "id": 506977541,
+   "date": "2026-12-31",
+   "entry": 719,
+   "doc": 719,
+   "desc": "Withdrawal - Notice",
+   "short": "Withdrawal - Notice",
+   "url": "https://www.courtlistener.com/docket/73517510/719/sangamo-therapeutics-inc/",
+   "pdf": "",
+   "pages": null,
+   "available": false
+  },
+  {
+   "id": 506977503,
+   "date": "2026-12-31",
+   "entry": 720,
+   "doc": 720,
+   "desc": "Exhibit",
+   "short": "Exhibit",
+   "url": "https://www.courtlistener.com/docket/73517510/720/sangamo-therapeutics-inc/",
+   "pdf": "",
+   "pages": null,
+   "available": false
+  },
+  {
    "id": 506804581,
    "date": "2026-12-30",
    "entry": 717,
@@ -454,42 +490,6 @@
    "available": false
   },
   {
-   "id": 505560410,
-   "date": "2026-12-17",
-   "entry": 679,
-   "doc": 679,
-   "desc": "Supplemental Declaration of Darren Azman in Support of the Application of the Official Committee of Unsecured Creditors of Sangamo Therapeutics, Inc., to Retain and Employ McDermott Will & Schulte LLP as Counsel, Effective July 2, 2026 (related document(s)187, 293) Filed by Official Committee of Unsecured Creditors of Sangamo Therapeutics, Inc.. (Hurst, David) (Entered: 12/17/2026)",
-   "short": "Declaration",
-   "url": "https://www.courtlistener.com/docket/73517510/679/sangamo-therapeutics-inc/",
-   "pdf": "",
-   "pages": null,
-   "available": false
-  },
-  {
-   "id": 505458335,
-   "date": "2026-12-16",
-   "entry": 677,
-   "doc": 677,
-   "desc": "Certificate of Service re: 1) Certification of Counsel Regarding Omnibus Order Awarding Interim Allowance of Compensation for Services Rendered and for Reimbursement of Expenses; and 2) Omnibus Order Awarding Interim Allowance of Compensation for Services Rendered and for Reimbursement of Expenses (related document(s)667, 669) Filed by Kurtzman Carson Consultants, LLC dba Verita Global. (Kass, Albert) (Entered: 12/16/2026)",
-   "short": "Certificate of Service",
-   "url": "https://www.courtlistener.com/docket/73517510/677/sangamo-therapeutics-inc/",
-   "pdf": "",
-   "pages": null,
-   "available": false
-  },
-  {
-   "id": 505458332,
-   "date": "2026-12-16",
-   "entry": 678,
-   "doc": 678,
-   "desc": "Certificate of Service re: Notice of Agenda of Matters Scheduled for Hearing on December 15, 2026 at 10:00 a.m. (ET), Before the Honorable Craig T. Goldblatt, at the United States Bankruptcy Court for the District of Delaware, 5th Floor, Courtroom 5 (related document(s)668) Filed by Kurtzman Carson Consultants, LLC dba Verita Global. (Kass, Albert) (Entered: 12/16/2026)",
-   "short": "Certificate of Service",
-   "url": "https://www.courtlistener.com/docket/73517510/678/sangamo-therapeutics-inc/",
-   "pdf": "",
-   "pages": null,
-   "available": false
-  },
-  {
    "id": 483818331,
    "date": "2026-06-23",
    "entry": 15,
@@ -730,5 +730,5 @@
    "available": false
   }
  ],
- "fetched": "2026-12-31"
+ "fetched": "2027-01-01"
 }

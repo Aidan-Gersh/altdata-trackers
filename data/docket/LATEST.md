@@ -1,12 +1,11 @@
-# Docket reader: who is fighting whom (2026-12-31)
+# Docket reader: who is fighting whom (2027-01-01)
 
 The court fights in each live war room case: objections, creditor groups, DIP terms and plan votes, read from free court records (CourtListener), SEC 8-Ks, your newsletters and headlines. Full detail sits in each case file and in Pitch HQ.
 
 ## Brightspeed (In Chapter 11)
 
 - **Company side:** the debtors.
-- **Pushing back (from 9fin):** "Brightspeed lenders face structural priming as ABS looms"
-- **Money:** $2.5bn DIP.
+- **Pushing back:** no formal objections found in the free records yet. In a pre-pack with a big RSA that is normal; the fight, if any, is with the classes left out of the deal.
 - 0 objection(s) / lawsuit(s) on file · [docket brief](brightspeed.md) · [case file](../warroom/cases/brightspeed.md)
 
 ## Cornerstone To (In Chapter 11)
@@ -24,7 +23,7 @@ The court fights in each live war room case: objections, creditor groups, DIP te
 ## Cornerstone Building Brands (Plan confirmed)
 
 - **Company side:** the debtors, backed by Ad Hoc Group, Sponsor / owners.
-- **Pushing back (from 9fin):** "Cornerstone Building Brands nears $500m of drop down financing"
+- **Pushing back:** no formal objections found in the free records yet. In a pre-pack with a big RSA that is normal; the fight, if any, is with the classes left out of the deal.
 - 0 objection(s) / lawsuit(s) on file · [docket brief](cornerstone-building.md) · [case file](../warroom/cases/cornerstone-building.md)
 
 ## Pyxus International (RSA signed (deal agreed before court))
@@ -39,18 +38,10 @@ The court fights in each live war room case: objections, creditor groups, DIP te
 - **Pushing back:** no court case yet. Out of court, watch for a creditor cooperation agreement, lenders left out of an exchange (uptier / drop-down) and lawsuits from them.
 - 0 objection(s) / lawsuit(s) on file · [docket brief](crh-public.md) · [case file](../warroom/cases/crh-public.md)
 
-## Caesarstone (In Chapter 11)
-
-- **Company side:** the debtors.
-- **Pushing back:** no formal objections found in the free records yet. In a pre-pack with a big RSA that is normal; the fight, if any, is with the classes left out of the deal.
-- **Money:** $35m DIP.
-- **Docket:** [Caesarstone USA, Inc. (26-11994, deb)](https://www.courtlistener.com/docket/75520514/caesarstone-usa-inc/), free on CourtListener.
-- 0 objection(s) / lawsuit(s) on file · [docket brief](caesarstone.md) · [case file](../warroom/cases/caesarstone.md)
-
 ## Optimum (In Chapter 11)
 
 - **Company side:** the debtors.
-- **Pushing back (from Bloomberg Law News):** "Drahi’s Optimum Files Chapter 11 After Long Creditor Fight (1)"
+- **Pushing back:** no formal objections found in the free records yet. In a pre-pack with a big RSA that is normal; the fight, if any, is with the classes left out of the deal.
 - **Docket:** [Optimum Communications, Inc. (26-90927, txsb)](https://www.courtlistener.com/docket/75532457/optimum-communications-inc/), free on CourtListener.
 - 0 objection(s) / lawsuit(s) on file · [docket brief](optimum.md) · [case file](../warroom/cases/optimum.md)
 
@@ -83,6 +74,13 @@ The court fights in each live war room case: objections, creditor groups, DIP te
 - **Pushing back:** no formal objections found in the free records yet. In a pre-pack with a big RSA that is normal; the fight, if any, is with the classes left out of the deal.
 - **Docket:** [Azzur San Francisco LLC (25-10352, deb)](https://www.courtlistener.com/docket/69696681/azzur-san-francisco-llc/), free on CourtListener.
 - 0 objection(s) / lawsuit(s) on file · [docket brief](san-francisco.md) · [case file](../warroom/cases/san-francisco.md)
+
+## Caesarstone (In Chapter 11)
+
+- **Company side:** the debtors.
+- **Pushing back:** no formal objections found in the free records yet. In a pre-pack with a big RSA that is normal; the fight, if any, is with the classes left out of the deal.
+- **Docket:** [Caesarstone USA, Inc. (26-11994, deb)](https://www.courtlistener.com/docket/75520514/caesarstone-usa-inc/), free on CourtListener.
+- 0 objection(s) / lawsuit(s) on file · [docket brief](caesarstone.md) · [case file](../warroom/cases/caesarstone.md)
 
 ---
 _Health: 12 cases · 26 CourtListener calls · CourtListener: working · 0 new court PDFs read · 0 new 8-Ks read._

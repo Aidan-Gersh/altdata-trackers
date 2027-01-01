@@ -1,6 +1,6 @@
-# Getty Images Holdings: restructuring case file (2026-12-30)
+# Getty Images Holdings: restructuring case file (2027-01-01)
 
-Stage: **In Chapter 11** · Size: **$1.9bn** · Ticker: **GETYQ** · Court: District of Delaware · [Case website (free docket + first-day declaration)](https://restructuring.ra.kroll.com/GettyImages)
+Stage: **Emerged / sold** · Size: **$1.9bn** · Ticker: **GETYQ** · Court: District of Delaware · [Case website (free docket + first-day declaration)](https://restructuring.ra.kroll.com/GettyImages)
 
 _Built automatically from free sources: SEC 8-K, bond prices, headlines, SEC XBRL. Check numbers against the filings before you use them._
 
@@ -8,7 +8,7 @@ _Built automatically from free sources: SEC 8-K, bond prices, headlines, SEC XBR
 
 ### The 30-second version
 
-**Getty Images Holdings** (GETYQ), a services-business services, nec company, filed for Chapter 11 in the District of Delaware. It came in with about **$2.1bn** of debt, **-$438m** of LTM EBITDA, **$66m** of cash. It raised a **$533m DIP loan**: new money that ranks ahead of everyone else; whoever provides it usually steers the case. Latest headline: "Getty Images clears final legal hurdle to go private" (GRUNGECAKE, 2026-12-27).
+**Getty Images Holdings** (GETYQ), a services-business services, nec company, has emerged from (or sold itself in) Chapter 11. It came in with about **$2.1bn** of debt, **-$438m** of LTM EBITDA, **$66m** of cash. It raised a **$533m DIP loan**: new money that ranks ahead of everyone else; whoever provides it usually steers the case. Latest headline: "Getty Images Receives Court Approval of Restructuring Plan with Emergence Expected in early January 2027" (The Manila Times, 2026-12-31).
 
 ### Numbers to know cold
 
@@ -76,7 +76,7 @@ _Period ends: income items 2022-12-31, balance sheet 2026-09-30._
 
 ## Stock
 
-Last **$0.00** (2026-12-30), 52-week range $0.00 to $1.34, 1-month change -77%, market cap ~$590k. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
+Last **$0.00** (2026-12-31), 52-week range $0.00 to $1.32, 1-month change -50%, market cap ~$422k. In Chapter 11, old equity is usually wiped out; a stock still trading above zero is an option on a surprise.
 
 ## Bonds (FINRA TRACE, latest weekly prices)
 
@@ -90,75 +90,19 @@ Price = cents on the dollar. Rule of thumb: 90+ = expected to be paid; 70-90 = s
 | GETTY IMAGES INC | 11.250% | 2030-02-21 | **92.0** |  | +0.0 | NR / D | 2026-12-16 |
 | GETTY IMAGES INC | 11.250% | 2030-02-21 | **93.0** |  | +0.0 | NR / D | 2026-12-18 |
 
-<!-- docket:start -->
-## Court docket: who is fighting whom
-
-_Read automatically from CourtListener (free PACER archive), SEC 8-Ks, headlines on 2026-12-30. Quotes are verbatim; the sorting into sides is a machine guess, so click through before you cite it._
-
-### The fight in one look
-
-- **Company side:** the debtors, backed by Ad Hoc Group, Consenting Creditors.
-- **Pushing back (from Reuters):** "US judge approves Getty Images bankruptcy loan over shareholder objections"
-- **Money:** $143m DIP.
-- **Docket:** [Getty Images, Inc. (26-11646, deb)](https://www.courtlistener.com/docket/74995165/getty-images-inc/), free on CourtListener.
-
-### Who's who
-
-| Party | Side (machine guess) | Seen in |
-|---|---|---|
-| Ad Hoc Group | with the company | sec |
-| Consenting Creditors | with the company | sec |
-| DIP lenders | watching | sec |
-
-### DIP terms (from the filings)
-
-| Term | Value | What the filing says |
-|---|---|---|
-| Size | $143m | [Up to $143M in bankruptcy financing is available as Getty Images (GETYQ) makes a conditional draw.](https://news.google.com/rss/articles/CBMitgFBVV95cUxQbnEyUW80SGIxaGduSVlUd0dhbXhMaWsxcndWQ3NiSkVfQ09KRmVQLTFTMTJQa0Uya3B6dHYwRkVvcnBKU3paZWNJc2V2TmtCbEtXYVFYY0VTRV9LU3BVSG5KazJET3F0Z1l1MW5HUjFzeGJlSHhqUUlWSVhVQXpjcV8yNTFyZk5ZMDg5NDdITnlYZzdqb3NTZEVZT0lmaDd1OXNlRS1LTlRQdFZzYnJyUWpyMUROZw?oc=5) |
-| Fees |  | ["DIP Exit Fee" has the meaning set forth in the DIP Term Sheet.](https://www.sec.gov/Archives/edgar/data/1898496/000121390026108700/ea030834301ex10-1.htm) |
-
-### Cleansing materials (private offers made public)
-
-Before creditors who signed NDAs can trade again, the company must publish what it told them. These 8-K exhibits show the company's offer and the creditor group's counter-offer side by side: the best free look at a negotiation.
-
-- 2026-10-13: [CLEANSING MATERIAL](https://www.sec.gov/Archives/edgar/data/1898496/000121390026108700/ea030834301ex99-2.htm)
-
-### In their own words
-
-- "Pursuant to the Restructuring Support Agreement, the Debtors have launched solicitation of votes to accept or reject the Joint Prepackaged Chapter 11 Plan of Reorganization of Getty Images Holdings, Inc. and Its Debtor Subsidiaries (as may be amended, modified, or supplemented from time to time, th…" ([SEC EX-99.1 2026-10-21](https://www.sec.gov/Archives/edgar/data/1898496/000121390026111193/ea030922501ex99-1.htm))
-- "Excludes any potential payments related to the New York State warrant cases or Lapp & Berner cases ▪ Stability AI Litigation: costs associated with ongoing Stability AI litigation in US and UK Liquidity Bridge (12/31/2024 – 6/30/2026) $271 $355 ($61) ($258) ($108) ($81) ($25) ($17) $4 $82 Liquidity…" ([SEC EX-99.2 2026-10-13](https://www.sec.gov/Archives/edgar/data/1898496/000121390026108700/ea030834301ex99-2.htm))
-- "EBITDA less Capex Income Taxes Paid Debt Service Costs SSTK Merger Warrant Litigation Other Financing Costs Stability AI Litigation Other Liquidity as of 6/30/2026 1 2 3 4 1 2 3 4 5 ($ in millions) Source: Company filings, Company analysis. 1 Liquidity represents cash + undrawn revolver commitments…" ([SEC EX-99.2 2026-10-13](https://www.sec.gov/Archives/edgar/data/1898496/000121390026108700/ea030834301ex99-2.htm))
-- "The Debtors determined that, after considering, among other factors, the maturity extension, deleveraging and interest rate reductions in the deals reached with both Ad Hoc Groups, none of the proposals were as favorable as those available under the Restructuring Support Agreement." ([SEC EX-99.1 2026-10-21](https://www.sec.gov/Archives/edgar/data/1898496/000121390026111193/ea030922501ex99-1.htm))
-- "US judge approves Getty Images bankruptcy loan over shareholder objections" ([Reuters 2026-11-24](https://news.google.com/rss/articles/CBMixgFBVV95cUxPS3VPOFg2WEh1M0d3NVJSQUxNUzlXNTB3Y3lTRW5Ga1hqOXZnWXdHeDNoWWRNdEFzaFRDRGpNMGdmSzJDa3RfbkdERk1RNWxUcUM5WjMwQmNtak4tNDNYbVVFTk0wYWNLRlNONHNLNjUxb0tXeldBX21hNENOWXlabk1JY2gweG5PWmZNcWctNjdWQWp5UnlmeHBMV1hoV19FN1d3S05Sd3NYTDY5VHNPdEtISlpTWmV3YTNUNndVWkppQlMxNEE?oc=5))
-- "Holders of Claims in the Voting Classes that wish to opt in to the Third-Party Release provided in the Plan may do so by checking the "opt in" box on their Ballots." ([SEC EX-99.1 2026-10-21](https://www.sec.gov/Archives/edgar/data/1898496/000121390026111193/ea030922501ex99-1.htm))
-- "Getty Images Holdings reaches deal with lenders, shareholders and noteholders to take company private and wipe out warrant litigation claims through Chapter 11 – Legal Analysis" ([ION Analytics 2026-10-13](https://news.google.com/rss/articles/CBMivgJBVV95cUxNR0MwLUZKSDFfckdoTlBEbk5oUWRkbGJGcWhPT21RQzNqTGdkRWxMMVBXWUhCdWlweHdBTklqUkVNZHBtLW96aHFPM3FsdXdvU1NmUzdiQ2NoYkF6M1NKUXYxVGNYek9NZjBVX01QQ29yREVqM1dHNldIeGtYelRDaHFUN0x5R29JN1ZybU1uYWNTV2I1RVd1UmdjTVF0Qi1oR1JqdnV5MGJaODY3b0UzRHFVUUlDVXhmNkE4Y0h0RUlfbWNFbjdDWVRTNS1JZGtnRnQ0NnFodGVWVldJemR5M3hvcUdjdkJmQUMwRjRjRER0eVpwRlNOZmJKN0YzaEJSOFU0Zjk5amItUDE2VWxNLUZaZU9hdFMzaHVxblpyeG15V0pSZU0tMl9qODhlN3V0V09uUmhtYjczVFQyaWc?oc=5))
-- "This Presentation does not constitute or form part of, and should not be construed as, an offer to sell or issue or the solicitation of an offer to buy or acquire securities of the Company in the United States or in any other jurisdiction." ([SEC EX-99.2 2026-10-13](https://www.sec.gov/Archives/edgar/data/1898496/000121390026108700/ea030834301ex99-2.htm))
-
-### Interview questions from this fight
-
-1. The press says: "US judge approves Getty Images bankruptcy loan over shareholder objections" Who wins that fight, and why?
-
-<!-- docket:end -->
-
-<!-- claims:start -->
-## Claims trading: who is buying
-
-No claim transfer notices (Rule 3001(e)) found for this case yet.
-
-> Likely why: (1) a prepack that pays trade creditors in full (nothing worth selling); (2) the case is too new (claims trade after schedules or the bar date); (3) CourtListener has not copied the notices yet.
-> So what: no read-through. Check the plan's treatment of general unsecured claims: 'unimpaired' explains the silence.
-
-<!-- claims:end -->
-
 ## Timeline: the road to here (newest first)
 
 Read it bottom-up: the early warnings (going concern, late filings, executive exits, auditor changes, forbearance, grace periods) usually come 3-12 months before the filing. That lead time is the forensic edge.
 
 | Date | What happened | Source |
 |---|---|---|
-| 2026-12-27 | [News: Getty Images clears final legal hurdle to go private](https://news.google.com/rss/articles/CBMijwFBVV95cUxOREZiRThwakhDOXdsdHItZmpRUExBMXBPQUtsUFVqVkhnX1gwUk1UV2N6ZEpwdlUzcjlRRVk0RWdSd1ZRd2kzUHhnLThscS1yNWtlVTJ5eWNuNzhIaDBNc1Jtb0pVdGxhU19RaWZVNmZGbm02Uko0S0RqdW5UZ3VucHVhX29KMkdDTk5QeUxHWQ?oc=5) | GRUNGECAKE |
-| 2026-12-16 | [News: Getty Images files for Chapter 11 to secure $533 million equity injection](https://news.google.com/rss/articles/CBMivwFBVV95cUxQaUJaMjh0VUVULUhaRVh3bHRzdXJTZm5XWHh6NjRnaS1ha1lQSEFwWUFsSThJSFpJLVM2THhTQjFMTkhCMWh4akZzaEJFbldkcHJlRlBxTnRPeHhXalFWZG9pQ3pZMk5NbHRPMVkyNllDZ3plYVF5blpvM0ZaSFdvdFRwRG9GNFR5TGpQRDJwUmJYWE1qLU5YVUZKbHZVcjg4S3dJZzZ5Nkd3R3FqOGMwaFdlQU9HVmg3YWlBYjVRTQ?oc=5) | scanx.trade |
-| 2026-12-15 | [News: Getty Images Holdings plan heads to Dec. 16–17 confirmation hearing over shareholder and warrant-holder objections](https://news.google.com/rss/articles/CBMid0FVX3lxTE11aXdaWnk0aTk4dlpMLVFLUjRSZG5yaEY5UGFmekFCczdIZUJoby11UUR0OXFTa096ckt3dWpoM3BGYTVEVnBXcTl6UEVURC1hc2RmMGtVUktDS0hYZ0RoVGhCa0IxMzBiU05QVnplNTFycTVKc1dj?oc=5) | ElevenFlo |
+| 2026-12-31 | [News: Getty Images Receives Court Approval of Restructuring Plan with Emergence Expected in early January 2027](https://news.google.com/rss/articles/CBMiigJBVV95cUxQWWZuek5fOHhyemd5RDZ6YXctaXoyT0NlSDlxT1BoTnloY3lpcVdNMDRJVFBRVm1lRjllcU1OQWpSOVNTUzNweHFEZXhMNlY2dDZnbE95M2NRcjdvV1hZOV90R0haS1VPQ09UaHhvazFyQnRkWGhzSGd3bUFjMmhSa1UwYzhXenE4bDJPVUNqTVV4TXFqVTJUNjFaTG9sWXJYSF9MNlU2Q1lpckVxOFNnT1hERVB0cFMzTldLTjM4LWxPeVU0THY4azFqaUNyR0xST1dnemh0ckNsOUNndU1iQVk0WWhjYjhEWWUzaFF1dG1CeFRXSnBmZXA2d1pWYkhrVDJTNThOTE1hZ9IBjwJBVV95cUxPQ2FCTF9HOFpnRFAyM24yM1kxdXZTSUpoeWw0OWtjLWdtUktaclZxQlB6OG9TdlVnOTJwVEpya0hsQmN1LVRrUzJiUzNNQUU1aDdyQmp1RDVYdzNFbVNuSFRFM0xmOGhxYmZTTEUyekpSVDhTMThXN2NEU2t3eDBjNHRXMmp1Y1l4TjE1ODdCZUhaa0hNTW9FcmpoS25Eb09ZQUhDU3NBRFEzNkxDOEJMcUFEREtQeE81dHJVdUtvdHFqQXN1NjgxUjlLd1ZEcHF4RDFrTXJINXNjVGFxYUdXOHp0WUJaV21tRUNDMFNZOTdjS0dIY2FNNlpCSVlVajhjQWUyNFBQYzVHMnJDY2pR?oc=5) | The Manila Times |
+| 2026-12-31 | [News: Getty Images Gets Court Approval For Restructuring Plan, Expects Chapter 11 Exit In January 2027](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTHkweXJsek8tRUxkWFVlZERBUmVMSHViZkVGQ2hmU045Q0o5bDNSUGFPTVU2dVlZd1FzdDRVTkVsQWR1WGFWYlVJd0hDcVRhZU1xSVBjejJlYlRTSG9EWTdEazdKYlB3eTVqYTFxd0RheEQ5RFl4WllyNUZtRWh6WlpKNmlYZFNhM2RKZ2R4T3NIOGlYTm5PNFFQdnVYQ0t3RlZHNUFSY05EQm9HRnNWUTlVVUNlZWFMdFFRSw?oc=5) | Nasdaq |
+| 2026-12-31 | [News: Getty Images bankruptcy plan confirmed, company to go private](https://news.google.com/rss/articles/CBMiswFBVV95cUxNRDN3bkFjQWFCanB6TlJpcUt0dVUtdUJ3M2NJLWNjVHpTMVlNTmY4NVdDNUMxZndUTDliYV83N1RGVjJSQWtldE5jeE5OdEhybDVXcUQwU1NnSjhrSXE4a3J4MUNJX2NZaHk2cVJvR1ctSFRXTWFFMVkwOGltQlpmT0xwRmJEVGotODlPbXZ6LTNzQW1rR3Z5MW9nX19KOGRIazg1SVdRNnFQUDVLSDNVUUQ2VQ?oc=5) | Investing.com South Africa |
+| 2026-12-31 | [News: Getty Images wins court approval to go private, cancelling 421.6M shares](https://news.google.com/rss/articles/CBMilgFBVV95cUxOU1FGSXdwMHpzWFNDak1EeG53VFJGcGtlN2Z5Q1J3NUQxbFFtb19FWWNLNDVFaEgyaEdQTkp5LVhhS3VTMTlXcFBSMWo3R3dFdWhBNlBiNzF5d2hxd25DanFJZkZUNWpQS0NVRTNPNm44WjZYdVVFeU1wSlB1THdlaEdOLXJqR2xTclRERWh6RVdFVXloWkE?oc=5) | MLQ.ai |
+| 2026-12-31 | [News: Getty Images Holdings Bankruptcy Reorganization Plan Confirmed](https://news.google.com/rss/articles/CBMitAFBVV95cUxNMTgwbXFkaldJOEk1cGhEbzJJZ21Xb1FKRXNUNElkOF9WVlV2NUpFa29UTTJ4VG5SSDAydVhBZjJ2VXdxWV8yNmZoYjFKd2ZKYV9QMkdwS3ItWm1tX0hRd01hQlNVVFh6dmRhUXhaY2RuYWluVjl2NU14UE54MmJmLVJ6UnRaM3ZEMjZZYm02b1Z5RGJXUFR1WFd4c25LdEZMWWxqWlZHcUYtQ0xJazBLSTFueUI?oc=5) | TipRanks |
+| 2026-12-31 | [News: Getty Images Plan Confirmed in Chapter 11 on Dec. 30](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSTZqSVRaQnY1czdoTWZxaUk3SVAwZzAxQzBKOUE0cVpmWV9qenNySzBvTzFrRFJGelBUVTA1QTNOWl92T1ZTUUoybmdpRzZGcExYNFNrMU9uUXNTRTVRLXdVRTJ3cU1VaWc4a3U3QkhDZnRsMlVYSEdKV003Mm1SQkVDUFRQMjVWcTZOQU1neDBnLWxG?oc=5) | kalkine.com |
+| 2026-12-31 | [Bankruptcy filed (8-K item 1.03)](https://www.sec.gov/Archives/edgar/data/1898496/000121390026134590/ea0317068-8k_getty.htm) | SEC 8-K |
 | 2026-11-16 | [8-K: restructuring support agreement, DIP financing](https://www.sec.gov/Archives/edgar/data/1898496/000162828026074189/gety-20260930xex9911.htm) | SEC 8-K |
 | 2026-11-09 | [Late quarterly report (NT 10-Q)](https://www.sec.gov/Archives/edgar/data/1898496/000121390026117222/ea0311279-nt10q_getty.htm) | SEC |
 | 2026-10-26 | [Bankruptcy filed (8-K item 1.03)](https://www.sec.gov/Archives/edgar/data/1898496/000121390026112265/ea0309581-8k_getty.htm) | SEC 8-K |
@@ -177,15 +121,14 @@ Read it bottom-up: the early warnings (going concern, late filings, executive ex
 
 ## Headlines
 
+- 2026-12-31 · The Manila Times: [Getty Images Receives Court Approval of Restructuring Plan with Emergence Expected in early January 2027](https://news.google.com/rss/articles/CBMiigJBVV95cUxQWWZuek5fOHhyemd5RDZ6YXctaXoyT0NlSDlxT1BoTnloY3lpcVdNMDRJVFBRVm1lRjllcU1OQWpSOVNTUzNweHFEZXhMNlY2dDZnbE95M2NRcjdvV1hZOV90R0haS1VPQ09UaHhvazFyQnRkWGhzSGd3bUFjMmhSa1UwYzhXenE4bDJPVUNqTVV4TXFqVTJUNjFaTG9sWXJYSF9MNlU2Q1lpckVxOFNnT1hERVB0cFMzTldLTjM4LWxPeVU0THY4azFqaUNyR0xST1dnemh0ckNsOUNndU1iQVk0WWhjYjhEWWUzaFF1dG1CeFRXSnBmZXA2d1pWYkhrVDJTNThOTE1hZ9IBjwJBVV95cUxPQ2FCTF9HOFpnRFAyM24yM1kxdXZTSUpoeWw0OWtjLWdtUktaclZxQlB6OG9TdlVnOTJwVEpya0hsQmN1LVRrUzJiUzNNQUU1aDdyQmp1RDVYdzNFbVNuSFRFM0xmOGhxYmZTTEUyekpSVDhTMThXN2NEU2t3eDBjNHRXMmp1Y1l4TjE1ODdCZUhaa0hNTW9FcmpoS25Eb09ZQUhDU3NBRFEzNkxDOEJMcUFEREtQeE81dHJVdUtvdHFqQXN1NjgxUjlLd1ZEcHF4RDFrTXJINXNjVGFxYUdXOHp0WUJaV21tRUNDMFNZOTdjS0dIY2FNNlpCSVlVajhjQWUyNFBQYzVHMnJDY2pR?oc=5)
+- 2026-12-31 · Nasdaq: [Getty Images Gets Court Approval For Restructuring Plan, Expects Chapter 11 Exit In January 2027](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTHkweXJsek8tRUxkWFVlZERBUmVMSHViZkVGQ2hmU045Q0o5bDNSUGFPTVU2dVlZd1FzdDRVTkVsQWR1WGFWYlVJd0hDcVRhZU1xSVBjejJlYlRTSG9EWTdEazdKYlB3eTVqYTFxd0RheEQ5RFl4WllyNUZtRWh6WlpKNmlYZFNhM2RKZ2R4T3NIOGlYTm5PNFFQdnVYQ0t3RlZHNUFSY05EQm9HRnNWUTlVVUNlZWFMdFFRSw?oc=5)
+- 2026-12-31 · Investing.com South Africa: [Getty Images bankruptcy plan confirmed, company to go private](https://news.google.com/rss/articles/CBMiswFBVV95cUxNRDN3bkFjQWFCanB6TlJpcUt0dVUtdUJ3M2NJLWNjVHpTMVlNTmY4NVdDNUMxZndUTDliYV83N1RGVjJSQWtldE5jeE5OdEhybDVXcUQwU1NnSjhrSXE4a3J4MUNJX2NZaHk2cVJvR1ctSFRXTWFFMVkwOGltQlpmT0xwRmJEVGotODlPbXZ6LTNzQW1rR3Z5MW9nX19KOGRIazg1SVdRNnFQUDVLSDNVUUQ2VQ?oc=5)
+- 2026-12-31 · MLQ.ai: [Getty Images wins court approval to go private, cancelling 421.6M shares](https://news.google.com/rss/articles/CBMilgFBVV95cUxOU1FGSXdwMHpzWFNDak1EeG53VFJGcGtlN2Z5Q1J3NUQxbFFtb19FWWNLNDVFaEgyaEdQTkp5LVhhS3VTMTlXcFBSMWo3R3dFdWhBNlBiNzF5d2hxd25DanFJZkZUNWpQS0NVRTNPNm44WjZYdVVFeU1wSlB1THdlaEdOLXJqR2xTclRERWh6RVdFVXloWkE?oc=5)
+- 2026-12-31 · TipRanks: [Getty Images Holdings Bankruptcy Reorganization Plan Confirmed](https://news.google.com/rss/articles/CBMitAFBVV95cUxNMTgwbXFkaldJOEk1cGhEbzJJZ21Xb1FKRXNUNElkOF9WVlV2NUpFa29UTTJ4VG5SSDAydVhBZjJ2VXdxWV8yNmZoYjFKd2ZKYV9QMkdwS3ItWm1tX0hRd01hQlNVVFh6dmRhUXhaY2RuYWluVjl2NU14UE54MmJmLVJ6UnRaM3ZEMjZZYm02b1Z5RGJXUFR1WFd4c25LdEZMWWxqWlZHcUYtQ0xJazBLSTFueUI?oc=5)
+- 2026-12-31 · kalkine.com: [Getty Images Plan Confirmed in Chapter 11 on Dec. 30](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSTZqSVRaQnY1czdoTWZxaUk3SVAwZzAxQzBKOUE0cVpmWV9qenNySzBvTzFrRFJGelBUVTA1QTNOWl92T1ZTUUoybmdpRzZGcExYNFNrMU9uUXNTRTVRLXdVRTJ3cU1VaWc4a3U3QkhDZnRsMlVYSEdKV003Mm1SQkVDUFRQMjVWcTZOQU1neDBnLWxG?oc=5)
+- 2026-12-31 · StockTitan: [Getty Images Gets Court Approval for Chapter 11 Plan](https://news.google.com/rss/articles/CBMitgFBVV95cUxOanZyMzdSYURVSUNlcFNJcXZ0QU1GeUU5MnNUZGJ5dEJmbGRnb2hUOXZkUkhyUmZidWkySnl6dnNPZkUxcWFQWnVTRWhSN3FndEhOUGo5dnVWZ3V3eEZjZVRsNzJfb2NaOVpVS3BZblBwS3Zma093OVhBM1NkSGhSRjg1SE9PWjNadFFMLXNCRXZfaWNoc0c3NlRqTEstbVd4OHNydDAtN25KOUI4UUFpYmJrdGdJUQ?oc=5)
+- 2026-12-31 · TipRanks: [Getty Images announces court approval of restructuring plan](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSjFlRGlfSGRTZGl3R0oxUkx0VDhVZDBxRzdiSWxjRWpHb0Iyc3lLdlhKRnlyMlNaQjZJUzFlVjB6UEkwVlFUeWd1dG1EUGVZWVBpMDQ0Q3ZtSFdOdHlrNDBMQjJlZF9LMjJ6dEp1TGhpWTZmTFFTR2Q4SGhoclJvVzF3MW5QZ0JNdDAyd3R5ZnhKeUdBd2I1NjU4SkU1VUk4TVd5RTR3ZzhwSV9SR1E?oc=5)
 - 2026-12-27 · GRUNGECAKE: [Getty Images clears final legal hurdle to go private](https://news.google.com/rss/articles/CBMijwFBVV95cUxOREZiRThwakhDOXdsdHItZmpRUExBMXBPQUtsUFVqVkhnX1gwUk1UV2N6ZEpwdlUzcjlRRVk0RWdSd1ZRd2kzUHhnLThscS1yNWtlVTJ5eWNuNzhIaDBNc1Jtb0pVdGxhU19RaWZVNmZGbm02Uko0S0RqdW5UZ3VucHVhX29KMkdDTk5QeUxHWQ?oc=5)
 - 2026-12-16 · scanx.trade: [Getty Images files for Chapter 11 to secure $533 million equity injection](https://news.google.com/rss/articles/CBMivwFBVV95cUxQaUJaMjh0VUVULUhaRVh3bHRzdXJTZm5XWHh6NjRnaS1ha1lQSEFwWUFsSThJSFpJLVM2THhTQjFMTkhCMWh4akZzaEJFbldkcHJlRlBxTnRPeHhXalFWZG9pQ3pZMk5NbHRPMVkyNllDZ3plYVF5blpvM0ZaSFdvdFRwRG9GNFR5TGpQRDJwUmJYWE1qLU5YVUZKbHZVcjg4S3dJZzZ5Nkd3R3FqOGMwaFdlQU9HVmg3YWlBYjVRTQ?oc=5)
 - 2026-12-15 · ElevenFlo: [Getty Images Holdings plan heads to Dec. 16–17 confirmation hearing over shareholder and warrant-holder objections](https://news.google.com/rss/articles/CBMid0FVX3lxTE11aXdaWnk0aTk4dlpMLVFLUjRSZG5yaEY5UGFmekFCczdIZUJoby11UUR0OXFTa096ckt3dWpoM3BGYTVEVnBXcTl6UEVURC1hc2RmMGtVUktDS0hYZ0RoVGhCa0IxMzBiU05QVnplNTFycTVKc1dj?oc=5)
-
-## What to watch next (typical timing, not a schedule)
-
-- First-day hearing: interim DIP + cash collateral + wages approved
-- U.S. Trustee forms the unsecured creditors' committee (UCC)
-- Second-day hearing: FINAL DIP order (challenge period for liens starts)
-- Claims bar date (deadline for creditors to file claims)
-- Disclosure statement hearing, then solicitation of votes
-- Plan confirmation hearing (pre-packs: 30-60 days; free-fall: 6-18 months)

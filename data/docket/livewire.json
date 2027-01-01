@@ -1,7 +1,7 @@
 {
  "slug": "livewire",
  "name": "LiveWire Group",
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "docket": {
   "id": 75489293,
   "name": "LiveWire EV, LLC",
@@ -25,7 +25,7 @@
   "rss": 1,
   "sec": 10,
   "letters": 0,
-  "news": 6
+  "news": 0
  },
  "why": {},
  "parties": [],
@@ -54,16 +54,6 @@
    ]
   },
   {
-   "quote": "LiveWire Group Commences Voluntary Chapter 11 Cases, Secures $9MM DIP Financing",
-   "date": "2026-12-11",
-   "source": "ABF Journal",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcjJkckNDTllkRi1PelB4VmJpSzJkTUdSay1HRG9DVEFZTE92UUJqc0RSNHl0ODd2bXJ5VVVWcDdKMko0R3RlbUZTQ1lYOXhobWR0VGpPMGRkak1lR2w2SXVqWjJNeDUzMmZSckoyUjFRQkR6VXljbHJOOTJOb1RRcE5lbW9OMjdza3FiX2dibGx5OW1GVGw3Qk9RdXdCU18wbnY5cGpDUjk?oc=5",
-   "tags": [
-    "dip",
-    "distress"
-   ]
-  },
-  {
    "quote": "EX-99.1 3 lvwrexhibit99112-09x2026.htm EX-99.1 Document LiveWire Group Commences Voluntary Chapter 11 Cases to Conduct Court-Supervised Sale Process Harley-Davidson Agrees to Provide DIP Financing and Serve as Stalking Horse Bidder to Support Orderly Sale Process STACYC Continues to Operate as Usual MILWAUKEE, December 10, 2026 \u2014 LiveWire Group, Inc.",
    "date": "2026-12-10",
    "source": "SEC EX-99.1",
@@ -81,51 +71,6 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/lvwrexhibit99112-09x2026.htm",
    "tags": [
     "dip",
-    "distress"
-   ]
-  },
-  {
-   "quote": "LiveWire Secures Up to $9 Million in DIP Financing From Harley-Davidson",
-   "date": "2026-12-16",
-   "source": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMlFEZXNTb1A3OGtJMUFYc2lFUjFoRDU3cUowTjlHNHBpMHNZQ0xEMzlrLVFYQ3R0QW9WV2t6dElLMjFfUG9yUm5sY0NSV2xLc09TZ3lvUUFyTGFwMEEwVjFyVjJuZjZZdFlzMkFtWTduTE56YkhveWE4bEVlcUFRdHFrSDR1M0sycFZndDF4d2lnNUZoM2V4cUVha0IxckdyMC13ak5KZnJnSEE5eDJvenE3b0haa2RZcGRGaUZSdzBQcUE3Z0NHWjJpbko?oc=5",
-   "tags": [
-    "dip"
-   ]
-  },
-  {
-   "quote": "LiveWire files for bankruptcy; NYSE to delist its stock on Jan. 4",
-   "date": "2026-12-23",
-   "source": "MLQ.ai",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMmJNZmgwV1hiWThFdS1TdlhmOTNjVTRIbVV3Z0lRY05iaWZIRENBenQ1dktRRkVtNjEtOUdNdnJzdzc0bDVySGtQZW5TaVNRZnpGSHRudlhOMW1FSzhOcHhFMFhLdmNGNjhpZFVsblVoc2VuU3RoV0t0Tzg2LWw3Q0JWVTE0QkhOaTZUZVZ5SzdmYVN0NlE0RW9hMA?oc=5",
-   "tags": [
-    "distress"
-   ]
-  },
-  {
-   "quote": "Case Summary: LiveWire Chapter 11",
-   "date": "2026-12-11",
-   "source": "Bondoro",
-   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8tRk5YbXU0YV9fNGVUY0VGRFNkeUtvSXdNd3JFeGdTaE9WTEwxaVJEUHp2V192bkdBLTBJaksxUGVFOWc?oc=5",
-   "tags": [
-    "distress"
-   ]
-  },
-  {
-   "quote": "LiveWire Group Commences Voluntary Chapter 11 Cases to Conduct Court-Supervised Sale Process",
-   "date": "2026-12-10",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZjdoVGExVTZ5TWIya2diblJWeVBRWFBlVmZQa19EMUVnMkZkR2FteU5Gem9DNG5EWUsxQmJpSjd2U0pnRjVnMjFCVjdwYXVLbl9lR0YzckpKcDBmbXc0MXpLU3FtQmFtR2JwWUdCeXJDalVoVDV4REZTSXBSQ3VVWW9ibzdLNzhGVng4SGkwWmtMdVlOUUxfa0lxMnZ5MU5UeklvMDFMUHFKLTg?oc=5",
-   "tags": [
-    "distress"
-   ]
-  },
-  {
-   "quote": "LiveWire files for Chapter 11 as Harley-Davidson steps in as lead bidder",
-   "date": "2026-12-10",
-   "source": "THE PACK \u2013 Electric motorcycle news",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcEpMMnhTQ09YVDJyWUpmZGlOSm8zcUlkaGp2UE1CbWNJMzg5T0VHcUZRdUktamNSeHotcUdKajRTbWQzekxrMTVtXzJrNzh6NnllNXZLZWxFQVktdjhMRFhLalNZY3lQWWVaMGphOFdzTU1SZV9zUFFJdlFwUFBXNHlwSVZwS0lkNk9iTFBzQm56QWxCbm1VUHZn?oc=5",
-   "tags": [
     "distress"
    ]
   }
