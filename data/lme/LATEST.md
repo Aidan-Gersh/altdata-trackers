@@ -1,4 +1,4 @@
-# LME tracker: 2026-12-31
+# LME tracker: 2027-01-01
 
 Liability management exercises (uptiers, drop-downs, double-dips, distressed exchanges) found in SEC filings and the news in the last 7 days. These out-of-court deals are now a bigger share of corporate defaults than bankruptcies, and they are what restructuring interviewers ask about most. The primer with every type, the landmark cases and model interview answers is in `LME.md`.
 
