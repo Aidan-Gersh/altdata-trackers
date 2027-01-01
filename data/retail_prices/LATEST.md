@@ -1,18 +1,18 @@
-# Retail prices and stock-outs: 2026-12-31
+# Retail prices and stock-outs: 2027-01-01
 
-Daily prices, markdowns ("was $X") and sold-out flags on brand online stores and retailer APIs, compared with yesterday, a week ago, 30 days ago and with peers. History: 16 day(s) of daily data so far.
+Daily prices, markdowns ("was $X") and sold-out flags on brand online stores and retailer APIs, compared with yesterday, a week ago, 30 days ago and with peers. History: 17 day(s) of daily data so far.
 
 ## What moved
 
-- **Allbirds** (BIRD): 1105 core items sold out for 14+ days: Women's Recycled Tee - Logo - Natural White; Women's Wool Runner Mizzles - Natural Black (Natural Black Sole); Women's Tree Breezer - Warm Camel (Dark Anthracite Sole); Women's Tree Glider - Warm White/Multi (Natural White Sole); Anytime Ankle Sock - Natural Grey Heather.
-- **Allbirds** (BIRD): 154 new core items launched this week: Men's Tree Skipper - Jet Black (White Sole); Men's Cruiser Tweed - Dark Grey (Stormy Grey Sole); Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole); Men's Golf Dasher - Blizzard/Burnt Olive (Medium Gum Sole); Men's Canvas Cruiser - Port (Natural White Sole).
-- **Skims** (private peer): 104 core items sold out for 14+ days: ADVENT CALENDAR 12-DAY PANTY PACK | FESTIVE FAVES MULTI | XXS; ADVENT CALENDAR 12-DAY PANTY PACK | FESTIVE FAVES MULTI | XS; ADVENT CALENDAR 12-DAY PANTY PACK | FESTIVE FAVES MULTI | S; ADVENT CALENDAR 12-DAY PANTY PACK | FESTIVE FAVES MULTI | M; ADVENT CALENDAR 12-DAY PANTY PACK | FESTIVE FAVES MULTI | L.
+- **Allbirds** (BIRD): 1106 core items sold out for 14+ days: Women's Recycled Tee - Logo - Natural White; Women's Wool Runner Mizzles - Natural Black (Natural Black Sole); Women's Tree Breezer - Warm Camel (Dark Anthracite Sole); Women's Tree Glider - Warm White/Multi (Natural White Sole); Anytime Ankle Sock - Natural Grey Heather.
+- **Allbirds** (BIRD): 147 new core items launched this week: Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole); Men's Golf Dasher - Blizzard/Burnt Olive (Medium Gum Sole); Men's Canvas Cruiser - Port (Natural White Sole); Anytime No Show Heel Grip Sock - Blizzard; Women's Lounger Lift - Mushroom (Mushroom Sole).
+- **Skims** (private peer): 107 core items sold out for 14+ days: ADVENT CALENDAR 12-DAY PANTY PACK | FESTIVE FAVES MULTI | XXS; ADVENT CALENDAR 12-DAY PANTY PACK | FESTIVE FAVES MULTI | XS; ADVENT CALENDAR 12-DAY PANTY PACK | FESTIVE FAVES MULTI | S; ADVENT CALENDAR 12-DAY PANTY PACK | FESTIVE FAVES MULTI | M; ADVENT CALENDAR 12-DAY PANTY PACK | FESTIVE FAVES MULTI | L.
 - **Skims** (private peer): 55 core items removed from the store this week: BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | BLUE QUARTZ MERRY SKIMS | 2X; BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | BLUE QUARTZ MERRY SKIMS | 3X; BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | BLUE QUARTZ MERRY SKIMS | 4X; BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | BLUE QUARTZ MERRY SKIMS | L; BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | BLUE QUARTZ MERRY SKIMS | M.
 - **Skims** (private peer): 54 new core items launched this week: BOUCLE KNIT CARDIGAN | LIGHT HEATHER GREY | 2X; BOUCLE KNIT CARDIGAN | LIGHT HEATHER GREY | 3X; BOUCLE KNIT CARDIGAN | LIGHT HEATHER GREY | 4X; BOUCLE KNIT CARDIGAN | LIGHT HEATHER GREY | L; BOUCLE KNIT CARDIGAN | LIGHT HEATHER GREY | M.
 - **Vuori** (private peer): 121 core items sold out for 14+ days: Ace Polo - Black - L; Ace Polo - Black - XL; Ace Polo - Black - XXL; Ace Polo - Ink - XXS; Ace Polo - Ink - XS.
 - **Vuori** (private peer): 27 new core items launched this week: Aim Trouser Athletic Slim Fit 32" - Khaki Linen Texture - 28; Aim Trouser Athletic Slim Fit 30" - Khaki Linen Texture - 28; Aim Trouser Athletic Slim Fit 30" - Khaki Linen Texture - 30; Aim Trouser Athletic Slim Fit 30" - Khaki Linen Texture - 31; Aim Trouser Athletic Slim Fit 30" - Khaki Linen Texture - 32.
 - **Kylie Cosmetics** (COTY): markdowns pulled back to 12% of core items from 89% a week ago.
-- **Kylie Cosmetics** (COTY): 131 core items sold out for 14+ days: Cosmic Kylie Jenner 2.0 50ml & Pen Spray Duo Gift Set; Cosmic Kylie Jenner Trio Gift Set; Dewy Balm Stick; Hybrid Blush; Cosmic Kylie Jenner 2.0 Eau de Parfum.
+- **Kylie Cosmetics** (COTY): 132 core items sold out for 14+ days: Cosmic Kylie Jenner 2.0 50ml & Pen Spray Duo Gift Set; Cosmic Kylie Jenner Trio Gift Set; Dewy Balm Stick; Hybrid Blush; Cosmic Kylie Jenner & 2.0 Pen Spray Gift Set.
 - **Kylie Cosmetics** (COTY): 7 new core items launched this week: Lip Butter & Precision Pout Lip Liner Duo; Supple Kiss Lip Glaze & Precision Pout Lip Liner Duo; Glow Balm & Lip Butter Duo; Tinted Butter Balm & Precision Pout Lip Liner Duo; Hybrid Blush & Lip Butter Duo.
 - **Naturium** (ELF): 3 core items sold out for 14+ days: Phyto-Glow Lip Balm Ruby; Phyto-Glow Lip Balm Watermelon; Alpha Arbutin Serum 2%.
 - **Naturium** (ELF): 4 new core items launched this week: Firming Retinol Roller Serum; Multi-Active Growth Factor Moisturizer; Multi-Active Renewal Bundle; The Retinol Renewal Bundle.
@@ -29,29 +29,29 @@ Daily prices, markdowns ("was $X") and sold-out flags on brand online stores and
 - **Liquid I.V.** (UL): 1 core items sold out for 14+ days: Guava Hydration MultiplierÂ®.
 - **Vita Coco** (COCO): 9 core items sold out for 14+ days: Coconut Water; Coconut Nursing Bra; Extra Coconut; Coconut Juice.
 - **Harmless Harvest** (private peer): 1 core items sold out for 14+ days: Organic Coconut Smoothie.
-- **Liquid Death** (private peer): 169 core items sold out for 14+ days: Liquid Death x Zippo Burn In Health Lighter; Tallboy O.G. Soda Variety Pack; Liquid Death x Rumpl Body Bag Sleeping Bag; YETI X LIQUID DEATH CASKET COOLER; Travis Barker Enema of the State Collectible Kit.
-- **Olipop** (private peer): 35 core items sold out for 14+ days: Pomegranate Sparkle; Raspberry Sherbet; Blackberry Vanilla; Shirley Temple; Pineapple Paradise.
+- **Liquid Death** (private peer): 170 core items sold out for 14+ days: Liquid Death x Zippo Burn In Health Lighter; Tallboy O.G. Soda Variety Pack; Liquid Death x Rumpl Body Bag Sleeping Bag; YETI X LIQUID DEATH CASKET COOLER; Travis Barker Enema of the State Collectible Kit.
+- **Olipop** (private peer): 36 core items sold out for 14+ days: Caramel Apple; Pomegranate Sparkle; Raspberry Sherbet; Blackberry Vanilla; Shirley Temple.
 - **Alani Nu** (CELH): 13 core items sold out for 14+ days: energy drink - winter wonderland; energy drink - lime slush; 30g protein shake - fruity cereal; protein bar - rocky road; energy drink & pre-workout+ - blue slush.
 - **Ghost** (KDP): list prices raised on 84 core items this week (avg +64%).
 - **Ghost** (KDP): list prices CUT on 84 core items this week (avg -37%).
 - **Ghost** (KDP): 43 core items sold out for 14+ days: GHOST® KNIT PULLOVER | MOCHA; GHOST® KNIT PULLOVER | PINE; GHOST® WOODLAND LONG SLEEVE | NEON ORANGE; GHOST® CORE LOGO LONG SLEEVE V2 | HEATHER WHITE; GHOST® CORE LOGO LONG SLEEVE | COCOA.
 - **Ghost** (KDP): 7 new core items launched this week: GHOST® STAINLESS STEEL SHAKER | COBALT; GHOST® ENERGY HALF CAN CASE; GHOST® ENERGY HALF CAN 24-PACK x WELCH'S® | GRAPE; GHOST® ENERGY HALF CAN 24-PACK | OG COLADA; GHOST® PROTEIN BAR | MINT CHOCOLATE BAR.
-- **Stanley** (private peer): 1132 core items sold out for 14+ days: The Flowstate™ Spring Bottle | 20 OZ; The Stay-Hot Camp Mug | 24 OZ; The Halloween Quencher® H2.0 Flowstate™ Tumbler | 30 OZ; All Day Slim Bottle | 34 OZ; The Quencher® H2.0 Flowstate™ Tumbler | 30 OZ.
-- **Stanley** (private peer): 124 new core items launched this week: Adventure To-Go Bottle | 1.1 QT; Adventure To-Go Bottle | 25 OZ; Adventure To-Go Food Jar + Spork | 24 OZ; The All Day Julienne Midi Cooler | 20 Can | 12 QT | 11.3 L; The All Day Madeleine Mini Cooler Backpack | 20 Can | 14 QT | 13.2 L.
+- **Stanley** (private peer): 1144 core items sold out for 14+ days: The IceFlow® Flip Straw Tumbler | 14 OZ; Everyday Camp Cup | 12 OZ; The Flowstate™ Spring Bottle | 20 OZ; The Stay-Hot Camp Mug | 24 OZ; The Halloween Quencher® H2.0 Flowstate™ Tumbler | 30 OZ.
+- **Stanley** (private peer): 89 new core items launched this week: IceFlow® Bottle with Fast Flow Lid | 16 OZ; Adventure Stacking Beer Pint | 16 OZ; The Transit Flip Top Mug | 16 OZ; The Easy Carry Outdoor Cooler | 16 QT; The IceFlow® Flip Straw Tumbler | 20 OZ.
 
 ## Scoreboard (core items only: merch, gift cards and bundles left out)
 
 | Store | Ticker | Group | Core items | Marked down | Avg markdown | Sold out | List price, 30d | Price paid, 30d | Markdowns vs 7d ago |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|
-| Allbirds | BIRD | apparel | 3666 | 57% | 29% | 39% | +0.0% (since 2026-12-16) | -0.6% (since 2026-12-16) | +0 pts |
+| Allbirds | BIRD | apparel | 3647 | 57% | 29% | 39% | +0.0% (since 2026-12-16) | -0.6% (since 2026-12-16) | -0 pts |
 | Skims | private peer | apparel | 340 | n/a | n/a | 41% | -6.0% (since 2026-12-16) | -6.0% (since 2026-12-16) | n/a pts |
-| Vuori | private peer | apparel | 344 | n/a | n/a | 45% | -1.3% (since 2026-12-16) | -1.3% (since 2026-12-16) | n/a pts |
+| Vuori | private peer | apparel | 344 | n/a | n/a | 46% | -1.3% (since 2026-12-16) | -1.3% (since 2026-12-16) | n/a pts |
 | Kylie Cosmetics | COTY | beauty | 616 | 12% | 11% | 24% | -0.0% (since 2026-12-16) | -0.1% (since 2026-12-16) | -77 pts |
 | Naturium | ELF | beauty | 143 | 24% | 12% | 2% | +0.0% (since 2026-12-16) | +0.0% (since 2026-12-16) | +1 pts |
 | Olaplex | OLPX | beauty | 144 | 29% | 25% | 1% | +0.2% (since 2026-12-16) | +0.2% (since 2026-12-16) | -0 pts |
 | Rhode | ELF | beauty | 186 | 0% | 0% | 41% | +0.0% (since 2026-12-16) | +0.0% (since 2026-12-16) | +0 pts |
 | Glossier | private peer | beauty | 276 | 36% | 31% | 3% | +0.0% (since 2026-12-16) | -11.4% (since 2026-12-16) | +0 pts |
-| Rare Beauty | private peer | beauty | 633 | 1% | 22% | 28% | +0.0% (since 2026-12-16) | +0.0% (since 2026-12-16) | +0 pts |
+| Rare Beauty | private peer | beauty | 633 | 1% | 22% | 29% | +0.0% (since 2026-12-16) | +0.0% (since 2026-12-16) | +0 pts |
 | Black Rifle Coffee | BRCB | coffee + pantry | 524 | 14% | 9% | 36% | +0.0% (since 2026-12-16) | +0.0% (since 2026-12-16) | -2 pts |
 | Laird Superfood | LSF | coffee + pantry | 150 | 7% | 9% | 7% | +0.0% (since 2026-12-16) | +0.0% (since 2026-12-16) | +0 pts |
 | Liquid I.V. | UL | drinks | 40 | n/a | n/a | 10% | +0.0% (since 2026-12-16) | +0.0% (since 2026-12-16) | n/a pts |
@@ -62,9 +62,9 @@ Daily prices, markdowns ("was $X") and sold-out flags on brand online stores and
 | Liquid Death | private peer | drinks | 299 | 7% | 30% | 59% | -0.5% (since 2026-12-16) | -0.5% (since 2026-12-16) | +0 pts |
 | Olipop | private peer | drinks | 102 | 0% | 0% | 36% | +0.0% (since 2026-12-16) | +0.0% (since 2026-12-16) | +0 pts |
 | Alani Nu | CELH | energy | 72 | 8% | 14% | 19% | +0.0% (since 2026-12-16) | +0.0% (since 2026-12-16) | +0 pts |
-| Ghost | KDP | energy | 435 | 29% | 32% | 13% | -0.1% (since 2026-12-16) | -0.1% (since 2026-12-16) | +0 pts |
+| Ghost | KDP | energy | 435 | 29% | 32% | 14% | -0.1% (since 2026-12-16) | -0.1% (since 2026-12-16) | +0 pts |
 | Lovesac | LOVE | home + outdoor | 40 | n/a | n/a | 0% | +0.0% (since 2026-12-16) | +0.0% (since 2026-12-16) | n/a pts |
-| Stanley | private peer | home + outdoor | 2719 | 30% | 47% | 51% | +0.0% (since 2026-12-16) | -0.4% (since 2026-12-16) | -1 pts |
+| Stanley | private peer | home + outdoor | 2719 | 28% | 47% | 51% | +0.0% (since 2026-12-16) | +0.8% (since 2026-12-16) | -3 pts |
 
 _List price = the "regular" price (pricing power). Price paid = after markdowns (promotion). Both are averages over the same items, so new or dropped items don't distort them._
 
