@@ -1,6 +1,6 @@
-# Bankruptcy docket watch: 2026-12-31
+# Bankruptcy docket watch: 2027-01-01
 
-New Chapter 11 cases, first-day filings, DIP loans and plan milestones from 2026-12-24 to 2026-12-31, read from the free public docket feeds of 9 bankruptcy courts, plus bankruptcy headlines and public companies' bankruptcy 8-Ks. Court feeds only show the last day or so, so this runs daily and builds its own history (docket.csv). People's personal cases are left out. **PUBLIC** = listed company; **BIG** = several affiliates filed together or jointly administered.
+New Chapter 11 cases, first-day filings, DIP loans and plan milestones from 2026-12-25 to 2027-01-01, read from the free public docket feeds of 9 bankruptcy courts, plus bankruptcy headlines and public companies' bankruptcy 8-Ks. Court feeds only show the last day or so, so this runs daily and builds its own history (docket.csv). People's personal cases are left out. **PUBLIC** = listed company; **BIG** = several affiliates filed together or jointly administered.
 
 ## New cases
 
@@ -13,11 +13,13 @@ New Chapter 11 cases, first-day filings, DIP loans and plan milestones from 2026
 | Colima Taqueria LLC | New York Southern (Manhattan) | 26-13015 | 2026-12-30 | Chapter 11 petition |
 | Super Dollar Discount LLC | New York Southern (Manhattan) | 26-13019 | 2026-12-30 | Chapter 11 petition |
 | Efuego Corp. | Delaware | 26-12068 | 2026-12-31 | Chapter 11 petition |
+| Presort Windup, Inc. | Delaware | 26-12074 | 2026-12-31 | Chapter 11 petition |
 | Tactics Distribution LLC | Delaware | 26-12067 | 2026-12-31 | Chapter 11 petition |
 | Batter & Berries LLC | Illinois Northern (Chicago) | 26-21407 | 2026-12-31 | Chapter 11 petition |
 | CMB Network, LLC | New Jersey | 26-24495 | 2026-12-31 | Chapter 11 petition |
 | Net Gain Marketing, Inc. | New Jersey | 26-24520 | 2026-12-31 | Chapter 11 petition |
 | Premier Hotels 9 LLC | New York Southern (Manhattan) | 26-13033 | 2026-12-31 | Chapter 11 petition |
+| Crosss Fit and Faith, LLC | Texas Northern (Dallas) | 26-45845 | 2026-12-31 | Chapter 11 petition |
 
 ## First-day filings
 
@@ -44,6 +46,8 @@ RSAs, asset sales, plans, committees: where each case is heading.
 
 | Case | Court | What | Date |
 |---|---|---|---|
+| [Davidson Adjusters, Inc](https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1147245) (26-20440) | New Jersey | Converted / dismissed | 2027-01-01 |
+| [Gate 7 LLC](https://ecf.njb.uscourts.gov/cgi-bin/DktRpt.pl?1150601) (26-23534) | New Jersey | Converted / dismissed | 2027-01-01 |
 | [Clarity Diagnostics, LLC](https://ecf.flsb.uscourts.gov/cgi-bin/DktRpt.pl?819953) (24-18938) | Florida Southern (Miami) | Converted / dismissed | 2026-12-31 |
 | [7 At Blue Lagoon (1), LLC](https://ecf.flsb.uscourts.gov/cgi-bin/DktRpt.pl?836468) (25-21286) | Florida Southern (Miami) | Converted / dismissed | 2026-12-31 |
 | [Earth & Sugar, LLC](https://ecf.flsb.uscourts.gov/cgi-bin/DktRpt.pl?854605) (26-23353) | Florida Southern (Miami) | Converted / dismissed | 2026-12-31 |
@@ -72,9 +76,7 @@ RSAs, asset sales, plans, committees: where each case is heading.
 | [The TRW Group, LLC](https://ecf.flsb.uscourts.gov/cgi-bin/DktRpt.pl?851126) (26-19978) | Florida Southern (Miami) | Converted / dismissed | 2026-12-26 |
 | [Worldstar Consultation Corp.](https://ecf.flsb.uscourts.gov/cgi-bin/DktRpt.pl?855232) (26-23954) | Florida Southern (Miami) | Converted / dismissed | 2026-12-26 |
 | [3015 SE Ranch, LLC](https://ecf.flsb.uscourts.gov/cgi-bin/DktRpt.pl?856521) (26-25208) | Florida Southern (Miami) | Converted / dismissed | 2026-12-26 |
-| [Florida Properties AT, LLC](https://ecf.flsb.uscourts.gov/cgi-bin/DktRpt.pl?856525) (26-25212) | Florida Southern (Miami) | Converted / dismissed | 2026-12-26 |
-| [Omnis Pleasants, LLC](https://ecf.deb.uscourts.gov/cgi-bin/DktRpt.pl?202016) (26-11169) | Delaware | Plan / disclosure statement filed | 2026-12-24 |
-| ...and 6 more in docket.csv | | | |
+| ...and 1 more in docket.csv | | | |
 
 ## In the news (bankruptcy filings)
 
@@ -82,40 +84,40 @@ Headlines that say a company filed. Catches private companies and other courts.
 
 | Date | Headline | Outlet |
 |---|---|---|
-| 2026-12-31 | [Shareholder sues Optimum for $193M after bankruptcy filing](https://news.google.com/rss/articles/CBMimwFBVV95cUxPd19ZQkhVeWVyVENSYnJ2R2lBWGlBWkptRUh2TXpJZDVVVjkzTHJLV0FxUEFDMVBaM21GSGIwWENUald5cE9nVWItNnFCX2tLSWZnbkdPczdxblNtVE1lZ2Q4Zy10QldGZnVCZnZ3NVh1YzdtWENYcU9XZF9XN2k3MFdhSzJaUUJ2WkVTR0ZmcDFLTEI2Qm9hYmY4Yw?oc=5) | Westfair Communications |
-| 2026-12-31 | [Metinvest's U.S. coal company files for Chapter 11 bankruptcy](https://news.google.com/rss/articles/CBMimgFBVV95cUxQOFJUN3lTTGgwdlJPLUZLMV9ZcVlkbzFleThkb1JRbG9lRlNfVnRiQnJMcmp0dFViemVUM3JVY3FscU96WHBhdGZDa3B6YTBTeUFNVFRfaUFUbjRKd3l1cTMxbHh0WEhsRkNsVjlWZ0tCaVItTzJScnIycUZTaEtLbHl2ek40RW9nTzV5MEJJbG5nN3dlcXlwR3Fn0gGfAUFVX3lxTE1qNzA1aGRhR0tOWE1TMzhYdWUyeU1hRnZFTk1HQjUxNkI4elluTi1GS3VPajFuWW52VGl0M2NuckU3WHB5MUhzX0NEem9RWFJ0c3JZci1BdzlYYmdUT25QR1lFMWtFb2gxVlpSa1MwN0hZLVk2YkU0aldiQjV6eF94OVBZMUFyQ1B1LVp2dEx2bnJxdWtDVXlHTHp0Rm1ibw?oc=5) | LIGA.net |
-| 2026-12-31 | [Broward healthcare business files Chapter 11 with over $16M in debts](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdHZGS3QyWjM5VUxKdWJOTlMzTzc0Q1VETW01bnZsR3V3dUc4SmVSSVFaOWhwVWNOWTdiMC1LZXVTb2FFMUdNTU92TzhaVW0zOEw4a01uNDcwRzhGekhhMHZTenkwRml4bWphR1BEb3ZVanBuTEk4dXhWZ0pKUUQxOEQzbkpXWXBGZlU1U21vRldyd0VIV29tSms4R0ptdV9QQ3ZNUFBQNEdwZw?oc=5) | The Business Journals |
+| 2027-01-01 | [Sheraton New York Downtown Files for Bankruptcy: Your Booking](https://news.google.com/rss/articles/CBMijAFBVV95cUxPRWZKY1RmZ092Ym5NbVNuVUFMME5odXVmTE82cXpabjRtX2loU3lJNG9FRmR5d3piNW1lOWVISi1zOTh4Wm5uM19jbzZsTDdYTFRqUVNYbktyZzBnejA4Z2JaY1hlRTVwcWQ3eWxzaklDZWpQS1ZOa2JiQTBna3JwT3J4MjJmbDFBUEl6Nw?oc=5) | https://deeparrival.com/ |
+| 2027-01-01 | [New York hotel group files for Chapter 11 bankruptcy](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPclRFM1ByLUVOSHhBVFVEY3Q4N3BLVlRlaTlUbE5URTd4b3N2TXJpajlrSkZ0T2hBU1MzZEtYdzhYcU9sWnk0TzNjZW45ME5QdjJwdklWVnB0SGZTYVhNdnk3QkpUcFFlR0EtZVNRSWlrUHluaWJuY0RoVl8yWEpiTUtwcmJ0UkM2OHdlamd6NWxDczFaeDhDMXQwdjJyRzVFeGNLVzdPQkg?oc=5) | TheStreet |
+| 2027-01-01 | [Favorite breakfast dining chain files Chapter 11 bankruptcy](https://news.google.com/rss/articles/CBMipAFBVV95cUxPbFdiOVNyenpmSVg2dHpXT0RhZjdvREt0MWF3RmRNWnBqbmxKVlZyS1BOclJkMDJhU04xYlM1T0RBZFdoRHhObUlLSmxCR0doNGNVZkNZU0VhUGlHcndiVzJYMU9SZGVNOE9RVmh5RHFCR1hnZzN3VEl3MnkwenlZUGZVTlpDYkw0dnp6WEJsb0diY2VwLXZTNzN6NzNpU2ZhUEdqeg?oc=5) | Yahoo Finance |
+| 2026-12-31 | [Infill Innovation files for bankruptcy amid millions in investor claims](https://news.google.com/rss/articles/CBMingFBVV95cUxPSkp5WWgxcWtYbElKYmhILVI0MFg5QTlfOExFb3NGVVVUeFl5alRMR1phUTBOYzZEdlNHQmh5S2plUWRRY204dlpQZ1RwaThoR0VjUG5TeUlpWmRFT2NtTDVDQkZMa1VfR2VLa19hZzFhTDRQdEVNa055VkVPbDJ6ZjNfdFVBRS1wY0x4bVdMZjFsbXVUMDhLdHdOUmZnZw?oc=5) | The Coast News Group |
 | 2026-12-31 | [Helicopter company files for Chapter 11 bankruptcy after 69 years](https://news.google.com/rss/articles/CBMirwFBVV95cUxNY2NWcEVsNm9aenYxRE5hQ2ZWdGtjTlhDWEdIYWlEcU5PenR1bWV3T3VCdTZTRXBnekhxb1U1Q3J2WnVPbXYyQTQwQXVYcG5YSURaU0FDc290UW5FNGgtbnFsNFdxQWN1VXUwMTNCV0hnM0ZOQmNtaVNlX1p5SElJYXJnYkJ0bEY4WTh5dk41LThCN0kweWQxM3RrbC1Dc2Z1RXl6eWJNZkNmSHZzZzRz?oc=5) | TheStreet |
 | 2026-12-31 | [Mall retail chain closes all stores, files Chapter 11 bankruptcy](https://news.google.com/rss/articles/CBMimwFBVV95cUxNTW1TRklFVUxiUndyVG1MREZuczVGY1JFZGsxRzNoTGRMYkZjUlJjV28xR3ZkY0w2NzhLdnhzYWlRVXVhU2xXZnFTZFdZbVZFTVdqdDJwOTJRdWpZNDg5cFdGNkxXcVh0M1owSS1uVnB2cnFvQndUZEdKWlJDZTY0b0gwVG5SaXdaMHlkSlFGMmNHdE5hc1B4UEhEWQ?oc=5) | TheStreet |
 | 2026-12-31 | [Breaking Bad actor files bankruptcy papers for his restaurant](https://news.google.com/rss/articles/CBMijAFBVV95cUxQMDJfcXZaTHYtZWl1WWF3VUIxNkd6RkJudnBqMVBQN1BXMHhlR2JmSC1LYUR0T3JzSGdvUUFscTM1X2NyMWNMZGJJRG1LcWc3RzBRdWh4S2FFbXJKbkMzWVpkQ1QwTnRTZHhjczRJUUZwREVUc1VYSDRvcUFjejVCelNocmVZRy03RlMweQ?oc=5) | Yahoo Finance Singapore |
+| 2026-12-31 | [Metinvest's U.S. coal company files for Chapter 11 bankruptcy](https://news.google.com/rss/articles/CBMimgFBVV95cUxQOFJUN3lTTGgwdlJPLUZLMV9ZcVlkbzFleThkb1JRbG9lRlNfVnRiQnJMcmp0dFViemVUM3JVY3FscU96WHBhdGZDa3B6YTBTeUFNVFRfaUFUbjRKd3l1cTMxbHh0WEhsRkNsVjlWZ0tCaVItTzJScnIycUZTaEtLbHl2ek40RW9nTzV5MEJJbG5nN3dlcXlwR3Fn0gGfAUFVX3lxTE1qNzA1aGRhR0tOWE1TMzhYdWUyeU1hRnZFTk1HQjUxNkI4elluTi1GS3VPajFuWW52VGl0M2NuckU3WHB5MUhzX0NEem9RWFJ0c3JZci1BdzlYYmdUT25QR1lFMWtFb2gxVlpSa1MwN0hZLVk2YkU0aldiQjV6eF94OVBZMUFyQ1B1LVp2dEx2bnJxdWtDVXlHTHp0Rm1ibw?oc=5) | LIGA.net |
 | 2026-12-31 | [United Coal Company files Chapter 11 in Western District of Virginia](https://news.google.com/rss/articles/CBMimwFBVV95cUxQczMzcmRJY3JfY09iY3pHMlQ4c2JPa0lMcFlKQlp1WlZOeEM5VkR5QkVDS00wSDZwRzBrRDE3dl84R1ltYUZuUTIwdGFkc0E4Ni1iVWlvbHp0YmRhdlpwU3NHNmJ6RDdyUHg0aU0tTlVTckFKTlhNUWFKR2FPVHhJSFpSV3lrN19PTzZuUGQtQnphOWxyeks5Vmt3Zw?oc=5) | The Coal Trader |
 | 2026-12-31 | [California craft brewery files for bankruptcy and puts expansion plans on hold](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOV0Q3WmdzbVJQclNNVmd2dFJtcXlqYVcxaVBNWlpodE1MU09DS1hzTXNkZTRBNXUxSVJrcnQycmdGY1VqcjJuQzB2U3dqLURHNkdoZklkSGJ2SUc1a0hhRy1vb0FMOXBwOXpYM01WR3E0ZHBJN1FmN3BBR0VpQXpRZzZrdjZmdkxLZlBQQ2QxZzFzRmE2Y1FqOTRRREJsdHpzV1cta0d6ckhJUHlqZHNNMUtqQjlPLTNHS2ZyUmt5QmhjWHZYbUZ4Q2RfZ25sdDlUWDJVaTFxU2VLckVoNVE?oc=5) | NewsBreak: Local News & Alerts |
+| 2026-12-31 | [Record number of restaurants file for bankruptcy as major chains fall](https://news.google.com/rss/articles/CBMipgFBVV95cUxOeWU2ZWN4cFVjd2hmMm5FeXhPUmEyTGs5UTY4RFFBaDZUaXdXMXFuQjNXYkhJa0RWUWFUanJwVGdJSW85WkRwaFRJY2lWQWhzek5MUWF0Q0huVVlSUzNvSVo5Ym5WWUxTcFgxek82cEd2QXlWZ2RKNktEcmNQb2F0ajlNbEd3blBGUndLdVQydXl3bWdNRGlKdVRMV2hOUzlMMmw3MTBB?oc=5) | TheStreet |
+| 2026-12-31 | [Broward healthcare business files Chapter 11 with over $16M in debts](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdHZGS3QyWjM5VUxKdWJOTlMzTzc0Q1VETW01bnZsR3V3dUc4SmVSSVFaOWhwVWNOWTdiMC1LZXVTb2FFMUdNTU92TzhaVW0zOEw4a01uNDcwRzhGekhhMHZTenkwRml4bWphR1BEb3ZVanBuTEk4dXhWZ0pKUUQxOEQzbkpXWXBGZlU1U21vRldyd0VIV29tSms4R0ptdV9QQ3ZNUFBQNEdwZw?oc=5) | The Business Journals |
+| 2026-12-30 | [Another airline company files for Chapter 11 bankruptcy](https://news.google.com/rss/articles/CBMipAFBVV95cUxOOWZaUHRZN3kxV1Yyd2t1TDBMeUpsRVdPUHhna1p1MnlQTDZ2dkZEQU54YnRYNFRKWVZERHNrbzY3UVNWLXAxMHAzSHRfRjZJMURnQzVSMVV5b0FhbUJ2dnVjQkt6VlRlTUFtZTBKM3BwSGVrcmY5SVRHQVhJU1FTZWktWTNJMXRMVUxzTTlTUmZWT25fRjl3VFMtamtwTGlxQWVsZg?oc=5) | Yahoo Finance |
+| 2026-12-30 | [San Diego mega ADU-developer files for bankruptcy with $22M in debt](https://news.google.com/rss/articles/CBMikgFBVV95cUxPTk56aTZfUG1jdm1RMzV3eldnX2oxSDBaNW95RGRScHotZmxRNllQMHpFT210UWJlQ1FoUW4yZXY0VURmTTkxWHBlTGVndG5WRWtKSWsxb3BzVlEtRjZtSXp0NWNPWTVsSXZXM2VmbXppcDVlSFVPVjFiMUgzdGNreWI4YmZVMVFqV2F1bm9URUZNdw?oc=5) | Times of San Diego |
 | 2026-12-30 | [Quality Aircraft Parts files Chapter 11 with $7.5M top debt](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMFk1UDA5SXN0VlQ0QlZOMURpR0hWX0RKUktNcmIwTHVydER1cXJFM3dwcnlxSW4ySUxxWEIwcnA3UmtocElyMm0yTkFGNXR4RVRGRnk3ZUZMcHRCOTlBVkxZRnozVVZjS1JoN2RWQTRkemIyZ0ZDNzlVNXVwSHEtWjkzYXdObGtLV1lFZlloU3ZmZGh0bUV5LWlpOFljRTdQSUZ0RzlFeGo4b2ZIQkZjUzh2YmREV011M2hXdkZ0SE9waEdtLWRZMHA2cVM3SW00NWZv?oc=5) | JournalArta |
-| 2026-12-30 | [Another airline company files for Chapter 11 bankruptcy](https://news.google.com/rss/articles/CBMisgFBVV95cUxQeDBRR0RXemo2aEFZb0lLUzdNSHRJbnVpR2p0UXJITllzQjZkYVlYaVR2U0JUSGQyZTBoeGh0cVd1cmpkZ2VQaDJpX1ZRTVN0YzNSNFM0NVJNYTFYNmVrQ0xLQWRKbFVZTXlRWmU4czVVWUpyTm1iLXNXTFFqeUlqLVB5aFZncjJfbWZQTWdlV2lzZWFqYmpnWXdlem02X3E1d0I0S1hRbEVPeDZIRGt4Rmt3?oc=5) | TheStreet |
+| 2026-12-29 | [TM36 debtors' exclusive right to file a chapter 11 plan ends Dec. 31](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QbTg5OERWZm9xMjBla2F4WU1XWEo3czZoNDB6MjZlTWNEc1V4Vk9sM2NDSUVTVTNMSmlVSk1NSkg4QjhmREZOUU5XZkVZRGxaUnVZenV2U0FGWU5ZQkY4?oc=5) | ElevenFlo |
 | 2026-12-29 | [My Classified Ads in Tampa files for Chapter 11 bankruptcy](https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2gzTFF0eFBSVVluQlJ6OEw1bUhhUzExdGswUnF0Skc3WFVDWnJEaEh3b2pNc0ZEWkFBWHhobXc4dUJUZmRhc0d6TU92eFdJaUczY0tZSFAyREd3R2Mwd1I4d3JwdXA3dlRrVDBXdkdrM0ZwWmhRVkNuM3d5VUFsS0EwcFhfX3ZhaU0xSXU4MlVSbXVlSGh3ZXFB?oc=5) | The Business Journals |
 | 2026-12-29 | [Miami-Dade aviation repair firm files for Chapter 11 bankruptcy](https://news.google.com/rss/articles/CBMirwFBVV95cUxQUW5wYko4WE9NWC1wVzVnTW9VQ1NqRGtiSDgyaUtidVBGd1d0WUkwMTZOMF9LWHFVVFRlRnU3eDhwNTdMQTFTdnR6aWZJWVF1ZDcxWk1zbnBEaWZySHpWd095a0ZQWjBIMHFQc0VlWlhBZVpwRkl2ZElfTEkxUzFHYW9KRlBxUWVuOVh2c1p4Q1FoQVZ1YnBrNlVBVVZqdHFsUnhZN205aUwzbmlqNkxB?oc=5) | The Business Journals |
-| 2026-12-28 | [San Antonio-area biopharmaceutical firm files for bankruptcy, says $1.4M stolen](https://news.google.com/rss/articles/CBMirAFBVV95cUxPSUVYeWlTNkNiZDVKZno2UlNpYTdWeUVJdWJWNzFJTVZDaFl3ZUt6T2hXczIyZlp6Vktsal9ZOEhkR0RZVGxtV2tkM2VfcHF0aldGaFJmTjAtQnJtbDkyVEE1bHo3YVoyaExxY1VhT0NDWVJkS3NndnRvNEZiR1VwZmpLaVloOXVrQmxzckJ0RnpCc1FLZTY1TGxfdERtTFpqZWZmVVVObk5hUmlE?oc=5) | San Antonio Express-News |
 | 2026-12-28 | [Indoor golf operator in St. Pete files for bankruptcy](https://news.google.com/rss/articles/CBMikwFBVV95cUxOVDVJdkdmTVRzdXljWFBYdHJKbWdQWnY3Q01Ub3JtVWFsMl9UeUJSZnYwOG1MTmxEdzRFNmY1WHpOZ0VYazU5aDk1Vkl6NndDblU5d1E3azhlTDlfZERNOF8wNFlYWEFrUDdMbGo0dENpeFB6WWpScmprY0Z6Tk9Qd3BxOWliTVg5cTcxUkxYUmljWkE?oc=5) | The Business Journals |
 | 2026-12-28 | [Costco supplier seeks bankruptcy protection after multimillion-dollar acquisition](https://news.google.com/rss/articles/CBMid0FVX3lxTE9IZ0RjdlF1ZzRxTWdKc1J3V0tSdk1LZmFYLUF2LXFlaTBaVFBNOFM2OWNBZ3lOV1RzWXZCM2FuZ3Z0Vmk1S0hETnZCbkZtNmVPVWczSkdiRGVITUdUNG92WERoQUZNcFFaRTk1WjFpaF94UmYtVVVR?oc=5) | MyNorthwest.com |
-| 2026-12-28 | [Former child star filed for bankruptcy before selling his body parts on eBay to make money](https://news.google.com/rss/articles/CBMigwFBVV95cUxPbzBhZTQwNUpCamZMSElHNlZWVWIyMEVtXzlBQkMyelNDNHZfRXVVc2NQa0ZaZHFUSEduUUctWFhYdWdWT0ZmVklYNjNoOUpOOG1SeDFFcUhrd3dPSnlQbkFWSTVDaDg4OXhCaTlmR1pKNDZEYW8wLTBiZHd1REluaTJ4MA?oc=5) | AOL.ca |
-| 2026-12-28 | [1819 News files for Chapter 11 bankruptcy, says it will keep publishing after $7 million defamation verdict](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeW1oTkpjXzJJdzM2aTltM2JvX2JLdVRWLWxnWUllVlpKNjVPOGFhTGNTNEN5MFBOLVRFcVVaeDBxNnJ5b3JNUTRkaTNxSVc1M0xtMWNYYzNjTXhFOWthNktJRFZmSmhsVHRlYjdkRGFSY3JHT2ZIbUc5MDFROXJocnJoSm9scnRfdW9BNjFzdGZmamhxMGpieWpkVlczYlpiV0czYUJCWGZhc21xZS1JN3IxT1lMVWlYLXBnWnBXS0FiVnRQWlBENmF6QU5vbkZj?oc=5) | Yellowhammer News |
-| 2026-12-28 | [Ballwin restaurant files Chapter 11 as revenue climbs but net loss hits $109,805](https://news.google.com/rss/articles/CBMipAFBVV95cUxPMlp2RnYzdjNwWEpSMWdxWGs5dW5yZ0d3SFZQZEh4OHVoSkFWVVpPUldVa3F4aTBiRm1SSmNXSy01WXQ1VmxrSTNxd1JUREhmOWpleFI1S0hEWVFTUk54ampUVWVvWVNqYmpaVGRjZ3kwQ2doU3hScjNlUXZFTGFMbi1zNXRWd1E2aFBHTVEtNEQ5RUdPR3FxOE9QSURva3BhWHU2eA?oc=5) | The Business Journals |
-| 2026-12-27 | [Two acclaimed Wisconsin restaurants file for bankruptcy, what happens now](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNc1lHMl9QYmNzX3BtSmticm5GMWRzWEE0V3ZQcDFnVG1iUWVsanNUaUQxV2dNQWJYZHYyenF6RC1ldE55X01KeWFOaHdJS2gxODhkaHppVUpYZEotNTVaNTVWYXl5TWJNRlVWZlFDdnhMTFV1RUk2S0JXSkFQU3h1Q2JpNGRPYUVyeDd1YkFPalNuMEthdEtVTHlhRzBJanZ4S1hUTGcxOHBINU5QUEZVVXZkTGIzc25vTnUyd19ueXNMMllmV1hjSVA1bFVhR0VlM3pmeWF3?oc=5) | NewsBreak: Local News & Alerts |
-| 2026-12-26 | [Costco and Nordstrom supplier files for Chapter 11 bankruptcy](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTnFQS3FoUEtITUdJQ1ZWT055M1pOSWkyYkd5MGZSMUlzejhQV2lWc1JFamR2SzlDc1c3R2lrbWtKT19fYWxBOHROWC1tMTBfamtjdXltVGJ6NHp6UXpnSmZaSEFwaHhqY0MyNG5oY01rSHpDTUZ1NF8yRHd4T25VMjJsc3VJWElBbzYyampBQ09TZGJTZEdDM1pCNDN5dVBoa1MwY2V5VQ?oc=5) | Yahoo Finance |
 
 ## How the scan went
 
 | Source | Result |
 |---|---|
-| Court feed: Delaware | ok: 811 entries, 8 kept |
-| Court feed: New Jersey | ok: 1108 entries, 2 kept |
-| Court feed: New York Southern (Manhattan) | ok: 518 entries, 4 kept |
-| Court feed: Virginia Eastern (Richmond) | ok: 1201 entries, 2 kept |
-| Court feed: Texas Northern (Dallas) | ok: 2022 entries, 0 kept |
-| Court feed: Illinois Northern (Chicago) | ok: 2143 entries, 1 kept |
-| Court feed: Florida Southern (Miami) | ok: 2097 entries, 4 kept |
-| Court feed: Georgia Middle | ok: 564 entries, 1 kept |
-| Court feed: Missouri Eastern (St. Louis) | ok: 866 entries, 1 kept |
-| Google News | 5/5 searches ok, 170 headlines |
+| Court feed: Delaware | ok: 177 entries, 1 kept |
+| Court feed: New Jersey | ok: 610 entries, 2 kept |
+| Court feed: New York Southern (Manhattan) | ok: 181 entries, 0 kept |
+| Court feed: Virginia Eastern (Richmond) | ok: 651 entries, 0 kept |
+| Court feed: Texas Northern (Dallas) | ok: 1239 entries, 1 kept |
+| Court feed: Illinois Northern (Chicago) | ok: 831 entries, 0 kept |
+| Court feed: Florida Southern (Miami) | ok: 636 entries, 0 kept |
+| Court feed: Georgia Middle | ok: 319 entries, 0 kept |
+| Court feed: Missouri Eastern (St. Louis) | ok: 282 entries, 0 kept |
+| Google News | 5/5 searches ok, 175 headlines |
 
 How to use it: pick a big case, open its first-day declaration (linked in the docket), then ask Claude to run the restructuring-analysis or restructuring-case-sim skill on it. Rating moves are in data/ratings/LATEST.md.
