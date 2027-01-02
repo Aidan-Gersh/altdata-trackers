@@ -1,4 +1,4 @@
-# Corporate jet tracker: 2027-01-01
+# Corporate jet tracker: 2027-01-02
 
 Where company-owned jets flew, from free open flight data (adsb.lol). A company jet landing again and again near ANOTHER company's headquarters is a classic early sign of deal talks (M&A, partnerships, activist or financing meetings). Only company-registered planes; planes on the FAA privacy lists are skipped.
 
@@ -82,7 +82,8 @@ Full flight log: `data/jets/flights/`. Owner names matched to each ticker: `data
 
 ## Run status
 
-2 steps worked, 0 failed.
+2 steps worked, 1 failed.
+- archive 2027-01-01: GitHub releases list answered 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/releases/releases#list-releases","status":"404"}
 - companies: 506 companies; HQ found for 481 (no US map spot, mostly based abroad: ACN, ALLE, AMCR, AON, APTV, ACGL, XYZ, CB, CRH, ETN, EG, GRMN)
 - archive 2026-12-31: not published yet; will try next run
 
