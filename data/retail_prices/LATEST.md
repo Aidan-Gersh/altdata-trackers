@@ -1,34 +1,30 @@
-# Retail prices and stock-outs: 2027-01-01
+# Retail prices and stock-outs: 2027-01-02
 
-Daily prices, markdowns ("was $X") and sold-out flags on brand online stores and retailer APIs, compared with yesterday, a week ago, 30 days ago and with peers. History: 17 day(s) of daily data so far.
+Daily prices, markdowns ("was $X") and sold-out flags on brand online stores and retailer APIs, compared with yesterday, a week ago, 30 days ago and with peers. History: 18 day(s) of daily data so far.
 
 ## What moved
 
-- **Allbirds** (BIRD): 1106 core items sold out for 14+ days: Women's Recycled Tee - Logo - Natural White; Women's Wool Runner Mizzles - Natural Black (Natural Black Sole); Women's Tree Breezer - Warm Camel (Dark Anthracite Sole); Women's Tree Glider - Warm White/Multi (Natural White Sole); Anytime Ankle Sock - Natural Grey Heather.
-- **Allbirds** (BIRD): 147 new core items launched this week: Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole); Men's Golf Dasher - Blizzard/Burnt Olive (Medium Gum Sole); Men's Canvas Cruiser - Port (Natural White Sole); Anytime No Show Heel Grip Sock - Blizzard; Women's Lounger Lift - Mushroom (Mushroom Sole).
-- **Skims** (private peer): 107 core items sold out for 14+ days: ADVENT CALENDAR 12-DAY PANTY PACK | FESTIVE FAVES MULTI | XXS; ADVENT CALENDAR 12-DAY PANTY PACK | FESTIVE FAVES MULTI | XS; ADVENT CALENDAR 12-DAY PANTY PACK | FESTIVE FAVES MULTI | S; ADVENT CALENDAR 12-DAY PANTY PACK | FESTIVE FAVES MULTI | M; ADVENT CALENDAR 12-DAY PANTY PACK | FESTIVE FAVES MULTI | L.
-- **Skims** (private peer): 55 core items removed from the store this week: BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | BLUE QUARTZ MERRY SKIMS | 2X; BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | BLUE QUARTZ MERRY SKIMS | 3X; BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | BLUE QUARTZ MERRY SKIMS | 4X; BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | BLUE QUARTZ MERRY SKIMS | L; BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | BLUE QUARTZ MERRY SKIMS | M.
-- **Skims** (private peer): 54 new core items launched this week: BOUCLE KNIT CARDIGAN | LIGHT HEATHER GREY | 2X; BOUCLE KNIT CARDIGAN | LIGHT HEATHER GREY | 3X; BOUCLE KNIT CARDIGAN | LIGHT HEATHER GREY | 4X; BOUCLE KNIT CARDIGAN | LIGHT HEATHER GREY | L; BOUCLE KNIT CARDIGAN | LIGHT HEATHER GREY | M.
-- **Vuori** (private peer): 121 core items sold out for 14+ days: Ace Polo - Black - L; Ace Polo - Black - XL; Ace Polo - Black - XXL; Ace Polo - Ink - XXS; Ace Polo - Ink - XS.
-- **Vuori** (private peer): 27 new core items launched this week: Aim Trouser Athletic Slim Fit 32" - Khaki Linen Texture - 28; Aim Trouser Athletic Slim Fit 30" - Khaki Linen Texture - 28; Aim Trouser Athletic Slim Fit 30" - Khaki Linen Texture - 30; Aim Trouser Athletic Slim Fit 30" - Khaki Linen Texture - 31; Aim Trouser Athletic Slim Fit 30" - Khaki Linen Texture - 32.
+- **Allbirds** (BIRD): 1180 core items sold out for 14+ days: Women's Merino Blend Sweatshirt - Mushroom; Women's Soft Merino Tee - Spice; Women's Merino Blend Sweatshirt - Natural White; Women's Soft Merino Long Sleeve Tee - Deep Navy; Women's Soft Merino Tee - Deep Navy.
+- **Allbirds** (BIRD): 134 new core items launched this week: Men's Golf Dasher - Blizzard/Burnt Olive (Medium Gum Sole); Men's Canvas Cruiser - Port (Natural White Sole); Anytime No Show Heel Grip Sock - Blizzard; Women's Lounger Lift - Mushroom (Mushroom Sole); Men's Wool Cruiser - Soft Eucalyptus (Burnt Olive Sole).
+- **Skims** (private peer): 108 core items sold out for 14+ days: ADVENT CALENDAR 12-DAY PANTY PACK | FESTIVE FAVES MULTI | XXS; ADVENT CALENDAR 12-DAY PANTY PACK | FESTIVE FAVES MULTI | XS; ADVENT CALENDAR 12-DAY PANTY PACK | FESTIVE FAVES MULTI | S; ADVENT CALENDAR 12-DAY PANTY PACK | FESTIVE FAVES MULTI | M; ADVENT CALENDAR 12-DAY PANTY PACK | FESTIVE FAVES MULTI | L.
+- **Vuori** (private peer): 122 core items sold out for 14+ days: Ace Polo - Black - L; Ace Polo - Black - XL; Ace Polo - Black - XXL; Ace Polo - Ink - XXS; Ace Polo - Ink - XS.
 - **Kylie Cosmetics** (COTY): markdowns pulled back to 12% of core items from 89% a week ago.
 - **Kylie Cosmetics** (COTY): 132 core items sold out for 14+ days: Cosmic Kylie Jenner 2.0 50ml & Pen Spray Duo Gift Set; Cosmic Kylie Jenner Trio Gift Set; Dewy Balm Stick; Hybrid Blush; Cosmic Kylie Jenner & 2.0 Pen Spray Gift Set.
 - **Kylie Cosmetics** (COTY): 7 new core items launched this week: Lip Butter & Precision Pout Lip Liner Duo; Supple Kiss Lip Glaze & Precision Pout Lip Liner Duo; Glow Balm & Lip Butter Duo; Tinted Butter Balm & Precision Pout Lip Liner Duo; Hybrid Blush & Lip Butter Duo.
 - **Naturium** (ELF): 3 core items sold out for 14+ days: Phyto-Glow Lip Balm Ruby; Phyto-Glow Lip Balm Watermelon; Alpha Arbutin Serum 2%.
-- **Naturium** (ELF): 4 new core items launched this week: Firming Retinol Roller Serum; Multi-Active Growth Factor Moisturizer; Multi-Active Renewal Bundle; The Retinol Renewal Bundle.
 - **Olaplex** (OLPX): discounting more than peers: 29% of core items marked down vs a 12% median for 5 beauty peers (Glossier, Naturium, Kylie Cosmetics, Rare Beauty, Rhode).
 - **Olaplex** (OLPX): 1 core items sold out for 14+ days: PRO EXCLUSIVE: SALON INTRO KIT.
 - **Olaplex** (OLPX): 4 new core items launched this week: OLAPLEX º7 BONDING OIL™ FLORA GLAZE; PRO EXCLUSIVE: Nº.1 BOND MULTIPLIER®; PRO EXCLUSIVE: Nº.2 BOND PERFECTOR®.
 - **Rhode** (ELF): 75 core items sold out for 14+ days: the refresh set; the peptide present set; peptide present passionfruit jelly; peptide present cinnamon roll; peptide present lemontini.
 - **Glossier** (private peer): 6 core items sold out for 14+ days: Stretch Fluid Foundation; Milky Jelly Cleanser; After Baume; Deodorant Refill Stick.
 - **Rare Beauty** (private peer): 168 core items sold out for 14+ days: Soft Pinch Must-Haves Set; Lola Blankets x Rare Beauty: Pouch & Fragrance Bundle – RARE MAUVE; Lola Blankets x Rare Beauty: Pouch & Blush Bundle – WORTH; Lola Blankets x Rare Beauty: Pouch & Blush Bundle – HAPPY; Lola Blankets x Rare Beauty: Lola Original Blanket – HAPPY.
-- **Black Rifle Coffee** (BRCB): 130 core items sold out for 14+ days: Beyond Black Roast - Limited RWB Edition; BRCC x Born Primitive Women's Reticle Unmatched Joggers; Rigged and Ready Camp Mug; BRCC x Born Primitive Reticle Unmatched Joggers; CAF Skull Tumbler.
+- **Black Rifle Coffee** (BRCB): 131 core items sold out for 14+ days: Beyond Black Roast - Limited RWB Edition; BRCC x Born Primitive Women's Reticle Unmatched Joggers; Rigged and Ready Camp Mug; BRCC x Born Primitive Reticle Unmatched Joggers; CAF Skull Tumbler.
 - **Black Rifle Coffee** (BRCB): 66 core items removed from the store this week: Grenade Waffle Fleece Quarter Zip Pullover; Fool's Gold Irish Cream; BRCC 6" Shorts; Women's Freedom Company Logo Tank Top; Arrowhead Jogger Shorts.
-- **Black Rifle Coffee** (BRCB): 98 new core items launched this week: Die-Cut Gun Sheet (8.5x11"); Yeti Reticle Rambler Jr Kids Water Bottle; BRCC 6" Shorts; Arrowhead Jogger Sweatshorts (Yellow Print); BRCC Polo.
+- **Black Rifle Coffee** (BRCB): 20 new core items launched this week: Women's BRCC Freedom Tank; Women's Coffee Shop Racerback; Women's Freedom Company Logo Crop Tank Top; BRCC x Born Primitive Women's Reticle Synergy Sports Bra; Arrowhead Jogger Sweatshorts (White Print).
 - **Laird Superfood** (LSF): 10 core items sold out for 14+ days: Cinnamon Liquid Superfood Creamer with Adaptogens; Vanilla Liquid Superfood Creamer with Adaptogens; Matcha Instant Latte Singles; Sweet & Creamy Instant Latte with Adaptogens Single Serve; Hydrate Coconut Water.
 - **Liquid I.V.** (UL): 1 core items sold out for 14+ days: Guava Hydration MultiplierÂ®.
 - **Vita Coco** (COCO): 9 core items sold out for 14+ days: Coconut Water; Coconut Nursing Bra; Extra Coconut; Coconut Juice.
-- **Harmless Harvest** (private peer): 1 core items sold out for 14+ days: Organic Coconut Smoothie.
+- **Harmless Harvest** (private peer): 2 core items sold out for 14+ days: Shelf Stable 100% Coconut Water; Organic Coconut Smoothie.
 - **Liquid Death** (private peer): 170 core items sold out for 14+ days: Liquid Death x Zippo Burn In Health Lighter; Tallboy O.G. Soda Variety Pack; Liquid Death x Rumpl Body Bag Sleeping Bag; YETI X LIQUID DEATH CASKET COOLER; Travis Barker Enema of the State Collectible Kit.
 - **Olipop** (private peer): 36 core items sold out for 14+ days: Caramel Apple; Pomegranate Sparkle; Raspberry Sherbet; Blackberry Vanilla; Shirley Temple.
 - **Alani Nu** (CELH): 13 core items sold out for 14+ days: energy drink - winter wonderland; energy drink - lime slush; 30g protein shake - fruity cereal; protein bar - rocky road; energy drink & pre-workout+ - blue slush.
@@ -36,26 +32,26 @@ Daily prices, markdowns ("was $X") and sold-out flags on brand online stores and
 - **Ghost** (KDP): list prices CUT on 84 core items this week (avg -37%).
 - **Ghost** (KDP): 43 core items sold out for 14+ days: GHOST® KNIT PULLOVER | MOCHA; GHOST® KNIT PULLOVER | PINE; GHOST® WOODLAND LONG SLEEVE | NEON ORANGE; GHOST® CORE LOGO LONG SLEEVE V2 | HEATHER WHITE; GHOST® CORE LOGO LONG SLEEVE | COCOA.
 - **Ghost** (KDP): 7 new core items launched this week: GHOST® STAINLESS STEEL SHAKER | COBALT; GHOST® ENERGY HALF CAN CASE; GHOST® ENERGY HALF CAN 24-PACK x WELCH'S® | GRAPE; GHOST® ENERGY HALF CAN 24-PACK | OG COLADA; GHOST® PROTEIN BAR | MINT CHOCOLATE BAR.
-- **Stanley** (private peer): 1144 core items sold out for 14+ days: The IceFlow® Flip Straw Tumbler | 14 OZ; Everyday Camp Cup | 12 OZ; The Flowstate™ Spring Bottle | 20 OZ; The Stay-Hot Camp Mug | 24 OZ; The Halloween Quencher® H2.0 Flowstate™ Tumbler | 30 OZ.
-- **Stanley** (private peer): 89 new core items launched this week: IceFlow® Bottle with Fast Flow Lid | 16 OZ; Adventure Stacking Beer Pint | 16 OZ; The Transit Flip Top Mug | 16 OZ; The Easy Carry Outdoor Cooler | 16 QT; The IceFlow® Flip Straw Tumbler | 20 OZ.
+- **Stanley** (private peer): 1169 core items sold out for 14+ days: The Everyday Can Cooler Cup | 10 OZ; The Cheers & Cheer Quencher® ProTour Flip Straw Tumbler | 40 OZ; The Lifted Spirits Prismatic™ Craft Cocktail Set | 6 OZ & 12 OZ; The Quencher® H2.0 Flowstate™ Tumbler | 40 OZ; The Quencher® H2.O FlowState™ Tumbler | 20 OZ.
+- **Stanley** (private peer): 56 new core items launched this week: IceFlow® Bottle with Fast Flow Lid | 24 OZ; The Everyday Suburban Mug | 24 OZ; The Vitalize™ Shaker Bottle | 20 OZ; The Transit Flip Top Mug | 20 OZ; The Quencher® ProTour Flip Straw Tumbler | 20 OZ.
 
 ## Scoreboard (core items only: merch, gift cards and bundles left out)
 
 | Store | Ticker | Group | Core items | Marked down | Avg markdown | Sold out | List price, 30d | Price paid, 30d | Markdowns vs 7d ago |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|
-| Allbirds | BIRD | apparel | 3647 | 57% | 29% | 39% | +0.0% (since 2026-12-16) | -0.6% (since 2026-12-16) | -0 pts |
-| Skims | private peer | apparel | 340 | n/a | n/a | 41% | -6.0% (since 2026-12-16) | -6.0% (since 2026-12-16) | n/a pts |
+| Allbirds | BIRD | apparel | 3596 | 58% | 29% | 39% | +0.0% (since 2026-12-16) | -0.6% (since 2026-12-16) | +0 pts |
+| Skims | private peer | apparel | 340 | n/a | n/a | 42% | -6.0% (since 2026-12-16) | -6.0% (since 2026-12-16) | n/a pts |
 | Vuori | private peer | apparel | 344 | n/a | n/a | 46% | -1.3% (since 2026-12-16) | -1.3% (since 2026-12-16) | n/a pts |
 | Kylie Cosmetics | COTY | beauty | 616 | 12% | 11% | 24% | -0.0% (since 2026-12-16) | -0.1% (since 2026-12-16) | -77 pts |
-| Naturium | ELF | beauty | 143 | 24% | 12% | 2% | +0.0% (since 2026-12-16) | +0.0% (since 2026-12-16) | +1 pts |
+| Naturium | ELF | beauty | 143 | 24% | 12% | 2% | +0.0% (since 2026-12-16) | +0.0% (since 2026-12-16) | +0 pts |
 | Olaplex | OLPX | beauty | 144 | 29% | 25% | 1% | +0.2% (since 2026-12-16) | +0.2% (since 2026-12-16) | -0 pts |
 | Rhode | ELF | beauty | 186 | 0% | 0% | 41% | +0.0% (since 2026-12-16) | +0.0% (since 2026-12-16) | +0 pts |
 | Glossier | private peer | beauty | 276 | 36% | 31% | 3% | +0.0% (since 2026-12-16) | -11.4% (since 2026-12-16) | +0 pts |
 | Rare Beauty | private peer | beauty | 633 | 1% | 22% | 29% | +0.0% (since 2026-12-16) | +0.0% (since 2026-12-16) | +0 pts |
-| Black Rifle Coffee | BRCB | coffee + pantry | 524 | 14% | 9% | 36% | +0.0% (since 2026-12-16) | +0.0% (since 2026-12-16) | -2 pts |
+| Black Rifle Coffee | BRCB | coffee + pantry | 524 | 14% | 9% | 37% | +0.0% (since 2026-12-16) | +0.0% (since 2026-12-16) | +1 pts |
 | Laird Superfood | LSF | coffee + pantry | 150 | 7% | 9% | 7% | +0.0% (since 2026-12-16) | +0.0% (since 2026-12-16) | +0 pts |
 | Liquid I.V. | UL | drinks | 40 | n/a | n/a | 10% | +0.0% (since 2026-12-16) | +0.0% (since 2026-12-16) | n/a pts |
-| Vita Coco | COCO | drinks | 29 | 0% | 0% | 38% | +0.0% (since 2026-12-16) | +0.0% (since 2026-12-16) | +0 pts |
+| Vita Coco | COCO | drinks | 29 | 0% | 0% | 41% | +0.0% (since 2026-12-16) | +0.0% (since 2026-12-16) | +0 pts |
 | Zevia | ZVIA | drinks | 45 | 0% | 0% | 0% | +0.0% (since 2026-12-16) | +0.0% (since 2026-12-16) | +0 pts |
 | Harmless Harvest | private peer | drinks | 15 | 0% | 0% | 13% | +0.3% (since 2026-12-16) | +0.3% (since 2026-12-16) | +0 pts |
 | Hint | private peer | drinks | 40 | 10% | 18% | 0% | +0.0% (since 2026-12-16) | +0.0% (since 2026-12-16) | +0 pts |
