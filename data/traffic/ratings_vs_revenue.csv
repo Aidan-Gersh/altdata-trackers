@@ -1,4 +1,4 @@
 ticker,apps,window_months,new_ratings_12m,new_ratings_prior_12m,ratings_growth,revenue_growth_ttm,gap_pts,as_of,note
-MTCH,2,12,300000.0,391462.7458828065,-23.4,0.5,-23.9,2027-01-01,"old App Store pages round big counts (1.9K, 1.1M), so a change smaller than ~15% here is noise"
-PODD,1,6,497.391304347826,309.5854398382205,60.7,6.4,54.3,2027-01-01,"uses data from 2025-07-01 on; existing users still move from the controller to iPhone as new sensors are supported, so this overstates new patient starts; old App Store pages round big counts (1.9K, 1.1M), so a change smaller than ~15% here is noise"
-TNDM,1,12,345.1802995391706,361.0051843317972,-4.4,6.8,-11.2,2027-01-01,"old App Store pages round big counts (1.9K, 1.1M), so a change smaller than ~15% here is noise"
+MTCH,2,12,300000.0,390047.21172232856,-23.1,0.5,-23.6,2027-01-02,"old App Store pages round big counts (1.9K, 1.1M), so a change smaller than ~15% here is noise"
+PODD,1,6,495.6521739130435,309.7741826761037,60.0,6.4,53.6,2027-01-02,"uses data from 2025-07-01 on; existing users still move from the controller to iPhone as new sensors are supported, so this overstates new patient starts; old App Store pages round big counts (1.9K, 1.1M), so a change smaller than ~15% here is noise"
+TNDM,1,12,344.19124423963126,361.0051843317972,-4.7,6.8,-11.5,2027-01-02,"old App Store pages round big counts (1.9K, 1.1M), so a change smaller than ~15% here is noise"
